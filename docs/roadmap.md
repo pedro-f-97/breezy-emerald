@@ -22,7 +22,7 @@ Approved objectives and current implementation status.
 | Hidden Abilities | Planned | |
 | IVs, EVs, Natures | Planned | Verify existing implementation |
 | DexNav | Planned | |
-| Reusable TMs | Planned | |
+| Reusable TMs | Implemented | Code complete, awaiting in-game test |
 | Reduced HM Restrictions | Planned | |
 | Mega Evolution | Deferred | Initially disabled |
 
