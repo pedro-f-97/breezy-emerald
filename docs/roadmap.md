@@ -20,7 +20,7 @@ Approved objectives and current implementation status.
 | Generation VI Moves | Planned | |
 | Generation VI Abilities | Planned | |
 | Hidden Abilities | Planned | |
-| IVs, EVs, Natures | Planned | Verify existing implementation |
+| IVs, EVs, Natures | Implemented | IVs/EVs display enabled on summary; Nature display already in base game; awaiting in-game test |
 | DexNav | Planned | |
 | Reusable TMs | Implemented | Code complete, awaiting in-game test |
 | Reduced HM Restrictions | Planned | |
