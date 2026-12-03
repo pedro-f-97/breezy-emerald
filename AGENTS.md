@@ -110,7 +110,15 @@ When implementing:
 3. Build the project after meaningful changes.
 4. Fix regressions before proceeding.
 
-Never commit or push changes without explicit approval.
+## Git commits
+
+- Commit messages always in English.
+- Format `type: short description`, imperative (add, fix, update...), no trailing period.
+- Allowed types: feat, fix, docs, refactor, chore, style. Do not use `test` or invent other types.
+- Never use `git add -A` or `git add .`; add each file individually.
+- One commit per logical change; do not mix unrelated changes.
+- Before committing, show `git diff --staged` and wait for confirmation.
+- Never commit or push changes without explicit approval.
 
 ## Communication
 
