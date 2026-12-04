@@ -16,6 +16,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Opposing trainers no longer use items from their bag (new config
+  `B_NO_TRAINER_ITEMS = TRUE`, `src/battle_ai_main.c`). Held items on
+  their Pokémon are unaffected.
 - The player can no longer use the Bag in trainer battles (new config
   `B_NO_BAG_AGAINST_TRAINERS = TRUE`, `src/battle_util.c`). Wild battles
   are unaffected.

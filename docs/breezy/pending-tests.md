@@ -74,3 +74,4 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In a wild battle, the Bag works normally (Potions and Poké Balls).
   - [ ] The restriction still applies after a whiteout and with an old save.
   - [ ] Items can still be used from the Bag outside battle.
+- [ ] **No trainer bag items** (`B_NO_TRAINER_ITEMS = TRUE`) — a trainer that uses items in vanilla (e.g. a Gym Leader with Hyper Potions or Full Restores) never uses one, even at low HP; held items on their Pokémon (e.g. Sitrus Berry) still activate.

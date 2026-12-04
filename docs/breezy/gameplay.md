@@ -42,7 +42,7 @@ state" was verified in the code when the decision was recorded.
 |---|---|---|
 | No level cap | Implemented – Validated | `B_LEVEL_CAP_TYPE = LEVEL_CAP_NONE`, `B_EXP_CAP_TYPE = EXP_CAP_NONE` (`include/config/caps.h`) |
 | Set battle style is mandatory | Planned | No config exists: the style comes from the Options menu (`optionsBattleStyle`, default Shift in `src/new_game.c`). Requires a code change |
-| No item use in trainer battles (player and trainers) | In Progress | Player: done, `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: not yet implemented; 141 trainer definitions in `src/data/trainers.party` have an `Items:` line |
+| No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
@@ -256,3 +256,12 @@ is actually being developed or modified.
   with `B_RESET_FLAGS_VARS_AFTER_WHITEOUT = TRUE`). The restriction is
   skipped in test builds (`TESTING`) so battle tests can still use items.
   Items can still be used from the Bag outside battle.
+- **No item use by opposing trainers**: new config
+  `B_NO_TRAINER_ITEMS = TRUE` in `include/config/battle.h`. When it is
+  set, `BattleAI_SetupItems()` (`src/battle_ai_main.c`) no longer loads
+  the trainer's bag items, so the AI never uses Potions, Full Restores,
+  X items and similar items. This was previously the case for 141
+  trainers with an `Items:` line in `src/data/trainers.party`; those lines
+  were left in place but are ignored. Held items on trainer Pokémon (the
+  `@ Item` part of each Pokémon) are unaffected. The restriction is
+  skipped in test builds (`TESTING`) so AI item tests keep working.
