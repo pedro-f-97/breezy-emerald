@@ -39,6 +39,8 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The National Pokédex can be completed again: `HasAllMons()` skips
+  numbers of disabled species. See `gameplay.md`.
 - The National Pokédex list no longer shows blank entries for the
   numbers of disabled Generation VII–IX species: unseen entries after
   #721 are hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`). See `gameplay.md`.

@@ -103,3 +103,5 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In numerical order, the list ends at the last seen Pokémon up to #721; no blank entries appear after #721.
   - [ ] After seeing a kept later-generation evolution (e.g. Kingambit), it appears in the list with its official number, right after the Gen I–VI entries.
   - [ ] Scrolling, opening entries and switching between Hoenn and National mode work normally.
+- [ ] **National Pokédex completion** (needs the debug menu to fill the Pokédex) — in-game testing pending.
+  - [ ] With every available non-mythical Pokémon caught, the Diploma shows the National Pokédex text.

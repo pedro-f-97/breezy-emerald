@@ -4622,6 +4622,8 @@ bool16 HasAllMons(void)
     for (enum NationalDexOrder i = 1; i < NATIONAL_DEX_COUNT + 1; i++)
     {
         enum Species j = NationalPokedexNumToSpecies(i);
+        if (j == SPECIES_NONE) // National Dex number with no enabled species
+            continue;
         if (!(gSpeciesInfo[j].isMythical && !gSpeciesInfo[j].dexForceRequired) && !GetSetPokedexFlag(i, FLAG_GET_CAUGHT))
             return FALSE;
     }

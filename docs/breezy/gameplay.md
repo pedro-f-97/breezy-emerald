@@ -285,3 +285,11 @@ is actually being developed or modified.
   chosen instead of looking up whether each species is enabled, because
   that lookup scans the whole species table for every entry and would
   slow down opening the Pokédex.
+- **National Pokédex completion with disabled species**: `HasAllMons()`
+  (`src/pokedex.c`) checks whether every National Pokédex entry has been
+  caught (mythical Pokémon excepted). It now skips numbers with no enabled
+  species (for example #722–#898), which would otherwise always count as
+  missing and make the National Pokédex impossible to complete. In
+  Emerald this decides whether the Diploma (`src/diploma.c`) shows
+  "NATIONAL" instead of "HOENN"; it is also used by the FRLG-only
+  Pokédex rating script and trainer card star.
