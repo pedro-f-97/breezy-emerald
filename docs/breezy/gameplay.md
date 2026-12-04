@@ -14,7 +14,7 @@ Status values follow the definitions in `roadmap.md`.
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
 | Time-of-Day Wild Encounters | Different encounter tables by time of day | Planned |
 | Night Lighting Effects | Lit windows, lamps and signs at night | Deferred |
-| Pokédex Scope | Limit available Pokémon to Generations I–VI | Planned |
+| Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
 | DexNav | Include DexNav functionality | Implemented – Untested |

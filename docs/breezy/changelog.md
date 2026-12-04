@@ -27,6 +27,11 @@ Each entry includes:
 
 ### Pokémon — Modified
 
+- Available Pokémon limited to Generations I–VI: `P_GEN_7_POKEMON`,
+  `P_GEN_8_POKEMON`, `P_GEN_9_POKEMON` and `P_REGIONAL_FORMS` set to
+  `FALSE`. Later-generation evolutions of Gen I–VI species (Kleavor,
+  Wyrdeer, Ursaluna, Annihilape, Farigiraf, Dudunsparce, Kingambit) are
+  kept. Breaks saves from earlier builds. See `pokemon.md`.
 - Trade evolutions without a held item now also happen at level 36
   (`P_TRADE_EVO_LEVEL` in `include/config/pokemon.h`): Kadabra, Machoke,
   Graveler, Haunter, Boldore, Gurdurr, Karrablast, Shelmet, Phantump and

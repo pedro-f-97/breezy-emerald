@@ -4,11 +4,10 @@ Records Pokémon species changes: availability, encounter locations/methods, spe
 
 ## Scope Rules (approved)
 
-- **Generations I–VI only.** Not yet implemented: Generations VII–IX are
-  still enabled (`P_GEN_7_POKEMON`, `P_GEN_8_POKEMON`, `P_GEN_9_POKEMON`
-  = `TRUE` in `include/config/species_enabled.h`).
-- **Regional forms excluded**: Alolan, Galarian, Hisuian and Paldean
-  forms are not available.
+- **Generations I–VI only** (Implemented – Untested). See "Species
+  Availability" below.
+- **Regional forms excluded** (Implemented – Untested): Alolan, Galarian,
+  Hisuian and Paldean forms are not available.
 - **Later-generation evolutions of Generation I–VI species are included**
   (e.g. Annihilape, Kingambit, Farigiraf, Ursaluna, Dudunsparce). Their
   evolution methods will be simplified case by case; each change must be
@@ -24,6 +23,43 @@ Records Pokémon species changes: availability, encounter locations/methods, spe
 - **Starters unchanged**: Treecko, Torchic and Mudkip.
 - **In-game trades and fossils** will be expanded to provide Pokémon from
   other generations. Details not yet defined.
+
+## Species Availability (Implemented – Untested)
+
+Set in `include/config/species_enabled.h`:
+
+| Setting | Value | Effect |
+|---|---|---|
+| `P_GEN_7_POKEMON` | `FALSE` (was `TRUE`) | Generation VII species removed |
+| `P_GEN_8_POKEMON` | `FALSE` (was `TRUE`) | Generation VIII species removed |
+| `P_GEN_9_POKEMON` | `FALSE` (was `TRUE`) | Generation IX species removed |
+| `P_REGIONAL_FORMS` | `FALSE` (was `TRUE`) | Alolan, Galarian, Hisuian and Paldean forms removed, including their regional evolutions |
+| `P_GEN_8_CROSS_EVOS`, `P_GEN_9_CROSS_EVOS` | `TRUE` (unchanged) | Later-generation evolutions of Generation I–VI species kept |
+
+- A generation is defined by the first member of a family, so a disabled
+  generation removes the whole family.
+- **Later-generation evolutions kept** (Generation I–VI families):
+  Kleavor (Scyther), Wyrdeer (Stantler), Ursaluna (Teddiursa line),
+  Annihilape (Primeape), Farigiraf (Girafarig), Dudunsparce (Dunsparce)
+  and Kingambit (Bisharp). Their evolution methods are still the original
+  ones and are planned to be simplified; some cannot currently be met in
+  Hoenn (e.g. Ursaluna requires the Hisui region).
+- **Ursaluna Bloodmoon** (a Generation IX form) stays in the code; it has
+  no evolution method and is not obtainable.
+- **Excluded as a side effect**: Basculegion (evolves from Hisuian
+  Basculin); Dipplin, Hydrapple and Archaludon (Generation VIII
+  families); Sirfetch'd, Obstagoon, Perrserker, Mr. Rime, Cursola,
+  Runerigus, Sneasler, Overqwil and Clodsire (regional evolutions).
+- Verified: no wild encounter table, trainer party, map script, in-game
+  trade or Battle Frontier set uses a removed species or regional form.
+  The expansion test build forces all species on (`include/config/test.h`),
+  so tests are not affected.
+- **National Pokédex**: the count is now 1019 (Hydrapple, set by
+  `P_GEN_9_CROSS_EVOS` in `include/constants/pokedex.h`) instead of 1025.
+  Kept evolutions keep their official numbers (e.g. Kingambit #983).
+- **Save compatibility**: the Pokédex seen/caught flags shrink by one byte
+  each, which changes the save layout. Saves from earlier builds are not
+  compatible; a new game is required.
 
 ## Evolution Changes
 
@@ -47,7 +83,7 @@ obtainable in Hoenn.
 | Phantump | Trevenant | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
 | Pumpkaboo (all 4 sizes) | Gourgeist (same size) | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
 
-Graveler's Alolan form is not changed (regional forms are excluded).
+Graveler's Alolan form is not changed (regional forms are disabled).
 
 ### Trade evolutions with a held item (unchanged)
 
