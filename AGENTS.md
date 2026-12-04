@@ -80,7 +80,7 @@ Target features:
 - Reusable TMs.
 - Reduced HM restrictions.
 
-Mega Evolution may be considered later, but should initially remain disabled.
+Mega Evolution and Primal Reversion are restricted to legendary Pokémon. Until they are implemented, they remain unavailable.
 
 Do not introduce Z-Moves, Dynamax or Terastallization.
 

@@ -24,7 +24,7 @@ Status values follow the definitions in `roadmap.md`.
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
 | Experience Gain | Keep modern experience rules | Implemented – Validated |
-| Mega Evolution | Disabled initially | Deferred |
+| Mega Evolution | Restricted to legendary Pokémon (Primal Reversion included); disabled until implemented | Planned |
 
 ## Design Constraints
 
@@ -176,3 +176,29 @@ is actually being developed or modified.
   `B_TRAINER_EXP_MULTIPLIER` (no 1.5x bonus in trainer battles). These
   reduce grinding, in line with the project's design principles. Trusted
   without project testing.
+- **Mega Evolution**: approved design decisions, not implemented yet.
+  - **Species**: legendary Pokémon only. Mythical Pokémon (e.g. Diancie)
+    are excluded. Within the Generation I–VI scope, this covers Mewtwo
+    (Mega X/Y), Latias, Latios and Rayquaza.
+  - **Primal Reversion**: included (Groudon with the Red Orb, Kyogre with
+    the Blue Orb).
+  - **Mega Ring**: how it is obtained is not yet defined.
+  - **Mega Stones and Orbs**: when the legendary encounter has no held
+    item by default, the legendary comes holding its Mega Stone or Orb.
+    Rayquaza needs no stone: it Mega Evolves through Dragon Ascent. Sources
+    for the remaining cases are not yet defined.
+  - **Trainers**: may only use Mega Evolution with legendary Pokémon.
+    No trainer currently in use has a legendary.
+  - **Current state** (verified in the code): Mega Evolution is
+    unavailable to the player, because it requires `ITEM_MEGA_RING` in the
+    bag (`src/battle_gimmick.c`) and no Hoenn script gives it. The Red
+    and Blue Orbs are not obtainable in Hoenn maps. Kyogre (Marine Cave),
+    Groudon (Terra Cave) and Rayquaza (Sky Pillar) are static encounters
+    with no held item (`setwildbattle` without an item), and their
+    species data define no wild held items. Latias and Latios roam
+    Hoenn with no held item, but the Southern Island event version holds
+    a Soul Dew (`seteventmon ... ITEM_SOUL_DEW`), so that version would
+    not come with a Mega Stone under the rule above. Mewtwo has no
+    Hoenn encounter. The only trainers with legendaries are the unused
+    `TRAINER_BRENDAN_PLACEHOLDER` (Groudon) and
+    `TRAINER_MAY_PLACEHOLDER` (Kyogre) in `src/data/trainers.party`.
