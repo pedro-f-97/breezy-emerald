@@ -142,3 +142,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Route 104 flower shop Berries** — in-game testing pending.
   - [ ] After meeting the owner and getting the third Gym Badge, she opens a shop with the 14 Berries at ¥20 each.
   - [ ] Bought Berries go to the Berries pocket and can be used (e.g. an EV-reducing Berry lowers EVs).
+- [ ] **Route 113 Glass Workshop** — in-game testing pending.
+  - [ ] The menu lists the five flutes and EXIT only.
+  - [ ] Each flute gives the right flute and subtracts the right amount of ash.
+  - [ ] EXIT and the B button close the menu with the usual message.

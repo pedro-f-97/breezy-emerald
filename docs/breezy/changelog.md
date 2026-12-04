@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Route 113 Glass Workshop no longer makes the Pretty Chair and Pretty
+  Desk; only the five flutes remain. See `world.md`.
 - Route 104 Pretty Petal Flower Shop sells 14 Berries (status-healing,
   Oran, Leppa and the six EV-reducing Berries) instead of plant
   decorations. See `world.md`.

@@ -73,7 +73,7 @@ one by one (decision pending for each):
 | Source | Decorations without a use | Usable (DOLL/CUSHION) | Decision |
 |---|---|---|---|
 | Fortree City decoration shop (`FortreeCity_DecorationShop`) | 8 desks, 8 chairs | none | Implemented – Untested: no longer sells anything, generic dialogue (see "Fortree City" below) |
-| Route 113 Glass Workshop (`Route113_GlassWorkshop`) | 3 desks, 3 chairs | none | Pending |
+| Route 113 Glass Workshop (`Route113_GlassWorkshop`) | Pretty Chair, Pretty Desk | none | Implemented – Untested: both removed without replacement (see "Route 113" below) |
 | Route 104 Pretty Petal Flower Shop | 6 plants | none | Implemented – Untested: sells 14 Berries instead (see "Route 104" below) |
 | Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Implemented – Untested: no longer sells anything, generic dialogue (see "Slateport City" below) |
 | Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Implemented – Untested: always uses her default line (see "Slateport City" below) |
@@ -172,6 +172,23 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   up on.
 - **Unchanged** — the Berry explanation, the Wailmer Pail girl and the
   daily random Berry girl.
+
+## Route 113
+
+### Glass Workshop (`Route113_GlassWorkshop`)
+
+- **Modified** — the glassblower no longer makes the Pretty Chair (6000
+  steps of ash) and the Pretty Desk (8000 steps of ash), which can only
+  be placed in Secret Bases. They were removed without replacement
+  (approved):
+  - `src/field_specials.c`: removed from the
+    `SCROLL_MULTI_GLASS_WORKSHOP_VENDOR` list (8 → 6 entries).
+  - Map script: their menu cases, scripts, prices and the code that gave
+    decorations (including the "no room in your PC" message) were
+    removed; "Exit" moved from position 7 to 5. The flutes keep their
+    positions.
+- **Unchanged** — the five flutes and their ash costs (Blue 250, Yellow
+  500, Red 500, White 1000, Black 1000).
 
 ## Lilycove City
 
