@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- The rival no longer gives the Dowsing Machine (ITEMFINDER) on Route
+  110; their dialogue and Birch's 30–39 species Pokédex rating were
+  adjusted. See `world.md`.
 - Ground items that are not Poké Balls (246 in 91 maps) now use the
   Birch's bag sprite instead of the item ball. See `world.md`.
 - All Hoenn hidden items (111 in 39 maps) are now visible items on the

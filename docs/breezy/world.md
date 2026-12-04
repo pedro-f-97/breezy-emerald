@@ -15,6 +15,8 @@ Records world changes: map layouts, route connections, progression gates, events
 - **PC, Fly and Teleport**: unchanged from vanilla.
 - **No hidden items**: every hidden item becomes a visible item on the
   ground (see "Hidden Items Made Visible" below).
+- **No Itemfinder**: the Dowsing Machine (shown as ITEMFINDER) is no
+  longer given (see "Route 110" below).
 
 ## Ground Item Sprites (all Hoenn)
 
@@ -58,6 +60,24 @@ Records world changes: map layouts, route connections, progression gates, events
   Summit, Navel Rock top, Petalburg City, Petalburg Woods, Routes 105,
   116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
   B2F.
+
+## Route 110
+
+- **Modified** — rival battle (`data/maps/Route110/scripts.inc`): after
+  being defeated, May/Brendan no longer give the Dowsing Machine
+  (ITEMFINDER), since there are no hidden items left to find. Their
+  "take this" and ITEMFINDER explanation lines were merged into a single
+  farewell message (`Route110_Text_MayFarewell`,
+  `Route110_Text_BrendanFarewell`); the rest of the scene is unchanged.
+- This was the only source of `ITEM_DOWSING_MACHINE` in Hoenn, so the
+  item is now unobtainable. The item itself stays in the code.
+- Related text: Professor Birch's Pokédex rating for 30–39 species no
+  longer says one of his aides has an ITEMFINDER
+  (`data/text/pokedex_rating.inc`, `PokedexRating_Text_LessThan40`).
+- **Unchanged** — the TV show "Hoenn Treasure Investigators"
+  (`data/text/tv.inc`) and the Mauville Old Man's trainer stories
+  (`data/scripts/mauville_man.inc`) still mention ITEMFINDERS. Whether
+  those can still trigger without the Dowsing Machine is unverified.
 
 ## Fallarbor Town
 

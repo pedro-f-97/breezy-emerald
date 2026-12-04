@@ -92,3 +92,6 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A Poké Ball-type item (e.g. Route 104 hidden Poké Ball) still shows the ball sprite.
   - [ ] Voltorb traps in New Mauville still look like item balls and start a battle.
   - [ ] The Route 101 intro with Birch's bag still works.
+- [ ] **Dowsing Machine removed** — in-game testing pending.
+  - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
+  - [ ] Birch's Pokédex rating at 30–39 species shows the new text.
