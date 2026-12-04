@@ -16,6 +16,25 @@ Records world changes: map layouts, route connections, progression gates, events
 - **No hidden items**: every hidden item becomes a visible item on the
   ground (see "Hidden Items Made Visible" below).
 
+## Ground Item Sprites (all Hoenn)
+
+- **Modified** — items on the ground that are not Poké Balls now use the
+  bag sprite from Professor Birch's bag on Route 101
+  (`OBJ_EVENT_GFX_BIRCHS_BAG`) instead of the item ball
+  (`OBJ_EVENT_GFX_ITEM_BALL`). This covers 246 items in 91 Hoenn maps,
+  both items that were always visible and former hidden items. Items in
+  the Poké Balls pocket (27 on the ground: Poké, Great, Ultra, Net, Dive,
+  Nest, Luxury, Master Ball...) keep the ball sprite. TM Shadow Ball is a
+  TM, so it uses the bag.
+- **Unchanged** — objects that only look like item balls keep the ball
+  sprite: Voltorb/Electrode traps (New Mauville, Aqua Hideout B1F), Battle
+  Pyramid items, the starter and Beldum Poké Balls, and the rival's Poké
+  Ball. Because most ground items are now bags, a ball in New Mauville
+  or the Aqua Hideout is more likely to be a Voltorb or Electrode.
+- No code or new graphics were needed: only `graphics_id` in each
+  `data/maps/*/map.json` changed. The Route 101 scene with Birch's bag is
+  unaffected.
+
 ## Hidden Items Made Visible (all Hoenn)
 
 - **Modified** — 111 hidden items in 39 Hoenn maps were converted from

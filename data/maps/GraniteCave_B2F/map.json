@@ -16,7 +16,7 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 4,
       "y": 4,
       "elevation": 3,
@@ -29,7 +29,7 @@
       "flag": "FLAG_ITEM_GRANITE_CAVE_B2F_REPEL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 29,
       "y": 4,
       "elevation": 3,
@@ -133,7 +133,7 @@
       "flag": "FLAG_TEMP_17"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 28,
       "y": 6,
       "elevation": 3,
@@ -146,7 +146,7 @@
       "flag": "FLAG_HIDDEN_ITEM_GRANITE_CAVE_B2F_EVERSTONE_1"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 15,
       "y": 11,
       "elevation": 3,

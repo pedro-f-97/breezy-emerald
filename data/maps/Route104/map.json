@@ -294,7 +294,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 39,
       "y": 15,
       "elevation": 3,
@@ -398,7 +398,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 37,
       "y": 22,
       "elevation": 3,
@@ -424,7 +424,7 @@
       "flag": "FLAG_TEMP_11"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 5,
       "y": 8,
       "elevation": 3,
@@ -477,7 +477,7 @@
       "flag": "FLAG_HIDE_ROUTE_104_RIVAL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 7,
       "y": 6,
       "elevation": 3,
@@ -503,7 +503,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_104_POKE_BALL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 14,
       "y": 55,
       "elevation": 3,
@@ -516,7 +516,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_104_POTION"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 16,
       "y": 72,
       "elevation": 3,
@@ -529,7 +529,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_104_ANTIDOTE"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 16,
       "y": 64,
       "elevation": 3,

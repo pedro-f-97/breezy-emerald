@@ -287,7 +287,7 @@
       "flag": "FLAG_TEMP_13"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 31,
       "y": 8,
       "elevation": 3,
@@ -443,7 +443,7 @@
       "flag": "FLAG_ITEM_ROUTE_123_ULTRA_BALL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 75,
       "y": 9,
       "elevation": 3,
@@ -534,7 +534,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 43,
       "y": 15,
       "elevation": 3,
@@ -573,7 +573,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 57,
       "y": 16,
       "elevation": 3,
@@ -586,7 +586,7 @@
       "flag": "FLAG_ITEM_ROUTE_123_REVIVAL_HERB"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 75,
       "y": 1,
       "elevation": 3,
@@ -599,7 +599,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_123_SUPER_REPEL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 12,
       "y": 1,
       "elevation": 3,
@@ -612,7 +612,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_123_REVIVE"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 91,
       "y": 15,
       "elevation": 3,
@@ -625,7 +625,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_123_HYPER_POTION"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 139,
       "y": 15,
       "elevation": 3,
@@ -638,7 +638,7 @@
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_123_PP_UP"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 138,
       "y": 18,
       "elevation": 3,

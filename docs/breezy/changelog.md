@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Ground items that are not Poké Balls (246 in 91 maps) now use the
+  Birch's bag sprite instead of the item ball. See `world.md`.
 - All Hoenn hidden items (111 in 39 maps) are now visible items on the
   ground, keeping their position, item and flag. The Trick House Nugget
   stays hidden. See `world.md`.

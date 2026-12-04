@@ -27,7 +27,7 @@
   ],
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 38,
       "y": 19,
       "elevation": 3,
@@ -40,7 +40,7 @@
       "flag": "FLAG_HIDDEN_ITEM_UNDERWATER_128_PROTEIN"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 69,
       "y": 18,
       "elevation": 3,

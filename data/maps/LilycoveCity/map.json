@@ -157,7 +157,7 @@
       "flag": "FLAG_HIDE_LILYCOVE_CITY_AQUA_GRUNTS"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 61,
       "y": 36,
       "elevation": 5,
@@ -315,7 +315,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 36,
       "y": 31,
       "elevation": 3,
@@ -328,7 +328,7 @@
       "flag": "FLAG_HIDDEN_ITEM_LILYCOVE_CITY_HEART_SCALE"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
       "x": 61,
       "y": 7,
       "elevation": 0,
