@@ -22,7 +22,7 @@ Approved objectives and current implementation status.
 | Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`OW_ENABLE_DNS = TRUE`); overworld tint by time of day; trusted without project testing |
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
 | Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
-| Pokédex Limited to Generations I–VI | Implemented – Untested | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species kept, their evolution methods to be simplified (see `pokemon.md`) |
+| Pokédex Limited to Generations I–VI | Implemented – Untested | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species kept, their evolution methods to be simplified (see `pokemon.md`). Unseen National Pokédex entries after #721 hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`) |
 | Trade Evolutions by Level | Implemented – Untested | Trade-only evolutions also evolve at level 36 (`P_TRADE_EVO_LEVEL`); held-item trade evolutions keep the item-use method (see `pokemon.md`) |
 | Mandatory Set Battle Style | Implemented – Untested | `B_FORCE_SET_STYLE = TRUE`; Options menu locked to SET |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | Move Reminder: ¥500 per move, NPC only (summary-screen relearner disabled). Move Tutors: ¥250 per move, reusable |

@@ -39,6 +39,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The National Pokédex list no longer shows blank entries for the
+  numbers of disabled Generation VII–IX species: unseen entries after
+  #721 are hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`). See `gameplay.md`.
 - The Set battle style is now mandatory (new config
   `B_FORCE_SET_STYLE = TRUE`). The BATTLE STYLE option is locked to SET
   (`src/battle_main.c`, `src/new_game.c`, `src/option_menu.c`).

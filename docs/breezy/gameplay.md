@@ -272,3 +272,16 @@ is actually being developed or modified.
   (`src/new_game.c`), and the BATTLE STYLE option in the Options menu
   shows SET and cannot be changed (`src/option_menu.c`). Saves where the
   player had chosen SHIFT also use Set in battle.
+- **National Pokédex without later-generation gaps**: new config
+  `P_HIDE_UNSEEN_LATER_GEN_ENTRIES = TRUE` in `include/config/pokemon.h`,
+  checked in `CreatePokedexList()` (`src/pokedex.c`). In the National
+  Pokédex list in numerical order, unseen entries after Volcanion (#721)
+  are skipped, so the numbers of disabled Generation VII–IX species do not
+  appear as blank "-----" entries. The kept later-generation evolutions
+  (e.g. Kingambit #983) appear, with their official number, once they
+  have been seen. Unseen entries up to #721 still show as blanks, as in
+  Emerald. The Hoenn Pokédex and the other sort orders, which only list
+  seen or caught Pokémon, are not affected. A simple number check was
+  chosen instead of looking up whether each species is enabled, because
+  that lookup scans the whole species table for every entry and would
+  slow down opening the Pokédex.

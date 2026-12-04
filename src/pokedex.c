@@ -2127,6 +2127,10 @@ void CreatePokedexList(u8 dexMode, u8 order)
             if (ShouldSkipPokedexListEntry(temp_dexNum))
                 continue;
 
+            if (P_HIDE_UNSEEN_LATER_GEN_ENTRIES && !temp_isHoennDex && temp_dexNum > NATIONAL_DEX_VOLCANION
+             && !GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN))
+                continue;
+
             if (r10 || temp_isHoennDex)
             {
                 sPokedexView->pokedexList[r5].dexNum = temp_dexNum;

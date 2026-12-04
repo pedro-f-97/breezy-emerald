@@ -87,5 +87,6 @@
 #define SKIP_GAPS_EXCEPT_BEFORE_AFTER    2              // Skips all gaps in the Pokédex other than one before and after seen entries. Most similar to whats seen in Pokémon SV.
 #define SKIP_ALL_GAPS                    3              // Skips all gaps in the Pokédex.
 #define P_SKIP_POKEDEX_GAPS              DONT_SKIP_GAPS // Pokémon SV skip large gaps in the Pokédex.
+#define P_HIDE_UNSEEN_LATER_GEN_ENTRIES  TRUE           // If TRUE, unseen entries after Volcanion (#721) are hidden from the National Pokédex list (numerical order), so the numbers of disabled Generation VII-IX species do not show as blank entries. The Hoenn Pokédex is not affected.
 
 #endif // GUARD_CONFIG_POKEMON_H

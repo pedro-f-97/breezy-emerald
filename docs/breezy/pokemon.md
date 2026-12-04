@@ -57,6 +57,9 @@ Set in `include/config/species_enabled.h`:
 - **National Pokédex**: the count is now 1019 (Hydrapple, set by
   `P_GEN_9_CROSS_EVOS` in `include/constants/pokedex.h`) instead of 1025.
   Kept evolutions keep their official numbers (e.g. Kingambit #983).
+  Unseen entries after #721 are hidden from the National Pokédex list
+  (see "National Pokédex without later-generation gaps" in
+  `gameplay.md`).
 - **Save compatibility**: the Pokédex seen/caught flags shrink by one byte
   each, which changes the save layout. Saves from earlier builds are not
   compatible; a new game is required.
