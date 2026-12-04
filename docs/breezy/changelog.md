@@ -16,6 +16,10 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The Fallarbor Town Move Reminder now charges ¥500 per move instead of
+  a Heart Scale, is renamed from "MOVE TUTOR" to "MOVE REMINDER" and has
+  new, greedier dialogue
+  (`data/maps/FallarborTown_MoveRelearnersHouse/scripts.inc`).
 - Disabled the summary-screen Move Reminder
   (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in
   `include/config/summary_screen.h`, previously `TRUE`). Moves can now

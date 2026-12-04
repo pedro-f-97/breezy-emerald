@@ -46,7 +46,7 @@ state" was verified in the code when the decision was recorded.
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
-| Move Reminder and Move Tutors cost only money (a small amount) | In Progress | Vanilla: the Fallarbor Move Reminder takes a Heart Scale. The summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Money cost not yet implemented; price not yet defined |
+| Move Reminder and Move Tutors cost only money (a small amount) | In Progress | Move Reminder: done, ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: planned at ¥250 per move, reusable (currently free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
 | Vanilla Shiny odds, no Shiny Charm | Implemented – Validated | `SHINY_ODDS = 8` (1/8192, `include/constants/pokemon.h`); `ITEM_SHINY_CHARM` is not obtainable in Hoenn. Keep it unobtainable |
 | "Use another Repel?" prompt | Implemented – Validated | `I_REPEL_LURE_MENU = TRUE` (`include/config/item.h`): when a Repel runs out, the player can pick another one; provided by pokeemerald-expansion |
@@ -229,5 +229,8 @@ is actually being developed or modified.
   of the summary screen no longer offers to relearn moves
   (`ShouldShowMoveRelearner()` in `src/pokemon_summary_screen.c`). The
   Move Reminder NPC in Fallarbor Town is now the only way to relearn
-  moves; it still takes a Heart Scale until the money cost is
-  implemented.
+  moves.
+- **Move Reminder price**: the Fallarbor Town Move Reminder now charges
+  ¥500 per move instead of a Heart Scale (see `world.md`). The money
+  check happens before choosing a Pokémon, and the money is only taken
+  after a move is actually taught. Heart Scales no longer have a use here.

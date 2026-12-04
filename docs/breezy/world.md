@@ -14,4 +14,15 @@ Records world changes: map layouts, route connections, progression gates, events
   compatible.
 - **PC, Fly and Teleport**: unchanged from vanilla.
 
-*No area or event entries recorded yet.*
+## Fallarbor Town
+
+### Move Reminder's House (`FallarborTown_MoveRelearnersHouse`)
+
+- **Modified** — Move Reminder NPC
+  (`data/maps/FallarborTown_MoveRelearnersHouse/scripts.inc`):
+  - Charges ¥500 per move instead of a Heart Scale. The money box is
+    shown while the price is asked. If the player has less than ¥500,
+    the NPC refuses. The money is removed only after a move is taught.
+  - Introduces himself as "MOVE REMINDER" instead of "MOVE TUTOR".
+  - New dialogue with a greedy personality ("I don't work for free, kid. Come back with some cash.").
+  - Still teaches level-up moves only, to Pokémon in the party or PC.
