@@ -96,7 +96,7 @@ BattleFrontier_ScottsHouse_EventScript_CheckGiveSilverShield::
 
 BattleFrontier_ScottsHouse_EventScript_GiveSilverShield::
 	msgbox BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow, MSGBOX_DEFAULT
-	givedecoration DECOR_SILVER_SHIELD
+	giveitem ITEM_PEARL_STRING
 	goto_if_eq VAR_RESULT, FALSE, BattleFrontier_ScottsHouse_EventScript_NoRoomForShield
 	setflag FLAG_RECEIVED_SILVER_SHIELD
 	setflag FLAG_TEMP_3
@@ -126,7 +126,7 @@ BattleFrontier_ScottsHouse_EventScript_CheckGiveGoldShield::
 
 BattleFrontier_ScottsHouse_EventScript_GiveGoldShield::
 	msgbox BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow, MSGBOX_DEFAULT
-	givedecoration DECOR_GOLD_SHIELD
+	giveitem ITEM_BIG_NUGGET
 	goto_if_eq VAR_RESULT, FALSE, BattleFrontier_ScottsHouse_EventScript_NoRoomForShield
 	setflag FLAG_RECEIVED_GOLD_SHIELD
 	setflag FLAG_TEMP_3

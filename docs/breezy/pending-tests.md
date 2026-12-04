@@ -168,3 +168,6 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Lilycove Museum 2F reward** (needs all five contest paintings) — in-game testing pending.
   - [ ] The curator gives a Prism Scale and afterwards uses his usual "honor to have you visit" line.
   - [ ] Using the Prism Scale on a Feebas from the Bag evolves it into Milotic.
+- [ ] **Scott's House streak rewards** (needs Battle Tower win streaks) — in-game testing pending.
+  - [ ] After 50 wins in a row, Scott gives a Pearl String; after 100 wins in a row, a Big Nugget.
+  - [ ] Each reward is given only once.

@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Battle Frontier, Scott's House: the 50-win and 100-win Battle Tower
+  rewards are a Pearl String and a Big Nugget instead of the Silver and
+  Gold Shield decorations. See `world.md`.
 - Lilycove Museum 2F curator gives a Prism Scale instead of the Glass
   Ornament decoration. The Prism Scale had no Hoenn source before. See
   `world.md` and `pokemon.md`.

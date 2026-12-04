@@ -81,7 +81,7 @@ one by one (decision pending for each):
 | Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Implemented – Untested: clear-out sale no longer sells anything, generic dialogue (see "Lilycove City" below) |
 | Trick House final reward (`Route110_TrickHouseEnd`, `Route110_TrickHouseEntrance`) | Red Tent or Blue Tent (player chooses one) | none | Implemented – Untested: replaced by TM92 Trick Room (see "Route 110" below) |
 | Lilycove Museum 2F reward (`LilycoveCity_LilycoveMuseum_2F`) | Glass Ornament | none | Implemented – Untested: replaced by a Prism Scale (see "Lilycove City" below) |
-| Battle Frontier, Scott's House | 2 ornaments | none | Pending |
+| Battle Frontier, Scott's House (`BattleFrontier_ScottsHouse`) | Silver Shield, Gold Shield | none | Implemented – Untested: replaced by a Pearl String and a Big Nugget (see "Battle Frontier" below) |
 | Battle Frontier Exchange Service Corner | 1 poster (Kiss Poster, 16 BP) | 13 dolls, 1 cushion | Deferred (approved): no change for now; to be revisited with the Battle Frontier and BP rewards. Removing the poster needs four places kept in sync (`src/field_specials.c`, `src/data/battle_frontier/battle_frontier_exchange_corner.h`, the map script's `switch` and the poster script) |
 | Mauville Game Corner, Lanette's House, Sootopolis House 6 | none | 24 dolls in total | No change needed |
 
@@ -341,6 +341,22 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   explanation no longer calls it a hidden move and says no Gym Badge is
   needed to use it. Uses the same flag as before
   (`FLAG_RECEIVED_HM_FLASH`).
+
+## Battle Frontier
+
+### Scott's House (`BattleFrontier_ScottsHouse`)
+
+- **Modified** — Scott's rewards for Battle Tower win streaks (singles,
+  Level 50 or Open Level) are items instead of decorations:
+  - 50 wins in a row: **Pearl String** (was the Silver Shield).
+  - 100 wins in a row: **Big Nugget** (was the Gold Shield).
+- His dialogue is unchanged (it does not name the reward). If the bag is
+  full, he asks the player to come back later, as before. The flags
+  `FLAG_RECEIVED_SILVER_SHIELD` and `FLAG_RECEIVED_GOLD_SHIELD` are still
+  used.
+- Before this change, the Pearl String had no source in Hoenn; the Big
+  Nugget could only be found with the Pickup ability (Pokémon at level
+  21 or higher, `sPickupTable` in `src/battle_script_commands.c`).
 
 ## Move Tutors (all Hoenn)
 
