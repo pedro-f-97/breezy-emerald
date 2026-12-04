@@ -35,6 +35,8 @@ Set in `include/config/species_enabled.h`:
 | `P_GEN_9_POKEMON` | `FALSE` (was `TRUE`) | Generation IX species removed |
 | `P_REGIONAL_FORMS` | `FALSE` (was `TRUE`) | Alolan, Galarian, Hisuian and Paldean forms removed, including their regional evolutions |
 | `P_GEN_8_CROSS_EVOS`, `P_GEN_9_CROSS_EVOS` | `TRUE` (unchanged) | Later-generation evolutions of Generation I–VI species kept |
+| `P_GIGANTAMAX_FORMS` | `FALSE` (was `TRUE`) | Gigantamax forms removed (Dynamax is excluded from the project) |
+| `P_TERA_FORMS` | `FALSE` (was `TRUE`) | Tera forms removed (Terastallization is excluded; these forms belong to Generation IX species, which are already disabled) |
 
 - A generation is defined by the first member of a family, so a disabled
   generation removes the whole family.

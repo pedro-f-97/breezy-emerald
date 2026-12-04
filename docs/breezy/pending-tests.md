@@ -105,3 +105,5 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Scrolling, opening entries and switching between Hoenn and National mode work normally.
 - [ ] **National Pokédex completion** (needs the debug menu to fill the Pokédex) — in-game testing pending.
   - [ ] With every available non-mythical Pokémon caught, the Diploma shows the National Pokédex text.
+- [ ] **Gigantamax and Tera forms disabled** — in-game testing pending.
+  - [ ] The game builds, and Pokémon that had a Gigantamax form (e.g. Charizard, Butterfree, Lapras) still appear and battle normally.

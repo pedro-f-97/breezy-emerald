@@ -27,6 +27,9 @@ Each entry includes:
 
 ### Pokémon — Modified
 
+- Gigantamax and Tera forms disabled (`P_GIGANTAMAX_FORMS`,
+  `P_TERA_FORMS` = `FALSE`), since Dynamax and Terastallization are
+  excluded. See `pokemon.md`.
 - Available Pokémon limited to Generations I–VI: `P_GEN_7_POKEMON`,
   `P_GEN_8_POKEMON`, `P_GEN_9_POKEMON` and `P_REGIONAL_FORMS` set to
   `FALSE`. Later-generation evolutions of Gen I–VI species (Kleavor,
