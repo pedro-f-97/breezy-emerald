@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Fortree City Decoration Shop no longer sells desks and chairs; its NPCs
+  have generic dialogue. See `world.md`.
 - Secret Base save data reduced from 20 bases to 1 (`SECRET_BASES_COUNT`),
   freeing 3040 bytes. Breaks saves from earlier builds. See `world.md`.
 - NPC dialogue about Secret Bases adjusted: Route 111 Secret Power man,

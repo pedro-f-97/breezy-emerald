@@ -126,3 +126,5 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A new game starts, saves and loads correctly, including after visiting several maps.
   - [ ] The PC in the player's room: DECORATION menu opens, and a DOLL can be placed and put away.
   - [ ] Watching TV works without errors.
+- [ ] **Fortree City Decoration Shop** — in-game testing pending.
+  - [ ] The two clerks, the Pokéfan and the girl show their new text and no shop menu opens.

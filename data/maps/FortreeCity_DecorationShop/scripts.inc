@@ -2,67 +2,36 @@ FortreeCity_DecorationShop_MapScripts::
 	.byte 0
 
 FortreeCity_DecorationShop_EventScript_PokefanM::
-	msgbox FortreeCity_DecorationShop_Text_MerchandiseSentToPC, MSGBOX_NPC
+	msgbox FortreeCity_DecorationShop_Text_BreezeInTreetops, MSGBOX_NPC
 	end
 
 FortreeCity_DecorationShop_EventScript_Girl::
-	msgbox FortreeCity_DecorationShop_Text_BuyingDeskForDolls, MSGBOX_NPC
+	msgbox FortreeCity_DecorationShop_Text_ViewFromTreehouses, MSGBOX_NPC
 	end
 
 FortreeCity_DecorationShop_EventScript_ClerkDesks::
-	lock
-	faceplayer
-	message gText_HowMayIServeYou
-	waitmessage
-	pokemartdecoration FortreeCity_DecorationShop_PokemartDecor_Desks
-	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
-	release
+	msgbox FortreeCity_DecorationShop_Text_Restocking, MSGBOX_NPC
 	end
-
-	.align 2
-FortreeCity_DecorationShop_PokemartDecor_Desks:
-	.2byte DECOR_SMALL_DESK
-	.2byte DECOR_POKEMON_DESK
-	.2byte DECOR_HEAVY_DESK
-	.2byte DECOR_RAGGED_DESK
-	.2byte DECOR_COMFORT_DESK
-	.2byte DECOR_BRICK_DESK
-	.2byte DECOR_CAMP_DESK
-	.2byte DECOR_HARD_DESK
-	pokemartlistend
 
 FortreeCity_DecorationShop_EventScript_ClerkChairs::
-	lock
-	faceplayer
-	message gText_HowMayIServeYou
-	waitmessage
-	pokemartdecoration FortreeCity_DecorationShop_PokemartDecor_Chairs
-	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
-	release
+	msgbox FortreeCity_DecorationShop_Text_BusinessIsSlow, MSGBOX_NPC
 	end
 
-	.align 2
-FortreeCity_DecorationShop_PokemartDecor_Chairs:
-	.2byte DECOR_SMALL_CHAIR
-	.2byte DECOR_POKEMON_CHAIR
-	.2byte DECOR_HEAVY_CHAIR
-	.2byte DECOR_RAGGED_CHAIR
-	.2byte DECOR_COMFORT_CHAIR
-	.2byte DECOR_BRICK_CHAIR
-	.2byte DECOR_CAMP_CHAIR
-	.2byte DECOR_HARD_CHAIR
-	pokemartlistend
+FortreeCity_DecorationShop_Text_BreezeInTreetops:
+	.string "Living up in the trees is wonderful.\p"
+	.string "The breeze up here is so refreshing!$"
 
-FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
-	.string "Merchandise you buy here is sent to\n"
-	.string "your own PC.\p"
-	.string "That's fantastic! I wish they could\n"
-	.string "also deliver me home like that.$"
+FortreeCity_DecorationShop_Text_ViewFromTreehouses:
+	.string "I love FORTREE CITY!\n"
+	.string "The view from the treehouses\l"
+	.string "is so pretty.$"
 
-FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
-	.string "I'm buying a pretty desk and I'm\n"
-	.string "putting my cute DOLLS on it.\p"
-	.string "If I don't, when I decorate my\n"
-	.string "room, my DOLLS will get dirty\l"
-	.string "or poked with splinters.$"
+FortreeCity_DecorationShop_Text_Restocking:
+	.string "Welcome!\p"
+	.string "I'm sorry, we're restocking right now.\n"
+	.string "Please come back another time!$"
 
+FortreeCity_DecorationShop_Text_BusinessIsSlow:
+	.string "Business has been slow lately…\p"
+	.string "Everyone in FORTREE would rather relax\n"
+	.string "up in the treetops.$"

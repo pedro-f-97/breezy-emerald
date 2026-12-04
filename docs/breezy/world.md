@@ -70,20 +70,20 @@ ornaments, mats, posters) could only be placed in Secret Bases and now
 have no use. These sources still give or sell them and will be replaced
 one by one (decision pending for each):
 
-| Source | Decorations without a use | Usable (DOLL/CUSHION) |
-|---|---|---|
-| Fortree City decoration shop (`FortreeCity_DecorationShop`) | 8 desks, 8 chairs | none |
-| Route 113 Glass Workshop (`Route113_GlassWorkshop`) | 3 desks, 3 chairs | none |
-| Route 104 Pretty Petal Flower Shop | 6 plants | none |
-| Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) |
-| Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — |
-| Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions |
-| Lilycove Department Store Rooftop | 12 ornaments | 2 dolls |
-| Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none |
-| Lilycove Museum 2F (reward) | 1 ornament | none |
-| Battle Frontier, Scott's House | 2 ornaments | none |
-| Battle Frontier Exchange Service Corner | 1 poster | 13 dolls, 1 cushion |
-| Mauville Game Corner, Lanette's House, Sootopolis House 6 | none | 24 dolls in total |
+| Source | Decorations without a use | Usable (DOLL/CUSHION) | Decision |
+|---|---|---|---|
+| Fortree City decoration shop (`FortreeCity_DecorationShop`) | 8 desks, 8 chairs | none | Implemented – Untested: no longer sells anything, generic dialogue (see "Fortree City" below) |
+| Route 113 Glass Workshop (`Route113_GlassWorkshop`) | 3 desks, 3 chairs | none | Pending |
+| Route 104 Pretty Petal Flower Shop | 6 plants | none | Pending |
+| Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Pending |
+| Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Pending |
+| Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Pending |
+| Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Pending |
+| Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none | Pending |
+| Lilycove Museum 2F (reward) | 1 ornament | none | Pending |
+| Battle Frontier, Scott's House | 2 ornaments | none | Pending |
+| Battle Frontier Exchange Service Corner | 1 poster | 13 dolls, 1 cushion | Pending |
+| Mauville Game Corner, Lanette's House, Sootopolis House 6 | none | 24 dolls in total | No change needed |
 
 Counts are the decoration constants referenced in each map's scripts.
 Other code that handles decorations (Lilycove trader `src/trader.c`, TV)
@@ -153,6 +153,22 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   Summit, Navel Rock top, Petalburg City, Petalburg Woods, Routes 105,
   116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
   B2F.
+
+## Fortree City
+
+### Decoration Shop (`FortreeCity_DecorationShop`)
+
+- **Modified** — the shop no longer sells anything (it sold 8 desks and
+  8 chairs, which can only be placed in Secret Bases). Its four NPCs now
+  have generic dialogue:
+  - Desk clerk: the shop is restocking.
+  - Chair clerk: business has been slow.
+  - Pokéfan: living in the trees and the breeze.
+  - Girl: likes the view from the treehouses (replaces her line about
+    buying a desk for her dolls).
+- The map, its name and the NPCs are unchanged. **Note:** the building is
+  free for a future use (for example a shop or an in-game trade); not yet
+  defined.
 
 ## Route 110
 
