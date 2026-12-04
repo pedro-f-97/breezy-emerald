@@ -19,6 +19,9 @@ Approved objectives and current implementation status.
 | Physical/Special Split | Implemented – Validated | Provided by pokeemerald-expansion (`B_PHYSICAL_SPECIAL_SPLIT = GEN_LATEST`); no project changes; trusted without project testing |
 | Fairy Type | Implemented – Validated | Provided by pokeemerald-expansion; no project changes; trusted without project testing |
 | Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (up to Generation IX); intentionally kept, including updated learnsets, stats and abilities (`GEN_LATEST`); trusted without project testing |
+| Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`OW_ENABLE_DNS = TRUE`); overworld tint by time of day; trusted without project testing |
+| Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
+| Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
 | Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date |
 | Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |
 | IVs, EVs, Natures | Implemented – Untested | IVs/EVs display enabled on summary; Nature display already in base game |
@@ -32,6 +35,7 @@ Approved objectives and current implementation status.
 | Area | Status | Notes |
 |------|--------|-------|
 | Wild Encounters (all routes/areas) | Planned | Redesign encounter tables |
+| Time-of-Day Wild Encounters | Planned | Enable `OW_TIME_OF_DAY_ENCOUNTERS` as part of the wild encounter redesign |
 | Trainer Teams (all trainers) | Planned | Redesign teams, movesets, AI |
 | World/Progression Changes | Planned | Route layouts, connections, gates |
 

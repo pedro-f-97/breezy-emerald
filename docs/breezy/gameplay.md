@@ -10,6 +10,10 @@ Status values follow the definitions in `roadmap.md`.
 | Physical/Special Split | Use move-based categories | Implemented – Validated |
 | Fairy Type | Include the Fairy type | Implemented – Validated |
 | Moves and Abilities | Use the latest moves and abilities | Implemented – Validated |
+| Day/Night Cycle | Tint the overworld by time of day | Implemented – Validated |
+| Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
+| Time-of-Day Wild Encounters | Different encounter tables by time of day | Planned |
+| Night Lighting Effects | Lit windows, lamps and signs at night | Deferred |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI | Planned |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented – Untested |
@@ -39,6 +43,28 @@ is actually being developed or modified.
   in `include/config/pokemon.h`). These are intentionally kept: only the
   available Pokémon are limited to Generations I–VI. These features are
   trusted from the base project and are not tested separately.
+- **Day/night cycle**: provided by pokeemerald-expansion and enabled by
+  default (`OW_ENABLE_DNS = TRUE` in `include/config/overworld.h`). The
+  overworld is tinted according to the time of day, read from the
+  cartridge real-time clock (RTC) and set on the wall clock at the start
+  of the game. `OW_USE_FAKE_RTC` is `FALSE`. Time periods follow
+  `OW_TIMES_OF_DAY = GEN_LATEST` (`include/constants/rtc.h`): morning
+  06:00–10:00, day 10:00–19:00, evening 19:00–20:00, night 20:00–06:00.
+  Trusted from the base project and not tested separately.
+- **Time-based evolutions and moves**: evolutions with time conditions
+  (`IF_TIME` / `IF_NOT_TIME` in the species data) use the same clock,
+  e.g. Eevee evolves into Umbreon at night and into Espeon at any other
+  time (both with high friendship). Time-dependent move effects follow
+  `B_TIME_OF_DAY_HEALING_MOVES = GEN_LATEST` (`include/config/battle.h`).
+  Trusted from the base project and not tested separately.
+- **Time-of-day wild encounters**: supported by pokeemerald-expansion but
+  disabled (`OW_TIME_OF_DAY_ENCOUNTERS = FALSE`). Planned as part of the
+  wild encounter redesign.
+- **Night lighting effects**: not implemented. No map uses
+  `OBJ_EVENT_GFX_LIGHT_SPRITE`, no tileset has light-blended (`.pla`) or
+  night palettes. Deferred until after the map redesign, since it
+  requires tileset, palette and map changes
+  (see `docs/tutorials/dns.md`).
 - **Hidden Abilities**: already obtainable through the DexNav (see the
   DexNav entry below). Other sources are not yet defined.
 
