@@ -65,51 +65,12 @@ LilycoveCity_DepartmentStore_5F_Pokemart_Cushions:
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_5F_EventScript_ClerkMidRight::
-	lock
-	faceplayer
-	message gText_HowMayIServeYou
-	waitmessage
-	pokemartdecoration2 LilycoveCity_DepartmentStore_5F_Pokemart_Posters
-	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
-	release
+	msgbox LilycoveCity_DepartmentStore_5F_Text_CounterClosed, MSGBOX_NPC
 	end
-
-	.align 2
-LilycoveCity_DepartmentStore_5F_Pokemart_Posters:
-	.2byte DECOR_BALL_POSTER
-	.2byte DECOR_GREEN_POSTER
-	.2byte DECOR_RED_POSTER
-	.2byte DECOR_BLUE_POSTER
-	.2byte DECOR_CUTE_POSTER
-	.2byte DECOR_PIKA_POSTER
-	.2byte DECOR_LONG_POSTER
-	.2byte DECOR_SEA_POSTER
-	.2byte DECOR_SKY_POSTER
-	pokemartlistend
 
 LilycoveCity_DepartmentStore_5F_EventScript_ClerkFarRight::
-	lock
-	faceplayer
-	message gText_HowMayIServeYou
-	waitmessage
-	pokemartdecoration2 LilycoveCity_DepartmentStore_5F_Pokemart_Mats
-	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
-	release
+	msgbox LilycoveCity_DepartmentStore_5F_Text_RearrangingCounter, MSGBOX_NPC
 	end
-
-	.align 2
-LilycoveCity_DepartmentStore_5F_Pokemart_Mats:
-	.2byte DECOR_SURF_MAT
-	.2byte DECOR_THUNDER_MAT
-	.2byte DECOR_FIRE_BLAST_MAT
-	.2byte DECOR_POWDER_SNOW_MAT
-	.2byte DECOR_ATTRACT_MAT
-	.2byte DECOR_FISSURE_MAT
-	.2byte DECOR_SPIKES_MAT
-	.2byte DECOR_GLITTER_MAT
-	.2byte DECOR_JUMP_MAT
-	.2byte DECOR_SPIN_MAT
-	pokemartlistend
 
 LilycoveCity_DepartmentStore_5F_EventScript_PokefanF::
 	msgbox LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls, MSGBOX_NPC
@@ -124,7 +85,7 @@ LilycoveCity_DepartmentStore_5F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_5F_EventScript_WomanNormal::
-	msgbox LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere, MSGBOX_DEFAULT
+	msgbox LilycoveCity_DepartmentStore_5F_Text_SellManyCuteCushionsHere, MSGBOX_DEFAULT
 	closemessage
 	releaseall
 	end
@@ -150,11 +111,22 @@ LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
 	.string "I'm not big enough to raise POKéMON,\n"
 	.string "so I'm getting a cute DOLL instead.$"
 
-LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
-	.string "They sell many cute MATS here.\p"
+LilycoveCity_DepartmentStore_5F_Text_SellManyCuteCushionsHere:
+	.string "They sell many cute CUSHIONS here.\p"
 	.string "I wonder which one I should get?\n"
 	.string "Maybe I'll buy them all…$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather:
 	.string "I think they closed the rooftop\n"
 	.string "because the weather is wild today.$"
+
+LilycoveCity_DepartmentStore_5F_Text_CounterClosed:
+	.string "Welcome!\p"
+	.string "I'm sorry, this counter is closed\n"
+	.string "for now. Please visit our DOLL and\l"
+	.string "CUSHION counters!$"
+
+LilycoveCity_DepartmentStore_5F_Text_RearrangingCounter:
+	.string "Welcome!\p"
+	.string "We're rearranging this counter right\n"
+	.string "now. Please come back another time!$"

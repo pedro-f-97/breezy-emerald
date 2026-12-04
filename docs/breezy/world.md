@@ -77,7 +77,7 @@ one by one (decision pending for each):
 | Route 104 Pretty Petal Flower Shop | 6 plants | none | Pending |
 | Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Implemented – Untested: no longer sells anything, generic dialogue (see "Slateport City" below) |
 | Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Implemented – Untested: always uses her default line (see "Slateport City" below) |
-| Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Pending |
+| Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Implemented – Untested: poster and mat counters no longer sell anything; dolls and cushions kept (see "Lilycove City" below) |
 | Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Pending |
 | Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none | Pending |
 | Lilycove Museum 2F (reward) | 1 ornament | none | Pending |
@@ -153,6 +153,23 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   Summit, Navel Rock top, Petalburg City, Petalburg Woods, Routes 105,
   116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
   B2F.
+
+## Lilycove City
+
+### Department Store 5F (`LilycoveCity_DepartmentStore_5F`)
+
+- **Modified** — the poster clerk (`ClerkMidRight`, 9 posters) and the
+  mat clerk (`ClerkFarRight`, 10 mats) no longer sell anything; posters
+  and mats can only be placed in Secret Bases. The poster clerk says the
+  counter is closed and points to the doll and cushion counters; the mat
+  clerk says the counter is being rearranged. **Note:** both counters are
+  free for a future use; not yet defined.
+- **Modified** — the woman by the rooftop stairs now talks about the
+  cushions instead of the mats (her line during the Kyogre/Groudon
+  weather is unchanged).
+- **Unchanged** — the doll clerk (12 dolls) and the cushion clerk (9
+  cushions). The store directory on 1F already calls 5F the
+  "POKé DOLL FLOOR".
 
 ## Slateport City
 

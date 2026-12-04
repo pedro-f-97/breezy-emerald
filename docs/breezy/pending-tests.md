@@ -132,3 +132,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The decoration clerk shows the new text (before and after receiving TM Secret Power) and no shop menu opens.
   - [ ] The girl near the market shows her default line, also after receiving TM Secret Power.
   - [ ] The doll clerk and the TM clerk still work.
+- [ ] **Lilycove Department Store 5F** — in-game testing pending.
+  - [ ] The poster and mat clerks show their new text and no shop menu opens.
+  - [ ] The doll and cushion clerks still sell their items.
+  - [ ] The woman by the rooftop stairs talks about cushions.

@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Lilycove Department Store 5F no longer sells posters and mats; dolls
+  and cushions are still sold. See `world.md`.
 - Slateport City market decoration clerk no longer sells bricks, balloons
   and mats; the girl who talked about bricks uses her default line. See
   `world.md`.
