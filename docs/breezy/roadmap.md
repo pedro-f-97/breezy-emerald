@@ -25,7 +25,7 @@ Approved objectives and current implementation status.
 | Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species included with simplified methods (see `pokemon.md`) |
 | Trade Evolutions by Level | Planned | Single global level, not yet defined |
 | Mandatory Set Battle Style | Planned | Requires a code change (no config) |
-| Cheaper Move Reminder and Tutors | Planned | Money only, small amount; summary-screen relearner to be disabled (NPC only) |
+| Cheaper Move Reminder and Tutors | In Progress | Money only, small amount (not yet implemented). Summary-screen relearner disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE`): NPC only |
 | No Item Use in Trainer Battles | Planned | Neither the player nor trainers use items in trainer battles; Bag still available in wild battles |
 | Following Pokémon | Planned | Optional; revisit after the world redesign |
 | Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |

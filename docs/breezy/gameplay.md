@@ -46,7 +46,7 @@ state" was verified in the code when the decision was recorded.
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
-| Move Reminder and Move Tutors cost only money (a small amount) | Planned | Vanilla: the Fallarbor Move Reminder takes a Heart Scale. The summary-screen relearner (`P_SUMMARY_SCREEN_MOVE_RELEARNER = TRUE` in `include/config/summary_screen.h`) will be disabled so the NPC is the only Move Reminder. Price not yet defined |
+| Move Reminder and Move Tutors cost only money (a small amount) | In Progress | Vanilla: the Fallarbor Move Reminder takes a Heart Scale. The summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Money cost not yet implemented; price not yet defined |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
 | Vanilla Shiny odds, no Shiny Charm | Implemented – Validated | `SHINY_ODDS = 8` (1/8192, `include/constants/pokemon.h`); `ITEM_SHINY_CHARM` is not obtainable in Hoenn. Keep it unobtainable |
 | "Use another Repel?" prompt | Implemented – Validated | `I_REPEL_LURE_MENU = TRUE` (`include/config/item.h`): when a Repel runs out, the player can pick another one; provided by pokeemerald-expansion |
@@ -223,3 +223,11 @@ is actually being developed or modified.
     Hoenn encounter. The only trainers with legendaries are the unused
     `TRAINER_BRENDAN_PLACEHOLDER` (Groudon) and
     `TRAINER_MAY_PLACEHOLDER` (Kyogre) in `src/data/trainers.party`.
+- **Summary-screen Move Reminder disabled**:
+  `P_SUMMARY_SCREEN_MOVE_RELEARNER` set to `FALSE` in
+  `include/config/summary_screen.h` (previously `TRUE`). The moves page
+  of the summary screen no longer offers to relearn moves
+  (`ShouldShowMoveRelearner()` in `src/pokemon_summary_screen.c`). The
+  Move Reminder NPC in Fallarbor Town is now the only way to relearn
+  moves; it still takes a Heart Scale until the money cost is
+  implemented.

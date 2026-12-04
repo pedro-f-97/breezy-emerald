@@ -16,6 +16,10 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Disabled the summary-screen Move Reminder
+  (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in
+  `include/config/summary_screen.h`, previously `TRUE`). Moves can now
+  only be relearned through the Move Reminder NPC in Fallarbor Town.
 - Fishing no longer has a reaction minigame (`I_FISHING_MINIGAME = GEN_2`
   in `include/config/fishing.h`, previously `GEN_3`): after a bite,
   pressing A at any time hooks the Pokémon. Base bite chances raised to
