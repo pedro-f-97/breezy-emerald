@@ -30,6 +30,8 @@ Approved objectives and current implementation status.
 | Reduced HM Restrictions | Implemented – Untested | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements intentionally unchanged |
 | Overworld Poison (Generation IV) | Implemented – Untested | `OW_POISON_DAMAGE = GEN_4`: 1 HP lost every 4 steps; cured at 1 HP, never faints |
 | Easier Fishing | Implemented – Untested | `I_FISHING_MINIGAME = GEN_2`: no reaction minigame; custom bite chances Old/Good/Super Rod = 50%/75%/100% (previously 25%/50%/75%) |
+| Exp. Share (Emerald behaviour) | Implemented – Validated | Held item (`I_EXP_SHARE_ITEM = GEN_5`, `I_EXP_SHARE_FLAG = 0`); no party-wide Exp. Share; trusted without project testing |
+| Modern Experience Rules | Implemented – Validated | `B_SPLIT_EXP`, `B_SCALED_EXP`, `B_EXP_CATCH`, `B_TRAINER_EXP_MULTIPLIER` at `GEN_LATEST`; intentionally kept; trusted without project testing |
 | Mega Evolution | Deferred | Initially disabled |
 
 ## Content Redesign

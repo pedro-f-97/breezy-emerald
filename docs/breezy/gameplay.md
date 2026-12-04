@@ -22,6 +22,8 @@ Status values follow the definitions in `roadmap.md`.
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged | Implemented – Untested |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
+| Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
+| Experience Gain | Keep modern experience rules | Implemented – Validated |
 | Mega Evolution | Disabled initially | Deferred |
 
 ## Design Constraints
@@ -160,3 +162,17 @@ is actually being developed or modified.
   (previously 25%/50%/75% with `I_FISHING_BITE_ODDS = GEN_LATEST`).
   A lead Pokémon with Suction Cups or Sticky Hold still doubles the
   chance, capped at 100%. The other fishing boosts remain disabled.
+- **Exp. Share**: intentionally kept as in Emerald. `I_EXP_SHARE_ITEM =
+  GEN_5` and `I_EXP_SHARE_FLAG = 0` in `include/config/item.h`: the
+  Exp. Share is a held item, and only the Pokémon holding it gains
+  experience without battling. The Generation VI+ key item that gives
+  experience to the whole party is not used. Provided by
+  pokeemerald-expansion; trusted without project testing.
+- **Experience gain**: intentionally kept at the modern rules provided by
+  pokeemerald-expansion (`include/config/battle.h`, all `GEN_LATEST`):
+  `B_SPLIT_EXP` (every participant gets full experience, not split),
+  `B_SCALED_EXP` (experience weighted by the level difference),
+  `B_EXP_CATCH` (experience is gained when catching a Pokémon) and
+  `B_TRAINER_EXP_MULTIPLIER` (no 1.5x bonus in trainer battles). These
+  reduce grinding, in line with the project's design principles. Trusted
+  without project testing.
