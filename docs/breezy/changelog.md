@@ -16,6 +16,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The player can no longer use the Bag in trainer battles (new config
+  `B_NO_BAG_AGAINST_TRAINERS = TRUE`, `src/battle_util.c`). Wild battles
+  are unaffected.
 - The 10 Hoenn Move Tutors now charge ¥250 per move and are reusable
   (previously free and single-use). `move_tutor` macro gained an optional
   `price` argument (`asm/macros/event.inc`, `data/scripts/move_tutors.inc`,

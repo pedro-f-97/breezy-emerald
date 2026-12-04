@@ -69,3 +69,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Cancelling the Pokémon selection, or choosing a Pokémon that cannot learn the move, does not remove money.
   - [ ] The same tutor can teach the move again to another Pokémon.
   - [ ] The "This move can be learned only once" prompt no longer appears.
+- [ ] **No Bag in trainer battles** (`B_NO_BAG_AGAINST_TRAINERS = TRUE`) — in-game testing pending.
+  - [ ] In a trainer battle, choosing BAG shows "Items can't be used now." and no item is used.
+  - [ ] In a wild battle, the Bag works normally (Potions and Poké Balls).
+  - [ ] The restriction still applies after a whiteout and with an old save.
+  - [ ] Items can still be used from the Bag outside battle.

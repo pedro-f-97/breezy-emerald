@@ -26,7 +26,7 @@ Approved objectives and current implementation status.
 | Trade Evolutions by Level | Planned | Single global level, not yet defined |
 | Mandatory Set Battle Style | Planned | Requires a code change (no config) |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | Move Reminder: ¥500 per move, NPC only (summary-screen relearner disabled). Move Tutors: ¥250 per move, reusable |
-| No Item Use in Trainer Battles | Planned | Neither the player nor trainers use items in trainer battles; Bag still available in wild battles |
+| No Item Use in Trainer Battles | In Progress | Player: Bag disabled in trainer battles (`B_NO_BAG_AGAINST_TRAINERS = TRUE`); Bag still available in wild battles. Trainers: not yet implemented |
 | Following Pokémon | Planned | Optional; revisit after the world redesign |
 | Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |
 | IVs, EVs, Natures | Implemented – Validated | IVs/EVs display enabled on summary; Nature display already in base game; tested in-game |

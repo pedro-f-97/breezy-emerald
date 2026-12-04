@@ -42,7 +42,7 @@ state" was verified in the code when the decision was recorded.
 |---|---|---|
 | No level cap | Implemented – Validated | `B_LEVEL_CAP_TYPE = LEVEL_CAP_NONE`, `B_EXP_CAP_TYPE = EXP_CAP_NONE` (`include/config/caps.h`) |
 | Set battle style is mandatory | Planned | No config exists: the style comes from the Options menu (`optionsBattleStyle`, default Shift in `src/new_game.c`). Requires a code change |
-| No item use in trainer battles (player and trainers) | Planned | Player: `B_VAR_NO_BAG_USE` (`include/config/battle.h`) must be assigned a free var set to `NO_BAG_AGAINST_TRAINER` (1), which disables the Bag in trainer battles only; wild battles keep the Bag (Poké Balls). Trainers: 141 trainer definitions in `src/data/trainers.party` have an `Items:` line; approach (remove them or a global switch) not yet defined |
+| No item use in trainer battles (player and trainers) | In Progress | Player: done, `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: not yet implemented; 141 trainer definitions in `src/data/trainers.party` have an `Items:` line |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
@@ -245,3 +245,14 @@ is actually being developed or modified.
   `data/scripts/move_tutors.inc` (`MOVE_TUTOR_PRICE`), and the tutors no
   longer pass their one-time flags. The flags remain defined but unused,
   so tutors already used in an old save become available again.
+- **No Bag in trainer battles (player)**: new config
+  `B_NO_BAG_AGAINST_TRAINERS = TRUE` in `include/config/battle.h`, checked
+  first in `IsAllowedToUseBag()` (`src/battle_util.c`). In any trainer
+  battle, choosing the Bag shows "Items can't be used now." Wild battles
+  are unaffected, so Poké Balls and other items still work there. The
+  existing `B_VAR_NO_BAG_USE` var was not used because it needs a save
+  variable (not set in existing saves) and is reset to 0 after a
+  whiteout (`Overworld_ResetBattleFlagsAndVars()` in `src/overworld.c`
+  with `B_RESET_FLAGS_VARS_AFTER_WHITEOUT = TRUE`). The restriction is
+  skipped in test builds (`TESTING`) so battle tests can still use items.
+  Items can still be used from the Bag outside battle.

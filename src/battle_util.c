@@ -11050,6 +11050,9 @@ bool32 IsBattlerInvalidForSpreadMove(enum BattlerId battlerAtk, enum BattlerId b
 
 bool32 IsAllowedToUseBag(void)
 {
+    if (B_NO_BAG_AGAINST_TRAINERS && !TESTING && IsTrainerBattle()) // Test battles must still be able to use items
+        return FALSE;
+
     switch (VarGet(B_VAR_NO_BAG_USE))
     {
     case NO_BAG_RESTRICTION:
