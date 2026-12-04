@@ -22,7 +22,12 @@ Approved objectives and current implementation status.
 | Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`OW_ENABLE_DNS = TRUE`); overworld tint by time of day; trusted without project testing |
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
 | Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
-| Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date |
+| Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species included with simplified methods (see `pokemon.md`) |
+| Trade Evolutions by Level | Planned | Single global level, not yet defined |
+| Mandatory Set Battle Style | Planned | Requires a code change (no config) |
+| Cheaper Move Reminder and Tutors | Planned | Money only, small amount; summary-screen relearner to be disabled (NPC only) |
+| No Item Use in Trainer Battles | Planned | Neither the player nor trainers use items in trainer battles; Bag still available in wild battles |
+| Following Pokémon | Planned | Optional; revisit after the world redesign |
 | Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |
 | IVs, EVs, Natures | Implemented – Validated | IVs/EVs display enabled on summary; Nature display already in base game; tested in-game |
 | DexNav | Implemented – Untested | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged. Search rules relaxed: 60-second timeout, creeping (holding A) not required, Pokémon do not move in caves or on water; running/biking within 4 tiles still makes it flee |
@@ -39,6 +44,8 @@ Approved objectives and current implementation status.
 | Area | Status | Notes |
 |------|--------|-------|
 | Wild Encounters (all routes/areas) | Planned | Redesign encounter tables |
+| In-Game Trades and Fossils | Planned | Expanded to provide Pokémon from other generations |
+| Secret Bases Removal | Planned | Everything except the move Secret Power; frees about 3 KB of save data; breaks old saves |
 | Time-of-Day Wild Encounters | Planned | Enable `OW_TIME_OF_DAY_ENCOUNTERS` as part of the wild encounter redesign |
 | Trainer Teams (all trainers) | Planned | Redesign teams, movesets, AI |
 | World/Progression Changes | Planned | Route layouts, connections, gates |

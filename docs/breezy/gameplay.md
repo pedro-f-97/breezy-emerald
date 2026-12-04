@@ -33,6 +33,27 @@ Status values follow the definitions in `roadmap.md`.
 - Difficulty should come from team composition, movesets,
   abilities, items and trainer strategies.
 
+## Design Decisions
+
+Approved decisions that are not tied to a single feature above. "Current
+state" was verified in the code when the decision was recorded.
+
+| Decision | Status | Current state / notes |
+|---|---|---|
+| No level cap | Implemented – Validated | `B_LEVEL_CAP_TYPE = LEVEL_CAP_NONE`, `B_EXP_CAP_TYPE = EXP_CAP_NONE` (`include/config/caps.h`) |
+| Set battle style is mandatory | Planned | No config exists: the style comes from the Options menu (`optionsBattleStyle`, default Shift in `src/new_game.c`). Requires a code change |
+| No item use in trainer battles (player and trainers) | Planned | Player: `B_VAR_NO_BAG_USE` (`include/config/battle.h`) must be assigned a free var set to `NO_BAG_AGAINST_TRAINER` (1), which disables the Bag in trainer battles only; wild battles keep the Bag (Poké Balls). Trainers: 141 trainer definitions in `src/data/trainers.party` have an `Items:` line; approach (remove them or a global switch) not yet defined |
+| Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
+| No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
+| Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
+| Move Reminder and Move Tutors cost only money (a small amount) | Planned | Vanilla: the Fallarbor Move Reminder takes a Heart Scale. The summary-screen relearner (`P_SUMMARY_SCREEN_MOVE_RELEARNER = TRUE` in `include/config/summary_screen.h`) will be disabled so the NPC is the only Move Reminder. Price not yet defined |
+| Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
+| Vanilla Shiny odds, no Shiny Charm | Implemented – Validated | `SHINY_ODDS = 8` (1/8192, `include/constants/pokemon.h`); `ITEM_SHINY_CHARM` is not obtainable in Hoenn. Keep it unobtainable |
+| "Use another Repel?" prompt | Implemented – Validated | `I_REPEL_LURE_MENU = TRUE` (`include/config/item.h`): when a Repel runs out, the player can pick another one; provided by pokeemerald-expansion |
+| PC only in vanilla locations | Implemented – Validated | No portable PC added |
+| Vanilla Fly and Teleport | Implemented – Validated | No changes |
+| Following Pokémon | Planned | Optional, for later. `OW_FOLLOWERS_ENABLED = FALSE` (`include/config/overworld.h`). Sprites already included (`OW_POKEMON_OBJECT_EVENTS = TRUE`); main cost is testing and fixing scripted cutscenes. Revisit after the world redesign |
+
 ## Implementation Notes
 
 Record relevant implementation details only when a feature
