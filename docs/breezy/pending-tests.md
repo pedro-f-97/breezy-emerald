@@ -175,3 +175,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Using a Metal Coat on an Onix (e.g. via the debug menu) evolves it into Steelix.
   - [ ] Using a Razor Fang on a Gligar evolves it only at night.
   - [ ] A Metal Coat can still be given to a Pokémon to hold.
+- [ ] **Larger Bag pockets** (new save required) — in-game testing pending.
+  - [ ] A new game starts, saves and loads correctly.
+  - [ ] The Items pocket holds more than 30 different items (e.g. via the debug menu) and scrolls correctly to the end.
+  - [ ] Buying, selling, giving and depositing items in the PC still work with a full-length pocket.
+  - [ ] The Bag opened in a wild battle still lists items correctly.

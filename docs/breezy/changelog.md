@@ -87,6 +87,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Bag pockets enlarged: Items 150, Key Items 50, Poké Balls 30, Berries
+  70 (were 30/30/16/46). Breaks saves from earlier builds. See
+  `gameplay.md`.
 - Rock Climb enabled as a field move (`OW_ROCK_CLIMB_FIELD_MOVE`),
   unlocked by the Knuckle Badge. No map has climbable walls yet. See
   `gameplay.md`.

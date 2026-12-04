@@ -21,6 +21,7 @@ Status values follow the definitions in `roadmap.md`.
 | Reusable TMs | TMs should be reusable | Implemented – Untested |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
+| Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; needs climbable walls in the maps | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
@@ -142,6 +143,16 @@ is actually being developed or modified.
   pokeemerald-expansion. No tileset has metatiles with the
   `MB_ROCK_CLIMB` behavior yet, so Rock Climb cannot be used anywhere
   until climbable walls are created and placed in the maps.
+- **Bag pocket capacities**: `enum BagCounts` in
+  `include/constants/global.h`. Items 30 → 150, Key Items 30 → 50,
+  Poké Balls 16 → 30, Berries 46 → 70; TMs & HMs stay at 100. Each slot
+  is 4 bytes of save data, so the bag grows by 712 bytes in
+  `SaveBlock1` (space freed by the Secret Base reduction; the build
+  checks the save size with a static assert in `src/save.c`). Breaks
+  saves from earlier builds. The PC item storage (`PC_ITEMS_COUNT`, 50)
+  is unchanged. The bag item list is allocated on the heap when the bag
+  opens and grows with the largest pocket (`MAX_POCKET_ITEMS` in
+  `src/item_menu.c`).
 - **Last Surf protection**: with `P_CAN_FORGET_HIDDEN_MOVE` enabled,
   `IsLastMonThatKnowsSurf()` (`src/party_menu.c`) no longer blocks the
   Move Deleter from deleting Surf from the only Pokémon that knows it.

@@ -37,7 +37,8 @@ Approved objectives and current implementation status.
 | Generation IV TM List | Implemented – Untested | TM01–TM92 with official Generation IV numbering; Flash is TM70, Rock Climb is HM05 (given by Scott in Dewford Town). TM/HM pocket enlarged to 100 slots (breaks old saves). TM51–TM91 (except TM70) have no source yet; TM92 Trick Room is the Trick House final reward (see `moves.md`) |
 | Rock Climb in the Overworld | In Progress | Field move enabled and unlocked by the Knuckle Badge. Planned: create climbable-wall metatiles (`MB_ROCK_CLIMB`) and place them in the maps with Porymap |
 | TM List up to Generation IX | Planned | Complete the TM list beyond TM92 with moves up to Generation IX (numbering and move selection not yet defined) |
-| Bag Space and Organization | Planned | Review bag pocket capacity and organization (topic to be discussed) |
+| Bag Space and Organization | In Progress | Done: larger pockets (Items 150, Key Items 50, Poké Balls 30, Berries 70; TMs & HMs 100); breaks old saves. Approved next: Items pocket always sorted by type and Poké Balls pocket always sorted by index |
+| New Bag Pockets (Medicine, Battle Items) | Planned | Not supported by pokeemerald-expansion out of the box: needs save, bag UI, battle bag and item data changes, plus new bag sprite frames for both player genders |
 | Overworld Poison (Generation IV) | Implemented – Untested | `OW_POISON_DAMAGE = GEN_4`: 1 HP lost every 4 steps; cured at 1 HP, never faints |
 | Easier Fishing | Implemented – Untested | `I_FISHING_MINIGAME = GEN_2`: no reaction minigame; custom bite chances Old/Good/Super Rod = 50%/75%/100% (previously 25%/50%/75%) |
 | Exp. Share (Emerald behaviour) | Implemented – Validated | Held item (`I_EXP_SHARE_ITEM = GEN_5`, `I_EXP_SHARE_FLAG = 0`); no party-wide Exp. Share; trusted without project testing |
