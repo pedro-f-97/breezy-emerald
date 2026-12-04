@@ -82,7 +82,7 @@ one by one (decision pending for each):
 | Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none | Pending |
 | Lilycove Museum 2F (reward) | 1 ornament | none | Pending |
 | Battle Frontier, Scott's House | 2 ornaments | none | Pending |
-| Battle Frontier Exchange Service Corner | 1 poster | 13 dolls, 1 cushion | Pending |
+| Battle Frontier Exchange Service Corner | 1 poster (Kiss Poster, 16 BP) | 13 dolls, 1 cushion | Deferred (approved): no change for now; to be revisited with the Battle Frontier and BP rewards. Removing the poster needs four places kept in sync (`src/field_specials.c`, `src/data/battle_frontier/battle_frontier_exchange_corner.h`, the map script's `switch` and the poster script) |
 | Mauville Game Corner, Lanette's House, Sootopolis House 6 | none | 24 dolls in total | No change needed |
 
 Counts are the decoration constants referenced in each map's scripts.
