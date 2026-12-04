@@ -43,6 +43,11 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Enabled reusable TMs (`I_REUSABLE_TMS`, `include/config/item.h`). TMs
+  are no longer consumed when used. As important items, they cannot be
+  sold, deposited in the PC or flung, and Poké Marts show already-owned
+  TMs as `SOLD OUT`.
+
 - Enabled IVs and EVs display on the summary screen Skills page
   (`P_SUMMARY_SCREEN_IV_EV_INFO`, `P_SUMMARY_SCREEN_IV_EV_VALUES`,
   `P_SUMMARY_SCREEN_IV_EV_TILESET`). Players can cycle STATS → IVs → EVs

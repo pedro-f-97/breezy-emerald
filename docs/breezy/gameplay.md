@@ -12,7 +12,7 @@ This document records approved gameplay design decisions and their implementatio
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented (IVs/EVs display) |
 | DexNav | Include DexNav functionality | Implemented (awaiting in-game test) |
-| Reusable TMs | TMs should be reusable | Planned |
+| Reusable TMs | TMs should be reusable | Implemented (awaiting in-game test) |
 | HM Replacement when Learning Moves | HMs can be replaced when a Pokémon learns a new move | Implemented (awaiting in-game test) |
 | HM Restrictions | Reduce mandatory HM requirements | Planned |
 | Mega Evolution | Disabled initially | TBD |
@@ -37,6 +37,13 @@ is actually being developed or modified.
   (`P_SUMMARY_SCREEN_NATURE_COLORS`). The enemy team sheet continues to
   hide IVs/EVs through the `BXPY_OPEN_TEAM_SHEET_SHOW_ENEMY_STAT_*`
   configs, which were left unchanged.
+- **Reusable TMs**: `I_REUSABLE_TMS` is enabled in
+  `include/config/item.h`. All TMs now have item importance 1, so they
+  are not consumed when used. Because of this importance flag, TMs also
+  behave like other important items: the bag does not show their
+  quantity, they cannot be sold, deposited in the PC or flung (Fling),
+  and Poké Marts show a TM as `SOLD OUT` once the player already owns it
+  (`src/shop.c`).
 - **HM replacement when learning moves**: `P_CAN_FORGET_HIDDEN_MOVE` is
   enabled in `include/config/pokemon.h`. HMs can now be selected when a
   Pokémon must replace a move to learn a new one, whether through

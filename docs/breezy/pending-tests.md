@@ -2,7 +2,11 @@
 
 Features implemented but not yet tested in-game and committed:
 
-- [ ] **Reusable TMs** — in-game testing pending; commit pending.
+- [ ] **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — in-game testing pending.
+  - [ ] Using a TM teaches the move and the TM stays in the bag.
+  - [ ] The TM pocket does not show a quantity for TMs.
+  - [ ] TMs cannot be sold.
+  - [ ] A Poké Mart shows an already-owned TM as `SOLD OUT`.
 - [ ] **IVs/EVs on Summary Screen** — config enabled; in-game testing pending.
   - [ ] Skills page cycles STATS → IVs → EVs with A.
   - [ ] IVs show numeric values (0–31).
