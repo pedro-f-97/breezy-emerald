@@ -26,6 +26,12 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- DexNav search HUD now shows the generated egg move/first move, ability,
+  held item and potential stars when search levels are disabled. The
+  dynamic search-level value is hidden (`--------` in the GUI
+  `SEARCH LEVEL` row, line removed from the hidden-search window). The
+  `SEARCH LEVEL`/`SEARCH 0` header labels remain because they are part of
+  the GUI art.
 - Enabled `P_CAN_FORGET_HIDDEN_MOVE` (`include/config/pokemon.h`), allowing
   HMs to be replaced when a Pokémon learns a new move through level-up,
   TM/HM use, evolution, battle learning or the Move Reminder/Tutor. The

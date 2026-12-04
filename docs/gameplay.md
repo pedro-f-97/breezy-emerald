@@ -68,4 +68,13 @@ is actually being developed or modified.
   flags/vars use `FLAG_UNUSED_0x881`, `FLAG_UNUSED_0x863`,
   `FLAG_UNUSED_0x883`, `VAR_UNUSED_0x40FE` and `VAR_UNUSED_0x40FF`.
   Because search levels are disabled, enabling the DexNav does not
-  change the save layout.
+  change the save layout. The search HUD shows the bonuses that were
+  actually generated even though the internal search level is 0: the
+  `MOVE:` line shows the Pokémon's first move (the egg move when one is
+  generated), followed by the ability, the held item (when present) and
+  the potential stars (when present). The dynamic search-level value is
+  hidden: the GUI `SEARCH LEVEL` row shows `--------` and the
+  hidden-search window omits its `SEARCH Lv. 0` line. The `SEARCH LEVEL`
+  and `SEARCH 0` header labels remain visible because they are baked into
+  the GUI art (`graphics/dexnav/gui_tiles.png` and `gui_tilemap.bin`),
+  not drawn by code.

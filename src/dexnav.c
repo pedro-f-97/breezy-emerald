@@ -475,14 +475,20 @@ static void AddSearchWindowText(enum Species species, u8 proximity, u8 searchLev
     {
         PlaySE(SE_POKENAV_ON);
         // move
+#if USE_DEXNAV_SEARCH_LEVELS == TRUE
         if (searchLevel > 1 && sDexNavSearchDataPtr->moves[0])
+#else
+        if (sDexNavSearchDataPtr->moves[0])
+#endif
         {
             StringCopy(gStringVar1, GetMoveName(sDexNavSearchDataPtr->moves[0]));
             StringExpandPlaceholders(gStringVar4, sText_EggMove);
             AddTextPrinterParameterized3(windowId, FONT_SMALL, WINDOW_MOVE_NAME_X, 0, sSearchFontColor, TEXT_SKIP_DRAW, gStringVar4);
         }
 
+#if USE_DEXNAV_SEARCH_LEVELS == TRUE
         if (searchLevel > 2)
+#endif
         {
             // ability name
             StringCopy(gStringVar1, gAbilitiesInfo[GetAbilityBySpecies(species, sDexNavSearchDataPtr->abilityNum)].name);
@@ -1153,14 +1159,20 @@ static void DexNavUpdateSearchWindow(u8 proximity, u8 searchLevel)
 
     if (proximity <= SNEAKING_PROXIMITY)
     {
+#if USE_DEXNAV_SEARCH_LEVELS == TRUE
         if (searchLevel > 2 && sDexNavSearchDataPtr->heldItem)
+#else
+        if (sDexNavSearchDataPtr->heldItem)
+#endif
         {
             // toggle item view
             if (sDexNavSearchDataPtr->itemSpriteId != MAX_SPRITES)
                 gSprites[sDexNavSearchDataPtr->itemSpriteId].invisible = FALSE;
         }
 
+#if USE_DEXNAV_SEARCH_LEVELS == TRUE
         if (searchLevel > 4)
+#endif
         {
             if (sDexNavSearchDataPtr->starSpriteIds[0] != MAX_SPRITES)
                 gSprites[sDexNavSearchDataPtr->starSpriteIds[0]].invisible = FALSE;
@@ -2116,6 +2128,7 @@ static void PrintCurrentSpeciesInfo(void)
     }
 
     //search level
+#if USE_DEXNAV_SEARCH_LEVELS == TRUE
     if (species == SPECIES_NONE)
     {
         AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
@@ -2125,6 +2138,9 @@ static void PrintCurrentSpeciesInfo(void)
         ConvertIntToDecimalStringN(gStringVar4, GetSearchLevel(species), 0, 4);
         AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
     }
+#else
+    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+#endif
 
     //hidden ability
     if (species == SPECIES_NONE)
@@ -2623,9 +2639,11 @@ static void DrawHiddenSearchWindow(u8 width)
     AddSearchWindow(width);
     AddTextPrinterParameterized3(sDexNavSearchDataPtr->windowId, FONT_SMALL, SPECIES_ICON_X + 4, 0, sSearchFontColor, TEXT_SKIP_DRAW, sText_ThreeQmarks);
 
+#if USE_DEXNAV_SEARCH_LEVELS == TRUE
     ConvertIntToDecimalStringN(gStringVar1, sDexNavSearchDataPtr->searchLevel, STR_CONV_MODE_LEFT_ALIGN, 2);
     StringExpandPlaceholders(gStringVar4, sText_SearchLevel);
     AddTextPrinterParameterized3(sDexNavSearchDataPtr->windowId, FONT_SMALL, SPECIES_ICON_X + 4, 12, sSearchFontColor, TEXT_SKIP_DRAW, gStringVar4);
+#endif
     CopyWindowToVram(sDexNavSearchDataPtr->windowId, 2);
 }
 
