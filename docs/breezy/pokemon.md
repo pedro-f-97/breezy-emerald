@@ -155,14 +155,14 @@ items, such as Compound Eyes; `src/pokemon.c`).
 | Protector | Rhyperior | **Not obtainable** |
 | Up-Grade | Porygon2 | **Not obtainable** |
 | Dubious Disc | Porygon-Z | **Not obtainable** |
-| Prism Scale | Milotic | **Not obtainable** (Feebas can still evolve with high Beauty) |
+| Prism Scale | Milotic | Lilycove Museum 2F curator, once, after all five contest paintings are on display (Feebas can also evolve with high Beauty) |
 | Reaper Cloth | Dusknoir | **Not obtainable** |
 | Sachet | Aromatisse | **Not obtainable** |
 | Whipped Dream | Slurpuff | **Not obtainable** |
 | Leader's Crest | Kingambit | **Not obtainable** (Bisharp holds it as `itemRare`, but has no Hoenn encounter) |
 | Black Augurite | Kleavor | **Not obtainable** |
 
-Ten of the fourteen held-item trade evolution items have no Hoenn source,
+Nine of the fourteen held-item trade evolution items have no Hoenn source,
 and Metal Coat is only available as a rare wild held item. The Leader's
 Crest and Black Augurite, used by later-generation evolutions, have no
 Hoenn source either. Plan: place some of them in the world

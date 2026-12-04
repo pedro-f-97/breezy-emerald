@@ -165,3 +165,6 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Trick House final reward** — in-game testing pending.
   - [ ] After the eighth puzzle, the Trick Master gives TM92 Trick Room (no tent menu), explains it, then says farewell and leaves.
   - [ ] If the bag is full (if reachable), Mechadoll 5 at the entrance gives TM92 on a later visit.
+- [ ] **Lilycove Museum 2F reward** (needs all five contest paintings) — in-game testing pending.
+  - [ ] The curator gives a Prism Scale and afterwards uses his usual "honor to have you visit" line.
+  - [ ] Using the Prism Scale on a Feebas from the Bag evolves it into Milotic.

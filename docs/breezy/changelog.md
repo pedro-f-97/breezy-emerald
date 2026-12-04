@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Lilycove Museum 2F curator gives a Prism Scale instead of the Glass
+  Ornament decoration. The Prism Scale had no Hoenn source before. See
+  `world.md` and `pokemon.md`.
 - Route 110 Trick House: the final reward is TM92 Trick Room instead of
   the Red Tent or Blue Tent decoration. See `world.md`.
 - Dewford Town: Scott appears outside the Gym after Brawly is defeated

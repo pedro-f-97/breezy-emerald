@@ -122,7 +122,7 @@ LilycoveCity_LilycoveMuseum_2F_EventScript_ThankPlayer::
 LilycoveCity_LilycoveMuseum_2F_EventScript_GiveGlassOrnament::
 	applymovement LOCALID_MUSEUM_2F_CURATOR, Common_Movement_FacePlayer
 	msgbox LilycoveCity_LilycoveMuseum_2F_Text_TokenOfGratitude, MSGBOX_DEFAULT
-	givedecoration DECOR_GLASS_ORNAMENT
+	giveitem ITEM_PRISM_SCALE
 	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_LilycoveMuseum_2F_EventScript_NoRoomForGlassOrnament
 	setflag FLAG_RECEIVED_GLASS_ORNAMENT
 	closemessage
@@ -130,7 +130,7 @@ LilycoveCity_LilycoveMuseum_2F_EventScript_GiveGlassOrnament::
 	end
 
 LilycoveCity_LilycoveMuseum_2F_EventScript_NoRoomForGlassOrnament::
-	call Common_EventScript_NoRoomForDecor
+	call Common_EventScript_BagIsFull
 	msgbox LilycoveCity_LilycoveMuseum_2F_Text_KeepThisForYou, MSGBOX_DEFAULT
 	closemessage
 	releaseall

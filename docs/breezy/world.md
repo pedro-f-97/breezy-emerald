@@ -80,7 +80,7 @@ one by one (decision pending for each):
 | Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Implemented – Untested: poster and mat counters no longer sell anything; dolls and cushions kept (see "Lilycove City" below) |
 | Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Implemented – Untested: clear-out sale no longer sells anything, generic dialogue (see "Lilycove City" below) |
 | Trick House final reward (`Route110_TrickHouseEnd`, `Route110_TrickHouseEntrance`) | Red Tent or Blue Tent (player chooses one) | none | Implemented – Untested: replaced by TM92 Trick Room (see "Route 110" below) |
-| Lilycove Museum 2F (reward) | 1 ornament | none | Pending |
+| Lilycove Museum 2F reward (`LilycoveCity_LilycoveMuseum_2F`) | Glass Ornament | none | Implemented – Untested: replaced by a Prism Scale (see "Lilycove City" below) |
 | Battle Frontier, Scott's House | 2 ornaments | none | Pending |
 | Battle Frontier Exchange Service Corner | 1 poster (Kiss Poster, 16 BP) | 13 dolls, 1 cushion | Deferred (approved): no change for now; to be revisited with the Battle Frontier and BP rewards. Removing the poster needs four places kept in sync (`src/field_specials.c`, `src/data/battle_frontier/battle_frontier_exchange_corner.h`, the map script's `switch` and the poster script) |
 | Mauville Game Corner, Lanette's House, Sootopolis House 6 | none | 24 dolls in total | No change needed |
@@ -219,6 +219,16 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   PokéNews announcing it and the drink vending machine. The Wailmer doll
   is still given in Sootopolis City (House 6); the Rhydon doll had no
   other source and is no longer obtainable.
+
+### Lilycove Museum 2F (`LilycoveCity_LilycoveMuseum_2F`)
+
+- **Modified** — when all five contest paintings are on display, the
+  curator gives a **Prism Scale** instead of the Glass Ornament
+  decoration (`LilycoveCity_LilycoveMuseum_2F_EventScript_GiveGlassOrnament`).
+  His dialogue is unchanged.
+- If the bag is full, the usual full-bag message is shown and he keeps
+  the Prism Scale until the player talks to him again (same flow as
+  before). The flag `FLAG_RECEIVED_GLASS_ORNAMENT` is still used.
 
 ## Slateport City
 
