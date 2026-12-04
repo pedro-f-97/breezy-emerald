@@ -1164,7 +1164,11 @@ void UpdatePocketItemList(enum Pocket pocketId)
     {
     case POCKET_TM_HM:
     case POCKET_BERRIES:
+    case POCKET_POKE_BALLS: // Breezy Emerald: Poké Balls are always sorted by index.
         SortItemsInBag(pocket, SORT_BY_INDEX);
+        break;
+    case POCKET_ITEMS: // Breezy Emerald: Items are always sorted by type.
+        SortItemsInBag(pocket, SORT_BY_TYPE);
         break;
     default:
         CompactItemsInBagPocket(pocketId);
@@ -1510,8 +1514,11 @@ static bool8 CanSwapItems(void)
      || gBagPosition.location == ITEMMENULOCATION_BATTLE)
     {
         // TMHMs and berries are numbered, and so may not be swapped
+        // Breezy Emerald: Items and Poké Balls are always sorted, so they may not be swapped either
         if (gBagPosition.pocket != POCKET_TM_HM
-         && gBagPosition.pocket != POCKET_BERRIES)
+         && gBagPosition.pocket != POCKET_BERRIES
+         && gBagPosition.pocket != POCKET_ITEMS
+         && gBagPosition.pocket != POCKET_POKE_BALLS)
             return TRUE;
     }
     return FALSE;
@@ -3027,6 +3034,7 @@ static s32 CompareItemsByIndex(enum Pocket pocketId, struct ItemSlot item1, stru
         index2 = GetItemTMHMIndex(item2.itemId);
         break;
     case POCKET_BERRIES: // To do - requires #7305
+    case POCKET_POKE_BALLS: // Breezy Emerald: item ID order (Poké Ball, Great Ball, Ultra Ball, ...)
         index1 = item1.itemId;
         index2 = item2.itemId;
         break;

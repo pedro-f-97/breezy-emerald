@@ -180,3 +180,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Items pocket holds more than 30 different items (e.g. via the debug menu) and scrolls correctly to the end.
   - [ ] Buying, selling, giving and depositing items in the PC still work with a full-length pocket.
   - [ ] The Bag opened in a wild battle still lists items correctly.
+- [ ] **Auto-sorted Bag pockets** — in-game testing pending.
+  - [ ] Opening the Bag shows the Items pocket grouped by type (e.g. Potions together, X items together), alphabetical within each group.
+  - [ ] A newly obtained item appears in its group, not at the end.
+  - [ ] The Poké Balls pocket lists Poké Ball, Great Ball, Ultra Ball… in that order regardless of the order they were obtained.
+  - [ ] SELECT does not start a swap in the Items and Poké Balls pockets; it still works in Key Items.
+  - [ ] Using or tossing an item keeps the cursor in a sensible position.

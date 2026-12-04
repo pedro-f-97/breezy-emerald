@@ -87,6 +87,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The Bag keeps the Items pocket sorted by type and the Poké Balls
+  pocket sorted by index; these two pockets can no longer be reordered
+  with SELECT. See `gameplay.md`.
 - Bag pockets enlarged: Items 150, Key Items 50, Poké Balls 30, Berries
   70 (were 30/30/16/46). Breaks saves from earlier builds. See
   `gameplay.md`.

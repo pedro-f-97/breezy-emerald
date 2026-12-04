@@ -22,6 +22,7 @@ Status values follow the definitions in `roadmap.md`.
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
+| Auto-Sorted Bag Pockets | Items pocket always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; needs climbable walls in the maps | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
@@ -153,6 +154,19 @@ is actually being developed or modified.
   is unchanged. The bag item list is allocated on the heap when the bag
   opens and grows with the largest pocket (`MAX_POCKET_ITEMS` in
   `src/item_menu.c`).
+- **Bag auto-sorting**: `UpdatePocketItemList()` in `src/item_menu.c`
+  runs whenever a pocket's list is rebuilt: when the Bag opens, after an
+  item message closes, and after an item is used, tossed, sold or
+  removed. It now sorts the Items pocket by
+  type (`SORT_BY_TYPE`: item `sortType` category, then alphabetically;
+  category order is `enum ItemSortType` in `include/item.h`, unchanged)
+  and the Poké Balls pocket by index (item ID order: Poké Ball, Great
+  Ball, Ultra Ball, Master Ball, …). TMs/HMs and Berries were already
+  sorted by index. `CompareItemsByIndex()` gained a Poké Balls case
+  (it previously only handled TMs/HMs and Berries). Items and Poké Balls
+  can no longer be reordered with SELECT (`CanSwapItems()`), as with TMs
+  and Berries. The START sort menu is unchanged; a manual sort of these
+  two pockets lasts until the list is next rebuilt.
 - **Last Surf protection**: with `P_CAN_FORGET_HIDDEN_MOVE` enabled,
   `IsLastMonThatKnowsSurf()` (`src/party_menu.c`) no longer blocks the
   Move Deleter from deleting Surf from the only Pokémon that knows it.
