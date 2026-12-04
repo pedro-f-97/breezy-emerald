@@ -7,10 +7,7 @@ Records world changes: map layouts, route connections, progression gates, events
 - **Contests**: kept.
 - **Secret Bases**: removed, except the move Secret Power, which stays.
   Decorations are kept for the player's bedroom in Littleroot (approved:
-  option A). In progress, see "Secret Bases (all Hoenn)" below. Freeing
-  the `secretBases` save data (`include/global.h`, 20 bases, 3200 bytes)
-  is planned; it changes the save layout, so old saves would no longer
-  be compatible.
+  option A). In progress, see "Secret Bases (all Hoenn)" below.
 - **PC, Fly and Teleport**: unchanged from vanilla.
 - **No hidden items**: every hidden item becomes a visible item on the
   ground (see "Hidden Items Made Visible" below).
@@ -53,7 +50,17 @@ Records world changes: map layouts, route connections, progression gates, events
   Secret Base activity, so they should no longer appear (unverified).
   The 24 Secret Base interior maps (`SecretBase_*`) and
   `src/secret_base.c` stay in the project but can no longer be reached.
-  The save data for the 20 bases is not yet freed (planned).
+- **Modified** — save data: `SECRET_BASES_COUNT` in
+  `include/constants/global.h` changed from 20 to 1. Only slot 0 (the
+  player's own base) is kept, because other code still reads it directly
+  (`src/decoration.c`, `src/tv.c`, `src/secret_base.c`). Each base takes
+  160 bytes, so 3040 bytes of `SaveBlock1` are freed. The record mixing
+  records (`src/record_mixing.c`) shrink by the same amount, so record
+  mixing is only compatible with other cartridges of this build.
+  Verified: every loop over the bases either starts at slot 1 (so it does
+  nothing) or covers only slot 0, and the code that uses other slots only
+  runs inside a Secret Base. This changes the save layout: saves from
+  earlier builds are not compatible.
 
 ### Decorations without a use (approved: option 3, decided case by case)
 

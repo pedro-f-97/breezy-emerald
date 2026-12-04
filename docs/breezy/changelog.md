@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Secret Base save data reduced from 20 bases to 1 (`SECRET_BASES_COUNT`),
+  freeing 3040 bytes. Breaks saves from earlier builds. See `world.md`.
 - NPC dialogue about Secret Bases adjusted: Route 111 Secret Power man,
   Route 119 boy and Trainer Tips sign, Mossdeep City ninja boy's house
   and Fortree City decoration shop. See `world.md`.

@@ -122,3 +122,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Mossdeep City ninja boy's house: the woman (before and after the Hall of Fame) and the boy show the new text.
   - [ ] Fortree City decoration shop: the girl shows the new text.
   - [ ] No text overflows its box.
+- [ ] **Secret Base save data reduced** (new save required) — in-game testing pending.
+  - [ ] A new game starts, saves and loads correctly, including after visiting several maps.
+  - [ ] The PC in the player's room: DECORATION menu opens, and a DOLL can be placed and put away.
+  - [ ] Watching TV works without errors.
