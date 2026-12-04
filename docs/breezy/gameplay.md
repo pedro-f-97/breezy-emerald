@@ -1,21 +1,21 @@
 # Gameplay
 
 This document records approved gameplay design decisions and their implementation status.
+Status values follow the definitions in `roadmap.md`.
 
 ## Approved Features
 
 | Feature | Intended Direction | Status |
 |---|---|---|
-| Physical/Special Split | Use move-based categories | Implemented |
-| Fairy Type | Include the Fairy type | Implemented |
+| Physical/Special Split | Use move-based categories | Implemented – Untested |
+| Fairy Type | Include the Fairy type | Implemented – Untested |
 | Moves and Abilities | Support content through Generation VI | Planned |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
-| IVs, EVs and Natures | Retain these systems | Implemented (IVs/EVs display) |
-| DexNav | Include DexNav functionality | Implemented (awaiting in-game test) |
-| Reusable TMs | TMs should be reusable | Implemented (awaiting in-game test) |
-| HM Replacement when Learning Moves | HMs can be replaced when a Pokémon learns a new move | Implemented (awaiting in-game test) |
-| HM Restrictions | Reduce mandatory HM requirements | Planned |
-| Mega Evolution | Disabled initially | TBD |
+| IVs, EVs and Natures | Retain these systems | Implemented – Untested |
+| DexNav | Include DexNav functionality | Implemented – Untested |
+| Reusable TMs | TMs should be reusable | Implemented – Untested |
+| Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged | Implemented – Untested |
+| Mega Evolution | Disabled initially | Deferred |
 
 ## Design Constraints
 

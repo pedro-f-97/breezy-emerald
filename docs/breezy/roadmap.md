@@ -6,8 +6,9 @@ Approved objectives and current implementation status.
 
 - **Planned** — Approved, not yet started
 - **In Progress** — Currently being implemented
-- **Implemented** — Code complete, awaiting testing
-- **Tested** — Verified working in-game
+- **Implemented – Untested** — Code complete, not yet tested in-game (see `pending-tests.md`)
+- **Implemented – Validated** — Code complete and verified working in-game
+- **Deferred** — Not planned for now; may be reconsidered later
 
 ---
 
@@ -15,15 +16,15 @@ Approved objectives and current implementation status.
 
 | Feature | Status | Notes |
 |---------|--------|-------|
-| Physical/Special Split | Implemented | |
-| Fairy Type | Implemented | |
+| Physical/Special Split | Implemented – Untested | |
+| Fairy Type | Implemented – Untested | |
 | Generation VI Moves | Planned | |
 | Generation VI Abilities | Planned | |
 | Hidden Abilities | Planned | |
-| IVs, EVs, Natures | Implemented | IVs/EVs display enabled on summary; Nature display already in base game; awaiting in-game test |
-| DexNav | Implemented (awaiting in-game test) | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged |
-| Reusable TMs | Implemented | Code complete, awaiting in-game test |
-| Reduced HM Restrictions | Implemented (awaiting in-game test) | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements unchanged |
+| IVs, EVs, Natures | Implemented – Untested | IVs/EVs display enabled on summary; Nature display already in base game |
+| DexNav | Implemented – Untested | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged |
+| Reusable TMs | Implemented – Untested | |
+| Reduced HM Restrictions | Implemented – Untested | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements intentionally unchanged |
 | Mega Evolution | Deferred | Initially disabled |
 
 ## Content Redesign

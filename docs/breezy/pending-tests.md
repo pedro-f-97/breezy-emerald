@@ -8,9 +8,9 @@ Features that are implemented and committed but not yet fully tested in-game.
 - ✅ — Tested, works as expected
 - ❌ — Tested, does not work as expected (add a short note describing the problem)
 
-When every check of a feature is ✅, mark the feature as **Tested** in
-`roadmap.md`. When a check is ❌, keep the feature in this list until it
-is fixed and retested.
+When every check of a feature is ✅, mark the feature as
+**Implemented – Validated** in `roadmap.md` and `gameplay.md`. When a
+check is ❌, keep the feature in this list until it is fixed and retested.
 
 ## Features
 
