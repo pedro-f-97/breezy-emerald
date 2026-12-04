@@ -28,13 +28,14 @@ Every gameplay, content or world change must be documented in the same task as i
 
 Organize documentation under `docs/breezy/`:
 
-- `docs/breezy/pokemon/` — Pokémon locations, encounter conditions and evolution methods.
-- `docs/breezy/trainers/` — Added or modified trainers, locations, teams, levels and strategies.
-- `docs/breezy/moves/` — Added or modified moves, effects, learnsets and TM locations.
-- `docs/breezy/gameplay/` — Gameplay mechanics, systems and configuration changes.
-- `docs/breezy/world/` — Maps, routes, progression, events and world changes.
+- `docs/breezy/pokemon.md` — Pokémon locations, encounter conditions and evolution methods.
+- `docs/breezy/trainers.md` — Added or modified trainers, locations, teams, levels and strategies.
+- `docs/breezy/moves.md` — Added or modified moves, effects, learnsets and TM locations.
+- `docs/breezy/gameplay.md` — Gameplay mechanics, systems and configuration changes.
+- `docs/breezy/world.md` — Maps, routes, progression, events and world changes.
 - `docs/breezy/changelog.md` — Chronological record of significant project changes.
 - `docs/breezy/roadmap.md` — Planned, in-progress, completed and tested features.
+- `docs/breezy/pending-tests.md` — Implemented features awaiting in-game testing, with test checklists.
 
 ### Documentation standards
 

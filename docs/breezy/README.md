@@ -9,6 +9,7 @@ docs/breezy/
 ├── README.md        # This file
 ├── changelog.md     # Chronological record of significant changes
 ├── roadmap.md       # Approved objectives and current status
+├── pending-tests.md # Implemented features awaiting in-game testing
 ├── pokemon.md       # Pokémon species, locations, encounters, evolution methods
 ├── trainers.md      # Added or modified trainers, teams, levels
 ├── moves.md         # Added or modified moves, availability, learnset changes
