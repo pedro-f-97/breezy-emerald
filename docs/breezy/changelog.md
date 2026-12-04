@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-04
 
+### World — Modified
+
+- All Hoenn hidden items (111 in 39 maps) are now visible items on the
+  ground, keeping their position, item and flag. The Trick House Nugget
+  stays hidden. See `world.md`.
+
 ### Pokémon — Modified
 
 - Trade evolutions without a held item now also happen at level 36

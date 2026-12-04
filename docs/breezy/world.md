@@ -13,6 +13,32 @@ Records world changes: map layouts, route connections, progression gates, events
   features but changes the save layout, so old saves would no longer be
   compatible.
 - **PC, Fly and Teleport**: unchanged from vanilla.
+- **No hidden items**: every hidden item becomes a visible item on the
+  ground (see "Hidden Items Made Visible" below).
+
+## Hidden Items Made Visible (all Hoenn)
+
+- **Modified** — 111 hidden items in 39 Hoenn maps were converted from
+  `hidden_item` background events into visible item objects
+  (`OBJ_EVENT_GFX_ITEM_BALL` with `Common_EventScript_FindItem`) in each
+  `data/maps/*/map.json`. Position, elevation, item and flag were kept,
+  so items already picked up in an existing save stay picked up, and
+  scripts that check those flags keep working (Abandoned Ship room keys,
+  `FoundAbandonedShipRoom*Key()`; Route 116 Black Glasses,
+  `FoundBlackGlasses()` in `src/field_specials.c`).
+- **Exception** — the Nugget in the Trick House end room
+  (`Route110_TrickHouseEnd`, `FLAG_HIDDEN_ITEM_TRICK_HOUSE_NUGGET`) stays
+  hidden: its flag is set and reset by special scripts
+  (`SetTrickHouseNuggetFlag`/`ResetTrickHouseNuggetFlag`) and it sits on
+  the Trick Master's tile.
+- **Notes** — items on impassable tiles (e.g. rocks) are now drawn on that
+  tile and are still picked up by facing them. Some items now stand on
+  narrow paths and block them until picked up; picking an item up always
+  removes it. The list of these spots was generated during conversion:
+  Abandoned Ship hidden rooms (Key to Room 1), Jagged Pass, Mt. Pyre
+  Summit, Navel Rock top, Petalburg City, Petalburg Woods, Routes 105,
+  116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
+  B2F.
 
 ## Fallarbor Town
 

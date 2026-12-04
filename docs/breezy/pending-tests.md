@@ -80,3 +80,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the Options menu, BATTLE STYLE shows SET and pressing left/right does not change it.
   - [ ] An old save that had SHIFT selected also battles in Set style.
 - [ ] **Trade evolutions at level 36** (`P_TRADE_EVO_LEVEL = 36`) — a Kadabra (or another species from the table in `pokemon.md`) evolves when it reaches level 36, and the Pokédex/summary shows no errors; a Graveler at level 35 does not evolve.
+- [ ] **Hidden items made visible** — in-game testing pending.
+  - [ ] Former hidden items appear on the ground (e.g. Route 104: Super Potion, Poké Ball and Potion) and can be picked up.
+  - [ ] An item already picked up in an old save does not reappear.
+  - [ ] Abandoned Ship hidden rooms: keys are visible and the doors still open after picking them up.
+  - [ ] Route 116: the Black Glasses can be picked up and the NPC who lost them reacts as before.
+  - [ ] Underwater items (underwater Routes 124, 126, 127 and 128) can be picked up while diving.
+  - [ ] No path is permanently blocked (spots listed in `world.md`).
