@@ -41,7 +41,7 @@ state" was verified in the code when the decision was recorded.
 | Decision | Status | Current state / notes |
 |---|---|---|
 | No level cap | Implemented – Validated | `B_LEVEL_CAP_TYPE = LEVEL_CAP_NONE`, `B_EXP_CAP_TYPE = EXP_CAP_NONE` (`include/config/caps.h`) |
-| Set battle style is mandatory | Planned | No config exists: the style comes from the Options menu (`optionsBattleStyle`, default Shift in `src/new_game.c`). Requires a code change |
+| Set battle style is mandatory | Implemented – Untested | New config `B_FORCE_SET_STYLE = TRUE` (`include/config/battle.h`); the BATTLE STYLE option is locked to SET |
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
@@ -265,3 +265,10 @@ is actually being developed or modified.
   were left in place but are ignored. Held items on trainer Pokémon (the
   `@ Item` part of each Pokémon) are unaffected. The restriction is
   skipped in test builds (`TESTING`) so AI item tests keep working.
+- **Mandatory Set battle style**: new config `B_FORCE_SET_STYLE = TRUE`
+  in `include/config/battle.h`. Battles always use the Set style
+  (`src/battle_main.c`), so the player is not offered a free switch when
+  an opposing Pokémon faints. A new game starts with SET
+  (`src/new_game.c`), and the BATTLE STYLE option in the Options menu
+  shows SET and cannot be changed (`src/option_menu.c`). Saves where the
+  player had chosen SHIFT also use Set in battle.

@@ -309,6 +309,7 @@
 
 #define B_VAR_NO_BAG_USE         0     // If set to 1, the ability to use the Bag is disabled in Trainer battles. If set to 2, it is also disabled in wild battles.
 #define B_NO_BAG_AGAINST_TRAINERS TRUE // If TRUE, the player can never use the Bag in Trainer battles, regardless of B_VAR_NO_BAG_USE. Wild battles are unaffected.
+#define B_FORCE_SET_STYLE         TRUE // If TRUE, battles always use the Set battle style and the BATTLE STYLE option is locked to SET.
 #define B_NO_TRAINER_ITEMS        TRUE // If TRUE, opposing trainers never use items from their bag (the Items: field of their trainer data). Held items are unaffected.
 
 // Sky Battles

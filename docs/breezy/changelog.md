@@ -16,6 +16,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The Set battle style is now mandatory (new config
+  `B_FORCE_SET_STYLE = TRUE`). The BATTLE STYLE option is locked to SET
+  (`src/battle_main.c`, `src/new_game.c`, `src/option_menu.c`).
 - Opposing trainers no longer use items from their bag (new config
   `B_NO_TRAINER_ITEMS = TRUE`, `src/battle_ai_main.c`). Held items on
   their Pokémon are unaffected.

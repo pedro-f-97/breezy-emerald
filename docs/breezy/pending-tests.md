@@ -75,3 +75,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The restriction still applies after a whiteout and with an old save.
   - [ ] Items can still be used from the Bag outside battle.
 - [ ] **No trainer bag items** (`B_NO_TRAINER_ITEMS = TRUE`) — a trainer that uses items in vanilla (e.g. a Gym Leader with Hyper Potions or Full Restores) never uses one, even at low HP; held items on their Pokémon (e.g. Sitrus Berry) still activate.
+- [ ] **Mandatory Set battle style** (`B_FORCE_SET_STYLE = TRUE`) — in-game testing pending.
+  - [ ] When an opposing trainer's Pokémon faints, the game does not ask "Will you change Pokémon?".
+  - [ ] In the Options menu, BATTLE STYLE shows SET and pressing left/right does not change it.
+  - [ ] An old save that had SHIFT selected also battles in Set style.

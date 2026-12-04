@@ -10,7 +10,7 @@ Records trainer changes: identity, location, team composition, levels, and notab
   Held items on trainer Pokémon still work.
 - **Player Bag disabled**: the player cannot use the Bag in trainer
   battles (`B_NO_BAG_AGAINST_TRAINERS = TRUE`).
-- **Battle style**: Set style will be mandatory (planned, see
-  `gameplay.md`).
+- **Battle style**: Set style is mandatory (`B_FORCE_SET_STYLE = TRUE`):
+  the player is not offered a switch when an opposing Pokémon faints.
 
 *No trainer entries recorded yet.*
