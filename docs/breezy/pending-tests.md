@@ -49,3 +49,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.
 - [ ] **DexNav — running/biking still flees** — running or biking within 4 tiles still shows "The Pokémon got away! Try moving more slowly."
 - ✅ **DexNav — old save compatibility** — an old save loads correctly with the DexNav enabled.
+- [ ] **Overworld poison (Generation IV)** (`OW_POISON_DAMAGE = GEN_4`) — in-game testing pending.
+  - [ ] A poisoned Pokémon loses 1 HP every 4 steps outside battle, with the screen flash.
+  - [ ] At 1 HP, the message "… survived the poisoning. The poison faded away!" appears and the poison is cured.
+  - [ ] The Pokémon does not faint and the player does not white out, even if the whole party is poisoned.

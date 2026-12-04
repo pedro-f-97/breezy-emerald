@@ -20,6 +20,7 @@ Status values follow the definitions in `roadmap.md`.
 | DexNav | Include DexNav functionality | Implemented – Untested |
 | Reusable TMs | TMs should be reusable | Implemented – Untested |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged | Implemented – Untested |
+| Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Mega Evolution | Disabled initially | Deferred |
 
 ## Design Constraints
@@ -137,3 +138,11 @@ is actually being developed or modified.
   the player runs or bikes within `SNEAKING_PROXIMITY` = 4 tiles, if the
   search exceeds the timeout, and the signal is lost beyond
   `MAX_PROXIMITY` = 20 tiles.
+- **Overworld poison**: `OW_POISON_DAMAGE` set to `GEN_4` in
+  `include/config/overworld.h` (previously `GEN_LATEST`, where poison
+  deals no damage outside battle). Every 4 steps, each poisoned Pokémon
+  in the party loses 1 HP and the screen flashes. When a Pokémon reaches
+  1 HP, the poison is cured and the message "{Pokémon} survived the
+  poisoning. The poison faded away!" is shown (`src/strings.c`). Pokémon
+  never faint from overworld poison and lose no friendship. No damage is
+  dealt inside Secret Bases. In-battle poison is unaffected.

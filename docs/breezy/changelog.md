@@ -16,6 +16,10 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Overworld poison now follows Generation IV (`OW_POISON_DAMAGE = GEN_4`
+  in `include/config/overworld.h`, previously `GEN_LATEST`): poisoned
+  Pokémon lose 1 HP every 4 steps outside battle, and the poison is cured
+  when they reach 1 HP, so they never faint from it.
 - Relaxed DexNav search rules (`include/config/dexnav.h`,
   `src/dexnav.c`): `DEXNAV_TIMEOUT` raised from 15 to 60 seconds; new
   configs `DEXNAV_REQUIRE_CREEPING = FALSE` (holding A to creep near the

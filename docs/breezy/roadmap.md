@@ -28,6 +28,7 @@ Approved objectives and current implementation status.
 | DexNav | Implemented – Untested | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged. Search rules relaxed: 60-second timeout, creeping (holding A) not required, Pokémon do not move in caves or on water; running/biking within 4 tiles still makes it flee |
 | Reusable TMs | Implemented – Untested | |
 | Reduced HM Restrictions | Implemented – Untested | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements intentionally unchanged |
+| Overworld Poison (Generation IV) | Implemented – Untested | `OW_POISON_DAMAGE = GEN_4`: 1 HP lost every 4 steps; cured at 1 HP, never faints |
 | Mega Evolution | Deferred | Initially disabled |
 
 ## Content Redesign
