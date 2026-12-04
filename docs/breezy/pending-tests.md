@@ -116,3 +116,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A Pokémon that knows Secret Power does not show SECRET POWER in the party menu.
   - [ ] Facing a former entrance (e.g. the tree or rock indents on Route 111/119) and pressing A does nothing.
   - [ ] Secret Power still works as a battle move.
+- [ ] **Secret Base dialogue** — in-game testing pending.
+  - [ ] Route 111: the Secret Power man gives the TM, shows the new explanation and leaves; the Slateport TM salesman appears afterwards.
+  - [ ] Route 119: the boy in the tall grass and the TRAINER TIPS sign show the new text.
+  - [ ] Mossdeep City ninja boy's house: the woman (before and after the Hall of Fame) and the boy show the new text.
+  - [ ] Fortree City decoration shop: the girl shows the new text.
+  - [ ] No text overflows its box.

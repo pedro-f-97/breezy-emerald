@@ -4,29 +4,18 @@ MossdeepCity_House4_MapScripts::
 MossdeepCity_House4_EventScript_Woman::
 	lock
 	faceplayer
-	goto_if_set FLAG_SYS_GAME_CLEAR, MossdeepCity_House4_EventScript_CanBattleAtSecretBases
-	msgbox MossdeepCity_House4_Text_BrotherLikesToFindBases, MSGBOX_DEFAULT
+	goto_if_set FLAG_SYS_GAME_CLEAR, MossdeepCity_House4_EventScript_WantsToBattleChampion
+	msgbox MossdeepCity_House4_Text_BrotherLikesToHide, MSGBOX_DEFAULT
 	release
 	end
 
-MossdeepCity_House4_EventScript_CanBattleAtSecretBases::
-	msgbox MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle, MSGBOX_DEFAULT
+MossdeepCity_House4_EventScript_WantsToBattleChampion::
+	msgbox MossdeepCity_House4_Text_BrotherWantsToBattleYou, MSGBOX_DEFAULT
 	release
 	end
 
 MossdeepCity_House4_EventScript_NinjaBoy::
-	lock
-	faceplayer
-	special CheckPlayerHasSecretBase
-	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_House4_EventScript_NoSecretBase
-	special GetSecretBaseNearbyMapName
-	msgbox MossdeepCity_House4_Text_YouMadeSecretBaseNearX, MSGBOX_DEFAULT
-	release
-	end
-
-MossdeepCity_House4_EventScript_NoSecretBase::
-	msgbox MossdeepCity_House4_Text_MakeSecretBase, MSGBOX_DEFAULT
-	release
+	msgbox MossdeepCity_House4_Text_NobodyCanFindMe, MSGBOX_NPC
 	end
 
 MossdeepCity_House4_EventScript_Skitty::
@@ -39,22 +28,18 @@ MossdeepCity_House4_EventScript_Skitty::
 	release
 	end
 
-MossdeepCity_House4_Text_BrotherLikesToFindBases:
-	.string "My little brother says he likes to go\n"
-	.string "find people's SECRET BASES.$"
+MossdeepCity_House4_Text_BrotherLikesToHide:
+	.string "My little brother says he's a NINJA.\n"
+	.string "He likes to hide all over town.$"
 
-MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle:
-	.string "My little brother says he likes to\n"
-	.string "visit people's SECRET BASES and have\l"
-	.string "POKéMON battles.$"
+MossdeepCity_House4_Text_BrotherWantsToBattleYou:
+	.string "My little brother says he wants to\n"
+	.string "become as strong as you and have\l"
+	.string "a POKéMON battle with you someday.$"
 
-MossdeepCity_House4_Text_YouMadeSecretBaseNearX:
-	.string "Was it you who made a SECRET BASE\n"
-	.string "near {STR_VAR_1}?$"
-
-MossdeepCity_House4_Text_MakeSecretBase:
-	.string "You should make a SECRET BASE\n"
-	.string "somewhere. I'll go find it!$"
+MossdeepCity_House4_Text_NobodyCanFindMe:
+	.string "I'm a NINJA!\n"
+	.string "Nobody can ever find me when I hide!$"
 
 MossdeepCity_House4_Text_Skitty:
 	.string "SKITTY: Miyaan?$"

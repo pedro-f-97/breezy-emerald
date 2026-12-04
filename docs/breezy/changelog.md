@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- NPC dialogue about Secret Bases adjusted: Route 111 Secret Power man,
+  Route 119 boy and Trainer Tips sign, Mossdeep City ninja boy's house
+  and Fortree City decoration shop. See `world.md`.
 - Secret Bases can no longer be created: Secret Power is hidden as a
   field move (`OW_SECRET_POWER_FIELD_MOVE = FALSE`) and the 75 Secret Base
   entrances were removed from the Hoenn maps. See `world.md`.

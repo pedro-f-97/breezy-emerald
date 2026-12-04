@@ -589,9 +589,9 @@ Route119_Text_TallGrassSnaresBikeTires:
 	.string "There's no way you can cycle here.$"
 
 Route119_Text_CanYourMonMakeSecretBase:
-	.string "Can your POKéMON use its SECRET POWER\n"
-	.string "on a big pile of grass and make a\l"
-	.string "SECRET BASE?$"
+	.string "If your POKéMON uses SECRET POWER\n"
+	.string "in tall grass like this, it can put\l"
+	.string "the foe to sleep!$"
 
 Route119_Text_RouteSignFortree:
 	.string "ROUTE 119\n"
@@ -602,9 +602,7 @@ Route119_Text_WeatherInstitute:
 
 Route119_Text_TrainerTipsDecoration:
 	.string "TRAINER TIPS\p"
-	.string "Up to sixteen decorations and\n"
-	.string "furniture items can be placed in\l"
-	.string "a SECRET BASE.\p"
-	.string "Pick your favorite items and create\n"
-	.string "your very own SECRET BASE exactly the\l"
-	.string "way you want.$"
+	.string "DOLLS and CUSHIONS can be placed\n"
+	.string "in your room at home.\p"
+	.string "Use the PC in your room to decorate\n"
+	.string "it exactly the way you want.$"
