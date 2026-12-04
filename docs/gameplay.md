@@ -6,8 +6,8 @@ This document records approved gameplay design decisions and their implementatio
 
 | Feature | Intended Direction | Status |
 |---|---|---|
-| Physical/Special Split | Use move-based categories | Planned |
-| Fairy Type | Include the Fairy type | Planned |
+| Physical/Special Split | Use move-based categories | Implemented |
+| Fairy Type | Include the Fairy type | Implemented |
 | Moves and Abilities | Support content through Generation VI | Planned |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented (IVs/EVs display) |

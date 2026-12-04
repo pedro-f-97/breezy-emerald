@@ -15,8 +15,8 @@ Approved objectives and current implementation status.
 
 | Feature | Status | Notes |
 |---------|--------|-------|
-| Physical/Special Split | Planned | |
-| Fairy Type | Planned | |
+| Physical/Special Split | Implemented | |
+| Fairy Type | Implemented | |
 | Generation VI Moves | Planned | |
 | Generation VI Abilities | Planned | |
 | Hidden Abilities | Planned | |
