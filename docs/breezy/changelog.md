@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Secret Bases can no longer be created: Secret Power is hidden as a
+  field move (`OW_SECRET_POWER_FIELD_MOVE = FALSE`) and the 75 Secret Base
+  entrances were removed from the Hoenn maps. See `world.md`.
 - The rival no longer gives the Dowsing Machine (ITEMFINDER) on Route
   110; their dialogue and Birch's 30–39 species Pokédex rating were
   adjusted. See `world.md`.

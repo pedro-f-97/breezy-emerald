@@ -6,17 +6,35 @@ Records world changes: map layouts, route connections, progression gates, events
 
 - **Contests**: kept.
 - **Secret Bases**: removed, except the move Secret Power, which stays.
-  Not yet implemented. The removal covers the bases themselves (map
-  entrances, scripts and related features); the exact list will be
-  recorded when implemented. Removing the `secretBases` save data
-  (`include/global.h`, 20 bases, roughly 3 KB) frees save space for other
-  features but changes the save layout, so old saves would no longer be
-  compatible.
+  Decorations are kept for the player's bedroom in Littleroot (approved:
+  option A). In progress, see "Secret Bases (all Hoenn)" below. Freeing
+  the `secretBases` save data (`include/global.h`, 20 bases, 3200 bytes)
+  is planned; it changes the save layout, so old saves would no longer
+  be compatible.
 - **PC, Fly and Teleport**: unchanged from vanilla.
 - **No hidden items**: every hidden item becomes a visible item on the
   ground (see "Hidden Items Made Visible" below).
 - **No Itemfinder**: the Dowsing Machine (shown as ITEMFINDER) is no
   longer given (see "Route 110" below).
+
+## Secret Bases (all Hoenn)
+
+- **Modified** — Secret Bases can no longer be created:
+  - Secret Power is no longer a field move: new config
+    `OW_SECRET_POWER_FIELD_MOVE = FALSE` in `include/config/overworld.h`
+    makes it `CANT_UNLOCK` with `hideIfLocked` in `src/field_move.c`, so
+    it is not listed in the party menu. The battle move is unchanged.
+  - All 75 Secret Base entrances (`secret_base` bg_events) were removed
+    from the Hoenn maps: Route 110 (2), 111 (8), 113 (1), 114 (7), 115
+    (11), 116 (4), 118 (5), 119 (13), 120 (8), 121 (4), 123 (3), 125 (4)
+    and 127 (5). Without them, interacting with an indent, tree or shrub
+    does nothing. The tiles themselves are unchanged and still look like
+    possible entrances.
+- **Unchanged (for now)** — the 24 Secret Base interior maps
+  (`SecretBase_*`) and `src/secret_base.c` stay in the project but can no
+  longer be reached. NPC dialogue about Secret Bases and the Slateport
+  decoration clerk are not yet adjusted (planned). The save data for the
+  20 bases is not yet freed (planned).
 
 ## Ground Item Sprites (all Hoenn)
 

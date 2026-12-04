@@ -112,3 +112,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Stantler evolves into Wyrdeer at level 36.
   - [ ] Using a Leader's Crest on Bisharp from the Bag evolves it into Kingambit; on other Pokémon it has no effect.
   - [ ] Primeape evolves into Annihilape when it levels up knowing Rage Fist (learned at level 35).
+- [ ] **Secret Bases cannot be created** — in-game testing pending.
+  - [ ] A Pokémon that knows Secret Power does not show SECRET POWER in the party menu.
+  - [ ] Facing a former entrance (e.g. the tree or rock indents on Route 111/119) and pressing A does nothing.
+  - [ ] Secret Power still works as a battle move.

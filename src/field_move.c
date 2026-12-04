@@ -138,9 +138,14 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     [FIELD_MOVE_SECRET_POWER] =
     {
         .fieldMoveFunc = SetUpFieldMove_SecretPower,
+#if OW_SECRET_POWER_FIELD_MOVE
         .unlockType = ALWAYS_UNLOCKED,
+#else
+        .unlockType = CANT_UNLOCK,
+#endif
         .moveID = MOVE_SECRET_POWER,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
+        .hideIfLocked = TRUE,
     },
 
     [FIELD_MOVE_MILK_DRINK] =
