@@ -72,7 +72,7 @@ unchanged.
 | TM89 | U-turn | None yet |
 | TM90 | Substitute | None yet |
 | TM91 | Flash Cannon | None yet |
-| TM92 | Trick Room | None yet |
+| TM92 | Trick Room | Route 110 Trick House — final puzzle reward |
 
 Sources marked "None yet" are not obtainable. Their placement in the
 world and in shops is planned (see `roadmap.md`).

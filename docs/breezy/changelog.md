@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Route 110 Trick House: the final reward is TM92 Trick Room instead of
+  the Red Tent or Blue Tent decoration. See `world.md`.
 - Dewford Town: Scott appears outside the Gym after Brawly is defeated
   and gives HM05 Rock Climb. Brawly's badge text mentions Rock Climb
   instead of Flash. See `world.md`.

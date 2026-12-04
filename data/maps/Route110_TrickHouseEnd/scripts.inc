@@ -152,28 +152,19 @@ Route110_TrickHouseEnd_EventScript_CompletedPuzzle8::
 	applymovement LOCALID_TRICK_MASTER_END, Common_Movement_FacePlayer
 	waitmovement 0
 	delay 30
-	msgbox Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent, MSGBOX_DEFAULT
+	msgbox Route110_TrickHouseEnd_Text_DefeatedMeTakeKeepsake, MSGBOX_DEFAULT
 	setvar VAR_TRICK_HOUSE_PRIZE_PICKUP, 0
-	call Route110_TrickHouseEnd_EventScript_ChooseTent
-	call_if_eq VAR_RESULT, FALSE, Route110_TrickHouseEnd_EventScript_NoRoomForTent
+	giveitem ITEM_TM_TRICK_ROOM
+	call_if_eq VAR_RESULT, FALSE, Route110_TrickHouseEnd_EventScript_BagFull
+	call_if_eq VAR_RESULT, TRUE, Route110_TrickHouseEnd_EventScript_ExplainTrickRoom
 	msgbox Route110_TrickHouseEnd_Text_LeavingOnJourney, MSGBOX_DEFAULT
 	call Route110_TrickHouseEnd_EventScript_TrickMasterExit
 	special ResetTrickHouseNuggetFlag
 	release
 	end
 
-Route110_TrickHouseEnd_EventScript_ChooseTent::
-	multichoice 0, 0, MULTI_TENT, TRUE
-	switch VAR_RESULT
-	case 0, Route110_TrickHouseEnd_EventScript_GiveRedTent
-	goto Route110_TrickHouseEnd_EventScript_GiveBlueTent
-
-Route110_TrickHouseEnd_EventScript_GiveRedTent::
-	givedecoration DECOR_RED_TENT
-	return
-
-Route110_TrickHouseEnd_EventScript_GiveBlueTent::
-	givedecoration DECOR_BLUE_TENT
+Route110_TrickHouseEnd_EventScript_ExplainTrickRoom::
+	msgbox Route110_TrickHouseEnd_Text_ExplainTrickRoom, MSGBOX_DEFAULT
 	return
 
 Route110_TrickHouseEnd_EventScript_TrickMasterExit::
@@ -189,12 +180,6 @@ Route110_TrickHouseEnd_EventScript_TrickMasterExit::
 Route110_TrickHouseEnd_EventScript_BagFull::
 	call Common_EventScript_BagIsFull
 	msgbox Route110_TrickHouseEnd_Text_NoRoomForThis, MSGBOX_DEFAULT
-	setvar VAR_TRICK_HOUSE_PRIZE_PICKUP, 1
-	return
-
-Route110_TrickHouseEnd_EventScript_NoRoomForTent::
-	call Common_EventScript_NoRoomForDecor
-	msgbox Route110_TrickHouseEnd_Text_NoRoomInPC, MSGBOX_DEFAULT
 	setvar VAR_TRICK_HOUSE_PRIZE_PICKUP, 1
 	return
 
@@ -302,7 +287,7 @@ Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry:
 	.string "Perhaps it is time I toured the country\n"
 	.string "on a quest to devise new tricks…$"
 
-Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
+Route110_TrickHouseEnd_Text_DefeatedMeTakeKeepsake:
 	.string "I hate to admit defeat, but you have\n"
 	.string "bested me!\p"
 	.string "Still, you must have been reeled in by\n"
@@ -313,16 +298,14 @@ Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
 	.string "In recognition of the friendship\n"
 	.string "between you, the driven, and the genius\l"
 	.string "that is myself, I demand that you take\l"
-	.string "this keepsake!\p"
-	.string "Actually there are two--\n"
-	.string "a RED TENT and a BLUE TENT.\l"
-	.string "Which do you prefer?$"
+	.string "this keepsake!$"
 
-Route110_TrickHouseEnd_Text_NoRoomInPC:
-	.string "What? No room in your PC?\n"
-	.string "What am I to make of that?\p"
-	.string "I wish I could say that, but I am much\n"
-	.string "too kind and caring, so come back later!$"
+Route110_TrickHouseEnd_Text_ExplainTrickRoom:
+	.string "That TM92 contains TRICK ROOM!\p"
+	.string "It twists the dimensions so that slower\n"
+	.string "POKéMON move first.\p"
+	.string "A trick worthy of the TRICK MASTER,\n"
+	.string "wouldn't you say?$"
 
 Route110_TrickHouseEnd_Text_LeavingOnJourney:
 	.string "… … … … … …\p"

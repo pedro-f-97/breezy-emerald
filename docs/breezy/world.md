@@ -79,7 +79,7 @@ one by one (decision pending for each):
 | Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Implemented – Untested: always uses her default line (see "Slateport City" below) |
 | Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Implemented – Untested: poster and mat counters no longer sell anything; dolls and cushions kept (see "Lilycove City" below) |
 | Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Implemented – Untested: clear-out sale no longer sells anything, generic dialogue (see "Lilycove City" below) |
-| Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none | Pending |
+| Trick House final reward (`Route110_TrickHouseEnd`, `Route110_TrickHouseEntrance`) | Red Tent or Blue Tent (player chooses one) | none | Implemented – Untested: replaced by TM92 Trick Room (see "Route 110" below) |
 | Lilycove Museum 2F (reward) | 1 ornament | none | Pending |
 | Battle Frontier, Scott's House | 2 ornaments | none | Pending |
 | Battle Frontier Exchange Service Corner | 1 poster (Kiss Poster, 16 BP) | 13 dolls, 1 cushion | Deferred (approved): no change for now; to be revisited with the Battle Frontier and BP rewards. Removing the poster needs four places kept in sync (`src/field_specials.c`, `src/data/battle_frontier/battle_frontier_exchange_corner.h`, the map script's `switch` and the poster script) |
@@ -271,6 +271,20 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   (`data/text/tv.inc`) and the Mauville Old Man's trainer stories
   (`data/scripts/mauville_man.inc`) still mention ITEMFINDERS. Whether
   those can still trigger without the Dowsing Machine is unverified.
+
+### Trick House (`Route110_TrickHouseEnd`, `Route110_TrickHouseEntrance`)
+
+- **Modified** — after the eighth (final) puzzle, the Trick Master gives
+  **TM92 Trick Room** instead of letting the player choose a Red Tent or
+  Blue Tent decoration. He then explains Trick Room
+  (`Route110_TrickHouseEnd_Text_ExplainTrickRoom`) before his usual
+  farewell.
+- If the bag is full, the existing "reward will be with me till later"
+  handling is used (`VAR_TRICK_HOUSE_PRIZE_PICKUP`); Mechadoll 5 at the
+  entrance then gives TM92 (was: the tent choice). If the bag is still
+  full, it says "YOUR BAG STATUS: FULL AGAIN."
+- The rewards for puzzles 1–7 are unchanged.
+- The `MULTI_TENT` multichoice is no longer used but was left in place.
 
 ## Fallarbor Town
 
