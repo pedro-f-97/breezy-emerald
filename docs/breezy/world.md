@@ -26,3 +26,23 @@ Records world changes: map layouts, route connections, progression gates, events
   - Introduces himself as "MOVE REMINDER" instead of "MOVE TUTOR".
   - New dialogue with a greedy personality ("I don't work for free, kid. Come back with some cash.").
   - Still teaches level-up moves only, to Pokémon in the party or PC.
+
+## Move Tutors (all Hoenn)
+
+- **Modified** — every Move Tutor charges ¥250 per move and can teach
+  any number of times (previously free and once only). Their flavour
+  dialogue is unchanged; a shared price question, a "not enough money"
+  line and a payment message were added (`data/text/move_tutors.inc`).
+
+| Move | Location | Script |
+|---|---|---|
+| Swagger | Slateport City — Pokémon Fan Club | `SlateportCity_PokemonFanClub_EventScript_SwaggerTutor` |
+| Rollout | Mauville City | `MauvilleCity_EventScript_RolloutTutor` |
+| Fury Cutter | Verdanturf Town — Pokémon Center 1F | `VerdanturfTown_PokemonCenter_1F_EventScript_FuryCutterTutor` |
+| Mimic | Lavaridge Town — House | `LavaridgeTown_House_EventScript_MimicTutor` |
+| Metronome | Fallarbor Town — Poké Mart | `FallarborTown_Mart_EventScript_MetronomeTutor` |
+| Sleep Talk | Fortree City — House 2 | `FortreeCity_House2_EventScript_SleepTalkTutor` |
+| Substitute | Lilycove City — Department Store Rooftop | `LilycoveCity_DepartmentStoreRooftop_EventScript_SubstituteTutor` |
+| DynamicPunch | Mossdeep City | `MossdeepCity_EventScript_DynamicPunchTutor` |
+| Double-Edge | Sootopolis City — Pokémon Center 1F | `SootopolisCity_PokemonCenter_1F_EventScript_DoubleEdgeTutor` |
+| Explosion | Pacifidlog Town — Pokémon Center 1F | `PacifidlogTown_PokemonCenter_1F_EventScript_ExplosionTutor` |

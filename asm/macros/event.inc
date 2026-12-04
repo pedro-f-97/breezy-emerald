@@ -2726,7 +2726,9 @@
 	msgbox \tradeCompleteMsg, MSGBOX_DEFAULT
 	.endm
 
-	.macro move_tutor moveId:req, wantTeachingMsg:req, monSelectMsg:req, declinedJmp:req, taughtJmp:req, flagId=0
+	@ If price is non-zero, the tutor asks for that amount of money before choosing a Pokémon,
+	@ and takes it only once the move has been taught.
+	.macro move_tutor moveId:req, wantTeachingMsg:req, monSelectMsg:req, declinedJmp:req, taughtJmp:req, flagId=0, price=0
 	.if \flagId
 		goto_if_set \flagId, \taughtJmp
 	.endif
@@ -2736,12 +2738,27 @@
 		call MoveTutor_EventScript_CanOnlyBeLearnedOnce
 		goto_if_eq VAR_RESULT, NO, \declinedJmp
 	.endif
+	.if \price
+		buffernumberstring STR_VAR_1, \price
+		showmoneybox 0, 0
+		msgbox MoveTutor_Text_ItCostsMoney, MSGBOX_YESNO
+		hidemoneybox
+		goto_if_eq VAR_RESULT, NO, \declinedJmp
+		checkmoney \price
+		goto_if_eq VAR_RESULT, FALSE, MoveTutor_EventScript_NotEnoughMoney
+	.endif
 	msgbox \monSelectMsg, MSGBOX_DEFAULT
 	setvar VAR_0x8005, \moveId
 	call MoveTutor_EventScript_OpenBox
 	goto_if_eq VAR_RESULT, FALSE, \declinedJmp
 	.if \flagId
 		setflag \flagId
+	.endif
+	.if \price
+		removemoney \price
+		playse SE_SHOP
+		buffernumberstring STR_VAR_1, \price
+		msgbox MoveTutor_Text_PaidMoney, MSGBOX_DEFAULT
 	.endif
 	goto \taughtJmp
 	.endm

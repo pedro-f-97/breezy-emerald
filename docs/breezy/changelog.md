@@ -16,6 +16,10 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- The 10 Hoenn Move Tutors now charge ¥250 per move and are reusable
+  (previously free and single-use). `move_tutor` macro gained an optional
+  `price` argument (`asm/macros/event.inc`, `data/scripts/move_tutors.inc`,
+  `data/text/move_tutors.inc`).
 - The Fallarbor Town Move Reminder now charges ¥500 per move instead of
   a Heart Scale, is renamed from "MOVE TUTOR" to "MOVE REMINDER" and has
   new, greedier dialogue

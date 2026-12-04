@@ -46,7 +46,7 @@ state" was verified in the code when the decision was recorded.
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
-| Move Reminder and Move Tutors cost only money (a small amount) | In Progress | Move Reminder: done, ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: planned at ¥250 per move, reusable (currently free and single-use) |
+| Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
 | Vanilla Shiny odds, no Shiny Charm | Implemented – Validated | `SHINY_ODDS = 8` (1/8192, `include/constants/pokemon.h`); `ITEM_SHINY_CHARM` is not obtainable in Hoenn. Keep it unobtainable |
 | "Use another Repel?" prompt | Implemented – Validated | `I_REPEL_LURE_MENU = TRUE` (`include/config/item.h`): when a Repel runs out, the player can pick another one; provided by pokeemerald-expansion |
@@ -234,3 +234,14 @@ is actually being developed or modified.
   ¥500 per move instead of a Heart Scale (see `world.md`). The money
   check happens before choosing a Pokémon, and the money is only taken
   after a move is actually taught. Heart Scales no longer have a use here.
+- **Move Tutors**: the 10 Hoenn Move Tutors (see `world.md`) now charge
+  ¥250 per move and can teach their move any number of times. Previously
+  they were free but each could teach only once
+  (`FLAG_MOVE_TUTOR_TAUGHT_*`). The `move_tutor` script macro
+  (`asm/macros/event.inc`) gained an optional `price` argument: after the
+  player accepts, the tutor asks "It'll cost you ¥… Is that okay?" with
+  the money box visible, refuses if the player has too little money, and
+  only takes the money after the move is taught. The price is set once in
+  `data/scripts/move_tutors.inc` (`MOVE_TUTOR_PRICE`), and the tutors no
+  longer pass their one-time flags. The flags remain defined but unused,
+  so tutors already used in an old save become available again.

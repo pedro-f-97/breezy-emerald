@@ -1,3 +1,14 @@
+MoveTutor_Text_ItCostsMoney:
+	.string "It'll cost you ¥{STR_VAR_1}, though.\n"
+	.string "Is that okay?$"
+
+MoveTutor_Text_NotEnoughMoney:
+	.string "Oh… You don't have enough money.\n"
+	.string "Come back when you do!$"
+
+MoveTutor_Text_PaidMoney:
+	.string "{PLAYER} paid ¥{STR_VAR_1}.$"
+
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
 	.string "This move can be learned only\n"
 	.string "once. Is that okay?$"

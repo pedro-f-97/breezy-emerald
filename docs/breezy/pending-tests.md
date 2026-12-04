@@ -62,3 +62,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With ¥500 or more, a move is taught and exactly ¥500 is removed.
   - [ ] Cancelling the Pokémon or move selection does not remove money.
   - [ ] No text overflows its box.
+- [ ] **Move Tutors price** (¥250, reusable) — in-game testing pending.
+  - [ ] After accepting, the tutor asks for ¥250 with the money box visible.
+  - [ ] With less than ¥250, the tutor refuses ("You don't have enough money").
+  - [ ] Teaching a move removes exactly ¥250 and shows "{PLAYER} paid ¥250."
+  - [ ] Cancelling the Pokémon selection, or choosing a Pokémon that cannot learn the move, does not remove money.
+  - [ ] The same tutor can teach the move again to another Pokémon.
+  - [ ] The "This move can be learned only once" prompt no longer appears.
