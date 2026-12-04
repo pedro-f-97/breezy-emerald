@@ -11,7 +11,7 @@ This document records approved gameplay design decisions and their implementatio
 | Moves and Abilities | Support content through Generation VI | Planned |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented (IVs/EVs display) |
-| DexNav | Include DexNav functionality | Planned |
+| DexNav | Include DexNav functionality | Implemented (awaiting in-game test) |
 | Reusable TMs | TMs should be reusable | Planned |
 | HM Replacement when Learning Moves | HMs can be replaced when a Pokémon learns a new move | Implemented (awaiting in-game test) |
 | HM Restrictions | Reduce mandatory HM requirements | Planned |
@@ -53,3 +53,19 @@ is actually being developed or modified.
   Move Deleter from deleting Surf from the only Pokémon that knows it.
   Players must therefore ensure they can re-teach Surf (the HM remains
   in the bag) or reach a Move Deleter again.
+- **DexNav**: enabled in `include/config/dexnav.h`
+  (`DEXNAV_ENABLED = TRUE`) with `USE_DEXNAV_SEARCH_LEVELS = FALSE`.
+  Search level is therefore always 0 and the DexNav uses fixed level-0
+  chances: 25% egg move, 8% Hidden Ability, and IV potential of 12% for
+  1★, 8% for 2★ and 3% for 3★ (23% total for at least one perfect IV).
+  Held items keep the existing level-0 formula; the `SEARCHLEVEL*_ITEM`
+  values are unused and were left unchanged. The Hidden Ability chance
+  only applies to species already caught. The DexNav is granted together
+  with the Pokédex in Professor Birch's lab:
+  `LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex` sets
+  `DN_FLAG_DEXNAV_GET` next to `FLAG_SYS_POKEDEX_GET`. Detector mode is
+  not granted (no script sets `DN_FLAG_DETECTOR_MODE`). The DexNav
+  flags/vars use `FLAG_UNUSED_0x881`, `FLAG_UNUSED_0x863`,
+  `FLAG_UNUSED_0x883`, `VAR_UNUSED_0x40FE` and `VAR_UNUSED_0x40FF`.
+  Because search levels are disabled, enabling the DexNav does not
+  change the save layout.

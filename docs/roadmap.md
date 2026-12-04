@@ -21,7 +21,7 @@ Approved objectives and current implementation status.
 | Generation VI Abilities | Planned | |
 | Hidden Abilities | Planned | |
 | IVs, EVs, Natures | Implemented | IVs/EVs display enabled on summary; Nature display already in base game; awaiting in-game test |
-| DexNav | Planned | |
+| DexNav | Implemented (awaiting in-game test) | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged |
 | Reusable TMs | Implemented | Code complete, awaiting in-game test |
 | Reduced HM Restrictions | Implemented (awaiting in-game test) | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements unchanged |
 | Mega Evolution | Deferred | Initially disabled |

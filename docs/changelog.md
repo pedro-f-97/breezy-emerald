@@ -14,6 +14,16 @@ Each entry includes:
 
 ## 2026-12-04
 
+### Gameplay — Added
+
+- Enabled DexNav (`DEXNAV_ENABLED = TRUE`) without search levels
+  (`USE_DEXNAV_SEARCH_LEVELS = FALSE`). Fixed level-0 bonus chances:
+  egg move 25%, Hidden Ability 8%, and IV potential 1★/2★/3★ =
+  12%/8%/3%. The DexNav is granted together with the Pokédex in
+  Professor Birch's lab (`LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex`
+  sets `DN_FLAG_DEXNAV_GET`). Detector mode is not granted, and the
+  save layout is unchanged.
+
 ### Gameplay — Modified
 
 - Enabled `P_CAN_FORGET_HIDDEN_MOVE` (`include/config/pokemon.h`), allowing

@@ -18,3 +18,11 @@ Features implemented but not yet tested in-game and committed:
   - [ ] Without the required badge, the HM still does not work in the overworld (for example, Cut on a tree).
   - [ ] Forgetting Surf from the only Pokémon that knows it is allowed, and Surf can be re-taught afterwards.
   - [ ] Forget Dive while underwater and confirm whether a softlock occurs.
+- [ ] **DexNav — START menu** — after receiving the Pokédex in Birch's lab, the DexNav entry appears in the START menu.
+- [ ] **DexNav — map species GUI** — the GUI shows the species seen on the current map.
+- [ ] **DexNav — search with R** — pressing R starts a search and eventually finds the selected species.
+- [ ] **DexNav — chain** — the chain increases and resets when changing maps.
+- [ ] **DexNav — species without egg moves** — searching a species without egg moves (e.g. Magnemite or Voltorb) does not crash.
+- [ ] **DexNav — Hidden Ability gate** — the Hidden Ability only appears for species already caught.
+- [ ] **DexNav — generated bonuses** — egg move, IVs and held item are applied to the Pokémon found via DexNav.
+- [ ] **DexNav — old save compatibility** — an old save loads correctly with the DexNav enabled.
