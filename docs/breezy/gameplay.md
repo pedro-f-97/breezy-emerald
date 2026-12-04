@@ -19,7 +19,8 @@ Status values follow the definitions in `roadmap.md`.
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
 | DexNav | Include DexNav functionality | Implemented – Untested |
 | Reusable TMs | TMs should be reusable | Implemented – Untested |
-| Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged | Implemented – Untested |
+| Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
+| Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
@@ -119,6 +120,18 @@ is actually being developed or modified.
   Badges and is unaffected by `P_CAN_FORGET_HIDDEN_MOVE`. Field moves
   continue to check `IsFieldMoveUnlocked()`, which requires the badge
   mapped in `gFieldMoveInfo` (`src/field_move.c`).
+- **Generation IV TM list**: `FOREACH_TM` in
+  `include/constants/tms_hms.h` now lists 92 TMs in the official
+  Generation IV order (TM51 Roost … TM92 Trick Room); TM01–TM50 are
+  unchanged. In `FOREACH_HM`, Flash was replaced by Rock Climb, so HM05
+  is Rock Climb and Flash is TM70. The TM/HM pocket was enlarged from 64
+  to 100 slots (`BAG_TMHM_COUNT` in `include/constants/global.h`) so it
+  can hold every TM and HM. This changes the save layout and breaks
+  saves from earlier builds. Item data: `src/data/items.h`
+  (`ITEM_TM_ROOST` … `ITEM_TM_TRICK_ROOM`, `ITEM_HM_ROCK_CLIMB`). See
+  `moves.md` for the full list.
+- **Flash without a badge**: `FIELD_MOVE_FLASH` uses `ALWAYS_UNLOCKED`
+  in `src/field_move.c` (previously the Knuckle Badge).
 - **Last Surf protection**: with `P_CAN_FORGET_HIDDEN_MOVE` enabled,
   `IsLastMonThatKnowsSurf()` (`src/party_menu.c`) no longer blocks the
   Move Deleter from deleting Surf from the only Pokémon that knows it.

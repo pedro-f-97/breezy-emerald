@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Granite Cave 1F Hiker gives TM70 Flash instead of HM05 Flash. See
+  `world.md`.
 - Route 113 Glass Workshop no longer makes the Pretty Chair and Pretty
   Desk; only the five flutes remain. See `world.md`.
 - Route 104 Pretty Petal Flower Shop sells 14 Berries (status-healing,
@@ -68,6 +70,10 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- TM list expanded to TM01–TM92 with official Generation IV numbering;
+  Flash is now TM70 (no badge needed) and Rock Climb takes its place as
+  HM05 (not obtainable yet). TM/HM pocket enlarged to 100 slots; breaks
+  saves from earlier builds. See `moves.md` and `gameplay.md`.
 - The National Pokédex can be completed again: `HasAllMons()` skips
   numbers of disabled species. See `gameplay.md`.
 - The National Pokédex list no longer shows blank entries for the

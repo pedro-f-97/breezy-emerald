@@ -146,3 +146,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The menu lists the five flutes and EXIT only.
   - [ ] Each flute gives the right flute and subtracts the right amount of ash.
   - [ ] EXIT and the B button close the menu with the usual message.
+- [ ] **Generation IV TM list** (new save required) — in-game testing pending.
+  - [ ] A new game starts, saves and loads correctly (TM/HM pocket enlarged to 100 slots).
+  - [ ] The TM/HM pocket shows TM numbers 01–92 with two digits and the HMs after the TMs.
+  - [ ] A new TM (e.g. via the debug menu) shows its move name, description and type in the bag, and can be taught to a compatible Pokémon.
+  - [ ] Existing TM01–TM50 still teach the same moves.
+- [ ] **TM70 Flash** — in-game testing pending.
+  - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
+  - [ ] Flash can be used in Granite Cave without the Knuckle Badge.
+  - [ ] Flash can be forgotten like any other move.

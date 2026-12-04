@@ -285,6 +285,15 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   - New dialogue with a greedy personality ("I don't work for free, kid. Come back with some cash.").
   - Still teaches level-up moves only, to Pokémon in the party or PC.
 
+## Granite Cave
+
+### 1F Hiker (`GraniteCave_1F`)
+
+- **Modified** — gives **TM70 Flash** instead of HM05 Flash. His
+  explanation no longer calls it a hidden move and says no Gym Badge is
+  needed to use it. Uses the same flag as before
+  (`FLAG_RECEIVED_HM_FLASH`).
+
 ## Move Tutors (all Hoenn)
 
 - **Modified** — every Move Tutor charges ¥250 per move and can teach
