@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Slateport City market decoration clerk no longer sells bricks, balloons
+  and mats; the girl who talked about bricks uses her default line. See
+  `world.md`.
 - Fortree City Decoration Shop no longer sells desks and chairs; its NPCs
   have generic dialogue. See `world.md`.
 - Secret Base save data reduced from 20 bases to 1 (`SECRET_BASES_COUNT`),

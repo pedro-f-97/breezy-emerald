@@ -75,8 +75,8 @@ one by one (decision pending for each):
 | Fortree City decoration shop (`FortreeCity_DecorationShop`) | 8 desks, 8 chairs | none | Implemented – Untested: no longer sells anything, generic dialogue (see "Fortree City" below) |
 | Route 113 Glass Workshop (`Route113_GlassWorkshop`) | 3 desks, 3 chairs | none | Pending |
 | Route 104 Pretty Petal Flower Shop | 6 plants | none | Pending |
-| Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Pending |
-| Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Pending |
+| Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Implemented – Untested: no longer sells anything, generic dialogue (see "Slateport City" below) |
+| Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Implemented – Untested: always uses her default line (see "Slateport City" below) |
 | Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Pending |
 | Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Pending |
 | Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none | Pending |
@@ -153,6 +153,24 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   Summit, Navel Rock top, Petalburg City, Petalburg Woods, Routes 105,
   116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
   B2F.
+
+## Slateport City
+
+### Market (`data/maps/SlateportCity/scripts.inc`)
+
+- **Modified** — the decoration clerk (`SlateportCity_EventScript_DecorClerk`)
+  no longer sells anything (he sold 3 bricks, 3 balloons and 8 note mats,
+  which can only be placed in Secret Bases) and no longer requires TM
+  Secret Power. He now says his stall is empty while he waits for new
+  goods to arrive by ship. **Note:** the stall is free for a future use;
+  not yet defined.
+- **Modified** — the girl near the market no longer talks about buying
+  bricks for her decorations after the player has TM Secret Power; she
+  always says her default line ("SLATEPORT is such a wonderful place!").
+- **Unchanged** — the doll clerk (3 dolls) and the TM clerk (TM Hidden
+  Power and TM Secret Power). The shared text
+  `gText_ComeBackWithSecretPower` (`data/event_scripts.s`) is no longer
+  used but was left in place.
 
 ## Fortree City
 

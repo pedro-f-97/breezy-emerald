@@ -128,3 +128,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Watching TV works without errors.
 - [ ] **Fortree City Decoration Shop** — in-game testing pending.
   - [ ] The two clerks, the Pokéfan and the girl show their new text and no shop menu opens.
+- [ ] **Slateport City decoration clerk** — in-game testing pending.
+  - [ ] The decoration clerk shows the new text (before and after receiving TM Secret Power) and no shop menu opens.
+  - [ ] The girl near the market shows her default line, also after receiving TM Secret Power.
+  - [ ] The doll clerk and the TM clerk still work.
