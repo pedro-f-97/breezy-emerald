@@ -16,6 +16,11 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Fishing no longer has a reaction minigame (`I_FISHING_MINIGAME = GEN_2`
+  in `include/config/fishing.h`, previously `GEN_3`): after a bite,
+  pressing A at any time hooks the Pokémon. Base bite chances raised to
+  50% (Old Rod), 75% (Good Rod) and 100% (Super Rod), previously
+  25%/50%/75%, through the new `I_FISHING_CUSTOM_BITE_ODDS` config.
 - Overworld poison now follows Generation IV (`OW_POISON_DAMAGE = GEN_4`
   in `include/config/overworld.h`, previously `GEN_LATEST`): poisoned
   Pokémon lose 1 HP every 4 steps outside battle, and the poison is cured

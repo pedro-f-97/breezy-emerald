@@ -29,6 +29,7 @@ Approved objectives and current implementation status.
 | Reusable TMs | Implemented – Untested | |
 | Reduced HM Restrictions | Implemented – Untested | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements intentionally unchanged |
 | Overworld Poison (Generation IV) | Implemented – Untested | `OW_POISON_DAMAGE = GEN_4`: 1 HP lost every 4 steps; cured at 1 HP, never faints |
+| Easier Fishing | Implemented – Untested | `I_FISHING_MINIGAME = GEN_2`: no reaction minigame; custom bite chances Old/Good/Super Rod = 50%/75%/100% (previously 25%/50%/75%) |
 | Mega Evolution | Deferred | Initially disabled |
 
 ## Content Redesign

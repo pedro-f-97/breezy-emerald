@@ -53,3 +53,5 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A poisoned Pokémon loses 1 HP every 4 steps outside battle, with the screen flash.
   - [ ] At 1 HP, the message "… survived the poisoning. The poison faded away!" appears and the poison is cured.
   - [ ] The Pokémon does not faint and the player does not white out, even if the whole party is poisoned.
+- [ ] **Easier fishing** (`I_FISHING_MINIGAME = GEN_2`) — after "Oh! A bite!", waiting a few seconds and then pressing A still hooks the Pokémon, with no extra rounds; pressing A during the dots does not cancel fishing.
+- [ ] **Fishing bite chances** (`I_FISHING_CUSTOM_BITE_ODDS = TRUE`) — the Super Rod always gets a bite on a map with fishing encounters; the Old Rod and Good Rod get bites noticeably more often than before (about 1 in 2 and 3 in 4).

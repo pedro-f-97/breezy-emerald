@@ -21,6 +21,7 @@ Status values follow the definitions in `roadmap.md`.
 | Reusable TMs | TMs should be reusable | Implemented – Untested |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged | Implemented – Untested |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
+| Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Mega Evolution | Disabled initially | Deferred |
 
 ## Design Constraints
@@ -146,3 +147,16 @@ is actually being developed or modified.
   poisoning. The poison faded away!" is shown (`src/strings.c`). Pokémon
   never faint from overworld poison and lose no friendship. No damage is
   dealt inside Secret Bases. In-battle poison is unaffected.
+- **Fishing**: `I_FISHING_MINIGAME` set to `GEN_2` in
+  `include/config/fishing.h` (previously `GEN_3`). After casting, the
+  dots appear as before, but pressing A during them no longer cancels the
+  attempt. When a Pokémon bites ("Oh! A bite!"), there is no time limit
+  and no extra rounds: pressing A at any moment hooks the Pokémon
+  (`Fishing_APressNoMinigame()` in `src/fishing.c`). Base bite chances
+  were raised through new configs in `include/config/fishing.h`:
+  `I_FISHING_CUSTOM_BITE_ODDS = TRUE` makes the game ignore
+  `I_FISHING_BITE_ODDS` and use `I_FISHING_OLD_ROD_ODDS` = 50%,
+  `I_FISHING_GOOD_ROD_ODDS` = 75% and `I_FISHING_SUPER_ROD_ODDS` = 100%
+  (previously 25%/50%/75% with `I_FISHING_BITE_ODDS = GEN_LATEST`).
+  A lead Pokémon with Suction Cups or Sticky Hold still doubles the
+  chance, capped at 100%. The other fishing boosts remain disabled.
