@@ -44,6 +44,7 @@ Approved objectives and current implementation status.
 | Area | Status | Notes |
 |------|--------|-------|
 | Wild Encounters (all routes/areas) | Planned | Redesign encounter tables |
+| New Hoenn Regional Pokédex | Planned | Rebuild the Hoenn Pokédex with the Gen I–VI species available in Hoenn, numbered consecutively, as part of the wild encounter redesign. The National Pokédex keeps the official numbers |
 | In-Game Trades and Fossils | Planned | Expanded to provide Pokémon from other generations |
 | Evolution Item Availability | Planned | 10 held-item evolution items have no Hoenn source and Metal Coat is wild-only (see `pokemon.md`). Plan: some placed in the world, the rest sold in a shop (locations not yet defined) |
 | Hidden Items Made Visible | Implemented – Untested | 111 hidden items converted to visible items (Trick House Nugget kept hidden); non-Poké Ball ground items use Birch's bag sprite; Dowsing Machine no longer given on Route 110 |
