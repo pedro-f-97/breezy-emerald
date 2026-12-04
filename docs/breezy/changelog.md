@@ -62,6 +62,12 @@ Each entry includes:
 
 ### Pokémon — Modified
 
+- Held-item trade evolution items (King's Rock, Metal Coat, Dragon Scale,
+  Up-Grade, Dubious Disc, Protector, Electirizer, Magmarizer, Reaper
+  Cloth, Prism Scale, Deep Sea Tooth/Scale, Sachet, Whipped Dream) and
+  the Oval Stone, Razor Claw and Razor Fang can be used from the Bag to
+  evolve (`I_USE_EVO_HELD_ITEMS_FROM_BAG = TRUE`). Before, these
+  evolutions needed a trade. See `pokemon.md`.
 - Later-generation evolutions simplified: Ursaluna and Wyrdeer also
   evolve at level 36; Kingambit also evolves by using a Leader's Crest
   (now usable from the Bag); Annihilape evolves by leveling up while

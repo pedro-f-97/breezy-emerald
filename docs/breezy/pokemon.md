@@ -121,10 +121,14 @@ unless stated otherwise.
 - Leader's Crest and Black Augurite are not yet obtainable in Hoenn (see
   the item table below).
 
-### Trade evolutions with a held item (unchanged)
+### Trade evolutions with a held item (Implemented – Untested)
 
-These already evolve by using the item from the Bag, in addition to
-trading while holding it: Poliwhirl → Politoed and Slowpoke → Slowking
+`I_USE_EVO_HELD_ITEMS_FROM_BAG = TRUE` (`include/config/item.h`; was
+`FALSE`). These Pokémon now evolve by using the item from the Bag on
+them, like an evolution stone, in addition to trading while holding it.
+The item-use evolution entries already existed in the species data, but
+with the config off the items could not be used from the Bag, so these
+evolutions required a trade: Poliwhirl → Politoed and Slowpoke → Slowking
 (King's Rock), Onix → Steelix and Scyther → Scizor (Metal Coat),
 Rhydon → Rhyperior (Protector), Seadra → Kingdra (Dragon Scale),
 Electabuzz → Electivire (Electirizer), Magmar → Magmortar (Magmarizer),
@@ -133,6 +137,12 @@ Feebas → Milotic (Prism Scale; also high Beauty), Dusclops → Dusknoir
 (Reaper Cloth), Clamperl → Huntail / Gorebyss (Deep Sea Tooth / Deep Sea
 Scale), Spritzee → Aromatisse (Sachet) and Swirlix → Slurpuff (Whipped
 Dream).
+
+The same config also lets these level-up-while-holding items be used
+from the Bag, with the same time-of-day condition: Happiny → Chansey
+(Oval Stone, day), Sneasel → Weavile (Razor Claw, night) and Gligar →
+Gliscor (Razor Fang, night). The items can still be given to a Pokémon
+to hold.
 
 #### Item availability in Hoenn (verified in the code)
 

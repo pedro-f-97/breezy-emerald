@@ -171,3 +171,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Scott's House streak rewards** (needs Battle Tower win streaks) — in-game testing pending.
   - [ ] After 50 wins in a row, Scott gives a Pearl String; after 100 wins in a row, a Big Nugget.
   - [ ] Each reward is given only once.
+- [ ] **Held-item evolutions from the Bag** (`I_USE_EVO_HELD_ITEMS_FROM_BAG = TRUE`) — in-game testing pending.
+  - [ ] Using a Metal Coat on an Onix (e.g. via the debug menu) evolves it into Steelix.
+  - [ ] Using a Razor Fang on a Gligar evolves it only at night.
+  - [ ] A Metal Coat can still be given to a Pokémon to hold.
