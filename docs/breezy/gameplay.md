@@ -16,7 +16,7 @@ Status values follow the definitions in `roadmap.md`.
 | Night Lighting Effects | Lit windows, lamps and signs at night | Deferred |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI | Planned |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
-| IVs, EVs and Natures | Retain these systems | Implemented – Untested |
+| IVs, EVs and Natures | Retain these systems | Implemented – Validated |
 | DexNav | Include DexNav functionality | Implemented – Untested |
 | Reusable TMs | TMs should be reusable | Implemented – Untested |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged | Implemented – Untested |

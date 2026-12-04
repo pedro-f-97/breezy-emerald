@@ -24,7 +24,7 @@ Approved objectives and current implementation status.
 | Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
 | Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date |
 | Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |
-| IVs, EVs, Natures | Implemented – Untested | IVs/EVs display enabled on summary; Nature display already in base game |
+| IVs, EVs, Natures | Implemented – Validated | IVs/EVs display enabled on summary; Nature display already in base game; tested in-game |
 | DexNav | Implemented – Untested | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged |
 | Reusable TMs | Implemented – Untested | |
 | Reduced HM Restrictions | Implemented – Untested | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements intentionally unchanged |

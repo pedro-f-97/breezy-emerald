@@ -15,28 +15,28 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 ## Features
 
 - [ ] **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — in-game testing pending.
-  - [ ] Using a TM teaches the move and the TM stays in the bag.
+  - ✅ Using a TM teaches the move and the TM stays in the bag.
   - [ ] The TM pocket does not show a quantity for TMs.
   - [ ] TMs cannot be sold.
   - [ ] A Poké Mart shows an already-owned TM as `SOLD OUT`.
-- [ ] **IVs/EVs on Summary Screen** — config enabled; in-game testing pending.
-  - [ ] Skills page cycles STATS → IVs → EVs with A.
-  - [ ] IVs show numeric values (0–31).
-  - [ ] EVs show numeric values.
-  - [ ] Prompt label changes between STATS, IVs and EVs.
-  - [ ] Cycle works for party Pokémon.
-  - [ ] Cycle works for PC/Box Pokémon.
-  - [ ] Adversary team sheet still hides IVs/EVs (shows ? / ???).
-  - [ ] Info page trainer memo shows the Nature name (e.g. "Adamant nature").
+- ✅ **IVs/EVs on Summary Screen** — config enabled; tested in-game.
+  - ✅ Skills page cycles STATS → IVs → EVs with A.
+  - ✅ IVs show numeric values (0–31).
+  - ✅ EVs show numeric values.
+  - ✅ Prompt label changes between STATS, IVs and EVs.
+  - ✅ Cycle works for party Pokémon.
+  - ✅ Cycle works for PC/Box Pokémon.
+  - ✅ Adversary team sheet still hides IVs/EVs (shows ? / ???).
+  - ✅ Info page trainer memo shows the Nature name (e.g. "Adamant nature").
 - [ ] **HM replacement when learning moves** (`P_CAN_FORGET_HIDDEN_MOVE = TRUE`) — in-game testing pending.
-  - [ ] A Pokémon with 4 moves, one of them an HM, learns a move by level-up or TM and the HM can be selected in the forget-move prompt.
+  - ✅ A Pokémon with 4 moves, one of them an HM, learns a move by level-up or TM and the HM can be selected in the forget-move prompt.
   - [ ] The forgotten HM disappears from that Pokémon's field-move menu and can be re-taught with the HM from the bag.
   - [ ] Without the required badge, the HM still does not work in the overworld (for example, Cut on a tree).
   - [ ] Forgetting Surf from the only Pokémon that knows it is allowed, and Surf can be re-taught afterwards.
   - [ ] Forget Dive while underwater and confirm whether a softlock occurs.
-- [ ] **DexNav — START menu** — after receiving the Pokédex in Birch's lab, the DexNav entry appears in the START menu.
-- [ ] **DexNav — map species GUI** — the GUI shows the species seen on the current map.
-- [ ] **DexNav — search with R** — pressing R starts a search and eventually finds the selected species.
+- ✅ **DexNav — START menu** — after receiving the Pokédex in Birch's lab, the DexNav entry appears in the START menu.
+- ✅ **DexNav — map species GUI** — the GUI shows the species seen on the current map.
+- ✅ **DexNav — search with R** — pressing R starts a search and eventually finds the selected species.
 - [ ] **DexNav — chain** — the chain increases and resets when changing maps.
 - [ ] **DexNav — species without egg moves** — searching a species without egg moves (e.g. Magnemite or Voltorb) does not crash.
 - [ ] **DexNav — Hidden Ability gate** — the Hidden Ability only appears for species already caught.
@@ -44,4 +44,4 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
 - [ ] **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
 - [ ] **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
-- [ ] **DexNav — old save compatibility** — an old save loads correctly with the DexNav enabled.
+- ✅ **DexNav — old save compatibility** — an old save loads correctly with the DexNav enabled.
