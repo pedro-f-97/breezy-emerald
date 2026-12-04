@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-04
 
+### Pokémon — Modified
+
+- Trade evolutions without a held item now also happen at level 36
+  (`P_TRADE_EVO_LEVEL` in `include/config/pokemon.h`): Kadabra, Machoke,
+  Graveler, Haunter, Boldore, Gurdurr, Karrablast, Shelmet, Phantump and
+  Pumpkaboo. Trade and Linking Cord methods were kept. See `pokemon.md`.
+
 ### Gameplay — Modified
 
 - The Set battle style is now mandatory (new config

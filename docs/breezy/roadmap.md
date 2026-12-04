@@ -23,7 +23,7 @@ Approved objectives and current implementation status.
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
 | Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
 | Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species included with simplified methods (see `pokemon.md`) |
-| Trade Evolutions by Level | Planned | Single global level, not yet defined |
+| Trade Evolutions by Level | Implemented – Untested | Trade-only evolutions also evolve at level 36 (`P_TRADE_EVO_LEVEL`); held-item trade evolutions keep the item-use method (see `pokemon.md`) |
 | Mandatory Set Battle Style | Implemented – Untested | `B_FORCE_SET_STYLE = TRUE`; Options menu locked to SET |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | Move Reminder: ¥500 per move, NPC only (summary-screen relearner disabled). Move Tutors: ¥250 per move, reusable |
 | No Item Use in Trainer Battles | Implemented – Untested | Player: Bag disabled in trainer battles (`B_NO_BAG_AGAINST_TRAINERS = TRUE`); Bag still available in wild battles. Trainers: bag items disabled (`B_NO_TRAINER_ITEMS = TRUE`); held items unaffected |

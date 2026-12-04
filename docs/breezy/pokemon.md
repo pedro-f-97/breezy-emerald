@@ -13,10 +13,53 @@ Records Pokémon species changes: availability, encounter locations/methods, spe
   (e.g. Annihilape, Kingambit, Farigiraf, Ursaluna, Dudunsparce). Their
   evolution methods will be simplified case by case; each change must be
   recorded here with the original and new method.
-- **Trade evolutions become level-up evolutions** at a single global
-  level. The level is not yet defined.
+- **Trade evolutions without a held item become level-up evolutions** at
+  a single global level: 36 (`P_TRADE_EVO_LEVEL` in
+  `include/config/pokemon.h`). See "Evolution Changes" below.
+- **Trade evolutions with a held item** keep their existing alternative:
+  using the item on the Pokémon from the Bag (`EVO_ITEM`, already
+  provided by pokeemerald-expansion). No level-up method is added,
+  because several of them are branches (Poliwhirl, Slowpoke, Clamperl).
+  The items must be made obtainable during the world redesign.
 - **Starters unchanged**: Treecko, Torchic and Mudkip.
 - **In-game trades and fossils** will be expanded to provide Pokémon from
   other generations. Details not yet defined.
+
+## Evolution Changes
+
+### Trade evolutions → level 36 (Implemented – Untested)
+
+A level-up evolution at `P_TRADE_EVO_LEVEL` (36) was added as the first
+entry of each evolution list. The original methods (trade, and the
+Linking Cord where it existed) were kept; the Linking Cord is not
+obtainable in Hoenn.
+
+| Species | Evolves into | Original method | New method |
+|---|---|---|---|
+| Kadabra | Alakazam | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Machoke | Machamp | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Graveler | Golem | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Haunter | Gengar | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Boldore | Gigalith | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Gurdurr | Conkeldurr | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Karrablast | Escavalier | Trade for a Shelmet | Level 36 (trade kept) |
+| Shelmet | Accelgor | Trade for a Karrablast | Level 36 (trade kept) |
+| Phantump | Trevenant | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Pumpkaboo (all 4 sizes) | Gourgeist (same size) | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+
+Graveler's Alolan form is not changed (regional forms are excluded).
+
+### Trade evolutions with a held item (unchanged)
+
+These already evolve by using the item from the Bag, in addition to
+trading while holding it: Poliwhirl → Politoed and Slowpoke → Slowking
+(King's Rock), Onix → Steelix and Scyther → Scizor (Metal Coat),
+Rhydon → Rhyperior (Protector), Seadra → Kingdra (Dragon Scale),
+Electabuzz → Electivire (Electirizer), Magmar → Magmortar (Magmarizer),
+Porygon → Porygon2 (Up-Grade), Porygon2 → Porygon-Z (Dubious Disc),
+Feebas → Milotic (Prism Scale; also high Beauty), Dusclops → Dusknoir
+(Reaper Cloth), Clamperl → Huntail / Gorebyss (Deep Sea Tooth / Deep Sea
+Scale), Spritzee → Aromatisse (Sachet) and Swirlix → Slurpuff (Whipped
+Dream). Item availability in Hoenn is not yet verified.
 
 *No species entries recorded yet.*

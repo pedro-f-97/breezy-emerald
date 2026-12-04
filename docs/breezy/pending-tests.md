@@ -79,3 +79,4 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] When an opposing trainer's Pokémon faints, the game does not ask "Will you change Pokémon?".
   - [ ] In the Options menu, BATTLE STYLE shows SET and pressing left/right does not change it.
   - [ ] An old save that had SHIFT selected also battles in Set style.
+- [ ] **Trade evolutions at level 36** (`P_TRADE_EVO_LEVEL = 36`) — a Kadabra (or another species from the table in `pokemon.md`) evolves when it reaches level 36, and the Pokédex/summary shows no errors; a Graveler at level 35 does not evolve.
