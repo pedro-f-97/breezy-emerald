@@ -74,7 +74,7 @@ one by one (decision pending for each):
 |---|---|---|---|
 | Fortree City decoration shop (`FortreeCity_DecorationShop`) | 8 desks, 8 chairs | none | Implemented – Untested: no longer sells anything, generic dialogue (see "Fortree City" below) |
 | Route 113 Glass Workshop (`Route113_GlassWorkshop`) | 3 desks, 3 chairs | none | Pending |
-| Route 104 Pretty Petal Flower Shop | 6 plants | none | Pending |
+| Route 104 Pretty Petal Flower Shop | 6 plants | none | Implemented – Untested: sells 14 Berries instead (see "Route 104" below) |
 | Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Implemented – Untested: no longer sells anything, generic dialogue (see "Slateport City" below) |
 | Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Implemented – Untested: always uses her default line (see "Slateport City" below) |
 | Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Implemented – Untested: poster and mat counters no longer sell anything; dolls and cushions kept (see "Lilycove City" below) |
@@ -153,6 +153,25 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   Summit, Navel Rock top, Petalburg City, Petalburg Woods, Routes 105,
   116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
   B2F.
+
+## Route 104
+
+### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
+
+- **Modified** — the shop owner now sells Berries instead of 6 plant
+  decorations (which can only be placed in Secret Bases). As before, she
+  only sells after the player has met her and has the third Gym Badge.
+  Stock (regular `pokemart`, item prices from `src/data/items.h`: ¥20
+  each with `I_BERRY_PRICE = GEN_7` in `include/config/item.h`):
+  - Status-healing: Cheri, Chesto, Pecha, Rawst, Aspear, Persim.
+  - Basic recovery: Oran (HP), Leppa (PP).
+  - EV-reducing: Pomeg (HP), Kelpsy (Attack), Qualot (Defense), Hondew
+    (Sp. Atk), Grepa (Sp. Def), Tamato (Speed).
+- Sitrus, Lum, pinch Berries and other battle Berries are deliberately
+  not sold (approved), so they stay rewards and are not cheap to stock
+  up on.
+- **Unchanged** — the Berry explanation, the Wailmer Pail girl and the
+  daily random Berry girl.
 
 ## Lilycove City
 

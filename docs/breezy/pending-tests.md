@@ -139,3 +139,6 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Lilycove Department Store Rooftop** (needs the Lilycove clear-out sale PokéNews) — in-game testing pending.
   - [ ] During the sale, the sale woman shows the sold-out text and no shop menu opens.
   - [ ] The vending machine still works.
+- [ ] **Route 104 flower shop Berries** — in-game testing pending.
+  - [ ] After meeting the owner and getting the third Gym Badge, she opens a shop with the 14 Berries at ¥20 each.
+  - [ ] Bought Berries go to the Berries pocket and can be used (e.g. an EV-reducing Berry lowers EVs).
