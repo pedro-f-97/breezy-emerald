@@ -44,4 +44,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
 - [ ] **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
 - [ ] **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
+- [ ] **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
+- [ ] **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
+- [ ] **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.
+- [ ] **DexNav — running/biking still flees** — running or biking within 4 tiles still shows "The Pokémon got away! Try moving more slowly."
 - ✅ **DexNav — old save compatibility** — an old save loads correctly with the DexNav enabled.

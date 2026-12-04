@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-04
 
+### Gameplay — Modified
+
+- Relaxed DexNav search rules (`include/config/dexnav.h`,
+  `src/dexnav.c`): `DEXNAV_TIMEOUT` raised from 15 to 60 seconds; new
+  configs `DEXNAV_REQUIRE_CREEPING = FALSE` (holding A to creep near the
+  Pokémon is no longer required) and `DEXNAV_MONS_CAN_MOVE = FALSE`
+  (Pokémon no longer move to a new spot, or flee, in caves and on water).
+  Running or biking within 4 tiles still makes the Pokémon flee.
+
 ### Gameplay — Added
 
 - Enabled DexNav (`DEXNAV_ENABLED = TRUE`) without search levels

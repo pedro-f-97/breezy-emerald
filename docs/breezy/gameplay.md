@@ -124,3 +124,16 @@ is actually being developed or modified.
   and `SEARCH 0` header labels remain visible because they are baked into
   the GUI art (`graphics/dexnav/gui_tiles.png` and `gui_tilemap.bin`),
   not drawn by code.
+- **DexNav search rules**: approaching the Pokémon was made easier
+  through `include/config/dexnav.h`. `DEXNAV_TIMEOUT` was raised from 15
+  to 60 seconds. Two new configs, both `FALSE`, gate rules in
+  `OnStep_DexNavSearch()` (`src/dexnav.c`):
+  `DEXNAV_REQUIRE_CREEPING` (when `TRUE`, the Pokémon flees if the player
+  is within `CREEPING_PROXIMITY` = 2 tiles without holding A to creep)
+  and `DEXNAV_MONS_CAN_MOVE` (when `TRUE`, in caves and on water the
+  Pokémon moves to a new spot up to 2 times as the player gets close, and
+  flees if no spot is found). Holding A still makes the player creep, but
+  it is no longer required. Unchanged rules: the Pokémon still flees if
+  the player runs or bikes within `SNEAKING_PROXIMITY` = 4 tiles, if the
+  search exceeds the timeout, and the signal is lost beyond
+  `MAX_PROXIMITY` = 20 tiles.

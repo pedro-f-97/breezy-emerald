@@ -12,9 +12,11 @@
 #define DN_VAR_STEP_COUNTER           VAR_UNUSED_0x40FF // Steps for finding hidden Pokémon
 
 // Search parameters
-#define DEXNAV_TIMEOUT                  15  // 15 seconds is the time out. Max of 1092 seconds allowed
+#define DEXNAV_TIMEOUT                  60  // 60 seconds is the time out. Max of 1092 seconds allowed
 #define SNEAKING_PROXIMITY              4   // Tile amount
 #define CREEPING_PROXIMITY              2
+#define DEXNAV_REQUIRE_CREEPING         FALSE // If TRUE, the Pokémon flees when the player is within CREEPING_PROXIMITY tiles without holding A to creep
+#define DEXNAV_MONS_CAN_MOVE            FALSE // If TRUE, in caves and on water the Pokémon moves to a new spot (up to 2 times) when the player gets close, and flees if no spot is found
 #define MAX_PROXIMITY                   20
 
 #define DEXNAV_CHAIN_MAX                100 // maximum chain value
