@@ -21,6 +21,7 @@ Status values follow the definitions in `roadmap.md`.
 | Reusable TMs | TMs should be reusable | Implemented – Untested |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
+| Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; needs climbable walls in the maps | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
@@ -132,6 +133,15 @@ is actually being developed or modified.
   `moves.md` for the full list.
 - **Flash without a badge**: `FIELD_MOVE_FLASH` uses `ALWAYS_UNLOCKED`
   in `src/field_move.c` (previously the Knuckle Badge).
+- **Rock Climb as a field move**: `OW_ROCK_CLIMB_FIELD_MOVE = TRUE`
+  (`include/config/overworld.h`). With it enabled, `FIELD_MOVE_ROCK_CLIMB`
+  uses `BADGE_UNLOCK` with the Knuckle Badge (`FLAG_BADGE02_GET`) in
+  `src/field_move.c`; the pokeemerald-expansion default was
+  `ALWAYS_UNLOCKED`. The climbing field effect and the interaction check
+  (`MB_ROCK_CLIMB` metatiles, `src/field_control_avatar.c`) come from
+  pokeemerald-expansion. No tileset has metatiles with the
+  `MB_ROCK_CLIMB` behavior yet, so Rock Climb cannot be used anywhere
+  until climbable walls are created and placed in the maps.
 - **Last Surf protection**: with `P_CAN_FORGET_HIDDEN_MOVE` enabled,
   `IsLastMonThatKnowsSurf()` (`src/party_menu.c`) no longer blocks the
   Move Deleter from deleting Surf from the only Pokémon that knows it.

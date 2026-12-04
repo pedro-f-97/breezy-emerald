@@ -16,6 +16,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Dewford Town: Scott appears outside the Gym after Brawly is defeated
+  and gives HM05 Rock Climb. Brawly's badge text mentions Rock Climb
+  instead of Flash. See `world.md`.
 - Granite Cave 1F Hiker gives TM70 Flash instead of HM05 Flash. See
   `world.md`.
 - Route 113 Glass Workshop no longer makes the Pretty Chair and Pretty
@@ -70,6 +73,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Rock Climb enabled as a field move (`OW_ROCK_CLIMB_FIELD_MOVE`),
+  unlocked by the Knuckle Badge. No map has climbable walls yet. See
+  `gameplay.md`.
 - TM list expanded to TM01–TM92 with official Generation IV numbering;
   Flash is now TM70 (no badge needed) and Rock Climb takes its place as
   HM05 (not obtainable yet). TM/HM pocket enlarged to 100 slots; breaks

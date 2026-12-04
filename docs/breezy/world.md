@@ -285,6 +285,30 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   - New dialogue with a greedy personality ("I don't work for free, kid. Come back with some cash.").
   - Still teaches level-up moves only, to Pokémon in the party or PC.
 
+## Dewford Town
+
+### Scott (`data/maps/DewfordTown`)
+
+- **Added** — Scott stands outside the Dewford Gym at (10, 18), facing
+  left, after Brawly is defeated. He congratulates the player on
+  defeating a second Gym, gives **HM05 Rock Climb**
+  (`DewfordTown_EventScript_Scott`), explains it, then walks away and
+  does not return.
+- Visibility: new flag `FLAG_HIDE_DEWFORD_TOWN_SCOTT` (was
+  `FLAG_UNUSED_0x264`), set at the start of a new game
+  (`data/scripts/new_game.inc`) and cleared in Brawly's victory script
+  (`DewfordTown_Gym_EventScript_BrawlyDefeated`). It is set again after
+  Scott gives the HM.
+- If the bag is full, Scott keeps standing there and gives the HM when
+  the player talks to him again.
+- This encounter does not increase `VAR_SCOTT_STATE`, so the Battle
+  Point reward at Scott's House in the Battle Frontier is unchanged.
+
+### Gym (`DewfordTown_Gym`)
+
+- **Modified** — after the Knuckle Badge, Brawly says the badge allows
+  using the HM move ROCK CLIMB outside of battle (was FLASH).
+
 ## Granite Cave
 
 ### 1F Hiker (`GraniteCave_1F`)

@@ -20,11 +20,11 @@ by hand.
 
 | HM | Base Emerald | Breezy Emerald | Source | Badge for field use |
 |---|---|---|---|---|
-| HM05 | Flash (Granite Cave 1F Hiker) | Rock Climb | None yet | Not usable in the field (field move disabled) |
+| HM05 | Flash (Granite Cave 1F Hiker) | Rock Climb | Scott, Dewford Town, after Brawly is defeated | Knuckle Badge (Dewford Gym) |
 
-Flash is now TM70 and can be used in the field without any badge.
-Rock Climb took Flash's HM slot; it is not obtainable yet and its field
-move is still disabled (`OW_ROCK_CLIMB_FIELD_MOVE = FALSE`). The other HMs (HM01–HM04, HM06–HM08) are
+Flash is now TM70 and can be used in the field without any badge. Rock
+Climb has no overworld use yet: no Hoenn map has climbable walls (see
+`world.md` and `gameplay.md`). The other HMs (HM01–HM04, HM06–HM08) are
 unchanged.
 
 ### New TMs (TM51–TM92)

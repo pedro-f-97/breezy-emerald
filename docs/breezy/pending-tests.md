@@ -155,3 +155,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.
   - [ ] Flash can be forgotten like any other move.
+- [ ] **HM05 Rock Climb from Scott in Dewford Town** — in-game testing pending.
+  - [ ] Scott is not outside the Dewford Gym before Brawly is defeated.
+  - [ ] After defeating Brawly, the badge text mentions ROCK CLIMB, and Scott is outside the Gym when the player leaves.
+  - [ ] Talking to Scott from each side gives HM05 Rock Climb; he walks away without walking through the player and does not reappear.
+  - [ ] With a full TM/HM pocket (if reachable), Scott shows the full-bag text and gives the HM on a later talk.
+  - [ ] Before the Knuckle Badge, choosing Rock Climb in the party menu shows the "new badge needed" message; after it, it shows "can't use here" (no climbable walls exist yet).
+  - [ ] The Battle Point reward at Scott's House is unchanged (not testable until the Battle Frontier).
