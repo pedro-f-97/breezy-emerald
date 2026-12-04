@@ -23,7 +23,7 @@ Approved objectives and current implementation status.
 | IVs, EVs, Natures | Implemented | IVs/EVs display enabled on summary; Nature display already in base game; awaiting in-game test |
 | DexNav | Planned | |
 | Reusable TMs | Implemented | Code complete, awaiting in-game test |
-| Reduced HM Restrictions | Planned | |
+| Reduced HM Restrictions | Implemented (awaiting in-game test) | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements unchanged |
 | Mega Evolution | Deferred | Initially disabled |
 
 ## Content Redesign

@@ -12,6 +12,17 @@ Each entry includes:
 
 ---
 
+## 2026-12-04
+
+### Gameplay — Modified
+
+- Enabled `P_CAN_FORGET_HIDDEN_MOVE` (`include/config/pokemon.h`), allowing
+  HMs to be replaced when a Pokémon learns a new move through level-up,
+  TM/HM use, evolution, battle learning or the Move Reminder/Tutor. The
+  Move Deleter already allowed deleting HMs. Overworld HM use still requires
+  the corresponding Gym Badge. Deleting Surf from the only Pokémon that
+  knows it is no longer blocked.
+
 ## 2026-12-03
 
 ### Gameplay — Modified
