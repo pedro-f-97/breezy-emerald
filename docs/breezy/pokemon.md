@@ -60,6 +60,37 @@ Porygon → Porygon2 (Up-Grade), Porygon2 → Porygon-Z (Dubious Disc),
 Feebas → Milotic (Prism Scale; also high Beauty), Dusclops → Dusknoir
 (Reaper Cloth), Clamperl → Huntail / Gorebyss (Deep Sea Tooth / Deep Sea
 Scale), Spritzee → Aromatisse (Sachet) and Swirlix → Slurpuff (Whipped
-Dream). Item availability in Hoenn is not yet verified.
+Dream).
+
+#### Item availability in Hoenn (verified in the code)
+
+Sources checked: map scripts, item balls and hidden items in Hoenn maps
+(Kanto/FRLG maps excluded), Poké Marts, the Battle Frontier Exchange
+Service Corner, and wild held items (`itemRare` in the species data) for
+species with Hoenn wild encounters. A wild Pokémon holds its `itemRare`
+item 5% of the time (20% with a lead Pokémon whose ability boosts held
+items, such as Compound Eyes; `src/pokemon.c`).
+
+| Item | Evolution | Hoenn sources |
+|---|---|---|
+| King's Rock | Politoed, Slowking | Mossdeep City boy (one-time gift, `MossdeepCity_EventScript_KingsRockBoy`); Battle Frontier Exchange Service Corner (64 BP); wild Hariyama, Victory Road (5%) |
+| Metal Coat | Steelix, Scizor | Wild only: Magnemite and Magneton, New Mauville; Skarmory, Route 113 (5%) |
+| Deep Sea Tooth | Huntail | Captain Stern, Slateport Harbor (one-time, choose Tooth **or** Scale for the Scanner); wild Carvanha and Sharpedo (5%) |
+| Deep Sea Scale | Gorebyss | Captain Stern, Slateport Harbor (same one-time choice); wild Chinchou and Relicanth, underwater Routes 124/126 (5%) |
+| Dragon Scale | Kingdra | **Not obtainable** (only Kanto sources) |
+| Electirizer | Electivire | **Not obtainable** (only Kanto sources) |
+| Magmarizer | Magmortar | **Not obtainable** (only Kanto sources) |
+| Protector | Rhyperior | **Not obtainable** |
+| Up-Grade | Porygon2 | **Not obtainable** |
+| Dubious Disc | Porygon-Z | **Not obtainable** |
+| Prism Scale | Milotic | **Not obtainable** (Feebas can still evolve with high Beauty) |
+| Reaper Cloth | Dusknoir | **Not obtainable** |
+| Sachet | Aromatisse | **Not obtainable** |
+| Whipped Dream | Slurpuff | **Not obtainable** |
+
+Ten of the fourteen items have no Hoenn source, and Metal Coat is only
+available as a rare wild held item. Plan: place some of them in the world
+and sell the rest in a shop (locations not yet defined), as part of the
+world redesign (`roadmap.md`).
 
 *No species entries recorded yet.*

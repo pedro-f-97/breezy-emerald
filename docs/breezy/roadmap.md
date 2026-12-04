@@ -45,6 +45,7 @@ Approved objectives and current implementation status.
 |------|--------|-------|
 | Wild Encounters (all routes/areas) | Planned | Redesign encounter tables |
 | In-Game Trades and Fossils | Planned | Expanded to provide Pokémon from other generations |
+| Evolution Item Availability | Planned | 10 held-item evolution items have no Hoenn source and Metal Coat is wild-only (see `pokemon.md`). Plan: some placed in the world, the rest sold in a shop (locations not yet defined) |
 | Secret Bases Removal | Planned | Everything except the move Secret Power; frees about 3 KB of save data; breaks old saves |
 | Time-of-Day Wild Encounters | Planned | Enable `OW_TIME_OF_DAY_ENCOUNTERS` as part of the wild encounter redesign |
 | Trainer Teams (all trainers) | Planned | Redesign teams, movesets, AI |
