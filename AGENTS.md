@@ -12,7 +12,7 @@ The project aims to create a modern, challenging and polished reimagining of the
 - Substantially redesign routes, wild encounters, trainers and progression.
 - Use only official Pokémon and official forms.
 - No fakemon, invented types or arbitrary Pokémon stat changes.
-- Pokédex scope: Generations I–VI.
+- Pokédex scope: Generations I–VI. Only the available Pokémon are limited; moves, abilities and mechanics stay up to date.
 - Difficulty should be somewhat higher than the base game.
 - Create difficulty through intelligent teams, movesets, abilities, held items and AI.
 - Avoid excessive levels, grinding and restrictive team requirements.
@@ -73,7 +73,7 @@ Target features:
 
 - Physical/special split.
 - Fairy type.
-- Generation VI moves and abilities.
+- Latest moves and abilities (provided by pokeemerald-expansion).
 - Hidden Abilities.
 - IVs, EVs and natures.
 - DexNav.

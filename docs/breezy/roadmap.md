@@ -7,7 +7,7 @@ Approved objectives and current implementation status.
 - **Planned** — Approved, not yet started
 - **In Progress** — Currently being implemented
 - **Implemented – Untested** — Code complete, not yet tested in-game (see `pending-tests.md`)
-- **Implemented – Validated** — Code complete and verified working in-game
+- **Implemented – Validated** — Code complete and verified working in-game, or provided by pokeemerald-expansion and trusted without project testing
 - **Deferred** — Not planned for now; may be reconsidered later
 
 ---
@@ -16,11 +16,11 @@ Approved objectives and current implementation status.
 
 | Feature | Status | Notes |
 |---------|--------|-------|
-| Physical/Special Split | Implemented – Untested | |
-| Fairy Type | Implemented – Untested | |
-| Generation VI Moves | Planned | |
-| Generation VI Abilities | Planned | |
-| Hidden Abilities | Planned | |
+| Physical/Special Split | Implemented – Validated | Provided by pokeemerald-expansion (`B_PHYSICAL_SPECIAL_SPLIT = GEN_LATEST`); no project changes; trusted without project testing |
+| Fairy Type | Implemented – Validated | Provided by pokeemerald-expansion; no project changes; trusted without project testing |
+| Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (up to Generation IX); intentionally kept, including updated learnsets, stats and abilities (`GEN_LATEST`); trusted without project testing |
+| Pokédex Limited to Generations I–VI | Planned | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date |
+| Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |
 | IVs, EVs, Natures | Implemented – Untested | IVs/EVs display enabled on summary; Nature display already in base game |
 | DexNav | Implemented – Untested | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged |
 | Reusable TMs | Implemented – Untested | |

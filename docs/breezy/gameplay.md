@@ -7,9 +7,10 @@ Status values follow the definitions in `roadmap.md`.
 
 | Feature | Intended Direction | Status |
 |---|---|---|
-| Physical/Special Split | Use move-based categories | Implemented – Untested |
-| Fairy Type | Include the Fairy type | Implemented – Untested |
-| Moves and Abilities | Support content through Generation VI | Planned |
+| Physical/Special Split | Use move-based categories | Implemented – Validated |
+| Fairy Type | Include the Fairy type | Implemented – Validated |
+| Moves and Abilities | Use the latest moves and abilities | Implemented – Validated |
+| Pokédex Scope | Limit available Pokémon to Generations I–VI | Planned |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented – Untested |
 | DexNav | Include DexNav functionality | Implemented – Untested |
@@ -28,6 +29,18 @@ Status values follow the definitions in `roadmap.md`.
 
 Record relevant implementation details only when a feature
 is actually being developed or modified.
+
+- **Features provided by pokeemerald-expansion**: the Physical/Special
+  split (`B_PHYSICAL_SPECIAL_SPLIT = GEN_LATEST` in
+  `include/config/battle.h`) and the Fairy type are part of the base
+  project and required no Breezy Emerald changes. pokeemerald-expansion
+  also includes moves and abilities up to Generation IX, with learnsets,
+  base stats and abilities at their latest official values (`GEN_LATEST`
+  in `include/config/pokemon.h`). These are intentionally kept: only the
+  available Pokémon are limited to Generations I–VI. These features are
+  trusted from the base project and are not tested separately.
+- **Hidden Abilities**: already obtainable through the DexNav (see the
+  DexNav entry below). Other sources are not yet defined.
 
 - **IVs/EVs display (summary screen)**: `P_SUMMARY_SCREEN_IV_EV_INFO`,
   `P_SUMMARY_SCREEN_IV_EV_VALUES` and `P_SUMMARY_SCREEN_IV_EV_TILESET`
