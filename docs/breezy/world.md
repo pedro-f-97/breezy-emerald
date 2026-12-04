@@ -78,7 +78,7 @@ one by one (decision pending for each):
 | Slateport City market decoration clerk (`SlateportCity_EventScript_DecorClerk`) | 6 ornaments (bricks, balloons), 8 mats | none (the separate doll clerk sells 3 dolls) | Implemented – Untested: no longer sells anything, generic dialogue (see "Slateport City" below) |
 | Slateport City girl (`SlateportCity_Text_BuyBricksSoDecorWontGetDirty`) | Talks about buying bricks for decorations | — | Implemented – Untested: always uses her default line (see "Slateport City" below) |
 | Lilycove Department Store 5F | 9 posters, 10 mats | 12 dolls, 9 cushions | Implemented – Untested: poster and mat counters no longer sell anything; dolls and cushions kept (see "Lilycove City" below) |
-| Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Pending |
+| Lilycove Department Store Rooftop | 12 ornaments | 2 dolls | Implemented – Untested: clear-out sale no longer sells anything, generic dialogue (see "Lilycove City" below) |
 | Trick House rewards (`Route110_TrickHouseEntrance`, `Route110_TrickHouseEnd`) | 4 ornaments | none | Pending |
 | Lilycove Museum 2F (reward) | 1 ornament | none | Pending |
 | Battle Frontier, Scott's House | 2 ornaments | none | Pending |
@@ -170,6 +170,19 @@ replaced with the surrounding normal wall, tree or shrub metatile:
 - **Unchanged** — the doll clerk (12 dolls) and the cushion clerk (9
   cushions). The store directory on 1F already calls 5F the
   "POKé DOLL FLOOR".
+
+### Department Store Rooftop (`LilycoveCity_DepartmentStoreRooftop`)
+
+- **Modified** — the clear-out sale woman no longer sells anything (she
+  sold 12 ornaments, which can only be placed in Secret Bases, plus the
+  Wailmer and Rhydon dolls). She still appears only while the Lilycove
+  clear-out sale PokéNews is active on TV, and now says that everything
+  has already sold out. **Note:** this TV-driven sale is free for a
+  future use (for example selling items on sale days); not yet defined.
+- **Unchanged** — the man who talks about the clear-out sale, the TV
+  PokéNews announcing it and the drink vending machine. The Wailmer doll
+  is still given in Sootopolis City (House 6); the Rhydon doll had no
+  other source and is no longer obtainable.
 
 ## Slateport City
 

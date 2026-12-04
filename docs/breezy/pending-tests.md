@@ -136,3 +136,6 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The poster and mat clerks show their new text and no shop menu opens.
   - [ ] The doll and cushion clerks still sell their items.
   - [ ] The woman by the rooftop stairs talks about cushions.
+- [ ] **Lilycove Department Store Rooftop** (needs the Lilycove clear-out sale PokéNews) — in-game testing pending.
+  - [ ] During the sale, the sale woman shows the sold-out text and no shop menu opens.
+  - [ ] The vending machine still works.

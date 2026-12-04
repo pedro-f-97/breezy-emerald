@@ -16,6 +16,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Lilycove Department Store Rooftop clear-out sale no longer sells
+  anything; the sale woman says everything has sold out. See `world.md`.
 - Lilycove Department Store 5F no longer sells posters and mats; dolls
   and cushions are still sold. See `world.md`.
 - Slateport City market decoration clerk no longer sells bricks, balloons
