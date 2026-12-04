@@ -22,8 +22,9 @@ Approved objectives and current implementation status.
 | Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`OW_ENABLE_DNS = TRUE`); overworld tint by time of day; trusted without project testing |
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
 | Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
-| Pokédex Limited to Generations I–VI | Implemented – Untested | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species kept, their evolution methods to be simplified (see `pokemon.md`). Unseen National Pokédex entries after #721 hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`) |
+| Pokédex Limited to Generations I–VI | Implemented – Untested | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species kept, evolution methods simplified (see `pokemon.md`). Unseen National Pokédex entries after #721 hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`) |
 | Trade Evolutions by Level | Implemented – Untested | Trade-only evolutions also evolve at level 36 (`P_TRADE_EVO_LEVEL`); held-item trade evolutions keep the item-use method (see `pokemon.md`) |
+| Later-Generation Evolution Methods | Implemented – Untested | Ursaluna and Wyrdeer at level 36; Kingambit with the Leader's Crest used like a stone; Annihilape by leveling up knowing Rage Fist; Kleavor, Farigiraf and Dudunsparce unchanged (see `pokemon.md`) |
 | Mandatory Set Battle Style | Implemented – Untested | `B_FORCE_SET_STYLE = TRUE`; Options menu locked to SET |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | Move Reminder: ¥500 per move, NPC only (summary-screen relearner disabled). Move Tutors: ¥250 per move, reusable |
 | No Item Use in Trainer Battles | Implemented – Untested | Player: Bag disabled in trainer battles (`B_NO_BAG_AGAINST_TRAINERS = TRUE`); Bag still available in wild battles. Trainers: bag items disabled (`B_NO_TRAINER_ITEMS = TRUE`); held items unaffected |
@@ -46,7 +47,7 @@ Approved objectives and current implementation status.
 | Wild Encounters (all routes/areas) | Planned | Redesign encounter tables |
 | New Hoenn Regional Pokédex | Planned | Rebuild the Hoenn Pokédex with the Gen I–VI species available in Hoenn, numbered consecutively, as part of the wild encounter redesign. The National Pokédex keeps the official numbers |
 | In-Game Trades and Fossils | Planned | Expanded to provide Pokémon from other generations |
-| Evolution Item Availability | Planned | 10 held-item evolution items have no Hoenn source and Metal Coat is wild-only (see `pokemon.md`). Plan: some placed in the world, the rest sold in a shop (locations not yet defined) |
+| Evolution Item Availability | Planned | 10 held-item evolution items, the Leader's Crest and the Black Augurite have no Hoenn source, and Metal Coat is wild-only (see `pokemon.md`). Plan: some placed in the world, the rest sold in a shop (locations not yet defined) |
 | Hidden Items Made Visible | Implemented – Untested | 111 hidden items converted to visible items (Trick House Nugget kept hidden); non-Poké Ball ground items use Birch's bag sprite; Dowsing Machine no longer given on Route 110 |
 | Secret Bases Removal | Planned | Everything except the move Secret Power; frees about 3 KB of save data; breaks old saves |
 | Time-of-Day Wild Encounters | Planned | Enable `OW_TIME_OF_DAY_ENCOUNTERS` as part of the wild encounter redesign |

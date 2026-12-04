@@ -27,6 +27,10 @@ Each entry includes:
 
 ### Pokémon — Modified
 
+- Later-generation evolutions simplified: Ursaluna and Wyrdeer also
+  evolve at level 36; Kingambit also evolves by using a Leader's Crest
+  (now usable from the Bag); Annihilape evolves by leveling up while
+  knowing Rage Fist. See `pokemon.md`.
 - Gigantamax and Tera forms disabled (`P_GIGANTAMAX_FORMS`,
   `P_TERA_FORMS` = `FALSE`), since Dynamax and Terastallization are
   excluded. See `pokemon.md`.

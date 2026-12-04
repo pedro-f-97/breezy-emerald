@@ -107,3 +107,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With every available non-mythical Pokémon caught, the Diploma shows the National Pokédex text.
 - [ ] **Gigantamax and Tera forms disabled** — in-game testing pending.
   - [ ] The game builds, and Pokémon that had a Gigantamax form (e.g. Charizard, Butterfree, Lapras) still appear and battle normally.
+- [ ] **Later-generation evolution methods** (Pokémon and items via the debug menu) — in-game testing pending.
+  - [ ] Ursaring evolves into Ursaluna at level 36.
+  - [ ] Stantler evolves into Wyrdeer at level 36.
+  - [ ] Using a Leader's Crest on Bisharp from the Bag evolves it into Kingambit; on other Pokémon it has no effect.
+  - [ ] Primeape evolves into Annihilape when it levels up knowing Rage Fist (learned at level 35).

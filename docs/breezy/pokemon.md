@@ -43,9 +43,8 @@ Set in `include/config/species_enabled.h`:
 - **Later-generation evolutions kept** (Generation I–VI families):
   Kleavor (Scyther), Wyrdeer (Stantler), Ursaluna (Teddiursa line),
   Annihilape (Primeape), Farigiraf (Girafarig), Dudunsparce (Dunsparce)
-  and Kingambit (Bisharp). Their evolution methods are still the original
-  ones and are planned to be simplified; some cannot currently be met in
-  Hoenn (e.g. Ursaluna requires the Hisui region).
+  and Kingambit (Bisharp). Their evolution methods were simplified where
+  needed (see "Later-generation evolutions" under "Evolution Changes").
 - **Ursaluna Bloodmoon** (a Generation IX form) stays in the code; it has
   no evolution method and is not obtainable.
 - **Excluded as a side effect**: Basculegion (evolves from Hisuian
@@ -93,6 +92,35 @@ obtainable in Hoenn.
 
 Graveler's Alolan form is not changed (regional forms are disabled).
 
+### Later-generation evolutions (Implemented – Untested)
+
+Evolution methods of the later-generation evolutions kept for Generation
+I–VI species. The original methods were kept alongside the new ones
+unless stated otherwise.
+
+| Species | Evolves into | Original method | New method |
+|---|---|---|---|
+| Ursaring | Ursaluna | Use a Peat Block in the Hisui region at night (impossible in Hoenn) | Level 36 (`P_TRADE_EVO_LEVEL`); Peat Block method kept |
+| Stantler | Wyrdeer | Use Psyshield Bash 20 times in battle (impossible: Stantler cannot learn Psyshield Bash) | Level 36 (`P_TRADE_EVO_LEVEL`); original method kept |
+| Bisharp | Kingambit | Level up after defeating 3 Bisharp holding a Leader's Crest | Use a Leader's Crest from the Bag, like an evolution stone; original method kept |
+| Primeape | Annihilape | Level up after using Rage Fist 20 times in battle | Level up while knowing Rage Fist (replaces the original method). Primeape learns Rage Fist at level 35 |
+| Scyther | Kleavor | Use a Black Augurite from the Bag | Unchanged |
+| Girafarig | Farigiraf | Level up while knowing Twin Beam (learned at level 32) | Unchanged |
+| Dunsparce | Dudunsparce | Level up while knowing Hyper Drill (learned at level 32); 1% chance of the Three-Segment form, based on personality value | Unchanged |
+
+- **Leader's Crest** (`src/data/items.h`): changed from an item that
+  cannot be used (`ItemUseOutOfBattle_CannotUse`, `ITEM_USE_BAG_MENU`)
+  to an evolution item used on a party Pokémon
+  (`ItemUseOutOfBattle_EvolutionStone`, `ITEM_USE_PARTY_MENU`). Its
+  description is unchanged.
+- In Bisharp's evolution list the new Leader's Crest entry comes after
+  the original one, because the expansion test
+  `test/battle/evolution_tracker.c` expects the original condition first.
+- `P_TRADE_EVO_LEVEL` (`include/config/pokemon.h`) is shared with the
+  trade evolutions: changing it also changes Ursaluna and Wyrdeer.
+- Leader's Crest and Black Augurite are not yet obtainable in Hoenn (see
+  the item table below).
+
 ### Trade evolutions with a held item (unchanged)
 
 These already evolve by using the item from the Bag, in addition to
@@ -131,9 +159,13 @@ items, such as Compound Eyes; `src/pokemon.c`).
 | Reaper Cloth | Dusknoir | **Not obtainable** |
 | Sachet | Aromatisse | **Not obtainable** |
 | Whipped Dream | Slurpuff | **Not obtainable** |
+| Leader's Crest | Kingambit | **Not obtainable** (Bisharp holds it as `itemRare`, but has no Hoenn encounter) |
+| Black Augurite | Kleavor | **Not obtainable** |
 
-Ten of the fourteen items have no Hoenn source, and Metal Coat is only
-available as a rare wild held item. Plan: place some of them in the world
+Ten of the fourteen held-item trade evolution items have no Hoenn source,
+and Metal Coat is only available as a rare wild held item. The Leader's
+Crest and Black Augurite, used by later-generation evolutions, have no
+Hoenn source either. Plan: place some of them in the world
 and sell the rest in a shop (locations not yet defined), as part of the
 world redesign (`roadmap.md`).
 
