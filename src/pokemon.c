@@ -5288,8 +5288,34 @@ bool32 IsMoveHM(enum Move move)
 
 #undef OR_MOVE_IS_HM
 
+// Breezy Emerald: while underwater, the only party Pokémon that knows Dive
+// cannot forget it, otherwise the player could not surface again.
+static bool32 IsLastPartyMonKnowingDiveUnderwater(enum Move move)
+{
+    u32 i, j, count = 0;
+
+    if (move != MOVE_DIVE || gMapHeader.mapType != MAP_TYPE_UNDERWATER)
+        return FALSE;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        for (j = 0; j < MAX_MON_MOVES; j++)
+        {
+            if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j) == MOVE_DIVE)
+            {
+                count++;
+                break;
+            }
+        }
+    }
+    return count <= 1;
+}
+
 bool32 CannotForgetMove(enum Move move)
 {
+    if (IsLastPartyMonKnowingDiveUnderwater(move))
+        return TRUE;
+
     if (P_CAN_FORGET_HIDDEN_MOVE)
         return FALSE;
 

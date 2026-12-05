@@ -172,6 +172,14 @@ is actually being developed or modified.
   Move Deleter from deleting Surf from the only Pokémon that knows it.
   Players must therefore ensure they can re-teach Surf (the HM remains
   in the bag) or reach a Move Deleter again.
+- **Dive softlock protection**: forgetting Dive while underwater on the
+  only party Pokémon that knows it left the player unable to surface
+  (found in testing). `CannotForgetMove()` in `src/pokemon.c` now returns
+  `TRUE` for Dive when the current map is `MAP_TYPE_UNDERWATER` and at
+  most one party Pokémon knows Dive, so the forget-move prompts (level-up
+  in battle, evolution, TM/HM via the summary screen) show "HM moves
+  can't be forgotten now." Every other case follows
+  `P_CAN_FORGET_HIDDEN_MOVE`.
 - **DexNav**: enabled in `include/config/dexnav.h`
   (`DEXNAV_ENABLED = TRUE`) with `USE_DEXNAV_SEARCH_LEVELS = FALSE`.
   Search level is therefore always 0 and the DexNav uses fixed level-0

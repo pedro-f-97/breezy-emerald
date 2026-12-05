@@ -33,7 +33,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The forgotten HM disappears from that Pokémon's field-move menu and can be re-taught with the HM from the bag.
   - [ ] Without the required badge, the HM still does not work in the overworld (for example, Cut on a tree).
   - ✅ Forgetting Surf from the only Pokémon that knows it is allowed, and Surf can be re-taught afterwards.
-  - ❌ Forget Dive while underwater and confirm whether a softlock occurs. — The player is stuck underwater (no party Pokémon knows Dive, so they cannot surface).
+  - [ ] Retest after fix: underwater, the only party Pokémon that knows Dive cannot forget it ("HM moves can't be forgotten now."), by level-up, TM or evolution; with two Pokémon that know Dive, one of them can forget it. (Previously ❌: forgetting the last Dive underwater left the player stuck.)
 - ✅ **DexNav — START menu** — after receiving the Pokédex in Birch's lab, the DexNav entry appears in the START menu.
 - ✅ **DexNav — map species GUI** — the GUI shows the species seen on the current map.
 - ✅ **DexNav — search with R** — pressing R starts a search and eventually finds the selected species.
