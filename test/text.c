@@ -191,7 +191,6 @@ TEST("Item names fit on Pokemon Storage System")
     {
     case ITEM_UNREMARKABLE_TEACUP:
     case ITEM_MASTERPIECE_TEACUP:
-    case ITEM_TWICE_SPICED_RADISH:
         EXPECT_GT(GetStringWidth(fontId, gItemsInfo[item].name, 0), widthPx);
         break;
     default:

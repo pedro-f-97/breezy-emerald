@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review in progress: Z-Move, Terastal and Dynamax items done; item IDs to be renumbered again at the end. See "Removed items" below |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review in progress: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items done; items for Pokémon outside the Pokédex kept (see "Items kept although out of scope"); item IDs to be renumbered again at the end. See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -364,6 +364,33 @@ is actually being developed or modified.
     Illusion, Dancer, Pickpocket and the trainer slides). Tests of
     Terastallization and Dynamax that do not use these items are
     unchanged.
+  - Mochi (Health, Muscle, Resist, Genius, Clever, Swift and Fresh-Start
+    Mochi), the Legends: Arceus items (Jubilife Muffin, Remedy, Fine
+    Remedy, Superb Remedy, Aux Evasion, Aux Guard, Aux Power, Aux
+    Powerguard, Choice Dumpling, Swap Snack and Twice-Spiced Radish),
+    items only meant to be sold (Pokéshi Doll, Big Bamboo Shoot, Tiny
+    Bamboo Shoot and Strange Souvenir), the Glimmering Charm and Max
+    Honey. None had a source in Hoenn. Their item effects in the engine
+    are kept unused. Tests that only used them were removed (Jubilife
+    Muffin in `test/battle/item_effect/cure_status.c` and
+    `test/battle/hold_effect/berserk_gene.c`, Max Honey in
+    `test/battle/item_effect/revive.c`).
+- **Items kept although out of scope**: items that only serve Pokémon
+  outside the Generation I–VI Pokédex stay in the code, unobtainable,
+  because removing them would mean editing the data of species that are
+  disabled in the game (`P_GEN_7_POKEMON`, `P_GEN_8_POKEMON` and
+  `P_GEN_9_POKEMON` are `FALSE`, but the expansion's test build enables
+  them) and about 25 test files, with no effect on the game. They must
+  not be given a source. They are: the evolution items of Generation
+  VII–IX species (Sweet Apple, Tart Apple, Syrupy Apple, Cracked Pot,
+  Chipped Pot, the 7 Sweets, Metal Alloy, Peat Block, Black Augurite,
+  Auspicious Armor, Malicious Armor, Leader's Crest, Gimmighoul Coin,
+  Unremarkable Teacup, Masterpiece Teacup, Scroll of Darkness, Scroll of
+  Waters), the form items of Generation VII–IX species (the 17
+  Memories, Rusted Sword, Rusted Shield, N-Solarizer, N-Lunarizer, Reins
+  of Unity, the 3 Ogerpon masks, the 4 Nectars, Booster Energy) and the
+  Generation VIII fossils (Fossilized Bird, Fish, Drake and Dino, and
+  the Galarica Twig).
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.

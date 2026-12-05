@@ -57,6 +57,10 @@ Each entry includes:
   Ring, Tera Shards, Tera Orb, Dynamax Band, Wishing Piece, Armorite Ore
   and Dynite Ore). The player can no longer unlock these mechanics. See
   `gameplay.md`.
+- Mochi, the Legends: Arceus items (Jubilife Muffin, Remedies, Aux
+  items, Choice Dumpling, Swap Snack, Twice-Spiced Radish), sell-only
+  items (Pokéshi Doll, Bamboo Shoots, Strange Souvenir), the Glimmering
+  Charm and Max Honey were removed. See `gameplay.md`.
 
 ### World — Modified
 

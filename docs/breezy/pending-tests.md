@@ -209,6 +209,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The game builds.
   - [ ] Battles show no Z-Move, Dynamax or Tera trigger for the player's Pokémon.
   - [ ] Arceus holding a Plate still changes form (e.g. via the debug menu).
+- [ ] **Removed items: Mochi, Legends: Arceus items and others** — in-game testing pending.
+  - [ ] The game builds.
 - [ ] **Item IDs renumbered** (new save required) — in-game testing pending.
   - [ ] A new game starts, saves and loads correctly; the PC's starting Potion is a Potion.
   - [ ] Items bought in a Poké Mart, picked up from the ground and received from NPCs are the right items (e.g. a ground item ball, a TM from a Gym Leader, a Berry from a tree).

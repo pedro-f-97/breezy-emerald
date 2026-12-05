@@ -114,9 +114,6 @@ const u16 gItemIconPalette_SacredAsh[] = INCGFX_U16("graphics/items/icon_palette
 const u32 gItemIcon_SweetHeart[] = INCGFX_U32("graphics/items/icons/sweet_heart.png", ".4bpp.smol");
 const u16 gItemIconPalette_SweetHeart[] = INCGFX_U16("graphics/items/icon_palettes/sweet_heart.pal", ".gbapal");
 
-const u32 gItemIcon_MaxHoney[] = INCGFX_U32("graphics/items/icons/max_honey.png", ".4bpp.smol");
-const u16 gItemIconPalette_MaxHoney[] = INCGFX_U16("graphics/items/icon_palettes/max_honey.pal", ".gbapal");
-
 // Regional Specialties
 
 const u32 gItemIcon_PewterCrunchies[] = INCGFX_U32("graphics/items/icons/pewter_crunchies.png", ".4bpp.smol");
@@ -272,9 +269,6 @@ const u16 gItemIconPalette_Honey[] = INCGFX_U16("graphics/items/icon_palettes/ho
 
 const u32 gItemIcon_OddKeystone[] = INCGFX_U32("graphics/items/icons/odd_keystone.png", ".4bpp.smol");
 const u16 gItemIconPalette_OddKeystone[] = INCGFX_U16("graphics/items/icon_palettes/odd_keystone.pal", ".gbapal");
-
-const u32 gItemIcon_StrangeSouvenir[] = INCGFX_U32("graphics/items/icons/strange_souvenir.png", ".4bpp.smol");
-const u16 gItemIconPalette_StrangeSouvenir[] = INCGFX_U16("graphics/items/icon_palettes/strange_souvenir.pal", ".gbapal");
 
 // Fossils
 
@@ -1484,9 +1478,6 @@ const u16 gItemIconPalette_CatchingCharm[] = INCGFX_U16("graphics/items/icon_pal
 const u32 gItemIcon_ExpCharm[] = INCGFX_U32("graphics/items/icons/exp_charm.png", ".4bpp.smol");
 const u16 gItemIconPalette_ExpCharm[] = INCGFX_U16("graphics/items/icon_palettes/exp_charm.pal", ".gbapal");
 
-const u32 gItemIcon_GlimmeringCharm[] = INCGFX_U32("graphics/items/icons/glimmering_charm.png", ".4bpp.smol");
-const u16 gItemIconPalette_GlimmeringCharm[] = INCGFX_U16("graphics/items/icon_palettes/glimmering_charm.pal", ".gbapal");
-
 // Form-changing Key Items
 
 const u32 gItemIcon_RotomCatalog[] = INCGFX_U32("graphics/items/icons/rotom_catalog.png", ".4bpp.smol");
@@ -1693,9 +1684,6 @@ const u16 gItemIconPalette_LoadedDice[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_AuspiciousArmor[] = INCGFX_U32("graphics/items/icons/auspicious_armor.png", ".4bpp.smol");
 const u16 gItemIconPalette_AuspiciousArmor[] = INCGFX_U16("graphics/items/icon_palettes/auspicious_armor.pal", ".gbapal");
 
-const u32 gItemIcon_BigBambooShoot[] = INCGFX_U32("graphics/items/icons/big_bamboo_shoot.png", ".4bpp.smol");
-const u16 gItemIconPalette_BigBambooShoot[] = INCGFX_U16("graphics/items/icon_palettes/big_bamboo_shoot.pal", ".gbapal");
-
 const u32 gItemIcon_BoosterEnergy[] = INCGFX_U32("graphics/items/icons/booster_energy.png", ".4bpp.smol");
 const u16 gItemIconPalette_BoosterEnergy[] = INCGFX_U16("graphics/items/icon_palettes/booster_energy.pal", ".gbapal");
 
@@ -1716,20 +1704,6 @@ const u16 gItemIconPalette_ScrollOfDarkness[] = INCGFX_U16("graphics/items/icon_
 
 const u32 gItemIcon_ScrollOfWaters[] = INCGFX_U32("graphics/items/icons/scroll_of_waters.png", ".4bpp.smol");
 const u16 gItemIconPalette_ScrollOfWaters[] = INCGFX_U16("graphics/items/icon_palettes/scroll_of_waters.pal", ".gbapal");
-
-const u32 gItemIcon_TinyBambooShoot[] = INCGFX_U32("graphics/items/icons/tiny_bamboo_shoot.png", ".4bpp.smol");
-const u16 gItemIconPalette_TinyBambooShoot[] = INCGFX_U16("graphics/items/icon_palettes/tiny_bamboo_shoot.pal", ".gbapal");
-
-// Mochi
-
-const u32 gItemIcon_Mochi[] = INCGFX_U32("graphics/items/icons/mochi.png", ".4bpp.smol");
-const u16 gItemIconPalette_HealthMochi[] = INCGFX_U16("graphics/items/icon_palettes/health_mochi.pal", ".gbapal");
-const u16 gItemIconPalette_MuscleMochi[] = INCGFX_U16("graphics/items/icon_palettes/muscle_mochi.pal", ".gbapal");
-const u16 gItemIconPalette_ResistMochi[] = INCGFX_U16("graphics/items/icon_palettes/resist_mochi.pal", ".gbapal");
-const u16 gItemIconPalette_GeniusMochi[] = INCGFX_U16("graphics/items/icon_palettes/genius_mochi.pal", ".gbapal");
-const u16 gItemIconPalette_CleverMochi[] = INCGFX_U16("graphics/items/icon_palettes/clever_mochi.pal", ".gbapal");
-const u16 gItemIconPalette_SwiftMochi[] = INCGFX_U16("graphics/items/icon_palettes/swift_mochi.pal", ".gbapal");
-const u16 gItemIconPalette_FreshStartMochi[] = INCGFX_U16("graphics/items/icon_palettes/fresh_start_mochi.pal", ".gbapal");
 
 // Ogerpon masks
 
@@ -1757,34 +1731,3 @@ const u16 gItemIconPalette_BerserkGene[] = INCGFX_U16("graphics/items/icon_palet
 const u32 gItemIcon_FairyFeather[] = INCGFX_U32("graphics/items/icons/fairy_feather.png", ".4bpp.smol");
 const u16 gItemIconPalette_FairyFeather[] = INCGFX_U16("graphics/items/icon_palettes/fairy_feather.pal", ".gbapal");
 
-const u32 gItemIcon_Remedy[] = INCGFX_U32("graphics/items/icons/remedy.png", ".4bpp.smol");
-const u16 gItemIconPalette_Remedy[] = INCGFX_U16("graphics/items/icon_palettes/remedy.pal", ".gbapal");
-
-const u32 gItemIcon_FineRemedy[] = INCGFX_U32("graphics/items/icons/fine_remedy.png", ".4bpp.smol");
-const u16 gItemIconPalette_FineRemedy[] = INCGFX_U16("graphics/items/icon_palettes/fine_remedy.pal", ".gbapal");
-
-const u32 gItemIcon_SuperbRemedy[] = INCGFX_U32("graphics/items/icons/superb_remedy.png", ".4bpp.smol");
-const u16 gItemIconPalette_SuperbRemedy[] = INCGFX_U16("graphics/items/icon_palettes/superb_remedy.pal", ".gbapal");
-
-const u32 gItemIcon_AuxBottle[] = INCGFX_U32("graphics/items/icons/aux_bottle.png", ".4bpp.smol");
-const u16 gItemIconPalette_AuxEvasion[] = INCGFX_U16("graphics/items/icon_palettes/aux_evasion.pal", ".gbapal");
-const u16 gItemIconPalette_AuxGuard[] = INCGFX_U16("graphics/items/icon_palettes/aux_guard.pal", ".gbapal");
-const u16 gItemIconPalette_AuxPower[] = INCGFX_U16("graphics/items/icon_palettes/aux_power.pal", ".gbapal");
-
-const u32 gItemIcon_AuxPowerguard[] = INCGFX_U32("graphics/items/icons/aux_powerguard.png", ".4bpp.smol");
-const u16 gItemIconPalette_AuxPowerguard[] = INCGFX_U16("graphics/items/icon_palettes/aux_powerguard.pal", ".gbapal");
-
-const u32 gItemIcon_ChoiceDumpling[] = INCGFX_U32("graphics/items/icons/choice_dumpling.png", ".4bpp.smol");
-const u16 gItemIconPalette_ChoiceDumpling[] = INCGFX_U16("graphics/items/icon_palettes/choice_dumpling.pal", ".gbapal");
-
-const u32 gItemIcon_JubilifeMuffin[] = INCGFX_U32("graphics/items/icons/jubilife_muffin.png", ".4bpp.smol");
-const u16 gItemIconPalette_JubilifeMuffin[] = INCGFX_U16("graphics/items/icon_palettes/jubilife_muffin.pal", ".gbapal");
-
-const u32 gItemIcon_PokeshiDoll[] = INCGFX_U32("graphics/items/icons/pokeshi_doll.png", ".4bpp.smol");
-const u16 gItemIconPalette_PokeshiDoll[] = INCGFX_U16("graphics/items/icon_palettes/pokeshi_doll.pal", ".gbapal");
-
-const u32 gItemIcon_SwapSnack[] = INCGFX_U32("graphics/items/icons/swap_snack.png", ".4bpp.smol");
-const u16 gItemIconPalette_SwapSnack[] = INCGFX_U16("graphics/items/icon_palettes/swap_snack.pal", ".gbapal");
-
-const u32 gItemIcon_TwiceSpicedRadish[] = INCGFX_U32("graphics/items/icons/twice_spiced_radish.png", ".4bpp.smol");
-const u16 gItemIconPalette_TwiceSpicedRadish[] = INCGFX_U16("graphics/items/icon_palettes/twice_spiced_radish.pal", ".gbapal");

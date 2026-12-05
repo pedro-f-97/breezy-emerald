@@ -681,52 +681,6 @@ SINGLE_BATTLE_TEST("Big Malasada heals a battler from any primary status")
     }
 }
 
-SINGLE_BATTLE_TEST("Jubilife Muffin heals a battler from any primary status")
-{
-    u16 status;
-    PARAMETRIZE { status = STATUS1_SLEEP; }
-    PARAMETRIZE { status = STATUS1_POISON; }
-    PARAMETRIZE { status = STATUS1_BURN; }
-    PARAMETRIZE { status = STATUS1_FREEZE; }
-    PARAMETRIZE { status = STATUS1_PARALYSIS; }
-    PARAMETRIZE { status = STATUS1_TOXIC_POISON; }
-    PARAMETRIZE { status = STATUS1_FROSTBITE; }
-    GIVEN {
-        ASSUME(gItemsInfo[ITEM_JUBILIFE_MUFFIN].battleUsage == EFFECT_ITEM_CURE_STATUS);
-        PLAYER(SPECIES_WOBBUFFET) { Status1(status); }
-        OPPONENT(SPECIES_WYNAUT);
-    } WHEN {
-        TURN { USE_ITEM(player, ITEM_JUBILIFE_MUFFIN, partyIndex: 0); }
-    } SCENE {
-        switch (status)
-        {
-            case STATUS1_SLEEP:
-                MESSAGE("Wobbuffet woke up!");
-                break;
-            case STATUS1_POISON:
-                MESSAGE("Wobbuffet was cured of its poisoning!");
-                break;
-            case STATUS1_BURN:
-                MESSAGE("Wobbuffet's burn was cured!");
-                break;
-            case STATUS1_FREEZE:
-                MESSAGE("Wobbuffet thawed out!");
-                break;
-            case STATUS1_PARALYSIS:
-                MESSAGE("Wobbuffet was cured of paralysis!");
-                break;
-            case STATUS1_TOXIC_POISON:
-                MESSAGE("Wobbuffet was cured of its poisoning!");
-                break;
-            case STATUS1_FROSTBITE:
-                MESSAGE("Wobbuffet's frostbite was cured!");
-                break;
-        }
-    } THEN {
-        EXPECT_EQ(player->status1, STATUS1_NONE);
-    }
-}
-
 SINGLE_BATTLE_TEST("Full Heal, Heal Powder and Local Specialties heal a battler from being confused")
 {
     enum Item item;
@@ -740,7 +694,6 @@ SINGLE_BATTLE_TEST("Full Heal, Heal Powder and Local Specialties heal a battler 
     PARAMETRIZE { item = ITEM_LUMIOSE_GALETTE; }
     PARAMETRIZE { item = ITEM_SHALOUR_SABLE; }
     PARAMETRIZE { item = ITEM_BIG_MALASADA; }
-    PARAMETRIZE { item = ITEM_JUBILIFE_MUFFIN; }
     GIVEN {
         ASSUME(gItemsInfo[item].battleUsage == EFFECT_ITEM_CURE_STATUS);
         PLAYER(SPECIES_WOBBUFFET);
