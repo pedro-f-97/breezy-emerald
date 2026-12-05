@@ -28,7 +28,7 @@ Status values follow the definitions in `roadmap.md`.
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
 | Experience Gain | Keep modern experience rules | Implemented – Validated |
-| Mega Evolution | Restricted to legendary Pokémon (Primal Reversion included); disabled until implemented | Planned |
+| Mega Evolution | Restricted to legendary, sub-legendary and mythical Pokémon (Primal Reversion included); disabled until implemented | Planned |
 
 ## Design Constraints
 
@@ -409,6 +409,19 @@ is actually being developed or modified.
   of Unity, the 3 Ogerpon masks, the 4 Nectars, Booster Energy) and the
   Generation VIII fossils (Fossilized Bird, Fish, Drake and Dino, and
   the Galarica Twig).
+- **Mega Stones of non-legendary Pokémon kept, unobtainable**: Mega
+  Evolution is restricted to legendary, sub-legendary and mythical
+  Pokémon (see "Mega Evolution" below), but the other 84 Mega Stones
+  (Venusaurite to Glimmoranite, every `HOLD_EFFECT_MEGA_STONE` item
+  except Mewtwonite X/Y, Latiasite, Latiosite, Heatranite, Darkranite,
+  Diancite and Zygardite) stay in the code. Removing them would mean
+  editing about 88 Mega form entries in
+  `src/data/pokemon/form_change_tables.h` and deleting or rewriting
+  110 tests (97 of them test Mega Evolution itself or Mega-only
+  abilities such as Parental Bond and Aerilate), for about 24 KB of
+  ROM; the Mega forms themselves would stay in the species data. None
+  has a source in Hoenn. They must not be given a source, and trainers
+  must not hold them.
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.
@@ -538,9 +551,12 @@ is actually being developed or modified.
   reduce grinding, in line with the project's design principles. Trusted
   without project testing.
 - **Mega Evolution**: approved design decisions, not implemented yet.
-  - **Species**: legendary Pokémon only. Mythical Pokémon (e.g. Diancie)
-    are excluded. Within the Generation I–VI scope, this covers Mewtwo
-    (Mega X/Y), Latias, Latios and Rayquaza.
+  - **Species**: legendary, sub-legendary and mythical Pokémon only
+    (revised on 2026-12-05; mythical Pokémon were previously excluded).
+    Within the Generation I–VI scope, the Mega Stones that exist for
+    them are: Mewtwonite X and Y (Mewtwo), Latiasite (Latias), Latiosite
+    (Latios), Heatranite (Heatran), Darkranite (Darkrai), Diancite
+    (Diancie) and Zygardite (Zygarde). Rayquaza needs no stone.
   - **Primal Reversion**: included (Groudon with the Red Orb, Kyogre with
     the Blue Orb).
   - **Mega Ring**: how it is obtained is not yet defined.
@@ -548,7 +564,8 @@ is actually being developed or modified.
     item by default, the legendary comes holding its Mega Stone or Orb.
     Rayquaza needs no stone: it Mega Evolves through Dragon Ascent. Sources
     for the remaining cases are not yet defined.
-  - **Trainers**: may only use Mega Evolution with legendary Pokémon.
+  - **Trainers**: may only use Mega Evolution with legendary,
+    sub-legendary and mythical Pokémon.
     No trainer currently in use has a legendary.
   - **Current state** (verified in the code): Mega Evolution is
     unavailable to the player, because it requires `ITEM_MEGA_RING` in the

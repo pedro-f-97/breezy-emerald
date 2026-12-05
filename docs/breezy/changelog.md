@@ -89,6 +89,9 @@ Each entry includes:
   again in the DexNav GUI. See `gameplay.md`.
 - Fixed a build error caused by the 308-slot TM/HM pocket: the ROM
   header's 8-bit pocket size field now holds 255. See `gameplay.md`.
+- Mega Evolution design: now planned for legendary, sub-legendary and
+  mythical Pokémon (mythicals were previously excluded). The Mega Stones
+  of other Pokémon stay in the code, unobtainable. See `gameplay.md`.
 
 ## 2026-12-04
 
