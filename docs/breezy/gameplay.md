@@ -134,6 +134,45 @@ is actually being developed or modified.
   saves from earlier builds. Item data: `src/data/items.h`
   (`ITEM_TM_ROOST` … `ITEM_TM_TRICK_ROOM`, `ITEM_HM_ROCK_CLIMB`). See
   `moves.md` for the full list.
+- **TM list up to Generation IX**: `FOREACH_TM` continues after TM92 with
+  208 moves from the Generation V–IX TM lists and the Sword/Shield TRs
+  (TM93 Hone Claws … TM300 Upper Hand; see `moves.md`).
+  - Items: pokeemerald-expansion only had item IDs up to TM100.
+    `ITEM_TM101`–`ITEM_TM300` (IDs 874–1073) were added at the end of
+    `enum Item` (`include/constants/items.h`), so no existing item ID
+    changed; `ITEMS_COUNT` is now 1074, which requires the 11-bit held
+    item field (see "Raised engine limits" below). The
+    `ITEM_TM_<MOVE>`/`ITEM_HM_<MOVE>` aliases were moved to the end of the
+    enum, after `ITEM_FIELD_ARROW`, and the TM aliases use a 301-entry
+    number list (`TM_NUMBERS_301`) and an extra recursion level
+    (`RECURSIVELY_2(RECURSIVELY(...))`), because `NUMBERS_256` and a
+    single `RECURSIVELY` stop at 255 entries.
+  - Item data: TM93–TM300 entries in `src/data/items.h` (the placeholder
+    TM93–TM100 entries were replaced), price ¥3000, reusable, with no
+    `description`. `GetItemDescription()` (`src/item.c`) returns, for a
+    TM/HM item without a description, the description of its move,
+    rewrapped with `BreakStringAutomatic()` to 3 lines of 108 pixels (the
+    item description boxes of the Bag, shops and PC). If it does not fit
+    in the normal font, the narrow font is used, then the narrower font
+    (a font control code is added at the start of the text). Based on the
+    font glyph widths, 195 descriptions fit in the normal font, 12 need
+    the narrow font and 1 (Uproar) needs the narrower font; this is an
+    estimate until checked in-game.
+  - The TM/HM pocket was enlarged from 100 to 308 slots
+    (`BAG_TMHM_COUNT`), adding 832 bytes to `SaveBlock1`. Estimated
+    `SaveBlock1` size before this change: 13308 of 15872 bytes (measured
+    with a host compiler, not the GBA toolchain; the build checks the
+    real size with a static assert in `src/save.c`). Breaks saves from
+    earlier builds. The bag item list allocated when the Bag opens
+    (`MAX_POCKET_ITEMS` in `src/item_menu.c`) grows to 309 entries
+    (about 8 KB more heap).
+  - The TM/HM pocket shows TM numbers with three digits (existing
+    behavior of `GetItemNameFromPocket()` when there are 100 or more
+    TMs).
+  - Learnsets are generated at build time
+    (`tools/learnset_helpers/make_teachables.py`); running the script
+    with the new list produced learnsets for the new TMs (e.g. Poochyena
+    can learn Fire Fang, Psychic Fangs and Lash Out by TM).
 - **Flash without a badge**: `FIELD_MOVE_FLASH` uses `ALWAYS_UNLOCKED`
   in `src/field_move.c` (previously the Knuckle Badge).
 - **Rock Climb as a field move**: `OW_ROCK_CLIMB_FIELD_MOVE = TRUE`
@@ -147,7 +186,8 @@ is actually being developed or modified.
   until climbable walls are created and placed in the maps.
 - **Bag pocket capacities**: `enum BagCounts` in
   `include/constants/global.h`. Items 30 → 150, Key Items 30 → 50,
-  Poké Balls 16 → 30, Berries 46 → 70; TMs & HMs stay at 100. Each slot
+  Poké Balls 16 → 30, Berries 46 → 70; TMs & HMs were 100 at the time
+  (now 308, see "TM list up to Generation IX"). Each slot
   is 4 bytes of save data, so the bag grows by 712 bytes in
   `SaveBlock1` (space freed by the Secret Base reduction; the build
   checks the save size with a static assert in `src/save.c`). Breaks

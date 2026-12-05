@@ -165,9 +165,16 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] EXIT and the B button close the menu with the usual message.
 - [ ] **Generation IV TM list** (new save required) — in-game testing pending.
   - [ ] A new game starts, saves and loads correctly (TM/HM pocket enlarged to 100 slots).
-  - [ ] The TM/HM pocket shows TM numbers 01–92 with two digits and the HMs after the TMs.
+  - [ ] The TM/HM pocket shows TM numbers in order and the HMs after the TMs (three digits since the TM list was extended to TM300).
   - [ ] A new TM (e.g. via the debug menu) shows its move name, description and type in the bag, and can be taught to a compatible Pokémon.
   - [ ] Existing TM01–TM50 still teach the same moves.
+- [ ] **TM list up to Generation IX** (new save required) — in-game testing pending.
+  - [ ] The game builds (TM item aliases, held item size assert, save size assert) and a new game starts, saves and loads correctly.
+  - [ ] Via the debug menu, TM93 (Hone Claws), a TM above TM255 (e.g. TM300 Upper Hand) and an HM all appear in the TM/HM pocket with the right number, move name and type colour.
+  - [ ] TM93–TM300 show their move's description in the Bag, wrapped to at most three lines with no text outside the box: a short one (e.g. TM96 Telekinesis), long ones expected to use the narrow font (e.g. TM98 Sludge Wave, TM287 Triple Axel) and TM198 Uproar (expected to use the narrower font). The same TM descriptions also look right in a shop and in the PC item storage.
+  - [ ] A new TM can be taught to a compatible Pokémon (e.g. Poochyena: Fire Fang) and is refused by an incompatible one.
+  - [ ] With many TMs in the pocket (e.g. more than 255 via the debug menu, if possible), scrolling to the end, the cursor position after closing and reopening the Bag, and the Bag in a wild battle all work.
+  - [ ] A Pokémon holding an item with a high ID can be stored in the PC and taken out still holding it (held item field now 11 bits).
 - [ ] **TM70 Flash** — in-game testing pending.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.

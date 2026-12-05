@@ -15,6 +15,8 @@
 #include "battle_pyramid.h"
 #include "battle_pyramid_bag.h"
 #include "graphics.h"
+#include "line_break.h"
+#include "move.h"
 #include "shop_criteria.h"
 #include "constants/battle.h"
 #include "constants/items.h"
@@ -854,9 +856,45 @@ u32 GetItemHoldEffectParam(enum Item itemId)
     return gItemsInfo[SanitizeItemId(itemId)].holdEffectParam;
 }
 
+// Breezy Emerald: TMs without their own description show the description of
+// the move they teach, rewrapped for the item description boxes (Bag, shops,
+// PC), which are 14 tiles wide with the text starting 3 pixels in.
+#define TM_MOVE_DESCRIPTION_WIDTH   108
+#define TM_MOVE_DESCRIPTION_LINES   3
+
+static EWRAM_DATA u8 sTMMoveDescription[256] = {0};
+
+static const u8 *GetTMMoveDescription(enum Item itemId)
+{
+    static const u8 sFonts[] = {FONT_NORMAL, FONT_NARROW, FONT_NARROWER};
+    u8 *str = &sTMMoveDescription[3]; // Room for a font control code.
+    u32 i;
+
+    StringCopy(str, GetMoveDescription(GetItemTMHMMoveId(itemId))); // Move descriptions are well under 250 characters.
+    // Use the first font, from widest to narrowest, that fits the box.
+    for (i = 0; i < ARRAY_COUNT(sFonts); i++)
+    {
+        StripLineBreaks(str);
+        BreakStringAutomatic(str, TM_MOVE_DESCRIPTION_WIDTH, TM_MOVE_DESCRIPTION_LINES, sFonts[i], HIDE_SCROLL_PROMPT);
+        if (CountLineBreaks(str) < TM_MOVE_DESCRIPTION_LINES)
+            break;
+    }
+    if (i == 0)
+        return str;
+    if (i == ARRAY_COUNT(sFonts))
+        i--;
+    sTMMoveDescription[0] = EXT_CTRL_CODE_BEGIN;
+    sTMMoveDescription[1] = EXT_CTRL_CODE_FONT;
+    sTMMoveDescription[2] = sFonts[i];
+    return sTMMoveDescription;
+}
+
 const u8 *GetItemDescription(enum Item itemId)
 {
-    return gItemsInfo[SanitizeItemId(itemId)].description;
+    itemId = SanitizeItemId(itemId);
+    if (gItemsInfo[itemId].description == NULL && gItemsInfo[itemId].pocket == POCKET_TM_HM)
+        return GetTMMoveDescription(itemId);
+    return gItemsInfo[itemId].description;
 }
 
 u8 GetItemImportance(enum Item itemId)

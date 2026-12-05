@@ -142,7 +142,7 @@ enum BagCounts
     BAG_ITEMS_COUNT = 150,     // Breezy Emerald: was 30.
     BAG_KEYITEMS_COUNT = 50,   // Breezy Emerald: was 30.
     BAG_POKEBALLS_COUNT = 30,  // Breezy Emerald: was 16.
-    BAG_TMHM_COUNT = 100, // Breezy Emerald: 92 TMs + 8 HMs. Was 64.
+    BAG_TMHM_COUNT = 308, // Breezy Emerald: 300 TMs + 8 HMs. Was 64.
     BAG_BERRIES_COUNT = 70,    // Breezy Emerald: was 46.
 };
 

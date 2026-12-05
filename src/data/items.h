@@ -13639,88 +13639,2288 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM93] =
+    [ITEM_TM_HONE_CLAWS] =
     {
         .name = ITEM_NAME("TM93"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM94] =
+    [ITEM_TM_PSYSHOCK] =
     {
         .name = ITEM_NAME("TM94"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM95] =
+    [ITEM_TM_VENOSHOCK] =
     {
         .name = ITEM_NAME("TM95"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM96] =
+    [ITEM_TM_TELEKINESIS] =
     {
         .name = ITEM_NAME("TM96"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM97] =
+    [ITEM_TM_SMACK_DOWN] =
     {
         .name = ITEM_NAME("TM97"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM98] =
+    [ITEM_TM_SLUDGE_WAVE] =
     {
         .name = ITEM_NAME("TM98"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM99] =
+    [ITEM_TM_FLAME_CHARGE] =
     {
         .name = ITEM_NAME("TM99"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM100] =
+    [ITEM_TM_LOW_SWEEP] =
     {
         .name = ITEM_NAME("TM100"),
         .price = 3000,
-        .description = COMPOUND_STRING("?????"), // Todo
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ROUND] =
+    {
+        .name = ITEM_NAME("TM101"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ECHOED_VOICE] =
+    {
+        .name = ITEM_NAME("TM102"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ALLY_SWITCH] =
+    {
+        .name = ITEM_NAME("TM103"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SCALD] =
+    {
+        .name = ITEM_NAME("TM104"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SKY_DROP] =
+    {
+        .name = ITEM_NAME("TM105"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_INCINERATE] =
+    {
+        .name = ITEM_NAME("TM106"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_QUASH] =
+    {
+        .name = ITEM_NAME("TM107"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ACROBATICS] =
+    {
+        .name = ITEM_NAME("TM108"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_RETALIATE] =
+    {
+        .name = ITEM_NAME("TM109"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_VOLT_SWITCH] =
+    {
+        .name = ITEM_NAME("TM110"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_STRUGGLE_BUG] =
+    {
+        .name = ITEM_NAME("TM111"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BULLDOZE] =
+    {
+        .name = ITEM_NAME("TM112"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FROST_BREATH] =
+    {
+        .name = ITEM_NAME("TM113"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DRAGON_TAIL] =
+    {
+        .name = ITEM_NAME("TM114"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_WORK_UP] =
+    {
+        .name = ITEM_NAME("TM115"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_WILD_CHARGE] =
+    {
+        .name = ITEM_NAME("TM116"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SNARL] =
+    {
+        .name = ITEM_NAME("TM117"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_INFESTATION] =
+    {
+        .name = ITEM_NAME("TM118"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_NATURE_POWER] =
+    {
+        .name = ITEM_NAME("TM119"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POWER_UP_PUNCH] =
+    {
+        .name = ITEM_NAME("TM120"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DAZZLING_GLEAM] =
+    {
+        .name = ITEM_NAME("TM121"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CONFIDE] =
+    {
+        .name = ITEM_NAME("TM122"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LEECH_LIFE] =
+    {
+        .name = ITEM_NAME("TM123"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BRUTAL_SWING] =
+    {
+        .name = ITEM_NAME("TM124"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SMART_STRIKE] =
+    {
+        .name = ITEM_NAME("TM125"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_AURORA_VEIL] =
+    {
+        .name = ITEM_NAME("TM126"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MEGA_PUNCH] =
+    {
+        .name = ITEM_NAME("TM127"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MEGA_KICK] =
+    {
+        .name = ITEM_NAME("TM128"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PAY_DAY] =
+    {
+        .name = ITEM_NAME("TM129"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FIRE_PUNCH] =
+    {
+        .name = ITEM_NAME("TM130"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ICE_PUNCH] =
+    {
+        .name = ITEM_NAME("TM131"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_THUNDER_PUNCH] =
+    {
+        .name = ITEM_NAME("TM132"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PIN_MISSILE] =
+    {
+        .name = ITEM_NAME("TM133"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MAGICAL_LEAF] =
+    {
+        .name = ITEM_NAME("TM134"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SOLAR_BLADE] =
+    {
+        .name = ITEM_NAME("TM135"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FIRE_SPIN] =
+    {
+        .name = ITEM_NAME("TM136"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SCREECH] =
+    {
+        .name = ITEM_NAME("TM137"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SELF_DESTRUCT] =
+    {
+        .name = ITEM_NAME("TM138"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SNORE] =
+    {
+        .name = ITEM_NAME("TM139"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SCARY_FACE] =
+    {
+        .name = ITEM_NAME("TM140"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ICY_WIND] =
+    {
+        .name = ITEM_NAME("TM141"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CHARM] =
+    {
+        .name = ITEM_NAME("TM142"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_WHIRLPOOL] =
+    {
+        .name = ITEM_NAME("TM143"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BEAT_UP] =
+    {
+        .name = ITEM_NAME("TM144"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SWIFT] =
+    {
+        .name = ITEM_NAME("TM145"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HELPING_HAND] =
+    {
+        .name = ITEM_NAME("TM146"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_REVENGE] =
+    {
+        .name = ITEM_NAME("TM147"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_IMPRISON] =
+    {
+        .name = ITEM_NAME("TM148"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_WEATHER_BALL] =
+    {
+        .name = ITEM_NAME("TM149"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FAKE_TEARS] =
+    {
+        .name = ITEM_NAME("TM150"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SAND_TOMB] =
+    {
+        .name = ITEM_NAME("TM151"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ICICLE_SPEAR] =
+    {
+        .name = ITEM_NAME("TM152"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BOUNCE] =
+    {
+        .name = ITEM_NAME("TM153"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MUD_SHOT] =
+    {
+        .name = ITEM_NAME("TM154"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ROCK_BLAST] =
+    {
+        .name = ITEM_NAME("TM155"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ASSURANCE] =
+    {
+        .name = ITEM_NAME("TM156"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POWER_SWAP] =
+    {
+        .name = ITEM_NAME("TM157"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_GUARD_SWAP] =
+    {
+        .name = ITEM_NAME("TM158"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SPEED_SWAP] =
+    {
+        .name = ITEM_NAME("TM159"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_THUNDER_FANG] =
+    {
+        .name = ITEM_NAME("TM160"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ICE_FANG] =
+    {
+        .name = ITEM_NAME("TM161"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FIRE_FANG] =
+    {
+        .name = ITEM_NAME("TM162"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PSYCHO_CUT] =
+    {
+        .name = ITEM_NAME("TM163"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_WONDER_ROOM] =
+    {
+        .name = ITEM_NAME("TM164"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MAGIC_ROOM] =
+    {
+        .name = ITEM_NAME("TM165"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CROSS_POISON] =
+    {
+        .name = ITEM_NAME("TM166"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HEX] =
+    {
+        .name = ITEM_NAME("TM167"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ELECTROWEB] =
+    {
+        .name = ITEM_NAME("TM168"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_RAZOR_SHELL] =
+    {
+        .name = ITEM_NAME("TM169"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TAIL_SLAP] =
+    {
+        .name = ITEM_NAME("TM170"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PHANTOM_FORCE] =
+    {
+        .name = ITEM_NAME("TM171"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DRAINING_KISS] =
+    {
+        .name = ITEM_NAME("TM172"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_GRASSY_TERRAIN] =
+    {
+        .name = ITEM_NAME("TM173"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MISTY_TERRAIN] =
+    {
+        .name = ITEM_NAME("TM174"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ELECTRIC_TERRAIN] =
+    {
+        .name = ITEM_NAME("TM175"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PSYCHIC_TERRAIN] =
+    {
+        .name = ITEM_NAME("TM176"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MYSTICAL_FIRE] =
+    {
+        .name = ITEM_NAME("TM177"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_EERIE_IMPULSE] =
+    {
+        .name = ITEM_NAME("TM178"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_AIR_SLASH] =
+    {
+        .name = ITEM_NAME("TM179"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_STOMPING_TANTRUM] =
+    {
+        .name = ITEM_NAME("TM180"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BREAKING_SWIPE] =
+    {
+        .name = ITEM_NAME("TM181"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BODY_SLAM] =
+    {
+        .name = ITEM_NAME("TM182"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HYDRO_PUMP] =
+    {
+        .name = ITEM_NAME("TM183"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LOW_KICK] =
+    {
+        .name = ITEM_NAME("TM184"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_AGILITY] =
+    {
+        .name = ITEM_NAME("TM185"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FOCUS_ENERGY] =
+    {
+        .name = ITEM_NAME("TM186"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_METRONOME] =
+    {
+        .name = ITEM_NAME("TM187"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_AMNESIA] =
+    {
+        .name = ITEM_NAME("TM188"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TRI_ATTACK] =
+    {
+        .name = ITEM_NAME("TM189"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_REVERSAL] =
+    {
+        .name = ITEM_NAME("TM190"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SPIKES] =
+    {
+        .name = ITEM_NAME("TM191"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_OUTRAGE] =
+    {
+        .name = ITEM_NAME("TM192"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MEGAHORN] =
+    {
+        .name = ITEM_NAME("TM193"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BATON_PASS] =
+    {
+        .name = ITEM_NAME("TM194"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ENCORE] =
+    {
+        .name = ITEM_NAME("TM195"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CRUNCH] =
+    {
+        .name = ITEM_NAME("TM196"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FUTURE_SIGHT] =
+    {
+        .name = ITEM_NAME("TM197"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_UPROAR] =
+    {
+        .name = ITEM_NAME("TM198"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HEAT_WAVE] =
+    {
+        .name = ITEM_NAME("TM199"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TRICK] =
+    {
+        .name = ITEM_NAME("TM200"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SUPERPOWER] =
+    {
+        .name = ITEM_NAME("TM201"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BLAZE_KICK] =
+    {
+        .name = ITEM_NAME("TM202"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HYPER_VOICE] =
+    {
+        .name = ITEM_NAME("TM203"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_COSMIC_POWER] =
+    {
+        .name = ITEM_NAME("TM204"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MUDDY_WATER] =
+    {
+        .name = ITEM_NAME("TM205"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_IRON_DEFENSE] =
+    {
+        .name = ITEM_NAME("TM206"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LEAF_BLADE] =
+    {
+        .name = ITEM_NAME("TM207"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DRAGON_DANCE] =
+    {
+        .name = ITEM_NAME("TM208"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CLOSE_COMBAT] =
+    {
+        .name = ITEM_NAME("TM209"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TOXIC_SPIKES] =
+    {
+        .name = ITEM_NAME("TM210"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FLARE_BLITZ] =
+    {
+        .name = ITEM_NAME("TM211"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_AURA_SPHERE] =
+    {
+        .name = ITEM_NAME("TM212"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SEED_BOMB] =
+    {
+        .name = ITEM_NAME("TM213"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BUG_BUZZ] =
+    {
+        .name = ITEM_NAME("TM214"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POWER_GEM] =
+    {
+        .name = ITEM_NAME("TM215"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BRAVE_BIRD] =
+    {
+        .name = ITEM_NAME("TM216"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_EARTH_POWER] =
+    {
+        .name = ITEM_NAME("TM217"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_NASTY_PLOT] =
+    {
+        .name = ITEM_NAME("TM218"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ZEN_HEADBUTT] =
+    {
+        .name = ITEM_NAME("TM219"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LEAF_STORM] =
+    {
+        .name = ITEM_NAME("TM220"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POWER_WHIP] =
+    {
+        .name = ITEM_NAME("TM221"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_GUNK_SHOT] =
+    {
+        .name = ITEM_NAME("TM222"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_IRON_HEAD] =
+    {
+        .name = ITEM_NAME("TM223"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HEAVY_SLAM] =
+    {
+        .name = ITEM_NAME("TM224"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ELECTRO_BALL] =
+    {
+        .name = ITEM_NAME("TM225"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FOUL_PLAY] =
+    {
+        .name = ITEM_NAME("TM226"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_STORED_POWER] =
+    {
+        .name = ITEM_NAME("TM227"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DRILL_RUN] =
+    {
+        .name = ITEM_NAME("TM228"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HEAT_CRASH] =
+    {
+        .name = ITEM_NAME("TM229"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HURRICANE] =
+    {
+        .name = ITEM_NAME("TM230"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PLAY_ROUGH] =
+    {
+        .name = ITEM_NAME("TM231"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_VENOM_DRENCH] =
+    {
+        .name = ITEM_NAME("TM232"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DARKEST_LARIAT] =
+    {
+        .name = ITEM_NAME("TM233"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HIGH_HORSEPOWER] =
+    {
+        .name = ITEM_NAME("TM234"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_THROAT_CHOP] =
+    {
+        .name = ITEM_NAME("TM235"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POLLEN_PUFF] =
+    {
+        .name = ITEM_NAME("TM236"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PSYCHIC_FANGS] =
+    {
+        .name = ITEM_NAME("TM237"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LIQUIDATION] =
+    {
+        .name = ITEM_NAME("TM238"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BODY_PRESS] =
+    {
+        .name = ITEM_NAME("TM239"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TAKE_DOWN] =
+    {
+        .name = ITEM_NAME("TM240"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MUD_SLAP] =
+    {
+        .name = ITEM_NAME("TM241"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ACID_SPRAY] =
+    {
+        .name = ITEM_NAME("TM242"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PSYBEAM] =
+    {
+        .name = ITEM_NAME("TM243"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CONFUSE_RAY] =
+    {
+        .name = ITEM_NAME("TM244"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DISARMING_VOICE] =
+    {
+        .name = ITEM_NAME("TM245"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TRAILBLAZE] =
+    {
+        .name = ITEM_NAME("TM246"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POUNCE] =
+    {
+        .name = ITEM_NAME("TM247"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CHILLING_WATER] =
+    {
+        .name = ITEM_NAME("TM248"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POISON_TAIL] =
+    {
+        .name = ITEM_NAME("TM249"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_METAL_CLAW] =
+    {
+        .name = ITEM_NAME("TM250"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_AIR_CUTTER] =
+    {
+        .name = ITEM_NAME("TM251"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_NIGHT_SHADE] =
+    {
+        .name = ITEM_NAME("TM252"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SNOWSCAPE] =
+    {
+        .name = ITEM_NAME("TM253"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TAILWIND] =
+    {
+        .name = ITEM_NAME("TM254"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ICE_SPINNER] =
+    {
+        .name = ITEM_NAME("TM255"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FIRE_PLEDGE] =
+    {
+        .name = ITEM_NAME("TM256"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_WATER_PLEDGE] =
+    {
+        .name = ITEM_NAME("TM257"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_GRASS_PLEDGE] =
+    {
+        .name = ITEM_NAME("TM258"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BLAST_BURN] =
+    {
+        .name = ITEM_NAME("TM259"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HYDRO_CANNON] =
+    {
+        .name = ITEM_NAME("TM260"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FRENZY_PLANT] =
+    {
+        .name = ITEM_NAME("TM261"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DRACO_METEOR] =
+    {
+        .name = ITEM_NAME("TM262"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_STEEL_BEAM] =
+    {
+        .name = ITEM_NAME("TM263"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CHARGE] =
+    {
+        .name = ITEM_NAME("TM264"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HAZE] =
+    {
+        .name = ITEM_NAME("TM265"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SPITE] =
+    {
+        .name = ITEM_NAME("TM266"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_GRAVITY] =
+    {
+        .name = ITEM_NAME("TM267"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_KNOCK_OFF] =
+    {
+        .name = ITEM_NAME("TM268"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BUG_BITE] =
+    {
+        .name = ITEM_NAME("TM269"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SUPER_FANG] =
+    {
+        .name = ITEM_NAME("TM270"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_VACUUM_WAVE] =
+    {
+        .name = ITEM_NAME("TM271"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LUNGE] =
+    {
+        .name = ITEM_NAME("TM272"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_GRASSY_GLIDE] =
+    {
+        .name = ITEM_NAME("TM273"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_BURNING_JEALOUSY] =
+    {
+        .name = ITEM_NAME("TM274"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FLIP_TURN] =
+    {
+        .name = ITEM_NAME("TM275"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DUAL_WINGBEAT] =
+    {
+        .name = ITEM_NAME("TM276"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_POLTERGEIST] =
+    {
+        .name = ITEM_NAME("TM277"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_LASH_OUT] =
+    {
+        .name = ITEM_NAME("TM278"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SCALE_SHOT] =
+    {
+        .name = ITEM_NAME("TM279"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_MISTY_EXPLOSION] =
+    {
+        .name = ITEM_NAME("TM280"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PAIN_SPLIT] =
+    {
+        .name = ITEM_NAME("TM281"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DOUBLE_EDGE] =
+    {
+        .name = ITEM_NAME("TM282"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ENDEAVOR] =
+    {
+        .name = ITEM_NAME("TM283"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PETAL_BLIZZARD] =
+    {
+        .name = ITEM_NAME("TM284"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TEMPER_FLARE] =
+    {
+        .name = ITEM_NAME("TM285"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SUPERCELL_SLAM] =
+    {
+        .name = ITEM_NAME("TM286"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_TRIPLE_AXEL] =
+    {
+        .name = ITEM_NAME("TM287"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_COACHING] =
+    {
+        .name = ITEM_NAME("TM288"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SCORCHING_SANDS] =
+    {
+        .name = ITEM_NAME("TM289"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_FEATHER_DANCE] =
+    {
+        .name = ITEM_NAME("TM290"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_EXPANDING_FORCE] =
+    {
+        .name = ITEM_NAME("TM291"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_SKITTER_SMACK] =
+    {
+        .name = ITEM_NAME("TM292"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_METEOR_BEAM] =
+    {
+        .name = ITEM_NAME("TM293"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_METAL_SOUND] =
+    {
+        .name = ITEM_NAME("TM294"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_CURSE] =
+    {
+        .name = ITEM_NAME("TM295"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_HARD_PRESS] =
+    {
+        .name = ITEM_NAME("TM296"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_DRAGON_CHEER] =
+    {
+        .name = ITEM_NAME("TM297"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_ALLURING_VOICE] =
+    {
+        .name = ITEM_NAME("TM298"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_PSYCHIC_NOISE] =
+    {
+        .name = ITEM_NAME("TM299"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
+        .importance = I_REUSABLE_TMS,
+        .pocket = POCKET_TM_HM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TMHM,
+    },
+
+    [ITEM_TM_UPPER_HAND] =
+    {
+        .name = ITEM_NAME("TM300"),
+        .price = 3000,
+        // Breezy Emerald: no own description; GetItemDescription() shows the move's.
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,

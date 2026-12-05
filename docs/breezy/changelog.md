@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-05
 
+### Moves — Added
+
+- TM93–TM300: every move from the official Generation V–IX TM lists and
+  the Sword/Shield TRs that was not already a TM or HM (208 moves,
+  numbered by generation; Tera Blast excluded). They have no source yet.
+  The TM/HM pocket holds 308 slots and shows three-digit TM numbers.
+  Breaks saves from earlier builds. See `moves.md` and `gameplay.md`.
+
 ### Gameplay — Modified
 
 - The Escape Rope is a consumable item again (Items pocket, ¥550)
