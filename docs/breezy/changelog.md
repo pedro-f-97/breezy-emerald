@@ -62,6 +62,8 @@ Each entry includes:
   items (Pokéshi Doll, Bamboo Shoots, Strange Souvenir), the Glimmering
   Charm and Max Honey were removed. See `gameplay.md`.
 - The 18 type Gems were removed. See `gameplay.md`.
+- The Linking Cord was removed, with its evolution method; the affected
+  species still evolve at level 36 or by trade. See `pokemon.md`.
 
 ### World — Modified
 

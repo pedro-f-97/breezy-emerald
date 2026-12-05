@@ -14707,24 +14707,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_BlackAugurite,
     },
 
-    [ITEM_LINKING_CORD] =
-    {
-        .name = ITEM_NAME("Linking Cord"),
-        .price = 8000,
-        .description = COMPOUND_STRING(
-            "A string exuding\n"
-            "energy loved by\n"
-            "certain Pokémon."),
-        .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_EVOLUTION_ITEM,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
-        .effect = gItemEffect_EvoItem,
-        .flingPower = 30,
-        .iconPic = gItemIcon_LinkingCord,
-        .iconPalette = gItemIconPalette_LinkingCord,
-    },
-
     [ITEM_PEAT_BLOCK] =
     {
         .name = ITEM_NAME("Peat Block"),

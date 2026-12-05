@@ -752,7 +752,6 @@ enum __attribute__((packed)) Item
     ITEM_LUSTROUS_GLOBE = 705,
 
     ITEM_BLACK_AUGURITE = 706,
-    ITEM_LINKING_CORD = 707,
     ITEM_PEAT_BLOCK = 708,
     ITEM_BERSERK_GENE = 709,
 

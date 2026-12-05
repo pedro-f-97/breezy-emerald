@@ -424,9 +424,6 @@ const u16 gItemIconPalette_Everstone[] = INCGFX_U16("graphics/items/icon_palette
 const u32 gItemIcon_BlackAugurite[] = INCGFX_U32("graphics/items/icons/black_augurite.png", ".4bpp.smol");
 const u16 gItemIconPalette_BlackAugurite[] = INCGFX_U16("graphics/items/icon_palettes/black_augurite.pal", ".gbapal");
 
-const u32 gItemIcon_LinkingCord[] = INCGFX_U32("graphics/items/icons/linking_cord.png", ".4bpp.smol");
-const u16 gItemIconPalette_LinkingCord[] = INCGFX_U16("graphics/items/icon_palettes/linking_cord.pal", ".gbapal");
-
 const u32 gItemIcon_PeatBlock[] = INCGFX_U32("graphics/items/icons/peat_block.png", ".4bpp.smol");
 const u16 gItemIconPalette_PeatBlock[] = INCGFX_U16("graphics/items/icon_palettes/peat_block.pal", ".gbapal");
 

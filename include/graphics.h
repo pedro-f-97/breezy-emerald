@@ -629,8 +629,6 @@ extern const u32 gItemIcon_Everstone[];
 extern const u16 gItemIconPalette_Everstone[];
 extern const u32 gItemIcon_BlackAugurite[];
 extern const u16 gItemIconPalette_BlackAugurite[];
-extern const u32 gItemIcon_LinkingCord[];
-extern const u16 gItemIconPalette_LinkingCord[];
 extern const u32 gItemIcon_PeatBlock[];
 extern const u16 gItemIconPalette_PeatBlock[];
 extern const u32 gItemIcon_SyrupyApple[];

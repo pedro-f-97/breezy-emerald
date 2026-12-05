@@ -73,22 +73,22 @@ Set in `include/config/species_enabled.h`:
 ### Trade evolutions → level 36 (Implemented – Untested)
 
 A level-up evolution at `P_TRADE_EVO_LEVEL` (36) was added as the first
-entry of each evolution list. The original methods (trade, and the
-Linking Cord where it existed) were kept; the Linking Cord is not
-obtainable in Hoenn.
+entry of each evolution list. The trade method was kept. The Linking
+Cord method was removed together with the item (see `gameplay.md`); it
+was never obtainable in Hoenn.
 
 | Species | Evolves into | Original method | New method |
 |---|---|---|---|
-| Kadabra | Alakazam | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
-| Machoke | Machamp | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
-| Graveler | Golem | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
-| Haunter | Gengar | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
-| Boldore | Gigalith | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
-| Gurdurr | Conkeldurr | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Kadabra | Alakazam | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
+| Machoke | Machamp | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
+| Graveler | Golem | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
+| Haunter | Gengar | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
+| Boldore | Gigalith | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
+| Gurdurr | Conkeldurr | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
 | Karrablast | Escavalier | Trade for a Shelmet | Level 36 (trade kept) |
 | Shelmet | Accelgor | Trade for a Karrablast | Level 36 (trade kept) |
-| Phantump | Trevenant | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
-| Pumpkaboo (all 4 sizes) | Gourgeist (same size) | Trade, or Linking Cord | Level 36 (trade and Linking Cord kept) |
+| Phantump | Trevenant | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
+| Pumpkaboo (all 4 sizes) | Gourgeist (same size) | Trade, or Linking Cord | Level 36 (trade kept; Linking Cord removed) |
 
 Graveler's Alolan form is not changed (regional forms are disabled).
 

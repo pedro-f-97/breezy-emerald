@@ -213,6 +213,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The game builds.
 - [ ] **Removed items: Gems** — in-game testing pending.
   - [ ] The game builds.
+- [ ] **Removed item: Linking Cord** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] Kadabra's Pokédex/summary evolution info shows level 36 (and trade) with no errors.
 - [ ] **Item IDs renumbered** (new save required) — in-game testing pending.
   - [ ] A new game starts, saves and loads correctly; the PC's starting Potion is a Potion.
   - [ ] Items bought in a Poké Mart, picked up from the ground and received from NPCs are the right items (e.g. a ground item ball, a TM from a Gym Leader, a Berry from a tree).
