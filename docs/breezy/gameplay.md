@@ -18,7 +18,7 @@ Status values follow the definitions in `roadmap.md`.
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
 | DexNav | Include DexNav functionality | Implemented – Untested |
-| Reusable TMs | TMs should be reusable | Implemented – Untested |
+| Reusable TMs | TMs should be reusable | Implemented – Validated |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
