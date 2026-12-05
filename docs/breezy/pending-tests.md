@@ -31,7 +31,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **HM replacement when learning moves** (`P_CAN_FORGET_HIDDEN_MOVE = TRUE`) — in-game testing pending.
   - ✅ A Pokémon with 4 moves, one of them an HM, learns a move by level-up or TM and the HM can be selected in the forget-move prompt.
   - ✅ The forgotten HM disappears from that Pokémon's field-move menu and can be re-taught with the HM from the bag.
-  - [ ] Without the required badge, the HM still does not work in the overworld (for example, Cut on a tree).
+  - ✅ Without the required badge, the HM still does not work in the overworld (for example, Cut on a tree).
   - ✅ Forgetting Surf from the only Pokémon that knows it is allowed, and Surf can be re-taught afterwards.
   - [ ] Retest after fix: underwater, the only party Pokémon that knows Dive cannot forget it ("HM moves can't be forgotten now."), by level-up, TM or evolution; with two Pokémon that know Dive, one of them can forget it. (Previously ❌: forgetting the last Dive underwater left the player stuck.)
 - ✅ **DexNav — START menu** — after receiving the Pokédex in Birch's lab, the DexNav entry appears in the START menu.
@@ -51,9 +51,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
   - ✅ The HUD shows the move, the ability, the held item (Pecha Berry) and the potential stars.
   - [ ] The HUD shows a generated egg move (retest with the duplicate fix build).
-- [ ] **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
+- ✅ **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
   - ✅ A Wurmple with no held item and no stars showed only its move and ability.
-  - [ ] No leftovers remain after a previous search that had a held item or stars.
+  - ✅ No leftovers remain after a previous search that had a held item or stars.
 - ✅ **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
   - ✅ The DexNav GUI shows `SEARCH LEVEL --------`.
   - ✅ The search window shows no search level line.
