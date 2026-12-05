@@ -822,28 +822,6 @@ const u16 gItemIconPalette_Tatsugirinite[] = INCGFX_U16("graphics/items/icon_pal
 const u32 gItemIcon_Glimmoranite[] = INCGFX_U32("graphics/items/icons/glimmoranite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Glimmoranite[] = INCGFX_U16("graphics/items/icon_palettes/glimmoranite.pal", ".gbapal");
 
-// Gems
-
-const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");
-const u16 gItemIconPalette_NormalGem[] = INCGFX_U16("graphics/items/icon_palettes/normal_gem.pal", ".gbapal");
-const u16 gItemIconPalette_FireGem[] = INCGFX_U16("graphics/items/icon_palettes/fire_gem.pal", ".gbapal");
-const u16 gItemIconPalette_WaterGem[] = INCGFX_U16("graphics/items/icon_palettes/water_gem.pal", ".gbapal");
-const u16 gItemIconPalette_ElectricGem[] = INCGFX_U16("graphics/items/icon_palettes/electric_gem.pal", ".gbapal");
-const u16 gItemIconPalette_GrassGem[] = INCGFX_U16("graphics/items/icon_palettes/grass_gem.pal", ".gbapal");
-const u16 gItemIconPalette_IceGem[] = INCGFX_U16("graphics/items/icon_palettes/ice_gem.pal", ".gbapal");
-const u16 gItemIconPalette_FightingGem[] = INCGFX_U16("graphics/items/icon_palettes/fighting_gem.pal", ".gbapal");
-const u16 gItemIconPalette_PoisonGem[] = INCGFX_U16("graphics/items/icon_palettes/poison_gem.pal", ".gbapal");
-const u16 gItemIconPalette_GroundGem[] = INCGFX_U16("graphics/items/icon_palettes/ground_gem.pal", ".gbapal");
-const u16 gItemIconPalette_FlyingGem[] = INCGFX_U16("graphics/items/icon_palettes/flying_gem.pal", ".gbapal");
-const u16 gItemIconPalette_PsychicGem[] = INCGFX_U16("graphics/items/icon_palettes/psychic_gem.pal", ".gbapal");
-const u16 gItemIconPalette_BugGem[] = INCGFX_U16("graphics/items/icon_palettes/bug_gem.pal", ".gbapal");
-const u16 gItemIconPalette_RockGem[] = INCGFX_U16("graphics/items/icon_palettes/rock_gem.pal", ".gbapal");
-const u16 gItemIconPalette_GhostGem[] = INCGFX_U16("graphics/items/icon_palettes/ghost_gem.pal", ".gbapal");
-const u16 gItemIconPalette_DragonGem[] = INCGFX_U16("graphics/items/icon_palettes/dragon_gem.pal", ".gbapal");
-const u16 gItemIconPalette_DarkGem[] = INCGFX_U16("graphics/items/icon_palettes/dark_gem.pal", ".gbapal");
-const u16 gItemIconPalette_SteelGem[] = INCGFX_U16("graphics/items/icon_palettes/steel_gem.pal", ".gbapal");
-const u16 gItemIconPalette_FairyGem[] = INCGFX_U16("graphics/items/icon_palettes/fairy_gem.pal", ".gbapal");
-
 // Species-specific Held Items
 
 const u32 gItemIcon_LightBall[] = INCGFX_U32("graphics/items/icons/light_ball.png", ".4bpp.smol");

@@ -6,16 +6,14 @@ ASSUMPTIONS
     ASSUME(MoveHasAdditionalEffect(MOVE_INCINERATE, MOVE_EFFECT_INCINERATE));
 }
 
-SINGLE_BATTLE_TEST("Incinerate destroys Berries and Gems even if the holder has Klutz")
+SINGLE_BATTLE_TEST("Incinerate destroys Berries even if the holder has Klutz")
 {
     enum Item item;
 
     PARAMETRIZE { item = ITEM_CHERI_BERRY; }
-    PARAMETRIZE { item = ITEM_GHOST_GEM; }
 
     GIVEN {
         ASSUME(GetItemPocket(ITEM_CHERI_BERRY) == POCKET_BERRIES);
-        ASSUME(GetItemHoldEffect(ITEM_GHOST_GEM) == HOLD_EFFECT_GEMS);
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_CAPSAKID) { Ability(ABILITY_KLUTZ); Item(item); }
     } WHEN {

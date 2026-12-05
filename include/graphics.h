@@ -901,26 +901,6 @@ extern const u16 gItemIconPalette_Tatsugirinite[];
 extern const u32 gItemIcon_Glimmoranite[];
 extern const u16 gItemIconPalette_Glimmoranite[];
 
-// Gems
-extern const u32 gItemIcon_TypeGem[];
-extern const u16 gItemIconPalette_NormalGem[];
-extern const u16 gItemIconPalette_FireGem[];
-extern const u16 gItemIconPalette_WaterGem[];
-extern const u16 gItemIconPalette_ElectricGem[];
-extern const u16 gItemIconPalette_GrassGem[];
-extern const u16 gItemIconPalette_IceGem[];
-extern const u16 gItemIconPalette_FightingGem[];
-extern const u16 gItemIconPalette_PoisonGem[];
-extern const u16 gItemIconPalette_GroundGem[];
-extern const u16 gItemIconPalette_FlyingGem[];
-extern const u16 gItemIconPalette_PsychicGem[];
-extern const u16 gItemIconPalette_BugGem[];
-extern const u16 gItemIconPalette_RockGem[];
-extern const u16 gItemIconPalette_GhostGem[];
-extern const u16 gItemIconPalette_DragonGem[];
-extern const u16 gItemIconPalette_DarkGem[];
-extern const u16 gItemIconPalette_SteelGem[];
-extern const u16 gItemIconPalette_FairyGem[];
 // Species-specific Held Items
 extern const u32 gItemIcon_LightBall[];
 extern const u16 gItemIconPalette_LightBall[];

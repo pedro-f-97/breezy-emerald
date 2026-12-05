@@ -12,7 +12,6 @@ static const enum Item sGen6DefaultSmashTable[] = {
     ITEM_PEARL,
     ITEM_BIG_PEARL,
     ITEM_HEART_SCALE,
-    ITEM_NORMAL_GEM,
 };
 
 static const enum Item sGen6FossilSmashTable[] = {

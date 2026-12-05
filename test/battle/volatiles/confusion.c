@@ -30,29 +30,6 @@ SINGLE_BATTLE_TEST("Confusion adds a 50/33% chance to hit self with 40 power")
     }
 }
 
-SINGLE_BATTLE_TEST("Confusion self hit does not consume Gems")
-{
-    u32 genConfig, pctChance;
-
-    PARAMETRIZE { genConfig = GEN_6; pctChance = 50; }
-    PARAMETRIZE { genConfig = GEN_7; pctChance = 33; }
-    PASSES_RANDOMLY(pctChance, 100, RNG_CONFUSION);
-    GIVEN {
-        WITH_CONFIG(B_CONFUSION_SELF_DMG_CHANCE, genConfig);
-        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_NORMAL_GEM); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(opponent, MOVE_CONFUSE_RAY); MOVE(player, MOVE_SCRATCH); }
-    } SCENE {
-        NONE_OF {
-            ANIMATION(ANIM_TYPE_MOVE, MOVE_SCRATCH, player);
-            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_EFFECT, player);
-            MESSAGE("Normal Gem strengthened Wobbuffet's power!");
-        }
-        MESSAGE("It hurt itself in its confusion!");
-    }
-}
-
 SINGLE_BATTLE_TEST("Confusion damage activates Focus Sash")
 {
     GIVEN {

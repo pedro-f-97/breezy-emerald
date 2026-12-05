@@ -5,8 +5,7 @@ SINGLE_BATTLE_TEST("Splash does nothing")
 {
     GIVEN {
         ASSUME(GetMoveEffect(MOVE_SPLASH) == EFFECT_DO_NOTHING);
-        ASSUME(GetItemHoldEffect(ITEM_NORMAL_GEM) == HOLD_EFFECT_GEMS);
-        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_NORMAL_GEM); }
+        PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
         TURN { MOVE(player, MOVE_SPLASH); }
@@ -15,7 +14,6 @@ SINGLE_BATTLE_TEST("Splash does nothing")
         MESSAGE("But nothing happened!");
     } THEN {
         EXPECT_EQ(player->hp, player->maxHP);
-        EXPECT_EQ(player->item, ITEM_NORMAL_GEM);
         for (enum Stat stat = STAT_ATK; stat < NUM_BATTLE_STATS; stat++)
             EXPECT_EQ(player->statStages[stat], DEFAULT_STAT_STAGE);
         EXPECT_EQ(opponent->hp, opponent->maxHP);

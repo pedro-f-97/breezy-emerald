@@ -296,62 +296,6 @@ SINGLE_BATTLE_TEST("Punching Glove vs Muscle Band Damage calculation")
     }
 }
 
-SINGLE_BATTLE_TEST("Gem boosted Damage calculation")
-{
-    s16 dmg;
-    s16 expectedDamage;
-#if I_GEM_BOOST_POWER >= GEN_6
-    PARAMETRIZE { expectedDamage = 240; }
-    PARAMETRIZE { expectedDamage = 237; }
-    PARAMETRIZE { expectedDamage = 234; }
-    PARAMETRIZE { expectedDamage = 232; }
-    PARAMETRIZE { expectedDamage = 229; }
-    PARAMETRIZE { expectedDamage = 228; }
-    PARAMETRIZE { expectedDamage = 225; }
-    PARAMETRIZE { expectedDamage = 222; }
-    PARAMETRIZE { expectedDamage = 220; }
-    PARAMETRIZE { expectedDamage = 217; }
-    PARAMETRIZE { expectedDamage = 216; }
-    PARAMETRIZE { expectedDamage = 213; }
-    PARAMETRIZE { expectedDamage = 210; }
-    PARAMETRIZE { expectedDamage = 208; }
-    PARAMETRIZE { expectedDamage = 205; }
-    PARAMETRIZE { expectedDamage = 204; }
-#else
-    PARAMETRIZE { expectedDamage = 273; }
-    PARAMETRIZE { expectedDamage = 270; }
-    PARAMETRIZE { expectedDamage = 267; }
-    PARAMETRIZE { expectedDamage = 264; }
-    PARAMETRIZE { expectedDamage = 261; }
-    PARAMETRIZE { expectedDamage = 258; }
-    PARAMETRIZE { expectedDamage = 256; }
-    PARAMETRIZE { expectedDamage = 253; }
-    PARAMETRIZE { expectedDamage = 250; }
-    PARAMETRIZE { expectedDamage = 247; }
-    PARAMETRIZE { expectedDamage = 244; }
-    PARAMETRIZE { expectedDamage = 241; }
-    PARAMETRIZE { expectedDamage = 240; }
-    PARAMETRIZE { expectedDamage = 237; }
-    PARAMETRIZE { expectedDamage = 234; }
-    PARAMETRIZE { expectedDamage = 231; }
-#endif
-    GIVEN {
-        PLAYER(SPECIES_MAKUHITA) { Item(ITEM_FIGHTING_GEM); }
-        OPPONENT(SPECIES_MAKUHITA) { MaxHP(999); HP(999); }
-    } WHEN {
-        TURN {
-            MOVE(player, MOVE_DRAIN_PUNCH, WITH_RNG(RNG_DAMAGE_MODIFIER, i));
-        }
-    }
-    SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_DRAIN_PUNCH, player);
-        HP_BAR(opponent, captureDamage: &dmg);
-    }
-    THEN {
-        EXPECT_EQ(expectedDamage, dmg);
-    }
-}
-
 #define NUM_DAMAGE_SPREADS (DMG_ROLL_PERCENT_HI - DMG_ROLL_PERCENT_LO) + 1
 
 static const s16 sThunderShockTransistorSpreadGen9[] = { 54, 55, 56, 57, 57, 58, 59, 60, 60, 60, 61, 62, 63, 63, 64, 65 };

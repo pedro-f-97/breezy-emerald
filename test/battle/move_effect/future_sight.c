@@ -24,7 +24,6 @@ SINGLE_BATTLE_TEST("Future Sight uses Sp. Atk stat of the original user without 
     s16 futureSightDmg;
 
     PARAMETRIZE { item = ITEM_TWISTED_SPOON; }
-    PARAMETRIZE { item = ITEM_PSYCHIC_GEM; }
 
     GIVEN {
         PLAYER(SPECIES_PIKACHU) { Item(item); }

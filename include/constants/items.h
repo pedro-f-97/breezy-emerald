@@ -306,26 +306,6 @@ enum __attribute__((packed)) Item
     ITEM_AUDINITE = 248,
     ITEM_DIANCITE = 249,
 
-    // Gems
-    ITEM_NORMAL_GEM = 250,
-    ITEM_FIRE_GEM = 251,
-    ITEM_WATER_GEM = 252,
-    ITEM_ELECTRIC_GEM = 253,
-    ITEM_GRASS_GEM = 254,
-    ITEM_ICE_GEM = 255,
-    ITEM_FIGHTING_GEM = 256,
-    ITEM_POISON_GEM = 257,
-    ITEM_GROUND_GEM = 258,
-    ITEM_FLYING_GEM = 259,
-    ITEM_PSYCHIC_GEM = 260,
-    ITEM_BUG_GEM = 261,
-    ITEM_ROCK_GEM = 262,
-    ITEM_GHOST_GEM = 263,
-    ITEM_DRAGON_GEM = 264,
-    ITEM_DARK_GEM = 265,
-    ITEM_STEEL_GEM = 266,
-    ITEM_FAIRY_GEM = 267,
-
     // Species-specific Held Items
     ITEM_LIGHT_BALL = 303,
     ITEM_LEEK = 304,

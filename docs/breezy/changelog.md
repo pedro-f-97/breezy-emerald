@@ -61,6 +61,7 @@ Each entry includes:
   items, Choice Dumpling, Swap Snack, Twice-Spiced Radish), sell-only
   items (Pokéshi Doll, Bamboo Shoots, Strange Souvenir), the Glimmering
   Charm and Max Honey were removed. See `gameplay.md`.
+- The 18 type Gems were removed. See `gameplay.md`.
 
 ### World — Modified
 
