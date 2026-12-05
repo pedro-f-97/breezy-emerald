@@ -40,14 +40,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **DexNav — chain** — the chain increases and resets when changing maps.
   - ✅ The chain count increases correctly.
   - [ ] The chain resets when changing maps.
-- [ ] **DexNav — species without egg moves** — searching a species without egg moves (e.g. Magnemite or Voltorb) does not crash.
+- ✅ **DexNav — species without egg moves** — searching a species without egg moves (e.g. Wurmple, Magnemite or Voltorb) does not crash. (Tested with Wurmple: several searches, HUD showed only Tackle and Shield Dust, caught without problems.)
 - [ ] **DexNav — Hidden Ability gate** — the Hidden Ability only appears for species already caught.
 - [ ] **DexNav — generated bonuses** — egg move, IVs and held item are applied to the Pokémon found via DexNav.
   - ✅ IV potential stars match the perfect IVs (a 2★ Poochyena had two stats at 31).
   - [ ] Retest after fix: the egg move never duplicates a move the Pokémon already knows (e.g. Poochyena should not have Leer twice). (Previously ❌: a Poochyena had Leer twice.)
-  - [ ] The held item is applied.
+  - ✅ The held item is applied (a Pokémon shown with a Pecha Berry in the HUD was holding it when caught).
 - [ ] **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
+  - ✅ The HUD shows the move, the ability, the held item (Pecha Berry) and the potential stars.
+  - [ ] The HUD shows a generated egg move (retest with the duplicate fix build).
 - [ ] **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
+  - ✅ A Wurmple with no held item and no stars showed only its move and ability.
+  - [ ] No leftovers remain after a previous search that had a held item or stars.
 - [ ] **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
 - [ ] **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
 - [ ] **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
