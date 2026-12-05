@@ -168,6 +168,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The TM/HM pocket shows TM numbers in order and the HMs after the TMs (three digits since the TM list was extended to TM300).
   - [ ] A new TM (e.g. via the debug menu) shows its move name, description and type in the bag, and can be taught to a compatible Pokémon.
   - [ ] Existing TM01–TM50 still teach the same moves.
+  - [ ] The reworded descriptions of TM54, TM74, TM76, TM77, TM78 and TM92 fit inside the Bag description box.
 - [ ] **TM list up to Generation IX** (new save required) — in-game testing pending.
   - [ ] The game builds (TM item aliases, held item size assert, save size assert) and a new game starts, saves and loads correctly.
   - [ ] Via the debug menu, TM93 (Hone Claws), a TM above TM255 (e.g. TM300 Upper Hand) and an HM all appear in the TM/HM pocket with the right number, move name and type colour.

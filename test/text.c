@@ -244,6 +244,9 @@ TEST("Item descriptions fit on Bag and Shop Screen")
     enum Item item = ITEM_NONE;
     for (i = 1; i < ITEMS_COUNT; i++)
     {
+        // Breezy Emerald: TMs without their own description show their move's description, wrapped to the box when shown (GetItemDescription)
+        if (gItemsInfo[i].description == NULL)
+            continue;
         PARAMETRIZE_LABEL("%S", gItemsInfo[i].description) { item = i; }
     }
     EXPECT_LE(GetStringWidth(fontId, gItemsInfo[item].description, 0), widthPx);

@@ -11426,9 +11426,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM54"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A restrained attack\n"
-            "that always leaves\n"
-            "the foe with 1 HP."),
+            "An attack that\n"
+            "leaves the foe with\n"
+            "at least 1 HP."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11707,8 +11707,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING(
             "A spinning attack\n"
-            "that's stronger the\n"
-            "slower the user is."),
+            "that's stronger if\n"
+            "the user is slower."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11734,8 +11734,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM76"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Sets floating rocks\n"
-            "that hurt foes when\n"
+            "Sets sharp rocks\n"
+            "that hurt foes as\n"
             "they switch in."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -11749,8 +11749,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING(
             "Copies the foe's\n"
-            "stat changes to the\n"
-            "user."),
+            "stat changes onto\n"
+            "the user."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11762,9 +11762,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM78"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Charms the opposite\n"
-            "gender to sharply\n"
-            "lower its Sp. Atk."),
+            "Sharply lowers the\n"
+            "Sp. Atk of a foe\n"
+            "of opposite gender."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11958,9 +11958,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM92"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slower Pokémon move\n"
-            "first for five\n"
-            "turns."),
+            "For five turns,\n"
+            "slower Pokémon\n"
+            "move first."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,

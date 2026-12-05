@@ -22,6 +22,11 @@ Each entry includes:
   The TM/HM pocket holds 308 slots and shows three-digit TM numbers.
   Breaks saves from earlier builds. See `moves.md` and `gameplay.md`.
 
+### Moves — Modified
+
+- The bag descriptions of TM54, TM74, TM76, TM77, TM78 and TM92 were
+  reworded so that they fit the description box. See `moves.md`.
+
 ### Gameplay — Removed
 
 - Max Mushrooms, Balm Mushroom, Bottle Cap and Gold Bottle Cap were

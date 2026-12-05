@@ -12,7 +12,9 @@ generations (see "TM93–TM300" below). TM01–TM50 are identical to Emerald
 and keep their vanilla locations. TM51–TM300 were added (`FOREACH_TM` in
 `include/constants/tms_hms.h`). New TMs use the default price (¥3000)
 and are reusable (`I_REUSABLE_TMS`). TM51–TM92 have bag descriptions
-written for this project (`src/data/items.h`); TM93–TM300 show the
+written for this project (`src/data/items.h`), with every line at most
+102 pixels wide in the normal font, as checked by `test/text.c` (TM54,
+TM74, TM76, TM77, TM78 and TM92 were reworded to fit); TM93–TM300 show the
 description of their move (see `gameplay.md`). Because there are now
 more than 99 TMs, the TM/HM pocket shows TM numbers with three digits
 (TM001–TM300); item names in messages keep the short form (e.g. "TM70"). Which Pokémon can learn each TM/HM is generated at

@@ -159,7 +159,9 @@ is actually being developed or modified.
     (a font control code is added at the start of the text). Based on the
     font glyph widths, 195 descriptions fit in the normal font, 12 need
     the narrow font and 1 (Uproar) needs the narrower font; this is an
-    estimate until checked in-game.
+    estimate until checked in-game. The "Item descriptions fit on Bag and
+    Shop Screen" test (`test/text.c`) skips items without a description,
+    since these are wrapped when shown.
   - The TM/HM pocket was enlarged from 100 to 308 slots
     (`BAG_TMHM_COUNT`), adding 832 bytes to `SaveBlock1`. Estimated
     `SaveBlock1` size before this change: 13308 of 15872 bytes (measured
