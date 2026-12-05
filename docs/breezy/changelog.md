@@ -64,6 +64,10 @@ Each entry includes:
 - The 18 type Gems were removed. See `gameplay.md`.
 - The Linking Cord was removed, with its evolution method; the affected
   species still evolve at level 36 or by trade. See `pokemon.md`.
+- The regional specialties from other regions (Pewter Crunchies, Rage
+  Candy Bar, Old Gateau, Casteliacone, Lumiose Galette, Shalour Sable,
+  Big Malasada) were removed; the Lava Cookie is kept. See
+  `gameplay.md`.
 
 ### World — Modified
 

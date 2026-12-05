@@ -245,14 +245,7 @@ SINGLE_BATTLE_TEST("Berserk Gene confusion can be healed with bag items")
     enum Item item;
     PARAMETRIZE { item = ITEM_FULL_HEAL; }
     PARAMETRIZE { item = ITEM_HEAL_POWDER; }
-    PARAMETRIZE { item = ITEM_PEWTER_CRUNCHIES; }
     PARAMETRIZE { item = ITEM_LAVA_COOKIE; }
-    PARAMETRIZE { item = ITEM_RAGE_CANDY_BAR; }
-    PARAMETRIZE { item = ITEM_OLD_GATEAU; }
-    PARAMETRIZE { item = ITEM_CASTELIACONE; }
-    PARAMETRIZE { item = ITEM_LUMIOSE_GALETTE; }
-    PARAMETRIZE { item = ITEM_SHALOUR_SABLE; }
-    PARAMETRIZE { item = ITEM_BIG_MALASADA; }
     GIVEN {
         ASSUME(gItemsInfo[item].battleUsage == EFFECT_ITEM_CURE_STATUS);
         PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_BERSERK_GENE); }

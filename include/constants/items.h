@@ -58,15 +58,7 @@ enum __attribute__((packed)) Item
     ITEM_SWEET_HEART = 40,
 
     // Regional Specialties
-    ITEM_PEWTER_CRUNCHIES = 42,
-    ITEM_RAGE_CANDY_BAR = 43,
-    ITEM_RAGECANDYBAR = ITEM_RAGE_CANDY_BAR, // Pre-Gen VI name
     ITEM_LAVA_COOKIE = 44,
-    ITEM_OLD_GATEAU = 45,
-    ITEM_CASTELIACONE = 46,
-    ITEM_LUMIOSE_GALETTE = 47,
-    ITEM_SHALOUR_SABLE = 48,
-    ITEM_BIG_MALASADA = 49,
 
     // Vitamins
     ITEM_HP_UP = 50,

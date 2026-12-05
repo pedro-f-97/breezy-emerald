@@ -430,22 +430,8 @@ extern const u16 gItemIconPalette_SacredAsh[];
 extern const u32 gItemIcon_SweetHeart[];
 extern const u16 gItemIconPalette_SweetHeart[];
 // Regional Specialties
-extern const u32 gItemIcon_PewterCrunchies[];
-extern const u16 gItemIconPalette_PewterCrunchies[];
-extern const u32 gItemIcon_RageCandyBar[];
-extern const u16 gItemIconPalette_RageCandyBar[];
 extern const u32 gItemIcon_LavaCookie[];
 extern const u16 gItemIconPalette_LavaCookieAndLetter[];
-extern const u32 gItemIcon_OldGateau[];
-extern const u16 gItemIconPalette_OldGateau[];
-extern const u32 gItemIcon_Casteliacone[];
-extern const u16 gItemIconPalette_Casteliacone[];
-extern const u32 gItemIcon_LumioseGalette[];
-extern const u16 gItemIconPalette_LumioseGalette[];
-extern const u32 gItemIcon_ShalourSable[];
-extern const u16 gItemIconPalette_ShalourSable[];
-extern const u32 gItemIcon_BigMalasada[];
-extern const u16 gItemIconPalette_BigMalasada[];
 // Vitamins
 extern const u32 gItemIcon_HPUp[];
 extern const u16 gItemIconPalette_HPUp[];

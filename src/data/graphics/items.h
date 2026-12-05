@@ -116,29 +116,8 @@ const u16 gItemIconPalette_SweetHeart[] = INCGFX_U16("graphics/items/icon_palett
 
 // Regional Specialties
 
-const u32 gItemIcon_PewterCrunchies[] = INCGFX_U32("graphics/items/icons/pewter_crunchies.png", ".4bpp.smol");
-const u16 gItemIconPalette_PewterCrunchies[] = INCGFX_U16("graphics/items/icon_palettes/pewter_crunchies.pal", ".gbapal");
-
-const u32 gItemIcon_RageCandyBar[] = INCGFX_U32("graphics/items/icons/rage_candy_bar.png", ".4bpp.smol");
-const u16 gItemIconPalette_RageCandyBar[] = INCGFX_U16("graphics/items/icon_palettes/rage_candy_bar.pal", ".gbapal");
-
 const u32 gItemIcon_LavaCookie[] = INCGFX_U32("graphics/items/icons/lava_cookie.png", ".4bpp.smol");
 const u16 gItemIconPalette_LavaCookieAndLetter[] = INCGFX_U16("graphics/items/icon_palettes/lava_cookie_and_letter.pal", ".gbapal");
-
-const u32 gItemIcon_OldGateau[] = INCGFX_U32("graphics/items/icons/old_gateau.png", ".4bpp.smol");
-const u16 gItemIconPalette_OldGateau[] = INCGFX_U16("graphics/items/icon_palettes/old_gateau.pal", ".gbapal");
-
-const u32 gItemIcon_Casteliacone[] = INCGFX_U32("graphics/items/icons/casteliacone.png", ".4bpp.smol");
-const u16 gItemIconPalette_Casteliacone[] = INCGFX_U16("graphics/items/icon_palettes/casteliacone.pal", ".gbapal");
-
-const u32 gItemIcon_LumioseGalette[] = INCGFX_U32("graphics/items/icons/lumiose_galette.png", ".4bpp.smol");
-const u16 gItemIconPalette_LumioseGalette[] = INCGFX_U16("graphics/items/icon_palettes/lumiose_galette.pal", ".gbapal");
-
-const u32 gItemIcon_ShalourSable[] = INCGFX_U32("graphics/items/icons/shalour_sable.png", ".4bpp.smol");
-const u16 gItemIconPalette_ShalourSable[] = INCGFX_U16("graphics/items/icon_palettes/shalour_sable.pal", ".gbapal");
-
-const u32 gItemIcon_BigMalasada[] = INCGFX_U32("graphics/items/icons/big_malasada.png", ".4bpp.smol");
-const u16 gItemIconPalette_BigMalasada[] = INCGFX_U16("graphics/items/icon_palettes/big_malasada.pal", ".gbapal");
 
 // Vitamins
 
