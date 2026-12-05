@@ -6,9 +6,6 @@ const u16 gItemIconPalette_ReturnToFieldArrow[] = INCGFX_U16("graphics/items/ico
 
 // Poké Balls
 
-const u32 gItemIcon_StrangeBall[] = INCGFX_U32("graphics/items/icons/strange_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_StrangeBall[] = INCGFX_U16("graphics/items/icon_palettes/strange_ball.pal", ".gbapal");
-
 const u32 gItemIcon_PokeBall[] = INCGFX_U32("graphics/items/icons/poke_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_PokeBall[] = INCGFX_U16("graphics/items/icon_palettes/poke_ball.pal", ".gbapal");
 
@@ -24,9 +21,6 @@ const u16 gItemIconPalette_MasterBall[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_PremierBall[] = INCGFX_U32("graphics/items/icons/premier_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_PremierBall[] = INCGFX_U16("graphics/items/icon_palettes/premier_ball.pal", ".gbapal");
 
-const u32 gItemIcon_HealBall[] = INCGFX_U32("graphics/items/icons/heal_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_HealBall[] = INCGFX_U16("graphics/items/icon_palettes/heal_ball.pal", ".gbapal");
-
 const u32 gItemIcon_NetBall[] = INCGFX_U32("graphics/items/icons/net_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_NetBall[] = INCGFX_U16("graphics/items/icon_palettes/net_ball.pal", ".gbapal");
 
@@ -36,13 +30,7 @@ const u16 gItemIconPalette_NestBall[] = INCGFX_U16("graphics/items/icon_palettes
 const u32 gItemIcon_DiveBall[] = INCGFX_U32("graphics/items/icons/dive_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_DiveBall[] = INCGFX_U16("graphics/items/icon_palettes/dive_ball.pal", ".gbapal");
 
-const u32 gItemIcon_DuskBall[] = INCGFX_U32("graphics/items/icons/dusk_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_DuskBall[] = INCGFX_U16("graphics/items/icon_palettes/dusk_ball.pal", ".gbapal");
-
 const u32 gItemIcon_TimerBall[] = INCGFX_U32("graphics/items/icons/timer_ball.png", ".4bpp.smol");
-
-const u32 gItemIcon_QuickBall[] = INCGFX_U32("graphics/items/icons/quick_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_QuickBall[] = INCGFX_U16("graphics/items/icon_palettes/quick_ball.pal", ".gbapal");
 
 const u32 gItemIcon_RepeatBall[] = INCGFX_U32("graphics/items/icons/repeat_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_RepeatBall[] = INCGFX_U16("graphics/items/icon_palettes/repeat_ball.pal", ".gbapal");
@@ -50,44 +38,8 @@ const u16 gItemIconPalette_RepeatBall[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_LuxuryBall[] = INCGFX_U32("graphics/items/icons/luxury_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_LuxuryBall[] = INCGFX_U16("graphics/items/icon_palettes/luxury_ball.pal", ".gbapal");
 
-const u32 gItemIcon_LevelBall[] = INCGFX_U32("graphics/items/icons/level_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_LevelBall[] = INCGFX_U16("graphics/items/icon_palettes/level_ball.pal", ".gbapal");
-
-const u32 gItemIcon_LureBall[] = INCGFX_U32("graphics/items/icons/lure_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_LureBall[] = INCGFX_U16("graphics/items/icon_palettes/lure_ball.pal", ".gbapal");
-
-const u32 gItemIcon_MoonBall[] = INCGFX_U32("graphics/items/icons/moon_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_MoonBall[] = INCGFX_U16("graphics/items/icon_palettes/moon_ball.pal", ".gbapal");
-
-const u32 gItemIcon_FriendBall[] = INCGFX_U32("graphics/items/icons/friend_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_FriendBall[] = INCGFX_U16("graphics/items/icon_palettes/friend_ball.pal", ".gbapal");
-
-const u32 gItemIcon_LoveBall[] = INCGFX_U32("graphics/items/icons/love_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_LoveBall[] = INCGFX_U16("graphics/items/icon_palettes/love_ball.pal", ".gbapal");
-
-const u32 gItemIcon_FastBall[] = INCGFX_U32("graphics/items/icons/fast_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_FastBall[] = INCGFX_U16("graphics/items/icon_palettes/fast_ball.pal", ".gbapal");
-
-const u32 gItemIcon_HeavyBall[] = INCGFX_U32("graphics/items/icons/heavy_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_HeavyBall[] = INCGFX_U16("graphics/items/icon_palettes/heavy_ball.pal", ".gbapal");
-
-const u32 gItemIcon_DreamBall[] = INCGFX_U32("graphics/items/icons/dream_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_DreamBall[] = INCGFX_U16("graphics/items/icon_palettes/dream_ball.pal", ".gbapal");
-
 const u32 gItemIcon_SafariBall[] = INCGFX_U32("graphics/items/icons/safari_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_SafariBall[] = INCGFX_U16("graphics/items/icon_palettes/safari_ball.pal", ".gbapal");
-
-const u32 gItemIcon_SportBall[] = INCGFX_U32("graphics/items/icons/sport_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_SportBall[] = INCGFX_U16("graphics/items/icon_palettes/sport_ball.pal", ".gbapal");
-
-const u32 gItemIcon_ParkBall[] = INCGFX_U32("graphics/items/icons/park_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_ParkBall[] = INCGFX_U16("graphics/items/icon_palettes/park_ball.pal", ".gbapal");
-
-const u32 gItemIcon_BeastBall[] = INCGFX_U32("graphics/items/icons/beast_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_BeastBall[] = INCGFX_U16("graphics/items/icon_palettes/beast_ball.pal", ".gbapal");
-
-const u32 gItemIcon_CherishBall[] = INCGFX_U32("graphics/items/icons/cherish_ball.png", ".4bpp.smol");
-const u16 gItemIconPalette_CherishBall[] = INCGFX_U16("graphics/items/icon_palettes/cherish_ball.pal", ".gbapal");
 
 // Medicine
 

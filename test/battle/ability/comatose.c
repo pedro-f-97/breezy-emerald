@@ -149,31 +149,3 @@ SINGLE_BATTLE_TEST("Comatose isn't affected by Poison Touch + Sunsteel Strike")
         EXPECT_EQ(player->status1, STATUS1_NONE);
     }
 }
-
-WILD_BATTLE_TEST("Comatose boosts Dream Ball's multiplier")
-{
-    enum Ability ability;
-    enum Species species;
-    bool32 shouldCatch;
-    const u16 rng = 50000;
-
-    PARAMETRIZE { species = SPECIES_KOMALA; ability = ABILITY_COMATOSE; shouldCatch = TRUE; }
-    PARAMETRIZE { species = SPECIES_MIMIKYU; ability = ABILITY_DISGUISE; shouldCatch = FALSE; }
-
-    GIVEN {
-        ASSUME(B_DREAM_BALL_MODIFIER >= GEN_8);
-        ASSUME(gSpeciesInfo[species].catchRate == 45);
-        WITH_CONFIG(B_MISSING_BADGE_CATCH_MALUS, GEN_7);
-        PLAYER(SPECIES_WOBBUFFET);
-        OPPONENT(species) { Ability(ability); MaxHP(100); HP(1); }
-    } WHEN {
-        TURN { USE_ITEM(player, ITEM_DREAM_BALL, WITH_RNG(RNG_BALLTHROW_SHAKE, rng)); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_SPECIAL, B_ANIM_BALL_THROW, player);
-    } THEN {
-        if (shouldCatch)
-            EXPECT_EQ(gBattleResults.caughtMonSpecies, species);
-        else
-            EXPECT_EQ(gBattleResults.caughtMonSpecies, SPECIES_NONE);
-    }
-}

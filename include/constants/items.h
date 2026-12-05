@@ -15,28 +15,13 @@ enum __attribute__((packed)) Item
     ITEM_ULTRA_BALL = 3,
     ITEM_MASTER_BALL = 4,
     ITEM_PREMIER_BALL = 5,
-    ITEM_HEAL_BALL = 6,
     ITEM_NET_BALL = 7,
     ITEM_NEST_BALL = 8,
     ITEM_DIVE_BALL = 9,
-    ITEM_DUSK_BALL = 10,
     ITEM_TIMER_BALL = 11,
-    ITEM_QUICK_BALL = 12,
     ITEM_REPEAT_BALL = 13,
     ITEM_LUXURY_BALL = 14,
-    ITEM_LEVEL_BALL = 15,
-    ITEM_LURE_BALL = 16,
-    ITEM_MOON_BALL = 17,
-    ITEM_FRIEND_BALL = 18,
-    ITEM_LOVE_BALL = 19,
-    ITEM_FAST_BALL = 20,
-    ITEM_HEAVY_BALL = 21,
-    ITEM_DREAM_BALL = 22,
     ITEM_SAFARI_BALL = 23,
-    ITEM_SPORT_BALL = 24,
-    ITEM_PARK_BALL = 25,
-    ITEM_BEAST_BALL = 26,
-    ITEM_CHERISH_BALL = 27,
 
     // Medicine
     ITEM_POTION = 28,
@@ -902,8 +887,6 @@ enum __attribute__((packed)) Item
     ITEM_SWAP_SNACK = 825,
     ITEM_TWICE_SPICED_RADISH = 826,
     ITEM_POKESHI_DOLL = 827,
-
-    ITEM_STRANGE_BALL = 828,
 
     // Legends Z-A Mega Stones
     ITEM_CLEFABLITE = 829,

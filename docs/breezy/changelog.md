@@ -38,6 +38,10 @@ Each entry includes:
   `gameplay.md`.
 - Apricorns were removed from the game (they had no source in Hoenn).
   See `gameplay.md`.
+- Poké Balls that are not in Emerald (Heal, Dusk, Quick, Level, Lure,
+  Moon, Friend, Love, Fast, Heavy, Dream, Sport, Park, Beast, Cherish and
+  Strange Ball) were removed as items; the 12 Emerald balls remain. See
+  `gameplay.md`.
 
 ### Gameplay — Modified
 

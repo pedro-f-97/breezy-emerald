@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns. Approved, not done yet: non-Emerald Poké Balls, Mail (items and the mail system). See "Removed items" below |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls. Approved, not done yet: Mail (items and the mail system). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -261,6 +261,27 @@ is actually being developed or modified.
     (`APRICORN_TREE_COUNT` is 0), uses no save space, and its trees can
     still give Berries if it is ever used. The disabled example tree in
     `src/data/apricorns.h` now gives an Oran Berry.
+  - Poké Balls that are not in Emerald: Heal, Dusk, Quick, Level, Lure,
+    Moon, Friend, Love, Fast, Heavy, Dream, Sport, Park, Beast, Cherish
+    and Strange Ball. The 12 Emerald balls are kept (Poké, Great, Ultra,
+    Master, Premier, Net, Nest, Dive, Timer, Repeat, Luxury and Safari
+    Ball). None of the removed balls had a source in Hoenn. Only the
+    items were removed: the engine's ball types (`enum PokeBall`), their
+    sprites and catch-rate formulas are kept, so a Pokémon can still be
+    shown in any ball (for example a trainer Pokémon with a `Ball:` set,
+    or the Strange Ball used as fallback). In `gPokeBalls`
+    (`src/pokeball.c`) these balls now have no item (`ITEM_NONE`), so
+    `HasAtLeastOnePokeBall()` (`src/item.c`) and the debug menu's "fill
+    Poké Balls pocket" option (`src/debug.c`) skip them. Tests that only
+    covered removed balls were removed (Heavy Ball in
+    `test/battle/move_effect/autotomize.c`,
+    `test/battle/hold_effect/float_stone.c` and
+    `test/battle/ability/light_metal.c`; Dream Ball in
+    `test/battle/ability/comatose.c`); the Fast and Strange Ball cases
+    were removed from `test/battle/ability/ball_fetch.c` and the Quick
+    Ball cases from `test/battle/capture.c`, whose missing-badge malus
+    test now throws an Ultra Ball (expected odds recalculated: 100, 80,
+    64 and 51 instead of 250, 200, 160 and 128).
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.

@@ -187,6 +187,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A planted Berry grows through its stages and can be picked as before.
 - [ ] **Removed items: Apricorns** — in-game testing pending.
   - [ ] The game builds.
+- [ ] **Removed items: non-Emerald Poké Balls** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] Throwing Emerald Poké Balls in a wild battle works, and a caught Pokémon shows the correct ball in its summary.
+  - [ ] The Poké Balls pocket shows only Emerald balls.
 - [ ] **TM70 Flash** — in-game testing pending.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.

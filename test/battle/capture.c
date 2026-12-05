@@ -109,15 +109,15 @@ WILD_BATTLE_TEST("Capture: Missing badge malus apply correcly in gen 9")
     u32 level = 0;
     u32 numBadges = 0;
 
-    PARAMETRIZE(expectedOdds = 250, level = 100, numBadges = 8);
-    PARAMETRIZE(expectedOdds = 200, level = 100, numBadges = 7);
-    PARAMETRIZE(expectedOdds = 160, level = 100, numBadges = 6);
-    PARAMETRIZE(expectedOdds = 128, level = 100, numBadges = 5);
-    PARAMETRIZE(expectedOdds = 250, level = 40, numBadges = 4);
-    PARAMETRIZE(expectedOdds = 250, level = 40, numBadges = 3);
-    PARAMETRIZE(expectedOdds = 200, level = 40, numBadges = 2);
-    PARAMETRIZE(expectedOdds = 160, level = 40, numBadges = 1);
-    PARAMETRIZE(expectedOdds = 128, level = 40, numBadges = 0);
+    PARAMETRIZE(expectedOdds = 100, level = 100, numBadges = 8);
+    PARAMETRIZE(expectedOdds = 80, level = 100, numBadges = 7);
+    PARAMETRIZE(expectedOdds = 64, level = 100, numBadges = 6);
+    PARAMETRIZE(expectedOdds = 51, level = 100, numBadges = 5);
+    PARAMETRIZE(expectedOdds = 100, level = 40, numBadges = 4);
+    PARAMETRIZE(expectedOdds = 100, level = 40, numBadges = 3);
+    PARAMETRIZE(expectedOdds = 80, level = 40, numBadges = 2);
+    PARAMETRIZE(expectedOdds = 64, level = 40, numBadges = 1);
+    PARAMETRIZE(expectedOdds = 51, level = 40, numBadges = 0);
 
     GIVEN {
         for (u32 j = 0; j < 8; j++)
@@ -131,7 +131,7 @@ WILD_BATTLE_TEST("Capture: Missing badge malus apply correcly in gen 9")
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_CLEFFA)  {Level(level);};
     } WHEN {
-        TURN { USE_ITEM(player, ITEM_QUICK_BALL); }
+        TURN { USE_ITEM(player, ITEM_ULTRA_BALL); }
     } SCENE {
         CATCHING_CHANCE(&recordedOdds);
     } THEN {
@@ -180,10 +180,8 @@ WILD_BATTLE_TEST("Capture: when CRITICAL_CAPTURE_IF_OWNED is enabled, capture of
     u32 catchingChance;
 
     PARAMETRIZE(item = ITEM_POKE_BALL, alreadyOwned = FALSE);
-    PARAMETRIZE(item = ITEM_QUICK_BALL, alreadyOwned = FALSE);
     PARAMETRIZE(item = ITEM_MASTER_BALL, alreadyOwned = FALSE);
     PARAMETRIZE(item = ITEM_POKE_BALL, alreadyOwned = TRUE);
-    PARAMETRIZE(item = ITEM_QUICK_BALL, alreadyOwned = TRUE);
     PARAMETRIZE(item = ITEM_MASTER_BALL, alreadyOwned = TRUE);
 
     GIVEN {

@@ -187,24 +187,3 @@ SINGLE_BATTLE_TEST("Autotomize's weight reduction is reset upon fainting")
         EXPECT_EQ((u32)player->volatiles.autotomizeCount, 0);
     }
 }
-
-WILD_BATTLE_TEST("Autotomize doesn't affect Heavy Ball's multiplier", u32 catchingChance)
-{
-    bool32 usedAutotomize;
-    PARAMETRIZE { usedAutotomize = FALSE; }
-    PARAMETRIZE { usedAutotomize = TRUE; }
-
-    GIVEN {
-        ASSUME(GetSpeciesWeight(SPECIES_SCIZOR) == 1180);
-        PLAYER(SPECIES_WOBBUFFET);
-        OPPONENT(SPECIES_SCIZOR) { Ability(ABILITY_TECHNICIAN); }
-    } WHEN {
-        if (usedAutotomize)
-            TURN { MOVE(opponent, MOVE_AUTOTOMIZE); }
-        TURN { USE_ITEM(player, ITEM_HEAVY_BALL); }
-    } SCENE {
-        CATCHING_CHANCE(&results[i].catchingChance);
-    } FINALLY {
-        EXPECT_EQ(results[0].catchingChance, results[1].catchingChance);
-    }
-}

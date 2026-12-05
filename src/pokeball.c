@@ -215,7 +215,6 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
     [BALL_STRANGE] =
     {
         POKE_BALL_SPRITE(GFX_TAG_STRANGE_BALL, gBallGfx_Strange, gBallPal_Strange),
-        .itemId = ITEM_STRANGE_BALL,
     },
 
     [BALL_POKE]    =
@@ -251,7 +250,6 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
     [BALL_HEAL]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_HEAL_BALL, gBallGfx_Heal, gBallPal_Heal),
-        .itemId = ITEM_HEAL_BALL,
     },
 
     [BALL_NET]     =
@@ -275,7 +273,6 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
     [BALL_DUSK]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_DUSK_BALL, gBallGfx_Dusk, gBallPal_Dusk),
-        .itemId = ITEM_DUSK_BALL,
     },
 
     [BALL_TIMER]   =
@@ -287,7 +284,6 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
     [BALL_QUICK]   =
     {
         POKE_BALL_SPRITE(GFX_TAG_QUICK_BALL, gBallGfx_Quick, gBallPal_Quick),
-        .itemId = ITEM_QUICK_BALL,
     },
 
     [BALL_REPEAT]  =
@@ -305,49 +301,41 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
     [BALL_LEVEL]   =
     {
         POKE_BALL_SPRITE(GFX_TAG_LEVEL_BALL, gBallGfx_Level, gBallPal_Level),
-        .itemId = ITEM_LEVEL_BALL,
     },
 
     [BALL_LURE]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_LURE_BALL, gBallGfx_Lure, gBallPal_Lure),
-        .itemId = ITEM_LURE_BALL,
     },
 
     [BALL_MOON]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_MOON_BALL, gBallGfx_Moon, gBallPal_Moon),
-        .itemId = ITEM_MOON_BALL,
     },
 
     [BALL_FRIEND]  =
     {
         POKE_BALL_SPRITE(GFX_TAG_FRIEND_BALL, gBallGfx_Friend, gBallPal_Friend),
-        .itemId = ITEM_FRIEND_BALL,
     },
 
     [BALL_LOVE]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_LOVE_BALL, gBallGfx_Love, gBallPal_Love),
-        .itemId = ITEM_LOVE_BALL,
     },
 
     [BALL_FAST]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_FAST_BALL, gBallGfx_Fast, gBallPal_Fast),
-        .itemId = ITEM_FAST_BALL,
     },
 
     [BALL_HEAVY]   =
     {
         POKE_BALL_SPRITE(GFX_TAG_HEAVY_BALL, gBallGfx_Heavy, gBallPal_Heavy),
-        .itemId = ITEM_HEAVY_BALL,
     },
 
     [BALL_DREAM]   =
     {
         POKE_BALL_SPRITE(GFX_TAG_DREAM_BALL, gBallGfx_Dream, gBallPal_Dream),
-        .itemId = ITEM_DREAM_BALL,
     },
 
     [BALL_SAFARI]  =
@@ -359,25 +347,21 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
     [BALL_SPORT]   =
     {
         POKE_BALL_SPRITE(GFX_TAG_SPORT_BALL, gBallGfx_Sport, gBallPal_Sport),
-        .itemId = ITEM_SPORT_BALL,
     },
 
     [BALL_PARK]    =
     {
         POKE_BALL_SPRITE(GFX_TAG_PARK_BALL, gBallGfx_Park, gBallPal_Park),
-        .itemId = ITEM_PARK_BALL,
     },
 
     [BALL_BEAST]   =
     {
         POKE_BALL_SPRITE(GFX_TAG_BEAST_BALL, gBallGfx_Beast, gBallPal_Beast),
-        .itemId = ITEM_BEAST_BALL,
     },
 
     [BALL_CHERISH] =
     {
         POKE_BALL_SPRITE(GFX_TAG_CHERISH_BALL, gBallGfx_Cherish, gBallPal_Cherish),
-        .itemId = ITEM_CHERISH_BALL,
     },
 };
 

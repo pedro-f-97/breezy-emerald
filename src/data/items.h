@@ -36,22 +36,6 @@ const struct ItemInfo gItemsInfo[] =
 
 // Poké Balls
 
-    [ITEM_STRANGE_BALL] =
-    {
-        .name = ITEM_NAME("Strange Ball"),
-        .price = 0,
-        .description = COMPOUND_STRING(
-            "A Ball that has\n"
-            "traveled across\n"
-            "space and time."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_STRANGE,
-        .iconPic = gItemIcon_StrangeBall,
-        .iconPalette = gItemIconPalette_StrangeBall,
-    },
-
     [ITEM_POKE_BALL] =
     {
         .name = ITEM_NAME("Poké Ball"),
@@ -132,22 +116,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_PremierBall,
     },
 
-    [ITEM_HEAL_BALL] =
-    {
-        .name = ITEM_NAME("Heal Ball"),
-        .price = 300,
-        .description = COMPOUND_STRING(
-            "A remedial Ball\n"
-            "that restores\n"
-            "caught Pokémon."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_HEAL,
-        .iconPic = gItemIcon_HealBall,
-        .iconPalette = gItemIconPalette_HealBall,
-    },
-
     [ITEM_NET_BALL] =
     {
         .name = ITEM_NAME("Net Ball"),
@@ -200,22 +168,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_DiveBall,
     },
 
-    [ITEM_DUSK_BALL] =
-    {
-        .name = ITEM_NAME("Dusk Ball"),
-        .price = 1000,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better at night\n"
-            "or in dark places."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_DUSK,
-        .iconPic = gItemIcon_DuskBall,
-        .iconPalette = gItemIconPalette_DuskBall,
-    },
-
     [ITEM_TIMER_BALL] =
     {
         .name = ITEM_NAME("Timer Ball"),
@@ -230,22 +182,6 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = BALL_TIMER,
         .iconPic = gItemIcon_TimerBall,
         .iconPalette = gItemIconPalette_RepeatBall,
-    },
-
-    [ITEM_QUICK_BALL] =
-    {
-        .name = ITEM_NAME("Quick Ball"),
-        .price = 1000,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better at the\n"
-            "start of a battle."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_QUICK,
-        .iconPic = gItemIcon_QuickBall,
-        .iconPalette = gItemIconPalette_QuickBall,
     },
 
     [ITEM_REPEAT_BALL] =
@@ -280,140 +216,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_LuxuryBall,
     },
 
-    [ITEM_LEVEL_BALL] =
-    {
-        .name = ITEM_NAME("Level Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on lower-\n"
-            "level Pokémon."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_LEVEL,
-        .iconPic = gItemIcon_LevelBall,
-        .iconPalette = gItemIconPalette_LevelBall,
-    },
-
-    [ITEM_LURE_BALL] =
-    {
-        .name = ITEM_NAME("Lure Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on Pokémon\n"
-            "hooked by a Rod."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_LURE,
-        .iconPic = gItemIcon_LureBall,
-        .iconPalette = gItemIconPalette_LureBall,
-    },
-
-    [ITEM_MOON_BALL] =
-    {
-        .name = ITEM_NAME("Moon Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on Moon\n"
-            "Stone evolvers."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_MOON,
-        .iconPic = gItemIcon_MoonBall,
-        .iconPalette = gItemIconPalette_MoonBall,
-    },
-
-    [ITEM_FRIEND_BALL] =
-    {
-        .name = ITEM_NAME("Friend Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that makes\n"
-            "caught Pokémon\n"
-            "more friendly."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_FRIEND,
-        .iconPic = gItemIcon_FriendBall,
-        .iconPalette = gItemIconPalette_FriendBall,
-    },
-
-    [ITEM_LOVE_BALL] =
-    {
-        .name = ITEM_NAME("Love Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on the\n"
-            "opposite gender."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_LOVE,
-        .iconPic = gItemIcon_LoveBall,
-        .iconPalette = gItemIconPalette_LoveBall,
-    },
-
-    [ITEM_FAST_BALL] =
-    {
-        .name = ITEM_NAME("Fast Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on fast\n"
-            "Pokémon."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_FAST,
-        .iconPic = gItemIcon_FastBall,
-        .iconPalette = gItemIconPalette_FastBall,
-    },
-
-    [ITEM_HEAVY_BALL] =
-    {
-        .name = ITEM_NAME("Heavy Ball"),
-        .price = (I_PRICE >= GEN_7) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on very\n"
-            "heavy Pokémon."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_HEAVY,
-        .iconPic = gItemIcon_HeavyBall,
-        .iconPalette = gItemIconPalette_HeavyBall,
-    },
-
-    [ITEM_DREAM_BALL] =
-    {
-        .name = ITEM_NAME("Dream Ball"),
-        .price = 0,
-        .description = COMPOUND_STRING(
-        #if B_DREAM_BALL_MODIFIER >= GEN_8
-            "A Ball that works\n"
-            "better on Pokémon\n"
-            "that are alseep."),
-        #else
-            "A special Ball that\n"
-            "appears in the\n"
-            "Entree Forest."),
-        #endif
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_DREAM,
-        .iconPic = gItemIcon_DreamBall,
-        .iconPalette = gItemIconPalette_DreamBall,
-    },
-
     [ITEM_SAFARI_BALL] =
     {
         .name = ITEM_NAME("Safari Ball"),
@@ -428,69 +230,6 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = BALL_SAFARI,
         .iconPic = gItemIcon_SafariBall,
         .iconPalette = gItemIconPalette_SafariBall,
-    },
-
-    [ITEM_SPORT_BALL] =
-    {
-        .name = ITEM_NAME("Sport Ball"),
-        .price = (I_PRICE <= GEN_3 || I_PRICE >= GEN_9) ? 0 : 300,
-        .description = COMPOUND_STRING(
-            "A special Ball that\n"
-            "is used in the Bug-\n"
-            "Catching Contest."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_SPORT,
-        .iconPic = gItemIcon_SportBall,
-        .iconPalette = gItemIconPalette_SportBall,
-    },
-
-    [ITEM_PARK_BALL] =
-    {
-        .name = ITEM_NAME("Park Ball"),
-        .price = 0,
-        .description = COMPOUND_STRING(
-            "A special Poké Ball\n"
-            "for the Pal Park."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_PARK,
-        .iconPic = gItemIcon_ParkBall,
-        .iconPalette = gItemIconPalette_ParkBall,
-    },
-
-    [ITEM_BEAST_BALL] =
-    {
-        .name = ITEM_NAME("Beast Ball"),
-        .price = 0,
-        .description = COMPOUND_STRING(
-            "A special Poké Ball\n"
-            "designed to catch\n"
-            "Ultra Beasts."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_BEAST,
-        .iconPic = gItemIcon_BeastBall,
-        .iconPalette = gItemIconPalette_BeastBall,
-    },
-
-    [ITEM_CHERISH_BALL] =
-    {
-        .name = ITEM_NAME("Cherish Ball"),
-        .price = 0,
-        .description = COMPOUND_STRING(
-            "A rare Ball crafted\n"
-            "to commemorate a\n"
-            "special occasion."),
-        .pocket = POCKET_POKE_BALLS,
-        .type = ITEM_USE_BAG_MENU,
-        .battleUsage = EFFECT_ITEM_THROW_BALL,
-        .secondaryId = BALL_CHERISH,
-        .iconPic = gItemIcon_CherishBall,
-        .iconPalette = gItemIconPalette_CherishBall,
     },
 
 // Medicine
