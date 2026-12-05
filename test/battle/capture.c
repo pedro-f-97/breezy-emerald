@@ -247,6 +247,9 @@ WILD_BATTLE_TEST("Capture: ball data is properly set in captured pokemon")
     enum Item item = ITEM_NONE;
     for (enum PokeBall ballId = BALL_STRANGE; ballId < POKEBALL_COUNT; ballId++)
     {
+        // Breezy Emerald: balls that are not in Emerald have no item
+        if (gPokeBalls[ballId].itemId == ITEM_NONE)
+            continue;
         PARAMETRIZE(item = gPokeBalls[ballId].itemId);
     }
 

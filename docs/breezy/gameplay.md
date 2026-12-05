@@ -281,7 +281,8 @@ is actually being developed or modified.
     were removed from `test/battle/ability/ball_fetch.c` and the Quick
     Ball cases from `test/battle/capture.c`, whose missing-badge malus
     test now throws an Ultra Ball (expected odds recalculated: 100, 80,
-    64 and 51 instead of 250, 200, 160 and 128).
+    64 and 51 instead of 250, 200, 160 and 128). The "ball data is
+    properly set" test in the same file skips balls with no item.
   - Mail (the 12 Mail items: Orange, Harbor, Glitter, Mech, Wood, Wave,
     Bead, Shadow, Tropic, Dream, Fab and Retro Mail) and the whole Mail
     system. Every Mail source in the world had already been replaced (see
