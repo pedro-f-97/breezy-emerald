@@ -167,7 +167,10 @@ is actually being developed or modified.
     `SaveBlock1` size before this change: 13308 of 15872 bytes (measured
     with a host compiler, not the GBA toolchain; the build checks the
     real size with a static assert in `src/save.c`). Breaks saves from
-    earlier builds. The bag item list allocated when the Bag opens
+    earlier builds. Measured with the GBA toolchain after the Mail system
+    was removed: 13524 bytes, the value now expected by the "SaveBlock1
+    is backwards compatible" test (`T_SAVEBLOCK1_SIZE` in `test/save.c`,
+    was the upstream 15568). The bag item list allocated when the Bag opens
     (`MAX_POCKET_ITEMS` in `src/item_menu.c`) grows to 309 entries
     (about 8 KB more heap).
   - The TM/HM pocket shows TM numbers with three digits (existing
