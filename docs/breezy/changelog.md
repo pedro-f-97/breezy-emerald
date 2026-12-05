@@ -46,6 +46,8 @@ Each entry includes:
   screen, the party menu's Mail options, the PC's MAILBOX, and Mail in
   trades, the Day Care, Record Mixing and Easy Chat. Breaks saves from
   earlier builds. See `gameplay.md`.
+- Item IDs were renumbered with no gaps after the removals (983 items,
+  same order). Breaks saves from earlier builds. See `gameplay.md`.
 
 ### World — Modified
 

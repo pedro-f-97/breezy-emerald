@@ -204,6 +204,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Depositing a Pokémon holding an item in the Day Care and withdrawing it works, and the Day Care man's dialogue has no Mail lines.
   - [ ] An in-game trade (e.g. Plusle in Fortree City) completes, and the received Pokémon holds its item.
   - [ ] Trick and Thief work in battle with ordinary held items.
+- [ ] **Item IDs renumbered** (new save required) — in-game testing pending.
+  - [ ] A new game starts, saves and loads correctly; the PC's starting Potion is a Potion.
+  - [ ] Items bought in a Poké Mart, picked up from the ground and received from NPCs are the right items (e.g. a ground item ball, a TM from a Gym Leader, a Berry from a tree).
+  - [ ] Trainer and wild Pokémon held items are correct (e.g. an item stolen with Thief, or a trainer's held Berry activating).
+  - [ ] Via the debug menu, the item list shows the right names and icons from the first item to TM300, with no empty or wrong entries.
 - [ ] **Removed items: non-Emerald Poké Balls** — in-game testing pending.
   - [ ] The game builds.
   - [ ] Throwing Emerald Poké Balls in a wild battle works, and a caught Pokémon shows the correct ball in its summary.

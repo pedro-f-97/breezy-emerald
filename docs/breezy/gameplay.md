@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Remaining: renumbering the item IDs. See "Removed items" below |
+| Remove items out of scope | Implemented – Untested | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Other items may be reviewed later. See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -139,10 +139,11 @@ is actually being developed or modified.
   208 moves from the Generation V–IX TM lists and the Sword/Shield TRs
   (TM93 Hone Claws … TM300 Upper Hand; see `moves.md`).
   - Items: pokeemerald-expansion only had item IDs up to TM100.
-    `ITEM_TM101`–`ITEM_TM300` (IDs 874–1073) were added at the end of
-    `enum Item` (`include/constants/items.h`), so no existing item ID
-    changed; `ITEMS_COUNT` is now 1074, which requires the 11-bit held
-    item field (see "Raised engine limits" below). The
+    `ITEM_TM101`–`ITEM_TM300` were added at the end of `enum Item`
+    (`include/constants/items.h`; IDs 874–1073 when added, 784–983 after
+    the item IDs were renumbered, see "Removed items" below).
+    `ITEMS_COUNT` was 1074 when they were added, which required the
+    11-bit held item field (see "Raised engine limits" below). The
     `ITEM_TM_<MOVE>`/`ITEM_HM_<MOVE>` aliases were moved to the end of the
     enum, after `ITEM_FIELD_ARROW`, and the TM aliases use a 301-entry
     number list (`TM_NUMBERS_301`) and an extra recursion level
@@ -212,9 +213,15 @@ is actually being developed or modified.
 - **Removed items**: removed items lose their constant
   (`include/constants/items.h`), their entry in `src/data/items.h`, their
   icon and palette (`src/data/graphics/items.h`, `include/graphics.h` and
-  the files in `graphics/items/`) and every use in code and tests. Their
-  item IDs stay unused until the final renumbering, so until then the
-  debug menu options that add every item may misbehave.
+  the files in `graphics/items/`) and every use in code and tests. After
+  the last removal, every item ID in `enum Item`
+  (`include/constants/items.h`) was renumbered in its existing order with
+  no gaps: items 1–983 (Poké Ball = 1, Cheri Berry = 425, TM01 = 493,
+  HM08 = 600, TM300 = 983), so `ITEMS_COUNT` is now 984 (was 1074). The
+  order of the items, the contiguous TM/HM and Berry ranges and every
+  alias are unchanged; only the numeric values moved. Breaks saves from
+  earlier builds (items in the Bag, PC and held items are stored by ID).
+  The 11-bit held item field is kept, so there is room for more items.
   - Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap. The
     Pickup table (`sPickupTable` in `src/battle_script_commands.c`) had
     the Balm Mushroom (levels 21+) and the Bottle Cap (levels 71+); their

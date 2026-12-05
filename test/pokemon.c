@@ -698,7 +698,8 @@ TEST("BoxPokemon encryption works")
     EXPECT_EQ(GetNature(&mon), NATURE_HARDY);
     EXPECT_EQ(GetMonData(&mon, MON_DATA_HIDDEN_NATURE), NATURE_ADAMANT);
     EXPECT_EQ(GetMonData(&mon, MON_DATA_HP_LOST), 10);
-    EXPECT_EQ(GetMonData(&mon, MON_DATA_HELD_ITEM), ITEM_ORAN_BERRY);
+    // Breezy Emerald: the raw data above stores the Oran Berry's item ID from before the item IDs were renumbered
+    EXPECT_EQ(GetMonData(&mon, MON_DATA_HELD_ITEM), 520);
     EXPECT_EQ(GetMonData(&mon, MON_DATA_MOVE1), MOVE_TACKLE);
     EXPECT_EQ(GetMonData(&mon, MON_DATA_MOVE2), MOVE_SCRATCH);
     EXPECT_EQ(GetMonData(&mon, MON_DATA_MOVE3), MOVE_POUND);
