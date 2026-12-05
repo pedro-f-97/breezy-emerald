@@ -369,17 +369,6 @@ const u16 gItemIconPalette_FossilizedDrake[] = INCGFX_U16("graphics/items/icon_p
 const u32 gItemIcon_FossilizedDino[] = INCGFX_U32("graphics/items/icons/fossilized_dino.png", ".4bpp.smol");
 const u16 gItemIconPalette_FossilizedDino[] = INCGFX_U16("graphics/items/icon_palettes/fossilized_dino.pal", ".gbapal");
 
-// Apricorns
-
-const u32 gItemIcon_Apricorn[] = INCGFX_U32("graphics/items/icons/apricorn.png", ".4bpp.smol");
-const u16 gItemIconPalette_RedApricorn[] = INCGFX_U16("graphics/items/icon_palettes/red_apricorn.pal", ".gbapal");
-const u16 gItemIconPalette_BlueApricorn[] = INCGFX_U16("graphics/items/icon_palettes/blue_apricorn.pal", ".gbapal");
-const u16 gItemIconPalette_YellowApricorn[] = INCGFX_U16("graphics/items/icon_palettes/yellow_apricorn.pal", ".gbapal");
-const u16 gItemIconPalette_GreenApricorn[] = INCGFX_U16("graphics/items/icon_palettes/green_apricorn.pal", ".gbapal");
-const u16 gItemIconPalette_PinkApricorn[] = INCGFX_U16("graphics/items/icon_palettes/pink_apricorn.pal", ".gbapal");
-const u16 gItemIconPalette_WhiteApricorn[] = INCGFX_U16("graphics/items/icon_palettes/white_apricorn.pal", ".gbapal");
-const u16 gItemIconPalette_BlackApricorn[] = INCGFX_U16("graphics/items/icon_palettes/black_apricorn.pal", ".gbapal");
-
 const u32 gItemIcon_WishingPiece[] = INCGFX_U32("graphics/items/icons/wishing_piece.png", ".4bpp.smol");
 const u16 gItemIconPalette_WishingPiece[] = INCGFX_U16("graphics/items/icon_palettes/wishing_piece.pal", ".gbapal");
 

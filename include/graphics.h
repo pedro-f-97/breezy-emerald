@@ -593,15 +593,6 @@ extern const u32 gItemIcon_FossilizedDrake[];
 extern const u16 gItemIconPalette_FossilizedDrake[];
 extern const u32 gItemIcon_FossilizedDino[];
 extern const u16 gItemIconPalette_FossilizedDino[];
-// Apricorns
-extern const u32 gItemIcon_Apricorn[];
-extern const u16 gItemIconPalette_RedApricorn[];
-extern const u16 gItemIconPalette_BlueApricorn[];
-extern const u16 gItemIconPalette_YellowApricorn[];
-extern const u16 gItemIconPalette_GreenApricorn[];
-extern const u16 gItemIconPalette_PinkApricorn[];
-extern const u16 gItemIconPalette_WhiteApricorn[];
-extern const u16 gItemIconPalette_BlackApricorn[];
 extern const u32 gItemIcon_WishingPiece[];
 extern const u16 gItemIconPalette_WishingPiece[];
 extern const u32 gItemIcon_GalaricaTwig[];

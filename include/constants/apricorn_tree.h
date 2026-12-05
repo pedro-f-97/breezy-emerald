@@ -6,13 +6,6 @@
 // Apricorn lookup table, added to allow adding new apricorns without being forced to rearrange the item constants.
 enum ApricornType
 {
-    APRICORN_RED           = ITEM_RED_APRICORN,
-    APRICORN_BLUE          = ITEM_BLUE_APRICORN,
-    APRICORN_YELLOW        = ITEM_YELLOW_APRICORN,
-    APRICORN_GREEN         = ITEM_GREEN_APRICORN,
-    APRICORN_PINK          = ITEM_PINK_APRICORN,
-    APRICORN_WHITE         = ITEM_WHITE_APRICORN,
-    APRICORN_BLACK         = ITEM_BLACK_APRICORN,
     APRICORN_BERRY_CHERI   = ITEM_CHERI_BERRY,
     APRICORN_BERRY_CHESTO  = ITEM_CHESTO_BERRY,
     APRICORN_BERRY_PECHA   = ITEM_PECHA_BERRY,

@@ -36,6 +36,8 @@ Each entry includes:
 - Mulch and the Mulch system (already disabled) were removed, keeping
   Emerald's Berry mechanics. Berry trees are unchanged. See
   `gameplay.md`.
+- Apricorns were removed from the game (they had no source in Hoenn).
+  See `gameplay.md`.
 
 ### Gameplay — Modified
 
