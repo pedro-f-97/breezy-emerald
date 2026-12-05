@@ -1,6 +1,5 @@
 #include "global.h"
 #include "test/battle.h"
-#include "mail.h"
 
 SINGLE_BATTLE_TEST("Trick swaps held items")
 {
@@ -53,27 +52,6 @@ SINGLE_BATTLE_TEST("Trick fails if both battlers have no held item")
     } THEN {
         EXPECT(player->item == ITEM_NONE);
         EXPECT(opponent->item == ITEM_NONE);
-    }
-}
-
-SINGLE_BATTLE_TEST("Trick fails if either item is Mail")
-{
-    enum Item atkItem = ITEM_NONE, defItem = ITEM_NONE;
-
-    ASSUME(ItemIsMail(ITEM_ORANGE_MAIL));
-    PARAMETRIZE { atkItem = ITEM_ORANGE_MAIL; defItem = ITEM_NONE; }
-    PARAMETRIZE { atkItem = ITEM_ORAN_BERRY;  defItem = ITEM_ORANGE_MAIL; }
-
-    GIVEN {
-        PLAYER(SPECIES_WOBBUFFET) { Item(atkItem); }
-        OPPONENT(SPECIES_WOBBUFFET) { Item(defItem); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_TRICK); }
-    } SCENE {
-        MESSAGE("But it failed!");
-    } THEN {
-        EXPECT(player->item == atkItem);
-        EXPECT(opponent->item == defItem);
     }
 }
 

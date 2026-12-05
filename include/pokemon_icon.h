@@ -20,6 +20,8 @@ const u16 *GetValidMonIconPalettePtr(enum Species species);
 enum Species GetIconSpecies(enum Species species, u32 personality);
 u16 GetUnownLetterByPersonality(u32 personality);
 enum Species GetIconSpeciesNoPersonality(enum Species species);
+u16 SpeciesToMailSpecies(enum Species species, u32 personality);
+enum Species MailSpeciesToSpecies(u16 mailSpecies, u16 *buffer);
 void LoadMonIconPalettes(void);
 void LoadMonIconPalette(enum Species species);
 void FreeMonIconPalettes(void);

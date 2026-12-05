@@ -37,20 +37,9 @@ Route117_EventScript_DaycareReceiveEgg::
 	release
 	end
 
-Route117_EventScript_CheckMonReceivedMail::
-	specialvar VAR_RESULT, CheckDaycareMonReceivedMail
-	call_if_eq VAR_RESULT, 1, Route117_EventScript_MonReceivedMail
-	return
-
-Route117_EventScript_MonReceivedMail::
-	msgbox Route117_Text_FriendlyWithOtherTrainersMon, MSGBOX_DEFAULT
-	return
-
 Route117_EventScript_CheckOnOneMon::
 	special GetDaycareMonNicknames
 	msgbox Route117_Text_YourMonIsDoingFine, MSGBOX_DEFAULT
-	setvar VAR_0x8004, 0
-	call Route117_EventScript_CheckMonReceivedMail
 	release
 	end
 
@@ -61,10 +50,6 @@ Route117_EventScript_CheckOnTwoMons::
 	special ShowFieldMessageStringVar4
 	waitmessage
 	waitbuttonpress
-	setvar VAR_0x8004, 0
-	call Route117_EventScript_CheckMonReceivedMail
-	setvar VAR_0x8004, 1
-	call Route117_EventScript_CheckMonReceivedMail
 	release
 	end
 
@@ -299,13 +284,6 @@ Route117_Text_ReceivedEgg:
 
 Route117_Text_TakeGoodCareOfIt:
 	.string "Take good care of it.$"
-
-Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "By the way, about your {STR_VAR_1},\n"
-	.string "it seemed to be friendly with\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
-	.string "I may even have seen it receiving\n"
-	.string "a piece of MAIL.$"
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:

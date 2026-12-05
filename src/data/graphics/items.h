@@ -333,44 +333,6 @@ const u16 gItemIconPalette_ArmoriteOre[] = INCGFX_U16("graphics/items/icon_palet
 const u32 gItemIcon_DyniteOre[] = INCGFX_U32("graphics/items/icons/dynite_ore.png", ".4bpp.smol");
 const u16 gItemIconPalette_DyniteOre[] = INCGFX_U16("graphics/items/icon_palettes/dynite_ore.pal", ".gbapal");
 
-// Mail
-
-const u32 gItemIcon_OrangeMail[] = INCGFX_U32("graphics/items/icons/orange_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_OrangeMail[] = INCGFX_U16("graphics/items/icon_palettes/orange_mail.pal", ".gbapal");
-
-const u32 gItemIcon_HarborMail[] = INCGFX_U32("graphics/items/icons/harbor_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_HarborMail[] = INCGFX_U16("graphics/items/icon_palettes/harbor_mail.pal", ".gbapal");
-
-const u32 gItemIcon_GlitterMail[] = INCGFX_U32("graphics/items/icons/glitter_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_GlitterMail[] = INCGFX_U16("graphics/items/icon_palettes/glitter_mail.pal", ".gbapal");
-
-const u32 gItemIcon_MechMail[] = INCGFX_U32("graphics/items/icons/mech_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_MechMail[] = INCGFX_U16("graphics/items/icon_palettes/mech_mail.pal", ".gbapal");
-
-const u32 gItemIcon_WoodMail[] = INCGFX_U32("graphics/items/icons/wood_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_WoodMail[] = INCGFX_U16("graphics/items/icon_palettes/wood_mail.pal", ".gbapal");
-
-const u32 gItemIcon_WaveMail[] = INCGFX_U32("graphics/items/icons/wave_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_WaveMail[] = INCGFX_U16("graphics/items/icon_palettes/wave_mail.pal", ".gbapal");
-
-const u32 gItemIcon_BeadMail[] = INCGFX_U32("graphics/items/icons/bead_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_BeadMail[] = INCGFX_U16("graphics/items/icon_palettes/bead_mail.pal", ".gbapal");
-
-const u32 gItemIcon_ShadowMail[] = INCGFX_U32("graphics/items/icons/shadow_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_ShadowMail[] = INCGFX_U16("graphics/items/icon_palettes/shadow_mail.pal", ".gbapal");
-
-const u32 gItemIcon_TropicMail[] = INCGFX_U32("graphics/items/icons/tropic_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_TropicMail[] = INCGFX_U16("graphics/items/icon_palettes/tropic_mail.pal", ".gbapal");
-
-const u32 gItemIcon_DreamMail[] = INCGFX_U32("graphics/items/icons/dream_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_DreamMail[] = INCGFX_U16("graphics/items/icon_palettes/dream_mail.pal", ".gbapal");
-
-const u32 gItemIcon_FabMail[] = INCGFX_U32("graphics/items/icons/fab_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_FabMail[] = INCGFX_U16("graphics/items/icon_palettes/fab_mail.pal", ".gbapal");
-
-const u32 gItemIcon_RetroMail[] = INCGFX_U32("graphics/items/icons/retro_mail.png", ".4bpp.smol");
-const u16 gItemIconPalette_RetroMail[] = INCGFX_U16("graphics/items/icon_palettes/retro_mail.pal", ".gbapal");
-
 // Evolution Items
 
 const u32 gItemIcon_FireStone[] = INCGFX_U32("graphics/items/icons/fire_stone.png", ".4bpp.smol");

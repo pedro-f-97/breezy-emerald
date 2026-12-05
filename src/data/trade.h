@@ -19,7 +19,6 @@ static const u32 sUnusedStructSizes[] =
     sizeof(struct SaveBlock1),
     sizeof(struct MapHeader),
  // 0x00000530, in RS
-    sizeof(struct Mail),        //or ObjectEvent / ObjectEventGraphicsInfo
     sizeof(struct Pokemon),     //or TrainerCard
     0x00000528  // 0x000004D8, in RS
 };
@@ -978,7 +977,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x84,
         .heldItem = ITEM_CHESTO_BERRY,
-        .mailNum = -1,
         .otName = _("KOBE"),
         .otGender = MALE,
         .sheen = 10,
@@ -994,7 +992,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x6F,
         .heldItem = ITEM_MAGNET,
-        .mailNum = MAIL_NONE,
         .otName = _("ROMAN"),
         .otGender = MALE,
         .sheen = 10,
@@ -1010,7 +1007,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x7F,
         .heldItem = ITEM_DRAGON_SCALE,
-        .mailNum = MAIL_NONE,
         .otName = _("SKYLAR"),
         .otGender = MALE,
         .sheen = 10,
@@ -1026,7 +1022,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 30, 5},
         .personality = 0x8B,
         .heldItem = ITEM_AMULET_COIN,
-        .mailNum = MAIL_NONE,
         .otName = _("ISIS"),
         .otGender = FEMALE,
         .sheen = 10,
@@ -1042,7 +1037,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 30, 5},
         .personality = 0x00009cae,
         .heldItem = ITEM_NONE,
-        .mailNum = MAIL_NONE,
         .otName = _("REYLEY"),
         .otGender = MALE,
         .sheen = 10,
@@ -1058,7 +1052,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 30, 5, 5, 5},
         .personality = 0x498a2e1d,
         .heldItem = ITEM_NONE,
-        .mailNum = MAIL_NONE,
         .otName = _("DONTAE"),
         .otGender = MALE,
         .sheen = 10,
@@ -1075,7 +1068,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x4c970b89,
         .heldItem = ITEM_TINY_MUSHROOM,
-        .mailNum = MAIL_NONE,
         .otName = _("SAIGE"),
         .otGender = FEMALE,
         .sheen = 10,
@@ -1089,7 +1081,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x4c970b9e,
         .heldItem = ITEM_TINY_MUSHROOM,
-        .mailNum = MAIL_NONE,
         .otName = _("SAIGE"),
         .otGender = FEMALE,
         .sheen = 10,
@@ -1106,7 +1097,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x151943d7,
         .heldItem = ITEM_STICK,
-        .mailNum = MAIL_NONE,
         .otName = _("ELYSSA"),
         .otGender = MALE,
         .sheen = 10,
@@ -1123,7 +1113,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x00eeca15,
         .heldItem = ITEM_NONE,
-        .mailNum = 255,
         .otName = _("TURNER"),
         .otGender = MALE,
         .sheen = 10,
@@ -1137,7 +1126,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x00eeca19,
         .heldItem = ITEM_NONE,
-        .mailNum = MAIL_NONE,
         .otName = _("TURNER"),
         .otGender = MALE,
         .sheen = 10,
@@ -1154,7 +1142,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x451308ab,
         .heldItem = ITEM_NONE,
-        .mailNum = MAIL_NONE,
         .otName = _("HADEN"),
         .otGender = MALE,
         .sheen = 10,
@@ -1174,7 +1161,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x06341016,
         .heldItem = ITEM_NONE,
-        .mailNum = 255,
         .otName = _("CLIFTON"),
         .otGender = MALE,
         .sheen = 10,
@@ -1190,7 +1176,6 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x5c77ecfa,
         .heldItem = ITEM_STARDUST,
-        .mailNum = 255,
         .otName = _("NORMA"),
         .otGender = FEMALE,
         .sheen = 10,
@@ -1206,57 +1191,10 @@ static const struct InGameTrade sIngameTrades[] =
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x482cac89,
         .heldItem = ITEM_NONE,
-        .mailNum = 255,
         .otName = _("GARETT"),
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
-    }
-};
-
-static const u16 sIngameTradeMail[][MAIL_WORDS_COUNT + 1] =
-{
-    {
-        EC_WORD_BE,
-        EC_WORD_NICE,
-        EC_WORD_TO,
-        EC_POKEMON(PLUSLE),
-        EC_WORD_EXCL,
-        EC_POKEMON(VOLBEAT),
-        EC_WORD_WILL,
-        EC_WORD_BE,
-        EC_WORD_FANTASTIC
-    }, {
-        EC_WORD_I,
-        EC_WORD_WILL,
-        EC_WORD_MAKE,
-        EC_POKEMON(BAGON),
-        EC_WORD_TOUGH,
-        EC_WORD_PLEASE,
-        EC_WORD_TRAIN,
-        EC_POKEMON(HORSEA),
-        EC_WORD_WELL
-    }, {
-        EC_WORD_THANK_YOU,
-        EC_WORD_FOR,
-        EC_POKEMON(SKITTY),
-        EC_POKEMON_NATIONAL(MEOWTH),
-        EC_WORD_CRIES,
-        EC_WORD_IN,
-        EC_WORD_A,
-        EC_WORD_CUTE,
-        EC_WORD_WAY
-    },
-    {
-        EC_WORD_THAT_S,
-        EC_WORD_A,
-        EC_WORD_HEALTHY,
-        EC_POKEMON(JYNX),
-        EC_WORD_EXCL,
-        EC_WORD_BE,
-        EC_WORD_KIND,
-        EC_WORD_TO,
-        EC_WORD_IT
     }
 };
 

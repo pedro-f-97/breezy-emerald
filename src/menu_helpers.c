@@ -11,7 +11,6 @@
 #include "link.h"
 #include "string_util.h"
 #include "sound.h"
-#include "mail.h"
 #include "overworld.h"
 #include "decompress.h"
 #include "constants/songs.h"
@@ -279,14 +278,6 @@ bool8 IsHoldingItemAllowed(enum Item itemId)
      && ((gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_TRADE_CENTER)
        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_TRADE_CENTER))
        || InUnionRoom() == TRUE))
-        return FALSE;
-    else
-        return TRUE;
-}
-
-bool8 IsWritingMailAllowed(enum Item itemId)
-{
-    if ((IsOverworldLinkActive() == TRUE || InUnionRoom() == TRUE) && ItemIsMail(itemId) == TRUE)
         return FALSE;
     else
         return TRUE;

@@ -26,7 +26,7 @@
 #include "link.h"
 #include "list_menu.h"
 #include "load_save.h"
-#include "mail.h"
+#include "pokemon_icon.h"
 #include "main.h"
 #include "match_call.h"
 #include "menu.h"

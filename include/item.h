@@ -60,7 +60,6 @@ enum PACKED ItemSortType
     ITEM_TYPE_SELLABLE,
     ITEM_TYPE_RELIC,
     ITEM_TYPE_FOSSIL,
-    ITEM_TYPE_MAIL,
 };
 
 typedef void (*ItemUseFunc)(u8);

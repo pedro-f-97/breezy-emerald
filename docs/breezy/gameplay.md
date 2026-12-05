@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls. Approved, not done yet: Mail (items and the mail system). See "Removed items" below |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Remaining: renumbering the item IDs. See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -282,6 +282,43 @@ is actually being developed or modified.
     Ball cases from `test/battle/capture.c`, whose missing-badge malus
     test now throws an Ultra Ball (expected odds recalculated: 100, 80,
     64 and 51 instead of 250, 200, 160 and 128).
+  - Mail (the 12 Mail items: Orange, Harbor, Glitter, Mech, Wood, Wave,
+    Bead, Shadow, Tropic, Dream, Fab and Retro Mail) and the whole Mail
+    system. Every Mail source in the world had already been replaced (see
+    "Mail Sources Replaced" in `world.md`). Removed:
+    - the Mail screen and data (`src/mail.c`, `src/mail_data.c`,
+      `include/mail.h`, `graphics/mail/`) and the Mail item icons;
+    - the `ITEM_TYPE_MAIL` sort type and the Bag's CHECK action
+      (`src/item_menu.c`). `ITEM_USE_MAIL` was renamed `ITEM_USE_NONE`
+      (value 0, the Bag's use callbacks are indexed from 1);
+    - the party menu's MAIL / READ / TAKE submenu, writing Mail when an
+      item is given and the "MAIL must be removed" check
+      (`src/party_menu.c`). Held items in the party menu and the trade
+      screen always use the normal held item icon;
+    - the PC's MAILBOX option (`src/player_pc.c`, `src/menu_specialized.c`):
+      the PC menu now shows ITEM STORAGE, DECORATION (bedroom PC only)
+      and TURN OFF;
+    - Mail in trades (link trades, Union Room and in-game trades:
+      `src/trade.c`, `src/data/trade.h`, `src/union_room.c`), in the Day
+      Care (Mail kept with a deposited Pokémon, `src/daycare.c`,
+      `data/scripts/day_care.inc`) and in Record Mixing
+      (`src/record_mixing.c`);
+    - the Mail Easy Chat screen (`src/easy_chat.c`). The Easy Chat word
+      MAIL (`EC_WORD_MAIL`) is kept;
+    - Mail handling in evolution (Shedinja), the battle check for items
+      that cannot be swapped or stolen (`src/battle_util.c`), the Mystery
+      Event script and the Pokémon storage system.
+    The functions that convert species for the Trainer Card icons
+    (`SpeciesToMailSpecies`, `MailSpeciesToSpecies`) were moved to
+    `src/pokemon_icon.c`, unchanged. Save data: the Mail array in
+    `SaveBlock1` (16 Mail), the Mail of each Day Care slot
+    (`struct DaycareMon`) and the Mail index of party Pokémon
+    (`struct Pokemon`, `MON_DATA_MAIL`) were removed. Breaks saves from
+    earlier builds. Tests that only covered Mail were removed
+    (`test/battle/move_effect/trick.c`,
+    `test/battle/move_effect/bestow.c`, `test/battle/ai/ai_doubles.c`).
+    The Easy Chat and party menu Mail strings were removed from
+    `src/strings.c`.
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.

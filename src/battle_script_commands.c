@@ -36,7 +36,6 @@
 #include "pokemon_icon.h"
 #include "caps.h"
 #include "m4a.h"
-#include "mail.h"
 #include "event_data.h"
 #include "pokemon_storage_system.h"
 #include "task.h"

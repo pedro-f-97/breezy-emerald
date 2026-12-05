@@ -30,7 +30,6 @@
 #include "link.h"
 #include "m4a.h"
 #include "main.h"
-#include "mail.h"
 #include "move_relearner.h"
 #include "naming_screen.h"
 #include "overworld.h"
@@ -809,8 +808,6 @@ void ZeroMonData(struct Pokemon *mon)
     SetMonData(mon, MON_DATA_SPEED, &arg);
     SetMonData(mon, MON_DATA_SPATK, &arg);
     SetMonData(mon, MON_DATA_SPDEF, &arg);
-    arg = MAIL_NONE;
-    SetMonData(mon, MON_DATA_MAIL, &arg);
 }
 
 void ZeroPartyMons(struct Pokemon *party)
@@ -850,12 +847,9 @@ void CreateRandomMonWithIVs(struct Pokemon *mon, enum Species species, u8 level,
 
 void CreateMon(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId trainerId)
 {
-    u32 mail;
     ZeroMonData(mon);
     CreateBoxMon(&mon->box, species, level, personality, trainerId);
     SetMonData(mon, MON_DATA_LEVEL, &level);
-    mail = MAIL_NONE;
-    SetMonData(mon, MON_DATA_MAIL, &mail);
 }
 
 void CreateMonWithIVs(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId trainerId, u8 fixedIV)
@@ -1462,8 +1456,6 @@ void BoxMonToMon(const struct BoxPokemon *src, struct Pokemon *dest)
     dest->status = GetBoxMonData(&dest->box, MON_DATA_STATUS);
     dest->hp = 0;
     dest->maxHP = 0;
-    value = MAIL_NONE;
-    SetMonData(dest, MON_DATA_MAIL, &value);
     value = GetBoxMonData(&dest->box, MON_DATA_HP_LOST);
     CalculateMonStats(dest);
     value = GetMonData(dest, MON_DATA_MAX_HP) - value;
@@ -1957,9 +1949,6 @@ u32 GetMonData3(struct Pokemon *mon, s32 field, u8 *data)
         break;
     case MON_DATA_SPDEF:
         ret = mon->spDefense;
-        break;
-    case MON_DATA_MAIL:
-        ret = mon->mail;
         break;
     default:
         ret = GetBoxMonData(&mon->box, field, data);
@@ -2570,9 +2559,6 @@ void SetMonData(struct Pokemon *mon, s32 field, const void *dataArg)
         break;
     case MON_DATA_SPDEF:
         SET16(mon->spDefense);
-        break;
-    case MON_DATA_MAIL:
-        SET8(mon->mail);
         break;
     case MON_DATA_SPECIES_OR_EGG:
         break;
@@ -6984,7 +6970,7 @@ static enum Item ResolveHeldItem(u32 heldItemTemplate)
     {
         return ITEM_NONE;
     }
-    assertf(!ItemIsMail(heldItemTemplate) && !GetItemImportance(heldItemTemplate), "trying to give item %d that can't be held to newly created pokemon", heldItemTemplate)
+    assertf(!GetItemImportance(heldItemTemplate), "trying to give item %d that can't be held to newly created pokemon", heldItemTemplate)
     {
         return ITEM_NONE;
     }

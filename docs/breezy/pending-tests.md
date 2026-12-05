@@ -194,6 +194,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Mauville City woman (House 2) gives the Coin Case on the first talk, then only says it is used at the Game Corner.
   - [ ] A Pokémon received from an in-game trade holds its new item (e.g. Plusle in Fortree: Magnet; Horsea in Pacifidlog: Dragon Scale), and its summary shows no Mail.
   - [ ] The Quiz Lady's preset quizzes give PP Up, Nugget or Ultra Ball when answered correctly.
+- [ ] **Removed Mail system** (new save required) — in-game testing pending.
+  - [ ] The game builds, and a new game starts, saves and loads correctly.
+  - [ ] The bedroom PC shows ITEM STORAGE, DECORATION and TURN OFF; a Pokémon Center PC (player's PC) shows ITEM STORAGE and TURN OFF. Item storage still works.
+  - [ ] In the party menu, a Pokémon's ITEM submenu (GIVE / TAKE) works: giving an item from the Bag, switching held items, and taking an item back.
+  - [ ] Giving a held item from the Bag (GIVE in the Bag) works, including when the Pokémon already holds an item.
+  - [ ] The held item icon shows on party Pokémon holding an item.
+  - [ ] Depositing a Pokémon holding an item in the Day Care and withdrawing it works, and the Day Care man's dialogue has no Mail lines.
+  - [ ] An in-game trade (e.g. Plusle in Fortree City) completes, and the received Pokémon holds its item.
+  - [ ] Trick and Thief work in battle with ordinary held items.
 - [ ] **Removed items: non-Emerald Poké Balls** — in-game testing pending.
   - [ ] The game builds.
   - [ ] Throwing Emerald Poké Balls in a wild battle works, and a caught Pokémon shows the correct ball in its summary.

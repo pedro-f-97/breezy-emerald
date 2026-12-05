@@ -165,21 +165,6 @@ enum __attribute__((packed)) Item
     ITEM_ARMORITE_ORE = 197,
     ITEM_DYNITE_ORE = 198,
 
-    // Mail
-    FIRST_MAIL_INDEX = 199,
-    ITEM_ORANGE_MAIL = FIRST_MAIL_INDEX,
-    ITEM_HARBOR_MAIL = 200,
-    ITEM_GLITTER_MAIL = 201,
-    ITEM_MECH_MAIL = 202,
-    ITEM_WOOD_MAIL = 203,
-    ITEM_WAVE_MAIL = 204,
-    ITEM_BEAD_MAIL = 205,
-    ITEM_SHADOW_MAIL = 206,
-    ITEM_TROPIC_MAIL = 207,
-    ITEM_DREAM_MAIL = 208,
-    ITEM_FAB_MAIL = 209,
-    ITEM_RETRO_MAIL = 210,
-
     // Evolution Items
     ITEM_FIRE_STONE = 211,
     ITEM_WATER_STONE = 212,
@@ -1189,9 +1174,6 @@ enum BerryId
 
 #undef UNPACK_BERRY_ID
 
-#define ITEM_TO_MAIL(itemId) ((itemId) - FIRST_MAIL_INDEX)
-#define MAIL_NONE 0xFF
-
 #define MAX_BAG_ITEM_CAPACITY         999
 #define MAX_PC_ITEM_CAPACITY          999
 #define MAX_PYRAMID_BAG_ITEM_CAPACITY  99 // Values higher than 255 require free SaveBlock2 space.
@@ -1219,7 +1201,7 @@ enum BerryId
 // Item type IDs (used to determine the exit callback)
 enum ItemType
 {
-    ITEM_USE_MAIL,
+    ITEM_USE_NONE, // Default: no exit callback is set up, the field use function is called directly
     ITEM_USE_PARTY_MENU,
     ITEM_USE_FIELD,
     ITEM_USE_PBLOCK_CASE,

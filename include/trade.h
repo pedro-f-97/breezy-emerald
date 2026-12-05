@@ -6,7 +6,6 @@
 
 #define TRADEMON_FROM_PC 1
 
-extern struct Mail gTradeMail[PARTY_SIZE];
 extern u8 gSelectedTradeMonPositions[2];
 
 extern const u16 gTradePlatform_Tilemap[];

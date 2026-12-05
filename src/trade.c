@@ -17,7 +17,6 @@
 #include "link.h"
 #include "link_rfu.h"
 #include "load_save.h"
-#include "mail.h"
 #include "main.h"
 #include "mystery_gift.h"
 #include "mystery_gift_menu.h"
@@ -157,7 +156,6 @@ struct InGameTrade {
     u8 conditions[CONTEST_CATEGORIES_COUNT];
     u32 personality;
     enum Item heldItem;
-    u8 mailNum;
     u8 otName[TRAINER_NAME_LENGTH + 1];
     u8 otGender;
     u8 sheen;
@@ -173,7 +171,6 @@ static EWRAM_DATA u8 *sMenuTextTileBuffer = NULL;
 // See the corresponding GFXTAGs in src/data/trade.h
 static EWRAM_DATA u8 *sMenuTextTileBuffers[NUM_MENU_TEXT_SPRITES] = {NULL};
 
-EWRAM_DATA struct Mail gTradeMail[PARTY_SIZE] = {0};
 EWRAM_DATA u8 gSelectedTradeMonPositions[2] = {0};
 static EWRAM_DATA struct {
     u8 bg2hofs;
@@ -308,7 +305,6 @@ static void SpriteCB_BouncingPokeballDepart(struct Sprite *);
 static void SpriteCB_BouncingPokeballDepartEnd(struct Sprite *);
 static void SpriteCB_BouncingPokeballArrive(struct Sprite *);
 static void BufferInGameTradeMonName(void);
-static void GetInGameTradeMail(struct Mail *, const struct InGameTrade *);
 static void CB2_UpdateLinkTrade(void);
 static void CB2_WaitTradeComplete(void);
 static void CB2_SaveAndEndTrade(void);
@@ -1121,32 +1117,15 @@ static bool8 BufferTradeParties(void)
         }
         break;
     case 13:
-        Trade_Memcpy(gBlockSendBuffer, gSaveBlock1Ptr->mail, PARTY_SIZE * sizeof(struct Mail) + 4);
+        Trade_Memcpy(gBlockSendBuffer, gSaveBlock1Ptr->giftRibbons, sizeof(sTradeMenu->giftRibbons));
         sTradeMenu->bufferPartyState++;
         break;
     case 15:
         if (id == 0)
-            RequestLinkData(BLOCK_REQ_SIZE_220);
-        sTradeMenu->bufferPartyState++;
-        break;
-    case 16:
-        if (_GetBlockReceivedStatus() == 3)
-        {
-            Trade_Memcpy(gTradeMail, gBlockRecvBuffer[id ^ 1], PARTY_SIZE * sizeof(struct Mail));
-            TradeResetReceivedFlags();
-            sTradeMenu->bufferPartyState++;
-        }
-        break;
-    case 17:
-        Trade_Memcpy(gBlockSendBuffer, gSaveBlock1Ptr->giftRibbons, sizeof(sTradeMenu->giftRibbons));
-        sTradeMenu->bufferPartyState++;
-        break;
-    case 19:
-        if (id == 0)
             RequestLinkData(BLOCK_REQ_SIZE_40);
         sTradeMenu->bufferPartyState++;
         break;
-    case 20:
+    case 16:
         if (_GetBlockReceivedStatus() == 3)
         {
             Trade_Memcpy(sTradeMenu->giftRibbons, gBlockRecvBuffer[id ^ 1], sizeof(sTradeMenu->giftRibbons));
@@ -1154,7 +1133,7 @@ static bool8 BufferTradeParties(void)
             sTradeMenu->bufferPartyState++;
         }
         break;
-    case 21:
+    case 17:
         for (i = 0, mon = gParties[B_TRAINER_OPPONENT_A]; i < PARTY_SIZE; mon++, i++)
         {
             u8 name[POKEMON_NAME_LENGTH + 1];
@@ -1177,7 +1156,6 @@ static bool8 BufferTradeParties(void)
     case 6:
     case 10:
     case 14:
-    case 18:
         sTradeMenu->timer++;
         if (sTradeMenu->timer > 10)
         {
@@ -3089,13 +3067,7 @@ static void TradeMons(u8 playerPartyIdx, u8 partnerPartyIdx)
     else
         playerMon = &gParties[B_TRAINER_PLAYER][playerPartyIdx];
 
-    u16 playerMail = GetMonData(playerMon, MON_DATA_MAIL);
     partnerMon = &gParties[B_TRAINER_OPPONENT_A][partnerPartyIdx];
-    u16 partnerMail = GetMonData(partnerMon, MON_DATA_MAIL);
-
-    // The mail attached to the sent Pokémon no longer exists in your file.
-    if (playerMail != MAIL_NONE)
-        ClearMail(&gSaveBlock1Ptr->mail[playerMail]);
 
     SWAP(*playerMon, *partnerMon, sTradeAnim->tempMon);
 
@@ -3105,19 +3077,6 @@ static void TradeMons(u8 playerPartyIdx, u8 partnerPartyIdx)
     if (!GetMonData(playerMon, MON_DATA_IS_EGG))
         SetMonData(playerMon, MON_DATA_FRIENDSHIP, &friendship);
 
-    if (partnerMail != MAIL_NONE)
-    {
-        if (playerPartyIdx == PC_MON_CHOSEN)
-        {
-            //TODO: add message explaining mail has been send to PC OR couldn't be saved
-            SaveMailToPC(&gTradeMail[partnerMail]);
-            TakeMailFromMon(playerMon);
-        }
-        else
-        {
-            GiveMailToMon(playerMon, &gTradeMail[partnerMail]);
-        }
-    }
     UpdatePokedexForReceivedMon(playerPartyIdx);
     if (playerPartyIdx == PC_MON_CHOSEN)
         CopyMonToPC(playerMon);
@@ -4565,9 +4524,7 @@ static void CreateInGameTradePokemonInternal(u8 whichPlayerMon, u8 whichInGameTr
     struct BoxPokemon *boxmon = GetSelectedBoxMonFromPcOrParty();
     u32 level = GetLevelFromBoxMonExp(boxmon);
 
-    struct Mail mail;
     metloc_u8_t metLocation = METLOC_IN_GAME_TRADE;
-    u8 mailNum;
     struct Pokemon *pokemon = &gParties[B_TRAINER_OPPONENT_A][0];
 
     CreateMon(pokemon, inGameTrade->species, level, inGameTrade->personality, OTID_STRUCT_PRESET(inGameTrade->otId));
@@ -4591,40 +4548,9 @@ static void CreateInGameTradePokemonInternal(u8 whichPlayerMon, u8 whichInGameTr
     SetMonData(pokemon, MON_DATA_SHEEN, &inGameTrade->sheen);
     SetMonData(pokemon, MON_DATA_MET_LOCATION, &metLocation);
 
-    mailNum = 0;
     if (inGameTrade->heldItem != ITEM_NONE)
-    {
-        if (ItemIsMail(inGameTrade->heldItem))
-        {
-            GetInGameTradeMail(&mail, inGameTrade);
-            gTradeMail[0] = mail;
-            SetMonData(pokemon, MON_DATA_MAIL, &mailNum);
-            SetMonData(pokemon, MON_DATA_HELD_ITEM, &inGameTrade->heldItem);
-        }
-        else
-        {
-            SetMonData(pokemon, MON_DATA_HELD_ITEM, &inGameTrade->heldItem);
-        }
-    }
+        SetMonData(pokemon, MON_DATA_HELD_ITEM, &inGameTrade->heldItem);
     CalculateMonStats(&gParties[B_TRAINER_OPPONENT_A][0]);
-}
-
-static void GetInGameTradeMail(struct Mail *mail, const struct InGameTrade *trade)
-{
-    s32 i;
-
-    for (i = 0; i < MAIL_WORDS_COUNT; i++)
-        mail->words[i] = sIngameTradeMail[trade->mailNum][i];
-
-    StringCopy(mail->playerName, trade->otName);
-    PadNameString(mail->playerName, CHAR_SPACE);
-
-    mail->trainerId[0] = trade->otId >> 24;
-    mail->trainerId[1] = trade->otId >> 16;
-    mail->trainerId[2] = trade->otId >> 8;
-    mail->trainerId[3] = trade->otId;
-    mail->species = trade->species;
-    mail->itemId = trade->heldItem;
 }
 
 enum Species GetTradeSpecies(void)

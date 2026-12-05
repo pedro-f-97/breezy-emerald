@@ -42,6 +42,10 @@ Each entry includes:
   Moon, Friend, Love, Fast, Heavy, Dream, Sport, Park, Beast, Cherish and
   Strange Ball) were removed as items; the 12 Emerald balls remain. See
   `gameplay.md`.
+- Mail and the Mail system were removed: the 12 Mail items, the Mail
+  screen, the party menu's Mail options, the PC's MAILBOX, and Mail in
+  trades, the Day Care, Record Mixing and Easy Chat. Breaks saves from
+  earlier builds. See `gameplay.md`.
 
 ### World — Modified
 

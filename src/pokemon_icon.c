@@ -1,6 +1,5 @@
 #include "global.h"
 #include "graphics.h"
-#include "mail.h"
 #include "palette.h"
 #include "pokemon_sprite_visualizer.h"
 #include "pokemon_icon.h"
@@ -248,6 +247,37 @@ u16 GetUnownLetterByPersonality(u32 personality)
         return 0;
     else
         return GET_UNOWN_LETTER(personality);
+}
+
+// Encodes an Unown's letter into a species value, for storing a Pokémon icon in a single u16 (e.g. the trainer card icons)
+#define UNOWN_OFFSET 30000
+
+u16 SpeciesToMailSpecies(enum Species species, u32 personality)
+{
+    if (species == SPECIES_UNOWN)
+    {
+        enum Species species = GetUnownLetterByPersonality(personality) + UNOWN_OFFSET;
+        return species;
+    }
+
+    return species;
+}
+
+enum Species MailSpeciesToSpecies(u16 mailSpecies, u16 *buffer)
+{
+    u16 result;
+
+    if (mailSpecies >= UNOWN_OFFSET && mailSpecies < UNOWN_OFFSET + NUM_UNOWN_FORMS)
+    {
+        result = SPECIES_UNOWN;
+        *buffer = mailSpecies - UNOWN_OFFSET;
+    }
+    else
+    {
+        result = mailSpecies;
+    }
+
+    return result;
 }
 
 enum Species GetIconSpeciesNoPersonality(enum Species species)

@@ -13,15 +13,16 @@ Records world changes: map layouts, route connections, progression gates, events
   ground (see "Hidden Items Made Visible" below).
 - **No Itemfinder**: the Dowsing Machine (shown as ITEMFINDER) is no
   longer given (see "Route 110" below).
-- **No Mail**: Mail is being removed from the game (see "Remove items out
-  of scope" in `gameplay.md`). Every Mail source in the world was
-  replaced first (see "Mail Sources Replaced" below).
+- **No Mail**: Mail and the Mail system were removed from the game (see
+  "Removed items" in `gameplay.md`). Every Mail source in the world was
+  replaced first (see "Mail Sources Replaced" below). The player's PC no
+  longer has a MAILBOX option.
 
 ## Mail Sources Replaced (all maps)
 
 Implemented – Untested. Every place that gave or sold Mail now gives
-another item or nothing. The Mail items themselves still exist in the
-code until the Mail system is removed.
+another item or nothing. The Mail items and the Mail system were removed
+afterwards (see "Removed items" in `gameplay.md`).
 
 - **Ground items** — same position and flag value; the flag was renamed
   after the new item (`include/constants/flags.h`, with the matching
@@ -52,7 +53,8 @@ code until the Mail system is removed.
   (answer LEVEL) Tropic Mail → Ultra Ball. The other preset prizes are
   unchanged.
 - **In-game trades** (`src/data/trade.h`) — held item of the received
-  Pokémon, and no Mail message (`mailNum = MAIL_NONE`):
+  Pokémon, and no Mail message (the trade Mail data was later removed
+  with the Mail system):
   - Plusle "PLUSES" (Fortree City, `FortreeCity_House1`): Wood Mail →
     Magnet.
   - Horsea "SEASOR" (Pacifidlog Town, `PacifidlogTown_House3`): Wave
