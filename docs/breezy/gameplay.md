@@ -48,7 +48,8 @@ state" was verified in the code when the decision was recorded.
 | Set battle style is mandatory | Implemented – Untested | New config `B_FORCE_SET_STYLE = TRUE` (`include/config/battle.h`); the BATTLE STYLE option is locked to SET |
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
-| No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | Items exist in `src/data/items.h` but no Hoenn map script or mart gives them. Keep them unobtainable |
+| No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. The Bottle Caps have been removed from the game; the other items are being removed too (see "Remove items out of scope" below) |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap. Approved, not done yet: non-Emerald Poké Balls, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics and Pretty Feather, Mulch, Apricorns, Mail (items and the mail system). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -208,6 +209,22 @@ is actually being developed or modified.
   can no longer be reordered with SELECT (`CanSwapItems()`), as with TMs
   and Berries. The START sort menu is unchanged; a manual sort of these
   two pockets lasts until the list is next rebuilt.
+- **Removed items**: removed items lose their constant
+  (`include/constants/items.h`), their entry in `src/data/items.h`, their
+  icon and palette (`src/data/graphics/items.h`, `include/graphics.h` and
+  the files in `graphics/items/`) and every use in code and tests. Their
+  item IDs stay unused until the final renumbering, so until then the
+  debug menu options that add every item may misbehave.
+  - Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap. The
+    Pickup table (`sPickupTable` in `src/battle_script_commands.c`) had
+    the Balm Mushroom (levels 21+) and the Bottle Cap (levels 71+); their
+    shares were added to the Nugget and the Big Nugget so every level
+    range still adds up to 100%. Nugget: 4/8/8/8/8/10/8/10% for levels
+    21+ to 91+ (was 3/4/4/4/4/5/4/5%). Big Nugget: 1/1/1/1/4/6/5/6% (was
+    1/1/1/1/4/5/4/5%). Tests that used Max Mushrooms were removed
+    (`test/battle/ability/opportunist.c`, `test/battle/ability/contrary.c`,
+    `test/battle/item_effect/increase_stat.c`); the item effect
+    `EFFECT_ITEM_INCREASE_ALL_STATS` itself is unchanged.
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.

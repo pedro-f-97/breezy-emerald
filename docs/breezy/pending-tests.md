@@ -175,6 +175,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A new TM can be taught to a compatible Pokémon (e.g. Poochyena: Fire Fang) and is refused by an incompatible one.
   - [ ] With many TMs in the pocket (e.g. more than 255 via the debug menu, if possible), scrolling to the end, the cursor position after closing and reopening the Bag, and the Bag in a wild battle all work.
   - [ ] A Pokémon holding an item with a high ID can be stored in the PC and taken out still holding it (held item field now 11 bits).
+- [ ] **Removed items: mushrooms and bottle caps** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] Pickup still finds items after battles (a Pokémon with Pickup at level 21+ finds Nuggets more often; no Balm Mushroom or Bottle Cap).
 - [ ] **TM70 Flash** — in-game testing pending.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.

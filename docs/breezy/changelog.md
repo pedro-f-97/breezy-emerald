@@ -22,6 +22,13 @@ Each entry includes:
   The TM/HM pocket holds 308 slots and shows three-digit TM numbers.
   Breaks saves from earlier builds. See `moves.md` and `gameplay.md`.
 
+### Gameplay — Removed
+
+- Max Mushrooms, Balm Mushroom, Bottle Cap and Gold Bottle Cap were
+  removed from the game. Pickup no longer finds the Balm Mushroom and the
+  Bottle Cap; their chances went to the Nugget and the Big Nugget. See
+  `gameplay.md`.
+
 ### Gameplay — Modified
 
 - The Escape Rope is a consumable item again (Items pocket, ¥550)

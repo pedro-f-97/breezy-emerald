@@ -311,14 +311,7 @@ const u16 gItemIconPalette_FluffyTail[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_PokeToy[] = INCGFX_U32("graphics/items/icons/poke_toy.png", ".4bpp.smol");
 const u16 gItemIconPalette_PokeToy[] = INCGFX_U16("graphics/items/icon_palettes/poke_toy.pal", ".gbapal");
 
-const u32 gItemIcon_MaxMushrooms[] = INCGFX_U32("graphics/items/icons/max_mushrooms.png", ".4bpp.smol");
-const u16 gItemIconPalette_MaxMushrooms[] = INCGFX_U16("graphics/items/icon_palettes/max_mushrooms.pal", ".gbapal");
-
 // Treasures
-
-const u32 gItemIcon_BottleCap[] = INCGFX_U32("graphics/items/icons/bottle_cap.png", ".4bpp.smol");
-const u16 gItemIconPalette_BottleCap[] = INCGFX_U16("graphics/items/icon_palettes/bottle_cap.pal", ".gbapal");
-const u16 gItemIconPalette_GoldBottleCap[] = INCGFX_U16("graphics/items/icon_palettes/gold_bottle_cap.pal", ".gbapal");
 
 const u32 gItemIcon_Nugget[] = INCGFX_U32("graphics/items/icons/nugget.png", ".4bpp.smol");
 const u16 gItemIconPalette_Nugget[] = INCGFX_U16("graphics/items/icon_palettes/nugget.pal", ".gbapal");
@@ -330,9 +323,6 @@ const u32 gItemIcon_TinyMushroom[] = INCGFX_U32("graphics/items/icons/tiny_mushr
 const u16 gItemIconPalette_Mushroom[] = INCGFX_U16("graphics/items/icon_palettes/mushroom.pal", ".gbapal");
 
 const u32 gItemIcon_BigMushroom[] = INCGFX_U32("graphics/items/icons/big_mushroom.png", ".4bpp.smol");
-
-const u32 gItemIcon_BalmMushroom[] = INCGFX_U32("graphics/items/icons/balm_mushroom.png", ".4bpp.smol");
-const u16 gItemIconPalette_BalmMushroom[] = INCGFX_U16("graphics/items/icon_palettes/balm_mushroom.pal", ".gbapal");
 
 const u32 gItemIcon_Pearl[] = INCGFX_U32("graphics/items/icons/pearl.png", ".4bpp.smol");
 const u16 gItemIconPalette_Pearl[] = INCGFX_U16("graphics/items/icon_palettes/pearl.pal", ".gbapal");
