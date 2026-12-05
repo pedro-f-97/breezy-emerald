@@ -1230,18 +1230,41 @@ static u8 DexNavTryGenerateMonLevel(enum Species species, enum EncounterType env
         return levelBase + levelBonus;
 }
 
-static enum Move GetRandomEggMove(enum Species species)
+static bool32 IsMoveInMoveset(enum Move move, const u16 *moves)
+{
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (moves[i] == move)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Breezy Emerald: only pick egg moves the Pokémon does not already know,
+// so the egg move never duplicates a move in its generated moveset.
+static enum Move GetRandomEggMove(enum Species species, const u16 *knownMoves)
 {
     u32 numEggMoves = 0;
     const u16 *eggMoveLearnset = GetSpeciesEggMoves(species);
     for (u32 i = 0; eggMoveLearnset[i] != MOVE_UNAVAILABLE; i++)
-        numEggMoves++;
+    {
+        if (!IsMoveInMoveset(eggMoveLearnset[i], knownMoves))
+            numEggMoves++;
+    }
 
     if (numEggMoves == 0)
         return MOVE_NONE;
 
-    enum Move result = *(const u16 *)(RandomElementArray(RNG_DEXNAV_RANDOM_EGG_MOVE, eggMoveLearnset, sizeof(u16), numEggMoves));
-    return result;
+    u32 index = RandomUniform(RNG_DEXNAV_RANDOM_EGG_MOVE, 0, numEggMoves - 1);
+    for (u32 i = 0; eggMoveLearnset[i] != MOVE_UNAVAILABLE; i++)
+    {
+        if (IsMoveInMoveset(eggMoveLearnset[i], knownMoves))
+            continue;
+        if (index == 0)
+            return eggMoveLearnset[i];
+        index--;
+    }
+    return MOVE_NONE;
 }
 
 static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst)
@@ -1292,7 +1315,7 @@ static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encou
     // set first move slot to a random egg move if search level is good enough
     if (genMove)
     {
-        enum Move eggMove = GetRandomEggMove(GetEggSpecies(species));
+        enum Move eggMove = GetRandomEggMove(GetEggSpecies(species), moveDst);
         if (eggMove != MOVE_NONE)
             moveDst[0] = eggMove;
     }

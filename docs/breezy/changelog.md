@@ -21,6 +21,8 @@ Each entry includes:
 - Dive can no longer be forgotten underwater by the only party Pokémon
   that knows it, which left the player stuck underwater. See
   `gameplay.md`.
+- DexNav egg moves no longer duplicate a move the Pokémon already
+  knows. See `gameplay.md`.
 
 ## 2026-12-04
 

@@ -206,6 +206,14 @@ is actually being developed or modified.
   and `SEARCH 0` header labels remain visible because they are baked into
   the GUI art (`graphics/dexnav/gui_tiles.png` and `gui_tilemap.bin`),
   not drawn by code.
+- **DexNav egg moves**: the generated egg move is picked only from the
+  species' egg moves that the Pokémon does not already know
+  (`GetRandomEggMove()` in `src/dexnav.c`). Previously it was picked from
+  all egg moves and could duplicate a move already in the moveset (e.g. a
+  Poochyena with Leer twice, since Leer is both an egg move and a
+  level-13 move). If every egg move is already known, no egg move is
+  given and the moveset stays unchanged. The egg move still replaces the
+  first move slot, as in pokeemerald-expansion.
 - **DexNav search rules**: approaching the Pokémon was made easier
   through `include/config/dexnav.h`. `DEXNAV_TIMEOUT` was raised from 15
   to 60 seconds. Two new configs, both `FALSE`, gate rules in

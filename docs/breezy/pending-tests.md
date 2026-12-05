@@ -38,9 +38,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - ✅ **DexNav — map species GUI** — the GUI shows the species seen on the current map.
 - ✅ **DexNav — search with R** — pressing R starts a search and eventually finds the selected species.
 - [ ] **DexNav — chain** — the chain increases and resets when changing maps.
+  - ✅ The chain count increases correctly.
+  - [ ] The chain resets when changing maps.
 - [ ] **DexNav — species without egg moves** — searching a species without egg moves (e.g. Magnemite or Voltorb) does not crash.
 - [ ] **DexNav — Hidden Ability gate** — the Hidden Ability only appears for species already caught.
 - [ ] **DexNav — generated bonuses** — egg move, IVs and held item are applied to the Pokémon found via DexNav.
+  - ✅ IV potential stars match the perfect IVs (a 2★ Poochyena had two stats at 31).
+  - [ ] Retest after fix: the egg move never duplicates a move the Pokémon already knows (e.g. Poochyena should not have Leer twice). (Previously ❌: a Poochyena had Leer twice.)
+  - [ ] The held item is applied.
 - [ ] **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
 - [ ] **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
 - [ ] **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
