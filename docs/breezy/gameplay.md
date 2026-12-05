@@ -168,6 +168,26 @@ is actually being developed or modified.
   can no longer be reordered with SELECT (`CanSwapItems()`), as with TMs
   and Berries. The START sort menu is unchanged; a manual sort of these
   two pockets lasts until the list is next rebuilt.
+- **Raised engine limits for a larger TM list**: preparation for more
+  than 255 TMs/HMs and more than 1023 items; no gameplay change by
+  itself.
+  - The held item of a stored Pokémon (`heldItem` in
+    `struct PokemonSubstruct0`, `include/pokemon.h`) uses 11 bits instead
+    of 10 (item IDs up to 2047), taking one bit from the unused field
+    right after it. The structure size is unchanged and existing saves
+    stay compatible (the unused bits were always 0). This is the
+    approach suggested by the comment above `sBoxPokemonConstantsFit` in
+    `src/pokemon.c`.
+  - Bag list counters that were 8-bit (maximum 255) are now 16-bit:
+    `numItemStacks` and `numShownItems` in `struct BagMenu`
+    (`include/item_menu.h`), the return value of `GetItemListPosition()`
+    (`src/item_menu.c`), and the `totalItems` parameter of
+    `SetCursorWithinListBounds()` and `SetCursorScrollWithinListBounds()`
+    (`src/menu_helpers.c`).
+  - Loops over a whole pocket or over all TMs/HMs that used an 8-bit
+    counter, and would never end with more than 255 entries, now use a
+    32-bit counter: `IsBagPocketNonEmpty()` (`src/item.c`) and
+    `IsDomePopularMove()` (`src/battle_dome.c`).
 - **Last Surf protection**: with `P_CAN_FORGET_HIDDEN_MOVE` enabled,
   `IsLastMonThatKnowsSurf()` (`src/party_menu.c`) no longer blocks the
   Move Deleter from deleting Surf from the only Pokémon that knows it.

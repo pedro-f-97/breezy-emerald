@@ -3854,7 +3854,7 @@ static bool32 IsDomeLuckyMove(enum Move move)
 
 static bool32 IsDomePopularMove(enum Move move)
 {
-    u8 i;
+    u32 i; // Breezy Emerald: was u8, there can be more than 255 TMs/HMs
     for (i = 0; i < NUM_ALL_MACHINES; i++)
     {
         if (GetTMHMMoveId(i + 1) == move)

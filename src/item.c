@@ -184,7 +184,7 @@ u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
 
 bool32 IsBagPocketNonEmpty(enum Pocket pocketId)
 {
-    u8 i;
+    u32 i; // Breezy Emerald: was u8, pockets can hold more than 255 slots
 
     for (i = 0; i < gBagPockets[pocketId].capacity; i++)
     {

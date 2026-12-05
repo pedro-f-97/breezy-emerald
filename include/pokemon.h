@@ -132,8 +132,8 @@ struct PokemonSubstruct0
 {
     enum Species species:11; // 2047 species.
     enum Type teraType:5; // 30 types.
-    enum Item heldItem:10; // 1023 items.
-    u16 unused_02:6;
+    enum Item heldItem:11; // 2047 items. Breezy Emerald: was 10 bits (1023 items).
+    u16 unused_02:5;
     u32 experience:21;
     u32 nickname11:8; // 11th character of nickname.
     u32 unused_04:3;
