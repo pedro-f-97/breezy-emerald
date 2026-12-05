@@ -23,6 +23,8 @@ Each entry includes:
   `gameplay.md`.
 - DexNav egg moves no longer duplicate a move the Pokémon already
   knows. See `gameplay.md`.
+- The registered DexNav species can be unregistered by pressing R on it
+  again in the DexNav GUI. See `gameplay.md`.
 
 ## 2026-12-04
 

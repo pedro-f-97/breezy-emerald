@@ -2479,12 +2479,25 @@ static void Task_DexNavMain(u8 taskId)
 
         if (species != SPECIES_NONE)
         {
-            PrintSearchableSpecies(species);
-            //PlaySE(SE_DEX_SEARCH);
-            PlayCry_Script(species, 0);
+            u16 registeredValue = ((sDexNavUiDataPtr->environment << 14) | species);
 
-            // create value to store in a var
-            VarSet(DN_VAR_SPECIES, ((sDexNavUiDataPtr->environment << 14) | species));
+            // Breezy Emerald: pressing R on the species that is already
+            // registered unregisters it, so R does nothing in the overworld.
+            if (VarGet(DN_VAR_SPECIES) == registeredValue)
+            {
+                PrintSearchableSpecies(SPECIES_NONE);
+                PlaySE(SE_SELECT);
+                VarSet(DN_VAR_SPECIES, 0);
+            }
+            else
+            {
+                PrintSearchableSpecies(species);
+                //PlaySE(SE_DEX_SEARCH);
+                PlayCry_Script(species, 0);
+
+                // create value to store in a var
+                VarSet(DN_VAR_SPECIES, registeredValue);
+            }
         }
         else
         {

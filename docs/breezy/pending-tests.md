@@ -57,6 +57,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - ✅ **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
   - ✅ The DexNav GUI shows `SEARCH LEVEL --------`.
   - ✅ The search window shows no search level line.
+- [ ] **DexNav — unregister with R** — in-game testing pending.
+  - [ ] In the DexNav GUI, pressing R on the registered species shows `R TO REGISTER!` in the top bar; afterwards, pressing R in the overworld shows no message and starts no search.
+  - [ ] Pressing R on another species (or on the same species again) registers it, plays its cry and the overworld search works as before.
+  - [ ] Closing and reopening the DexNav, and saving and reloading, keep the unregistered state.
 - [ ] **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
 - [ ] **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
 - [ ] **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.

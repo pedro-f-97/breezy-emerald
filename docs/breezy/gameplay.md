@@ -214,6 +214,15 @@ is actually being developed or modified.
   level-13 move). If every egg move is already known, no egg move is
   given and the moveset stays unchanged. The egg move still replaces the
   first move slot, as in pokeemerald-expansion.
+- **DexNav unregistering**: in the DexNav GUI, pressing R on the species
+  that is already registered (same species and same encounter type)
+  unregisters it: the top bar shows `R TO REGISTER!` again and pressing R
+  in the overworld does nothing until another species is registered, so
+  the "not found nearby" message no longer appears for a species the
+  player is no longer interested in. Pressing R on a different species
+  (or the same species in another encounter type) registers it as before.
+  Implemented in the R button handler of the DexNav GUI (`src/dexnav.c`);
+  `DN_VAR_SPECIES` is set to 0, so the save layout is unchanged.
 - **DexNav search rules**: approaching the Pokémon was made easier
   through `include/config/dexnav.h`. `DEXNAV_TIMEOUT` was raised from 15
   to 60 seconds. Two new configs, both `FALSE`, gate rules in
