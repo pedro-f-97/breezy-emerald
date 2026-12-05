@@ -213,48 +213,10 @@ const u16 gItemIconPalette_PPUp[] = INCGFX_U16("graphics/items/icon_palettes/pp_
 const u32 gItemIcon_PPMax[] = INCGFX_U32("graphics/items/icons/pp_max.png", ".4bpp.smol");
 const u16 gItemIconPalette_PPMax[] = INCGFX_U16("graphics/items/icon_palettes/pp_max.pal", ".gbapal");
 
-// EV Feathers
-
-const u32 gItemIcon_EVFeather[] = INCGFX_U32("graphics/items/icons/ev_feather.png", ".4bpp.smol");
-const u16 gItemIconPalette_HealthFeather[] = INCGFX_U16("graphics/items/icon_palettes/health_feather.pal", ".gbapal");
-const u16 gItemIconPalette_MuscleFeather[] = INCGFX_U16("graphics/items/icon_palettes/muscle_feather.pal", ".gbapal");
-const u16 gItemIconPalette_ResistFeather[] = INCGFX_U16("graphics/items/icon_palettes/resist_feather.pal", ".gbapal");
-const u16 gItemIconPalette_GeniusFeather[] = INCGFX_U16("graphics/items/icon_palettes/genius_feather.pal", ".gbapal");
-const u16 gItemIconPalette_CleverFeather[] = INCGFX_U16("graphics/items/icon_palettes/clever_feather.pal", ".gbapal");
-const u16 gItemIconPalette_SwiftFeather[] = INCGFX_U16("graphics/items/icon_palettes/swift_feather.pal", ".gbapal");
-
-// Ability Modifiers
-
-const u32 gItemIcon_AbilityCapsule[] = INCGFX_U32("graphics/items/icons/ability_capsule.png", ".4bpp.smol");
-const u16 gItemIconPalette_AbilityCapsule[] = INCGFX_U16("graphics/items/icon_palettes/ability_capsule.pal", ".gbapal");
-
-const u32 gItemIcon_AbilityPatch[] = INCGFX_U32("graphics/items/icons/ability_patch.png", ".4bpp.smol");
-const u16 gItemIconPalette_AbilityPatch[] = INCGFX_U16("graphics/items/icon_palettes/ability_patch.pal", ".gbapal");
-
-// Mints
-
-const u32 gItemIcon_Mint[] = INCGFX_U32("graphics/items/icons/mint.png", ".4bpp.smol");
-const u16 gItemIconPalette_RedMint[] = INCGFX_U16("graphics/items/icon_palettes/red_mint.pal", ".gbapal");
-const u16 gItemIconPalette_BlueMint[] = INCGFX_U16("graphics/items/icon_palettes/blue_mint.pal", ".gbapal");
-const u16 gItemIconPalette_LightBlueMint[] = INCGFX_U16("graphics/items/icon_palettes/light_blue_mint.pal", ".gbapal");
-const u16 gItemIconPalette_PinkMint[] = INCGFX_U16("graphics/items/icon_palettes/pink_mint.pal", ".gbapal");
-const u16 gItemIconPalette_GreenMint[] = INCGFX_U16("graphics/items/icon_palettes/green_mint.pal", ".gbapal");
-const u16 gItemIconPalette_YellowMint[] = INCGFX_U16("graphics/items/icon_palettes/yellow_mint.pal", ".gbapal");
-
 // Candy
 
 const u32 gItemIcon_RareCandy[] = INCGFX_U32("graphics/items/icons/rare_candy.png", ".4bpp.smol");
 const u16 gItemIconPalette_RareCandy[] = INCGFX_U16("graphics/items/icon_palettes/rare_candy.pal", ".gbapal");
-
-const u32 gItemIcon_ExpCandyXS[] = INCGFX_U32("graphics/items/icons/exp_candy_xs.png", ".4bpp.smol");
-const u32 gItemIcon_ExpCandyS[] = INCGFX_U32("graphics/items/icons/exp_candy_s.png", ".4bpp.smol");
-const u32 gItemIcon_ExpCandyM[] = INCGFX_U32("graphics/items/icons/exp_candy_m.png", ".4bpp.smol");
-const u32 gItemIcon_ExpCandyL[] = INCGFX_U32("graphics/items/icons/exp_candy_l.png", ".4bpp.smol");
-const u32 gItemIcon_ExpCandyXL[] = INCGFX_U32("graphics/items/icons/exp_candy_xl.png", ".4bpp.smol");
-const u16 gItemIconPalette_ExpCandies[] = INCGFX_U16("graphics/items/icon_palettes/exp_candies.pal", ".gbapal");
-
-const u32 gItemIcon_DynamaxCandy[] = INCGFX_U32("graphics/items/icons/dynamax_candy.png", ".4bpp.smol");
-const u16 gItemIconPalette_DynamaxCandy[] = INCGFX_U16("graphics/items/icon_palettes/dynamax_candy.pal", ".gbapal");
 
 // Medicinal Flutes
 

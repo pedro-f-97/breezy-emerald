@@ -493,38 +493,9 @@ extern const u32 gItemIcon_PPUp[];
 extern const u16 gItemIconPalette_PPUp[];
 extern const u32 gItemIcon_PPMax[];
 extern const u16 gItemIconPalette_PPMax[];
-// EV Feathers
-extern const u32 gItemIcon_EVFeather[];
-extern const u16 gItemIconPalette_HealthFeather[];
-extern const u16 gItemIconPalette_MuscleFeather[];
-extern const u16 gItemIconPalette_ResistFeather[];
-extern const u16 gItemIconPalette_GeniusFeather[];
-extern const u16 gItemIconPalette_CleverFeather[];
-extern const u16 gItemIconPalette_SwiftFeather[];
-// Ability Modifiers
-extern const u32 gItemIcon_AbilityCapsule[];
-extern const u16 gItemIconPalette_AbilityCapsule[];
-extern const u32 gItemIcon_AbilityPatch[];
-extern const u16 gItemIconPalette_AbilityPatch[];
-// Mints
-extern const u32 gItemIcon_Mint[];
-extern const u16 gItemIconPalette_RedMint[];
-extern const u16 gItemIconPalette_BlueMint[];
-extern const u16 gItemIconPalette_LightBlueMint[];
-extern const u16 gItemIconPalette_PinkMint[];
-extern const u16 gItemIconPalette_GreenMint[];
-extern const u16 gItemIconPalette_YellowMint[];
 // Candy
 extern const u32 gItemIcon_RareCandy[];
 extern const u16 gItemIconPalette_RareCandy[];
-extern const u32 gItemIcon_ExpCandyXS[];
-extern const u32 gItemIcon_ExpCandyS[];
-extern const u32 gItemIcon_ExpCandyM[];
-extern const u32 gItemIcon_ExpCandyL[];
-extern const u32 gItemIcon_ExpCandyXL[];
-extern const u16 gItemIconPalette_ExpCandies[];
-extern const u32 gItemIcon_DynamaxCandy[];
-extern const u16 gItemIconPalette_DynamaxCandy[];
 // Medicinal Flutes
 extern const u32 gItemIcon_Flute[];
 extern const u16 gItemIconPalette_BlueFlute[];

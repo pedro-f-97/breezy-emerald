@@ -28,6 +28,9 @@ Each entry includes:
   removed from the game. Pickup no longer finds the Balm Mushroom and the
   Bottle Cap; their chances went to the Nugget and the Big Nugget. See
   `gameplay.md`.
+- EV feathers, Ability Capsule, Ability Patch, Mints, Exp. Candies and
+  the Dynamax Candy were removed from the game (none had a source in
+  Hoenn). See `gameplay.md`.
 
 ### Gameplay — Modified
 
