@@ -70,6 +70,13 @@ afterwards (see "Removed items" in `gameplay.md`).
   message is shown and she gives it on a later talk.
   `FLAG_RECEIVED_COIN_CASE` is still used; her texts about Harbor Mail
   and the declined trade were removed.
+- **Trick House Puzzle 5 quiz** (`Route110_TrickHousePuzzle5`) —
+  Mechadoll 3's first question was "Three HARBOR MAILS or one BURN
+  HEAL?" (answer BURN HEAL). It is now "Two BURN HEALS or one SUPER
+  POTION?" with the choices BURN HEAL / SUPER POTION / Same price
+  (`MULTI_MECHADOLL3_Q1` in `src/data/script_menu.h`); the correct answer
+  is SUPER POTION (2 × ¥200 against ¥700; Super Potion costs more with
+  every `I_PRICE` setting).
 - **Unchanged** — NPC dialogue that only mentions Mail as part of the
   world (for example Mossdeep City House 2 and the e-mail signs).
 

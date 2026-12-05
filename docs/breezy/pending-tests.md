@@ -194,6 +194,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Mauville City woman (House 2) gives the Coin Case on the first talk, then only says it is used at the Game Corner.
   - [ ] A Pokémon received from an in-game trade holds its new item (e.g. Plusle in Fortree: Magnet; Horsea in Pacifidlog: Dragon Scale), and its summary shows no Mail.
   - [ ] The Quiz Lady's preset quizzes give PP Up, Nugget or Ultra Ball when answered correctly.
+  - [ ] Trick House Puzzle 5, Mechadoll 3's first quiz asks "Two BURN HEALS or one SUPER POTION?"; the menu shows BURN HEAL / SUPER POTION / Same price, fits on screen, and only SUPER POTION counts as correct.
 - [ ] **Removed Mail system** (new save required) — in-game testing pending.
   - [ ] The game builds, and a new game starts, saves and loads correctly.
   - [ ] The bedroom PC shows ITEM STORAGE, DECORATION and TURN OFF; a Pokémon Center PC (player's PC) shows ITEM STORAGE and TURN OFF. Item storage still works.

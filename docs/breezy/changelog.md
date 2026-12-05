@@ -54,6 +54,9 @@ Each entry includes:
   Lady's preset prizes and the in-game trade held items no longer use
   Mail, and the Mauville City woman gives the Coin Case without asking
   for Harbor Mail. See `world.md`.
+- The Trick House Puzzle 5 quiz question about Harbor Mail now asks
+  "Two BURN HEALS or one SUPER POTION?" (answer SUPER POTION). See
+  `world.md`.
 
 ### Gameplay — Modified
 
