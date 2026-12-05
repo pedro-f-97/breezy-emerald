@@ -321,17 +321,8 @@ const u16 gItemIconPalette_FossilizedDrake[] = INCGFX_U16("graphics/items/icon_p
 const u32 gItemIcon_FossilizedDino[] = INCGFX_U32("graphics/items/icons/fossilized_dino.png", ".4bpp.smol");
 const u16 gItemIconPalette_FossilizedDino[] = INCGFX_U16("graphics/items/icon_palettes/fossilized_dino.pal", ".gbapal");
 
-const u32 gItemIcon_WishingPiece[] = INCGFX_U32("graphics/items/icons/wishing_piece.png", ".4bpp.smol");
-const u16 gItemIconPalette_WishingPiece[] = INCGFX_U16("graphics/items/icon_palettes/wishing_piece.pal", ".gbapal");
-
 const u32 gItemIcon_GalaricaTwig[] = INCGFX_U32("graphics/items/icons/galarica_twig.png", ".4bpp.smol");
 const u16 gItemIconPalette_GalaricaItem[] = INCGFX_U16("graphics/items/icon_palettes/galarica_item.pal", ".gbapal");
-
-const u32 gItemIcon_ArmoriteOre[] = INCGFX_U32("graphics/items/icons/armorite_ore.png", ".4bpp.smol");
-const u16 gItemIconPalette_ArmoriteOre[] = INCGFX_U16("graphics/items/icon_palettes/armorite_ore.pal", ".gbapal");
-
-const u32 gItemIcon_DyniteOre[] = INCGFX_U32("graphics/items/icons/dynite_ore.png", ".4bpp.smol");
-const u16 gItemIconPalette_DyniteOre[] = INCGFX_U16("graphics/items/icon_palettes/dynite_ore.pal", ".gbapal");
 
 // Evolution Items
 
@@ -858,113 +849,6 @@ const u16 gItemIconPalette_DragonGem[] = INCGFX_U16("graphics/items/icon_palette
 const u16 gItemIconPalette_DarkGem[] = INCGFX_U16("graphics/items/icon_palettes/dark_gem.pal", ".gbapal");
 const u16 gItemIconPalette_SteelGem[] = INCGFX_U16("graphics/items/icon_palettes/steel_gem.pal", ".gbapal");
 const u16 gItemIconPalette_FairyGem[] = INCGFX_U16("graphics/items/icon_palettes/fairy_gem.pal", ".gbapal");
-
-// Z-Crystals
-
-const u32 gItemIcon_NormaliumZ[] = INCGFX_U32("graphics/items/icons/normalium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_NormaliumZ[] = INCGFX_U16("graphics/items/icon_palettes/normalium_z.pal", ".gbapal");
-
-const u32 gItemIcon_FiriumZ[] = INCGFX_U32("graphics/items/icons/firium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_FiriumZ[] = INCGFX_U16("graphics/items/icon_palettes/firium_z.pal", ".gbapal");
-
-const u32 gItemIcon_WateriumZ[] = INCGFX_U32("graphics/items/icons/waterium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_WateriumZ[] = INCGFX_U16("graphics/items/icon_palettes/waterium_z.pal", ".gbapal");
-
-const u32 gItemIcon_ElectriumZ[] = INCGFX_U32("graphics/items/icons/electrium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_ElectriumZ[] = INCGFX_U16("graphics/items/icon_palettes/electrium_z.pal", ".gbapal");
-
-const u32 gItemIcon_GrassiumZ[] = INCGFX_U32("graphics/items/icons/grassium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_GrassiumZ[] = INCGFX_U16("graphics/items/icon_palettes/grassium_z.pal", ".gbapal");
-
-const u32 gItemIcon_IciumZ[] = INCGFX_U32("graphics/items/icons/icium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_IciumZ[] = INCGFX_U16("graphics/items/icon_palettes/icium_z.pal", ".gbapal");
-
-const u32 gItemIcon_FightiniumZ[] = INCGFX_U32("graphics/items/icons/fightinium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_FightiniumZ[] = INCGFX_U16("graphics/items/icon_palettes/fightinium_z.pal", ".gbapal");
-
-const u32 gItemIcon_PoisoniumZ[] = INCGFX_U32("graphics/items/icons/poisonium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_PoisoniumZ[] = INCGFX_U16("graphics/items/icon_palettes/poisonium_z.pal", ".gbapal");
-
-const u32 gItemIcon_GroundiumZ[] = INCGFX_U32("graphics/items/icons/groundium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_GroundiumZ[] = INCGFX_U16("graphics/items/icon_palettes/groundium_z.pal", ".gbapal");
-
-const u32 gItemIcon_FlyiniumZ[] = INCGFX_U32("graphics/items/icons/flyinium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_FlyiniumZ[] = INCGFX_U16("graphics/items/icon_palettes/flyinium_z.pal", ".gbapal");
-
-const u32 gItemIcon_PsychiumZ[] = INCGFX_U32("graphics/items/icons/psychium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_PsychiumZ[] = INCGFX_U16("graphics/items/icon_palettes/psychium_z.pal", ".gbapal");
-
-const u32 gItemIcon_BuginiumZ[] = INCGFX_U32("graphics/items/icons/buginium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_BuginiumZ[] = INCGFX_U16("graphics/items/icon_palettes/buginium_z.pal", ".gbapal");
-
-const u32 gItemIcon_RockiumZ[] = INCGFX_U32("graphics/items/icons/rockium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_RockiumZ[] = INCGFX_U16("graphics/items/icon_palettes/rockium_z.pal", ".gbapal");
-
-const u32 gItemIcon_GhostiumZ[] = INCGFX_U32("graphics/items/icons/ghostium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_GhostiumZ[] = INCGFX_U16("graphics/items/icon_palettes/ghostium_z.pal", ".gbapal");
-
-const u32 gItemIcon_DragoniumZ[] = INCGFX_U32("graphics/items/icons/dragonium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_DragoniumZ[] = INCGFX_U16("graphics/items/icon_palettes/dragonium_z.pal", ".gbapal");
-
-const u32 gItemIcon_DarkiniumZ[] = INCGFX_U32("graphics/items/icons/darkinium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_DarkiniumZ[] = INCGFX_U16("graphics/items/icon_palettes/darkinium_z.pal", ".gbapal");
-
-const u32 gItemIcon_SteeliumZ[] = INCGFX_U32("graphics/items/icons/steelium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_SteeliumZ[] = INCGFX_U16("graphics/items/icon_palettes/steelium_z.pal", ".gbapal");
-
-const u32 gItemIcon_FairiumZ[] = INCGFX_U32("graphics/items/icons/fairium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_FairiumZ[] = INCGFX_U16("graphics/items/icon_palettes/fairium_z.pal", ".gbapal");
-
-const u32 gItemIcon_PikaniumZ[] = INCGFX_U32("graphics/items/icons/pikanium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_PikaniumZ[] = INCGFX_U16("graphics/items/icon_palettes/pikanium_z.pal", ".gbapal");
-
-const u32 gItemIcon_EeviumZ[] = INCGFX_U32("graphics/items/icons/eevium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_EeviumZ[] = INCGFX_U16("graphics/items/icon_palettes/eevium_z.pal", ".gbapal");
-
-const u32 gItemIcon_SnorliumZ[] = INCGFX_U32("graphics/items/icons/snorlium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_SnorliumZ[] = INCGFX_U16("graphics/items/icon_palettes/snorlium_z.pal", ".gbapal");
-
-const u32 gItemIcon_MewniumZ[] = INCGFX_U32("graphics/items/icons/mewnium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_MewniumZ[] = INCGFX_U16("graphics/items/icon_palettes/mewnium_z.pal", ".gbapal");
-
-const u32 gItemIcon_DecidiumZ[] = INCGFX_U32("graphics/items/icons/decidium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_DecidiumZ[] = INCGFX_U16("graphics/items/icon_palettes/decidium_z.pal", ".gbapal");
-
-const u32 gItemIcon_InciniumZ[] = INCGFX_U32("graphics/items/icons/incinium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_InciniumZ[] = INCGFX_U16("graphics/items/icon_palettes/incinium_z.pal", ".gbapal");
-
-const u32 gItemIcon_PrimariumZ[] = INCGFX_U32("graphics/items/icons/primarium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_PrimariumZ[] = INCGFX_U16("graphics/items/icon_palettes/primarium_z.pal", ".gbapal");
-
-const u32 gItemIcon_LycaniumZ[] = INCGFX_U32("graphics/items/icons/lycanium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_LycaniumZ[] = INCGFX_U16("graphics/items/icon_palettes/lycanium_z.pal", ".gbapal");
-
-const u32 gItemIcon_MimikiumZ[] = INCGFX_U32("graphics/items/icons/mimikium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_MimikiumZ[] = INCGFX_U16("graphics/items/icon_palettes/mimikium_z.pal", ".gbapal");
-
-const u32 gItemIcon_KommoniumZ[] = INCGFX_U32("graphics/items/icons/kommonium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_KommoniumZ[] = INCGFX_U16("graphics/items/icon_palettes/kommonium_z.pal", ".gbapal");
-
-const u32 gItemIcon_TapuniumZ[] = INCGFX_U32("graphics/items/icons/tapunium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_TapuniumZ[] = INCGFX_U16("graphics/items/icon_palettes/tapunium_z.pal", ".gbapal");
-
-const u32 gItemIcon_SolganiumZ[] = INCGFX_U32("graphics/items/icons/solganium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_SolganiumZ[] = INCGFX_U16("graphics/items/icon_palettes/solganium_z.pal", ".gbapal");
-
-const u32 gItemIcon_LunaliumZ[] = INCGFX_U32("graphics/items/icons/lunalium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_LunaliumZ[] = INCGFX_U16("graphics/items/icon_palettes/lunalium_z.pal", ".gbapal");
-
-const u32 gItemIcon_MarshadiumZ[] = INCGFX_U32("graphics/items/icons/marshadium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_MarshadiumZ[] = INCGFX_U16("graphics/items/icon_palettes/marshadium_z.pal", ".gbapal");
-
-const u32 gItemIcon_AloraichiumZ[] = INCGFX_U32("graphics/items/icons/aloraichium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_AloraichiumZ[] = INCGFX_U16("graphics/items/icon_palettes/aloraichium_z.pal", ".gbapal");
-
-const u32 gItemIcon_PikashuniumZ[] = INCGFX_U32("graphics/items/icons/pikashunium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_PikashuniumZ[] = INCGFX_U16("graphics/items/icon_palettes/pikashunium_z.pal", ".gbapal");
-
-const u32 gItemIcon_UltranecroziumZ[] = INCGFX_U32("graphics/items/icons/ultranecrozium_z.png", ".4bpp.smol");
-const u16 gItemIconPalette_UltranecroziumZ[] = INCGFX_U16("graphics/items/icon_palettes/ultranecrozium_z.pal", ".gbapal");
 
 // Species-specific Held Items
 
@@ -1635,14 +1519,8 @@ const u16 gItemIconPalette_ReinsOfUnity[] = INCGFX_U16("graphics/items/icon_pale
 const u32 gItemIcon_MegaRing[] = INCGFX_U32("graphics/items/icons/mega_ring.png", ".4bpp.smol");
 const u16 gItemIconPalette_MegaRing[] = INCGFX_U16("graphics/items/icon_palettes/mega_ring.pal", ".gbapal");
 
-const u32 gItemIcon_ZPowerRing[] = INCGFX_U32("graphics/items/icons/z_power_ring.png", ".4bpp.smol");
-const u16 gItemIconPalette_ZPowerRing[] = INCGFX_U16("graphics/items/icon_palettes/z_power_ring.pal", ".gbapal");
-
 const u32 gItemIcon_ZRing[] = INCGFX_U32("graphics/items/icons/z_ring.png", ".4bpp.smol"); // Remove
 const u16 gItemIconPalette_ZRing[] = INCGFX_U16("graphics/items/icon_palettes/z_ring.pal", ".gbapal"); // Remove
-
-const u32 gItemIcon_DynamaxBand[] = INCGFX_U32("graphics/items/icons/dynamax_band.png", ".4bpp.smol");
-const u16 gItemIconPalette_DynamaxBand[] = INCGFX_U16("graphics/items/icon_palettes/dynamax_band.pal", ".gbapal");
 
 // Misc. Key Items
 
@@ -1839,36 +1717,8 @@ const u16 gItemIconPalette_ScrollOfDarkness[] = INCGFX_U16("graphics/items/icon_
 const u32 gItemIcon_ScrollOfWaters[] = INCGFX_U32("graphics/items/icons/scroll_of_waters.png", ".4bpp.smol");
 const u16 gItemIconPalette_ScrollOfWaters[] = INCGFX_U16("graphics/items/icon_palettes/scroll_of_waters.pal", ".gbapal");
 
-const u32 gItemIcon_TeraOrb[] = INCGFX_U32("graphics/items/icons/tera_orb.png", ".4bpp.smol");
-const u16 gItemIconPalette_TeraOrb[] = INCGFX_U16("graphics/items/icon_palettes/tera_orb.pal", ".gbapal");
-
 const u32 gItemIcon_TinyBambooShoot[] = INCGFX_U32("graphics/items/icons/tiny_bamboo_shoot.png", ".4bpp.smol");
 const u16 gItemIconPalette_TinyBambooShoot[] = INCGFX_U16("graphics/items/icon_palettes/tiny_bamboo_shoot.pal", ".gbapal");
-
-// Tera Shards
-
-const u32 gItemIcon_TeraShard[] = INCGFX_U32("graphics/items/icons/tera_shard.png", ".4bpp.smol");
-const u16 gItemIconPalette_NormalTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/normal_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_FireTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/fire_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_WaterTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/water_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_GrassTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/grass_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_ElectricTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/electric_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_IceTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/ice_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_FightingTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/fighting_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_PoisonTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/poison_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_GroundTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/ground_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_FlyingTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/flying_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_PsychicTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/psychic_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_BugTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/bug_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_RockTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/rock_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_GhostTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/ghost_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_DarkTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/dark_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_DragonTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/dragon_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_SteelTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/steel_tera_shard.pal", ".gbapal");
-const u16 gItemIconPalette_FairyTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/fairy_tera_shard.pal", ".gbapal");
-
-const u32 gItemIcon_StellarTeraShard[] = INCGFX_U32("graphics/items/icons/stellar_tera_shard.png", ".4bpp.smol");
-const u16 gItemIconPalette_StellarTeraShard[] = INCGFX_U16("graphics/items/icon_palettes/stellar_tera_shard.pal", ".gbapal");
 
 // Mochi
 

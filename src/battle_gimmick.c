@@ -408,13 +408,8 @@ bool32 HasPlayerUnlockedGimmick(enum Gimmick gimmick)
         return FALSE;
     case GIMMICK_MEGA:
         return CheckBagHasItem(ITEM_MEGA_RING, 1);
-    case GIMMICK_ULTRA_BURST:
-    case GIMMICK_Z_MOVE:
-        return CheckBagHasItem(ITEM_Z_POWER_RING, 1);
-    case GIMMICK_DYNAMAX:
-        return CheckBagHasItem(ITEM_DYNAMAX_BAND, 1);
-    case GIMMICK_TERA:
-        return CheckBagHasItem(ITEM_TERA_ORB, 1);
+    // Breezy Emerald: the Z-Power Ring, Dynamax Band and Tera Orb were removed, so
+    // the player can never use Ultra Burst, Z-Moves, Dynamax or Terastallization.
     }
 }
 

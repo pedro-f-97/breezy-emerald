@@ -390,23 +390,6 @@ SINGLE_BATTLE_TEST("Embargo doesn't prevent Primal Reversion")
     }
 }
 
-SINGLE_BATTLE_TEST("Embargo doesn't prevent the usage of Z-Moves")
-{
-    GIVEN {
-        ASSUME(GetMoveType(MOVE_SCRATCH) == TYPE_NORMAL);
-        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_NORMALIUM_Z); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(opponent, MOVE_EMBARGO); }
-        TURN { MOVE(player, MOVE_SCRATCH, gimmick: GIMMICK_Z_MOVE); }
-    } SCENE {
-        MESSAGE("The opposing Wobbuffet used Embargo!");
-        MESSAGE("Wobbuffet can't use items anymore!");
-        ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ZMOVE_ACTIVATE, player);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_BREAKNECK_BLITZ, player);
-    }
-}
-
 SINGLE_BATTLE_TEST("Embargo doesn't block held item effects that affect prize money")
 {
     GIVEN {

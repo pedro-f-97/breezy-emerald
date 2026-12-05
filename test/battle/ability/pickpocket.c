@@ -116,24 +116,6 @@ SINGLE_BATTLE_TEST("Pickpocket cannot steal from Sticky Hold")
     }
 }
 
-SINGLE_BATTLE_TEST("Pickpocket cannot steal restricted held items")
-{
-    GIVEN {
-        ASSUME(gItemsInfo[ITEM_NORMALIUM_Z].holdEffect == HOLD_EFFECT_Z_CRYSTAL);
-        PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_NORMALIUM_Z); }
-        OPPONENT(SPECIES_SNEASEL) { Ability(ABILITY_PICKPOCKET); }
-    } WHEN {
-        TURN { MOVE(player, MOVE_SCRATCH); }
-    } SCENE {
-        NONE_OF {
-            ABILITY_POPUP(opponent, ABILITY_PICKPOCKET);
-        }
-    } THEN {
-        EXPECT(opponent->item == ITEM_NONE);
-        EXPECT(player->item == ITEM_NORMALIUM_Z);
-    }
-}
-
 SINGLE_BATTLE_TEST("Pickpocket activates after the final hit of a multi-strike move")
 {
     GIVEN {

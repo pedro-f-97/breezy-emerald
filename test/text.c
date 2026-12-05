@@ -189,9 +189,6 @@ TEST("Item names fit on Pokemon Storage System")
     // All items explicitly listed here are too big to fit.
     switch (item)
     {
-    case ITEM_ELECTRIC_TERA_SHARD:
-    case ITEM_FIGHTING_TERA_SHARD:
-    case ITEM_PSYCHIC_TERA_SHARD:
     case ITEM_UNREMARKABLE_TEACUP:
     case ITEM_MASTERPIECE_TEACUP:
     case ITEM_TWICE_SPICED_RADISH:

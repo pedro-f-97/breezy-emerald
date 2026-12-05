@@ -53,6 +53,10 @@ Each entry includes:
   earlier builds. See `gameplay.md`.
 - Item IDs were renumbered with no gaps after the removals (983 items,
   same order). Breaks saves from earlier builds. See `gameplay.md`.
+- Z-Move, Terastal and Dynamax items were removed (Z-Crystals, Z-Power
+  Ring, Tera Shards, Tera Orb, Dynamax Band, Wishing Piece, Armorite Ore
+  and Dynite Ore). The player can no longer unlock these mechanics. See
+  `gameplay.md`.
 
 ### World — Modified
 

@@ -728,30 +728,6 @@ DOUBLE_BATTLE_TEST("Commander cancels Tatsugiri's pending Mega Evolution")
     }
 }
 
-DOUBLE_BATTLE_TEST("Commander cancels Tatsugiri's pending Z-Move")
-{
-    GIVEN {
-        ASSUME(GetMoveType(MOVE_DRAGON_PULSE) == TYPE_DRAGON);
-        PLAYER(SPECIES_TATSUGIRI) { Ability(ABILITY_COMMANDER); Item(ITEM_DRAGONIUM_Z); }
-        PLAYER(SPECIES_WOBBUFFET);
-        PLAYER(SPECIES_DONDOZO);
-        OPPONENT(SPECIES_WOBBUFFET);
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN {
-            MOVE(playerLeft, MOVE_DRAGON_PULSE, gimmick: GIMMICK_Z_MOVE, target: opponentLeft);
-            SWITCH(playerRight, 2);
-        }
-    } SCENE {
-        ABILITY_POPUP(playerLeft, ABILITY_COMMANDER);
-        MESSAGE("Tatsugiri was swallowed by Dondozo and became Dondozo's commander!");
-        NONE_OF {
-            ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_ZMOVE_ACTIVATE, playerLeft);
-            ANIMATION(ANIM_TYPE_MOVE, MOVE_BREAKNECK_BLITZ, playerLeft);
-        }
-    }
-}
-
 DOUBLE_BATTLE_TEST("Commander cancels Tatsugiri's pending Dynamax")
 {
     GIVEN {

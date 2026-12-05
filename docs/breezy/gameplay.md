@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | Implemented – Untested | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Other items may be reviewed later. See "Removed items" below |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review in progress: Z-Move, Terastal and Dynamax items done; item IDs to be renumbered again at the end. See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -227,6 +227,9 @@ is actually being developed or modified.
   alias are unchanged; only the numeric values moved. Breaks saves from
   earlier builds (items in the Bag, PC and held items are stored by ID).
   The 11-bit held item field is kept, so there is room for more items.
+  A second review of out-of-scope items is in progress: its removals
+  (listed below after Mail) leave gaps in the item IDs again until they
+  are renumbered once more at the end.
   - Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap. The
     Pickup table (`sPickupTable` in `src/battle_script_commands.c`) had
     the Balm Mushroom (levels 21+) and the Bottle Cap (levels 71+); their
@@ -332,6 +335,35 @@ is actually being developed or modified.
     `test/battle/move_effect/bestow.c`, `test/battle/ai/ai_doubles.c`).
     The Easy Chat and party menu Mail strings were removed from
     `src/strings.c`.
+  - Z-Move, Terastal and Dynamax items, since these mechanics are not
+    part of the project: the 35 Z-Crystals, the Z-Power Ring, the 19 Tera
+    Shards (including the Stellar Tera Shard), the Tera Orb, the Dynamax
+    Band, the Wishing Piece, Armorite Ore and Dynite Ore. None had a
+    source in Hoenn. The engine code for these mechanics is kept unused:
+    - `HasPlayerUnlockedGimmick()` (`src/battle_gimmick.c`) now only
+      unlocks Mega Evolution (Mega Ring), so the player can never use
+      Ultra Burst, Z-Moves, Dynamax or Terastallization;
+    - the signature Z-Move table was removed from `src/battle_z_move.c`
+      (`GetSignatureZMove()` always returns `MOVE_NONE`), and Arceus no
+      longer changes form when holding a Z-Crystal
+      (`src/data/pokemon/form_change_tables.h`; the Plates still work).
+      The Ultra Burst entries of Necrozma were removed from the same file
+      (Necrozma is outside the Pokédex and only built in the tests);
+    - commented-out Z-Crystal and Tera Shard references were removed from
+      `src/data/types_info.h`.
+    Tests that need Z-Crystals were removed: the files
+    `test/battle/gimmick/zmove.c`, `test/battle/ai/gimmick_z_move.c`,
+    `test/battle/form_change/ultra_burst.c`,
+    `test/battle/ability/neuroforce.c` and
+    `test/battle/move_effect/extreme_evoboost.c`, the Z-Move animation
+    tests in `test/battle/move_animations/all_anims.c` (its gimmick form
+    change animation test keeps Mega Evolution and Primal Reversion) and
+    the Z-Move tests in other files (Trick, Bestow, Protect, Embargo,
+    Grudge, Knock Off, Corrosive Gas, Red Card, Guardian of Alola, the
+    -ate abilities, Normalize, Commander, Dazzling, Cursed Body,
+    Illusion, Dancer, Pickpocket and the trainer slides). Tests of
+    Terastallization and Dynamax that do not use these items are
+    unchanged.
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.
