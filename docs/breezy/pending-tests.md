@@ -187,6 +187,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A planted Berry grows through its stages and can be picked as before.
 - [ ] **Removed items: Apricorns** — in-game testing pending.
   - [ ] The game builds.
+- [ ] **Mail sources replaced** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] The Trick House puzzle rooms (1, 2, 3, 4, 6, 7, 8) and Abandoned Ship Rooms 1F have the new ground items listed in `world.md`, and each one stays picked up after leaving the map.
+  - [ ] The Petalburg, Slateport, Fortree, Sootopolis and Lilycove Department Store 2F marts no longer sell Mail.
+  - [ ] The Mauville City woman (House 2) gives the Coin Case on the first talk, then only says it is used at the Game Corner.
+  - [ ] A Pokémon received from an in-game trade holds its new item (e.g. Plusle in Fortree: Magnet; Horsea in Pacifidlog: Dragon Scale), and its summary shows no Mail.
+  - [ ] The Quiz Lady's preset quizzes give PP Up, Nugget or Ultra Ball when answered correctly.
 - [ ] **Removed items: non-Emerald Poké Balls** — in-game testing pending.
   - [ ] The game builds.
   - [ ] Throwing Emerald Poké Balls in a wild battle works, and a caught Pokémon shows the correct ball in its summary.

@@ -159,7 +159,7 @@ items, such as Compound Eyes; `src/pokemon.c`).
 | Metal Coat | Steelix, Scizor | Wild only: Magnemite and Magneton, New Mauville; Skarmory, Route 113 (5%) |
 | Deep Sea Tooth | Huntail | Captain Stern, Slateport Harbor (one-time, choose Tooth **or** Scale for the Scanner); wild Carvanha and Sharpedo (5%) |
 | Deep Sea Scale | Gorebyss | Captain Stern, Slateport Harbor (same one-time choice); wild Chinchou and Relicanth, underwater Routes 124/126 (5%) |
-| Dragon Scale | Kingdra | **Not obtainable** (only Kanto sources) |
+| Dragon Scale | Kingdra | Held by Horsea "SEASOR", the in-game trade in Pacifidlog Town (`PacifidlogTown_House3`, one-time, for a Bagon; was Wave Mail, see `world.md`) |
 | Electirizer | Electivire | **Not obtainable** (only Kanto sources) |
 | Magmarizer | Magmortar | **Not obtainable** (only Kanto sources) |
 | Protector | Rhyperior | **Not obtainable** |
@@ -172,7 +172,7 @@ items, such as Compound Eyes; `src/pokemon.c`).
 | Leader's Crest | Kingambit | **Not obtainable** (Bisharp holds it as `itemRare`, but has no Hoenn encounter) |
 | Black Augurite | Kleavor | **Not obtainable** |
 
-Nine of the fourteen held-item trade evolution items have no Hoenn source,
+Eight of the fourteen held-item trade evolution items have no Hoenn source,
 and Metal Coat is only available as a rare wild held item. The Leader's
 Crest and Black Augurite, used by later-generation evolutions, have no
 Hoenn source either. Plan: place some of them in the world

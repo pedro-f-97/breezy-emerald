@@ -43,6 +43,14 @@ Each entry includes:
   Strange Ball) were removed as items; the 12 Emerald balls remain. See
   `gameplay.md`.
 
+### World — Modified
+
+- Every Mail source was replaced: Trick House and Abandoned Ship ground
+  Mail now give other items, Mail is no longer sold in marts, the Quiz
+  Lady's preset prizes and the in-game trade held items no longer use
+  Mail, and the Mauville City woman gives the Coin Case without asking
+  for Harbor Mail. See `world.md`.
+
 ### Gameplay — Modified
 
 - The Escape Rope is a consumable item again (Items pocket, ¥550)

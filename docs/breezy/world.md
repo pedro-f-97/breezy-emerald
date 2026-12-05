@@ -13,6 +13,63 @@ Records world changes: map layouts, route connections, progression gates, events
   ground (see "Hidden Items Made Visible" below).
 - **No Itemfinder**: the Dowsing Machine (shown as ITEMFINDER) is no
   longer given (see "Route 110" below).
+- **No Mail**: Mail is being removed from the game (see "Remove items out
+  of scope" in `gameplay.md`). Every Mail source in the world was
+  replaced first (see "Mail Sources Replaced" below).
+
+## Mail Sources Replaced (all maps)
+
+Implemented – Untested. Every place that gave or sold Mail now gives
+another item or nothing. The Mail items themselves still exist in the
+code until the Mail system is removed.
+
+- **Ground items** — same position and flag value; the flag was renamed
+  after the new item (`include/constants/flags.h`, with the matching
+  placeholder in `include/constants/flags_frlg.h`):
+
+  | Map | Was | Now | Flag |
+  |---|---|---|---|
+  | Trick House Puzzle 1 (`Route110_TrickHousePuzzle1`) | Orange Mail | Super Potion | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_1_SUPER_POTION` (0x424) |
+  | Trick House Puzzle 2 (`Route110_TrickHousePuzzle2`) | Wave Mail | Great Ball | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_GREAT_BALL` (0x426) |
+  | Trick House Puzzle 2 (`Route110_TrickHousePuzzle2`) | Harbor Mail | Super Repel | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_SUPER_REPEL` (0x425) |
+  | Trick House Puzzle 3 (`Route110_TrickHousePuzzle3`) | Wood Mail | Hyper Potion | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_HYPER_POTION` (0x428) |
+  | Trick House Puzzle 3 (`Route110_TrickHousePuzzle3`) | Shadow Mail | Revive | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_REVIVE` (0x427) |
+  | Trick House Puzzle 4 (`Route110_TrickHousePuzzle4`) | Mech Mail | Ultra Ball | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_4_ULTRA_BALL` (0x429) |
+  | Trick House Puzzle 6 (`Route110_TrickHousePuzzle6`) | Glitter Mail | Full Heal | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_6_FULL_HEAL` (0x42B) |
+  | Trick House Puzzle 7 (`Route110_TrickHousePuzzle7`) | Tropic Mail | Max Repel | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_7_MAX_REPEL` (0x42C) |
+  | Trick House Puzzle 8 (`Route110_TrickHousePuzzle8`) | Bead Mail | Max Revive | `FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_MAX_REVIVE` (0x42D) |
+  | Abandoned Ship Rooms 1F (`AbandonedShip_Rooms_1F`) | Harbor Mail | Super Potion | `FLAG_ITEM_ABANDONED_SHIP_ROOMS_1F_SUPER_POTION` (0x447) |
+
+- **Poké Marts** — Mail removed from the stock (nothing added in its
+  place): Petalburg City (Orange Mail, both the normal and the expanded
+  list), Slateport City (Harbor Mail), Fortree City (Wood Mail),
+  Sootopolis City (Shadow Mail), Lilycove Department Store 2F (Wave Mail
+  and Mech Mail). Also the FRLG maps assembled in the build: Celadon
+  Department Store 4F (Retro Mail) and Six Island Mart (Dream Mail).
+- **Lilycove Pokémon Center, Quiz Lady** (`src/data/lilycove_lady.h`) —
+  prizes of her three preset quizzes: question 1 (answer POKéDEX) Glitter
+  Mail → PP Up; question 2 (answer DARK) Bead Mail → Nugget; question 3
+  (answer LEVEL) Tropic Mail → Ultra Ball. The other preset prizes are
+  unchanged.
+- **In-game trades** (`src/data/trade.h`) — held item of the received
+  Pokémon, and no Mail message (`mailNum = MAIL_NONE`):
+  - Plusle "PLUSES" (Fortree City, `FortreeCity_House1`): Wood Mail →
+    Magnet.
+  - Horsea "SEASOR" (Pacifidlog Town, `PacifidlogTown_House3`): Wave
+    Mail → Dragon Scale (Seadra evolves into Kingdra by using it from the
+    Bag; see `pokemon.md`).
+  - Meowth "MEOWOW" (Battle Frontier, `BattleFrontier_Lounge6`): Retro
+    Mail → Amulet Coin.
+  - Jynx "ZYNX" (FRLG, `CeruleanCity_House3_Frlg`): Fab Mail → no item.
+- **Mauville City, House 2** (`MauvilleCity_House2`) — the woman no longer
+  asks for Harbor Mail in exchange for the **Coin Case**: she gives it
+  the first time the player talks to her (she got it as a present and
+  never goes to the Game Corner). If the bag is full, the usual full-bag
+  message is shown and she gives it on a later talk.
+  `FLAG_RECEIVED_COIN_CASE` is still used; her texts about Harbor Mail
+  and the declined trade were removed.
+- **Unchanged** — NPC dialogue that only mentions Mail as part of the
+  world (for example Mossdeep City House 2 and the e-mail signs).
 
 ## Secret Bases (all Hoenn)
 
