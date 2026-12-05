@@ -545,9 +545,6 @@ gSpecials::
 	def_special TrySkyBattle
 	def_special VsSeekerResetObjectMovementAfterChargeComplete
 	def_special VsSeekerFreezeObjectsAfterChargeComplete
-	def_special PlayerHasMulch
-	def_special Bag_ChooseMulch
-	def_special ObjectEventInteractionApplyMulch
 	def_special ObjectEventInteractionPullBerryWeed
 	def_special ObjectEventInteractionClearBerryPests
 	def_special ObjectEventInteractionBerryHasWeed

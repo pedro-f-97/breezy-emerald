@@ -369,21 +369,6 @@ const u16 gItemIconPalette_FossilizedDrake[] = INCGFX_U16("graphics/items/icon_p
 const u32 gItemIcon_FossilizedDino[] = INCGFX_U32("graphics/items/icons/fossilized_dino.png", ".4bpp.smol");
 const u16 gItemIconPalette_FossilizedDino[] = INCGFX_U16("graphics/items/icon_palettes/fossilized_dino.pal", ".gbapal");
 
-// Mulch
-
-const u32 gItemIcon_Mulch[] = INCGFX_U32("graphics/items/icons/mulch.png", ".4bpp.smol");
-const u16 gItemIconPalette_GrowthMulch[] = INCGFX_U16("graphics/items/icon_palettes/growth_mulch.pal", ".gbapal");
-const u16 gItemIconPalette_DampMulch[] = INCGFX_U16("graphics/items/icon_palettes/damp_mulch.pal", ".gbapal");
-
-const u32 gItemIcon_StableMulch[] = INCGFX_U32("graphics/items/icons/stable_mulch.png", ".4bpp.smol");
-const u16 gItemIconPalette_StableMulch[] = INCGFX_U16("graphics/items/icon_palettes/stable_mulch.pal", ".gbapal");
-
-const u16 gItemIconPalette_GooeyMulch[] = INCGFX_U16("graphics/items/icon_palettes/gooey_mulch.pal", ".gbapal");
-const u16 gItemIconPalette_RichMulch[] = INCGFX_U16("graphics/items/icon_palettes/rich_mulch.pal", ".gbapal");
-const u16 gItemIconPalette_SurpriseMulch[] = INCGFX_U16("graphics/items/icon_palettes/surprise_mulch.pal", ".gbapal");
-const u16 gItemIconPalette_BoostMulch[] = INCGFX_U16("graphics/items/icon_palettes/boost_mulch.pal", ".gbapal");
-const u16 gItemIconPalette_AmazeMulch[] = INCGFX_U16("graphics/items/icon_palettes/amaze_mulch.pal", ".gbapal");
-
 // Apricorns
 
 const u32 gItemIcon_Apricorn[] = INCGFX_U32("graphics/items/icons/apricorn.png", ".4bpp.smol");

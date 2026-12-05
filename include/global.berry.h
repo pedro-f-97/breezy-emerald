@@ -89,7 +89,7 @@ struct BerryTree
     u8 berry:7;
     u8 weeds:1;
     u8 stage:3;
-    u8 mulch:4;
+    u8 unused:4;
     u8 stopGrowth:1;
     u16 minutesUntilNextStage:14;
     u16 mutationA:2;

@@ -33,6 +33,9 @@ Each entry includes:
   Hoenn). See `gameplay.md`.
 - Relics and the Pretty Feather were removed from the game. Wild Wingull
   and Pelipper no longer hold Pretty Feathers. See `gameplay.md`.
+- Mulch and the Mulch system (already disabled) were removed, keeping
+  Emerald's Berry mechanics. Berry trees are unchanged. See
+  `gameplay.md`.
 
 ### Gameplay — Modified
 

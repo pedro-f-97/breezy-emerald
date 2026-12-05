@@ -175,16 +175,6 @@ enum __attribute__((packed)) Item
     ITEM_FOSSILIZED_DRAKE = 178,
     ITEM_FOSSILIZED_DINO = 179,
 
-    // Mulch
-    ITEM_GROWTH_MULCH = 180,
-    ITEM_DAMP_MULCH = 181,
-    ITEM_STABLE_MULCH = 182,
-    ITEM_GOOEY_MULCH = 183,
-    ITEM_RICH_MULCH = 184,
-    ITEM_SURPRISE_MULCH = 185,
-    ITEM_BOOST_MULCH = 186,
-    ITEM_AMAZE_MULCH = 187,
-
     // Apricorns
     ITEM_RED_APRICORN = 188,
     ITEM_BLUE_APRICORN = 189,
@@ -1233,7 +1223,6 @@ enum BerryId
 
 #define ITEM_TO_MAIL(itemId) ((itemId) - FIRST_MAIL_INDEX)
 #define MAIL_NONE 0xFF
-#define ITEM_TO_MULCH(itemId)(((itemId) - ITEM_GROWTH_MULCH) + 1)
 
 #define MAX_BAG_ITEM_CAPACITY         999
 #define MAX_PC_ITEM_CAPACITY          999

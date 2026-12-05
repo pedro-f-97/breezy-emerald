@@ -593,17 +593,6 @@ extern const u32 gItemIcon_FossilizedDrake[];
 extern const u16 gItemIconPalette_FossilizedDrake[];
 extern const u32 gItemIcon_FossilizedDino[];
 extern const u16 gItemIconPalette_FossilizedDino[];
-// Mulch
-extern const u32 gItemIcon_Mulch[];
-extern const u16 gItemIconPalette_GrowthMulch[];
-extern const u16 gItemIconPalette_DampMulch[];
-extern const u32 gItemIcon_StableMulch[];
-extern const u16 gItemIconPalette_StableMulch[];
-extern const u16 gItemIconPalette_GooeyMulch[];
-extern const u16 gItemIconPalette_RichMulch[];
-extern const u16 gItemIconPalette_SurpriseMulch[];
-extern const u16 gItemIconPalette_BoostMulch[];
-extern const u16 gItemIconPalette_AmazeMulch[];
 // Apricorns
 extern const u32 gItemIcon_Apricorn[];
 extern const u16 gItemIconPalette_RedApricorn[];

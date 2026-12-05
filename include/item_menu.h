@@ -18,7 +18,6 @@ enum {
     ITEMMENULOCATION_APPRENTICE,
     ITEMMENULOCATION_WALLY,
     ITEMMENULOCATION_PCBOX,
-    ITEMMENULOCATION_BERRY_TREE_MULCH,
     ITEMMENULOCATION_RAIDEND,
     ITEMMENULOCATION_LAST,
 };
@@ -114,7 +113,6 @@ void InitOldManBag(void);
 void ResetBagScrollPositions(void);
 void ChooseBerryForMachine(MainCallback exitCallback);
 void CB2_ChooseBerry(void);
-void CB2_ChooseMulch(void);
 void Task_FadeAndCloseBagMenu(u8 taskId);
 void BagMenu_YesNo(u8 taskId, u8 windowType, const struct YesNoFuncTable *funcTable);
 void UpdatePocketItemList(enum Pocket pocketId);

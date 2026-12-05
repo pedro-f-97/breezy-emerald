@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather. Approved, not done yet: non-Emerald Poké Balls, Mulch, Apricorns, Mail (items and the mail system). See "Removed items" below |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch. Approved, not done yet: non-Emerald Poké Balls, Apricorns, Mail (items and the mail system). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -239,6 +239,21 @@ is actually being developed or modified.
     (`src/data/pokemon/species_info/gen_3_families.h`); both now have no
     wild held item. The `ITEM_TYPE_RELIC` sort type (`include/item.h`)
     is kept unused.
+  - Mulch (Growth, Damp, Stable, Gooey, Rich, Surprise, Boost and Amaze
+    Mulch) and the Mulch system, keeping Emerald's Berry mechanics. Mulch
+    was already unusable (`OW_BERRY_MULCH_USAGE` was `FALSE`) and had no
+    source in Hoenn. Removed: the `OW_BERRY_MULCH_USAGE` option
+    (`include/config/overworld.h`), every Mulch effect on Berry growth,
+    soil drying, yield, regrowth and mutation chance (`src/berry.c`), the
+    Mulch specials (`PlayerHasMulch`, `Bag_ChooseMulch`,
+    `ObjectEventInteractionApplyMulch`) and their branches in
+    `data/scripts/berry_tree.inc`, the Bag's Mulch selection mode
+    (`ITEMMENULOCATION_BERRY_TREE_MULCH`, `src/item_menu.c`,
+    `src/strings.c`) and the "FERTILIZE / PLANT BERRY" multichoice
+    (`MULTI_BERRY_PLOT`). Berry trees behave exactly as before, since no
+    tree could hold Mulch. The 4-bit `mulch` field of `struct BerryTree`
+    (`include/global.berry.h`) is now `unused`, so the save layout does
+    not change.
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.

@@ -181,6 +181,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Removed items: Relics and Pretty Feather** — in-game testing pending.
   - [ ] The game builds.
   - [ ] Wild Wingull and Pelipper can be caught and battled normally, and never hold a Pretty Feather.
+- [ ] **Removed Mulch system** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] Talking to empty soil with Berries in the Bag asks to plant a Berry, and planting works; without Berries, it only shows the soft, loamy soil text.
+  - [ ] A planted Berry grows through its stages and can be picked as before.
 - [ ] **TM70 Flash** — in-game testing pending.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.
