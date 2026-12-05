@@ -302,6 +302,11 @@ is actually being developed or modified.
     counter, and would never end with more than 255 entries, now use a
     32-bit counter: `IsBagPocketNonEmpty()` (`src/item.c`) and
     `IsDomePopularMove()` (`src/battle_dome.c`).
+  - The Game Freak ROM header (`src/rom_header_gf.c`) stores the TM/HM
+    pocket size in an 8-bit field (`bagCountTMHMs`), so 308 did not fit
+    and the build failed. The field now holds 255 when the pocket is
+    larger. The header is only read by external software, not by the
+    game, and its layout is unchanged.
 - **Last Surf protection**: with `P_CAN_FORGET_HIDDEN_MOVE` enabled,
   `IsLastMonThatKnowsSurf()` (`src/party_menu.c`) no longer blocks the
   Move Deleter from deleting Surf from the only Pokémon that knows it.

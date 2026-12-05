@@ -62,6 +62,8 @@ Each entry includes:
   knows. See `gameplay.md`.
 - The registered DexNav species can be unregistered by pressing R on it
   again in the DexNav GUI. See `gameplay.md`.
+- Fixed a build error caused by the 308-slot TM/HM pocket: the ROM
+  header's 8-bit pocket size field now holds 255. See `gameplay.md`.
 
 ## 2026-12-04
 
