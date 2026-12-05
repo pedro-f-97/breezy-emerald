@@ -186,3 +186,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Poké Balls pocket lists Poké Ball, Great Ball, Ultra Ball… in that order regardless of the order they were obtained.
   - [ ] SELECT does not start a swap in the Items and Poké Balls pockets; it still works in Key Items.
   - [ ] Using or tossing an item keeps the cursor in a sensible position.
+- [ ] **Consumable Escape Rope** (`I_KEY_ESCAPE_ROPE = GEN_7`) — in-game testing pending.
+  - [ ] Poké Marts sell the Escape Rope for ¥550, and it can be bought more than once.
+  - [ ] It goes to the Items pocket (grouped with field items such as Repels).
+  - [ ] Using it in a cave returns the player to the entrance and removes one from the Bag.

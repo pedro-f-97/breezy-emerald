@@ -2313,7 +2313,7 @@ const struct ItemInfo gItemsInfo[] =
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
     #else
-        .price = (I_PRICE >= GEN_7) ? 1000 : 550,
+        .price = 550, // Breezy Emerald: Emerald price (was 1000 with I_PRICE >= GEN_7).
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
     #endif
