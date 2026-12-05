@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy. Approved, not done yet: non-Emerald Poké Balls, Relics and Pretty Feather, Mulch, Apricorns, Mail (items and the mail system). See "Removed items" below |
+| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs will be renumbered at the end. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather. Approved, not done yet: non-Emerald Poké Balls, Mulch, Apricorns, Mail (items and the mail system). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -232,6 +232,13 @@ is actually being developed or modified.
     unused (their field-use functions in `src/item_use.c` and the feather
     item effects), because other items or future features may rely on it.
     The Rare Candy is kept.
+  - Relics (Relic Copper, Silver, Gold, Vase, Band, Statue and Crown)
+    and the Pretty Feather: items whose only use was to be sold. The
+    Relics had no source in Hoenn. The Pretty Feather was the common
+    wild held item (`itemCommon`) of Wingull and Pelipper
+    (`src/data/pokemon/species_info/gen_3_families.h`); both now have no
+    wild held item. The `ITEM_TYPE_RELIC` sort type (`include/item.h`)
+    is kept unused.
 - **Raised engine limits for a larger TM list**: preparation for more
   than 255 TMs/HMs and more than 1023 items; no gameplay change by
   itself.

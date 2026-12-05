@@ -31,6 +31,8 @@ Each entry includes:
 - EV feathers, Ability Capsule, Ability Patch, Mints, Exp. Candies and
   the Dynamax Candy were removed from the game (none had a source in
   Hoenn). See `gameplay.md`.
+- Relics and the Pretty Feather were removed from the game. Wild Wingull
+  and Pelipper no longer hold Pretty Feathers. See `gameplay.md`.
 
 ### Gameplay — Modified
 

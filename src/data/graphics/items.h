@@ -321,20 +321,6 @@ const u16 gItemIconPalette_Honey[] = INCGFX_U16("graphics/items/icon_palettes/ho
 const u32 gItemIcon_OddKeystone[] = INCGFX_U32("graphics/items/icons/odd_keystone.png", ".4bpp.smol");
 const u16 gItemIconPalette_OddKeystone[] = INCGFX_U16("graphics/items/icon_palettes/odd_keystone.pal", ".gbapal");
 
-const u32 gItemIcon_PrettyFeather[] = INCGFX_U32("graphics/items/icons/pretty_feather.png", ".4bpp.smol");
-const u16 gItemIconPalette_PrettyFeather[] = INCGFX_U16("graphics/items/icon_palettes/pretty_feather.pal", ".gbapal");
-
-const u32 gItemIcon_RelicCoin[] = INCGFX_U32("graphics/items/icons/relic_coin.png", ".4bpp.smol");
-const u16 gItemIconPalette_RelicCopper[] = INCGFX_U16("graphics/items/icon_palettes/relic_copper.pal", ".gbapal");
-const u16 gItemIconPalette_RelicSilver[] = INCGFX_U16("graphics/items/icon_palettes/relic_silver.pal", ".gbapal");
-const u16 gItemIconPalette_RelicGold[] = INCGFX_U16("graphics/items/icon_palettes/relic_gold.pal", ".gbapal");
-
-const u32 gItemIcon_RelicVase[] = INCGFX_U32("graphics/items/icons/relic_vase.png", ".4bpp.smol");
-const u16 gItemIconPalette_Relics[] = INCGFX_U16("graphics/items/icon_palettes/relics.pal", ".gbapal");
-const u32 gItemIcon_RelicBand[] = INCGFX_U32("graphics/items/icons/relic_band.png", ".4bpp.smol");
-const u32 gItemIcon_RelicStatue[] = INCGFX_U32("graphics/items/icons/relic_statue.png", ".4bpp.smol");
-const u32 gItemIcon_RelicCrown[] = INCGFX_U32("graphics/items/icons/relic_crown.png", ".4bpp.smol");
-
 const u32 gItemIcon_StrangeSouvenir[] = INCGFX_U32("graphics/items/icons/strange_souvenir.png", ".4bpp.smol");
 const u16 gItemIconPalette_StrangeSouvenir[] = INCGFX_U16("graphics/items/icon_palettes/strange_souvenir.pal", ".gbapal");
 

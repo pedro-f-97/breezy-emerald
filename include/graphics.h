@@ -562,17 +562,6 @@ extern const u32 gItemIcon_Honey[];
 extern const u16 gItemIconPalette_Honey[];
 extern const u32 gItemIcon_OddKeystone[];
 extern const u16 gItemIconPalette_OddKeystone[];
-extern const u32 gItemIcon_PrettyFeather[];
-extern const u16 gItemIconPalette_PrettyFeather[];
-extern const u32 gItemIcon_RelicCoin[];
-extern const u16 gItemIconPalette_RelicCopper[];
-extern const u16 gItemIconPalette_RelicSilver[];
-extern const u16 gItemIconPalette_RelicGold[];
-extern const u32 gItemIcon_RelicVase[];
-extern const u16 gItemIconPalette_Relics[];
-extern const u32 gItemIcon_RelicBand[];
-extern const u32 gItemIcon_RelicStatue[];
-extern const u32 gItemIcon_RelicCrown[];
 extern const u32 gItemIcon_StrangeSouvenir[];
 extern const u16 gItemIconPalette_StrangeSouvenir[];
 // Fossils

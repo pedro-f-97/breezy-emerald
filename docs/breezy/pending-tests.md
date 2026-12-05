@@ -178,6 +178,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Removed items: mushrooms and bottle caps** — in-game testing pending.
   - [ ] The game builds.
   - [ ] Pickup still finds items after battles (a Pokémon with Pickup at level 21+ finds Nuggets more often; no Balm Mushroom or Bottle Cap).
+- [ ] **Removed items: Relics and Pretty Feather** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] Wild Wingull and Pelipper can be caught and battled normally, and never hold a Pretty Feather.
 - [ ] **TM70 Flash** — in-game testing pending.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.
