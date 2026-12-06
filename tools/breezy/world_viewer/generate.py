@@ -38,6 +38,23 @@ ICON_COLS = 32
 warnings = []
 
 
+# Maps the game splits in two (see GetCurrentMapWildMonHeaderId in
+# src/wild_encounter.c). The viewer shows the part above row max_y as its
+# own location: wild tables whose base_label ends in suffix, objects above
+# max_y, map scripts run by those objects, and the maps listed in `maps`.
+SPLIT_MAPS = {
+    'MAP_ROUTE104': {
+        'max_y': 34,  # ROUTE104_NORTH_MAX_Y
+        'suffix': '_North',
+        'id': 'MAP_ROUTE104_NORTH',
+        'map_name': 'Route104_North',
+        'section': 'MAPSEC_ROUTE_104_NORTH',
+        'name': 'Route 104 North',
+        'cells': [[0, 7]],
+        'maps': ['MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP'],
+    },
+}
+
 def rel(*p):
     return os.path.join(ROOT, *p)
 
@@ -340,6 +357,21 @@ def main():
             continue
         maps[m['id']] = {'json': m, 'dir': os.path.dirname(path), 'name': m['name']}
 
+    # Split maps: the north part becomes a map of its own, in its own section.
+    for mid, sp in SPLIT_MAPS.items():
+        sec = maps[mid]['json']['region_map_section']
+        sections[sp['section']] = {'id': sp['section'], 'name': sp['name']}
+        cells[sp['section']] = sp['cells']
+        cells[sec] = [c for c in cells[sec] if c not in sp['cells']]
+        maps[sp['id']] = {'json': {'id': sp['id'], 'region_map_section': sp['section']}, 'dir': None, 'name': sp['map_name']}
+        for other in sp['maps']:
+            maps[other]['json']['region_map_section'] = sp['section']
+
+    def part(mid, y):
+        """The map an object at row y belongs to, for split maps."""
+        sp = SPLIT_MAPS.get(mid)
+        return sp['id'] if sp and y is not None and y < sp['max_y'] else mid
+
     loc_of_map = {mid: mp['json'].get('region_map_section', 'MAPSEC_NONE') for mid, mp in maps.items()}
     map_sources = defaultdict(lambda: {'wild': {}, 'items': [], 'mons': []})
 
@@ -372,19 +404,19 @@ def main():
         for o in m.get('object_events', []):
             if o.get('script') == 'Common_EventScript_FindItem':
                 hidden = 'HIDDEN' in (o.get('flag') or '')
-                add_item(mid, o.get('trainer_sight_or_berry_tree_id', ''), 'hidden' if hidden else 'ground')
+                add_item(part(mid, o.get('y')), o.get('trainer_sight_or_berry_tree_id', ''), 'hidden' if hidden else 'ground')
             elif o.get('script') == 'BerryTreeScript':
                 tree = o.get('trainer_sight_or_berry_tree_id', '')
                 if tree in tree_berry:
-                    add_item(mid, f'ITEM_{tree_berry[tree]}_BERRY', 'berry tree')
+                    add_item(part(mid, o.get('y')), f'ITEM_{tree_berry[tree]}_BERRY', 'berry tree')
         for b in m.get('bg_events', []):
             if b.get('type') == 'hidden_item':
-                add_item(mid, b.get('item', ''), 'hidden')
+                add_item(part(mid, b.get('y')), b.get('item', ''), 'hidden')
 
     # Map scripts and the shared scripts they call.
     script_texts = {}
     for mid, mp in maps.items():
-        p = os.path.join(mp['dir'], 'scripts.inc')
+        p = os.path.join(mp['dir'], 'scripts.inc') if mp['dir'] else ''
         if os.path.exists(p):
             script_texts[mid] = open(p, encoding='utf-8').read()
     shared_files = [p for p in sorted(glob.glob(rel('data', 'scripts', '*.inc')))
@@ -421,8 +453,11 @@ def main():
                 add_mon(mid, got, 'trade', note)
 
     for mid, text in script_texts.items():
-        for _, cmd, args in script_events(text):
-            apply_event(mid, cmd, args)
+        # In split maps, a script goes to the part of the object or sign that runs it.
+        label_y = {e.get('script'): e.get('y') for k in ('object_events', 'bg_events')
+                   for e in maps[mid]['json'].get(k, [])} if mid in SPLIT_MAPS else {}
+        for label, cmd, args in script_events(text):
+            apply_event(part(mid, label_y.get(label)), cmd, args)
 
     # Shared scripts: attribute each command to the maps that reference its label.
     all_map_text = {mid: script_texts.get(mid, '') + json.dumps(mp['json']) for mid, mp in maps.items()}
@@ -474,7 +509,11 @@ def main():
             continue
         # Encounters use two periods (see GetEncounterPeriod in src/wild_encounter.c):
         # tables without a time suffix, or with _Morning/_Day, are the day tables.
-        night = re.search(r'_(Evening|Night)$', enc.get('base_label', '')) is not None
+        label = enc.get('base_label', '')
+        night = re.search(r'_(Evening|Night)$', label) is not None
+        if mid in SPLIT_MAPS and SPLIT_MAPS[mid]['suffix'] in label:
+            mid = SPLIT_MAPS[mid]['id']
+        notes = 'night' if night else ''
         for kind in ('land_mons', 'water_mons', 'rock_smash_mons', 'fishing_mons'):
             if kind not in enc:
                 continue
@@ -494,8 +533,8 @@ def main():
                     t['rate'] += r[i]
                 method = {'land': 'grass', 'water': 'surf', 'rock_smash': 'rock smash',
                           'old_rod': 'old rod', 'good_rod': 'good rod', 'super_rod': 'super rod'}.get(gname, gname)
-                if night:
-                    method += ' (night)'
+                if notes:
+                    method += f' ({notes})'
                 map_sources[mid]['wild'][method] = sorted(table.values(), key=lambda t: -t['rate'])
 
     # ------------------------------------------------------- global sources

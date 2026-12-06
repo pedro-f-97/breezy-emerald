@@ -36,7 +36,11 @@ main{padding:20px max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.45
 .map svg{position:absolute;inset:0;width:100%;height:100%}
 .map .c{fill:transparent;stroke:transparent;cursor:pointer}
 .map g:hover .c{fill:rgba(255,255,255,.35);stroke:#fff;stroke-width:.6}
-.map g.place .c{stroke-dasharray:1.2 .8}
+.map .m{fill:#13231b;stroke:#fff;stroke-width:.6;cursor:pointer}
+.map g.place.uw .m{fill:#173a6b}
+.map g.place:hover .m{fill:#fff;stroke:#13231b}
+.map g.place.sel .m{fill:#fff;stroke:#13231b;stroke-width:.9}
+.map g.place.hl .m{fill:var(--red)}
 .map g.sel .c{fill:rgba(255,255,255,.55);stroke:#13231b;stroke-width:.9}
 .map g.hl .c{fill:rgba(226,70,46,.62);stroke:#fff;stroke-width:.7}
 .tip{position:absolute;pointer-events:none;background:#13231b;color:#fff;font-size:12px;padding:3px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);display:none}
@@ -44,6 +48,8 @@ main{padding:20px max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.45
 .off button,.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
 .off button.hl{background:var(--red);color:#fff;border-color:var(--red)}
 .off span{color:#13231b;font-size:12px;align-self:center;opacity:.8}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#13231b;border:1.5px solid #fff;vertical-align:-1px}
+.dot.uw{background:#173a6b}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;max-height:calc(100svh - 24px);overflow:auto;position:sticky;top:12px;align-self:start}
 .panel h2{margin:0;font-size:28px;line-height:1.1}
 .sub{color:var(--soft);font-size:13px;margin:2px 0 10px}
@@ -123,7 +129,7 @@ footer details{margin-top:6px}
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const howLabel = how => { const b = how.replace(' (night)', ''); return (HOW[b] || b) + (b !== how ? ' · night' : ''); };
+const howLabel = how => { const m = how.match(/^(.*?) \((.*)\)$/); if (!m) return HOW[how] || how; return (HOW[m[1]] || m[1]) + ' · ' + m[2].split(', ').join(' · '); };
 const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'old rod':'Old Rod', 'good rod':'Good Rod', 'super rod':'Super Rod',
   gift:'Gift', static:'Static encounter', trade:'In-game trade', egg:'Egg', roaming:'Roaming', ground:'On the ground', hidden:'Hidden',
   found:'Found', shop:'Shop', 'berry tree':'Berry tree', pickup:'Pickup', frontier:'Frontier exchange', 'wild held':'Held by wild Pokémon'};
@@ -158,12 +164,21 @@ function header() {
 function drawMap() {
   const [ox, oy] = D.map.origin, c = D.map.cell;
   const locs = D.locations.filter(l => l.cells.length);
-  const order = [...locs.filter(l => l.grid), ...locs.filter(l => !l.grid)];
-  $('svg').innerHTML = order.map(l => `<g data-loc="${esc(l.id)}" class="${l.grid ? '' : 'place'}">${l.cells.map(([x, y]) => {
-    const ins = l.grid ? 0 : 1.6;
-    return `<rect class="c" x="${(x + ox) * c + ins}" y="${(y + oy) * c + ins}" width="${c - 2 * ins}" height="${c - 2 * ins}" rx="${l.grid ? 0 : 1}"/>`; }).join('')}<title>${esc(l.name)}</title></g>`).join('');
+  // Areas drawn on the region map grid (towns, routes) are clickable cells.
+  const areas = locs.filter(l => l.grid).map(l => `<g data-loc="${esc(l.id)}">${l.cells.map(([x, y]) =>
+    `<rect class="c" x="${(x + ox) * c}" y="${(y + oy) * c}" width="${c}" height="${c}"/>`).join('')}<title>${esc(l.name)}</title></g>`);
+  // Caves and other places sit inside a route's cell: draw a visible marker on
+  // their first cell, side by side when several places share a cell.
+  const byCell = {};
+  for (const l of locs.filter(l => !l.grid)) (byCell[l.cells[0].join()] ||= []).push(l);
+  const spots = {1: [[.5, .5]], 2: [[.28, .5], [.72, .5]], 3: [[.28, .3], [.72, .3], [.5, .72]], 4: [[.28, .28], [.72, .28], [.28, .72], [.72, .72]]};
+  const marks = Object.values(byCell).flatMap(ls => ls.map((l, i) => {
+    const [x, y] = l.cells[0], [fx, fy] = (spots[ls.length] || spots[4])[i % 4], r = ls.length === 1 ? 2.3 : 1.75;
+    return `<g data-loc="${esc(l.id)}" class="place${l.name === 'Underwater' ? ' uw' : ''}"><circle class="m" cx="${(x + ox + fx) * c}" cy="${(y + oy + fy) * c}" r="${r}"/><title>${esc(l.name)}</title></g>`; }));
+  $('svg').innerHTML = areas.join('') + marks.join('');
   const off = D.locations.filter(l => !l.cells.length && l.maps.length);
-  $('off').innerHTML = off.length ? `<span>Not on the region map:</span>` + off.map(l => `<button data-loc="${esc(l.id)}">${esc(l.name)}</button>`).join('') : '';
+  $('off').innerHTML = `<span><b class="dot"></b> cave or other place · <b class="dot uw"></b> underwater</span>` +
+    (off.length ? `<span>Not on the region map:</span>` + off.map(l => `<button data-loc="${esc(l.id)}">${esc(l.name)}</button>`).join('') : '');
 }
 
 function highlight(locIds) {
