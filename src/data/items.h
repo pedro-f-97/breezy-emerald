@@ -13605,22 +13605,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_WailmerPail,
     },
 
-    [ITEM_POKE_RADAR] =
-    {
-        .name = ITEM_NAME("Poké Radar"),
-        .price = 0,
-        .description = COMPOUND_STRING(
-            "A tool that can\n"
-            "search out Pokémon\n"
-            "hiding in grass."),
-        .importance = 1,
-        .pocket = POCKET_KEY_ITEMS,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse, // Todo
-        .iconPic = gItemIcon_PokeRadar,
-        .iconPalette = gItemIconPalette_PokeRadar,
-    },
-
     [ITEM_POKEBLOCK_CASE] =
     {
         .name = ITEM_NAME("{POKEBLOCK} Case"),

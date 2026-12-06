@@ -675,7 +675,6 @@ enum __attribute__((packed)) Item
     ITEM_COIN_CASE = 629,
     ITEM_POWDER_JAR = 630,
     ITEM_WAILMER_PAIL = 631,
-    ITEM_POKE_RADAR = 632,
     ITEM_POKEBLOCK_CASE = 633,
     ITEM_SOOT_SACK = 634,
     ITEM_POKE_FLUTE = 635,

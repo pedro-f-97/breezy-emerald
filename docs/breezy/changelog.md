@@ -70,6 +70,8 @@ Each entry includes:
   `gameplay.md`.
 - The Oval Charm, Catching Charm and Exp. Charm were removed, with
   their effects; the Shiny Charm is kept. See `gameplay.md`.
+- The Poké Radar, which was not implemented, was removed. See
+  `gameplay.md`.
 
 ### World — Modified
 
