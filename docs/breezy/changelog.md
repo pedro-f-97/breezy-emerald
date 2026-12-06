@@ -21,6 +21,9 @@ Each entry includes:
   section and name ("RUSTBORO POND"); tiles, events and wild encounters
   unchanged. Route 104 keeps the south part. See "Rustboro Pond" in
   `world.md`.
+- Rustboro Pond: first experimental redesign drawn in Porymap (more tall
+  grass and pond water, puddles removed, Haley, Ivan and the PP Up item
+  moved). See "Rustboro Pond" in `world.md`.
 
 ### Pokémon — Modified
 

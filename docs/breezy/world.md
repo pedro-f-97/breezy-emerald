@@ -311,6 +311,24 @@ redesigning the map is a separate step.
 - **Saves** from earlier builds standing on Route 104 load at the old
   coordinates of the shortened map; a new game is recommended.
 
+### Map redesign, first experimental version (Implemented – Untested)
+
+Drawn in Porymap; experimental, may still change after in-game testing.
+
+- **Tiles:** 292 metatiles changed in rows 0–24
+  (`data/layouts/RustboroPond/map.bin`); rows 25–33, around Petalburg
+  Woods' north entrance, are unchanged. Tall grass went from 37 to 53
+  tiles and pond water from 261 to 280; the 19 puddle tiles were removed
+  and bridge reflection tiles went from 38 to 26.
+- **Rustboro City border:** row 0 is walkable on the same columns as
+  before (10–33), so the connection is unchanged; the tiles in columns
+  10–11 and 15–16 only look different.
+- **Objects moved:** Haley from (31, 24) to (17, 4); Ivan (fisherman)
+  from (29, 8) to (25, 10); the PP Up item from (39, 15) to (39, 11).
+  All are on walkable tiles.
+- Wild encounter tables unchanged (`gRustboroPond`); the larger grass
+  area only changes where they can happen.
+
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 
 - **Modified** — the shop owner now sells Berries instead of 6 plant

@@ -71,6 +71,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The DexNav shows the right species on each map; the Pokédex area screen highlights the Rustboro Pond cell for Surskit and the Route 104 cells for Wingull.
   - [ ] Region map and PokéNav: the cell next to Rustboro City is "RUSTBORO POND" (landmark: Pretty Petal Flower Shop); the two cells below are "ROUTE 104" (Petalburg Woods, Mr. Briney's Cottage).
   - [ ] A Pokémon caught on Rustboro Pond shows "RUSTBORO POND" as its met location.
+- [ ] **Rustboro Pond redesign (experimental)** — in-game testing pending.
+  - [ ] The new layout has no walls, water or grass in the wrong place: everything that looks walkable is walkable, and nothing lets the player walk through trees, rocks or water.
+  - [ ] The border with Rustboro City looks right (columns 10–16 of the top row) and walking across it works.
+  - [ ] Haley (17, 4), Ivan (25, 10) and the PP Up item (39, 11) can be reached; Haley and Ivan still see and battle the player.
+  - [ ] Wild encounters happen in the new grass and when surfing on the larger pond.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
