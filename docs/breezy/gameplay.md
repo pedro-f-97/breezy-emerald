@@ -49,7 +49,7 @@ state" was verified in the code when the decision was recorded.
 | No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
-| Remove items out of scope | In Progress | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review in progress: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items, Gems, Linking Cord, regional specialties from other regions, Oval/Catching/Exp. Charms, Poké Radar done; items for Pokémon outside the Pokédex kept (see "Items kept although out of scope"); item IDs to be renumbered again at the end. See "Removed items" below |
+| Remove items out of scope | Implemented – Untested | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review done: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items, Gems, Linking Cord, regional specialties from other regions, Oval/Catching/Exp. Charms, Poké Radar done; items for Pokémon outside the Pokédex, non-legendary Mega Stones and modern competitive held items kept (see "Items kept although out of scope"); item IDs renumbered again with no gaps (items 1–869). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -141,7 +141,8 @@ is actually being developed or modified.
   - Items: pokeemerald-expansion only had item IDs up to TM100.
     `ITEM_TM101`–`ITEM_TM300` were added at the end of `enum Item`
     (`include/constants/items.h`; IDs 874–1073 when added, 784–983 after
-    the item IDs were renumbered, see "Removed items" below).
+    the first renumbering and 670–869 after the second, see "Removed
+    items" below).
     `ITEMS_COUNT` was 1074 when they were added, which required the
     11-bit held item field (see "Raised engine limits" below). The
     `ITEM_TM_<MOVE>`/`ITEM_HM_<MOVE>` aliases were moved to the end of the
@@ -227,9 +228,13 @@ is actually being developed or modified.
   alias are unchanged; only the numeric values moved. Breaks saves from
   earlier builds (items in the Bag, PC and held items are stored by ID).
   The 11-bit held item field is kept, so there is room for more items.
-  A second review of out-of-scope items is in progress: its removals
-  (listed below after Mail) leave gaps in the item IDs again until they
-  are renumbered once more at the end.
+  A second review of out-of-scope items followed (its removals are
+  listed below after Mail). After it, the item IDs were renumbered again
+  the same way: items 1–869 (Poké Ball = 1, Cheri Berry = 360, TM01 =
+  428, HM08 = 535, TM101 = 670, TM300 = 869), so `ITEMS_COUNT` is now
+  870. This also breaks saves from earlier builds. The raw encrypted
+  Pokémon data in `test/pokemon.c` still stores the old Oran Berry ID
+  (520), which the test expects as is.
   - Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap. The
     Pickup table (`sPickupTable` in `src/battle_script_commands.c`) had
     the Balm Mushroom (levels 21+) and the Bottle Cap (levels 71+); their

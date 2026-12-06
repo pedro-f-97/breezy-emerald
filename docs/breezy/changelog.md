@@ -72,6 +72,9 @@ Each entry includes:
   their effects; the Shiny Charm is kept. See `gameplay.md`.
 - The Poké Radar, which was not implemented, was removed. See
   `gameplay.md`.
+- Item IDs were renumbered again with no gaps after the second review
+  (869 items, same order). Breaks saves from earlier builds. See
+  `gameplay.md`.
 
 ### World — Modified
 
