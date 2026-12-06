@@ -97,6 +97,9 @@ Each entry includes:
 
 ### Tools — Added
 
+- `tools/breezy/build_and_view.sh`: builds the ROM, regenerates the
+  world viewer and opens it in the browser through a local web server.
+  See `tools/breezy/world_viewer/README.md`.
 - World viewer: `tools/breezy/world_viewer/generate.py` builds a
   clickable Hoenn region map with the Pokémon and items of every place,
   and lists of Pokémon, TMs & HMs and items showing which are placed and

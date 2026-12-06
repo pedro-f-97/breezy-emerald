@@ -26,6 +26,23 @@ toolchain). The output goes to `build/world_viewer/` (ignored by git):
 `python3 -m http.server` inside it) and open `index.html`; opening the
 file directly does not work, because the page loads `data.json`.
 
+## Build and view in one step
+
+    tools/breezy/build_and_view.sh [port]
+
+Builds the ROM (`make -j$(nproc)`), regenerates the viewer, serves
+`build/world_viewer/` at `http://localhost:8765/` (or the given port)
+and opens it in the browser (`explorer.exe` under WSL, `xdg-open`
+elsewhere). It stops at the first error. The server runs until the
+script is stopped; if the port is already in use, the script assumes an
+earlier run is still serving the folder and only opens the browser.
+
+On Windows with WSL, a `.bat` file can run it with a double click, for
+example:
+
+    wsl.exe -d Ubuntu --cd /path/to/breezy-emerald -- bash tools/breezy/build_and_view.sh
+    if errorlevel 1 pause
+
 ## Published page
 
 The page is published as a private claude.ai artifact (slug
