@@ -88,6 +88,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Victory Road: Golbat, Hariyama and Medicham on 1F; Mawile on B1F and B2F; no Makuhita, Aron, Lairon or Zubat.
   - [ ] Seafloor Cavern and the Cave of Origin entrance have no walking encounters.
   - [ ] The DexNav and the Pokédex area screen match the species above (for example, Nincada and Shroomish show no area).
+- [ ] **No wall clock setting** (new game) — in-game testing pending.
+  - [ ] Mom's line on entering the house no longer mentions the clock.
+  - [ ] Entering the room for the first time shows no clock screen; the player can go straight back downstairs without being sent back up.
+  - [ ] Going downstairs starts the Petalburg Gym TV report; the movers' Vigoroth and boxes are gone.
+  - [ ] Checking the wall clock in the room shows the emulator's current time.
+  - [ ] The overworld tint and night tables follow the emulator's clock (for example, Route 101 at 21:00 shows night tables).
+  - [ ] Time-based events work: a planted berry grows over time; daily events change on the next day.
 - [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
   - [ ] During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
   - [ ] Fishing, surfing and Rock Smash still find Pokémon at night.

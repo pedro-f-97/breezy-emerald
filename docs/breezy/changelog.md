@@ -76,6 +76,12 @@ Each entry includes:
 
 ### Gameplay — Removed
 
+- Wall clock setting at the start of the game: the game uses the
+  RTC/emulator clock with no offset; entering the player's room
+  completes the intro's clock step, and Mom's visit to the room is
+  skipped. See "Littleroot Town" in `world.md` and "Day/night cycle"
+  in `gameplay.md`.
+
 - The Route 119 Feebas fishing spots: `WE_FEEBAS_SPOTS = FALSE`
   (`include/config/wild_encounter.h`). Feebas is now fished in Meteor
   Falls with the Good Rod (3%). See `gameplay.md` and `pokemon.md`.

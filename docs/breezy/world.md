@@ -220,6 +220,36 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   116, 117, 120, 121 and 123, Safari Zone Northeast, Victory Road 1F and
   B2F.
 
+## Littleroot Town
+
+### Wall clock (`data/scripts/players_house.inc`) (Implemented – Untested)
+
+- **Modified** — the player no longer sets the wall clock in their room;
+  the game uses the RTC (on an emulator, the emulator's clock) with no
+  offset (see "Day/night cycle" in `gameplay.md`).
+- Entering the room for the first time (intro state 4,
+  `PlayersHouse_2F_EventScript_BlockStairsUntilClockIsSet`, called on
+  transition into both players' 2F) now does what setting the clock
+  did: sets `VAR_LITTLEROOT_INTRO_STATE` to 6, starts the time-based
+  events (new script special `InitTimeBasedEvents` in
+  `data/specials.inc`, which sets `FLAG_SYS_CLOCK_SET`, the berry
+  update time and `VAR_DAYS`), and sets `FLAG_SET_WALL_CLOCK` and the
+  flags hiding the movers' Vigoroth. Intro state 5 ("entered 2F to set
+  clock") is no longer used.
+- Removed as a result: the clock-setting screen and Mom's visit to the
+  room after setting the clock ("how do you like your new room?").
+  Going downstairs starts the Petalburg Gym TV report as before.
+- Mom's line when entering the house ends at "Go check it out, dear!";
+  the lines about Dad's new clock and setting it were removed
+  (`PlayersHouse_1F_Text_MoversPokemonGoSetClock`).
+- Unchanged: checking the wall clock afterwards shows the current time
+  (`Special_ViewWallClock`); the debug menu's "Set wall clock…" option;
+  the title screen clock reset (B+Select+Left), which needs
+  `FLAG_SYS_RESET_RTC_ENABLE` and `VAR_RESET_RTC_ENABLE`, not set
+  during normal play. `PlayersHouse_1F_Text_GoSetTheClock` and the
+  clock-setting part of `PlayersHouse_2F_EventScript_WallClock` are
+  kept but can no longer be reached in a new game.
+
 ## Route 104
 
 ### Wild encounter areas (Implemented – Untested)

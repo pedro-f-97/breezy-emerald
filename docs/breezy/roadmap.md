@@ -20,6 +20,7 @@ Approved objectives and current implementation status.
 | Fairy Type | Implemented – Validated | Provided by pokeemerald-expansion; no project changes; trusted without project testing |
 | Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (up to Generation IX); intentionally kept, including updated learnsets, stats and abilities (`GEN_LATEST`); trusted without project testing |
 | Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`OW_ENABLE_DNS = TRUE`); overworld tint by time of day; trusted without project testing |
+| RTC Clock Only (no wall clock setting) | Implemented – Untested | The player no longer sets the wall clock; the game uses the RTC/emulator clock with no offset. Entering the player's room completes the intro's clock step. A game-only clock (`OW_USE_FAKE_RTC`) was not adopted (see `gameplay.md`, `world.md`) |
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
 | Night Lighting Effects | Deferred | Lit windows, lamps and signs; revisit after the map redesign |
 | Pokédex Limited to Generations I–VI | Implemented – Untested | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species kept, evolution methods simplified (see `pokemon.md`). Unseen National Pokédex entries after #721 hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`) |

@@ -1,5 +1,13 @@
+@ Breezy Emerald: the wall clock is not set by the player; the game uses the
+@ emulator's clock. Entering the room for the first time completes the clock
+@ step of the intro (what setting the clock used to do), including starting
+@ the time-based events (berries, daily events).
 PlayersHouse_2F_EventScript_BlockStairsUntilClockIsSet::
-	setvar VAR_LITTLEROOT_INTRO_STATE, 5
+	setvar VAR_LITTLEROOT_INTRO_STATE, 6
+	special InitTimeBasedEvents
+	setflag FLAG_SET_WALL_CLOCK
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_PLAYERS_HOUSE_VIGOROTH_1
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_PLAYERS_HOUSE_VIGOROTH_2
 	return
 
 PlayersHouse_1F_EventScript_EnterHouseMovingIn::

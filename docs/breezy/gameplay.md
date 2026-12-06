@@ -79,8 +79,12 @@ is actually being developed or modified.
 - **Day/night cycle**: provided by pokeemerald-expansion and enabled by
   default (`OW_ENABLE_DNS = TRUE` in `include/config/overworld.h`). The
   overworld is tinted according to the time of day, read from the
-  cartridge real-time clock (RTC) and set on the wall clock at the start
-  of the game. `OW_USE_FAKE_RTC` is `FALSE`. Time periods follow
+  cartridge real-time clock (RTC); on an emulator, this is the
+  emulator's (usually the computer's) clock. `OW_USE_FAKE_RTC` is
+  `FALSE`. The player no longer sets the wall clock (Implemented –
+  Untested, see "Wall clock" in `world.md`): a new game starts with no
+  time offset (`ClearSav2`), so the in-game time is the RTC time. Saves
+  from earlier builds keep the offset set on their wall clock. Time periods follow
   `OW_TIMES_OF_DAY = GEN_LATEST` (`include/constants/rtc.h`): morning
   06:00–10:00, day 10:00–19:00, evening 19:00–20:00, night 20:00–06:00.
   Trusted from the base project and not tested separately.
@@ -112,8 +116,10 @@ is actually being developed or modified.
     cycles through the four time-of-day labels, but shows the tables of
     the matching period (`GetAreaEncounterTypes` in
     `src/pokedex_area_screen.c`), including the day-table fallback.
-  - The clock is the one described under "Day/night cycle" above. A
-    decision on using a game-only clock (`OW_USE_FAKE_RTC`) is pending.
+  - The clock is the one described under "Day/night cycle" above.
+    A game-only clock (`OW_USE_FAKE_RTC`) was considered and not adopted
+    (decision: use only the RTC/emulator clock), so night tables are
+    only seen when playing between 19:00 and 06:00 by that clock.
 - **Night lighting effects**: not implemented. No map uses
   `OBJ_EVENT_GFX_LIGHT_SPRITE`, no tileset has light-blended (`.pla`) or
   night palettes. Deferred until after the map redesign, since it
