@@ -58,12 +58,23 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The DexNav GUI shows `SEARCH LEVEL --------`.
   - ✅ The search window shows no search level line.
 - [ ] **DexNav — unregister with R** — in-game testing pending.
-- [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Until night tables exist, only the fallback can be tested.
+- [ ] **Route 104 north encounter area** — in-game testing pending.
+  - [ ] In the grass north of Petalburg Woods (near the Pretty Petal Flower Shop), Surskit and Taillow appear, and no Wingull.
+  - [ ] Surfing on the pond near the flower shop finds Surskit and Marill; surfing in the sea south of Petalburg Woods finds Tentacool and Pelipper.
+  - [ ] In the grass south of Petalburg Woods, Taillow and Wingull appear, and no Surskit.
+  - [ ] The DexNav shows Surskit in the north part and not in the south part.
+  - [ ] Fishing in the north pond still works (Magikarp).
+- [ ] **Feebas fishing spots removed** — in-game testing pending.
+  - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
+  - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
+  - [ ] The Good Rod still works elsewhere (for example Route 118: Magikarp, Tentacool, rarely Carvanha).
+- [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
   - [ ] During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
   - [ ] Fishing, surfing and Rock Smash still find Pokémon at night.
   - [ ] The DexNav shows the map's species both during the day and at night.
   - [ ] The Pokédex area screen shows the same areas for every time-of-day label.
-  - [ ] Once a night table is added: it is used from 19:00 to 06:00 and the day table from 06:00 to 19:00.
+  - [ ] Night tables: on Routes 101 and 102, Poochyena is clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00.
+  - [ ] Meteor Falls: Solrock appears from 06:00 to 19:00 and Lunatone from 19:00 to 06:00 (grass and surfing).
   - [ ] In the DexNav GUI, pressing R on the registered species shows `R TO REGISTER!` in the top bar; afterwards, pressing R in the overworld shows no message and starts no search.
   - [ ] Pressing R on another species (or on the same species again) registers it, plays its cry and the overworld search works as before.
   - [ ] Closing and reopening the DexNav, and saving and reloading, keep the unregistered state.

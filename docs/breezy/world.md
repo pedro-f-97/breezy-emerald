@@ -222,6 +222,36 @@ replaced with the surrounding normal wall, tree or shrub metatile:
 
 ## Route 104
 
+### Wild encounter areas (Implemented – Untested)
+
+Route 104 is one map, but its north part (north of Petalburg Woods: the
+Pretty Petal Flower Shop and its pond) can only be reached through
+Petalburg Woods or from Rustboro City. It now has its own wild
+encounter tables:
+
+- `gRoute104_North` in `src/data/wild_encounters.json`, stored right
+  after `gRoute104`, so the generated `gWildMonHeaders` has the two
+  Route 104 headers next to each other.
+- `GetCurrentMapWildMonHeaderId` (`src/wild_encounter.c`) returns the
+  next header when the player is on Route 104 above row
+  `ROUTE104_NORTH_MAX_Y` (34). Petalburg Woods' north exits are on row
+  30 and its south exits on row 38; rows 31–37 are not walkable. This
+  follows the way the Altering Cave picks one of several consecutive
+  headers.
+- Wild battles, fishing, surfing and the DexNav all use this function,
+  so they follow the split. The Pokédex area screen shows both tables
+  under Route 104. Match call (trainers describing wild Pokémon on their
+  route) still uses the first (south) table.
+- Tables: see "Surskit (Route 104 north)" in `pokemon.md`.
+- World viewer: the north part is a location of its own, "Route 104
+  North", on the region map cell next to Rustboro City (the other two
+  Route 104 cells stay "Route 104"). It holds the `_North` wild tables,
+  the items and berry trees above row 34, the gifts of the people there
+  (Chesto Berry, White Herb, TM09 Bullet Seed) and the Pretty Petal
+  Flower Shop. This is only how the viewer shows it (`SPLIT_MAPS` in
+  `tools/breezy/world_viewer/generate.py`); in the game it is still the
+  Route 104 map.
+
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 
 - **Modified** — the shop owner now sells Berries instead of 6 plant

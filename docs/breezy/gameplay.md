@@ -25,6 +25,8 @@ Status values follow the definitions in `roadmap.md`.
 | Auto-Sorted Bag Pockets | Items pocket always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; needs climbable walls in the maps | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
+| Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3%, see `pokemon.md`) | Implemented – Untested |
+| Good Rod Slot Rates | 60/37/3 instead of 60/20/20 for every map, so the third slot is a rare slot (`fishing_mons` field in `src/data/wild_encounters.json`) | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
 | Experience Gain | Keep modern experience rules | Implemented – Validated |
@@ -96,12 +98,14 @@ is actually being developed or modified.
   - **Day** (morning + day, 06:00–19:00) uses the morning tables. In
     `src/data/wild_encounters.json`, entries without a time suffix in
     `base_label` are morning tables (`OW_TIME_OF_DAY_FALLBACK =
-    TIME_MORNING`), so all the existing tables are day tables.
+    TIME_MORNING`), so every table without a suffix is a day table.
   - **Night** (evening + night, 19:00–06:00) uses the night tables:
     entries whose `base_label` ends in `_Night`.
   - Where a map has no night table for an encounter method, the day
     table is used at night (`OW_TIME_OF_DAY_DISABLE_FALLBACK = FALSE`).
-    No night tables exist yet, so encounters are unchanged for now.
+    Night tables exist so far for grass on Routes 101 and 102 and for
+    grass and surfing in Meteor Falls (see "Wild Encounter Changes" in
+    `pokemon.md`).
   - Everything that reads the encounter tables through
     `GetTimeOfDayForEncounters` follows the same periods: wild battles,
     DexNav, match call and the Pokédex. The Pokédex area screen still

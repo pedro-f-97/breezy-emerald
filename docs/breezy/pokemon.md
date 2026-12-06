@@ -24,11 +24,11 @@ Records Pokémon species changes: availability, encounter locations/methods, spe
 - **In-game trades and fossils** will be expanded to provide Pokémon from
   other generations. Details not yet defined.
 
-## Wild Encounter Distribution Rules (approved)
+## Wild Encounter Distribution Guidelines (approved)
 
-Rules for the wild encounter redesign. They guide every change to
-`src/data/wild_encounters.json`; none of the vanilla tables has been
-changed yet.
+Guidelines for the wild encounter redesign. They guide every change to
+`src/data/wild_encounters.json` but are not strict: exceptions are
+decided case by case (see "Wild Encounter Changes" below).
 
 1. **Repetition**: a species appears in at most 3 locations per
    encounter method (grass, surfing, each rod, Rock Smash). A cave with
@@ -56,6 +56,404 @@ Workflow: the vanilla tables are reviewed species by species in Hoenn
 Pokédex order (starting with Poochyena), reducing repetition to make
 room for species from other generations. Each change is recorded in
 this document with the species, location, method and conditions.
+
+## Wild Encounter Changes (Implemented – Untested)
+
+Changes to `src/data/wild_encounters.json`, in review order. Rates are
+the summed slot rates of a table. "Day" is 06:00–19:00 and "night" is
+19:00–06:00 (see `gameplay.md`); a table without a night version is used
+all day. All the changes below are grass (`land_mons`) tables.
+
+Where a species is removed and its replacement is not chosen yet, its
+slots are temporarily given to the species already in the table that
+have at least 10%, in turn from the most common, keeping each slot's
+levels. These temporary rates will change when the location is
+redesigned.
+
+### Poochyena and Mightyena
+
+- **Poochyena** only on Routes 101 and 102, more common at night.
+  Removed from Routes 103 (60%), 104 (40%), 110 (20%), 116 (28%),
+  117 (30%), 120 (20%), 121 (20%) and 123 (20%) and from Petalburg
+  Woods (30%).
+- **Mightyena** no longer found in the wild for now; obtainable by
+  evolving Poochyena (level 18). Removed from Routes 120 (30%),
+  121 (20%) and 123 (20%).
+
+### Zigzagoon and Linoone
+
+- **Zigzagoon** only on Routes 101 and 102, more common during the day.
+  Removed from Routes 103 (50% after the Poochyena change), 118 (30%)
+  and 119 (30%).
+- **Linoone** no longer found in the wild for now; obtainable by
+  evolving Zigzagoon (level 20). Removed from Routes 118 (10%) and
+  119 (30%).
+
+### Wurmple
+
+- **Wurmple** only in Petalburg Woods (45%, unchanged). Removed from
+  Route 101 (35% day, 25% night after the changes above), Route 102
+  (30% day, 25% night) and Route 104 (40%).
+- **Silcoon and Cascoon** kept in Petalburg Woods (10% each). Beautifly
+  and Dustox are not found in the wild (unchanged).
+- Routes 101 and 102 were rebalanced by hand, keeping Poochyena more
+  common at night and Zigzagoon more common during the day.
+
+### Lotad
+
+- **Lotad** moved from Route 102 (30% day, 25% night) to Route 103
+  (30%, Lv. 3–4, all day). Kept on Route 114 (30%, unchanged).
+- **Lombre** kept on Route 114 (20%, unchanged), in the same table as
+  Lotad (an approved exception to guideline 4). Ludicolo is not found in
+  the wild (unchanged).
+
+### Seedot
+
+- **Seedot** takes Lotad's former place on Route 102: 30% during the
+  day and 25% at night (was 1%). Removed from Route 117 (1%) and
+  Route 120 (1%); both slots went to Oddish.
+- **Nuzleaf** on Route 114 raised from 1% to 20%, like Lombre (Lv. 16).
+  Swablu went from 40% to 21% to make room (Nuzleaf 30% after the Swablu
+  change, see below). Shiftry is not found in the
+  wild (unchanged).
+
+### Taillow
+
+- **Taillow** only on Route 104 (40%) and Route 116 (24%), unchanged
+  there. Removed from Petalburg Woods (5%) and Route 115 (40%).
+- **Swellow** kept alone on Route 115 (10%, Lv. 25); Taillow's slots
+  there went to Swablu and Jigglypuff.
+
+### Wingull and Pelipper
+
+Wingull is treated as a seagull: it stays only on grass next to the
+sea, and no longer appears while surfing.
+
+- **Wingull** (grass) only on Route 104 (10%), Route 110 (8%) and
+  Route 115 (10%), unchanged there. Removed from Route 103 (70%, treated
+  as a river route; its slots went to Lotad), Route 118 (29%),
+  Route 121 (9%), Route 123 (9%) and Mt. Pyre exterior (10%).
+- **Wingull** (surfing) removed from every surf table (31 tables, 35%
+  in most of them; 95% with Pelipper on Route 104).
+- **Pelipper** (surfing) only in the coastal waters next to Wingull's
+  grass: Routes 104, 110 and 115 (5%, Lv. 25–30, unchanged). Removed
+  from the other 28 surf tables (5%; 4% on Route 129).
+- Temporary: Tentacool takes all the freed surf slots, so 27 surf
+  tables are Tentacool 100%; Routes 104, 110 and 115 are Tentacool 95%,
+  Pelipper 5%; Route 129 is Tentacool 99%, Wailord 1%. Surf tables will
+  be redesigned with species from other generations.
+
+### Slakoth and Vigoroth
+
+- **Slakoth** removed from Petalburg Woods (5%); its slots went to
+  Wurmple and Shroomish. No longer found in the wild for now.
+- **Vigoroth** added to Route 119 (10%, Lv. 24–27), in place of Oddish
+  slots. Slaking is not found in the wild (unchanged).
+
+### Abra
+
+- **Abra** only on Route 116 (10%, unchanged). Removed from Granite
+  Cave (10% on 1F, B1F, B2F and Steven's room, Lv. 8–10); each slot
+  went to the most common species of its floor, keeping the level:
+  Makuhita on 1F and in Steven's room, Aron on B1F and B2F.
+- Granite Cave after the change: 1F Makuhita 60%, Zubat 30%,
+  Geodude 10% (Lv. 6–10); B1F Aron 50%, Zubat 30%, Makuhita 10%,
+  Sableye 10% (Lv. 9–11); B2F Aron 50%, Zubat 30%, Sableye 15%,
+  Bagon 5% (Lv. 10–12); Steven's room Makuhita 60%, Zubat 30%,
+  Aron 10% (Lv. 6–10).
+- Kadabra and Alakazam are not found in the wild in Hoenn (unchanged).
+
+### Surskit (Route 104 north)
+
+Surskit had no wild source in Emerald (only trainers use it).
+
+- **Route 104 north** now has its own encounter tables (see
+  "Route 104 → Wild encounter areas" in `world.md`): the part north of
+  Petalburg Woods, with the Pretty Petal Flower Shop and its pond. The
+  south part keeps the existing Route 104 tables.
+- **Surskit** (grass) on Route 104 north: 45%, Lv. 4–6, all day.
+- **Surskit** (surfing) on Route 104 north's pond: 64%, Lv. 10–30.
+- Route 104 north grass: Surskit 45%, Oddish 30%, Taillow 25%
+  (Lv. 4–6). No Wingull (approved). Marill was 30% until the Marill
+  review; Oddish was added in the Oddish review.
+- Route 104 north surfing: Surskit 64%, Marill 36% (levels of the Route
+  104 surf slots, Lv. 10–30). No Tentacool or Pelipper: the pond is
+  fresh water.
+- Route 104 north fishing: same table as the rest of Route 104
+  (Magikarp 100%).
+- Masquerain is not found in the wild.
+
+### Whismur and Loudred
+
+- **Whismur** only in Rusturf Tunnel (100%, unchanged). Removed from
+  Route 116 (40%), Desert Underpass (34%) and Victory Road 1F (5%).
+- **Loudred** no longer found in the wild for now; obtainable by
+  evolving Whismur (level 20). Removed from Desert Underpass (16%) and
+  Victory Road 1F (10%). Exploud is not found in the wild (unchanged).
+
+### Marill
+
+- **Marill** (grass) only on Route 117 (10%) and Route 120 (35%),
+  unchanged there. Removed from Route 104 south (50%), Route 104 north
+  (30%) and Route 112 (25%).
+- Marill's surf tables are unchanged for now (Routes 102, 111, 114,
+  117, 120, Petalburg City, Safari Zone Southeast and Route 104 north);
+  they will be reviewed with the surf redesign. Azurill and Azumarill
+  are not found in the wild (unchanged).
+
+### Geodude and Graveler
+
+- **Geodude** in Granite Cave (grass 10% on 1F, Rock Smash 70% on B2F)
+  and Rock Smash on Routes 111 and 114 (100%), unchanged. Also kept in
+  Safari Zone North (Rock Smash 100%) until the Safari Zone is
+  redesigned, so that its Rock Smash table is not left empty. Removed
+  from Victory Road B1F (Rock Smash 30%) and Magma Hideout (grass 55%
+  on every floor).
+- **Graveler** replaces Geodude in those two places (same slots and
+  levels; Graveler evolves at level 25): Victory Road B1F Rock Smash
+  Graveler 100% (Lv. 30–40), Magma Hideout grass Graveler 70%
+  (Lv. 27–33). Golem is not found in the wild (unchanged).
+
+### Zubat and Golbat
+
+- **Zubat** only in Granite Cave (30% on every floor) and Altering Cave
+  (100%), unchanged. Removed from Meteor Falls 1F first room (grass 80%,
+  surfing 90%), Victory Road 1F (10%), Seafloor Cavern (grass 90% in
+  every room, surfing 35%), Cave of Origin (90% at the entrance, 60% on
+  1F) and Shoal Cave (grass 40–45%, surfing 30%).
+- **Golbat** only in Victory Road (grass 35–45% on 1F, B1F and B2F,
+  surfing 100% on B2F) and Sky Pillar (30%), unchanged. Removed from
+  Meteor Falls (grass 50–65%, surfing 90% in the inner rooms and
+  Steven's cave), Seafloor Cavern (grass 10%, surfing 5%), Cave of
+  Origin (10%) and Shoal Cave (5%).
+- Crobat is not found in the wild (unchanged).
+- Temporary results:
+  - **No grass encounters** in Seafloor Cavern (Rooms 1–8) and at the
+    Cave of Origin entrance: their tables had only Zubat and Golbat.
+  - Meteor Falls (every room, grass and surfing, Steven's cave): Solrock
+    100%, except B1F second room grass: Bagon 50%, Solrock 50%.
+  - Cave of Origin 1F: Sableye 100%.
+  - Shoal Cave (low tide rooms): Spheal 100%; ice room Spheal 76%,
+    Snorunt 24%; surfing Tentacool 90%, Spheal 10%.
+  - Seafloor Cavern surfing: Tentacool 100%.
+  - Victory Road 1F: Golbat 45%, Hariyama 29%, Lairon 11%, Makuhita 10%,
+    Aron 5% (changed again, see "Aron and Lairon").
+
+### Aron and Lairon
+
+- **Aron** only in Granite Cave (50% on B1F and B2F, 10% in Steven's
+  room; 40% before the Abra change). Removed from Victory Road 1F (5%).
+- **Lairon** no longer found in the wild for now; obtainable by evolving
+  Aron (level 32). Removed from Victory Road 1F (11%), B1F (25%) and
+  B2F (25%). Aggron is not found in the wild (unchanged).
+- Victory Road after the change: 1F Golbat 56%, Hariyama 33%,
+  Makuhita 11% (Lv. 36–40); B1F Golbat 49%, Hariyama 46%, Mawile 5%
+  (Lv. 38–42); B2F Golbat 49%, Sableye 46%, Mawile 5% (Lv. 40–44).
+  Temporary.
+
+### Sableye
+
+- **Sableye** only in Granite Cave (10% on B1F, 15% on B2F) and Cave of
+  Origin 1F (100%, temporary). Removed from Victory Road B2F (35%) and
+  Sky Pillar 1F, 3F and 5F (30%).
+
+### Machop
+
+- **Machop** only on Jagged Pass (25%), unchanged. Removed from Fiery
+  Path (15%).
+
+### Meditite and Medicham
+
+Neither was found in the wild before.
+
+- **Meditite** added to Route 113 (20%, Lv. 15, all day), in a Spinda
+  slot; 30% after Slugma's removal (see below).
+- **Medicham** added to Victory Road at 5% on every floor (1F Lv. 38,
+  B1F Lv. 42, B2F Lv. 44), in a Golbat slot. Medicham evolves at
+  level 37.
+
+### Electrike and Manectric
+
+- **Electrike** only on Route 110 (50%), unchanged. Removed from Route
+  118 (69%).
+- **Manectric** no longer found in the wild for now; obtainable by
+  evolving Electrike (level 26). Removed from Route 118 (30%).
+- Route 118 grass is temporarily Kecleon 100% (Lv. 24–27): Kecleon was
+  the only species left.
+
+### Plusle and Minun
+
+- **Plusle** and **Minun** moved from Route 110 (Plusle 2%, Minun 15%)
+  to Route 101: 10% each during the day and at night (Lv. 2–3).
+
+### Oddish and Gloom
+
+- **Oddish** only on Route 104: south 30% (Lv. 4–5) and north 30%
+  (Lv. 4–6), all day. Removed from Routes 110, 117, 119, 120, 121 and
+  123 and from the Safari Zone (South, Southwest, North and Northwest).
+- **Gloom** no longer found in the wild for now; obtainable by evolving
+  Oddish (level 21). Removed from Routes 121 and 123 and from the Safari
+  Zone. Vileplume and Bellossom are not found in the wild (unchanged).
+
+### Budew and Roselia
+
+Neither was found in the wild before.
+
+- **Roselia** (30%) and **Budew** (31%) added to Route 117 (Lv. 13–14,
+  all day), in Oddish's former slots. Budew evolves into Roselia with
+  high friendship during the day. Roserade needs a Shiny Stone, which
+  has no source in Hoenn yet.
+
+### Gulpin and Swalot
+
+- **Gulpin** moved from Route 110 (15%) to Route 119 (70%, Lv. 24–27).
+- **Swalot** added to Route 119 (10%, Lv. 26); it was not found in the
+  wild before. Swalot evolves at level 26.
+- Oddish (80%) removed from Route 119 to make room.
+
+### Slugma (Route 113)
+
+- **Slugma** removed from Route 113 (25%); still on Fiery Path (10%).
+
+### Swablu
+
+- **Swablu** moved from Route 114 (21%) and Route 115 (50%) to Route 123
+  (40%, Lv. 26–28, all day). Altaria stays on Sky Pillar 5F (6%).
+- Route 114's Swablu slots went to Nuzleaf and Lotad; Route 115's went
+  to Jigglypuff and Wingull.
+
+### Zangoose
+
+Not found in the wild before.
+
+- **Zangoose** added to Route 114 (10%, Lv. 15–17 like Seviper, all
+  day), in a Lotad slot, next to its rival Seviper (9%).
+
+### Lunatone
+
+Not found in the wild before.
+
+- **Lunatone** replaces Solrock at night in Meteor Falls: new night
+  tables (`_Night`) for 1F first and second rooms, B1F first and second
+  rooms and Steven's cave, copies of the day tables with Solrock changed
+  to Lunatone (grass and surfing, same slots and levels). Solrock stays
+  in the day tables. Fishing uses the day table at all times.
+
+### Absol
+
+- **Absol** moved from Route 120 (8%) to Mt. Pyre exterior (8%,
+  Lv. 27), in a Shuppet slot and a Vulpix slot.
+
+### Kecleon
+
+- **Kecleon** only on Route 119 (10%, Lv. 27) and Route 120 (10%,
+  Lv. 26), raised from 1%. Removed from Routes 121 and 123 (1%) and from
+  Route 118 (100%, temporary): **Route 118 has no grass encounters**
+  for now.
+
+### Feebas
+
+- The vanilla Feebas mechanism (six random fishing spots on Route 119,
+  50% chance per cast there, Lv. 20–25, spots chosen from Dewford's
+  trendy phrase) is disabled: new config `WE_FEEBAS_SPOTS = FALSE` in
+  `include/config/wild_encounter.h`, checked at the start of
+  `CheckFeebasAtCoords` (`src/wild_encounter.c`).
+- **Feebas** is fished in Meteor Falls with the Good Rod: 3%, Lv. 20–25,
+  in every room with fishing (1F first and second rooms, B1F first and
+  second rooms), in the Good Rod's third slot (was Barboach 20%;
+  Barboach stays in the Super Rod there).
+- To allow a 3% slot, the Good Rod slot rates were changed for every map
+  from 60/20/20 to **60/37/3** (`fishing_mons` field in
+  `src/data/wild_encounters.json`): in every other fishing table, the
+  species in the second Good Rod slot goes from 20% to 37% and the one
+  in the third slot (usually Barboach, Carvanha, Wailmer or Corphish)
+  from 20% to 3%, until the fishing redesign. With a Lure active, the
+  game sometimes swaps the first and third Good Rod slots; Lures have no
+  source in Hoenn.
+
+### Chingling
+
+Not obtainable before: Chimecho is wild, but breeding Chingling needs a
+Pure Incense, which has no source in Hoenn.
+
+- **Chingling** added to Mt. Pyre summit (5%, Lv. 24), in a Shuppet
+  slot, next to Chimecho (2%).
+
+### Bagon
+
+- **Bagon** moved from Meteor Falls B1F second room (50%, Lv. 25–38) to
+  Granite Cave B2F (5%, Lv. 10), the cave's lowest floor, in a Sableye
+  slot (guideline 6: pseudo-legendaries use rare slots). Meteor Falls
+  B1F second room is now Solrock 100% during the day and Lunatone 100%
+  at night (temporary).
+
+### Wobbuffet
+
+- **Wobbuffet** added to Route 118 grass (100%, Lv. 24–27, temporary
+  until the route is redesigned), which had no grass encounters after
+  the Kecleon change. It stays in the Safari Zone (South and Southwest,
+  10%).
+
+### Beldum
+
+- Beldum stays the gift in Steven's house (Mossdeep City). Placing it
+  in the world is postponed until new areas are added.
+
+### Fishing species (deferred)
+
+Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
+Their tables are unchanged for now and will be reviewed with the
+fishing redesign.
+
+### Current tables of the changed locations
+
+| Location | Period | Table (levels) | Note |
+|---|---|---|---|
+| Route 101 | Day | Zigzagoon 55%, Poochyena 25%, Plusle 10%, Minun 10% (Lv. 2–3) | |
+| Route 101 | Night (new) | Poochyena 65%, Zigzagoon 15%, Plusle 10%, Minun 10% (Lv. 2–3) | |
+| Route 102 | Day | Zigzagoon 40%, Seedot 30%, Poochyena 26%, Ralts 4% (Lv. 3–4) | |
+| Route 102 | Night (new) | Poochyena 60%, Seedot 25%, Zigzagoon 11%, Ralts 4% (Lv. 3–4) | |
+| Route 103 | All day | Lotad 100% (Lv. 2–4) | Temporary; only one species left (Wingull removed, see above) |
+| Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 3–5) | |
+| Route 104 north | All day | Surskit 45%, Oddish 30%, Taillow 25% (Lv. 4–6) | New table |
+| Surf, Route 104 north | All day | Surskit 64%, Marill 36% (Lv. 10–30) | New table |
+| Petalburg Woods | All day | Wurmple 53%, Shroomish 27%, Silcoon 10%, Cascoon 10% (Lv. 5–6) | Temporary |
+| Route 116 | All day | Nincada 44%, Taillow 44%, Abra 10%, Skitty 2% (Lv. 6–8) | Temporary |
+| Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
+| Route 117 | All day | Budew 31%, Roselia 30%, Illumise 28%, Marill 10%, Volbeat 1% (Lv. 13–14) | |
+| Route 118 | All day | Wobbuffet 100% (Lv. 24–27) | Temporary; only one species |
+| Route 114 | All day | Lotad 31%, Nuzleaf 30%, Lombre 20%, Zangoose 10%, Seviper 9% (Lv. 15–18) | |
+| Route 115 | All day | Jigglypuff 60%, Wingull 30%, Swellow 10% (Lv. 23–26) | Temporary |
+| Route 119 | All day | Gulpin 60%, Kecleon 10%, Swalot 10%, Vigoroth 10%, Tropius 10% (Lv. 24–27) | |
+| Route 120 | All day | Marill 90%, Kecleon 10% (Lv. 25–27) | Temporary |
+| Route 121 | All day | Shuppet 100% (Lv. 25–28) | Temporary; only one species left |
+| Route 123 | All day | Shuppet 60%, Swablu 40% (Lv. 25–28) | |
+| Desert Underpass | All day | Ditto 100% (Lv. 35–45) | Temporary; only one species left |
+| Victory Road 1F | All day | Golbat 51%, Hariyama 33%, Makuhita 11%, Medicham 5% (Lv. 36–40) | Temporary |
+| Victory Road B1F | All day | Hariyama 46%, Golbat 44%, Medicham 5%, Mawile 5% (Lv. 38–42) | Temporary |
+| Victory Road B2F | All day | Golbat 90%, Medicham 5%, Mawile 5% (Lv. 40–44) | Temporary |
+| Meteor Falls | Day | Solrock 100% | Temporary |
+| Meteor Falls | Night (new) | Lunatone 100% | Temporary |
+| Seafloor Cavern, Cave of Origin, Shoal Cave | All day | See "Zubat and Golbat" above | Temporary |
+| Route 112 | All day | Numel 100% (Lv. 14–16) | Temporary; only one species left |
+| Magma Hideout (all floors) | All day | Graveler 70%, Torkoal 30% (Lv. 27–33) | |
+| Rock Smash, Victory Road B1F | All day | Graveler 100% (Lv. 30–40) | |
+| Route 113 | All day | Spinda 65%, Meditite 30%, Skarmory 5% (Lv. 14–16) | Temporary |
+| Fiery Path | All day | Numel 40%, Koffing 30%, Torkoal 18%, Slugma 10%, Grimer 2% (Lv. 14–16) | Temporary |
+| Sky Pillar 1F, 3F | All day | Golbat 50%, Claydol 35%, Banette 15% (Lv. 33–38) | Temporary |
+| Sky Pillar 5F | All day | Golbat 50%, Claydol 29%, Banette 15%, Altaria 6% (Lv. 33–39) | Temporary |
+| Safari Zone South, Southwest | All day | Girafarig 40%, Natu 30%, Doduo 15%, Wobbuffet 10%, Pikachu 5% (Lv. 25–29) | Temporary |
+| Safari Zone North | All day | Phanpy 60%, Natu 30%, Xatu 5%, Heracross 5% (Lv. 27–31) | Temporary |
+| Safari Zone Northwest | All day | Rhyhorn 60%, Doduo 30%, Dodrio 5%, Pinsir 5% (Lv. 27–31) | Temporary |
+| Granite Cave 1F | All day | Makuhita 60%, Zubat 30%, Geodude 10% (Lv. 6–10) | |
+| Granite Cave B1F | All day | Aron 50%, Zubat 30%, Makuhita 10%, Sableye 10% (Lv. 9–11) | |
+| Granite Cave B2F | All day | Aron 50%, Zubat 30%, Sableye 15%, Bagon 5% (Lv. 10–12) | |
+| Granite Cave, Steven's room | All day | Makuhita 60%, Zubat 30%, Aron 10% (Lv. 6–10) | |
+| Mt. Pyre summit | All day | Shuppet 80%, Duskull 13%, Chingling 5%, Chimecho 2% (Lv. 24–30) | |
+| Mt. Pyre exterior | All day | Shuppet 61%, Vulpix 31%, Absol 8% (Lv. 25–29) | |
+| Surf, 27 locations | All day | Tentacool 100% | Temporary; see "Wingull and Pelipper" |
+| Surf, Routes 104 (south), 110, 115 | All day | Tentacool 95%, Pelipper 5% | Temporary |
+| Surf, Route 129 | All day | Tentacool 99%, Wailord 1% | Temporary |
 
 ## Species Availability (Implemented – Untested)
 

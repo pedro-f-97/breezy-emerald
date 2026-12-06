@@ -14,6 +14,72 @@ Each entry includes:
 
 ## 2026-12-06
 
+### Pokémon — Modified
+
+- Wild Poochyena only on Routes 101 and 102, more common at night (new
+  night tables); removed from nine other locations. Wild Mightyena
+  removed for now.
+- Wild Zigzagoon only on Routes 101 and 102, more common during the
+  day; removed from Routes 103, 118 and 119. Wild Linoone removed for
+  now.
+- Wild Wurmple only in Petalburg Woods; removed from Routes 101, 102
+  and 104. Silcoon and Cascoon kept in Petalburg Woods.
+- Wild Lotad moved from Route 102 to Route 103 (30%); kept on Route
+  114 with Lombre.
+- Wild Seedot on Route 102 raised to 30% (day) and 25% (night); removed
+  from Routes 117 and 120. Wild Nuzleaf on Route 114 raised to 20%.
+- Wild Taillow only on Routes 104 and 116; removed from Petalburg Woods
+  and Route 115, where Swellow stays.
+- Wild Wingull only on grass next to the sea (Routes 104, 110 and 115)
+  and no longer while surfing; Pelipper only while surfing on Routes
+  104, 110 and 115. Most surf tables are temporarily Tentacool only.
+- Wild Slakoth removed from Petalburg Woods; Vigoroth added to Route 119
+  (10%).
+- Wild Whismur only in Rusturf Tunnel; wild Loudred removed for now.
+- Wild Marill on grass only on Routes 117 and 120 (surf unchanged).
+- Wild Geodude removed from Victory Road and Magma Hideout, where
+  Graveler takes its slots.
+- Wild Zubat only in Granite Cave and Altering Cave; wild Golbat only in
+  Victory Road and Sky Pillar. Seafloor Cavern and the Cave of Origin
+  entrance temporarily have no grass encounters.
+- Wild Aron and Lairon removed from Victory Road (Aron stays in Granite
+  Cave; Lairon not found in the wild for now).
+- Wild Sableye only in Granite Cave and Cave of Origin; wild Machop
+  removed from Fiery Path.
+- Meditite added to Route 113 (20%) and Medicham to every Victory Road
+  floor (5%); neither was found in the wild before.
+- Wild Electrike only on Route 110; wild Manectric removed for now.
+  Route 118 grass is temporarily Kecleon only.
+- Plusle and Minun moved to Route 101; Gulpin moved to Route 119 with
+  Swalot; Budew and Roselia added to Route 117; Oddish only on Route
+  104 (north and south); wild Gloom removed; Slugma removed from Route
+  113.
+- Wild Swablu only on Route 123 (40%).
+- Zangoose added to Route 114 (10%); Lunatone added to Meteor Falls at
+  night (new night tables), where Solrock stays during the day.
+- Absol moved to Mt. Pyre exterior; Kecleon only on Routes 119 and 120
+  (10% each).
+- Chingling added to Mt. Pyre summit (5%); Bagon moved to Granite Cave
+  B2F (5%); Wobbuffet added to Route 118 (temporarily the only
+  species).
+- Wild Abra removed from Granite Cave (every floor); it stays on Route
+  116 (10%).
+
+### Gameplay — Removed
+
+- The Route 119 Feebas fishing spots: `WE_FEEBAS_SPOTS = FALSE`
+  (`include/config/wild_encounter.h`). Feebas is now fished in Meteor
+  Falls with the Good Rod (3%). See `gameplay.md` and `pokemon.md`.
+
+### Gameplay — Modified (fishing)
+
+- Good Rod slot rates changed from 60/20/20 to 60/37/3 for every map, to
+  allow a rare Good Rod slot. See `gameplay.md`.
+- Route 104 north (the flower shop and its pond) has its own wild
+  encounter tables; Surskit added there (grass 65%, surfing 64%). See
+  `world.md` and "Wild Encounter Changes"
+  in `pokemon.md`.
+
 ### Gameplay — Modified
 
 - Time-of-day wild encounters enabled with two periods: day
@@ -21,6 +87,13 @@ Each entry includes:
   uses its day table, so encounters do not change until night tables
   are added. The Pokédex area screen and the world viewer follow the
   same periods. See `gameplay.md`.
+
+### Tools — Modified
+
+- World viewer: caves and other places are shown as markers on the
+  region map; night tables are listed separately; Route 104's north
+  part is shown as its own location, "Route 104 North", on its own
+  cell.
 
 ### Tools — Added
 

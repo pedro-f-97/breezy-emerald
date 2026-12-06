@@ -38,6 +38,10 @@ extern const u8 EventScript_SprayWoreOff[];
 
 #define MAX_ENCOUNTER_RATE 2880
 
+// Breezy Emerald: rows of Route 104 above this use the gRoute104_North tables.
+// Petalburg Woods' north exits are on row 30 and its south exits on row 38.
+#define ROUTE104_NORTH_MAX_Y 34
+
 #define NUM_FEEBAS_SPOTS 6
 
 // Number of accessible fishing spots in each section of Route 119
@@ -113,6 +117,9 @@ bool8 CheckFeebasAtCoords(s16 x, s16 y)
     u16 feebasSpots[NUM_FEEBAS_SPOTS];
     u8 route119Section = 0;
     u16 spotId;
+
+    if (!WE_FEEBAS_SPOTS)
+        return FALSE;
 
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE119)
      && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE119))
@@ -441,6 +448,15 @@ u16 GetCurrentMapWildMonHeaderId(void)
                     alteringCaveId = 0;
 
                 i += alteringCaveId;
+            }
+            // Breezy Emerald: the north part of Route 104 (the flower shop and its
+            // pond, cut off from the south by Petalburg Woods) has its own tables,
+            // stored in the header right after Route 104's (gRoute104_North).
+            else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE104) &&
+                     gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE104) &&
+                     gSaveBlock1Ptr->pos.y < ROUTE104_NORTH_MAX_Y)
+            {
+                i++;
             }
 
             return i;
