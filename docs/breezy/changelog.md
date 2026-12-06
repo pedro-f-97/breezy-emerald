@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-06
 
+### Gameplay — Modified
+
+- Time-of-day wild encounters enabled with two periods: day
+  (06:00–19:00) and night (19:00–06:00). A map without a night table
+  uses its day table, so encounters do not change until night tables
+  are added. The Pokédex area screen and the world viewer follow the
+  same periods. See `gameplay.md`.
+
 ### Tools — Added
 
 - World viewer: `tools/breezy/world_viewer/generate.py` builds a

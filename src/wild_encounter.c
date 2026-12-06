@@ -450,6 +450,17 @@ u16 GetCurrentMapWildMonHeaderId(void)
     return HEADER_NONE;
 }
 
+// Breezy Emerald: wild encounters use two periods. Day (morning and day) uses
+// the morning tables and night (evening and night) uses the night tables.
+enum TimeOfDay GetEncounterPeriod(enum TimeOfDay timeOfDay)
+{
+    if (timeOfDay == TIME_DAY)
+        return TIME_MORNING;
+    if (timeOfDay == TIME_EVENING)
+        return TIME_NIGHT;
+    return timeOfDay;
+}
+
 enum TimeOfDay GetTimeOfDayForEncounters(u32 headerId, enum WildPokemonArea area)
 {
     const struct WildPokemonInfo *wildMonInfo;
@@ -460,6 +471,8 @@ enum TimeOfDay GetTimeOfDayForEncounters(u32 headerId, enum WildPokemonArea area
 
     if (InBattlePike() || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
         return OW_TIME_OF_DAY_FALLBACK;
+
+    timeOfDay = GetEncounterPeriod(timeOfDay);
 
     switch (area)
     {

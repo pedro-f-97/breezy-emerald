@@ -36,7 +36,7 @@ Republish all five files from `build/world_viewer/` after regenerating.
 | Region map image | `graphics/pokenav/region_map/map.png` + `map.bin` |
 | Map areas | `src/data/region_map/region_map_layout.h`, `region_map_sections.json` |
 | Maps and their area | `data/maps/*/map.json` (Hoenn maps only) |
-| Wild Pokémon | `src/data/wild_encounters.json` (`gWildMonHeaders`): grass, surfing, Rock Smash, Old/Good/Super Rod, with summed slot rates |
+| Wild Pokémon | `src/data/wild_encounters.json` (`gWildMonHeaders`): grass, surfing, Rock Smash, Old/Good/Super Rod, with summed slot rates; night tables (`base_label` ending in `_Night` or `_Evening`) are shown separately, marked "night" |
 | Items on the ground / hidden | `map.json` objects using `Common_EventScript_FindItem` (a `HIDDEN` flag marks hidden ones) and `hidden_item` background events |
 | Berry trees | `map.json` berry tree objects + `setberrytree` in `data/scripts/new_game.inc` |
 | Gifts, shops, trades, eggs, static encounters | `giveitem`, `finditem`, `giveitem_msg`, `pokemart` lists, `givemon`, `giveegg`, `setwildbattle`, `seteventmon` and `ingame_trade` (`src/data/trade.h`) in each map's `scripts.inc`, plus shared scripts in `data/scripts/` attributed to the maps that call them |

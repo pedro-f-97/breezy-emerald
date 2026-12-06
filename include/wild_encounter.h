@@ -75,6 +75,7 @@ u32 ChooseWildMonIndex_Water(void);
 u32 ChooseWildMonIndex_Rocks(void);
 u32 ChooseHiddenMonIndex(void);
 bool32 MapHasNoEncounterData(void);
+enum TimeOfDay GetEncounterPeriod(enum TimeOfDay timeOfDay);
 enum TimeOfDay GetTimeOfDayForEncounters(u32 headerId, enum WildPokemonArea area);
 
 u8 GetLandEncounterSlotForMatchCall(void);

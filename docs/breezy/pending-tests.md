@@ -58,6 +58,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The DexNav GUI shows `SEARCH LEVEL --------`.
   - ✅ The search window shows no search level line.
 - [ ] **DexNav — unregister with R** — in-game testing pending.
+- [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Until night tables exist, only the fallback can be tested.
+  - [ ] During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
+  - [ ] Fishing, surfing and Rock Smash still find Pokémon at night.
+  - [ ] The DexNav shows the map's species both during the day and at night.
+  - [ ] The Pokédex area screen shows the same areas for every time-of-day label.
+  - [ ] Once a night table is added: it is used from 19:00 to 06:00 and the day table from 06:00 to 19:00.
   - [ ] In the DexNav GUI, pressing R on the registered species shows `R TO REGISTER!` in the top bar; afterwards, pressing R in the overworld shows no message and starts no search.
   - [ ] Pressing R on another species (or on the same species again) registers it, plays its cry and the overworld search works as before.
   - [ ] Closing and reopening the DexNav, and saving and reloading, keep the unregistered state.

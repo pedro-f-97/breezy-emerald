@@ -122,6 +122,7 @@ static void SetAreaHasMon(u16, u16);
 static void SetSpecialMapHasMon(u16, u16);
 static mapsec_u16_t GetRegionMapSectionId(u8, u8);
 static bool8 MapHasSpecies(const struct WildEncounterTypes *, u32, enum Species);
+static void GetAreaEncounterTypes(u32 headerId, struct WildEncounterTypes *out);
 static bool8 MonListHasSpecies(const struct WildPokemonInfo *, enum Species, u16);
 static void DoAreaGlow(void);
 static void Task_ShowPokedexAreaScreen(u8 taskId);
@@ -340,7 +341,10 @@ static void FindMapsWithMon(enum Species species)
         if (GetRegionMapType(headerSectionId) != currentRegionMapType)
             continue;
 
-        if (MapHasSpecies(&gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay], headerSectionId, species))
+        struct WildEncounterTypes encounterTypes;
+
+        GetAreaEncounterTypes(i, &encounterTypes);
+        if (MapHasSpecies(&encounterTypes, headerSectionId, species))
         {
             switch (gWildMonHeaders[i].mapGroup)
             {
@@ -427,6 +431,29 @@ static void SetSpecialMapHasMon(u16 mapGroup, u16 mapNum)
 static mapsec_u16_t GetRegionMapSectionId(u8 mapGroup, u8 mapNum)
 {
     return Overworld_GetMapHeaderByGroupAndId(mapGroup, mapNum)->regionMapSectionId;
+}
+
+// Breezy Emerald: show the tables the game actually uses at the selected time:
+// the period's table (see GetEncounterPeriod), or the fallback table where the
+// period has none.
+static void GetAreaEncounterTypes(u32 headerId, struct WildEncounterTypes *out)
+{
+    const struct WildEncounterTypes *period = &gWildMonHeaders[headerId].encounterTypes[GetEncounterPeriod(gAreaTimeOfDay)];
+    const struct WildEncounterTypes *fallback = &gWildMonHeaders[headerId].encounterTypes[OW_TIME_OF_DAY_FALLBACK];
+
+    *out = *period;
+    if (OW_TIME_OF_DAY_DISABLE_FALLBACK)
+        return;
+    if (out->landMonsInfo == NULL)
+        out->landMonsInfo = fallback->landMonsInfo;
+    if (out->waterMonsInfo == NULL)
+        out->waterMonsInfo = fallback->waterMonsInfo;
+    if (out->rockSmashMonsInfo == NULL)
+        out->rockSmashMonsInfo = fallback->rockSmashMonsInfo;
+    if (out->fishingMonsInfo == NULL)
+        out->fishingMonsInfo = fallback->fishingMonsInfo;
+    if (out->hiddenMonsInfo == NULL)
+        out->hiddenMonsInfo = fallback->hiddenMonsInfo;
 }
 
 static bool8 MapHasSpecies(const struct WildEncounterTypes *info, u32 headerSectionId, enum Species species)

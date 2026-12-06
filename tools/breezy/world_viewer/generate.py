@@ -472,6 +472,9 @@ def main():
         mid = enc['map']
         if mid not in maps:
             continue
+        # Encounters use two periods (see GetEncounterPeriod in src/wild_encounter.c):
+        # tables without a time suffix, or with _Morning/_Day, are the day tables.
+        night = re.search(r'_(Evening|Night)$', enc.get('base_label', '')) is not None
         for kind in ('land_mons', 'water_mons', 'rock_smash_mons', 'fishing_mons'):
             if kind not in enc:
                 continue
@@ -491,6 +494,8 @@ def main():
                     t['rate'] += r[i]
                 method = {'land': 'grass', 'water': 'surf', 'rock_smash': 'rock smash',
                           'old_rod': 'old rod', 'good_rod': 'good rod', 'super_rod': 'super rod'}.get(gname, gname)
+                if night:
+                    method += ' (night)'
                 map_sources[mid]['wild'][method] = sorted(table.values(), key=lambda t: -t['rate'])
 
     # ------------------------------------------------------- global sources

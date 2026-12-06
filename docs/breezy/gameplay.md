@@ -12,7 +12,7 @@ Status values follow the definitions in `roadmap.md`.
 | Moves and Abilities | Use the latest moves and abilities | Implemented – Validated |
 | Day/Night Cycle | Tint the overworld by time of day | Implemented – Validated |
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
-| Time-of-Day Wild Encounters | Different encounter tables by time of day | Planned |
+| Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Untested |
 | Night Lighting Effects | Lit windows, lamps and signs at night | Deferred |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
@@ -88,9 +88,28 @@ is actually being developed or modified.
   time (both with high friendship). Time-dependent move effects follow
   `B_TIME_OF_DAY_HEALING_MOVES = GEN_LATEST` (`include/config/battle.h`).
   Trusted from the base project and not tested separately.
-- **Time-of-day wild encounters**: supported by pokeemerald-expansion but
-  disabled (`OW_TIME_OF_DAY_ENCOUNTERS = FALSE`). Planned as part of the
-  wild encounter redesign.
+- **Time-of-day wild encounters**: enabled
+  (`OW_TIME_OF_DAY_ENCOUNTERS = TRUE` in `include/config/overworld.h`).
+  pokeemerald-expansion supports a table per time of day (morning, day,
+  evening, night); Breezy Emerald uses only two periods, mapped by
+  `GetEncounterPeriod` in `src/wild_encounter.c`:
+  - **Day** (morning + day, 06:00–19:00) uses the morning tables. In
+    `src/data/wild_encounters.json`, entries without a time suffix in
+    `base_label` are morning tables (`OW_TIME_OF_DAY_FALLBACK =
+    TIME_MORNING`), so all the existing tables are day tables.
+  - **Night** (evening + night, 19:00–06:00) uses the night tables:
+    entries whose `base_label` ends in `_Night`.
+  - Where a map has no night table for an encounter method, the day
+    table is used at night (`OW_TIME_OF_DAY_DISABLE_FALLBACK = FALSE`).
+    No night tables exist yet, so encounters are unchanged for now.
+  - Everything that reads the encounter tables through
+    `GetTimeOfDayForEncounters` follows the same periods: wild battles,
+    DexNav, match call and the Pokédex. The Pokédex area screen still
+    cycles through the four time-of-day labels, but shows the tables of
+    the matching period (`GetAreaEncounterTypes` in
+    `src/pokedex_area_screen.c`), including the day-table fallback.
+  - The clock is the one described under "Day/night cycle" above. A
+    decision on using a game-only clock (`OW_USE_FAKE_RTC`) is pending.
 - **Night lighting effects**: not implemented. No map uses
   `OBJ_EVENT_GFX_LIGHT_SPRITE`, no tileset has light-blended (`.pla`) or
   night palettes. Deferred until after the map redesign, since it

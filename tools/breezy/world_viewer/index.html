@@ -123,6 +123,7 @@ footer details{margin-top:6px}
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const howLabel = how => { const b = how.replace(' (night)', ''); return (HOW[b] || b) + (b !== how ? ' · night' : ''); };
 const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'old rod':'Old Rod', 'good rod':'Good Rod', 'super rod':'Super Rod',
   gift:'Gift', static:'Static encounter', trade:'In-game trade', egg:'Egg', roaming:'Roaming', ground:'On the ground', hidden:'Hidden',
   found:'Found', shop:'Shop', 'berry tree':'Berry tree', pickup:'Pickup', frontier:'Frontier exchange', 'wild held':'Held by wild Pokémon'};
@@ -178,7 +179,7 @@ function locPanel(l) {
   for (const m of l.maps) {
     h += `<h3>${esc(shortMap(m.name, l))}</h3>`;
     for (const [method, tab] of Object.entries(m.wild)) {
-      h += `<h4>${esc(HOW[method] || method)}</h4>` + tab.map(t => `<div class="row lk" data-mon="${esc(t.species)}">${monIco(t.species)}<span>${esc(monName(t.species))}</span><span class="r">Lv. ${t.min === t.max ? t.min : t.min + '–' + t.max} · ${t.rate}%</span></div>`).join('');
+      h += `<h4>${esc(howLabel(method))}</h4>` + tab.map(t => `<div class="row lk" data-mon="${esc(t.species)}">${monIco(t.species)}<span>${esc(monName(t.species))}</span><span class="r">Lv. ${t.min === t.max ? t.min : t.min + '–' + t.max} · ${t.rate}%</span></div>`).join('');
     }
     if (m.mons.length) h += '<h4>Other Pokémon</h4>' + m.mons.map(e => `<div class="row lk" data-mon="${esc(e.species)}">${monIco(e.species)}<span>${esc(monName(e.species))}</span><span class="r">${esc([HOW[e.how] || e.how, e.note].filter(Boolean).join(' · '))}</span></div>`).join('');
     if (m.items.length) {
@@ -201,7 +202,7 @@ function entryPanel(kind, e) {
   for (const w of e.where) { const k = w.loc ?? '_'; if (!byLoc.has(k)) byLoc.set(k, []); byLoc.get(k).push(w); }
   for (const [k, ws] of byLoc) {
     const l = LOC[k];
-    h += `<h4>${esc(l ? l.name : 'Anywhere')}</h4>` + ws.map(w => `<div class="row ${l ? 'lk' : ''}" ${l ? `data-loc="${esc(k)}"` : ''}><span></span><span>${esc(l ? shortMap(w.map, l) : w.map)}</span><span class="r"><span class="tag">${esc(HOW[w.how] || w.how)}</span></span></div>`).join('');
+    h += `<h4>${esc(l ? l.name : 'Anywhere')}</h4>` + ws.map(w => `<div class="row ${l ? 'lk' : ''}" ${l ? `data-loc="${esc(k)}"` : ''}><span></span><span>${esc(l ? shortMap(w.map, l) : w.map)}</span><span class="r"><span class="tag">${esc(howLabel(w.how))}</span></span></div>`).join('');
   }
   return h;
 }

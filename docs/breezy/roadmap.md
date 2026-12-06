@@ -57,7 +57,7 @@ Approved objectives and current implementation status.
 | Evolution Item Availability | Planned | 9 held-item evolution items, the Leader's Crest and the Black Augurite have no Hoenn source, and Metal Coat is wild-only (see `pokemon.md`). Plan: some placed in the world, the rest sold in a shop (locations not yet defined) |
 | Hidden Items Made Visible | Implemented – Untested | 111 hidden items converted to visible items (Trick House Nugget kept hidden); non-Poké Ball ground items use Birch's bag sprite; Dowsing Machine no longer given on Route 110 |
 | Secret Bases Removal | In Progress | Everything except the move Secret Power; decorations kept for the player's bedroom. Done: bases cannot be created (Secret Power hidden as a field move, 75 entrances removed); NPC dialogue adjusted; 3040 bytes of save data freed (`SECRET_BASES_COUNT` = 1, breaks old saves). Decoration sources without a use replaced or removed, except the Battle Frontier Exchange Service Corner poster (deferred, see `world.md`). Planned: replacing the former entrance tiles in Porymap |
-| Time-of-Day Wild Encounters | Planned | Enable `OW_TIME_OF_DAY_ENCOUNTERS` as part of the wild encounter redesign |
+| Time-of-Day Wild Encounters | Implemented – Untested | `OW_TIME_OF_DAY_ENCOUNTERS = TRUE`, with two periods: day (06:00–19:00, morning tables) and night (19:00–06:00, night tables); maps without a night table use the day table. No night tables yet (see `gameplay.md`) |
 | Trainer Teams (all trainers) | Planned | Redesign teams, movesets, AI |
 | World/Progression Changes | Planned | Route layouts, connections, gates |
 
