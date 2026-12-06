@@ -424,7 +424,14 @@ is actually being developed or modified.
   Memories, Rusted Sword, Rusted Shield, N-Solarizer, N-Lunarizer, Reins
   of Unity, the 3 Ogerpon masks, the 4 Nectars, Booster Energy) and the
   Generation VIII fossils (Fossilized Bird, Fish, Drake and Dino, and
-  the Galarica Twig).
+  the Galarica Twig). The Galarica Cuff and Galarica Wreath are also
+  kept: they only evolve Galarian Slowpoke, and regional forms are
+  disabled (see `pokemon.md`).
+- **Modern competitive held items kept**: the Ability Shield, Clear
+  Amulet, Covert Cloak, Loaded Dice, Mirror Herb, Punching Glove, Fairy
+  Feather and Berserk Gene stay in the game. They work, fit the goal of
+  creating difficulty through held items, and may be given to trainers
+  or placed as rewards later. None has a source in Hoenn yet.
 - **Mega Stones of non-legendary Pokémon kept, unobtainable**: Mega
   Evolution is restricted to legendary, sub-legendary and mythical
   Pokémon (see "Mega Evolution" below), but the other 84 Mega Stones
