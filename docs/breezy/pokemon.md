@@ -24,6 +24,39 @@ Records Pokémon species changes: availability, encounter locations/methods, spe
 - **In-game trades and fossils** will be expanded to provide Pokémon from
   other generations. Details not yet defined.
 
+## Wild Encounter Distribution Rules (approved)
+
+Rules for the wild encounter redesign. They guide every change to
+`src/data/wild_encounters.json`; none of the vanilla tables has been
+changed yet.
+
+1. **Repetition**: a species appears in at most 3 locations per
+   encounter method (grass, surfing, each rod, Rock Smash). A cave with
+   several floors or rooms counts as one location. Very common water
+   species may appear in up to about 5 locations.
+2. **Table sizes**, per time period: grass and caves 4–6 species;
+   surfing 2–4; each rod 1–3; Rock Smash 1–3.
+3. **Habitat**: each location has a coherent habitat theme (for example
+   forest, coast, mountain, marsh or cave), and its species fit it.
+4. **Evolved forms** appear only in areas whose levels are near or above
+   their evolution level, and at low rates. A base form and its
+   evolution should not share a table, except late in the game.
+5. **Coverage**: every Generation I–VI species is obtainable in some
+   way: wild, gift, in-game trade, egg, static encounter, or evolution
+   or breeding from an obtainable species.
+6. **Rare species and pseudo-legendaries** use 1–5% slots or appear only
+   at night. The DexNav-only hidden tables are also an option.
+7. **Time of day**: night tables are used where they add variety; not
+   every table needs a night version. See "Time-of-Day Wild Encounters"
+   in `gameplay.md`.
+8. **Separate decisions**: legendary and mythical Pokémon, starters from
+   other generations and fossils are decided separately.
+
+Workflow: the vanilla tables are reviewed species by species in Hoenn
+Pokédex order (starting with Poochyena), reducing repetition to make
+room for species from other generations. Each change is recorded in
+this document with the species, location, method and conditions.
+
 ## Species Availability (Implemented – Untested)
 
 Set in `include/config/species_enabled.h`:
