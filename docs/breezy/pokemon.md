@@ -116,6 +116,8 @@ redesigned.
   Swablu went from 40% to 21% to make room (Nuzleaf 30% after the Swablu
   change, see below). Shiftry is not found in the
   wild (unchanged).
+- Changed again: the Seedot line moved to Route 121 (see "Second
+  pass").
 
 ### Taillow
 
@@ -162,6 +164,8 @@ sea, and no longer appears while surfing.
   Bagon 5% (Lv. 10–12); Steven's room Makuhita 60%, Zubat 30%,
   Aron 10% (Lv. 6–10).
 - Kadabra and Alakazam are not found in the wild in Hoenn (unchanged).
+- Granite Cave and Route 116 changed again (Makuhita and Nincada
+  removed, see "Second pass").
 
 ### Surskit (Route 104 north)
 
@@ -175,7 +179,8 @@ Surskit had no wild source in Emerald (only trainers use it).
 - **Surskit** (surfing) on Route 104 north's pond: 64%, Lv. 10–30.
 - Route 104 north grass: Surskit 45%, Oddish 30%, Taillow 25%
   (Lv. 4–6). No Wingull (approved). Marill was 30% until the Marill
-  review; Oddish was added in the Oddish review.
+  review; Oddish was added in the Oddish review. Surskit went to 35%
+  when Skitty was added (see "Second pass").
 - Route 104 north surfing: Surskit 64%, Marill 36% (levels of the Route
   104 surf slots, Lv. 10–30). No Tentacool or Pelipper: the pond is
   fresh water.
@@ -194,7 +199,8 @@ Surskit had no wild source in Emerald (only trainers use it).
 ### Marill
 
 - **Marill** (grass) only on Route 117 (10%) and Route 120 (35%),
-  unchanged there. Removed from Route 104 south (50%), Route 104 north
+  unchanged there (changed again: removed from Route 120 and 22% on
+  Route 117, see "Second pass"). Removed from Route 104 south (50%), Route 104 north
   (30%) and Route 112 (25%).
 - Marill's surf tables are unchanged for now (Routes 102, 111, 114,
   117, 120, Petalburg City, Safari Zone Southeast and Route 104 north);
@@ -253,7 +259,8 @@ Surskit had no wild source in Emerald (only trainers use it).
 
 ### Sableye
 
-- **Sableye** only in Granite Cave (10% on B1F, 15% on B2F) and Cave of
+- **Sableye** only in Granite Cave (10% on B1F, 15% on B2F, later 10%
+  to make room for Nosepass, see "Second pass") and Cave of
   Origin 1F (100%, temporary). Removed from Victory Road B2F (35%) and
   Sky Pillar 1F, 3F and 5F (30%).
 
@@ -261,6 +268,7 @@ Surskit had no wild source in Emerald (only trainers use it).
 
 - **Machop** only on Jagged Pass (25%), unchanged. Removed from Fiery
   Path (15%).
+- Makuhita later moved to Jagged Pass too (see "Second pass").
 
 ### Meditite and Medicham
 
@@ -285,6 +293,7 @@ Neither was found in the wild before.
 
 - **Plusle** and **Minun** moved from Route 110 (Plusle 2%, Minun 15%)
   to Route 101: 10% each during the day and at night (Lv. 2–3).
+  Raised to 25% each later (see "Second pass").
 
 ### Oddish and Gloom
 
@@ -303,6 +312,7 @@ Neither was found in the wild before.
   all day), in Oddish's former slots. Budew evolves into Roselia with
   high friendship during the day. Roserade needs a Shiny Stone, which
   has no source in Hoenn yet.
+- Changed again: Budew 25%, Roselia 5% (see "Second pass").
 
 ### Gulpin and Swalot
 
@@ -399,6 +409,54 @@ Pure Incense, which has no source in Hoenn.
 - Beldum stays the gift in Steven's house (Mossdeep City). Placing it
   in the world is postponed until new areas are added.
 
+### Second pass (Nincada, Shroomish, Shuppet, Makuhita, Seedot, Plusle, Minun, Skitty, Nosepass, Route 117 and Marill)
+
+Decided after the first pass through the Hoenn Pokédex. Freed slots
+follow the temporary rule above (keeping each slot's level), except in
+Petalburg Woods, where Silcoon and Cascoon are kept equal. All rates
+are provisional and will be reviewed.
+
+- **Nincada line** moved from Route 116 to Route 120, where it appears
+  as **Ninjask** (30%, Lv. 25, in two Marill slots; Nincada evolves at
+  level 20). Nincada is obtained by breeding Ninjask, and Shedinja by
+  evolving Nincada. Route 116: Nincada's 44% went to Taillow (now 74%)
+  and Abra (now 24%).
+- **Shuppet** only in Mt. Pyre (every floor, exterior and summit,
+  unchanged). Removed from Route 121 (100%) and Route 123 (60%).
+- **Shroomish line** moved from Petalburg Woods (Shroomish 27%) to
+  Route 123, where it appears as **Breloom** (60%, Lv. 25–28, in the
+  former Shuppet slots; Shroomish evolves at level 23). Shroomish is
+  obtained by breeding Breloom. Petalburg Woods is now Wurmple 60%,
+  Silcoon 20%, Cascoon 20%.
+- **Makuhita** only on Jagged Pass (20%, Lv. 21, in a Numel slot), the
+  only Hoenn location with Machop. Removed from Granite Cave 1F (60%),
+  B1F (10%) and Steven's room (60%) and from Victory Road 1F (11%).
+  Hariyama stays in Victory Road (1F 34%, B1F 46%).
+- **Seedot line** moved to Route 121, where it appears as **Nuzleaf**
+  (100%, Lv. 25–28, temporarily the only species; Seedot evolves at
+  level 14). Removed: Seedot from Route 102 (30% day, 25% night),
+  Nuzleaf from Route 114 (30%). Seedot is obtained by breeding Nuzleaf;
+  Shiftry by evolving Nuzleaf with a Leaf Stone.
+- **Plusle and Minun** on Route 101 raised from 10% to 25% each, during
+  the day (taking Zigzagoon and Poochyena slots) and at night (taking
+  Poochyena and Zigzagoon slots).
+- **Skitty** only on Route 104 north (10%, Lv. 6, in a Surskit slot;
+  Surskit now 35%). Removed from Route 116 (2%), whose slots went to
+  Taillow (now 75%) and Abra (now 25%). Delcatty is not found in the
+  wild (unchanged).
+- **Nosepass** added to Granite Cave B2F grass (5%, Lv. 11, in a
+  Sableye slot; Sableye now 10%). It stays in the B2F Rock Smash table
+  (30%, unchanged).
+- **Route 117** rebalanced so its species have about the same chance,
+  with Volbeat equal to Illumise and Roselia rare: Budew 25%,
+  Illumise 24%, Volbeat 24% (was 1%), Marill 22%, Roselia 5% (was 30%).
+- **Marill** removed from Route 120 grass (60%); its slots went in turn
+  to Ninjask (now 70%) and Kecleon (now 30%). Marill's grass source is
+  now only Route 117; its surf tables are unchanged.
+- Results (see the table below): Route 102 has three species left
+  (Zigzagoon, Poochyena, Ralts); Granite Cave 1F and Steven's room,
+  Route 116 and Route 120 have two; Route 121 has one.
+
 ### Fishing species (deferred)
 
 Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
@@ -409,27 +467,27 @@ fishing redesign.
 
 | Location | Period | Table (levels) | Note |
 |---|---|---|---|
-| Route 101 | Day | Zigzagoon 55%, Poochyena 25%, Plusle 10%, Minun 10% (Lv. 2–3) | |
-| Route 101 | Night (new) | Poochyena 65%, Zigzagoon 15%, Plusle 10%, Minun 10% (Lv. 2–3) | |
-| Route 102 | Day | Zigzagoon 40%, Seedot 30%, Poochyena 26%, Ralts 4% (Lv. 3–4) | |
-| Route 102 | Night (new) | Poochyena 60%, Seedot 25%, Zigzagoon 11%, Ralts 4% (Lv. 3–4) | |
+| Route 101 | Day | Zigzagoon 40%, Plusle 25%, Minun 25%, Poochyena 10% (Lv. 2–3) | |
+| Route 101 | Night (new) | Poochyena 40%, Plusle 25%, Minun 25%, Zigzagoon 10% (Lv. 2–3) | |
+| Route 102 | Day | Zigzagoon 60%, Poochyena 36%, Ralts 4% (Lv. 3–4) | Temporary |
+| Route 102 | Night (new) | Poochyena 75%, Zigzagoon 21%, Ralts 4% (Lv. 3–4) | Temporary |
 | Route 103 | All day | Lotad 100% (Lv. 2–4) | Temporary; only one species left (Wingull removed, see above) |
 | Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 3–5) | |
-| Route 104 north | All day | Surskit 45%, Oddish 30%, Taillow 25% (Lv. 4–6) | New table |
+| Route 104 north | All day | Surskit 35%, Oddish 30%, Taillow 25%, Skitty 10% (Lv. 4–6) | New table |
 | Surf, Route 104 north | All day | Surskit 64%, Marill 36% (Lv. 10–30) | New table |
-| Petalburg Woods | All day | Wurmple 53%, Shroomish 27%, Silcoon 10%, Cascoon 10% (Lv. 5–6) | Temporary |
-| Route 116 | All day | Nincada 44%, Taillow 44%, Abra 10%, Skitty 2% (Lv. 6–8) | Temporary |
+| Petalburg Woods | All day | Wurmple 60%, Silcoon 20%, Cascoon 20% (Lv. 5–6) | Temporary |
+| Route 116 | All day | Taillow 75%, Abra 25% (Lv. 6–8) | Temporary; only two species |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
-| Route 117 | All day | Budew 31%, Roselia 30%, Illumise 28%, Marill 10%, Volbeat 1% (Lv. 13–14) | |
+| Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
 | Route 118 | All day | Wobbuffet 100% (Lv. 24–27) | Temporary; only one species |
-| Route 114 | All day | Lotad 31%, Nuzleaf 30%, Lombre 20%, Zangoose 10%, Seviper 9% (Lv. 15–18) | |
+| Route 114 | All day | Lotad 51%, Lombre 30%, Zangoose 10%, Seviper 9% (Lv. 15–18) | Temporary |
 | Route 115 | All day | Jigglypuff 60%, Wingull 30%, Swellow 10% (Lv. 23–26) | Temporary |
 | Route 119 | All day | Gulpin 60%, Kecleon 10%, Swalot 10%, Vigoroth 10%, Tropius 10% (Lv. 24–27) | |
-| Route 120 | All day | Marill 90%, Kecleon 10% (Lv. 25–27) | Temporary |
-| Route 121 | All day | Shuppet 100% (Lv. 25–28) | Temporary; only one species left |
-| Route 123 | All day | Shuppet 60%, Swablu 40% (Lv. 25–28) | |
+| Route 120 | All day | Ninjask 70%, Kecleon 30% (Lv. 25–27) | Temporary; only two species |
+| Route 121 | All day | Nuzleaf 100% (Lv. 25–28) | Temporary; only one species |
+| Route 123 | All day | Breloom 60%, Swablu 40% (Lv. 25–28) | Temporary |
 | Desert Underpass | All day | Ditto 100% (Lv. 35–45) | Temporary; only one species left |
-| Victory Road 1F | All day | Golbat 51%, Hariyama 33%, Makuhita 11%, Medicham 5% (Lv. 36–40) | Temporary |
+| Victory Road 1F | All day | Golbat 61%, Hariyama 34%, Medicham 5% (Lv. 36–40) | Temporary |
 | Victory Road B1F | All day | Hariyama 46%, Golbat 44%, Medicham 5%, Mawile 5% (Lv. 38–42) | Temporary |
 | Victory Road B2F | All day | Golbat 90%, Medicham 5%, Mawile 5% (Lv. 40–44) | Temporary |
 | Meteor Falls | Day | Solrock 100% | Temporary |
@@ -445,10 +503,11 @@ fishing redesign.
 | Safari Zone South, Southwest | All day | Girafarig 40%, Natu 30%, Doduo 15%, Wobbuffet 10%, Pikachu 5% (Lv. 25–29) | Temporary |
 | Safari Zone North | All day | Phanpy 60%, Natu 30%, Xatu 5%, Heracross 5% (Lv. 27–31) | Temporary |
 | Safari Zone Northwest | All day | Rhyhorn 60%, Doduo 30%, Dodrio 5%, Pinsir 5% (Lv. 27–31) | Temporary |
-| Granite Cave 1F | All day | Makuhita 60%, Zubat 30%, Geodude 10% (Lv. 6–10) | |
-| Granite Cave B1F | All day | Aron 50%, Zubat 30%, Makuhita 10%, Sableye 10% (Lv. 9–11) | |
-| Granite Cave B2F | All day | Aron 50%, Zubat 30%, Sableye 15%, Bagon 5% (Lv. 10–12) | |
-| Granite Cave, Steven's room | All day | Makuhita 60%, Zubat 30%, Aron 10% (Lv. 6–10) | |
+| Granite Cave 1F | All day | Zubat 65%, Geodude 35% (Lv. 6–10) | Temporary |
+| Granite Cave B1F | All day | Aron 55%, Zubat 35%, Sableye 10% (Lv. 9–11) | |
+| Granite Cave B2F | All day | Aron 50%, Zubat 30%, Sableye 10%, Bagon 5%, Nosepass 5% (Lv. 10–12) | |
+| Granite Cave, Steven's room | All day | Zubat 65%, Aron 35% (Lv. 6–10) | Temporary |
+| Jagged Pass | All day | Numel 35%, Machop 25%, Makuhita 20%, Spoink 20% (Lv. 20–22) | |
 | Mt. Pyre summit | All day | Shuppet 80%, Duskull 13%, Chingling 5%, Chimecho 2% (Lv. 24–30) | |
 | Mt. Pyre exterior | All day | Shuppet 61%, Vulpix 31%, Absol 8% (Lv. 25–29) | |
 | Surf, 27 locations | All day | Tentacool 100% | Temporary; see "Wingull and Pelipper" |

@@ -64,6 +64,15 @@ Each entry includes:
   species).
 - Wild Abra removed from Granite Cave (every floor); it stays on Route
   116 (10%).
+- Second pass: the Nincada line moved from Route 116 to Route 120
+  (Ninjask 30%); the Shroomish line moved from Petalburg Woods to
+  Route 123 (Breloom 60%); the Seedot line moved from Routes 102 and
+  114 to Route 121 (Nuzleaf 100%); Shuppet only in Mt. Pyre; Makuhita
+  only on Jagged Pass (20%); Plusle and Minun on Route 101 raised to
+  25% each; Skitty only on Route 104 north (10%); Nosepass added to
+  Granite Cave B2F grass (5%); Route 117 rebalanced (Volbeat equal to
+  Illumise, Roselia 5%); Marill removed from Route 120 grass. See
+  "Second pass" in `pokemon.md`.
 
 ### Gameplay — Removed
 
