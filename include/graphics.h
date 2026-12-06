@@ -1287,14 +1287,8 @@ extern const u16 gItemIconPalette_SteelTMHM[];
 extern const u16 gItemIconPalette_MysteryTMHM[];
 extern const u16 gItemIconPalette_FairyTMHM[];
 // Charms
-extern const u32 gItemIcon_OvalCharm[];
-extern const u16 gItemIconPalette_OvalCharm[];
 extern const u32 gItemIcon_ShinyCharm[];
 extern const u16 gItemIconPalette_ShinyCharm[];
-extern const u32 gItemIcon_CatchingCharm[];
-extern const u16 gItemIconPalette_CatchingCharm[];
-extern const u32 gItemIcon_ExpCharm[];
-extern const u16 gItemIconPalette_ExpCharm[];
 // Form-changing Key Items
 extern const u32 gItemIcon_RotomCatalog[];
 extern const u16 gItemIconPalette_RotomCatalog[];

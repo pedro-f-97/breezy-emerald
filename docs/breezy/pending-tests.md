@@ -219,6 +219,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Removed items: regional specialties from other regions** — in-game testing pending.
   - [ ] The game builds.
   - [ ] The Lava Cookie is still sold on Mt. Chimney and cures status in battle.
+- [ ] **Removed items: Oval, Catching and Exp. Charms** — in-game testing pending.
+  - [ ] The game builds.
+  - [ ] The Day Care still produces eggs.
+  - [ ] Catching a wild Pokémon and gaining experience still work.
 - [ ] **Item IDs renumbered** (new save required) — in-game testing pending.
   - [ ] A new game starts, saves and loads correctly; the PC's starting Potion is a Potion.
   - [ ] Items bought in a Poké Mart, picked up from the ground and received from NPCs are the right items (e.g. a ground item ball, a TM from a Gym Leader, a Berry from a tree).

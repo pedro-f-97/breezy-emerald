@@ -1420,17 +1420,8 @@ const u16 gItemIconPalette_FairyTMHM[] = INCGFX_U16("graphics/items/icon_palette
 
 // Charms
 
-const u32 gItemIcon_OvalCharm[] = INCGFX_U32("graphics/items/icons/oval_charm.png", ".4bpp.smol");
-const u16 gItemIconPalette_OvalCharm[] = INCGFX_U16("graphics/items/icon_palettes/oval_charm.pal", ".gbapal");
-
 const u32 gItemIcon_ShinyCharm[] = INCGFX_U32("graphics/items/icons/shiny_charm.png", ".4bpp.smol");
 const u16 gItemIconPalette_ShinyCharm[] = INCGFX_U16("graphics/items/icon_palettes/shiny_charm.pal", ".gbapal");
-
-const u32 gItemIcon_CatchingCharm[] = INCGFX_U32("graphics/items/icons/catching_charm.png", ".4bpp.smol");
-const u16 gItemIconPalette_CatchingCharm[] = INCGFX_U16("graphics/items/icon_palettes/catching_charm.pal", ".gbapal");
-
-const u32 gItemIcon_ExpCharm[] = INCGFX_U32("graphics/items/icons/exp_charm.png", ".4bpp.smol");
-const u16 gItemIconPalette_ExpCharm[] = INCGFX_U16("graphics/items/icon_palettes/exp_charm.pal", ".gbapal");
 
 // Form-changing Key Items
 

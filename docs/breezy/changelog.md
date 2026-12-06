@@ -68,6 +68,8 @@ Each entry includes:
   Candy Bar, Old Gateau, Casteliacone, Lumiose Galette, Shalour Sable,
   Big Malasada) were removed; the Lava Cookie is kept. See
   `gameplay.md`.
+- The Oval Charm, Catching Charm and Exp. Charm were removed, with
+  their effects; the Shiny Charm is kept. See `gameplay.md`.
 
 ### World — Modified
 

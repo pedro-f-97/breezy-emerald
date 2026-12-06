@@ -640,10 +640,7 @@ enum __attribute__((packed)) Item
     // end of this enum, because TM101-TM300 are declared after the other items.
 
     // Charms
-    ITEM_OVAL_CHARM = 601,
     ITEM_SHINY_CHARM = 602,
-    ITEM_CATCHING_CHARM = 603,
-    ITEM_EXP_CHARM = 604,
 
     // Form-changing Key Items
     ITEM_ROTOM_CATALOG = 605,

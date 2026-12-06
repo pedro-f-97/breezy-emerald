@@ -33,7 +33,6 @@
 
 static void SetInitialEggData(struct Pokemon *mon, enum Species species, struct DayCare *daycare);
 static void DaycarePrintMonInfo(u8 windowId, u32 daycareSlotId, u8 y);
-static u8 ModifyBreedingScoreForOvalCharm(u8 score);
 static bool32 IsEggPending(struct DayCare *daycare);
 static void AlterEggSpeciesWithIncenseItem(enum Species *species, struct DayCare *daycare);
 
@@ -1010,7 +1009,7 @@ static void _IncrementDaycareSteps(struct DayCare *daycare)
 
     if ((daycare->mons[1].steps & 0xFF) == 0xFF)
     {
-        u8 compatibility = ModifyBreedingScoreForOvalCharm(GetDaycareCompatibilityScore(daycare));
+        u8 compatibility = GetDaycareCompatibilityScore(daycare);
         if (RandomPercentage(RNG_DAYCARE_MAKE_EGG, compatibility))
             _TriggerPendingDaycareEgg(daycare);
     }
@@ -1416,24 +1415,6 @@ void ChooseSendDaycareMon(void)
 {
     ChooseMonForDaycare();
     gMain.savedCallback = CB2_ReturnToField;
-}
-
-static u8 ModifyBreedingScoreForOvalCharm(u8 score)
-{
-    if (CheckBagHasItem(ITEM_OVAL_CHARM, 1))
-    {
-        switch (score)
-        {
-        case 20:
-            return 40;
-        case 50:
-            return 80;
-        case 70:
-            return 88;
-        }
-    }
-
-    return score;
 }
 
 // Route 5 Daycare
