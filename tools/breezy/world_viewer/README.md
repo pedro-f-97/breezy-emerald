@@ -3,8 +3,7 @@
 A clickable Hoenn region map that shows, for every town, route, cave and
 other place, the Pokémon and items found there (towns and routes are
 clickable cells; caves and other places are round markers inside the
-cell of the route they are on, dark blue for underwater areas; Route 104's north part, which has its own
-wild encounter tables, is its own cell, "Route 104 North"), and three lists (Pokémon,
+cell of the route they are on, dark blue for underwater areas), and three lists (Pokémon,
 TMs & HMs, items) where everything already placed in the game is greyed
 out and everything still missing stands out. It is a planning aid for
 distributing Pokémon, TMs and items across the world.
@@ -56,7 +55,7 @@ Republish all five files from `build/world_viewer/` after regenerating.
 | Region map image | `graphics/pokenav/region_map/map.png` + `map.bin` |
 | Map areas | `src/data/region_map/region_map_layout.h`, `region_map_sections.json` |
 | Maps and their area | `data/maps/*/map.json` (Hoenn maps only) |
-| Wild Pokémon | `src/data/wild_encounters.json` (`gWildMonHeaders`): grass, surfing, Rock Smash, Old/Good/Super Rod, with summed slot rates; night tables (`base_label` ending in `_Night` or `_Evening`) are shown separately, marked "night"; maps the game splits in two (`SPLIT_MAPS` in `generate.py`, currently Route 104) are shown as two locations: the tables whose `base_label` ends in the split's suffix (`_North`) go to the north location |
+| Wild Pokémon | `src/data/wild_encounters.json` (`gWildMonHeaders`): grass, surfing, Rock Smash, Old/Good/Super Rod, with summed slot rates; night tables (`base_label` ending in `_Night` or `_Evening`) are shown separately, marked "night"; maps whose top rows use their own tables can be shown as two locations (`SPLIT_MAPS` in `generate.py`; none at the moment) |
 | Items on the ground / hidden | `map.json` objects using `Common_EventScript_FindItem` (a `HIDDEN` flag marks hidden ones) and `hidden_item` background events |
 | Berry trees | `map.json` berry tree objects + `setberrytree` in `data/scripts/new_game.inc` |
 | Gifts, shops, trades, eggs, static encounters | `giveitem`, `finditem`, `giveitem_msg`, `pokemart` lists, `givemon`, `giveegg`, `setwildbattle`, `seteventmon` and `ingame_trade` (`src/data/trade.h`) in each map's `scripts.inc`, plus shared scripts in `data/scripts/` attributed to the maps that call them |

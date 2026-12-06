@@ -4,7 +4,7 @@
   "layout": "LAYOUT_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
   "music": "MUS_PETALBURG",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ROUTE_104",
+  "region_map_section": "MAPSEC_RUSTBORO_POND",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
@@ -61,15 +61,15 @@
       "x": 2,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_ROUTE104",
-      "dest_warp_id": "1"
+      "dest_map": "MAP_RUSTBORO_POND",
+      "dest_warp_id": "0"
     },
     {
       "x": 3,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_ROUTE104",
-      "dest_warp_id": "1"
+      "dest_map": "MAP_RUSTBORO_POND",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

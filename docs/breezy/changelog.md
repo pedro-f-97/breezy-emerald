@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-06
 
+### World — Added
+
+- Rustboro Pond: the north part of Route 104 (the Pretty Petal Flower
+  Shop and its pond) is now a map of its own, with its own region map
+  section and name ("RUSTBORO POND"); tiles, events and wild encounters
+  unchanged. Route 104 keeps the south part. See "Rustboro Pond" in
+  `world.md`.
+
 ### Pokémon — Modified
 
 - Wild Poochyena only on Routes 101 and 102, more common at night (new

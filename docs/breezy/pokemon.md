@@ -170,6 +170,8 @@ sea, and no longer appears while surfing.
 ### Surskit (Route 104 north)
 
 Surskit had no wild source in Emerald (only trainers use it).
+Route 104 north is now its own map, **Rustboro Pond** (see `world.md`);
+the notes below keep the old name.
 
 - **Route 104 north** now has its own encounter tables (see
   "Route 104 → Wild encounter areas" in `world.md`): the part north of
@@ -473,8 +475,8 @@ fishing redesign.
 | Route 102 | Night (new) | Poochyena 75%, Zigzagoon 21%, Ralts 4% (Lv. 3–4) | Temporary |
 | Route 103 | All day | Lotad 100% (Lv. 2–4) | Temporary; only one species left (Wingull removed, see above) |
 | Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 3–5) | |
-| Route 104 north | All day | Surskit 35%, Oddish 30%, Taillow 25%, Skitty 10% (Lv. 4–6) | New table |
-| Surf, Route 104 north | All day | Surskit 64%, Marill 36% (Lv. 10–30) | New table |
+| Rustboro Pond (former Route 104 north) | All day | Surskit 35%, Oddish 30%, Taillow 25%, Skitty 10% (Lv. 4–6) | `gRustboroPond` |
+| Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
 | Petalburg Woods | All day | Wurmple 60%, Silcoon 20%, Cascoon 20% (Lv. 5–6) | Temporary |
 | Route 116 | All day | Taillow 75%, Abra 25% (Lv. 6–8) | Temporary; only two species |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |

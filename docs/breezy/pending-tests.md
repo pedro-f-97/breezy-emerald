@@ -58,12 +58,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The DexNav GUI shows `SEARCH LEVEL --------`.
   - ✅ The search window shows no search level line.
 - [ ] **DexNav — unregister with R** — in-game testing pending.
-- [ ] **Route 104 north encounter area** — in-game testing pending.
-  - [ ] In the grass north of Petalburg Woods (near the Pretty Petal Flower Shop), Surskit, Oddish, Taillow and Skitty appear, and no Wingull.
-  - [ ] Surfing on the pond near the flower shop finds Surskit and Marill; surfing in the sea south of Petalburg Woods finds Tentacool and Pelipper.
-  - [ ] In the grass south of Petalburg Woods, Taillow and Wingull appear, and no Surskit.
-  - [ ] The DexNav shows Surskit in the north part and not in the south part.
-  - [ ] Fishing in the north pond still works (Magikarp).
+- [ ] **Rustboro Pond (Route 104 north split)** (new game recommended) — in-game testing pending.
+  - [ ] Walking south from Rustboro City enters Rustboro Pond: the map name popup shows "RUSTBORO POND" and the view across the border looks as before.
+  - [ ] The Pretty Petal Flower Shop door, and leaving the shop, work; inside, the popup shows "RUSTBORO POND".
+  - [ ] Petalburg Woods: the north exit leads to Rustboro Pond, the south exits to Route 104; entering the woods from each side lands at the right entrance.
+  - [ ] Route 104 ↔ Petalburg City and Route 104 ↔ Route 105 still connect seamlessly.
+  - [ ] Haley, Winston, Gina & Mia and Ivan battle as before; the Chesto Berry woman, the White Herb florist (after the third badge) and the Bullet Seed boy give their items; the berry trees and items are there.
+  - [ ] Haley's and Winston's rematches work (PokéNav), and they show Rustboro Pond as their location.
+  - [ ] Mr. Briney: sailing from his cottage to Dewford and back still works; after returning, the player appears in front of the cottage. The rival on Route 104 appears at the cottage after registering them.
+  - [ ] Grass on Rustboro Pond: Surskit, Oddish, Taillow and Skitty, no Wingull; surfing on the pond: Surskit and Marill; fishing works.
+  - [ ] Grass on Route 104: Taillow, Oddish and Wingull, no Surskit; surfing in the sea: Tentacool and Pelipper.
+  - [ ] The DexNav shows the right species on each map; the Pokédex area screen highlights the Rustboro Pond cell for Surskit and the Route 104 cells for Wingull.
+  - [ ] Region map and PokéNav: the cell next to Rustboro City is "RUSTBORO POND" (landmark: Pretty Petal Flower Shop); the two cells below are "ROUTE 104" (Petalburg Woods, Mr. Briney's Cottage).
+  - [ ] A Pokémon caught on Rustboro Pond shows "RUSTBORO POND" as its met location.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).

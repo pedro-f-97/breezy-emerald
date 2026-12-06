@@ -38,22 +38,16 @@ ICON_COLS = 32
 warnings = []
 
 
-# Maps the game splits in two (see GetCurrentMapWildMonHeaderId in
-# src/wild_encounter.c). The viewer shows the part above row max_y as its
-# own location: wild tables whose base_label ends in suffix, objects above
-# max_y, map scripts run by those objects, and the maps listed in `maps`.
-SPLIT_MAPS = {
-    'MAP_ROUTE104': {
-        'max_y': 34,  # ROUTE104_NORTH_MAX_Y
-        'suffix': '_North',
-        'id': 'MAP_ROUTE104_NORTH',
-        'map_name': 'Route104_North',
-        'section': 'MAPSEC_ROUTE_104_NORTH',
-        'name': 'Route 104 North',
-        'cells': [[0, 7]],
-        'maps': ['MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP'],
-    },
-}
+# Maps the game splits in two (a map whose top rows use their own wild
+# tables). The viewer shows the part above row max_y as its own location:
+# wild tables whose base_label ends in suffix, objects above max_y, map
+# scripts run by those objects, and the maps listed in `maps`. None at the
+# moment: Route 104's north part, the first such case, is now a map of its
+# own (Rustboro Pond). Entry format:
+#   'MAP_X': {'max_y': 34, 'suffix': '_North', 'id': 'MAP_X_NORTH',
+#             'map_name': 'X_North', 'section': 'MAPSEC_X_NORTH',
+#             'name': 'X North', 'cells': [[0, 7]], 'maps': [...]},
+SPLIT_MAPS = {}
 
 def rel(*p):
     return os.path.join(ROOT, *p)

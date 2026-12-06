@@ -746,8 +746,8 @@
           }
         },
         {
-          "map": "MAP_ROUTE104",
-          "base_label": "gRoute104_North",
+          "map": "MAP_RUSTBORO_POND",
+          "base_label": "gRustboroPond",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [

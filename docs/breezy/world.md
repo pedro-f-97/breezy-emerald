@@ -250,37 +250,66 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   clock-setting part of `PlayersHouse_2F_EventScript_WallClock` are
   kept but can no longer be reached in a new game.
 
-## Route 104
+## Rustboro Pond (former Route 104 north)
 
-### Wild encounter areas (Implemented – Untested)
+### Separate map (Implemented – Untested)
 
-Route 104 is one map, but its north part (north of Petalburg Woods: the
-Pretty Petal Flower Shop and its pond) can only be reached through
-Petalburg Woods or from Rustboro City. It now has its own wild
-encounter tables:
+The part of Route 104 north of Petalburg Woods (the Pretty Petal Flower
+Shop and its pond), reachable only through Petalburg Woods or from
+Rustboro City, is now a map of its own, **Rustboro Pond**. The split is
+technical: the tiles, events and wild encounters are the same as before;
+redesigning the map is a separate step.
 
-- `gRoute104_North` in `src/data/wild_encounters.json`, stored right
-  after `gRoute104`, so the generated `gWildMonHeaders` has the two
-  Route 104 headers next to each other.
-- `GetCurrentMapWildMonHeaderId` (`src/wild_encounter.c`) returns the
-  next header when the player is on Route 104 above row
-  `ROUTE104_NORTH_MAX_Y` (34). Petalburg Woods' north exits are on row
-  30 and its south exits on row 38; rows 31–37 are not walkable. This
-  follows the way the Altering Cave picks one of several consecutive
-  headers.
-- Wild battles, fishing, surfing and the DexNav all use this function,
-  so they follow the split. The Pokédex area screen shows both tables
-  under Route 104. Match call (trainers describing wild Pokémon on their
-  route) still uses the first (south) table.
-- Tables: see "Surskit (Route 104 north)" in `pokemon.md`.
-- World viewer: the north part is a location of its own, "Route 104
-  North", on the region map cell next to Rustboro City (the other two
-  Route 104 cells stay "Route 104"). It holds the `_North` wild tables,
-  the items and berry trees above row 34, the gifts of the people there
-  (Chesto Berry, White Herb, TM09 Bullet Seed) and the Pretty Petal
-  Flower Shop. This is only how the viewer shows it (`SPLIT_MAPS` in
-  `tools/breezy/world_viewer/generate.py`); in the game it is still the
-  Route 104 map.
+- **Maps and layouts:** new map `MAP_RUSTBORO_POND`
+  (`data/maps/RustboroPond/`, appended to `gMapGroup_TownsAndRoutes`)
+  with layout `LAYOUT_RUSTBORO_POND` (40×34, appended to
+  `data/layouts/layouts.json`): rows 0–33 of the old Route 104 layout.
+  Route 104 (`MAP_ROUTE104`, `LAYOUT_ROUTE104`) keeps rows 34–79
+  (40×46), so every south coordinate moved up by 34 rows. Same tilesets,
+  music (`MUS_ROUTE104`) and weather.
+- **Connections:** Rustboro City ↔ Rustboro Pond (was Route 104);
+  Rustboro Pond ↔ Route 104 (full width, so the view across the border
+  looks as before); Route 104 ↔ Route 105 (unchanged); Route 104 ↔
+  Petalburg City offset 16 (was 50; −16 from Petalburg City).
+- **Warps:** Rustboro Pond has the flower shop door (warp 0) and
+  Petalburg Woods' north entrance (warps 1–2); Route 104 keeps Mr.
+  Briney's cottage (warp 0) and Petalburg Woods' south entrances
+  (warps 1–4). The warps of Petalburg Woods and of the flower shop point
+  to the new ids. Mr. Briney's cottage exit after sailing back
+  (`warp MAP_ROUTE104, 13, 17`, was 13, 51) and the rival's position
+  (`setobjectxyperm LOCALID_ROUTE104_RIVAL, 17, 18`, was 17, 52) were
+  moved up by 34 rows.
+- **Events moved to Rustboro Pond** (scripts moved from
+  `data/maps/Route104/scripts.inc` to `data/maps/RustboroPond/scripts.inc`
+  and renamed from `Route104_` to `RustboroPond_`; trainer and berry
+  texts in `data/text/` keep their `Route104_Text_` names): trainers
+  Haley, Winston, Gina & Mia and Ivan; the Chesto Berry woman, the
+  White Herb florist (shown/hidden by Rustboro Pond's
+  `OnTransition`) and the TM09 Bullet Seed boy; the north berry trees
+  and items; the Rustboro route sign, the flower shop sign and the
+  double battle trainer tips sign. Haley's and Winston's rematches are
+  now tied to `MAP_RUSTBORO_POND` (`src/battle_setup.c`).
+- **Region map:** new section `MAPSEC_RUSTBORO_POND`, name
+  "RUSTBORO POND", appended after `MAPSEC_TRAINER_HILL` in
+  `src/data/region_map/region_map_sections.json` (no existing section
+  is renumbered), on the cell next to Rustboro City (x 0, y 7); Route 104
+  keeps the two cells below (y 8–9). Added to the region map layout,
+  `sMapHealLocations` in `src/region_map.c` (used by Fly; no heal location), the map name popup
+  themes (`src/map_name_popup.c`, wood) and the landmarks
+  (`src/landmark.c`: the flower shop is a Rustboro Pond landmark;
+  Petalburg Woods and Mr. Briney's cottage stay on Route 104). The
+  Pretty Petal Flower Shop interior uses the new section. Map name
+  popup, region map, Pokédex area screen and met location show
+  "RUSTBORO POND".
+- **Wild encounters:** the table formerly called `gRoute104_North` is
+  now `gRustboroPond`, assigned to `MAP_RUSTBORO_POND`. The special case
+  in `GetCurrentMapWildMonHeaderId` (`src/wild_encounter.c`,
+  `ROUTE104_NORTH_MAX_Y`) was removed. Tables: see "Current tables" in
+  `pokemon.md`.
+- **World viewer:** Rustboro Pond is a normal map now; the viewer's
+  `SPLIT_MAPS` is empty.
+- **Saves** from earlier builds standing on Route 104 load at the old
+  coordinates of the shortened map; a new game is recommended.
 
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 
