@@ -59,7 +59,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The search window shows no search level line.
 - [ ] **DexNav — unregister with R** — in-game testing pending.
 - [ ] **Route 104 north encounter area** — in-game testing pending.
-  - [ ] In the grass north of Petalburg Woods (near the Pretty Petal Flower Shop), Surskit and Taillow appear, and no Wingull.
+  - [ ] In the grass north of Petalburg Woods (near the Pretty Petal Flower Shop), Surskit, Oddish, Taillow and Skitty appear, and no Wingull.
   - [ ] Surfing on the pond near the flower shop finds Surskit and Marill; surfing in the sea south of Petalburg Woods finds Tentacool and Pelipper.
   - [ ] In the grass south of Petalburg Woods, Taillow and Wingull appear, and no Surskit.
   - [ ] The DexNav shows Surskit in the north part and not in the south part.
@@ -68,6 +68,26 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
   - [ ] The Good Rod still works elsewhere (for example Route 118: Magikarp, Tentacool, rarely Carvanha).
+- [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in "Current tables of the changed locations" in `pokemon.md`; water tables are not part of this change.
+  - [ ] Route 101: Zigzagoon, Plusle, Minun and Poochyena appear; Plusle and Minun are common (about 1 in 4 each), day and night.
+  - [ ] Route 102: only Zigzagoon, Poochyena and (rarely) Ralts; no Seedot or Wurmple.
+  - [ ] Route 103: only Lotad.
+  - [ ] Petalburg Woods: only Wurmple, Silcoon and Cascoon; no Shroomish, Slakoth or Taillow.
+  - [ ] Route 116: only Taillow and Abra; no Nincada, Skitty or Whismur.
+  - [ ] Granite Cave: 1F Zubat and Geodude; B1F Aron, Zubat and Sableye; B2F Aron, Zubat, Sableye, rarely Bagon and Nosepass (grass), Geodude and Nosepass (Rock Smash); no Makuhita or Abra on any floor.
+  - [ ] Rusturf Tunnel: only Whismur.
+  - [ ] Route 117: Budew, Illumise, Volbeat and Marill about equally common; Roselia rare.
+  - [ ] Route 113: Spinda, Meditite and rarely Skarmory; no Slugma.
+  - [ ] Jagged Pass: Numel, Machop, Makuhita and Spoink.
+  - [ ] Route 114: Lotad, Lombre, Zangoose and Seviper; no Nuzleaf.
+  - [ ] Route 118: only Wobbuffet. Route 119: Gulpin, Kecleon, Swalot, Vigoroth and Tropius.
+  - [ ] Route 120: only Ninjask and Kecleon; no Marill in the grass.
+  - [ ] Route 121: only Nuzleaf. Route 123: Breloom and Swablu; no Shuppet on either.
+  - [ ] Mt. Pyre: Shuppet on every floor; Duskull on 4F–6F and the summit; Chingling and Chimecho at the summit; Vulpix and Absol outside.
+  - [ ] Meteor Falls (every room, grass): Solrock from 06:00 to 19:00, Lunatone from 19:00 to 06:00.
+  - [ ] Victory Road: Golbat, Hariyama and Medicham on 1F; Mawile on B1F and B2F; no Makuhita, Aron, Lairon or Zubat.
+  - [ ] Seafloor Cavern and the Cave of Origin entrance have no walking encounters.
+  - [ ] The DexNav and the Pokédex area screen match the species above (for example, Nincada and Shroomish show no area).
 - [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
   - [ ] During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
   - [ ] Fishing, surfing and Rock Smash still find Pokémon at night.

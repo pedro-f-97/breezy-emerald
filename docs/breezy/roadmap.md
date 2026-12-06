@@ -50,7 +50,7 @@ Approved objectives and current implementation status.
 
 | Area | Status | Notes |
 |------|--------|-------|
-| Wild Encounters (all routes/areas) | Planned | Redesign encounter tables |
+| Wild Encounters (all routes/areas) | In Progress | Grass, cave and Rock Smash tables reviewed species by species in Hoenn Pokédex order (first pass up to Beldum, then a second pass); many tables are still temporary or have few species, and species from other generations are not placed yet. Water, fishing and Dive tables, legendaries, fossils, other-generation starters and the Safari Zone are deferred (see `pokemon.md`) |
 | New Hoenn Regional Pokédex | Planned | Rebuild the Hoenn Pokédex with the Gen I–VI species available in Hoenn, numbered consecutively, as part of the wild encounter redesign. The National Pokédex keeps the official numbers |
 | In-Game Trades and Fossils | Planned | Expanded to provide Pokémon from other generations |
 | TM Availability (TM51–TM300) | Planned | Place the new TMs without a source (all except TM70 and TM92) in the world and in shops (locations not yet defined; to be decided while looking at the maps, spread out so they do not pile up) |
