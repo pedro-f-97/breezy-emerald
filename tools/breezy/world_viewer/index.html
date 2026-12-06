@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breezy Emerald World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday working tool for planning a ROM hack's world
+   IDEA the PokéNav region map: the in-game Hoenn map you tap to see what lives where
+   PICTURE the real pixel region map, large, with clickable areas and highlighted sources
+   COLOUR emerald green chrome, white ground, map sea blue, marker red for what is missing
+   TYPE Pixelify Sans for titles and figures + Inter for text
+   LAYOUT laptop: map left, location panel right, lists below; phone: map, panel, lists stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1411);--ink:light-dark(#13231b,#e6efe9);--soft:light-dark(#5d6f65,#9db1a6);--line:light-dark(#dfe7e2,#24332c);--panel:light-dark(#f4f8f5,#141e19);--em:#0a7d4f;--em2:light-dark(#d9f0e4,#173a2a);--red:#e2462e;--sea:#86b6f2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.px{font-family:"Pixelify Sans",Inter,sans-serif;letter-spacing:-.01em}
+button,select,input{font:inherit;color:inherit}
+header{background:var(--em);color:#fff;padding:18px max(4vw,16px) 16px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
+header h1{margin:0;font-size:clamp(28px,4vw,40px);line-height:1.05;font-weight:700}
+header p{margin:4px 0 0;opacity:.85;font-size:13px}
+.tot{display:flex;gap:10px;flex-wrap:wrap}
+.tot>div{background:rgba(255,255,255,.12);border-radius:10px;padding:6px 12px;min-width:120px}
+.tot b{font:700 22px "Pixelify Sans",sans-serif;display:block;line-height:1.1;white-space:nowrap}
+.tot span{font-size:12px;opacity:.85}
+.meter{height:5px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:5px;overflow:hidden}
+.meter i{display:block;height:100%;background:#fff}
+main{padding:20px max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;max-width:1500px;margin:0 auto}
+.mapbox{background:var(--sea);border-radius:14px;padding:10px;align-self:start;position:sticky;top:12px}
+.map{position:relative;aspect-ratio:3/2;width:100%}
+.map img{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;border-radius:6px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map .c{fill:transparent;stroke:transparent;cursor:pointer}
+.map g:hover .c{fill:rgba(255,255,255,.35);stroke:#fff;stroke-width:.6}
+.map g.place .c{stroke-dasharray:1.2 .8}
+.map g.sel .c{fill:rgba(255,255,255,.55);stroke:#13231b;stroke-width:.9}
+.map g.hl .c{fill:rgba(226,70,46,.62);stroke:#fff;stroke-width:.7}
+.tip{position:absolute;pointer-events:none;background:#13231b;color:#fff;font-size:12px;padding:3px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);display:none}
+.off{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.off button,.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
+.off button.hl{background:var(--red);color:#fff;border-color:var(--red)}
+.off span{color:#13231b;font-size:12px;align-self:center;opacity:.8}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;max-height:calc(100svh - 24px);overflow:auto;position:sticky;top:12px;align-self:start}
+.panel h2{margin:0;font-size:28px;line-height:1.1}
+.sub{color:var(--soft);font-size:13px;margin:2px 0 10px}
+.panel h3{font-size:17px;margin:18px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+.panel h4{margin:10px 0 4px;font-size:12px;color:var(--soft);font-weight:600;text-transform:capitalize}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px;align-items:center;padding:2px 0}
+.row.lk{cursor:pointer;border-radius:8px}
+.row.lk:hover{background:var(--em2)}
+.row .r{font-variant-numeric:tabular-nums;color:var(--soft);font-size:13px;white-space:nowrap;text-align:right}
+.tag{display:inline-block;font-size:11px;border-radius:5px;padding:1px 6px;background:var(--em2);color:var(--ink);white-space:nowrap}
+.tag.m{background:var(--red);color:#fff}
+.ico{width:32px;height:32px;background-image:url(pokemon_icons.png);image-rendering:pixelated;flex:none}
+.iti{width:24px;height:24px;background-image:url(item_icons.png);image-rendering:pixelated;margin:4px;flex:none}
+.disc{width:22px;height:22px;border-radius:50%;margin:5px;border:3px solid rgba(0,0,0,.18);flex:none}
+.empty{color:var(--soft);font-size:14px;margin:8px 0}
+.lists{max-width:1500px;margin:0 auto;padding:4px max(4vw,16px) 40px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.bar h2{margin:0 12px 0 0;font-size:26px}
+.chip[aria-pressed=true]{background:var(--em);color:#fff;border-color:var(--em)}
+.bar input,.bar select{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:7px 12px;min-height:38px;font-size:16px}
+.bar input{flex:1 1 200px;max-width:320px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--bg);padding:7px 12px;min-height:38px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+section.l{margin-top:18px}
+section.l h3{font-size:20px;margin:0 0 8px}
+section.l h3 small{font:400 13px Inter,sans-serif;color:var(--soft);margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.card{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:3px 8px 3px 4px;cursor:pointer;background:var(--bg);text-align:left;min-height:42px}
+.card:hover{border-color:var(--em)}
+.card.miss{border-color:color-mix(in srgb,var(--red) 55%,var(--line))}
+.card.have{opacity:.42}
+.card.have .ico,.card.have .iti,.card.have .disc{filter:grayscale(1)}
+.card.have:hover{opacity:.9}
+.card .n{font-size:13px;line-height:1.2;overflow:hidden;text-overflow:ellipsis}
+.card .d{font-size:11px;color:var(--soft);display:block}
+.card.sel{outline:2px solid var(--em);opacity:1}
+footer{color:var(--soft);font-size:13px;padding:0 max(4vw,16px) 30px;max-width:1500px;margin:0 auto}
+footer details{margin-top:6px}
+.warn{background:#fff3cd;color:#5c4400;border-radius:8px;padding:6px 10px;display:inline-block;margin-top:6px}
+#loading{padding:40px max(4vw,16px);font-size:16px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}.mapbox,.panel{position:static;max-height:none}}
+@media(prefers-reduced-motion:no-preference){.map g.hl .c{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{fill:rgba(226,70,46,.35)}}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Breezy Emerald world</h1><p id="gen">Reading the game data…</p></div>
+  <div class="tot" id="tot"></div>
+</header>
+<div id="loading">Loading data.json…</div>
+<main id="main" hidden>
+  <div>
+    <div class="mapbox">
+      <div class="map" id="map"><img src="map.png" alt="Hoenn region map"><svg id="svg" viewBox="0 0 240 160"></svg><div class="tip" id="tip"></div></div>
+      <div class="off" id="off"></div>
+    </div>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</main>
+<div class="lists" id="lists" hidden>
+  <div class="bar">
+    <h2>What is placed</h2>
+    <button class="chip" id="t-mon" aria-pressed="true">Pokémon</button>
+    <button class="chip" id="t-tm" aria-pressed="true">TMs &amp; HMs</button>
+    <button class="chip" id="t-item" aria-pressed="false">Items</button>
+  </div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search name, number or move" aria-label="Search">
+    <div class="seg" id="seg"><button data-f="all" aria-pressed="true">All</button><button data-f="miss" aria-pressed="false">Missing</button><button data-f="have" aria-pressed="false">Placed</button></div>
+    <select id="pocket" aria-label="Item pocket"><option value="">All pockets</option></select>
+  </div>
+  <div id="out"></div>
+</div>
+<footer id="foot"></footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'old rod':'Old Rod', 'good rod':'Good Rod', 'super rod':'Super Rod',
+  gift:'Gift', static:'Static encounter', trade:'In-game trade', egg:'Egg', roaming:'Roaming', ground:'On the ground', hidden:'Hidden',
+  found:'Found', shop:'Shop', 'berry tree':'Berry tree', pickup:'Pickup', frontier:'Frontier exchange', 'wild held':'Held by wild Pokémon'};
+const TYPE = {Normal:'#a8a77a',Fire:'#ee8130',Water:'#6390f0',Electric:'#f7d02c',Grass:'#7ac74c',Ice:'#96d9d6',Fighting:'#c22e28',Poison:'#a33ea1',Ground:'#e2bf65',Flying:'#a98ff3',Psychic:'#f95587',Bug:'#a6b91a',Rock:'#b6a136',Ghost:'#735797',Dragon:'#6f35fc',Dark:'#705746',Steel:'#b7b7ce',Fairy:'#d685ad'};
+let D, LOC = {}, sel = null, show = {mon:true, tm:true, item:false}, filt = 'all';
+const pos = (i, s) => `background-position:-${(i % 32) * s}px -${Math.floor(i / 32) * s}px`;
+const monIco = id => { const i = D.mon_icons[id]; return i == null ? '<span class="ico"></span>' : `<span class="ico" style="${pos(i, 32)}"></span>`; };
+const itemIco = id => { const i = D.item_icons[id]; return i == null ? '<span class="iti"></span>' : `<span class="iti" style="${pos(i, 24)}"></span>`; };
+const tmIco = t => `<span class="disc" style="background:${TYPE[t.type] || '#999'}"></span>`;
+const monName = id => D.species[id]?.name ?? id;
+const itemName = id => D.item_names[id] ?? id;
+const shortMap = (map, loc) => { const n = map.startsWith(loc.name) ? map.slice(loc.name.length).trim() : map; return n || 'Outside'; };
+
+async function load() {
+  const res = await fetch('data.json');
+  const total = +res.headers.get('Content-Length') || 0;
+  const reader = res.body.getReader(); const parts = []; let got = 0;
+  for (;;) { const {done, value} = await reader.read(); if (done) break; parts.push(value); got += value.length;
+    $('loading').textContent = `Loading data.json… ${(got / 1024).toFixed(0)} KB${total ? ' of ' + (total / 1024).toFixed(0) + ' KB' : ''}`; }
+  const buf = new Uint8Array(got); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+function header() {
+  const g = D.generated;
+  $('gen').textContent = `Game state at commit ${g.commit} · generated ${g.at}`;
+  const n = (arr, f) => [arr.filter(f).length, arr.length];
+  const t = [['Pokémon obtainable', n(D.pokedex, p => p.status !== 'missing')], ['TMs & HMs placed', n(D.tms, t => t.where.length)], ['Items placed', n(D.items, i => i.where.length)]];
+  $('tot').innerHTML = t.map(([l, [a, b]]) => `<div><b>${a} / ${b}</b><span>${esc(l)}</span><div class="meter"><i style="width:${(100 * a / b).toFixed(1)}%"></i></div></div>`).join('');
+}
+
+function drawMap() {
+  const [ox, oy] = D.map.origin, c = D.map.cell;
+  const locs = D.locations.filter(l => l.cells.length);
+  const order = [...locs.filter(l => l.grid), ...locs.filter(l => !l.grid)];
+  $('svg').innerHTML = order.map(l => `<g data-loc="${esc(l.id)}" class="${l.grid ? '' : 'place'}">${l.cells.map(([x, y]) => {
+    const ins = l.grid ? 0 : 1.6;
+    return `<rect class="c" x="${(x + ox) * c + ins}" y="${(y + oy) * c + ins}" width="${c - 2 * ins}" height="${c - 2 * ins}" rx="${l.grid ? 0 : 1}"/>`; }).join('')}<title>${esc(l.name)}</title></g>`).join('');
+  const off = D.locations.filter(l => !l.cells.length && l.maps.length);
+  $('off').innerHTML = off.length ? `<span>Not on the region map:</span>` + off.map(l => `<button data-loc="${esc(l.id)}">${esc(l.name)}</button>`).join('') : '';
+}
+
+function highlight(locIds) {
+  for (const g of $('svg').querySelectorAll('g')) { g.classList.toggle('hl', locIds.has(g.dataset.loc)); g.classList.toggle('sel', sel?.k === 'loc' && sel.id === g.dataset.loc); }
+  for (const b of $('off').querySelectorAll('button')) b.classList.toggle('hl', locIds.has(b.dataset.loc) || (sel?.k === 'loc' && sel.id === b.dataset.loc));
+}
+
+function locPanel(l) {
+  const sp = new Set(), it = new Set();
+  for (const m of l.maps) { Object.values(m.wild).flat().forEach(t => sp.add(t.species)); m.mons.forEach(e => sp.add(e.species)); m.items.forEach(e => it.add(e.item)); }
+  let h = `<h2>${esc(l.name)}</h2><p class="sub">${esc(l.kind === 'city' ? 'Town or city' : l.kind === 'route' ? 'Route' : 'Place')} · ${sp.size} Pokémon species · ${it.size} items</p>`;
+  if (!l.maps.length) return h + '<p class="empty">Nothing is placed here yet.</p>';
+  for (const m of l.maps) {
+    h += `<h3>${esc(shortMap(m.name, l))}</h3>`;
+    for (const [method, tab] of Object.entries(m.wild)) {
+      h += `<h4>${esc(HOW[method] || method)}</h4>` + tab.map(t => `<div class="row lk" data-mon="${esc(t.species)}">${monIco(t.species)}<span>${esc(monName(t.species))}</span><span class="r">Lv. ${t.min === t.max ? t.min : t.min + '–' + t.max} · ${t.rate}%</span></div>`).join('');
+    }
+    if (m.mons.length) h += '<h4>Other Pokémon</h4>' + m.mons.map(e => `<div class="row lk" data-mon="${esc(e.species)}">${monIco(e.species)}<span>${esc(monName(e.species))}</span><span class="r">${esc([HOW[e.how] || e.how, e.note].filter(Boolean).join(' · '))}</span></div>`).join('');
+    if (m.items.length) {
+      const tms = new Set(D.tms.map(t => t.id));
+      h += '<h4>Items</h4>' + m.items.map(e => { const t = tms.has(e.item) ? D.tms.find(x => x.id === e.item) : null;
+        return `<div class="row lk" data-${t ? 'tm' : 'item'}="${esc(e.item)}">${t ? tmIco(t) : itemIco(e.item)}<span>${esc(t ? t.label + ' ' + t.move : itemName(e.item))}</span><span class="r"><span class="tag">${esc(HOW[e.how] || e.how)}</span></span></div>`; }).join('');
+    }
+  }
+  return h;
+}
+
+function entryPanel(kind, e) {
+  const title = kind === 'mon' ? `#${String(e.dex).padStart(3, '0')} ${e.name}` : kind === 'tm' ? `${e.label} ${e.move}` : e.name;
+  const icon = kind === 'mon' ? monIco(e.id) : kind === 'tm' ? tmIco(e) : itemIco(e.id);
+  const st = kind === 'mon' ? ({direct: 'Obtainable directly', evolution: 'Obtainable by evolving a placed Pokémon', breeding: 'Obtainable by breeding a placed Pokémon', missing: 'Not placed yet'})[e.status]
+    : e.where.length ? 'Placed' : 'Not placed yet';
+  let h = `<div class="row">${icon}<h2>${esc(title)}</h2><span></span></div><p class="sub">${esc(st)}${kind === 'tm' && e.type ? ' · ' + esc(e.type) + ' type' : ''}${kind === 'item' ? ' · ' + esc(e.pocket) : ''}</p>`;
+  if (!e.where.length) return h + `<p class="empty">${kind === 'mon' && e.status !== 'missing' ? 'No direct source; see its evolution family.' : 'No source in the game yet.'}</p>`;
+  const byLoc = new Map();
+  for (const w of e.where) { const k = w.loc ?? '_'; if (!byLoc.has(k)) byLoc.set(k, []); byLoc.get(k).push(w); }
+  for (const [k, ws] of byLoc) {
+    const l = LOC[k];
+    h += `<h4>${esc(l ? l.name : 'Anywhere')}</h4>` + ws.map(w => `<div class="row ${l ? 'lk' : ''}" ${l ? `data-loc="${esc(k)}"` : ''}><span></span><span>${esc(l ? shortMap(w.map, l) : w.map)}</span><span class="r"><span class="tag">${esc(HOW[w.how] || w.how)}</span></span></div>`).join('');
+  }
+  return h;
+}
+
+function select(k, id) {
+  sel = {k, id};
+  let locs = new Set();
+  if (k === 'loc') { $('panel').innerHTML = locPanel(LOC[id]); }
+  else {
+    const e = k === 'mon' ? D.pokedex.find(p => p.id === id || D.species[id]?.dex === p.dex) : (k === 'tm' ? D.tms : D.items).find(x => x.id === id);
+    if (!e) return;
+    sel.id = e.id;
+    $('panel').innerHTML = entryPanel(k, e);
+    locs = new Set(e.where.map(w => w.loc).filter(Boolean));
+  }
+  highlight(locs);
+  for (const c of $('out').querySelectorAll('.card')) c.classList.toggle('sel', c.dataset.k === sel.k && c.dataset.id === sel.id);
+  try { localStorage.setItem('bew-sel', JSON.stringify(sel)); } catch {}
+}
+
+function lists() {
+  const q = $('q').value.trim().toLowerCase(), pocket = $('pocket').value;
+  const pass = have => filt === 'all' || (filt === 'have') === have;
+  const card = (k, id, have, inner, extra = '') => `<button class="card ${have ? 'have' : 'miss'} ${sel?.k === k && sel.id === id ? 'sel' : ''}" data-k="${k}" data-id="${esc(id)}">${inner}${extra}</button>`;
+  let h = '';
+  if (show.mon) {
+    const ps = D.pokedex.filter(p => pass(p.status !== 'missing') && (!q || p.name.toLowerCase().includes(q) || String(p.dex) === q.replace(/^#?0*/, '')));
+    const have = D.pokedex.filter(p => p.status !== 'missing').length;
+    h += `<section class="l"><h3>Pokémon<small>${have} of ${D.pokedex.length} obtainable · showing ${ps.length}</small></h3><div class="grid">` + ps.map(p => card('mon', p.id, p.status !== 'missing',
+      `${monIco(p.id)}<span class="n">${esc(p.name)}<span class="d">#${String(p.dex).padStart(3, '0')}${p.status === 'evolution' ? ' · by evolution' : p.status === 'breeding' ? ' · by breeding' : ''}</span></span>`)).join('') + '</div></section>';
+  }
+  if (show.tm) {
+    const ts = D.tms.filter(t => pass(t.where.length > 0) && (!q || (t.label + ' ' + t.move).toLowerCase().includes(q)));
+    h += `<section class="l"><h3>TMs &amp; HMs<small>${D.tms.filter(t => t.where.length).length} of ${D.tms.length} placed · showing ${ts.length}</small></h3><div class="grid">` + ts.map(t => card('tm', t.id, t.where.length > 0,
+      `${tmIco(t)}<span class="n">${esc(t.move)}<span class="d">${esc(t.label)} · ${esc(t.type)}</span></span>`)).join('') + '</div></section>';
+  }
+  if (show.item) {
+    const is = D.items.filter(i => pass(i.where.length > 0) && (!pocket || i.pocket === pocket) && (!q || i.name.toLowerCase().includes(q)));
+    h += `<section class="l"><h3>Items<small>${D.items.filter(i => i.where.length).length} of ${D.items.length} placed · showing ${is.length}</small></h3><div class="grid">` + is.map(i => card('item', i.id, i.where.length > 0,
+      `${itemIco(i.id)}<span class="n">${esc(i.name)}<span class="d">${esc(i.pocket)}</span></span>`)).join('') + '</div></section>';
+  }
+  $('out').innerHTML = h || '<p class="empty">Turn on a list above.</p>';
+  $('pocket').hidden = !show.item;
+}
+
+function footer() {
+  const g = D.generated;
+  $('foot').innerHTML = `<p>Generated by <code>tools/breezy/world_viewer/generate.py</code> from the game's source files: wild encounters, map items, berry trees, map scripts (gifts, shops, trades, eggs, static encounters), the Pickup table, the Battle Frontier exchange, roaming Pokémon and wild held items. Pokémon count as obtainable through evolution or breeding when a family member is placed; evolution items are not checked.</p>`
+    + (g.dirty ? '<p class="warn">Generated from a working tree with uncommitted changes.</p>' : '')
+    + (D.unplaced.length ? `<details><summary>${D.unplaced.length} source(s) found in shared scripts with no map detected</summary><ul>${D.unplaced.map(u => `<li><code>${esc(u)}</code></li>`).join('')}</ul></details>` : '');
+}
+
+function bind() {
+  const map = $('map'), tip = $('tip');
+  $('svg').addEventListener('click', e => { const g = e.target.closest('g'); if (g) select('loc', g.dataset.loc); });
+  $('svg').addEventListener('mousemove', e => { const g = e.target.closest('g'); if (!g) { tip.style.display = 'none'; return; }
+    const r = map.getBoundingClientRect(); tip.textContent = LOC[g.dataset.loc].name; tip.style.display = 'block'; tip.style.left = (e.clientX - r.left) + 'px'; tip.style.top = (e.clientY - r.top) + 'px'; });
+  $('svg').addEventListener('mouseleave', () => tip.style.display = 'none');
+  $('off').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select('loc', b.dataset.loc); });
+  $('panel').addEventListener('click', e => { const r = e.target.closest('[data-loc],[data-mon],[data-item],[data-tm]'); if (!r) return;
+    if (r.dataset.loc) select('loc', r.dataset.loc); else if (r.dataset.mon) select('mon', r.dataset.mon); else if (r.dataset.tm) select('tm', r.dataset.tm); else select('item', r.dataset.item);
+    if (window.innerWidth <= 900) $('panel').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  $('out').addEventListener('click', e => { const c = e.target.closest('.card'); if (!c) return; select(c.dataset.k, c.dataset.id);
+    if (window.innerWidth <= 900) $('map').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  for (const k of ['mon', 'tm', 'item']) $('t-' + k).addEventListener('click', e => { show[k] = !show[k]; e.currentTarget.setAttribute('aria-pressed', show[k]); save(); lists(); });
+  $('seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filt = b.dataset.f;
+    for (const x of $('seg').children) x.setAttribute('aria-pressed', x === b); save(); lists(); });
+  $('q').addEventListener('input', lists);
+  $('pocket').addEventListener('change', lists);
+}
+
+function save() { try { localStorage.setItem('bew-ui', JSON.stringify({show, filt})); } catch {} }
+
+load().then(data => {
+  D = data;
+  for (const l of D.locations) LOC[l.id] = l;
+  try { const u = JSON.parse(localStorage.getItem('bew-ui') || 'null'); if (u) { show = Object.assign(show, u.show); filt = u.filt || 'all'; } } catch {}
+  for (const k of ['mon', 'tm', 'item']) $('t-' + k).setAttribute('aria-pressed', show[k]);
+  for (const x of $('seg').children) x.setAttribute('aria-pressed', x.dataset.f === filt);
+  const pockets = [...new Set(D.items.map(i => i.pocket))];
+  $('pocket').innerHTML += pockets.map(p => `<option>${esc(p)}</option>`).join('');
+  header(); drawMap(); footer(); bind();
+  $('loading').hidden = true; $('main').hidden = false; $('lists').hidden = false;
+  lists();
+  let start = {k: 'loc', id: 'MAPSEC_ROUTE_101'};
+  try { const s = JSON.parse(localStorage.getItem('bew-sel') || 'null'); if (s && s.k) start = s; } catch {}
+  select(start.k, start.id);
+  if (!sel || !$('panel').innerHTML) select('loc', D.locations[0].id);
+}).catch(err => { $('loading').textContent = 'Could not load the data: ' + err.message; });
+}
+</script>
+</body>
+</html>

@@ -6,11 +6,21 @@ Chronological record of significant project changes. Entries ordered newest firs
 
 Each entry includes:
 - **Date** (YYYY-MM-DD)
-- **Category** (pokemon, trainers, moves, gameplay, world)
+- **Category** (pokemon, trainers, moves, gameplay, world, tools)
 - **Change Type** (Added, Modified, Removed)
 - **Description** of the change
 
 ---
+
+## 2026-12-06
+
+### Tools — Added
+
+- World viewer: `tools/breezy/world_viewer/generate.py` builds a
+  clickable Hoenn region map with the Pokémon and items of every place,
+  and lists of Pokémon, TMs & HMs and items showing which are placed and
+  which are still missing, from the game's source files. See
+  `tools/breezy/world_viewer/README.md`.
 
 ## 2026-12-05
 

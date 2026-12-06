@@ -58,6 +58,10 @@ For every relevant change:
 3. Update all affected documentation.
 4. Verify that the documentation matches the code.
 5. Update the changelog when appropriate.
+6. If the change affects wild encounters, items, TMs, gift Pokémon,
+   trades, shops or other sources of Pokémon and items in the world,
+   regenerate the world viewer (`python3 tools/breezy/world_viewer/generate.py`)
+   and republish it, as described in `tools/breezy/world_viewer/README.md`.
 
 Documentation must never claim that a feature or change is implemented unless it has actually been implemented.
 
