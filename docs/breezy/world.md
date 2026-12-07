@@ -306,6 +306,15 @@ Gym Badge.
   longer cleared in `data/scripts/hall_of_fame.inc`), and his scenes and
   lines were removed. The Latios/Latias news and roaming Pokémon that
   follow are unchanged.
+- **Mom's Pokémon** (`PlayersHouse_1F_EventScript_Delcatty`,
+  `_Persian`) — **Added**: a Delcatty and a Persian keep Mom company on
+  the ground floor of the player's house. They wander one tile around
+  their spot (`MOVEMENT_TYPE_WANDER_AROUND`, range 1); talking to them
+  plays their cry and a short line. Delcatty starts next to Mom (x 0,
+  y 7 in Brendan's house; x 10, y 7 in May's house) and Persian near
+  the table (x 6, y 8; x 4, y 8). Both use Mom's hide flag, so they
+  appear only in the player's house, never in the rival's. They are
+  decorative: they cannot be battled or obtained.
 
 ### Professor Birch's Lab (`LittlerootTown_ProfessorBirchsLab`) (Implemented – Untested)
 

@@ -337,3 +337,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] When asked to deliver the letter, Mr. Stone gives TM54 False Swipe instead of the PokéNav.
   - [ ] After delivering the letter, he gives TM66 Payback with the "paying you back" line instead of the Exp. Share.
   - [ ] Mr. Briney's house and the later Devon scenes still behave as before (they use `FLAG_RECEIVED_POKENAV`).
+- [ ] **Mom's Delcatty and Persian** — in-game testing pending.
+  - [ ] Both appear on the ground floor of the player's house (male and female player) with correct sprites and colours, and move around a little.
+  - [ ] They do not appear in the rival's house.
+  - [ ] Talking to each plays its cry and its line.
+  - [ ] The intro scenes (arrival with Mom, TV news), the badge talks and the S.S. Ticket scene are not blocked or broken by them.

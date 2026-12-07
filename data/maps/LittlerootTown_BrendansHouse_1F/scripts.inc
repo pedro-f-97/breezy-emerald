@@ -419,6 +419,14 @@ PlayersHouse_1F_Text_Vigoroth1:
 PlayersHouse_1F_Text_Vigoroth2:
 	.string "Huggoh, uggo uggo…$"
 
+PlayersHouse_1F_Text_Delcatty:
+	.string "Mya-a-aow…\n"
+	.string "DELCATTY rubs against your leg.$"
+
+PlayersHouse_1F_Text_Persian:
+	.string "Purrrrr…\n"
+	.string "PERSIAN looks at you proudly.$"
+
 PlayersHouse_1F_Text_NewsReportOnTeamAttacks:
 	.string "INTERVIEWER: …Reports of attacks by\n"
 	.string "TEAM MAGMA and TEAM AQUA keep\l"

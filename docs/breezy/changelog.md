@@ -35,6 +35,8 @@ Each entry includes:
   `FLAG_MOM_REACTED_BADGE01`–`08`), and gives the S.S. Ticket after the
   Hall of Fame instead of Dad, who no longer appears.
 - Mom's Match Call lines no longer mention the player's father.
+- Mom now has a Delcatty and a Persian that wander around the player's
+  house (decorative).
 
 ### Moves — Modified
 

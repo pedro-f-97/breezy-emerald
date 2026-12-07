@@ -450,6 +450,27 @@ PlayersHouse_1F_EventScript_Vigoroth2::
 	release
 	end
 
+@ Mom's Pokémon, keeping her company at home
+PlayersHouse_1F_EventScript_Delcatty::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_DELCATTY, CRY_MODE_NORMAL
+	msgbox PlayersHouse_1F_Text_Delcatty, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+PlayersHouse_1F_EventScript_Persian::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PERSIAN, CRY_MODE_NORMAL
+	msgbox PlayersHouse_1F_Text_Persian, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
 PlayersHouse_1F_Movement_PlayerApproachTVForGymMale:
 	walk_down
 	walk_down
