@@ -459,6 +459,17 @@ are provisional and will be reviewed.
   (Zigzagoon, Poochyena, Ralts); Granite Cave 1F and Steven's room,
   Route 116 and Route 120 have two; Route 121 has one.
 
+### Combee (Implemented – Untested)
+
+- **Combee** added to Petalburg Woods (grass, all day, 30%, Lv. 5–6),
+  in the second Wurmple slot (20%, Lv. 5) and the second Silcoon slot
+  (10%, Lv. 5). The second Cascoon slot (10%, Lv. 5) went to Wurmple.
+  Petalburg Woods goes from Wurmple 60%, Silcoon 20%, Cascoon 20% to
+  Wurmple 50%, Combee 30%, Silcoon 10%, Cascoon 10% (Silcoon and
+  Cascoon stay equal). Combee was not found in the wild before. Vespiquen is obtained
+  by evolving a female Combee (level 21; only 12.5% of Combee are
+  female). Part of the Deep Petalburg Woods event (see `world.md`).
+
 ### Fishing species (deferred)
 
 Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
@@ -477,7 +488,7 @@ fishing redesign.
 | Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 3–5) | |
 | Rustboro Pond (former Route 104 north) | All day | Surskit 35%, Oddish 30%, Taillow 25%, Skitty 10% (Lv. 4–6) | `gRustboroPond` |
 | Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
-| Petalburg Woods | All day | Wurmple 60%, Silcoon 20%, Cascoon 20% (Lv. 5–6) | Temporary |
+| Petalburg Woods | All day | Wurmple 50%, Combee 30%, Silcoon 10%, Cascoon 10% (Lv. 5–6) | Temporary |
 | Route 116 | All day | Taillow 75%, Abra 25% (Lv. 6–8) | Temporary; only two species |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |

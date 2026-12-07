@@ -2127,8 +2127,8 @@
               },
               {
                 "min_level": 5,
-                "max_level": 5,
-                "species": "SPECIES_WURMPLE"
+                "max_level": 6,
+                "species": "SPECIES_COMBEE"
               },
               {
                 "min_level": 5,
@@ -2142,13 +2142,13 @@
               },
               {
                 "min_level": 5,
-                "max_level": 5,
-                "species": "SPECIES_SILCOON"
+                "max_level": 6,
+                "species": "SPECIES_COMBEE"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_CASCOON"
+                "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 6,

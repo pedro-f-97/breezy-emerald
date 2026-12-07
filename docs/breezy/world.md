@@ -453,6 +453,7 @@ region map section and name popup shared with Petalburg Woods
   following the Grunt is the player's own choice.
 - The opening can be entered at any time, also before Mr. Stone's
   request (Deep Petalburg Woods is then empty).
+- **Combee** as a wild Pokémon in Petalburg Woods (see `pokemon.md`).
 - **Known issue (map change pending)**: the ledges of the Cut route only
   go down, so a player who skips Deep Petalburg Woods and jumps the
   second ledge ends up south of the swarm and cannot return north

@@ -55,6 +55,11 @@ Each entry includes:
   points to the Cutter, and a Team Aqua Grunt at the Deep Petalburg
   Woods opening battles the player and runs inside.
 
+### Pokémon — Modified
+
+- Combee added to Petalburg Woods (30%, Lv. 5–6); the table is now
+  Wurmple 50%, Combee 30%, Silcoon 10%, Cascoon 10%.
+
 ### Trainers — Added
 
 - `TRAINER_WALLY_PETALBURG`: Wally with Ralts Lv. 7 and Swablu Lv. 7

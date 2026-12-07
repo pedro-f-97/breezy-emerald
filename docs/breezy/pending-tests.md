@@ -367,3 +367,4 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Poochyena and Carvanha, Lv. 13).
   - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
   - [ ] The opening then leads to Deep Petalburg Woods.
+  - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
