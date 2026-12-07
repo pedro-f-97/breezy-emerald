@@ -14,6 +14,19 @@ Each entry includes:
 
 ## 2026-12-07
 
+### World, Trainers — Added, Modified
+
+- Rustboro City: the rival battle after Mr. Stone's request is now
+  mandatory (no Yes/No; the rival keeps stopping the player at the south
+  exit until defeated) and the rival has three Pokémon (Lv. 15–16,
+  starter evolved at Lv. 16). Afterwards Scott blocks the south exit
+  with his Battle Dome challenge: three battles against Tucker (Dome
+  Ace, Lv. 15–17, two Pokémon each), the player sees Tucker's two
+  Pokémon and chooses two, Scott heals before each battle and a loss
+  can be retried without whiteout. Reward: TM100 Low Sweep. Tucker's
+  entries reuse three unused vanilla trainer entries. See "Rustboro
+  City" in `world.md` and `trainers.md`.
+
 ### World — Modified
 
 - The Old Rod fisherman moved from Dewford Town to the west pond of

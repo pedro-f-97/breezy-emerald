@@ -115,3 +115,49 @@ may use TM moves).
 | Wingull | 22 | Hydration | Modest | Damp Rock | Rain Dance (TM), Water Pulse, Wing Attack, Supersonic |
 | Carvanha | 22 | Speed Boost (Hidden) | Adamant | — | Bite, Ice Fang, Poison Fang, Aqua Jet |
 | Lombre | 22 | Swift Swim | Modest | Oran Berry | Fake Out, Mega Drain, Water Gun, Knock Off |
+
+## Rustboro City
+
+### Rival (`TRAINER_MAY_RUSTBORO_*`, `TRAINER_BRENDAN_RUSTBORO_*`) — Modified (Implemented – Untested)
+
+- Now a required battle (see "Rival battle, south exit" in `world.md`).
+- All six versions have three Pokémon instead of two, IVs 8 in every
+  stat (were 3 and 6), moves set by hand from the moves each species
+  learns by level-up at or below its level. Class, music and AI
+  unchanged. The entries are named after the player's starter; May and
+  Brendan use the same teams.
+- The rival's starter is now evolved at Lv. 16 (its normal evolution
+  level). Combusken's Flamethrower and Grovyle's Energy Ball are
+  level 1 moves in their current learnsets (`gen_9.h`), so they are
+  legal at Lv. 16.
+
+| Player's starter | Pokémon (level: moves) | Vanilla team |
+|---|---|---|
+| Treecko | Wingull 15: Wing Attack, Water Gun, Quick Attack, Supersonic · Lotad 15: Mega Drain, Water Gun, Astonish, Growl · Combusken 16: Double Kick, Flamethrower, Quick Attack, Sand Attack | Lotad 13, Torchic 15 |
+| Torchic | Wingull 15 (as above) · Slugma 15: Ember, Rock Throw, Yawn, Harden · Marshtomp 16: Mud Shot, Water Gun, Rock Throw, Protect | May: Torkoal 13, Mudkip 15; Brendan: Slugma 13, Mudkip 15 |
+| Mudkip | Wingull 15 (as above) · Slugma 15 (as above) · Grovyle 16: Energy Ball, Fury Cutter, Quick Attack, Detect | Wingull 13, Treecko 15 |
+
+### Tucker, Scott's challenge (`TRAINER_TUCKER_RUSTBORO_1`–`_3`) — Added (Implemented – Untested)
+
+- **Map**: Rustboro City, south exit (see "Scott's Battle Dome
+  challenge" in `world.md`). Three battles in a row; a loss does not
+  white out and the battle can be retried.
+- **Entries**: reuse three vanilla entries that nothing referenced,
+  renamed: `TRAINER_KAYLEE` (ID 462) → `TRAINER_TUCKER_RUSTBORO_1`,
+  `TRAINER_TERRY` (ID 581) → `_2`, `TRAINER_MIKE_1` (ID 634) → `_3`. Their
+  old teams were replaced; no new trainer slot is used (still two free
+  slots). The vanilla `TRAINER_TUCKER` (Battle Frontier) is unchanged.
+- **Class / sprite**: Dome Ace, Dome Ace Tucker (Frontier Brain battle
+  music, from the class). Single battles, AI "Basic Trainer", IVs 12 in
+  every stat, no held items. Tucker is "scouting", so these are not his
+  Battle Frontier Pokémon.
+- Low Sweep and Bulk Up on Tyrogue are TM moves.
+
+| Battle | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| 1 | Clauncher | 15 | Mega Launcher | Adamant | Vise Grip, Aqua Jet, Water Gun, Flail |
+| 1 | Quilava | 15 | Blaze | Modest | Ember, Quick Attack, Smokescreen, Leer |
+| 2 | Tynamo | 16 | Levitate | Modest | Spark, Charge Beam, Thunder Wave, Tackle |
+| 2 | Diglett | 16 | Arena Trap | Jolly | Bulldoze, Mud-Slap, Astonish, Sand Attack |
+| 3 | Seviper | 17 | Shed Skin | Adamant | Poison Tail, Bite, Wrap, Screech |
+| 3 | Tyrogue | 17 | Guts | Adamant | Fake Out, Low Sweep (TM), Bulk Up (TM), Tackle |

@@ -360,6 +360,17 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+- [ ] **Rustboro City: mandatory rival battle and Scott's Battle Dome challenge** (new game required) — in-game testing pending.
+  - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 15–16, see `trainers.md`).
+  - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
+  - [ ] After winning, the Mr. Briney hint is shown, the rival no longer stops the player, and Scott and Tucker are at the south exit (x 15–16, y 58).
+  - [ ] Walking onto row 57 (any column, x 12–19): Scott notices the player and explains the challenge (first time only); "No" makes the player step back north; walking south again asks again.
+  - [ ] Talking to Scott or Tucker runs the same script.
+  - [ ] Before each battle Scott heals the party, Tucker names his two Pokémon with a picture of each (the box closes after each line), and the party menu lets the player choose one or two Pokémon; cancelling goes back to the "ready?" question with the full party.
+  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md`.
+  - [ ] After each battle the full party is back in the same order; experience, level-ups and evolutions of the chosen Pokémon are kept.
+  - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
+  - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
 - [ ] **Old Rod fisherman in Petalburg City** — in-game testing pending.
   - [ ] The fisherman stands by the west pond of Petalburg City (x 7, y 20), facing the water, from the start of the game.
   - [ ] Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).

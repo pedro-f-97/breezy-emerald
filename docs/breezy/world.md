@@ -821,6 +821,65 @@ Drawn in Porymap; experimental, may still change after in-game testing.
 
 ## Rustboro City
 
+### Rival battle, south exit (`RustboroCity`) (Implemented – Untested)
+
+- **Modified** — the rival battle after Mr. Stone's request is now
+  mandatory. The rival still waits at the vanilla spot (x 16, y 50,
+  visible from `VAR_RUSTBORO_CITY_STATE` 7) and still comes to the
+  player when the player walks past on row 53 (x 12–19). The Yes/No
+  question was removed: the rival goes straight to the battle.
+- `VAR_RUSTBORO_CITY_STATE` is set to 8 only after the rival is defeated
+  (it was set on the first meeting), so the row 53 triggers keep
+  stopping the player until the battle is won. A loss is a normal
+  whiteout; the rival is waiting again afterwards.
+- Texts: the first-meeting lines end with "Let's have a little battle!"
+  (May) and "Let's have a battle to test how far you've progressed!"
+  (Brendan); the later lines (`RustboroCity_Text_MayWantToBattle`,
+  `RustboroCity_Text_BrendanWantToBattle`) are now rematch lines. The
+  "decline" texts were removed. Teams in `trainers.md`.
+- After the win (`RustboroCity_EventScript_DefeatedRival`), Scott and
+  Tucker appear at the south exit (see below).
+
+### Scott's Battle Dome challenge (`RustboroCity`) (Implemented – Untested)
+
+- **Added** — after the rival battle, Scott and Tucker (Dome Ace of the
+  Battle Frontier, "scouting" with weaker Pokémon) stand at the south
+  exit: Scott at (15, 58), Tucker at (16, 58), facing north. They are
+  hidden by `FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE` (set at new game,
+  cleared when the rival is defeated).
+- **Blocking**: eight triggers on row 57 (x 12–19), active while
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 1, stop the player. The first
+  time, Scott introduces himself and Tucker and explains the challenge
+  (`FLAG_RUSTBORO_SCOTT_CHALLENGE_EXPLAINED`). Then he asks if the
+  player is ready; "No" makes the player step back north (to row 56).
+  Talking to Scott or Tucker runs the same script. The south exit (to
+  Rustboro Pond and Route 104) stays closed until the challenge is
+  done. The pocket east of the trees (x 21–33, rows 55–58) can only be
+  reached from the south, so it is not a way around.
+- **The challenge**: three battles against Tucker, in order
+  (`VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND`, 0–3 battles won). Before each
+  battle Scott heals the party (`Common_EventScript_OutOfCenterPartyHeal`),
+  Tucker names his two Pokémon one at a time while a box shows each
+  one's front picture (`showmonpic`), and the player chooses one or two
+  Pokémon in the party menu (`choosepartyforbattle 2`; cancelling goes
+  back to the "ready?" question). Only the chosen Pokémon battle;
+  afterwards they are written back to the party (experience, levels and
+  evolutions are kept) using the same steps as the Battle Frontier multi
+  battles. Teams in `trainers.md`.
+- **Losing**: no whiteout (`trainerbattle_earlyrival` with
+  `RIVAL_BATTLE_HEAL_AFTER`): the party is healed, Scott encourages the
+  player and offers to retry the same battle at once; "No" steps the
+  player back, and the battles already won are kept.
+- **Reward**: after the third win, Tucker and Scott congratulate the
+  player and Scott gives **TM100 Low Sweep**. Then they leave
+  (`FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE` set,
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` 2). If the TM could not be given
+  (full pocket), the reward is given the next time the player talks to
+  them.
+- Not a real Battle Dome: no level limits, no tournament, the player is
+  not limited to three Pokémon; only "see the two foes, pick two" is
+  simulated.
+
 ### Devon Corporation 3F, Mr. Stone (`RustboroCity_DevonCorp_3F`) (Implemented – Untested)
 
 - **Modified** — when Mr. Stone asks the player to deliver the letter to

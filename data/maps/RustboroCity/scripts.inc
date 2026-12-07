@@ -836,22 +836,18 @@ RustboroCity_EventScript_MayEncounter::
 	closemessage
 	delay 30
 	setflag FLAG_ENABLE_RIVAL_MATCH_CALL
-	setvar VAR_RUSTBORO_CITY_STATE, 8
 	setvar VAR_ROUTE104_STATE, 2
 	setvar VAR_0x8008, 0
-	msgbox RustboroCity_Text_MayPassedBrineyWantToBattle, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, RustboroCity_EventScript_BattleMay
-	msgbox RustboroCity_Text_MayOhHaventRaisedPokemonEnough, MSGBOX_DEFAULT
-	call RustboroCity_EventScript_RestoreBgm
-	releaseall
+	msgbox RustboroCity_Text_MayPassedBrineyWantToBattle, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_BattleMay
 	end
 
+@ Breezy Emerald: the battle is mandatory. The row 53 triggers stay active
+@ (VAR_RUSTBORO_CITY_STATE 7) until the rival is defeated.
 RustboroCity_EventScript_MayAskToBattle::
 	setvar VAR_0x8008, 1
-	msgbox RustboroCity_Text_MayWantToBattle, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, RustboroCity_EventScript_BattleMay
-	msgbox RustboroCity_Text_MayOhHaventRaisedPokemonEnough, MSGBOX_DEFAULT
-	releaseall
+	msgbox RustboroCity_Text_MayWantToBattle, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_BattleMay
 	end
 
 RustboroCity_EventScript_BattleMay::
@@ -868,6 +864,17 @@ RustboroCity_EventScript_MayBrineyHint::
 	releaseall
 	end
 
+@ Breezy Emerald: after the rival is defeated, Scott and Tucker appear at the
+@ south exit (see RustboroCity_EventScript_ScottChallenge).
+RustboroCity_EventScript_DefeatedRival::
+	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	setvar VAR_RUSTBORO_CITY_STATE, 8
+	setvar VAR_RUSTBORO_SCOTT_CHALLENGE_STATE, 1
+	clearflag FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE
+	addobject LOCALID_RUSTBORO_SCOTT
+	addobject LOCALID_RUSTBORO_TUCKER
+	return
+
 RustboroCity_EventScript_RestoreBgm::
 	savebgm MUS_DUMMY
 	fadedefaultbgm
@@ -875,19 +882,19 @@ RustboroCity_EventScript_RestoreBgm::
 
 RustboroCity_EventScript_BattleMayTreecko::
 	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_TREECKO, RustboroCity_Text_MayDefeat
-	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	call RustboroCity_EventScript_DefeatedRival
 	goto RustboroCity_EventScript_MayBrineyHint
 	end
 
 RustboroCity_EventScript_BattleMayTorchic::
 	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_TORCHIC, RustboroCity_Text_MayDefeat
-	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	call RustboroCity_EventScript_DefeatedRival
 	goto RustboroCity_EventScript_MayBrineyHint
 	end
 
 RustboroCity_EventScript_BattleMayMudkip::
 	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_MUDKIP, RustboroCity_Text_MayDefeat
-	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	call RustboroCity_EventScript_DefeatedRival
 	goto RustboroCity_EventScript_MayBrineyHint
 	end
 
@@ -904,20 +911,14 @@ RustboroCity_EventScript_BrendanEncounter::
 	closemessage
 	delay 30
 	setflag FLAG_ENABLE_RIVAL_MATCH_CALL
-	setvar VAR_RUSTBORO_CITY_STATE, 8
 	setvar VAR_ROUTE104_STATE, 2
-	msgbox RustboroCity_Text_BrendanPassedBrineyWantToBattle, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, RustboroCity_EventScript_BattleBrendan
-	msgbox RustboroCity_Text_BrendanNoConfidenceInPokemon, MSGBOX_DEFAULT
-	call RustboroCity_EventScript_RestoreBgm
-	releaseall
+	msgbox RustboroCity_Text_BrendanPassedBrineyWantToBattle, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_BattleBrendan
 	end
 
 RustboroCity_EventScript_BrendanAskToBattle::
-	msgbox RustboroCity_Text_BrendanWantToBattle, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, RustboroCity_EventScript_BattleBrendan
-	msgbox RustboroCity_Text_BrendanNoConfidenceInPokemon, MSGBOX_DEFAULT
-	releaseall
+	msgbox RustboroCity_Text_BrendanWantToBattle, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_BattleBrendan
 	end
 
 RustboroCity_EventScript_BattleBrendan::
@@ -936,20 +937,189 @@ RustboroCity_EventScript_BrendanBrineyHint::
 
 RustboroCity_EventScript_BattleBrendanTreecko::
 	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_TREECKO, RustboroCity_Text_BrendanDefeat
-	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	call RustboroCity_EventScript_DefeatedRival
 	goto RustboroCity_EventScript_BrendanBrineyHint
 	end
 
 RustboroCity_EventScript_BattleBrendanTorchic::
 	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_TORCHIC, RustboroCity_Text_BrendanDefeat
-	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	call RustboroCity_EventScript_DefeatedRival
 	goto RustboroCity_EventScript_BrendanBrineyHint
 	end
 
 RustboroCity_EventScript_BattleBrendanMudkip::
 	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_MUDKIP, RustboroCity_Text_BrendanDefeat
-	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	call RustboroCity_EventScript_DefeatedRival
 	goto RustboroCity_EventScript_BrendanBrineyHint
+	end
+
+@ Breezy Emerald: Scott's Battle Dome challenge. After the rival battle, Scott
+@ and Tucker wait at the south exit (VAR_RUSTBORO_SCOTT_CHALLENGE_STATE 1) and
+@ the row 57 triggers keep the player from going south until Tucker has been
+@ beaten three times. Before each battle Scott heals the party, Tucker shows
+@ his two Pokémon and the player chooses up to two. A loss does not white out:
+@ the party is healed and the same battle can be retried.
+RustboroCity_EventScript_ScottChallengeTrigger::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	goto RustboroCity_EventScript_ScottChallenge
+	end
+
+RustboroCity_EventScript_Scott::
+	lockall
+	goto RustboroCity_EventScript_ScottChallenge
+	end
+
+RustboroCity_EventScript_Tucker::
+	lockall
+	goto RustboroCity_EventScript_ScottChallenge
+	end
+
+RustboroCity_EventScript_ScottChallenge::
+	goto_if_eq VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND, 3, RustboroCity_EventScript_ScottChallengeReward
+	goto_if_set FLAG_RUSTBORO_SCOTT_CHALLENGE_EXPLAINED, RustboroCity_EventScript_ScottChallengeAskReady
+	playse SE_PIN
+	applymovement LOCALID_RUSTBORO_SCOTT, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_RUSTBORO_SCOTT, Common_Movement_Delay48
+	waitmovement 0
+	msgbox RustboroCity_Text_ScottIntro, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_TuckerIntro, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_ScottExplainChallenge, MSGBOX_DEFAULT
+	setflag FLAG_RUSTBORO_SCOTT_CHALLENGE_EXPLAINED
+RustboroCity_EventScript_ScottChallengeAskReady::
+	msgbox RustboroCity_Text_ScottAreYouReady, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_EventScript_ScottChallengeNotReady
+	goto RustboroCity_EventScript_ScottChallengeNextRound
+	end
+
+RustboroCity_EventScript_ScottChallengeNotReady::
+	msgbox RustboroCity_Text_ScottTakeYourTime, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp
+	waitmovement 0
+	releaseall
+	end
+
+RustboroCity_EventScript_ScottChallengeNextRound::
+	msgbox RustboroCity_Text_ScottLetMeHeal, MSGBOX_DEFAULT
+	call Common_EventScript_OutOfCenterPartyHeal
+	switch VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND
+	case 0, RustboroCity_EventScript_ScottChallengeRound1
+	case 1, RustboroCity_EventScript_ScottChallengeRound2
+	case 2, RustboroCity_EventScript_ScottChallengeRound3
+	goto RustboroCity_EventScript_ScottChallengeReward
+	end
+
+RustboroCity_EventScript_ScottChallengeRound1::
+	showmonpic SPECIES_CLAUNCHER, 10, 3
+	msgbox RustboroCity_Text_TuckerLineup1a, MSGBOX_DEFAULT
+	hidemonpic
+	showmonpic SPECIES_QUILAVA, 10, 3
+	msgbox RustboroCity_Text_TuckerLineup1b, MSGBOX_DEFAULT
+	hidemonpic
+	call RustboroCity_EventScript_ScottChallengeChooseParty
+	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottChallengeCancelled
+	call RustboroCity_EventScript_ScottChallengeReduceParty
+	trainerbattle_earlyrival TRAINER_TUCKER_RUSTBORO_1, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_TuckerDefeat1, RustboroCity_Text_TuckerVictory
+	goto RustboroCity_EventScript_ScottChallengeAfterBattle
+	end
+
+RustboroCity_EventScript_ScottChallengeRound2::
+	showmonpic SPECIES_TYNAMO, 10, 3
+	msgbox RustboroCity_Text_TuckerLineup2a, MSGBOX_DEFAULT
+	hidemonpic
+	showmonpic SPECIES_DIGLETT, 10, 3
+	msgbox RustboroCity_Text_TuckerLineup2b, MSGBOX_DEFAULT
+	hidemonpic
+	call RustboroCity_EventScript_ScottChallengeChooseParty
+	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottChallengeCancelled
+	call RustboroCity_EventScript_ScottChallengeReduceParty
+	trainerbattle_earlyrival TRAINER_TUCKER_RUSTBORO_2, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_TuckerDefeat2, RustboroCity_Text_TuckerVictory
+	goto RustboroCity_EventScript_ScottChallengeAfterBattle
+	end
+
+RustboroCity_EventScript_ScottChallengeRound3::
+	showmonpic SPECIES_SEVIPER, 10, 3
+	msgbox RustboroCity_Text_TuckerLineup3a, MSGBOX_DEFAULT
+	hidemonpic
+	showmonpic SPECIES_TYROGUE, 10, 3
+	msgbox RustboroCity_Text_TuckerLineup3b, MSGBOX_DEFAULT
+	hidemonpic
+	call RustboroCity_EventScript_ScottChallengeChooseParty
+	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottChallengeCancelled
+	call RustboroCity_EventScript_ScottChallengeReduceParty
+	trainerbattle_earlyrival TRAINER_TUCKER_RUSTBORO_3, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_TuckerDefeat3, RustboroCity_Text_TuckerVictory
+	goto RustboroCity_EventScript_ScottChallengeAfterBattle
+	end
+
+RustboroCity_EventScript_ScottChallengeChooseParty::
+	closemessage
+	fadescreen FADE_TO_BLACK
+	choosepartyforbattle 2
+	return
+
+@ Same steps as the multi_do macro (asm/macros/battle_frontier/battle_tower.inc):
+@ the chosen order is saved so the battled Pokémon are written back afterwards.
+RustboroCity_EventScript_ScottChallengeReduceParty::
+	special SavePlayerParty
+	reduceplayerpartytoselectedmons
+	setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SET_DATA
+	setvar VAR_0x8005, FRONTIER_DATA_SELECTED_MON_ORDER
+	special CallFrontierUtilFunc
+	return
+
+RustboroCity_EventScript_ScottChallengeCancelled::
+	msgbox RustboroCity_Text_ScottChangedYourMind, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_ScottChallengeAskReady
+	end
+
+@ trainerbattle_earlyrival sets VAR_RESULT to TRUE if the player lost.
+RustboroCity_EventScript_ScottChallengeAfterBattle::
+	copyvar VAR_TEMP_1, VAR_RESULT
+	setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SAVE_PARTY
+	special CallFrontierUtilFunc
+	special LoadPlayerParty
+	callnative ClearSelectedPartyOrder
+	goto_if_eq VAR_TEMP_1, TRUE, RustboroCity_EventScript_ScottChallengeLost
+	addvar VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND, 1
+	goto_if_eq VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND, 1, RustboroCity_EventScript_ScottChallengeWonRound1
+	goto_if_eq VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND, 2, RustboroCity_EventScript_ScottChallengeWonRound2
+	goto RustboroCity_EventScript_ScottChallengeReward
+	end
+
+RustboroCity_EventScript_ScottChallengeWonRound1::
+	msgbox RustboroCity_Text_ScottWonRound1, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_ScottChallengeAskReady
+	end
+
+RustboroCity_EventScript_ScottChallengeWonRound2::
+	msgbox RustboroCity_Text_ScottWonRound2, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_ScottChallengeAskReady
+	end
+
+RustboroCity_EventScript_ScottChallengeLost::
+	msgbox RustboroCity_Text_ScottEncouragement, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_ScottTryAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_EventScript_ScottChallengeNotReady
+	goto RustboroCity_EventScript_ScottChallengeNextRound
+	end
+
+RustboroCity_EventScript_ScottChallengeReward::
+	msgbox RustboroCity_Text_TuckerAllWins, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_ScottHeresYourPrize, MSGBOX_DEFAULT
+	giveitem ITEM_TM_LOW_SWEEP
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox RustboroCity_Text_ScottExplainLowSweep, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTBORO_SCOTT
+	removeobject LOCALID_RUSTBORO_TUCKER
+	setflag FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE
+	setvar VAR_RUSTBORO_SCOTT_CHALLENGE_STATE, 2
+	fadescreen FADE_FROM_BLACK
+	releaseall
 	end
 
 RustboroCity_Movement_RivalApproachPlayer0:
@@ -1145,17 +1315,11 @@ RustboroCity_Text_MayPassedBrineyWantToBattle:
 	.string "How's your POKéDEX coming along,\n"
 	.string "{PLAYER}{KUN}? Mine's looking pretty decent!\p"
 	.string "So…\n"
-	.string "How about a little battle?$"
-
-RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+	.string "Let's have a little battle!$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "MAY: Back for a rematch?\n"
+	.string "This time I'm not holding back!$"
 
 RustboroCity_Text_MayImNotGoingToLose:
 	.string "MAY: You just became a TRAINER,\n"
@@ -1192,16 +1356,12 @@ RustboroCity_Text_BrendanPassedBrineyWantToBattle:
 	.string "{PLAYER}, how's your POKéDEX?\n"
 	.string "Have you filled in any pages yet?\p"
 	.string "Mine rules.\p"
-	.string "Want to have a battle to test how\n"
-	.string "far you've progressed?$"
-
-RustboroCity_Text_BrendanNoConfidenceInPokemon:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+	.string "Let's have a battle to test how\n"
+	.string "far you've progressed!$"
 
 RustboroCity_Text_BrendanWantToBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "BRENDAN: Back for another round?\n"
+	.string "Good! I won't lose this time!$"
 
 RustboroCity_Text_BrendanIWontGoEasy:
 	.string "BRENDAN: I know you just became\n"
@@ -1288,3 +1448,131 @@ RustboroCity_Text_YouCanHave2On2Battle:
 	.string "they'll both challenge you.\p"
 	.string "Don't you think it'd be cool if you\n"
 	.string "could beat two TRAINERS by yourself?$"
+
+RustboroCity_Text_ScottIntro:
+	.string "SCOTT: Hi! I'm SCOTT.\p"
+	.string "I saw your battle just now. A GYM\n"
+	.string "BADGE already, and skills like that…\l"
+	.string "You've got real potential!\p"
+	.string "I'd like to show you how the BATTLE\n"
+	.string "FRONTIER works, in case you're\l"
+	.string "interested.\p"
+	.string "This is TUCKER, the DOME ACE of the\n"
+	.string "BATTLE FRONTIER!$"
+
+RustboroCity_Text_TuckerIntro:
+	.string "TUCKER: SCOTT dragged me along to\n"
+	.string "see what you can do.\p"
+	.string "We're only scouting, so I didn't\n"
+	.string "bring my usual team.\p"
+	.string "But don't get the wrong idea.\n"
+	.string "I won't go easy on you.$"
+
+RustboroCity_Text_ScottExplainChallenge:
+	.string "SCOTT: Today we'll simulate the\n"
+	.string "BATTLE DOME, great for beginners!\p"
+	.string "TUCKER shows you his two POKéMON,\n"
+	.string "and you choose two of yours.\p"
+	.string "Three battles. I'll heal your team\n"
+	.string "before each one.\p"
+	.string "Win all three, and there's a prize!\p"
+	.string "Come on, you don't want to miss a\n"
+	.string "chance to battle a top TRAINER!$"
+
+RustboroCity_Text_ScottAreYouReady:
+	.string "SCOTT: So, are you ready to take on\n"
+	.string "TUCKER?$"
+
+RustboroCity_Text_ScottTakeYourTime:
+	.string "SCOTT: Sure, take your time!\p"
+	.string "Get your POKéMON ready and come back\n"
+	.string "when you're set.$"
+
+RustboroCity_Text_ScottLetMeHeal:
+	.string "SCOTT: First, let me restore your\n"
+	.string "POKéMON.$"
+
+RustboroCity_Text_TuckerLineup1a:
+	.string "TUCKER: First battle.\n"
+	.string "I'll be using CLAUNCHER…$"
+
+RustboroCity_Text_TuckerLineup1b:
+	.string "…and QUILAVA!\p"
+	.string "Choose two POKéMON and show me\n"
+	.string "what you've got!$"
+
+RustboroCity_Text_TuckerLineup2a:
+	.string "TUCKER: Second battle.\n"
+	.string "This time, it's TYNAMO…$"
+
+RustboroCity_Text_TuckerLineup2b:
+	.string "…and DIGLETT!\p"
+	.string "Pick your two POKéMON wisely!$"
+
+RustboroCity_Text_TuckerLineup3a:
+	.string "TUCKER: The final battle.\n"
+	.string "First up, SEVIPER…$"
+
+RustboroCity_Text_TuckerLineup3b:
+	.string "…and TYROGUE!\p"
+	.string "Give it everything you've got!$"
+
+RustboroCity_Text_TuckerDefeat1:
+	.string "Hmm!\n"
+	.string "Not bad at all.$"
+
+RustboroCity_Text_TuckerDefeat2:
+	.string "Impressive.\n"
+	.string "You read my lineup well.$"
+
+RustboroCity_Text_TuckerDefeat3:
+	.string "Hah! You really have an eye\n"
+	.string "for battle!$"
+
+RustboroCity_Text_TuckerVictory:
+	.string "That's how it's done in the\n"
+	.string "BATTLE DOME!$"
+
+RustboroCity_Text_ScottChangedYourMind:
+	.string "SCOTT: Changed your mind?\n"
+	.string "No problem.$"
+
+RustboroCity_Text_ScottWonRound1:
+	.string "SCOTT: Well done! That's one down.\n"
+	.string "Two more to go!$"
+
+RustboroCity_Text_ScottWonRound2:
+	.string "SCOTT: That's two! Just one more\n"
+	.string "battle to go!$"
+
+RustboroCity_Text_ScottEncouragement:
+	.string "SCOTT: Don't let it get you down!\n"
+	.string "Lots of TRAINERS lose to TUCKER.\p"
+	.string "Look at his POKéMON, think about\n"
+	.string "the matchups and choose your two\l"
+	.string "carefully. You can do this!$"
+
+RustboroCity_Text_ScottTryAgain:
+	.string "SCOTT: Want to try that battle\n"
+	.string "again right now?$"
+
+RustboroCity_Text_TuckerAllWins:
+	.string "TUCKER: You beat all three of my\n"
+	.string "lineups…\p"
+	.string "You have real talent.\n"
+	.string "I'll be waiting for you at the\l"
+	.string "BATTLE FRONTIER.$"
+
+RustboroCity_Text_ScottHeresYourPrize:
+	.string "SCOTT: Fantastic! I had a good\n"
+	.string "feeling about you.\p"
+	.string "Here's your prize, as promised!$"
+
+RustboroCity_Text_ScottExplainLowSweep:
+	.string "SCOTT: That's LOW SWEEP. It hits the\n"
+	.string "foe's legs and lowers its SPEED.\p"
+	.string "Being faster than your foe is a big\n"
+	.string "advantage in the BATTLE DOME…\l"
+	.string "and everywhere else!\p"
+	.string "Well, we'll be off.\n"
+	.string "Keep it up, {PLAYER}{KUN}!$"
