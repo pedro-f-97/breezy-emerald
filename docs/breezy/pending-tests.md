@@ -57,7 +57,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - ✅ **DexNav — GUI search level row** — with search levels disabled, the `SEARCH LEVEL` row shows `--------` instead of `0`; the `SEARCH LEVEL`/`SEARCH 0` header labels remain visible as GUI art.
   - ✅ The DexNav GUI shows `SEARCH LEVEL --------`.
   - ✅ The search window shows no search level line.
-- [ ] **DexNav — unregister with R** — in-game testing pending.
+- ✅ **DexNav — unregister with R** — tested in-game.
+  - ✅ In the DexNav GUI, pressing R on the registered species shows `R TO REGISTER!` in the top bar; afterwards, pressing R in the overworld shows no message and starts no search.
+  - ✅ Pressing R on another species (or on the same species again) registers it, plays its cry and the overworld search works as before.
+  - ✅ Closing and reopening the DexNav, and saving and reloading, keep the unregistered state.
 - [ ] **Rustboro Pond (Route 104 north split)** (new game recommended) — in-game testing pending.
   - [ ] Walking south from Rustboro City enters Rustboro Pond: the map name popup shows "RUSTBORO POND" and the view across the border looks as before.
   - [ ] The Pretty Petal Flower Shop door, and leaving the shop, work; inside, the popup shows "RUSTBORO POND".
@@ -71,19 +74,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The DexNav shows the right species on each map; the Pokédex area screen highlights the Rustboro Pond cell for Surskit and the Route 104 cells for Wingull.
   - [ ] Region map and PokéNav: the cell next to Rustboro City is "RUSTBORO POND" (landmark: Pretty Petal Flower Shop); the two cells below are "ROUTE 104" (Petalburg Woods, Mr. Briney's Cottage).
   - [ ] A Pokémon caught on Rustboro Pond shows "RUSTBORO POND" as its met location.
-- [ ] **Rustboro Pond redesign (experimental)** — in-game testing pending.
-  - [ ] The new layout has no walls, water or grass in the wrong place: everything that looks walkable is walkable, and nothing lets the player walk through trees, rocks or water.
-  - [ ] The border with Rustboro City looks right (columns 10–16 of the top row) and walking across it works.
-  - [ ] Haley (17, 4), Ivan (25, 10) and the PP Up item (39, 11) can be reached; Haley and Ivan still see and battle the player.
-  - [ ] Wild encounters happen in the new grass and when surfing on the larger pond.
+- ✅ **Rustboro Pond redesign (experimental)** — tested in-game.
+  - ✅ The new layout has no walls, water or grass in the wrong place: everything that looks walkable is walkable, and nothing lets the player walk through trees, rocks or water.
+  - ✅ The border with Rustboro City looks right (columns 10–16 of the top row) and walking across it works.
+  - ✅ Haley (17, 4), Ivan (25, 10) and the PP Up item (39, 11) can be reached; Haley and Ivan still see and battle the player.
+  - ✅ Wild encounters happen in the new grass and when surfing on the larger pond.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
   - [ ] The Good Rod still works elsewhere (for example Route 118: Magikarp, Tentacool, rarely Carvanha).
 - [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in "Current tables of the changed locations" in `pokemon.md`; water tables are not part of this change.
-  - [ ] Route 101: Zigzagoon, Plusle, Minun and Poochyena appear; Plusle and Minun are common (about 1 in 4 each), day and night.
+  - ✅ Route 101: Zigzagoon, Plusle, Minun and Poochyena appear; Plusle and Minun are common (about 1 in 4 each), day and night.
   - [ ] Route 102: only Zigzagoon, Poochyena and (rarely) Ralts; no Seedot or Wurmple.
-  - [ ] Route 103: only Lotad.
+  - ✅ Route 103: only Lotad.
   - [ ] Petalburg Woods: only Wurmple, Silcoon and Cascoon; no Shroomish, Slakoth or Taillow.
   - [ ] Route 116: only Taillow and Abra; no Nincada, Skitty or Whismur.
   - [ ] Granite Cave: 1F Zubat and Geodude; B1F Aron, Zubat and Sableye; B2F Aron, Zubat, Sableye, rarely Bagon and Nosepass (grass), Geodude and Nosepass (Rock Smash); no Makuhita or Abra on any floor.
@@ -101,22 +104,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Seafloor Cavern and the Cave of Origin entrance have no walking encounters.
   - [ ] The DexNav and the Pokédex area screen match the species above (for example, Nincada and Shroomish show no area).
 - [ ] **No wall clock setting** (new game) — in-game testing pending.
-  - [ ] Mom's line on entering the house no longer mentions the clock.
-  - [ ] Entering the room for the first time shows no clock screen; the player can go straight back downstairs without being sent back up.
-  - [ ] Going downstairs starts the Petalburg Gym TV report; the movers' Vigoroth and boxes are gone.
-  - [ ] Checking the wall clock in the room shows the emulator's current time.
-  - [ ] The overworld tint and night tables follow the emulator's clock (for example, Route 101 at 21:00 shows night tables).
+  - ✅ Mom's line on entering the house no longer mentions the clock.
+  - ✅ Entering the room for the first time shows no clock screen; the player can go straight back downstairs without being sent back up.
+  - ✅ Going downstairs starts the Petalburg Gym TV report; the movers' Vigoroth and boxes are gone.
+  - ✅ Checking the wall clock in the room shows the emulator's current time.
+  - ✅ The overworld tint and night tables follow the emulator's clock (for example, Route 101 at 21:00 shows night tables).
   - [ ] Time-based events work: a planted berry grows over time; daily events change on the next day.
 - [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
-  - [ ] During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
+  - ✅ During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
   - [ ] Fishing, surfing and Rock Smash still find Pokémon at night.
-  - [ ] The DexNav shows the map's species both during the day and at night.
+  - ✅ The DexNav shows the map's species both during the day and at night.
   - [ ] The Pokédex area screen shows the same areas for every time-of-day label.
-  - [ ] Night tables: on Routes 101 and 102, Poochyena is clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00.
+  - ✅ Night tables: on Routes 101 and 102, Poochyena is clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00.
   - [ ] Meteor Falls: Solrock appears from 06:00 to 19:00 and Lunatone from 19:00 to 06:00 (grass and surfing).
-  - [ ] In the DexNav GUI, pressing R on the registered species shows `R TO REGISTER!` in the top bar; afterwards, pressing R in the overworld shows no message and starts no search.
-  - [ ] Pressing R on another species (or on the same species again) registers it, plays its cry and the overworld search works as before.
-  - [ ] Closing and reopening the DexNav, and saving and reloading, keep the unregistered state.
 - [ ] **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
 - [ ] **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
 - [ ] **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.
@@ -143,28 +143,28 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The same tutor can teach the move again to another Pokémon.
   - [ ] The "This move can be learned only once" prompt no longer appears.
 - [ ] **No Bag in trainer battles** (`B_NO_BAG_AGAINST_TRAINERS = TRUE`) — in-game testing pending.
-  - [ ] In a trainer battle, choosing BAG shows "Items can't be used now." and no item is used.
-  - [ ] In a wild battle, the Bag works normally (Potions and Poké Balls).
+  - ✅ In a trainer battle, choosing BAG shows "Items can't be used now." and no item is used.
+  - ✅ In a wild battle, the Bag works normally (Potions and Poké Balls).
   - [ ] The restriction still applies after a whiteout and with an old save.
   - [ ] Items can still be used from the Bag outside battle.
 - [ ] **No trainer bag items** (`B_NO_TRAINER_ITEMS = TRUE`) — a trainer that uses items in vanilla (e.g. a Gym Leader with Hyper Potions or Full Restores) never uses one, even at low HP; held items on their Pokémon (e.g. Sitrus Berry) still activate.
 - [ ] **Mandatory Set battle style** (`B_FORCE_SET_STYLE = TRUE`) — in-game testing pending.
-  - [ ] When an opposing trainer's Pokémon faints, the game does not ask "Will you change Pokémon?".
-  - [ ] In the Options menu, BATTLE STYLE shows SET and pressing left/right does not change it.
+  - ✅ When an opposing trainer's Pokémon faints, the game does not ask "Will you change Pokémon?".
+  - ✅ In the Options menu, BATTLE STYLE shows SET and pressing left/right does not change it.
   - [ ] An old save that had SHIFT selected also battles in Set style.
 - [ ] **Trade evolutions at level 36** (`P_TRADE_EVO_LEVEL = 36`) — a Kadabra (or another species from the table in `pokemon.md`) evolves when it reaches level 36, and the Pokédex/summary shows no errors; a Graveler at level 35 does not evolve.
 - [ ] **Hidden items made visible** — in-game testing pending.
-  - [ ] Former hidden items appear on the ground (e.g. Route 104: Super Potion, Poké Ball and Potion) and can be picked up.
+  - ✅ Former hidden items appear on the ground (e.g. Route 104: Super Potion, Poké Ball and Potion) and can be picked up.
   - [ ] An item already picked up in an old save does not reappear.
   - [ ] Abandoned Ship hidden rooms: keys are visible and the doors still open after picking them up.
   - [ ] Route 116: the Black Glasses can be picked up and the NPC who lost them reacts as before.
   - [ ] Underwater items (underwater Routes 124, 126, 127 and 128) can be picked up while diving.
   - [ ] No path is permanently blocked (spots listed in `world.md`).
 - [ ] **Bag sprite for non-Poké Ball items** — in-game testing pending.
-  - [ ] A non-ball item on the ground (e.g. Route 104 Potion) shows the bag sprite with correct colours, and can be picked up.
-  - [ ] A Poké Ball-type item (e.g. Route 104 hidden Poké Ball) still shows the ball sprite.
+  - ✅ A non-ball item on the ground (e.g. Route 104 Potion) shows the bag sprite with correct colours, and can be picked up.
+  - ✅ A Poké Ball-type item (e.g. Route 104 hidden Poké Ball) still shows the ball sprite.
   - [ ] Voltorb traps in New Mauville still look like item balls and start a battle.
-  - [ ] The Route 101 intro with Birch's bag still works.
+  - ✅ The Route 101 intro with Birch's bag still works.
 - [ ] **Dowsing Machine removed** — in-game testing pending.
   - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
   - [ ] Birch's Pokédex rating at 30–39 species shows the new text.

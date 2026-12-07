@@ -311,7 +311,7 @@ redesigning the map is a separate step.
 - **Saves** from earlier builds standing on Route 104 load at the old
   coordinates of the shortened map; a new game is recommended.
 
-### Map redesign, first experimental version (Implemented – Untested)
+### Map redesign, first experimental version (Implemented – Validated)
 
 Drawn in Porymap; experimental, may still change after in-game testing.
 

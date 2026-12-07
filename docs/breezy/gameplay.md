@@ -553,7 +553,7 @@ is actually being developed or modified.
   level-13 move). If every egg move is already known, no egg move is
   given and the moveset stays unchanged. The egg move still replaces the
   first move slot, as in pokeemerald-expansion.
-- **DexNav unregistering**: in the DexNav GUI, pressing R on the species
+- **DexNav unregistering** (Implemented – Validated): in the DexNav GUI, pressing R on the species
   that is already registered (same species and same encounter type)
   unregisters it: the top bar shows `R TO REGISTER!` again and pressing R
   in the overworld does nothing until another species is registered, so
