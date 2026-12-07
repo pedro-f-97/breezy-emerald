@@ -16,6 +16,14 @@ Each entry includes:
 
 ### World — Modified
 
+- Deep Petalburg Woods: first Porymap redraw (experimental) of the map
+  and its pond, with Grunts 3–5 and the Silver Powder moved; the dive
+  spot is now a dark cross with an intermediate-shade ring, as at sea
+  (0x14F and 0x14E), and the underwater open area was widened to match. See "Petalburg Woods and Deep Petalburg Woods" in `world.md`.
+- Petalburg Woods ↔ Deep Petalburg Woods: the opening is now a fenced
+  two-tile forest exit with normal arrow warps (new side-entrance and
+  forest-exit metatiles 0x35E–0x362 in the Rustboro tileset), instead of
+  trigger scripts.
 - Scott's dialogue made consistent: in Rustboro City he now reminds the
   player that they met in Petalburg City, and in Dewford Town he no
   longer introduces himself again and mentions Tucker.

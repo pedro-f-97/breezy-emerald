@@ -415,35 +415,51 @@ region map section and name popup shared with Petalburg Woods
 (`MAPSEC_PETALBURG_WOODS`), music `MUS_PETALBURG_WOODS`, weather
 `WEATHER_SHADE`, map type Route).
 
-- **Layout**: a first sketch generated from the Petalburg Woods metatiles,
-  to be redrawn in Porymap. Tall grass everywhere, narrow paths with
-  several dead ends, and a pond in the south-east that is walked around
-  on land (no Surf is available at this point). Sketch changes for the
-  events below: the path that reached the pond from the north-east
-  (x 33–36, y 18 and x 34–35, y 19) and the pond's north shore at
-  x 30–31, y 19 were filled with trees, so the pond is reached only from
-  the north-west (x 25–26, y 18–19) and the shore is walked one way,
-  west, south and east, to a dead end in the north-east corner where
-  Matt and Shelly stand. The north-east path (rows 15 and 17, east of
-  x 21) became a dead end.
-- **Entrance and exit (the only one)**: a one-tile opening in the east
-  wall of Petalburg Woods (x 46, y 14), in the right-hand column reached
-  after the first ledge of the Cut route. Walking into it runs
-  `PetalburgWoods_EventScript_EnterDeepPetalburgWoods`, which warps the
-  player to x 1, y 17 of Deep Petalburg Woods. Walking west off its
-  entrance (x 0, y 17–18) runs
-  `DeepPetalburgWoods_EventScript_ExitToPetalburgWoods`, back to x 45,
-  y 14 of Petalburg Woods. Both are trigger tiles (`VAR_TEMP_0` = 0)
-  because the tilesets have no east/west arrow-warp metatile; the final
-  entrance tiles are to be drawn in Porymap.
+- **Layout**: first generated as a sketch from the Petalburg Woods
+  metatiles, then redrawn in Porymap (first version, still experimental):
+  tall grass with narrow paths and dead ends, boulders, and a pond in
+  the south-east (x 28–34, y 20–26), walked around on land and drawn
+  with the General tileset's rocky-shore water (0x170, rims
+  0x188–0x19A), with the shoreline tile 0x002 under its south edge.
+  Grunt 3 moved to (31, 14), Grunt 4 to (13, 18), Grunt 5 to (27, 24)
+  and the Silver Powder to (17, 25); all are on walkable tiles.
+- **Entrance and exit (the only one)**: a two-tile opening in the east
+  wall of Petalburg Woods (x 46, y 14–15), in the right-hand column
+  reached after the first ledge of the Cut route, drawn in Porymap as a
+  light forest exit (metatile 0x362) framed by a fence (x 46, y 12–13
+  and 16–17). Stepping on it and walking east warps the player
+  (Petalburg Woods warps 6–7) to Deep Petalburg Woods warps 0–1, at its
+  west edge (x 0, y 17–18, light forest exit, metatile 0x361); walking
+  west on them leads back (each tile to the matching one). These are
+  normal arrow warps, as at Petalburg Woods' north and south exits (the
+  former trigger scripts were removed). Column x 47 behind the opening
+  is drawn as walkable ground but cannot be reached, because the
+  opening warps first.
+- **Side entrance metatiles** (added to the Rustboro tileset,
+  `data/tilesets/secondary/rustboro/`, after the last existing metatile,
+  so no existing metatile changed; usable in Porymap on any map with
+  this tileset):
+  - 0x35E: side forest entrance, darker toward the east
+    (`MB_EAST_ARROW_WARP`); its art is the vertical entrance 0x30E
+    rotated 90° (4 new tiles at 0x26C–0x26F, which were empty, unused
+    and outside the tileset's animated tiles).
+  - 0x35F: the same, mirrored, darker toward the west
+    (`MB_WEST_ARROW_WARP`).
+  - 0x360: plain dark forest floor (as 0x316 without the tree tops), for
+    the tile beyond a side entrance.
+  - 0x361 / 0x362: light forest exit, as 0x203 (Petalburg Woods' exits),
+    with `MB_WEST_ARROW_WARP` / `MB_EAST_ARROW_WARP`.
 - **Darker than Petalburg Woods**: on this map only, every color is
   scaled to 11/16 after the shade color map and after the time-of-day
   tint, so the extra darkness also applies at night
   (`IsDeepShadeActive` and `DEEP_SHADE_BRIGHTNESS` in
   `src/field_weather.c`). Other shaded maps are unchanged.
-- **Diving spot**: the 2 × 2 tiles in the middle of the pond
-  (x 30–31, y 22–23) are deep water (General tileset metatiles 0x14E and
-  0x14F, `MB_DEEP_WATER`), and the map has a dive connection to
+- **Diving spot**: drawn as the sea's dive spots are: a dark cross in
+  the middle of the pond (x 31, y 22; x 30–32, y 23; x 31, y 24;
+  General metatile 0x14F) with a ring of intermediate shade around it
+  (the 14 surrounding water tiles, x 29–33, y 21–25; 0x14E). Both are
+  `MB_DEEP_WATER`, so Dive works on the whole area. The map has a dive
+  connection to
   Underwater Deep Petalburg Woods (see below). Reaching it needs Surf
   (the pond is surfable from its shore) and Dive.
 - **Not yet implemented**: wild encounters (the tall grass has no
@@ -462,7 +478,11 @@ the coordinates match those of the pond).
 
 - **Layout**: a first sketch, to be redrawn in Porymap. Below the diving
   spot, a rounded open area (copied from Underwater Route 124; the
-  player can surface from x 29–32, y 21–24, all under the pond's water).
+  player can surface from x 29–32, y 21–24, all under the pond's water;
+  x 29, y 24, x 30–31, y 25, x 32, y 24–25 and x 33, y 24 were opened
+  as well, so every deep-water tile above has open floor below it; the
+  corridor's first tile, x 33, y 23, is under the ring too, so diving
+  there works but surfacing does not).
   From it, a small corridor leads east and keeps getting narrower: two
   tiles wide (x 34–38, y 22–23), then one tile wide (x 39–43, y 22). The
   corridor floor does not allow surfacing (`MB_NO_SURFACING`); the rest
@@ -519,11 +539,17 @@ Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
   - Required, on the only path to the pond: Grunt 1 at x 10, y 13
     (facing east, across the two-tile path), Grunt 2 at x 20, y 16
     (facing north, over the one-tile path at x 20, y 15) and Grunt 3 at
-    x 25, y 19 (facing east, at the pond's entrance).
-  - In dead ends (optional): Grunt 4 at x 33, y 16 (facing south),
-    guarding a **Silver Powder** at x 36, y 17
+    x 31, y 14 (facing east; moved in the Porymap redraw from x 25,
+    y 19, the pond's entrance).
+  - Whether each Grunt still blocks the only path, or stands in a dead
+    end, after the redraw is not yet verified (facing directions were
+    not changed).
+  - In dead ends (optional): Grunt 4 at x 13, y 18 (facing south; moved
+    from x 33, y 16), and a **Silver Powder** at x 17, y 25 (moved from
+    x 36, y 17)
     (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER`, former
-    `FLAG_UNUSED_0x470`); Grunt 5 at x 25, y 27 (facing west, sight 4),
+    `FLAG_UNUSED_0x470`); Grunt 5 at x 27, y 24 (facing west, sight 4;
+    moved from x 25, y 27),
     next to a **Super Potion** at x 24, y 26
     (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SUPER_POTION`, former
     `FLAG_UNUSED_0x468`).

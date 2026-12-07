@@ -12,14 +12,6 @@ DeepPetalburgWoods_EventScript_SetNormanAndMattFacing::
 	setobjectmovementtype LOCALID_DEEP_PETALBURG_WOODS_MATT, MOVEMENT_TYPE_FACE_DOWN
 	return
 
-@ Breezy Emerald: the only way in and out is the opening on the east side of Petalburg Woods
-DeepPetalburgWoods_EventScript_ExitToPetalburgWoods::
-	lockall
-	warp MAP_PETALBURG_WOODS, 45, 14
-	waitstate
-	releaseall
-	end
-
 DeepPetalburgWoods_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1, DeepPetalburgWoods_Text_Grunt1Intro, DeepPetalburgWoods_Text_Grunt1Defeat
 	msgbox DeepPetalburgWoods_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE

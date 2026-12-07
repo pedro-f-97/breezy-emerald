@@ -52,8 +52,8 @@
     {
       "local_id": "LOCALID_DEEP_PETALBURG_WOODS_GRUNT_3",
       "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
-      "x": 25,
-      "y": 19,
+      "x": 31,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -66,8 +66,8 @@
     {
       "local_id": "LOCALID_DEEP_PETALBURG_WOODS_GRUNT_4",
       "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_F",
-      "x": 33,
-      "y": 16,
+      "x": 13,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -80,8 +80,8 @@
     {
       "local_id": "LOCALID_DEEP_PETALBURG_WOODS_GRUNT_5",
       "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
-      "x": 25,
-      "y": 27,
+      "x": 27,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
@@ -94,8 +94,8 @@
     {
       "local_id": "LOCALID_DEEP_PETALBURG_WOODS_SILVER_POWDER",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 36,
-      "y": 17,
+      "x": 17,
+      "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -162,26 +162,23 @@
       "flag": "FLAG_HIDE_DEEP_PETALBURG_WOODS_NORMAN"
     }
   ],
-  "warp_events": [],
-  "coord_events": [
+  "warp_events": [
     {
-      "type": "trigger",
       "x": 0,
       "y": 17,
-      "elevation": 3,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "DeepPetalburgWoods_EventScript_ExitToPetalburgWoods"
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS",
+      "dest_warp_id": "6"
     },
     {
-      "type": "trigger",
       "x": 0,
       "y": 18,
-      "elevation": 3,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "DeepPetalburgWoods_EventScript_ExitToPetalburgWoods"
-    },
+      "elevation": 0,
+      "dest_map": "MAP_PETALBURG_WOODS",
+      "dest_warp_id": "7"
+    }
+  ],
+  "coord_events": [
     {
       "type": "trigger",
       "x": 35,

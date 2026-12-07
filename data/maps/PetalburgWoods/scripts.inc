@@ -472,14 +472,6 @@ PetalburgWoods_Text_TrainerTipsPP:
 	.string "taken to a POKéMON CENTER.$"
 
 
-@ Breezy Emerald: opening on the east side, after the first ledge, leading to Deep Petalburg Woods
-PetalburgWoods_EventScript_EnterDeepPetalburgWoods::
-	lockall
-	warp MAP_DEEP_PETALBURG_WOODS, 1, 17
-	waitstate
-	releaseall
-	end
-
 @ Breezy Emerald: Combee swarm in the central corridor, from Mr. Stone's
 @ request until the Deep Petalburg Woods event is over
 PetalburgWoods_EventScript_CombeeSwarm::

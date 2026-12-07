@@ -355,8 +355,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Gym boy stands in front of the Gym door, blocks it, and explains that Norman is away.
   - [ ] The Gym cannot be entered.
 - [ ] **Deep Petalburg Woods sketch** — in-game testing pending.
-  - [ ] In Petalburg Woods, after the first ledge of the Cut route, walking into the opening in the east wall (x 46, y 14) leads to Deep Petalburg Woods; walking west from its entrance leads back to x 45, y 14.
-  - [ ] Walking past the opening without stepping into it does not warp the player.
+  - [ ] In Petalburg Woods, after the first ledge of the Cut route, stepping on either tile of the fenced opening in the east wall (x 46, y 14–15) and walking east leads to Deep Petalburg Woods (x 0, y 17 or 18); walking west on its exit tiles leads back to the matching tile of the opening. Both sides look right.
+  - [ ] Walking past the opening without stepping into it does not warp the player; standing on it without walking east does not warp either.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
@@ -376,7 +376,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).
   - [ ] He no longer appears in Dewford Town, and the other Dewford Town characters and events work as before.
 - [ ] **Deep Petalburg Woods diving spot and Dome Fossil** (needs Surf and Dive) — in-game testing pending.
-  - [ ] The pond can be surfed from its shore; the dark 2 × 2 patch in its middle (x 30–31, y 22–23) offers Dive.
+  - [ ] The pond can be surfed from its shore; the dark cross in its middle and the intermediate-shade ring around it (x 29–33, y 21–25) offer Dive, and the rest of the pond does not; diving anywhere on them lands on open floor.
   - [ ] Diving lands in Underwater Deep Petalburg Woods at the same position, with underwater music, bubbles and the right look (no wrong tiles).
   - [ ] The corridor east of the open area gets narrower (two tiles, then one) and cannot be left through the rock; surfacing is refused in the corridor and works in the open area, back onto the pond.
   - [ ] The fossil sprite at the end (x 43, y 22) gives the Dome Fossil once and disappears for good.
@@ -391,8 +391,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The opening then leads to Deep Petalburg Woods.
   - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
 - [ ] **Deep Petalburg Woods event** (new game required) — in-game testing pending.
-  - [ ] Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 25, y 19) cannot be walked past without a battle; after each battle the path is free.
-  - [ ] Grunt 4 (x 33, y 16) and Grunt 5 (x 25, y 27) spot the player in their dead ends; the Silver Powder (x 36, y 17) and the Super Potion (x 24, y 26) can be picked up once.
+  - [ ] Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 31, y 14) cannot be walked past without a battle; after each battle the path is free.
+  - [ ] Grunt 4 (x 13, y 18) and Grunt 5 (x 27, y 24) spot the player; the Silver Powder (x 17, y 25) and the Super Potion (x 24, y 26) can be picked up once.
   - [ ] Teams, levels, abilities, natures and held items match `trainers.md` (Shelly's Wingull uses Rain Dance; Damp Rock makes the rain last 8 turns).
   - [ ] The pond can only be reached from the north-west and walked around one way to the north-east corner; the trees added to the sketch block the old paths.
   - [ ] Stepping on x 35 or 36, y 23 walks the player to x 34, y 21 facing Shelly; Matt and Shelly talk, show "!" and face the player; Norman speaks off-screen, walks in from the south without crossing the player and stops at x 35, y 21.
