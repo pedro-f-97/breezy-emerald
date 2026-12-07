@@ -38,6 +38,19 @@ Each entry includes:
 - Mom now has a Delcatty and a Persian that wander around the player's
   house (decorative).
 
+### World — Modified
+
+- Petalburg City: Wally's catching tutorial and the Gym boy's scene
+  were replaced by a required battle against Wally at the west
+  entrance; the Petalburg Gym is closed (the Gym boy blocks the door)
+  until Norman returns, which is not implemented yet (new flag
+  `FLAG_NORMAN_RETURNED`). See "Petalburg City" in `world.md`.
+
+### Trainers — Added
+
+- `TRAINER_WALLY_PETALBURG`: Wally with Ralts Lv. 7 and Swablu Lv. 7
+  (IVs 8, hand-picked moves, abilities and natures).
+
 ### Moves — Modified
 
 - Mr. Stone (Devon Corporation 3F) gives TM54 False Swipe instead of

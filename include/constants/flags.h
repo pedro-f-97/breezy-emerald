@@ -59,7 +59,7 @@
 #define FLAG_MOM_REACTED_BADGE06    0x25 // Breezy Emerald: Mom has reacted to Gym Badge 6
 #define FLAG_MOM_REACTED_BADGE07    0x26 // Breezy Emerald: Mom has reacted to Gym Badge 7
 #define FLAG_MOM_REACTED_BADGE08    0x27 // Breezy Emerald: Mom has reacted to Gym Badge 8
-#define FLAG_UNUSED_0x028    0x28 // Unused Flag
+#define FLAG_NORMAN_RETURNED        0x28 // Breezy Emerald: Norman is back and the Petalburg Gym is open
 #define FLAG_UNUSED_0x029    0x29 // Unused Flag
 #define FLAG_UNUSED_0x02A    0x2A // Unused Flag
 #define FLAG_UNUSED_0x02B    0x2B // Unused Flag

@@ -16879,3 +16879,31 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_WALLY_PETALBURG ===
+Name: WALLY
+Class: Rival
+Pic: Wally
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Ralts
+Level: 7
+Ability: Synchronize
+Modest Nature
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Confusion
+- Disarming Voice
+- Double Team
+- Growl
+
+Swablu
+Level: 7
+Ability: Natural Cure
+Hasty Nature
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Peck
+- Disarming Voice
+- Growl

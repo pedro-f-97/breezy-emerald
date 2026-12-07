@@ -214,7 +214,7 @@
       "elevation": 3,
       "var": "VAR_PETALBURG_CITY_STATE",
       "var_value": "0",
-      "script": "PetalburgCity_EventScript_ShowGymToPlayer0"
+      "script": "PetalburgCity_EventScript_WallyBattle0"
     },
     {
       "type": "trigger",
@@ -223,7 +223,7 @@
       "elevation": 3,
       "var": "VAR_PETALBURG_CITY_STATE",
       "var_value": "0",
-      "script": "PetalburgCity_EventScript_ShowGymToPlayer1"
+      "script": "PetalburgCity_EventScript_WallyBattle1"
     },
     {
       "type": "trigger",
@@ -232,7 +232,7 @@
       "elevation": 3,
       "var": "VAR_PETALBURG_CITY_STATE",
       "var_value": "0",
-      "script": "PetalburgCity_EventScript_ShowGymToPlayer2"
+      "script": "PetalburgCity_EventScript_WallyBattle2"
     },
     {
       "type": "trigger",
@@ -241,7 +241,7 @@
       "elevation": 3,
       "var": "VAR_PETALBURG_CITY_STATE",
       "var_value": "0",
-      "script": "PetalburgCity_EventScript_ShowGymToPlayer3"
+      "script": "PetalburgCity_EventScript_WallyBattle3"
     },
     {
       "type": "trigger",

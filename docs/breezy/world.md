@@ -350,6 +350,51 @@ About a dozen lines elsewhere still treat the player as Norman's child
 belong to the Norman and Wally part of the story rework, still planned
 (see `roadmap.md`).
 
+## Petalburg City
+
+### Wally's first battle (`PetalburgCity`) (Implemented – Untested)
+
+Part of the story rework (point 4 in `roadmap.md`).
+
+- **Removed** — the Gym boy leading the player to the Gym on the first
+  visit, the talk with Norman, and Wally's catching tutorial on Route 102
+  (with the borrowed Zigzagoon). Their scripts and texts were deleted
+  from `PetalburgCity` and `Route102`; the Gym's own tutorial scenes
+  (`PetalburgCity_Gym`) are still in the file but can no longer be
+  reached.
+- **Added** — while `VAR_PETALBURG_CITY_STATE` is 0, Wally waits at the
+  west entrance of the city (x 5, y 11). When the player walks west
+  (the same four trigger tiles at x 8, y 10–13 that started the Gym
+  boy scene), he notices the player, walks up and asks for a battle
+  before he moves to Verdanturf Town (`PetalburgCity_EventScript_WallyBattle`,
+  trainer `TRAINER_WALLY_PETALBURG`, see `trainers.md`). The battle is
+  required: the west exit to Route 104 stays closed until the player
+  wins. If the player loses, the scene starts again next time.
+- After the battle the screen fades, Wally leaves, and the same state
+  changes as after the old tutorial are made: `VAR_PETALBURG_CITY_STATE`
+  = 3, `VAR_PETALBURG_GYM_STATE` = 2 (the other Gyms still count badges
+  from here), Wally's mother leaves the city, the rival leaves Prof.
+  Birch's lab and Prof. Birch's daily location cycle starts
+  (`InitBirchState`).
+- Wally's parents (`PetalburgCity_WallysHouse`) now thank the player for
+  battling Wally instead of helping him catch a Pokémon.
+
+### Gym closed while Norman is away (Implemented – Untested)
+
+- **Added** — the Gym boy (`LOCALID_GYM_BOY`) now stands in front of the
+  Gym door (x 15, y 9) and blocks it, explaining that Norman left to look
+  into the Team Magma and Team Aqua attacks and nobody knows when he
+  will be back (`PetalburgCity_Text_GymIsClosed`).
+- This lasts while `FLAG_NORMAN_RETURNED` (new, former
+  `FLAG_UNUSED_0x028`) is not set. **Nothing sets it yet**: Norman's
+  return is planned to follow a Team Magma or Team Aqua encounter in
+  Petalburg Woods, after the Stone Badge, not yet implemented. Once the
+  flag is set, the Gym boy goes back to his old spot (x 12, y 15) and
+  his old line.
+- **Consequence until then**: the Balance Badge and HM03 Surf (given by
+  Wally's father after Norman) cannot be obtained, so the game cannot be
+  completed past the points that need Surf.
+
 ## Rustboro Pond (former Route 104 north)
 
 ### Separate map (Implemented – Untested)

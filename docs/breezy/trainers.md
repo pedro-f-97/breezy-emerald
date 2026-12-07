@@ -13,4 +13,28 @@ Records trainer changes: identity, location, team composition, levels, and notab
 - **Battle style**: Set style is mandatory (`B_FORCE_SET_STYLE = TRUE`):
   the player is not offered a switch when an opposing Pokémon faints.
 
-*No trainer entries recorded yet.*
+## Petalburg City
+
+### Wally (`TRAINER_WALLY_PETALBURG`) — Added (Implemented – Untested)
+
+- **Map**: Petalburg City, west entrance (first visit, required battle;
+  see "Petalburg City" in `world.md`).
+- **Class / sprite**: Rival, Wally. Single battle, AI "Basic Trainer",
+  no held items.
+- **Team** (IVs 8 in every stat, no EVs; moves chosen by hand among
+  those each species learns by level-up at or below its level):
+
+| Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|
+| Ralts | 7 | Synchronize | Modest | Confusion, Disarming Voice, Double Team, Growl |
+| Swablu | 7 | Natural Cure | Hasty | Peck, Disarming Voice, Growl |
+
+- Swablu has only three moves: at Lv. 7 it has learned no other move.
+- New trainer entry for this battle, ID 855 (`TRAINERS_COUNT_EMERALD`
+  855 → 856; 8 free trainer slots left before
+  `MAX_TRAINERS_COUNT_EMERALD`, 864). Wally's other battles keep their
+  own entries: Mauville City (`TRAINER_WALLY_MAUVILLE`) and Victory Road
+  (`TRAINER_WALLY_VR_1`; `_VR_2` to `_VR_5` are the post-game battle and
+  its rematches).
+- For comparison: the Route 102 trainers are at Lv. 3–5 and the rival on
+  Route 103 at Lv. 5.
