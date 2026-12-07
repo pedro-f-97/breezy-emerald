@@ -60,8 +60,8 @@
 #define FLAG_MOM_REACTED_BADGE07    0x26 // Breezy Emerald: Mom has reacted to Gym Badge 7
 #define FLAG_MOM_REACTED_BADGE08    0x27 // Breezy Emerald: Mom has reacted to Gym Badge 8
 #define FLAG_NORMAN_RETURNED        0x28 // Breezy Emerald: Norman is back and the Petalburg Gym is open
-#define FLAG_UNUSED_0x029    0x29 // Unused Flag
-#define FLAG_UNUSED_0x02A    0x2A // Unused Flag
+#define FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM  0x29 // Breezy Emerald: Combee swarm blocking the central corridor of Petalburg Woods
+#define FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT    0x2A // Breezy Emerald: Team Aqua Grunt at the Deep Petalburg Woods opening
 #define FLAG_UNUSED_0x02B    0x2B // Unused Flag
 #define FLAG_UNUSED_0x02C    0x2C // Unused Flag
 #define FLAG_UNUSED_0x02D    0x2D // Unused Flag

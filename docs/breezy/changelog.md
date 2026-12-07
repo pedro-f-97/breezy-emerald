@@ -50,6 +50,11 @@ Each entry includes:
   through a new opening on the east side of Petalburg Woods; it is darker
   than other shaded maps, also at night (`src/field_weather.c`).
 
+- Petalburg Woods: from Mr. Stone's request, a Combee swarm with a
+  Vespiquen blocks the central corridor, a Hiker near the cuttable trees
+  points to the Cutter, and a Team Aqua Grunt at the Deep Petalburg
+  Woods opening battles the player and runs inside.
+
 ### Trainers — Added
 
 - `TRAINER_WALLY_PETALBURG`: Wally with Ralts Lv. 7 and Swablu Lv. 7
@@ -58,6 +63,9 @@ Each entry includes:
 ### Trainers — Modified
 
 - Rival on Route 103 (all six versions): IVs raised from 0 to 8.
+- `TRAINER_GRUNT_UNUSED` renamed `TRAINER_GRUNT_PETALBURG_WOODS_2`
+  and given a new team (Team Aqua Grunt with Poochyena and Carvanha,
+  Lv. 13) for the Deep Petalburg Woods opening.
 
 ### Moves — Modified
 

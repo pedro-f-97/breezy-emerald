@@ -479,3 +479,91 @@ PetalburgWoods_EventScript_EnterDeepPetalburgWoods::
 	waitstate
 	releaseall
 	end
+
+@ Breezy Emerald: Combee swarm in the central corridor, from Mr. Stone's
+@ request until the Deep Petalburg Woods event is over
+PetalburgWoods_EventScript_CombeeSwarm::
+	lockall
+	waitse
+	playmoncry SPECIES_VESPIQUEN, CRY_MODE_ENCOUNTER
+	msgbox PetalburgWoods_Text_CombeeSwarm, MSGBOX_DEFAULT
+	waitmoncry
+	releaseall
+	end
+
+PetalburgWoods_EventScript_SwarmBlockNorth::
+	goto_if_set FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM, PetalburgWoods_EventScript_SwarmNotThere
+	lockall
+	waitse
+	playmoncry SPECIES_VESPIQUEN, CRY_MODE_ENCOUNTER
+	msgbox PetalburgWoods_Text_CombeeSwarm, MSGBOX_DEFAULT
+	waitmoncry
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp
+	waitmovement 0
+	releaseall
+	end
+
+PetalburgWoods_EventScript_SwarmBlockSouth::
+	goto_if_set FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM, PetalburgWoods_EventScript_SwarmNotThere
+	lockall
+	waitse
+	playmoncry SPECIES_VESPIQUEN, CRY_MODE_ENCOUNTER
+	msgbox PetalburgWoods_Text_CombeeSwarm, MSGBOX_DEFAULT
+	waitmoncry
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkDown
+	waitmovement 0
+	releaseall
+	end
+
+PetalburgWoods_EventScript_SwarmNotThere::
+	end
+
+@ Breezy Emerald: hint about the Cutter, next to the cuttable trees
+PetalburgWoods_EventScript_CutHintHiker::
+	msgbox PetalburgWoods_Text_CutHintHiker, MSGBOX_NPC
+	end
+
+@ Breezy Emerald: Team Aqua Grunt at the Deep Petalburg Woods opening
+PetalburgWoods_EventScript_DeepGrunt::
+	trainerbattle_single TRAINER_GRUNT_PETALBURG_WOODS_2, PetalburgWoods_Text_DeepGruntIntro, PetalburgWoods_Text_DeepGruntDefeat, PetalburgWoods_EventScript_DeepGruntRunsInside
+	end
+
+PetalburgWoods_EventScript_DeepGruntRunsInside::
+	msgbox PetalburgWoods_Text_DeepGruntPostBattle, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PETALBURG_WOODS_DEEP_GRUNT, PetalburgWoods_Movement_DeepGruntRunInside
+	waitmovement 0
+	removeobject LOCALID_PETALBURG_WOODS_DEEP_GRUNT
+	setflag FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT
+	release
+	end
+
+PetalburgWoods_Movement_DeepGruntRunInside:
+	walk_in_place_faster_right
+	walk_fast_right
+	step_end
+
+PetalburgWoods_Text_CombeeSwarm:
+	.string "A swarm of COMBEE is buzzing angrily\n"
+	.string "around a VESPIQUEN!\p"
+	.string "You don't dare get any closer…$"
+
+PetalburgWoods_Text_CutHintHiker:
+	.string "Those small trees block the way,\n"
+	.string "but POKéMON can cut them down.\p"
+	.string "The CUTTER in RUSTBORO CITY gives\n"
+	.string "the HM CUT to TRAINERS who ask.$"
+
+PetalburgWoods_Text_DeepGruntIntro:
+	.string "Huh? A kid? Out here?\p"
+	.string "Nobody's getting past me!\n"
+	.string "TEAM AQUA business is secret!$"
+
+PetalburgWoods_Text_DeepGruntDefeat:
+	.string "Wha…?\n"
+	.string "Beaten by a kid?!$"
+
+PetalburgWoods_Text_DeepGruntPostBattle:
+	.string "Tch! I've got to warn the ADMINS!$"

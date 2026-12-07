@@ -46,3 +46,27 @@ Records trainer changes: identity, location, team composition, levels, and notab
   its rematches).
 - For comparison: the Route 102 trainers are at Lv. 3–5 and the rival on
   Route 103 at Lv. 5.
+
+## Petalburg Woods
+
+### Team Aqua Grunt (`TRAINER_GRUNT_PETALBURG_WOODS_2`) — Added (Implemented – Untested)
+
+- **Map**: Petalburg Woods, at the Deep Petalburg Woods opening (x 45,
+  y 14, facing west, sight 4), visible from Mr. Stone's request
+  (`FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT`). After losing he runs into
+  the opening and disappears (see `world.md`).
+- **Entry**: reuses the unused vanilla entry `TRAINER_GRUNT_UNUSED`
+  (ID 568, renamed), so no new trainer slot is used. Its old team
+  (female Team Magma grunt with Wailmer and Zubat, Lv. 31) was replaced.
+- **Class / sprite**: Team Aqua, Aqua Grunt M, Aqua music. Single
+  battle, AI "Check Bad Move" (as the vanilla Petalburg Woods grunt),
+  no held items.
+- **Team (provisional)**:
+
+| Pokémon | Level | IVs | Moves |
+|---|---|---|---|
+| Poochyena | 13 | 8 in every stat | Default level-up moves |
+| Carvanha | 13 | 8 in every stat | Default level-up moves |
+
+- For comparison: Roxanne's Geodude is Lv. 12; the vanilla Petalburg
+  Woods grunt has a Lv. 9 Poochyena.

@@ -360,3 +360,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+- [ ] **Petalburg Woods: Combee swarm, Cut hint and Team Aqua Grunt** (new game required) — in-game testing pending.
+  - [ ] Before Mr. Stone's request, the corridor is free, there is no Grunt at the opening, and the opening already leads to Deep Petalburg Woods.
+  - [ ] After Mr. Stone gives TM54 False Swipe, three Combee and a Vespiquen fill the central corridor with correct sprites; approaching from the north (or the south) plays the cry, shows the message and the player steps back; talking to them does the same.
+  - [ ] The Hiker next to the cuttable trees mentions the Cutter in Rustboro City.
+  - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Poochyena and Carvanha, Lv. 13).
+  - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
+  - [ ] The opening then leads to Deep Petalburg Woods.

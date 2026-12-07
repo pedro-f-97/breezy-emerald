@@ -427,28 +427,49 @@ region map section and name popup shared with Petalburg Woods
   `src/field_weather.c`). Other shaded maps are unchanged.
 - **Not yet implemented**: wild encounters (the tall grass has no
   encounter table yet; species to be decided, Bug and Dark types,
-  Bug or Water types in the water), trainers, the Team Aqua Admins and
-  the events below.
+  Bug or Water types in the water, without repeating Surskit),
+  trainers, the Team Aqua Admins and the planned events below.
+
+### Petalburg Woods events (Implemented – Untested)
+
+- **Combee swarm** — from Mr. Stone's request (Devon Corporation 3F,
+  when he gives TM54 False Swipe, `FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM`
+  cleared; new flag, former `FLAG_UNUSED_0x029`, set at the start of a new
+  game), three Combee and a Vespiquen fill the central corridor (Combee
+  at x 26–27, y 20 and x 27, y 22; Vespiquen at x 26, y 21). Stepping on
+  the tile above (x 26–27, y 19) or below (x 26–27, y 24) the corridor,
+  or talking to them, plays Vespiquen's cry and "You don't dare get any
+  closer…", and the player steps back. The only way south is then the
+  Cut route (trees at x 19, y 10–11) and its ledges. The swarm is not
+  removed yet (planned at the end of the Deep Petalburg Woods event).
+- **Cut hint** — a Hiker (x 17, y 9, always present) next to the
+  cuttable trees says that the Cutter in Rustboro City gives HM01 Cut.
+- **Team Aqua Grunt** — from the same point, a Grunt
+  (`TRAINER_GRUNT_PETALBURG_WOODS_2`, see `trainers.md`) stands at the
+  opening (x 45, y 14, facing west) and battles the player on sight.
+  After losing he says he must warn the Admins, runs into the opening
+  and disappears (`FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT`, new flag,
+  former `FLAG_UNUSED_0x02A`). No text reminds the player of Norman:
+  following the Grunt is the player's own choice.
+- The opening can be entered at any time, also before Mr. Stone's
+  request (Deep Petalburg Woods is then empty).
+- **Known issue (map change pending)**: the ledges of the Cut route only
+  go down, so a player who skips Deep Petalburg Woods and jumps the
+  second ledge ends up south of the swarm and cannot return north
+  through the woods. For now Mr. Briney's boat avoids a softlock; once
+  the boat is removed, the map must offer a way back up (to be drawn in
+  Porymap).
 
 ### Planned events (decided, not yet implemented)
 
-- After Mr. Stone gives the letter (Devon Corporation 3F), a Combee swarm
-  with a Vespiquen blocks the central corridor of Petalburg Woods
-  (x 26–27, y 20–23); the player does not even dare to approach. The
-  only way south is then the Cut route (trees at x 19, y 10–11) and its
-  ledges. An NPC near the cuttable trees mentions the Cutter in Rustboro
-  City (HM01 Cut).
-- A Team Aqua Grunt battles the player near the new opening and, after
-  losing, runs inside. Following him is the player's choice (the player
-  remembers that Norman is investigating the attacks).
-- Inside, Grunts are scattered around the pond. Matt and Shelly are on
-  the opposite side, searching for the Blue Orb (they do not find it;
-  Mt. Pyre is unchanged). It is implied, not shown, that they caused the
-  swarm. When the player reaches them, Norman arrives from off-screen
-  and joins the player in a double battle against both Admins.
+- Inside Deep Petalburg Woods, Grunts are scattered around the pond.
+  Matt and Shelly are on the opposite side, searching for the Blue Orb
+  (they do not find it; Mt. Pyre is unchanged). It is implied, not
+  shown, that they caused the swarm. When the player reaches them,
+  Norman arrives from off-screen and joins the player in a double
+  battle against both Admins.
 - Afterwards the swarm leaves the corridor and Norman returns to the
   Petalburg Gym (`FLAG_NORMAN_RETURNED`).
-- Combee will appear as a wild Pokémon in Petalburg Woods.
 
 ## Rustboro Pond (former Route 104 north)
 
