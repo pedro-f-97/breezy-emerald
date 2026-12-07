@@ -471,3 +471,11 @@ PetalburgWoods_Text_TrainerTipsPP:
 	.string "If a POKéMON runs out of PP, it must be\n"
 	.string "taken to a POKéMON CENTER.$"
 
+
+@ Breezy Emerald: opening on the east side, after the first ledge, leading to Deep Petalburg Woods
+PetalburgWoods_EventScript_EnterDeepPetalburgWoods::
+	lockall
+	warp MAP_DEEP_PETALBURG_WOODS, 1, 17
+	waitstate
+	releaseall
+	end

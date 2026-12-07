@@ -354,3 +354,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Petalburg Gym closed** — in-game testing pending.
   - [ ] The Gym boy stands in front of the Gym door, blocks it, and explains that Norman is away.
   - [ ] The Gym cannot be entered.
+- [ ] **Deep Petalburg Woods sketch** — in-game testing pending.
+  - [ ] In Petalburg Woods, after the first ledge of the Cut route, walking into the opening in the east wall (x 46, y 14) leads to Deep Petalburg Woods; walking west from its entrance leads back to x 45, y 14.
+  - [ ] Walking past the opening without stepping into it does not warp the player.
+  - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
+  - [ ] Petalburg Woods and other shaded maps look as before.
+  - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.

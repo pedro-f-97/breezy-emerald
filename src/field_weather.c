@@ -20,6 +20,7 @@
 #include "gpu_regs.h"
 #include "field_camera.h"
 #include "overworld.h"
+#include "constants/maps.h"
 
 #define DROUGHT_COLOR_INDEX(color) ((((color) >> 1) & 0xF) | (((color) >> 2) & 0xF0) | (((color) >> 3) & 0xF00))
 
@@ -61,6 +62,18 @@ EWRAM_DATA struct Weather gWeather = {0};
 EWRAM_DATA static u8 ALIGNED(2) sFieldEffectPaletteColorMapTypes[32] = {0};
 
 static const u8 *sPaletteColorMapTypes;
+
+// Breezy Emerald: Deep Petalburg Woods is darker than other shaded maps.
+// Colors are scaled by DEEP_SHADE_BRIGHTNESS / 16 after the shade color map
+// (and after the time-of-day tint, so it stacks with night).
+#define DEEP_SHADE_BRIGHTNESS 11
+
+static bool32 IsDeepShadeActive(void)
+{
+    return gWeatherPtr->currWeather == WEATHER_SHADE
+        && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DEEP_PETALBURG_WOODS)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DEEP_PETALBURG_WOODS);
+}
 
 static const u8 sDarkenedContrastColorMaps[NUM_WEATHER_COLOR_MAPS][32] =
 {
@@ -495,6 +508,8 @@ static void ApplyColorMap(u8 startPalIndex, u8 numPalettes, s8 colorMapIndex)
                 else
                     colorMap = sDarkenedContrastColorMaps[colorMapIndex];
 
+                bool32 deepShade = IsDeepShadeActive();
+
                 for (i = 0; i < 16; i++)
                 {
                     // Apply color map to the original color.
@@ -502,6 +517,12 @@ static void ApplyColorMap(u8 startPalIndex, u8 numPalettes, s8 colorMapIndex)
                     r = colorMap[baseColor.r];
                     g = colorMap[baseColor.g];
                     b = colorMap[baseColor.b];
+                    if (deepShade)
+                    {
+                        r = (r * DEEP_SHADE_BRIGHTNESS) >> 4;
+                        g = (g * DEEP_SHADE_BRIGHTNESS) >> 4;
+                        b = (b * DEEP_SHADE_BRIGHTNESS) >> 4;
+                    }
                     gPlttBufferFaded[palOffset++] = RGB2(r, g, b);
                 }
             }
@@ -594,6 +615,13 @@ static void ApplyColorMapWithBlend(u8 startPalIndex, u8 numPalettes, s8 colorMap
                 u8 r = colorMap[baseColor.r];
                 u8 g = colorMap[baseColor.g];
                 u8 b = colorMap[baseColor.b];
+
+                if (IsDeepShadeActive())
+                {
+                    r = (r * DEEP_SHADE_BRIGHTNESS) >> 4;
+                    g = (g * DEEP_SHADE_BRIGHTNESS) >> 4;
+                    b = (b * DEEP_SHADE_BRIGHTNESS) >> 4;
+                }
 
                 // Apply color map and target blend color to the original color.
                 r += ((rBlend - r) * blendCoeff) >> 4;

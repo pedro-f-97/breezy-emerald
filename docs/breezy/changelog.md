@@ -46,6 +46,10 @@ Each entry includes:
   until Norman returns, which is not implemented yet (new flag
   `FLAG_NORMAN_RETURNED`). See "Petalburg City" in `world.md`.
 
+- New map Deep Petalburg Woods (first sketch, no events yet), entered
+  through a new opening on the east side of Petalburg Woods; it is darker
+  than other shaded maps, also at night (`src/field_weather.c`).
+
 ### Trainers — Added
 
 - `TRAINER_WALLY_PETALBURG`: Wally with Ralts Lv. 7 and Swablu Lv. 7

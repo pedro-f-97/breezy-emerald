@@ -395,6 +395,61 @@ Part of the story rework (point 4 in `roadmap.md`).
   Wally's father after Norman) cannot be obtained, so the game cannot be
   completed past the points that need Surf.
 
+## Petalburg Woods and Deep Petalburg Woods
+
+### Deep Petalburg Woods (`DeepPetalburgWoods`) — sketch (Implemented – Untested)
+
+New map (`MAP_DEEP_PETALBURG_WOODS`, group `gMapGroup_Dungeons`, layout
+`LAYOUT_DEEP_PETALBURG_WOODS`, 40 × 31, tilesets General + Rustboro,
+region map section and name popup shared with Petalburg Woods
+(`MAPSEC_PETALBURG_WOODS`), music `MUS_PETALBURG_WOODS`, weather
+`WEATHER_SHADE`, map type Route).
+
+- **Layout**: a first sketch generated from the Petalburg Woods metatiles,
+  to be redrawn in Porymap. Tall grass everywhere, narrow paths with
+  several dead ends, and a pond in the south-east that is walked around
+  on land (no Surf is available at this point). The Team Aqua Admins
+  will stand on the east side of the pond.
+- **Entrance and exit (the only one)**: a one-tile opening in the east
+  wall of Petalburg Woods (x 46, y 14), in the right-hand column reached
+  after the first ledge of the Cut route. Walking into it runs
+  `PetalburgWoods_EventScript_EnterDeepPetalburgWoods`, which warps the
+  player to x 1, y 17 of Deep Petalburg Woods. Walking west off its
+  entrance (x 0, y 17–18) runs
+  `DeepPetalburgWoods_EventScript_ExitToPetalburgWoods`, back to x 45,
+  y 14 of Petalburg Woods. Both are trigger tiles (`VAR_TEMP_0` = 0)
+  because the tilesets have no east/west arrow-warp metatile; the final
+  entrance tiles are to be drawn in Porymap.
+- **Darker than Petalburg Woods**: on this map only, every color is
+  scaled to 11/16 after the shade color map and after the time-of-day
+  tint, so the extra darkness also applies at night
+  (`IsDeepShadeActive` and `DEEP_SHADE_BRIGHTNESS` in
+  `src/field_weather.c`). Other shaded maps are unchanged.
+- **Not yet implemented**: wild encounters (the tall grass has no
+  encounter table yet; species to be decided, Bug and Dark types,
+  Bug or Water types in the water), trainers, the Team Aqua Admins and
+  the events below.
+
+### Planned events (decided, not yet implemented)
+
+- After Mr. Stone gives the letter (Devon Corporation 3F), a Combee swarm
+  with a Vespiquen blocks the central corridor of Petalburg Woods
+  (x 26–27, y 20–23); the player does not even dare to approach. The
+  only way south is then the Cut route (trees at x 19, y 10–11) and its
+  ledges. An NPC near the cuttable trees mentions the Cutter in Rustboro
+  City (HM01 Cut).
+- A Team Aqua Grunt battles the player near the new opening and, after
+  losing, runs inside. Following him is the player's choice (the player
+  remembers that Norman is investigating the attacks).
+- Inside, Grunts are scattered around the pond. Matt and Shelly are on
+  the opposite side, searching for the Blue Orb (they do not find it;
+  Mt. Pyre is unchanged). It is implied, not shown, that they caused the
+  swarm. When the player reaches them, Norman arrives from off-screen
+  and joins the player in a double battle against both Admins.
+- Afterwards the swarm leaves the corridor and Norman returns to the
+  Petalburg Gym (`FLAG_NORMAN_RETURNED`).
+- Combee will appear as a wild Pokémon in Petalburg Woods.
+
 ## Rustboro Pond (former Route 104 north)
 
 ### Separate map (Implemented – Untested)

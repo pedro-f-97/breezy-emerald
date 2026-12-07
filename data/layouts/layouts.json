@@ -9334,6 +9334,17 @@
       "border_filepath": "data/layouts/RustboroPond/border.bin",
       "blockdata_filepath": "data/layouts/RustboroPond/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DEEP_PETALBURG_WOODS",
+      "name": "DeepPetalburgWoods_Layout",
+      "width": 40,
+      "height": 31,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/DeepPetalburgWoods/border.bin",
+      "blockdata_filepath": "data/layouts/DeepPetalburgWoods/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
