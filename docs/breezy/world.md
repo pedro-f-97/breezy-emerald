@@ -801,7 +801,8 @@ Drawn in Porymap; experimental, may still change after in-game testing.
 
 - **Added** — Scott stands outside the Dewford Gym at (10, 18), facing
   left, after Brawly is defeated. He congratulates the player on
-  defeating a second Gym, gives **HM05 Rock Climb**
+  defeating a second Gym (and mentions Tucker, from the Rustboro City
+  challenge), gives **HM05 Rock Climb**
   (`DewfordTown_EventScript_Scott`), explains it, then walks away and
   does not return.
 - Visibility: new flag `FLAG_HIDE_DEWFORD_TOWN_SCOTT` (was
@@ -849,7 +850,9 @@ Drawn in Porymap; experimental, may still change after in-game testing.
   cleared when the rival is defeated).
 - **Blocking**: eight triggers on row 57 (x 12–19), active while
   `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 1, stop the player. The first
-  time, Scott introduces himself and Tucker and explains the challenge
+  time, Scott greets the player (they met in Petalburg City, where he
+  did not ask the player's name; he asks it here), introduces
+  Tucker and explains the challenge
   (`FLAG_RUSTBORO_SCOTT_CHALLENGE_EXPLAINED`). Then he asks if the
   player is ready; "No" makes the player step back north (to row 56).
   Talking to Scott or Tucker runs the same script. The south exit (to

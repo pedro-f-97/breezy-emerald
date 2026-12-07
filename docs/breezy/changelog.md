@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-07
 
+### World — Modified
+
+- Scott's dialogue made consistent: in Rustboro City he now reminds the
+  player that they met in Petalburg City, and in Dewford Town he no
+  longer introduces himself again and mentions Tucker.
+
 ### World, Trainers — Added, Modified
 
 - Rustboro City: the rival battle after Mr. Stone's request is now

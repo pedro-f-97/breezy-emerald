@@ -748,11 +748,11 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "definition of “in” right now.$"
 
 DewfordTown_Text_ScottTwoGymsDown:
-	.string "SCOTT: Hey there! Remember me?\n"
-	.string "It's SCOTT.\p"
+	.string "SCOTT: Hey there, {PLAYER}{KUN}!\p"
 	.string "I caught the end of your match\n"
 	.string "with BRAWLY. That was something!\p"
-	.string "That makes two GYMS down already.\n"
+	.string "Two GYMS down already…\n"
+	.string "TUCKER was right about you.\p"
 	.string "Then you're ready for this.$"
 
 DewfordTown_Text_ScottExplainRockClimb:

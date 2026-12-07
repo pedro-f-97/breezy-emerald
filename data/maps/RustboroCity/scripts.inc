@@ -1450,7 +1450,10 @@ RustboroCity_Text_YouCanHave2On2Battle:
 	.string "could beat two TRAINERS by yourself?$"
 
 RustboroCity_Text_ScottIntro:
-	.string "SCOTT: Hi! I'm SCOTT.\p"
+	.string "SCOTT: Hey there! Remember me?\n"
+	.string "We met in PETALBURG CITY.\p"
+	.string "I never asked your name back then…\n"
+	.string "{PLAYER}{KUN}? Nice to meet you properly!\p"
 	.string "I saw your battle just now. A GYM\n"
 	.string "BADGE already, and skills like that…\l"
 	.string "You've got real potential!\p"
