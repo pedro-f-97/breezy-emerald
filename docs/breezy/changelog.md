@@ -51,6 +51,10 @@ Each entry includes:
 - `TRAINER_WALLY_PETALBURG`: Wally with Ralts Lv. 7 and Swablu Lv. 7
   (IVs 8, hand-picked moves, abilities and natures).
 
+### Trainers — Modified
+
+- Rival on Route 103 (all six versions): IVs raised from 0 to 8.
+
 ### Moves — Modified
 
 - Mr. Stone (Devon Corporation 3F) gives TM54 False Swipe instead of

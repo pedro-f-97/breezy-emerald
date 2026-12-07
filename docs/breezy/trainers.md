@@ -13,6 +13,14 @@ Records trainer changes: identity, location, team composition, levels, and notab
 - **Battle style**: Set style is mandatory (`B_FORCE_SET_STYLE = TRUE`):
   the player is not offered a switch when an opposing Pokémon faints.
 
+## Route 103
+
+### Rival, first battle (`TRAINER_MAY_ROUTE_103_*`, `TRAINER_BRENDAN_ROUTE_103_*`) — Modified (Implemented – Untested)
+
+- All six versions (May or Brendan, with Treecko, Torchic or Mudkip):
+  IVs raised from 0 to 8 in every stat. Team (one starter, Lv. 5),
+  moves and AI unchanged.
+
 ## Petalburg City
 
 ### Wally (`TRAINER_WALLY_PETALBURG`) — Added (Implemented – Untested)
