@@ -386,14 +386,24 @@ Part of the story rework (point 4 in `roadmap.md`).
   into the Team Magma and Team Aqua attacks and nobody knows when he
   will be back (`PetalburgCity_Text_GymIsClosed`).
 - This lasts while `FLAG_NORMAN_RETURNED` (new, former
-  `FLAG_UNUSED_0x028`) is not set. **Nothing sets it yet**: Norman's
-  return is planned to follow a Team Magma or Team Aqua encounter in
-  Petalburg Woods, after the Stone Badge, not yet implemented. Once the
-  flag is set, the Gym boy goes back to his old spot (x 12, y 15) and
-  his old line.
-- **Consequence until then**: the Balance Badge and HM03 Surf (given by
-  Wally's father after Norman) cannot be obtained, so the game cannot be
-  completed past the points that need Surf.
+  `FLAG_UNUSED_0x028`) is not set. It is set at the end of the Deep
+  Petalburg Woods event (see "Petalburg Woods and Deep Petalburg Woods").
+  Once the flag is set, the Gym boy goes back to his old spot (x 12,
+  y 15) and his old line.
+- **Consequence for now**: the Gym interior is still vanilla (Norman's
+  battle needs four badges), so the Balance Badge and HM03 Surf (given
+  by Wally's father after Norman) cannot be obtained yet, and the game
+  cannot be completed past the points that need Surf.
+
+### Old Rod fisherman (Implemented – Untested)
+
+- **Moved** — the fisherman who gives the **Old Rod** stands by the
+  city's west pond (x 7, y 20, facing west), instead of Dewford Town
+  (x 12, y 14). Same character, script and texts (renamed
+  `PetalburgCity_EventScript_OldRodFisherman`; `FLAG_RECEIVED_OLD_ROD`
+  unchanged), except his first line: "This pond is a great fishing
+  spot." instead of "This is a renowned fishing spot." He is there from
+  the start of the game. He no longer appears in Dewford Town.
 
 ## Petalburg Woods and Deep Petalburg Woods
 

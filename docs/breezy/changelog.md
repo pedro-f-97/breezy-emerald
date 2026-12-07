@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-07
 
+### World — Modified
+
+- The Old Rod fisherman moved from Dewford Town to the west pond of
+  Petalburg City, so the Old Rod is available from the start. See "Old
+  Rod fisherman" in `world.md`.
+
 ### World, Pokémon — Added
 
 - Diving spot in the Deep Petalburg Woods pond, leading to a new small

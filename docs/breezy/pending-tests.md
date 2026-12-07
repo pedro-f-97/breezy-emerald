@@ -360,6 +360,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+- [ ] **Old Rod fisherman in Petalburg City** — in-game testing pending.
+  - [ ] The fisherman stands by the west pond of Petalburg City (x 7, y 20), facing the water, from the start of the game.
+  - [ ] Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).
+  - [ ] He no longer appears in Dewford Town, and the other Dewford Town characters and events work as before.
 - [ ] **Deep Petalburg Woods diving spot and Dome Fossil** (needs Surf and Dive) — in-game testing pending.
   - [ ] The pond can be surfed from its shore; the dark 2 × 2 patch in its middle (x 30–31, y 22–23) offers Dive.
   - [ ] Diving lands in Underwater Deep Petalburg Woods at the same position, with underwater music, bubbles and the right look (no wrong tiles).
