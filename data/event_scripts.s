@@ -191,6 +191,7 @@ gStdScripts_End::
 	.include "data/maps/Underwater_Route125/scripts.inc"
 	.include "data/maps/RustboroPond/scripts.inc"
 	.include "data/maps/DeepPetalburgWoods/scripts.inc"
+	.include "data/maps/Underwater_DeepPetalburgWoods/scripts.inc"
 	.include "data/maps/LittlerootTown_BrendansHouse_1F/scripts.inc"
 	.include "data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc"
 	.include "data/maps/LittlerootTown_MaysHouse_1F/scripts.inc"

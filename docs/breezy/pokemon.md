@@ -527,6 +527,21 @@ fishing redesign.
 | Surf, Routes 104 (south), 110, 115 | All day | Tentacool 95%, Pelipper 5% | Temporary |
 | Surf, Route 129 | All day | Tentacool 99%, Wailord 1% | Temporary |
 
+## Fossils
+
+### Kabuto (Dome Fossil) — Added (Implemented – Untested)
+
+- **Source**: the Dome Fossil lies at the end of the underwater corridor
+  below the Deep Petalburg Woods pond (Underwater Deep Petalburg Woods,
+  x 43, y 22; see `world.md`). Reaching it needs Surf and Dive.
+- **Revival**: the researcher on Devon Corporation 2F (Rustboro City)
+  now also revives the Dome Fossil into **Kabuto, Lv. 20**, like the
+  vanilla Root and Claw Fossils (Lileep and Anorith, Lv. 20, unchanged).
+  If the player carries the Dome Fossil, the researcher offers it first;
+  only one fossil is revived at a time (`VAR_WHICH_FOSSIL_REVIVED` 3 =
+  Kabuto).
+- Kabutops: unchanged evolution (Kabuto at level 40).
+
 ## Species Availability (Implemented – Untested)
 
 Set in `include/config/species_enabled.h`:

@@ -9345,6 +9345,17 @@
       "border_filepath": "data/layouts/DeepPetalburgWoods/border.bin",
       "blockdata_filepath": "data/layouts/DeepPetalburgWoods/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_DEEP_PETALBURG_WOODS",
+      "name": "Underwater_DeepPetalburgWoods_Layout",
+      "width": 48,
+      "height": 31,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/Underwater_DeepPetalburgWoods/border.bin",
+      "blockdata_filepath": "data/layouts/Underwater_DeepPetalburgWoods/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

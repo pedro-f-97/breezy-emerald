@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-07
 
+### World, Pokémon — Added
+
+- Diving spot in the Deep Petalburg Woods pond, leading to a new small
+  underwater map whose corridor gets narrower and ends at a Dome Fossil.
+  The Devon Corporation 2F researcher now also revives the Dome Fossil
+  into Kabuto (Lv. 20). See "Underwater Deep Petalburg Woods" in
+  `world.md` and "Fossils" in `pokemon.md`.
+
 ### World, Trainers — Added
 
 - Deep Petalburg Woods event: five Team Aqua Grunts (three required,

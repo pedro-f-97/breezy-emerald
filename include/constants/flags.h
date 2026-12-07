@@ -1188,7 +1188,7 @@
 #define FLAG_ITEM_ROUTE_104_POTION                                  0x46F
 #define FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER                0x470 // Breezy Emerald
 #define FLAG_ITEM_ROUTE_103_PP_UP                                   0x471
-#define FLAG_UNUSED_0x472                                           0x472 // Unused Flag
+#define FLAG_ITEM_UNDERWATER_DEEP_PETALBURG_WOODS_DOME_FOSSIL       0x472 // Breezy Emerald
 #define FLAG_ITEM_ROUTE_108_STAR_PIECE                              0x473
 #define FLAG_ITEM_ROUTE_109_POTION                                  0x474
 #define FLAG_ITEM_ROUTE_110_ELIXIR                                  0x475

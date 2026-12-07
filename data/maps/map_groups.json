@@ -472,7 +472,8 @@
     "TerraCave_End",
     "AlteringCave",
     "MeteorFalls_StevensCave",
-    "DeepPetalburgWoods"
+    "DeepPetalburgWoods",
+    "Underwater_DeepPetalburgWoods"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

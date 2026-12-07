@@ -431,9 +431,40 @@ region map section and name popup shared with Petalburg Woods
   tint, so the extra darkness also applies at night
   (`IsDeepShadeActive` and `DEEP_SHADE_BRIGHTNESS` in
   `src/field_weather.c`). Other shaded maps are unchanged.
+- **Diving spot**: the 2 × 2 tiles in the middle of the pond
+  (x 30–31, y 22–23) are deep water (General tileset metatiles 0x14E and
+  0x14F, `MB_DEEP_WATER`), and the map has a dive connection to
+  Underwater Deep Petalburg Woods (see below). Reaching it needs Surf
+  (the pond is surfable from its shore) and Dive.
 - **Not yet implemented**: wild encounters (the tall grass has no
   encounter table yet; species to be decided, Bug and Dark types,
   Bug or Water types in the water, without repeating Surskit).
+
+### Underwater Deep Petalburg Woods (`Underwater_DeepPetalburgWoods`) — sketch (Implemented – Untested)
+
+New map (`MAP_UNDERWATER_DEEP_PETALBURG_WOODS`, group
+`gMapGroup_Dungeons`, layout `LAYOUT_UNDERWATER_DEEP_PETALBURG_WOODS`,
+48 × 31, tilesets General + Underwater, region map section
+`MAPSEC_PETALBURG_WOODS` without a name popup, music `MUS_UNDERWATER`,
+weather `WEATHER_UNDERWATER_BUBBLES`, map type Underwater), reached by
+diving from the Deep Petalburg Woods pond (dive and emerge connections;
+the coordinates match those of the pond).
+
+- **Layout**: a first sketch, to be redrawn in Porymap. Below the diving
+  spot, a rounded open area (copied from Underwater Route 124; the
+  player can surface from x 29–32, y 21–24, all under the pond's water).
+  From it, a small corridor leads east and keeps getting narrower: two
+  tiles wide (x 34–38, y 22–23), then one tile wide (x 39–43, y 22). The
+  corridor floor does not allow surfacing (`MB_NO_SURFACING`); the rest
+  is rock. The corridor lies under the forest, so the map is wider than
+  Deep Petalburg Woods.
+- **Dome Fossil** at the end of the corridor (x 43, y 22), shown with the
+  vanilla fossil sprite (`OBJ_EVENT_GFX_FOSSIL`), picked up once
+  (`Common_EventScript_FindItem`,
+  `FLAG_ITEM_UNDERWATER_DEEP_PETALBURG_WOODS_DOME_FOSSIL`, former
+  `FLAG_UNUSED_0x472`). It can be revived into Kabuto on Devon
+  Corporation 2F (see `pokemon.md`).
+- No wild encounters.
 
 ### Petalburg Woods events (Implemented – Untested)
 

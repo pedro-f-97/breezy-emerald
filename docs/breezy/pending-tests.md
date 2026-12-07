@@ -360,6 +360,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+- [ ] **Deep Petalburg Woods diving spot and Dome Fossil** (needs Surf and Dive) — in-game testing pending.
+  - [ ] The pond can be surfed from its shore; the dark 2 × 2 patch in its middle (x 30–31, y 22–23) offers Dive.
+  - [ ] Diving lands in Underwater Deep Petalburg Woods at the same position, with underwater music, bubbles and the right look (no wrong tiles).
+  - [ ] The corridor east of the open area gets narrower (two tiles, then one) and cannot be left through the rock; surfacing is refused in the corridor and works in the open area, back onto the pond.
+  - [ ] The fossil sprite at the end (x 43, y 22) gives the Dome Fossil once and disappears for good.
+  - [ ] On Devon Corporation 2F, the researcher takes the Dome Fossil; after leaving and coming back, he gives Kabuto Lv. 20 (party or PC, nickname offered); the Fossil Maniac's comment about a revived Pokémon still works.
+  - [ ] The Root and Claw Fossils are still revived as before.
 - [ ] **Petalburg Woods: Combee swarm, Cut hint and Team Aqua Grunt** (new game required) — in-game testing pending.
   - [ ] Before Mr. Stone's request, the corridor is free, there is no Grunt at the opening, and the opening already leads to Deep Petalburg Woods.
   - [ ] After Mr. Stone gives TM54 False Swipe, three Combee and a Vespiquen fill the central corridor with correct sprites; approaching from the north (or the south) plays the cry, shows the message and the player steps back; talking to them does the same.
