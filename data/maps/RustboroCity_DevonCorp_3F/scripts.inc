@@ -55,9 +55,9 @@ RustboroCity_DevonCorp_3F_EventScript_MeetPresident::
 	giveitem ITEM_TM_FALSE_SWIPE
 	setflag FLAG_RECEIVED_POKENAV
 	setflag FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT
-	@ Breezy Emerald: the Combee swarm and the Team Aqua Grunt appear in Petalburg Woods
-	clearflag FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM
-	clearflag FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT
+	@ Breezy Emerald: the Combee swarm and the Team Aqua Grunt appear in Petalburg Woods,
+	@ unless the player already cleared Deep Petalburg Woods before this point
+	call_if_unset FLAG_NORMAN_RETURNED, RustboroCity_DevonCorp_3F_EventScript_StartPetalburgWoodsEvent
 	msgbox RustboroCity_DevonCorp_3F_Text_MrStoneExplainFalseSwipeRestUp, MSGBOX_DEFAULT
 	closemessage
 	call Common_EventScript_OutOfCenterPartyHeal
@@ -73,6 +73,12 @@ RustboroCity_DevonCorp_3F_EventScript_MeetPresident::
 	setvar VAR_RUSTBORO_CITY_STATE, 6
 	releaseall
 	end
+
+@ Breezy Emerald
+RustboroCity_DevonCorp_3F_EventScript_StartPetalburgWoodsEvent::
+	clearflag FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM
+	clearflag FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT
+	return
 
 RustboroCity_DevonCorp_3F_Movement_Unused:
 	walk_up

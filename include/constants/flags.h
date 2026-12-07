@@ -62,9 +62,9 @@
 #define FLAG_NORMAN_RETURNED        0x28 // Breezy Emerald: Norman is back and the Petalburg Gym is open
 #define FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM  0x29 // Breezy Emerald: Combee swarm blocking the central corridor of Petalburg Woods
 #define FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT    0x2A // Breezy Emerald: Team Aqua Grunt at the Deep Petalburg Woods opening
-#define FLAG_UNUSED_0x02B    0x2B // Unused Flag
-#define FLAG_UNUSED_0x02C    0x2C // Unused Flag
-#define FLAG_UNUSED_0x02D    0x2D // Unused Flag
+#define FLAG_HIDE_DEEP_PETALBURG_WOODS_SHELLY   0x2B // Breezy Emerald: Shelly at the Deep Petalburg Woods pond
+#define FLAG_HIDE_DEEP_PETALBURG_WOODS_NORMAN   0x2C // Breezy Emerald: Norman at the Deep Petalburg Woods pond
+#define FLAG_HIDE_DEEP_PETALBURG_WOODS_MATT     0x2D // Breezy Emerald: Matt at the Deep Petalburg Woods pond
 #define FLAG_UNUSED_0x02E    0x2E // Unused Flag
 #define FLAG_UNUSED_0x02F    0x2F // Unused Flag
 #define FLAG_UNUSED_0x030    0x30 // Unused Flag
@@ -1178,7 +1178,7 @@
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MASTER_BALL                 0x465 // Unused Flag, leftover from the Ruby Magma hideout
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MAX_ELIXIR                  0x466 // Unused Flag, leftover from the Ruby Magma hideout
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B2F_NEST_BALL                   0x467 // Unused Flag, leftover from the Ruby Magma hideout
-#define FLAG_UNUSED_0x468                                           0x468 // Unused Flag
+#define FLAG_ITEM_DEEP_PETALBURG_WOODS_SUPER_POTION                 0x468 // Breezy Emerald
 #define FLAG_ITEM_MT_PYRE_2F_ULTRA_BALL                             0x469
 #define FLAG_ITEM_MT_PYRE_4F_SEA_INCENSE                            0x46A
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_WEST_MAX_REVIVE                 0x46B
@@ -1186,7 +1186,7 @@
 #define FLAG_ITEM_MOSSDEEP_STEVENS_HOUSE_HM08                       0x46D // Unused Flag, leftover from R/S. HM08 is given to the player directly in Emerald
 #define FLAG_ITEM_ROUTE_119_NUGGET                                  0x46E
 #define FLAG_ITEM_ROUTE_104_POTION                                  0x46F
-#define FLAG_UNUSED_0x470                                           0x470 // Unused Flag
+#define FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER                0x470 // Breezy Emerald
 #define FLAG_ITEM_ROUTE_103_PP_UP                                   0x471
 #define FLAG_UNUSED_0x472                                           0x472 // Unused Flag
 #define FLAG_ITEM_ROUTE_108_STAR_PIECE                              0x473

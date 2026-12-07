@@ -14,6 +14,19 @@ Each entry includes:
 
 ## 2026-12-07
 
+### World, Trainers — Added
+
+- Deep Petalburg Woods event: five Team Aqua Grunts (three required,
+  two in dead ends guarding a Silver Powder and a Super Potion, Lv.
+  17–19), and Matt and Shelly by the pond. Norman arrives and battles
+  Matt (simulated) while the player battles Shelly alone (Lv. 22, three
+  Pokémon). Afterwards the Combee swarm leaves Petalburg Woods
+  and Norman returns (`FLAG_NORMAN_RETURNED`). The map sketch was
+  changed so the pond is reached and walked around one way. If the
+  event is done before Mr. Stone's request, he no longer brings out the
+  swarm. See "Deep Petalburg Woods event" in `world.md` and "Deep
+  Petalburg Woods" in `trainers.md`.
+
 ### Gameplay — Modified
 
 - DexNav: the rare higher-level bonus (4% chance) was reduced from +10 to

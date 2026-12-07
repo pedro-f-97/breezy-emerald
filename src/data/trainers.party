@@ -16907,3 +16907,175 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Peck
 - Disarming Voice
 - Growl
+
+=== TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Check Bad Move
+
+Zubat
+Level: 17
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Poison Fang
+- Astonish
+- Supersonic
+- Absorb
+
+Poochyena
+Level: 17
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Bite
+- Howl
+- Sand Attack
+- Leer
+
+=== TRAINER_GRUNT_DEEP_PETALBURG_WOODS_2 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt F
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Check Bad Move
+
+Wingull
+Level: 17
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Wing Attack
+- Water Gun
+- Quick Attack
+- Supersonic
+
+Carvanha
+Level: 18
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Bite
+- Poison Fang
+- Aqua Jet
+- Scary Face
+
+=== TRAINER_GRUNT_DEEP_PETALBURG_WOODS_3 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Check Bad Move
+
+Tentacool
+Level: 18
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Water Pulse
+- Acid
+- Wrap
+- Supersonic
+
+Zubat
+Level: 18
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Poison Fang
+- Astonish
+- Supersonic
+- Mean Look
+
+Poochyena
+Level: 18
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Bite
+- Roar
+- Howl
+- Sand Attack
+
+=== TRAINER_GRUNT_DEEP_PETALBURG_WOODS_4 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt F
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Check Bad Move
+
+Purrloin
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Fake Out
+- Fury Swipes
+- Torment
+- Sand Attack
+
+Corphish
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Knock Off
+- Bubble Beam
+- Taunt
+- Harden
+
+=== TRAINER_GRUNT_DEEP_PETALBURG_WOODS_5 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Check Bad Move
+
+Krabby
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Metal Claw
+- Mud Shot
+- Water Gun
+- Protect
+
+Zubat
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+- Poison Fang
+- Astonish
+- Supersonic
+- Mean Look
+
+=== TRAINER_SHELLY_DEEP_PETALBURG_WOODS ===
+Name: SHELLY
+Class: Aqua Admin
+Pic: Aqua Admin F
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+Wingull @ Damp Rock
+Level: 22
+Ability: Hydration
+Modest Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Rain Dance
+- Water Pulse
+- Wing Attack
+- Supersonic
+
+Carvanha
+Level: 22
+Ability: Speed Boost
+Adamant Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Bite
+- Ice Fang
+- Poison Fang
+- Aqua Jet
+
+Lombre @ Oran Berry
+Level: 22
+Ability: Swift Swim
+Modest Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Fake Out
+- Mega Drain
+- Water Gun
+- Knock Off

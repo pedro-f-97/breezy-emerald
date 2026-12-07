@@ -408,8 +408,14 @@ region map section and name popup shared with Petalburg Woods
 - **Layout**: a first sketch generated from the Petalburg Woods metatiles,
   to be redrawn in Porymap. Tall grass everywhere, narrow paths with
   several dead ends, and a pond in the south-east that is walked around
-  on land (no Surf is available at this point). The Team Aqua Admins
-  will stand on the east side of the pond.
+  on land (no Surf is available at this point). Sketch changes for the
+  events below: the path that reached the pond from the north-east
+  (x 33–36, y 18 and x 34–35, y 19) and the pond's north shore at
+  x 30–31, y 19 were filled with trees, so the pond is reached only from
+  the north-west (x 25–26, y 18–19) and the shore is walked one way,
+  west, south and east, to a dead end in the north-east corner where
+  Matt and Shelly stand. The north-east path (rows 15 and 17, east of
+  x 21) became a dead end.
 - **Entrance and exit (the only one)**: a one-tile opening in the east
   wall of Petalburg Woods (x 46, y 14), in the right-hand column reached
   after the first ledge of the Cut route. Walking into it runs
@@ -427,8 +433,7 @@ region map section and name popup shared with Petalburg Woods
   `src/field_weather.c`). Other shaded maps are unchanged.
 - **Not yet implemented**: wild encounters (the tall grass has no
   encounter table yet; species to be decided, Bug and Dark types,
-  Bug or Water types in the water, without repeating Surskit),
-  trainers, the Team Aqua Admins and the planned events below.
+  Bug or Water types in the water, without repeating Surskit).
 
 ### Petalburg Woods events (Implemented – Untested)
 
@@ -440,8 +445,8 @@ region map section and name popup shared with Petalburg Woods
   the tile above (x 26–27, y 19) or below (x 26–27, y 24) the corridor,
   or talking to them, plays Vespiquen's cry and "You don't dare get any
   closer…", and the player steps back. The only way south is then the
-  Cut route (trees at x 19, y 10–11) and its ledges. The swarm is not
-  removed yet (planned at the end of the Deep Petalburg Woods event).
+  Cut route (trees at x 19, y 10–11) and its ledges. The swarm leaves at
+  the end of the Deep Petalburg Woods event (see below).
 - **Cut hint** — a Hiker (x 17, y 9, always present) next to the
   cuttable trees says that the Cutter in Rustboro City gives HM01 Cut.
 - **Team Aqua Grunt** — from the same point, a Grunt
@@ -452,7 +457,11 @@ region map section and name popup shared with Petalburg Woods
   former `FLAG_UNUSED_0x02A`). No text reminds the player of Norman:
   following the Grunt is the player's own choice.
 - The opening can be entered at any time, also before Mr. Stone's
-  request (Deep Petalburg Woods is then empty).
+  request. Its Grunts, Matt and Shelly are there from the start, so the
+  whole event can be done before Mr. Stone's request; in that case Mr.
+  Stone no longer brings out the swarm and the opening Grunt
+  (`RustboroCity_DevonCorp_3F_EventScript_StartPetalburgWoodsEvent`,
+  called only while `FLAG_NORMAN_RETURNED` is unset).
 - **Combee** as a wild Pokémon in Petalburg Woods (see `pokemon.md`).
 - **Known issue (map change pending)**: the ledges of the Cut route only
   go down, so a player who skips Deep Petalburg Woods and jumps the
@@ -461,16 +470,57 @@ region map section and name popup shared with Petalburg Woods
   the boat is removed, the map must offer a way back up (to be drawn in
   Porymap).
 
-### Planned events (decided, not yet implemented)
+### Deep Petalburg Woods event (Implemented – Untested)
 
-- Inside Deep Petalburg Woods, Grunts are scattered around the pond.
-  Matt and Shelly are on the opposite side, searching for the Blue Orb
-  (they do not find it; Mt. Pyre is unchanged). It is implied, not
-  shown, that they caused the swarm. When the player reaches them,
-  Norman arrives from off-screen and joins the player in a double
-  battle against both Admins.
-- Afterwards the swarm leaves the corridor and Norman returns to the
-  Petalburg Gym (`FLAG_NORMAN_RETURNED`).
+Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
+
+- **Grunts** (Team Aqua, battle on sight):
+  - Required, on the only path to the pond: Grunt 1 at x 10, y 13
+    (facing east, across the two-tile path), Grunt 2 at x 20, y 16
+    (facing north, over the one-tile path at x 20, y 15) and Grunt 3 at
+    x 25, y 19 (facing east, at the pond's entrance).
+  - In dead ends (optional): Grunt 4 at x 33, y 16 (facing south),
+    guarding a **Silver Powder** at x 36, y 17
+    (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER`, former
+    `FLAG_UNUSED_0x470`); Grunt 5 at x 25, y 27 (facing west, sight 4),
+    next to a **Super Potion** at x 24, y 26
+    (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SUPER_POTION`, former
+    `FLAG_UNUSED_0x468`).
+- **Matt and Shelly** stand in the pond's north-east corner (Matt x 33,
+  y 20; Shelly x 34, y 20), searching for the Blue Orb and not finding
+  it (Mt. Pyre is unchanged). It is implied, not shown, that Team Aqua
+  stirred up the Combee hive.
+- **Scene**: stepping on x 35–36, y 23 (while
+  `VAR_DEEP_PETALBURG_WOODS_STATE`, former `VAR_UNUSED_0x4083`, is 0)
+  walks the player to x 34, y 21, in front of Shelly. The Admins talk,
+  notice the player and challenge them together; Norman speaks from
+  off-screen, walks in from the south (from x 29, y 27) and stops at
+  x 35, y 21, next to the player. He introduces himself as the Petalburg
+  City Gym Leader, who has been following Team Aqua through the woods,
+  and challenges Matt. Norman and Matt stay on screen, facing each other
+  (their battle is simulated, not fought); the variable becomes 1.
+- **Battle against Shelly** (a single battle, instead of the first plan
+  of a multi battle with Norman as the partner: Norman has no battle
+  back sprite): it starts right away, with no question and no heal.
+  Losing whites out as usual; on return, Norman and Matt are still
+  facing each other (set on map load while the variable is 1, in
+  `DeepPetalburgWoods_OnTransition`) and talking to Shelly starts the
+  battle again. Talking to Norman or Matt only gives a line.
+- **Afterwards**: Shelly says it is not over and Matt says they are
+  pulling out; both leave (`FLAG_HIDE_DEEP_PETALBURG_WOODS_SHELLY`,
+  former `FLAG_UNUSED_0x02B`, and `FLAG_HIDE_DEEP_PETALBURG_WOODS_MATT`,
+  former `FLAG_UNUSED_0x02D`). Norman says the swarm will calm down,
+  that he is going back to Petalburg and that his Gym is open again,
+  then leaves (`FLAG_HIDE_DEEP_PETALBURG_WOODS_NORMAN`, former
+  `FLAG_UNUSED_0x02C`, set at the start of a new game). The Combee swarm
+  and the opening Grunt are hidden, `FLAG_NORMAN_RETURNED` is set (the
+  Gym boy leaves the Petalburg Gym door) and the variable becomes 2.
+- **Not yet done**: the Petalburg Gym interior is still vanilla (Norman
+  stands at the entrance and uses the vanilla texts that call the player
+  his child, and his battle needs four badges); the Norman Gym rework is
+  the next step. The scene's movements follow the sketch: if the
+  Porymap redraw moves the pond corner, the trigger tiles, positions and
+  movements must be updated.
 
 ## Rustboro Pond (former Route 104 north)
 

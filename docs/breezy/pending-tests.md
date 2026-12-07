@@ -368,3 +368,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
   - [ ] The opening then leads to Deep Petalburg Woods.
   - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
+- [ ] **Deep Petalburg Woods event** (new game required) — in-game testing pending.
+  - [ ] Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 25, y 19) cannot be walked past without a battle; after each battle the path is free.
+  - [ ] Grunt 4 (x 33, y 16) and Grunt 5 (x 25, y 27) spot the player in their dead ends; the Silver Powder (x 36, y 17) and the Super Potion (x 24, y 26) can be picked up once.
+  - [ ] Teams, levels, abilities, natures and held items match `trainers.md` (Shelly's Wingull uses Rain Dance; Damp Rock makes the rain last 8 turns).
+  - [ ] The pond can only be reached from the north-west and walked around one way to the north-east corner; the trees added to the sketch block the old paths.
+  - [ ] Stepping on x 35 or 36, y 23 walks the player to x 34, y 21 facing Shelly; Matt and Shelly talk, show "!" and face the player; Norman speaks off-screen, walks in from the south without crossing the player and stops at x 35, y 21.
+  - [ ] Norman challenges Matt; Norman (facing west) and Matt (facing south) stay on screen, and the battle against Shelly starts right away, with no question.
+  - [ ] Losing whites out; coming back, Norman, Matt and Shelly are still there with the same facing; talking to Shelly starts the battle again; Norman and Matt only talk.
+  - [ ] After beating Shelly, Shelly and Matt talk and leave after a fade; Norman talks and leaves; none of them comes back.
+  - [ ] Afterwards, the Combee swarm and the opening Grunt are gone from Petalburg Woods, and the Gym boy no longer blocks the Petalburg Gym door (the Gym interior is still vanilla: not part of this test).
+  - [ ] Doing the whole event before Mr. Stone's request (after getting Cut): Mr. Stone no longer brings out the swarm or the opening Grunt.

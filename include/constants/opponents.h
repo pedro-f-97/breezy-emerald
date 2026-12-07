@@ -860,12 +860,18 @@
 #define TRAINER_BRENDAN_PLACEHOLDER         853
 #define TRAINER_MAY_PLACEHOLDER             854
 #define TRAINER_WALLY_PETALBURG             855 // Breezy Emerald
+#define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1 856 // Breezy Emerald
+#define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_2 857 // Breezy Emerald
+#define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_3 858 // Breezy Emerald
+#define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_4 859 // Breezy Emerald
+#define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_5 860 // Breezy Emerald
+#define TRAINER_SHELLY_DEEP_PETALBURG_WOODS 861 // Breezy Emerald
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 8 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     856
+#define TRAINERS_COUNT_EMERALD     862
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
 #if IS_FRLG

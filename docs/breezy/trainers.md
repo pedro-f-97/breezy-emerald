@@ -70,3 +70,48 @@ Records trainer changes: identity, location, team composition, levels, and notab
 
 - For comparison: Roxanne's Geodude is Lv. 12; the vanilla Petalburg
   Woods grunt has a Lv. 9 Poochyena.
+
+## Deep Petalburg Woods
+
+Event and positions in `world.md` ("Deep Petalburg Woods event"). New
+entries `TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1`–`_5` and
+`TRAINER_SHELLY_DEEP_PETALBURG_WOODS` (IDs 856–861;
+`TRAINERS_COUNT_EMERALD` is now 862, leaving two free slots below
+`MAX_TRAINERS_COUNT_EMERALD` 864). The vanilla Matt and Shelly entries
+are unchanged. Matt has no battle here: Norman battles him (simulated, not fought).
+
+Levels are deliberately above the next vanilla Gym (Brawly's ace is
+Lv. 19): the project raises the mid-game level curve with more battles.
+Planned (after in-game testing): add more trainer battles before this
+event (number and places not yet decided) so that reaching these levels
+does not need grinding.
+No Pokémon is below its normal evolution level. The Grunt species are
+provisional: the Team Aqua and Team Magma rosters are still to be
+defined with the expanded Pokédex (see `roadmap.md`).
+
+### Team Aqua Grunts (`TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1`–`_5`) — Added (Implemented – Untested)
+
+Team Aqua class, Aqua Grunt M/F sprites, Aqua music, single battles,
+AI "Check Bad Move", IVs 8 in every stat, no natures, abilities or held
+items set.
+
+| Grunt | Where | Pokémon (level: moves) |
+|---|---|---|
+| 1 (M) | Required, first | Zubat 17: Poison Fang, Astonish, Supersonic, Absorb · Poochyena 17: Bite, Howl, Sand Attack, Leer |
+| 2 (F) | Required, second | Wingull 17: Wing Attack, Water Gun, Quick Attack, Supersonic · Carvanha 18: Bite, Poison Fang, Aqua Jet, Scary Face |
+| 3 (M) | Required, pond entrance | Tentacool 18: Water Pulse, Acid, Wrap, Supersonic · Zubat 18: Poison Fang, Astonish, Supersonic, Mean Look · Poochyena 18: Bite, Roar, Howl, Sand Attack |
+| 4 (F) | Dead end (Silver Powder) | Purrloin 19: Fake Out, Fury Swipes, Torment, Sand Attack · Corphish 19: Knock Off, Bubble Beam, Taunt, Harden |
+| 5 (M) | Dead end (Super Potion) | Krabby 19: Metal Claw, Mud Shot, Water Gun, Protect · Zubat 19: Poison Fang, Astonish, Supersonic, Mean Look |
+
+### Shelly (`TRAINER_SHELLY_DEEP_PETALBURG_WOODS`) — Added (Implemented – Untested)
+
+Single battle, started right after the scene with no heal (Norman battles Matt meanwhile; see `world.md`). Aqua Admin
+class, Aqua Admin F sprite, Aqua music, AI "Basic Trainer", IVs 20 in
+every stat. Her team plays in rain (Rain Dance is a TM move; trainers
+may use TM moves).
+
+| Pokémon | Level | Ability | Nature | Item | Moves |
+|---|---|---|---|---|---|
+| Wingull | 22 | Hydration | Modest | Damp Rock | Rain Dance (TM), Water Pulse, Wing Attack, Supersonic |
+| Carvanha | 22 | Speed Boost (Hidden) | Adamant | — | Bite, Ice Fang, Poison Fang, Aqua Jet |
+| Lombre | 22 | Swift Swim | Modest | Oran Berry | Fake Out, Mega Drain, Water Gun, Knock Off |
