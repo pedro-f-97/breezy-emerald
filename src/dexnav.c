@@ -1222,7 +1222,7 @@ static u8 DexNavTryGenerateMonLevel(enum Species species, enum EncounterType env
         return MON_LEVEL_NONEXISTENT;   //species not found in the area
 
     if (Random() % 100 < 4)
-        levelBonus += 10; //4% chance of having a +10 level
+        levelBonus += DEXNAV_RARE_LEVEL_BONUS; //4% chance of a higher level (Breezy Emerald: +5 instead of +10)
 
     if (levelBase + levelBonus > MAX_LEVEL)
         return MAX_LEVEL;

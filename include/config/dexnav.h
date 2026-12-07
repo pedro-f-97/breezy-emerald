@@ -20,6 +20,7 @@
 #define MAX_PROXIMITY                   20
 
 #define DEXNAV_CHAIN_MAX                100 // maximum chain value
+#define DEXNAV_RARE_LEVEL_BONUS         5   // Levels added in the 4% chance of a higher-level Pokémon (10 in pokeemerald-expansion)
 
 // hidden Pokémon options - an approximation of values due to lack of available data
 #define HIDDEN_MON_STEP_COUNT       100  // Look for hidden Pokémon every x steps

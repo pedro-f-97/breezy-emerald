@@ -12,6 +12,15 @@ Each entry includes:
 
 ---
 
+## 2026-12-07
+
+### Gameplay — Modified
+
+- DexNav: the rare higher-level bonus (4% chance) was reduced from +10 to
+  +5 levels, through the new config `DEXNAV_RARE_LEVEL_BONUS`
+  (`include/config/dexnav.h`). The chain bonus (+1 level per 5 in the
+  chain) is unchanged. See "DexNav Pokémon level" in `gameplay.md`.
+
 ## 2026-12-06
 
 ### World — Added

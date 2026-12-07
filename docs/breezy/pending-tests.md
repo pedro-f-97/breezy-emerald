@@ -117,6 +117,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Pokédex area screen shows the same areas for every time-of-day label.
   - ✅ Night tables: on Routes 101 and 102, Poochyena is clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00.
   - [ ] Meteor Falls: Solrock appears from 06:00 to 19:00 and Lunatone from 19:00 to 06:00 (grass and surfing).
+- [ ] **DexNav — rare level bonus +5** (`DEXNAV_RARE_LEVEL_BONUS = 5`) — in-game testing pending.
+  - [ ] DexNav Pokémon are usually at the map's encounter level (e.g. Rustboro Pond Taillow: 4–6); occasionally one is up to 5 levels higher (e.g. Taillow at 9–11), and never 10 levels higher (no level-16 Taillow on Rustboro Pond with a short chain).
 - [ ] **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
 - [ ] **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
 - [ ] **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.

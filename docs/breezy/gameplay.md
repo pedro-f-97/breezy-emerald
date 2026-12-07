@@ -575,6 +575,17 @@ is actually being developed or modified.
   the player runs or bikes within `SNEAKING_PROXIMITY` = 4 tiles, if the
   search exceeds the timeout, and the signal is lost beyond
   `MAX_PROXIMITY` = 20 tiles.
+- **DexNav Pokémon level** (Implemented – Untested): the level of a
+  Pokémon found with the DexNav is computed in
+  `DexNavTryGenerateMonLevel()` (`src/dexnav.c`). It starts from the
+  species' level in the map's encounter table for that encounter type,
+  adds 1 level for every 5 in the DexNav chain (`dexNavChain / 5`; the
+  chain resets when changing maps and is capped at `DEXNAV_CHAIN_MAX` =
+  100), and has a 4% chance of adding `DEXNAV_RARE_LEVEL_BONUS` levels.
+  New config `DEXNAV_RARE_LEVEL_BONUS = 5` (`include/config/dexnav.h`)
+  reduces that rare bonus from +10 (pokeemerald-expansion) to +5, so an
+  early-game DexNav Pokémon is at most 5 levels above the map's
+  encounters (plus the chain bonus). The level is capped at 100.
 - **Overworld poison**: `OW_POISON_DAMAGE` set to `GEN_4` in
   `include/config/overworld.h` (previously `GEN_LATEST`, where poison
   deals no damage outside battle). Every 4 steps, each poisoned Pokémon
