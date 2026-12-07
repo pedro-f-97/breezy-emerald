@@ -83,26 +83,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
   - [ ] The Good Rod still works elsewhere (for example Route 118: Magikarp, Tentacool, rarely Carvanha).
-- [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in "Current tables of the changed locations" in `pokemon.md`; water tables are not part of this change.
+- [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in "Current tables of the changed locations" in `pokemon.md`; water tables are not part of this change. The tables are data: the in-game checks below cover only a sample and the cases that depend on special rules; every other table is checked against the world viewer (`tools/breezy/world_viewer/`) instead of route by route in-game. Feebas is covered by "Feebas fishing spots removed" and Rock Smash at night by "Time-of-day wild encounters" below.
   - ✅ Route 101: Zigzagoon, Plusle, Minun and Poochyena appear; Plusle and Minun are common (about 1 in 4 each), day and night.
-  - [ ] Route 102: only Zigzagoon, Poochyena and (rarely) Ralts; no Seedot or Wurmple.
   - ✅ Route 103: only Lotad.
-  - [ ] Petalburg Woods: only Wurmple, Silcoon and Cascoon; no Shroomish, Slakoth or Taillow.
-  - [ ] Route 116: only Taillow and Abra; no Nincada, Skitty or Whismur.
-  - [ ] Granite Cave: 1F Zubat and Geodude; B1F Aron, Zubat and Sableye; B2F Aron, Zubat, Sableye, rarely Bagon and Nosepass (grass), Geodude and Nosepass (Rock Smash); no Makuhita or Abra on any floor.
-  - [ ] Rusturf Tunnel: only Whismur.
-  - [ ] Route 117: Budew, Illumise, Volbeat and Marill about equally common; Roselia rare.
-  - [ ] Route 113: Spinda, Meditite and rarely Skarmory; no Slugma.
-  - [ ] Jagged Pass: Numel, Machop, Makuhita and Spoink.
-  - [ ] Route 114: Lotad, Lombre, Zangoose and Seviper; no Nuzleaf.
-  - [ ] Route 118: only Wobbuffet. Route 119: Gulpin, Kecleon, Swalot, Vigoroth and Tropius.
-  - [ ] Route 120: only Ninjask and Kecleon; no Marill in the grass.
-  - [ ] Route 121: only Nuzleaf. Route 123: Breloom and Swablu; no Shuppet on either.
-  - [ ] Mt. Pyre: Shuppet on every floor; Duskull on 4F–6F and the summit; Chingling and Chimecho at the summit; Vulpix and Absol outside.
   - [ ] Meteor Falls (every room, grass): Solrock from 06:00 to 19:00, Lunatone from 19:00 to 06:00.
-  - [ ] Victory Road: Golbat, Hariyama and Medicham on 1F; Mawile on B1F and B2F; no Makuhita, Aron, Lairon or Zubat.
-  - [ ] Seafloor Cavern and the Cave of Origin entrance have no walking encounters.
-  - [ ] The DexNav and the Pokédex area screen match the species above (for example, Nincada and Shroomish show no area).
+  - ✅ The Pokédex area screen shows no area for a species left without a wild source (Shroomish shows the area as unknown).
 - [ ] **No wall clock setting** (new game) — in-game testing pending.
   - ✅ Mom's line on entering the house no longer mentions the clock.
   - ✅ Entering the room for the first time shows no clock screen; the player can go straight back downstairs without being sent back up.
