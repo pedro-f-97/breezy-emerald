@@ -16,7 +16,7 @@ The project aims to create a modern, challenging and polished reimagining of the
 - Difficulty should be somewhat higher than the base game.
 - Create difficulty through intelligent teams, movesets, abilities, held items and AI.
 - Avoid excessive levels, grinding and restrictive team requirements.
-- Keep the original story structure recognizable while allowing improvements.
+- The story and characters may be rewritten (e.g. a story set some years after the original, new characters, removed teams), as long as Hoenn's identity is preserved.
 
 ## Documentation requirements
 
