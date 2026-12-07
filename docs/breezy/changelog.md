@@ -21,6 +21,26 @@ Each entry includes:
   (`include/config/dexnav.h`). The chain bonus (+1 level per 5 in the
   chain) is unchanged. See "DexNav Pokémon level" in `gameplay.md`.
 
+### World — Modified
+
+- New opening without the player's father (story rework, part of
+  point 4): the truck and TV lines changed (the TV now reports Team
+  Magma and Team Aqua attacks), Prof. Birch gives the Pokédex right
+  after the starter, Mom gives a beginner pack (Running Shoes, PokéNav,
+  Exp. Share) the first time the player leaves Littleroot Town, and the
+  rival gives the 5 Poké Balls on Route 103. Route 102 still opens only
+  after the Route 103 rival battle. The Oldale Town rival scene was
+  removed. See "Opening without Dad, and Mom" in `world.md`.
+- Mom reacts once to each Gym Badge when talked to at home (new flags
+  `FLAG_MOM_REACTED_BADGE01`–`08`), and gives the S.S. Ticket after the
+  Hall of Fame instead of Dad, who no longer appears.
+- Mom's Match Call lines no longer mention the player's father.
+
+### Moves — Modified
+
+- Mr. Stone (Devon Corporation 3F) gives TM54 False Swipe instead of
+  the PokéNav and TM66 Payback instead of the Exp. Share.
+
 ## 2026-12-06
 
 ### World — Added

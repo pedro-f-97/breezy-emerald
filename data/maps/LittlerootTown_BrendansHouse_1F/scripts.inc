@@ -307,18 +307,21 @@ PlayersHouse_1F_Text_OhComeQuickly:
 	.string "MOM: Oh! {PLAYER}, {PLAYER}!\n"
 	.string "Quick! Come quickly!$"
 
-PlayersHouse_1F_Text_MaybeDadWillBeOn:
-	.string "MOM: Look! It's PETALBURG GYM!\n"
-	.string "Maybe DAD will be on!$"
+PlayersHouse_1F_Text_ItsTheNewsAgain:
+	.string "MOM: Look, it's the news…\n"
+	.string "It's about those attacks again!$"
 
-PlayersHouse_1F_Text_ItsOverWeMissedHim:
-	.string "MOM: Oh… It's over.\p"
-	.string "I think DAD was on, but we missed him.\n"
-	.string "Too bad.$"
+PlayersHouse_1F_Text_SuchScaryNews:
+	.string "MOM: Oh, dear…\n"
+	.string "Such scary news.\p"
+	.string "I hoped we'd be leaving all that\n"
+	.string "behind with the big city…\p"
+	.string "At least LITTLEROOT is peaceful.\n"
+	.string "Let's hope it stays that way.$"
 
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:
-	.string "Oh, yes.\n"
-	.string "One of DAD's friends lives in town.\p"
+	.string "Oh, that's right.\n"
+	.string "Our neighbor is a POKéMON PROFESSOR.\p"
 	.string "PROF. BIRCH is his name.\p"
 	.string "He lives right next door, so you should\n"
 	.string "go over and introduce yourself.$"
@@ -338,9 +341,61 @@ PlayersHouse_1F_Text_YouShouldRestABit:
 PlayersHouse_1F_Text_TakeCareHoney:
 	.string "MOM: Take care, honey!$"
 
-PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:
-	.string "MOM: Oh? Did DAD give you that BADGE?\p"
-	.string "Then here's something from your MOM!$"
+PlayersHouse_1F_Text_HeresSomethingFromMom:
+	.string "MOM: Oh, and I've been keeping this\n"
+	.string "for you, honey.\p"
+	.string "Here's something from your MOM!$"
+
+PlayersHouse_1F_Text_MomReactStoneBadge:
+	.string "MOM: Oh! Is that the STONE BADGE\n"
+	.string "from the RUSTBORO GYM?\p"
+	.string "I'm so proud of you, honey!\n"
+	.string "Keep it somewhere safe, now.$"
+
+PlayersHouse_1F_Text_MomReactKnuckleBadge:
+	.string "MOM: The KNUCKLE BADGE?\n"
+	.string "You went all the way to DEWFORD?\p"
+	.string "My goodness… Just promise me you\n"
+	.string "won't take any silly risks.$"
+
+PlayersHouse_1F_Text_MomReactDynamoBadge:
+	.string "MOM: The DYNAMO BADGE from MAUVILLE!\n"
+	.string "You're growing up so fast.\p"
+	.string "Are you eating properly out there?\n"
+	.string "You look a little thin, honey.$"
+
+PlayersHouse_1F_Text_MomReactHeatBadge:
+	.string "MOM: The HEAT BADGE from LAVARIDGE!\p"
+	.string "I hope you didn't get caught up in\n"
+	.string "any of that trouble on the news…\p"
+	.string "You'd tell your mom if you had,\n"
+	.string "wouldn't you?$"
+
+PlayersHouse_1F_Text_MomReactBalanceBadge:
+	.string "MOM: The BALANCE BADGE…\n"
+	.string "So NORMAN is back in PETALBURG?\p"
+	.string "If even GYM LEADERS have to go out\n"
+	.string "and investigate… Please be careful.$"
+
+PlayersHouse_1F_Text_MomReactFeatherBadge:
+	.string "MOM: The FEATHER BADGE from FORTREE!\n"
+	.string "You've come so far, honey.\p"
+	.string "The weather has been so strange\n"
+	.string "lately… Stay warm and dry, okay?$"
+
+PlayersHouse_1F_Text_MomReactMindBadge:
+	.string "MOM: The MIND BADGE?\n"
+	.string "All the way out in MOSSDEEP!\p"
+	.string "You're getting close to the POKéMON\n"
+	.string "LEAGUE, aren't you? I'm cheering\l"
+	.string "for you, honey!$"
+
+PlayersHouse_1F_Text_MomReactRainBadge:
+	.string "MOM: The RAIN BADGE from\n"
+	.string "SOOTOPOLIS…\p"
+	.string "So you're going to the POKéMON\n"
+	.string "LEAGUE… Your mom will be watching\l"
+	.string "on TV, honey!$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:
 	.string "Don't push yourself too hard, dear.\n"
@@ -348,9 +403,9 @@ PlayersHouse_1F_Text_DontPushYourselfTooHard:
 	.string "Go for it, honey!$"
 
 PlayersHouse_1F_Text_IsThatAPokenav:
-	.string "MOM: What is that, honey? A POKéNAV?\n"
-	.string "Someone from DEVON gave it to you?\p"
-	.string "Well, honey, how about registering\n"
+	.string "MOM: Your POKéNAV can make calls\n"
+	.string "now, honey?\p"
+	.string "Well, then, how about registering\n"
 	.string "your mom?\p"
 	.string "… … …$"
 
@@ -364,9 +419,12 @@ PlayersHouse_1F_Text_Vigoroth1:
 PlayersHouse_1F_Text_Vigoroth2:
 	.string "Huggoh, uggo uggo…$"
 
-PlayersHouse_1F_Text_ReportFromPetalburgGym:
-	.string "INTERVIEWER: …We brought you this\n"
-	.string "report from in front of PETALBURG GYM.$"
+PlayersHouse_1F_Text_NewsReportOnTeamAttacks:
+	.string "INTERVIEWER: …Reports of attacks by\n"
+	.string "TEAM MAGMA and TEAM AQUA keep\l"
+	.string "coming in from all over HOENN.\p"
+	.string "Their goals remain unknown.\n"
+	.string "Please stay alert, everyone.$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
 	.string "There is a movie on TV.\p"
@@ -383,31 +441,19 @@ PlayersHouse_1F_Text_RunningShoesManual:
 	.string "the road running!”$"
 
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
-	.string "DAD: Hm?\p"
-	.string "Hey, it's {PLAYER}!\p"
-	.string "It's been a while since I saw you,\n"
-	.string "but you look…stronger, somehow.\p"
-	.string "That's the impression I get.\n"
-	.string "But your old man hasn't given up yet!\p"
+	.string "MOM: {PLAYER}! Welcome home, honey!\p"
+	.string "It's been a while, but you look…\n"
+	.string "stronger, somehow.\p"
+	.string "The CHAMPION of HOENN… I'm so proud\n"
+	.string "of you!\p"
 	.string "Oh, yes, I have something for you.\n"
-	.string "This came to you from someone named\l"
+	.string "This came for you from someone named\l"
 	.string "MR. BRINEY.$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
-	.string "DAD: Hm, a TICKET for a ferry?\p"
-	.string "If I recall, there are ferry ports in\n"
-	.string "SLATEPORT and LILYCOVE.$"
-
-PlayersHouse_1F_Text_BetterGetBackToGym:
-	.string "I'd better get back to PETALBURG GYM.\p"
-	.string "MOM, thanks for looking after the house\n"
-	.string "while I'm away.$"
-
-PlayersHouse_1F_Text_DadShouldStayLonger:
-	.string "MOM: That DAD of yours…\p"
-	.string "He comes home for the first time in a\n"
-	.string "while, but all he talks about is POKéMON.\p"
-	.string "He should relax and stay a little longer.$"
+	.string "MOM: A TICKET for a ferry?\p"
+	.string "If I remember right, there are ferry\n"
+	.string "ports in SLATEPORT and LILYCOVE.$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
 	.string "MOM: Is that a breaking news story?$"

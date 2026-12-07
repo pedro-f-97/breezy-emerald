@@ -157,7 +157,7 @@ PlayersHouse_1F_EventScript_PetalburgGymReportMale::
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_PlayerApproachTVForGymMale
 	waitmovement 0
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
-	msgbox PlayersHouse_1F_Text_MaybeDadWillBeOn, MSGBOX_DEFAULT
+	msgbox PlayersHouse_1F_Text_ItsTheNewsAgain, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_0x8005, PlayersHouse_1F_Movement_MomMakeRoomToSeeTVMale
 	waitmovement 0
@@ -166,7 +166,7 @@ PlayersHouse_1F_EventScript_PetalburgGymReportMale::
 	call PlayersHouse_1F_EventScript_WatchGymBroadcast
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	msgbox PlayersHouse_1F_Text_ItsOverWeMissedHim, MSGBOX_DEFAULT
+	msgbox PlayersHouse_1F_Text_SuchScaryNews, MSGBOX_DEFAULT
 	msgbox PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_TEMP_1, 1
@@ -182,7 +182,7 @@ PlayersHouse_1F_EventScript_PetalburgGymReportFemale::
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_PlayerApproachTVForGymFemale
 	waitmovement 0
 	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
-	msgbox PlayersHouse_1F_Text_MaybeDadWillBeOn, MSGBOX_DEFAULT
+	msgbox PlayersHouse_1F_Text_ItsTheNewsAgain, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_0x8005, PlayersHouse_1F_Movement_MomMakeRoomToSeeTVFemale
 	waitmovement 0
@@ -191,7 +191,7 @@ PlayersHouse_1F_EventScript_PetalburgGymReportFemale::
 	call PlayersHouse_1F_EventScript_WatchGymBroadcast
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
-	msgbox PlayersHouse_1F_Text_ItsOverWeMissedHim, MSGBOX_DEFAULT
+	msgbox PlayersHouse_1F_Text_SuchScaryNews, MSGBOX_DEFAULT
 	msgbox PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_TEMP_1, 1
@@ -213,38 +213,30 @@ PlayersHouse_1F_EventScript_MomNoticeGymBroadcast::
 PlayersHouse_1F_EventScript_WatchGymBroadcast::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
-	msgbox PlayersHouse_1F_Text_ReportFromPetalburgGym, MSGBOX_DEFAULT
+	msgbox PlayersHouse_1F_Text_NewsReportOnTeamAttacks, MSGBOX_DEFAULT
 	fadedefaultbgm
 	special TurnOffTVScreen
 	setflag FLAG_SYS_TV_HOME
 	delay 35
 	return
 
-PlayersHouse_1F_Movement_MomApproachDadMale:
+PlayersHouse_1F_Movement_MomApproachPlayerForTicketMale:
 	walk_up
 	walk_right
 	walk_right
 	walk_right
 	walk_right
 	walk_down
-	walk_in_place_faster_right
+	walk_right
 	step_end
 
-PlayersHouse_1F_Movement_MomApproachDadFemale:
+PlayersHouse_1F_Movement_MomApproachPlayerForTicketFemale:
 	walk_up
 	walk_left
 	walk_left
 	walk_left
 	walk_left
 	walk_down
-	walk_in_place_faster_left
-	step_end
-
-PlayersHouse_1F_Movement_MomApproachPlayerMale:
-	walk_right
-	step_end
-
-PlayersHouse_1F_Movement_MomApproachPlayerFemale:
 	walk_left
 	step_end
 
@@ -337,12 +329,77 @@ PlayersHouse_1F_EventScript_TryRegisterMom::
 	end
 
 PlayersHouse_1F_EventScript_CheckGiveAmuletCoin::
+	call PlayersHouse_1F_EventScript_MomReactToBadges
 	goto_if_set FLAG_BADGE05_GET, PlayersHouse_1F_EventScript_TryGiveAmuletCoin
 	goto PlayersHouse_1F_EventScript_MomHealsParty
 
+@ Breezy Emerald: Mom reacts once to each Gym Badge the player has
+@ obtained since the last talk (FLAG_MOM_REACTED_BADGE01-08).
+PlayersHouse_1F_EventScript_MomReactToBadges::
+	call_if_set FLAG_BADGE01_GET, PlayersHouse_1F_EventScript_MomReactToBadge1
+	call_if_set FLAG_BADGE02_GET, PlayersHouse_1F_EventScript_MomReactToBadge2
+	call_if_set FLAG_BADGE03_GET, PlayersHouse_1F_EventScript_MomReactToBadge3
+	call_if_set FLAG_BADGE04_GET, PlayersHouse_1F_EventScript_MomReactToBadge4
+	call_if_set FLAG_BADGE05_GET, PlayersHouse_1F_EventScript_MomReactToBadge5
+	call_if_set FLAG_BADGE06_GET, PlayersHouse_1F_EventScript_MomReactToBadge6
+	call_if_set FLAG_BADGE07_GET, PlayersHouse_1F_EventScript_MomReactToBadge7
+	call_if_set FLAG_BADGE08_GET, PlayersHouse_1F_EventScript_MomReactToBadge8
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge1::
+	goto_if_set FLAG_MOM_REACTED_BADGE01, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactStoneBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE01
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge2::
+	goto_if_set FLAG_MOM_REACTED_BADGE02, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactKnuckleBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE02
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge3::
+	goto_if_set FLAG_MOM_REACTED_BADGE03, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactDynamoBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE03
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge4::
+	goto_if_set FLAG_MOM_REACTED_BADGE04, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactHeatBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE04
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge5::
+	goto_if_set FLAG_MOM_REACTED_BADGE05, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactBalanceBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE05
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge6::
+	goto_if_set FLAG_MOM_REACTED_BADGE06, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactFeatherBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE06
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge7::
+	goto_if_set FLAG_MOM_REACTED_BADGE07, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactMindBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE07
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadge8::
+	goto_if_set FLAG_MOM_REACTED_BADGE08, PlayersHouse_1F_EventScript_MomReactToBadgeReturn
+	msgbox PlayersHouse_1F_Text_MomReactRainBadge, MSGBOX_DEFAULT
+	setflag FLAG_MOM_REACTED_BADGE08
+	return
+
+PlayersHouse_1F_EventScript_MomReactToBadgeReturn::
+	return
+
 PlayersHouse_1F_EventScript_TryGiveAmuletCoin::
 	goto_if_set FLAG_RECEIVED_AMULET_COIN, PlayersHouse_1F_EventScript_MomHealsParty
-	msgbox PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom, MSGBOX_DEFAULT
+	msgbox PlayersHouse_1F_Text_HeresSomethingFromMom, MSGBOX_DEFAULT
 	giveitem ITEM_AMULET_COIN
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox PlayersHouse_1F_Text_DontPushYourselfTooHard, MSGBOX_DEFAULT
@@ -428,36 +485,22 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	call_if_eq VAR_RESULT, FEMALE, PlayersHouse_1F_EventScript_SetUpObjectEventVarsFemale
 	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_PlayerEnterRoomMale
 	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_PlayerEnterRoomFemale
-	applymovement VAR_0x8009, Common_Movement_FacePlayer
+	applymovement VAR_0x800A, Common_Movement_FacePlayer
 	waitmovement 0
 	playse SE_PIN
-	applymovement VAR_0x8009, Common_Movement_ExclamationMark
+	applymovement VAR_0x800A, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement VAR_0x8009, Common_Movement_Delay48
+	applymovement VAR_0x800A, Common_Movement_Delay48
 	waitmovement 0
 	delay 20
-	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_DadApproachPlayerMale
-	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_DadApproachPlayerFemale
+	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_MomApproachPlayerForTicketMale
+	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_MomApproachPlayerForTicketFemale
 	msgbox PlayersHouse_1F_Text_TicketFromBrineyCameForYou, MSGBOX_DEFAULT
 	giveitem ITEM_SS_TICKET
 	msgbox PlayersHouse_1F_Text_PortsInSlateportLilycove, MSGBOX_DEFAULT
 	closemessage
-	delay 20
-	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_MomApproachDadMale
-	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_MomApproachDadFemale
-	msgbox PlayersHouse_1F_Text_BetterGetBackToGym, MSGBOX_DEFAULT
-	closemessage
-	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_DadExitsMale
-	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_DadExitsFemale
-	playse SE_DOOR
-	removeobject VAR_0x8009
 	setflag FLAG_RECEIVED_SS_TICKET
 	delay 30
-	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_MomApproachPlayerMale
-	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_MomApproachPlayerFemale
-	delay 20
-	msgbox PlayersHouse_1F_Text_DadShouldStayLonger, MSGBOX_DEFAULT
-	closemessage
 	setflag FLAG_SYS_TV_LATIAS_LATIOS
 	special TurnOnTVScreen
 	delay 60
@@ -493,52 +536,12 @@ PlayersHouse_1F_EventScript_AirLatiBroadcast::
 
 PlayersHouse_1F_EventScript_SetUpObjectEventVarsMale::
 	setvar VAR_0x8008, MALE
-	setvar VAR_0x8009, LOCALID_PLAYERS_HOUSE_1F_DAD
 	setvar VAR_0x800A, LOCALID_PLAYERS_HOUSE_1F_MOM
 	return
 
 PlayersHouse_1F_EventScript_SetUpObjectEventVarsFemale::
 	setvar VAR_0x8008, FEMALE
-	setvar VAR_0x8009, LOCALID_PLAYERS_HOUSE_1F_DAD
 	setvar VAR_0x800A, LOCALID_PLAYERS_HOUSE_1F_MOM
-	return
-
-PlayersHouse_1F_EventScript_DadApproachPlayerMale::
-	applymovement VAR_0x8009, PlayersHouse_1F_Movement_DadApproachPlayerMale
-	waitmovement 0
-	return
-
-PlayersHouse_1F_EventScript_DadApproachPlayerFemale::
-	applymovement VAR_0x8009, PlayersHouse_1F_Movement_DadApproachPlayerFemale
-	waitmovement 0
-	return
-
-PlayersHouse_1F_EventScript_MomApproachDadMale::
-	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomApproachDadMale
-	waitmovement 0
-	applymovement VAR_0x8009, PlayersHouse_1F_Movement_DadFaceMomMale
-	waitmovement 0
-	return
-
-PlayersHouse_1F_EventScript_MomApproachDadFemale::
-	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomApproachDadFemale
-	waitmovement 0
-	applymovement VAR_0x8009, PlayersHouse_1F_Movement_DadFaceMomFemale
-	waitmovement 0
-	return
-
-PlayersHouse_1F_EventScript_DadExitsMale::
-	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_MomAndPlayerWatchDadExit
-	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomAndPlayerWatchDadExit
-	applymovement VAR_0x8009, PlayersHouse_1F_Movement_DadExitsMale
-	waitmovement 0
-	return
-
-PlayersHouse_1F_EventScript_DadExitsFemale::
-	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_MomAndPlayerWatchDadExit
-	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomAndPlayerWatchDadExit
-	applymovement VAR_0x8009, PlayersHouse_1F_Movement_DadExitsFemale
-	waitmovement 0
 	return
 
 PlayersHouse_1F_EventScript_PlayerEnterRoomMale::
@@ -565,15 +568,15 @@ PlayersHouse_1F_EventScript_PlayerApproachTVForLatiFemale::
 	waitmovement 0
 	return
 
-PlayersHouse_1F_EventScript_MomApproachPlayerMale::
-	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomApproachPlayerMale
+PlayersHouse_1F_EventScript_MomApproachPlayerForTicketMale::
+	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomApproachPlayerForTicketMale
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	return
 
-PlayersHouse_1F_EventScript_MomApproachPlayerFemale::
-	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomApproachPlayerFemale
+PlayersHouse_1F_EventScript_MomApproachPlayerForTicketFemale::
+	applymovement VAR_0x800A, PlayersHouse_1F_Movement_MomApproachPlayerForTicketFemale
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
@@ -603,51 +606,12 @@ PlayersHouse_1F_EventScript_MomApproachPlayerAfterTVFemale::
 	waitmovement 0
 	return
 
-PlayersHouse_1F_Movement_DadApproachPlayerMale:
-	walk_right
-	walk_right
-	step_end
-
-PlayersHouse_1F_Movement_DadApproachPlayerFemale:
-	walk_left
-	walk_left
-	step_end
-
-PlayersHouse_1F_Movement_DadFaceMomMale:
-	face_left
-	step_end
-
-PlayersHouse_1F_Movement_DadFaceMomFemale:
-	face_right
-	step_end
-
-PlayersHouse_1F_Movement_DadExitsMale:
-	walk_down
-	walk_right
-	walk_down
-	delay_8
-	step_end
-
-PlayersHouse_1F_Movement_DadExitsFemale:
-	walk_down
-	walk_left
-	walk_down
-	delay_8
-	step_end
-
 PlayersHouse_1F_Movement_PlayerEnterRoomMale:
 	delay_16
 	walk_down
 	walk_down
 	walk_down
 	walk_in_place_faster_left
-	step_end
-
-PlayersHouse_1F_Movement_MomAndPlayerWatchDadExit:
-	delay_8
-	delay_16
-	delay_16
-	walk_in_place_faster_down
 	step_end
 
 PlayersHouse_1F_Movement_PlayerEnterRoomFemale:

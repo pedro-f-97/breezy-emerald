@@ -51,14 +51,14 @@
 
 #else
 
-#define FLAG_UNUSED_0x020    0x20 // Unused Flag
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
-#define FLAG_UNUSED_0x027    0x27 // Unused Flag
+#define FLAG_MOM_REACTED_BADGE01    0x20 // Breezy Emerald: Mom has reacted to Gym Badge 1
+#define FLAG_MOM_REACTED_BADGE02    0x21 // Breezy Emerald: Mom has reacted to Gym Badge 2
+#define FLAG_MOM_REACTED_BADGE03    0x22 // Breezy Emerald: Mom has reacted to Gym Badge 3
+#define FLAG_MOM_REACTED_BADGE04    0x23 // Breezy Emerald: Mom has reacted to Gym Badge 4
+#define FLAG_MOM_REACTED_BADGE05    0x24 // Breezy Emerald: Mom has reacted to Gym Badge 5
+#define FLAG_MOM_REACTED_BADGE06    0x25 // Breezy Emerald: Mom has reacted to Gym Badge 6
+#define FLAG_MOM_REACTED_BADGE07    0x26 // Breezy Emerald: Mom has reacted to Gym Badge 7
+#define FLAG_MOM_REACTED_BADGE08    0x27 // Breezy Emerald: Mom has reacted to Gym Badge 8
 #define FLAG_UNUSED_0x028    0x28 // Unused Flag
 #define FLAG_UNUSED_0x029    0x29 // Unused Flag
 #define FLAG_UNUSED_0x02A    0x2A // Unused Flag

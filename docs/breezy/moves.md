@@ -40,7 +40,7 @@ unchanged.
 | TM51 | Roost | None yet |
 | TM52 | Focus Blast | None yet |
 | TM53 | Energy Ball | None yet |
-| TM54 | False Swipe | None yet |
+| TM54 | False Swipe | Rustboro City, Devon Corporation 3F — Mr. Stone, when he asks the player to deliver the letter to Steven (replaces the PokéNav) |
 | TM55 | Brine | None yet |
 | TM56 | Fling | None yet |
 | TM57 | Charge Beam | None yet |
@@ -52,7 +52,7 @@ unchanged.
 | TM63 | Embargo | None yet |
 | TM64 | Explosion | None yet |
 | TM65 | Shadow Claw | None yet |
-| TM66 | Payback | None yet |
+| TM66 | Payback | Rustboro City, Devon Corporation 3F — Mr. Stone, after the letter is delivered to Steven (replaces the Exp. Share) |
 | TM67 | Recycle | None yet |
 | TM68 | Giga Impact | None yet |
 | TM69 | Rock Polish | None yet |

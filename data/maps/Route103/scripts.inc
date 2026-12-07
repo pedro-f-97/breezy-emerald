@@ -88,13 +88,19 @@ Route103_EventScript_StartBrendanBattleMudkip::
 	goto Route103_EventScript_AfterBrendanBattle
 	end
 
+@ Breezy Emerald: the player already has the POKéDEX, so the rival gives the
+@ POKé BALLS here instead of back at the LAB.
 Route103_EventScript_AfterMayBattle::
 	msgbox Route103_Text_MayTimeToHeadBack, MSGBOX_DEFAULT
+	giveitem ITEM_POKE_BALL, 5
+	msgbox Route103_Text_MayCatchCutePokemon, MSGBOX_DEFAULT
 	goto Route103_EventScript_RivalExit
 	end
 
 Route103_EventScript_AfterBrendanBattle::
 	msgbox Route103_Text_BrendanTimeToHeadBack, MSGBOX_DEFAULT
+	giveitem ITEM_POKE_BALL, 5
+	msgbox Route103_Text_BrendanCatchCoolPokemon, MSGBOX_DEFAULT
 	goto Route103_EventScript_RivalExit
 	end
 
@@ -138,11 +144,12 @@ Route103_EventScript_RivalExitFacingSouth::
 
 Route103_EventScript_RivalEnd::
 	removeobject LOCALID_ROUTE103_RIVAL
-	setvar VAR_BIRCH_LAB_STATE, 4
+	setvar VAR_BIRCH_LAB_STATE, 5
 	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL
 	setflag FLAG_DEFEATED_RIVAL_ROUTE103
-	setvar VAR_OLDALE_RIVAL_STATE, 1
-	clearflag FLAG_HIDE_OLDALE_TOWN_RIVAL
+	setflag FLAG_ADVENTURE_STARTED
+	setvar VAR_OLDALE_TOWN_STATE, 1
+	setvar VAR_LITTLEROOT_RIVAL_STATE, 4
 	savebgm MUS_DUMMY
 	fadedefaultbgm
 	releaseall
@@ -310,8 +317,18 @@ Route103_Text_MayTimeToHeadBack:
 	.string "but it already likes you.\p"
 	.string "You might be able to befriend any\n"
 	.string "kind of POKéMON easily.\p"
-	.string "Well, it's time to head back to\n"
-	.string "the LAB.$"
+	.string "And my dad gave you a POKéDEX, too?\n"
+	.string "That's great! Just like me!\p"
+	.string "I've got something for you, too!$"
+
+Route103_Text_MayCatchCutePokemon:
+	.string "MAY: It's fun if you can get a lot of\n"
+	.string "POKéMON!\p"
+	.string "I'm going to look all over the place\n"
+	.string "because I want different POKéMON.\p"
+	.string "If I find any cute POKéMON, I'll catch\n"
+	.string "them with POKé BALLS!\p"
+	.string "See you around, {PLAYER}{KUN}!$"
 
 Route103_Text_BrendanRoute103Pokemon:
 	.string "BRENDAN: Okay, so it's this one and\n"
@@ -336,7 +353,18 @@ Route103_Text_BrendanTimeToHeadBack:
 	.string "even though you just got it.\p"
 	.string "{PLAYER}, I get the feeling that you\n"
 	.string "could befriend any POKéMON with ease.\p"
-	.string "We should head back to the LAB.$"
+	.string "Huh… So Dad gave you a POKéDEX, too.\n"
+	.string "Well then, here.\l"
+	.string "I'll give you these.$"
+
+Route103_Text_BrendanCatchCoolPokemon:
+	.string "BRENDAN: You know it's more fun to\n"
+	.string "have a whole bunch of POKéMON.\p"
+	.string "I'm going to explore all over the place\n"
+	.string "to find different POKéMON.\p"
+	.string "If I find any cool POKéMON, you bet\n"
+	.string "I'll try to get them with POKé BALLS.\p"
+	.string "See you around, {PLAYER}.$"
 
 Route103_Text_ShouldHaveBroughtPotion:
 	.string "My POKéMON is staggeringly tired…\n"

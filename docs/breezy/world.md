@@ -238,7 +238,8 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   clock") is no longer used.
 - Removed as a result: the clock-setting screen and Mom's visit to the
   room after setting the clock ("how do you like your new room?").
-  Going downstairs starts the Petalburg Gym TV report as before.
+  Going downstairs starts the TV news scene (since 2026-12-07 a report
+  on the Team Magma and Team Aqua attacks, see below).
 - Mom's line when entering the house ends at "Go check it out, dear!";
   the lines about Dad's new clock and setting it were removed
   (`PlayersHouse_1F_Text_MoversPokemonGoSetClock`).
@@ -249,6 +250,96 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   during normal play. `PlayersHouse_1F_Text_GoSetTheClock` and the
   clock-setting part of `PlayersHouse_2F_EventScript_WallClock` are
   kept but can no longer be reached in a new game.
+
+### Opening without Dad, and Mom (Implemented – Untested)
+
+Part of the story rework (see "Story and Characters Rework" in
+`roadmap.md`): the player is no longer Norman's child; Mom moved to
+Littleroot Town because she wanted to leave the big city; the father is
+never mentioned. Mom is protective: she prepares a beginner trainer
+pack, asks the player to come home and give news, and reacts to each
+Gym Badge.
+
+- **Truck** (`LittlerootTown_Text_OurNewHomeLetsGoInside`) — **Modified**:
+  Mom adds that the town is peaceful after years in the big city.
+- **TV news when going downstairs**
+  (`PlayersHouse_1F_EventScript_PetalburgGymReportMale/Female`, scene
+  unchanged) — **Modified**: instead of the Petalburg Gym report
+  ("Maybe DAD will be on!"), the TV reports the recent Team Magma and
+  Team Aqua attacks across Hoenn (`PlayersHouse_1F_Text_ItsTheNewsAgain`,
+  `_NewsReportOnTeamAttacks`, `_SuchScaryNews`); Mom introduces Prof.
+  Birch as the neighbour, not as Dad's friend
+  (`_GoIntroduceYourselfNextDoor`).
+- **Beginner trainer pack** (`LittlerootTown_EventScript_GiveRunningShoes`,
+  the existing Running Shoes scene at the north exit of Littleroot
+  Town, `VAR_LITTLEROOT_TOWN_STATE` = 3) — **Modified**: the scene now
+  happens the first time the player leaves town after receiving the
+  starter and the Pokédex (before, after the Route 103 rival battle and
+  the return to the lab). Mom gives, in this order: the Running Shoes
+  (`FLAG_SYS_B_DASH`, as before), the PokéNav (`FLAG_SYS_POKENAV_GET`;
+  region map, Condition; Match Call is still added later by the Devon
+  scientist in Rustboro City), and the Exp. Share (held item). She
+  registers herself in the PokéNav (`FLAG_ENABLE_MOM_MATCH_CALL`, so
+  she appears in Match Call as soon as it is added) and asks the player
+  to come home and tell her how they are doing. Lines about "your
+  father" were removed.
+- **Talking to Mom at home** (`PlayersHouse_1F_EventScript_Mom`) —
+  **Added**: after the player has rescued Prof. Birch, Mom reacts once to
+  each Gym Badge obtained since the last talk, one line per badge
+  (`PlayersHouse_1F_EventScript_MomReactToBadges`, texts
+  `PlayersHouse_1F_Text_MomReact*Badge`; new flags
+  `FLAG_MOM_REACTED_BADGE01`–`08`, former `FLAG_UNUSED_0x020`–`0x027`),
+  then heals the party as before. With the Balance Badge she still gives
+  the Amulet Coin, now with a line that does not mention Dad
+  (`PlayersHouse_1F_Text_HeresSomethingFromMom`). The fallback that
+  registers Mom when the player has Match Call but Mom is not registered
+  (only reachable with older saves) no longer mentions Devon.
+- **Mom's Match Call lines** (`data/text/match_call.inc`) —
+  **Modified**: `MatchCall_Text_Mom1` (asks if the player is eating and
+  sleeping well, and to come home sometime) and `MatchCall_Text_Mom2`
+  (after the Petalburg Gym: proud that the player beat Norman) no longer
+  mention the player's father. `MatchCall_Text_Mom3` is unchanged.
+- **S.S. Ticket after the Hall of Fame**
+  (`PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV`) — **Modified**:
+  Mom, not Dad, welcomes the Champion home and gives the S.S. Ticket from
+  Mr. Briney. Dad no longer appears (`FLAG_HIDE_PLAYERS_HOUSE_DAD` is no
+  longer cleared in `data/scripts/hall_of_fame.inc`), and his scenes and
+  lines were removed. The Latios/Latias news and roaming Pokémon that
+  follow are unchanged.
+
+### Professor Birch's Lab (`LittlerootTown_ProfessorBirchsLab`) (Implemented – Untested)
+
+- **Modified** — the Pokédex (and with it the DexNav) is given right
+  after the starter, in the same scene
+  (`LittlerootTown_ProfessorBirchsLab_EventScript_GivePokedexWithStarter`),
+  before Birch asks the player to go and see the rival on Route 103.
+  Leaving that scene sets `VAR_LITTLEROOT_TOWN_STATE` to 3, so Mom
+  waits at the exit with the beginner pack.
+- Birch's lines no longer mention the player's father (he heard from
+  Mom that the player just moved from the big city). Talking to him
+  before the Route 103 battle says the rival is out on Route 103.
+- The old scene where Birch gives the Pokédex after the Route 103
+  battle (`VAR_BIRCH_LAB_STATE` = 4) is kept in the script but is no
+  longer reached in a new game.
+
+### Route 103 rival battle (`Route103`) (Implemented – Untested)
+
+- **Modified** — after the battle, the rival (May or Brendan) no longer
+  sends the player back to the lab: they notice the player has a
+  Pokédex too and give the 5 Poké Balls there (before, in the lab).
+- The battle still opens the way west of Oldale Town to Route 102
+  (`FLAG_ADVENTURE_STARTED`, now set at the end of this battle instead
+  of in the lab), so it remains required. `VAR_BIRCH_LAB_STATE` goes
+  straight to 5 and `VAR_LITTLEROOT_RIVAL_STATE` to 4.
+- **Removed** — the short rival scene in Oldale Town on the way back to
+  the lab (`VAR_OLDALE_RIVAL_STATE` is no longer set to 1).
+
+### Not yet changed: other references to the player's father
+
+About a dozen lines elsewhere still treat the player as Norman's child
+(for example in the Petalburg Gym, Wally's house and Oldale Town). They
+belong to the Norman and Wally part of the story rework, still planned
+(see `roadmap.md`).
 
 ## Rustboro Pond (former Route 104 north)
 
@@ -505,6 +596,22 @@ Drawn in Porymap; experimental, may still change after in-game testing.
 
 - **Modified** — after the Knuckle Badge, Brawly says the badge allows
   using the HM move ROCK CLIMB outside of battle (was FLASH).
+
+## Rustboro City
+
+### Devon Corporation 3F, Mr. Stone (`RustboroCity_DevonCorp_3F`) (Implemented – Untested)
+
+- **Modified** — when Mr. Stone asks the player to deliver the letter to
+  Steven, he gives TM54 False Swipe instead of the PokéNav, and explains
+  it (the PokéNav now comes from Mom). `FLAG_RECEIVED_POKENAV` is still
+  set here, because other scripts use it to mark this point of the story.
+- **Modified** — after the letter is delivered, he gives TM66 Payback
+  instead of the Exp. Share ("my way of paying you back").
+  `FLAG_RECEIVED_EXP_SHARE` still marks this reward (it also unlocks his
+  fourth Match Call line).
+- The Devon scientist who adds Match Call outside the building no longer
+  says the PokéNav was given by the president
+  (`RustboroCity_Text_DevelopedNewPokenavFeature`).
 
 ## Granite Cave
 

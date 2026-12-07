@@ -892,6 +892,8 @@ LittlerootTown_EventScript_SetReceivedRunningShoes::
 	release
 	end
 
+@ Breezy Emerald: Mom gives a beginner trainer pack (Running Shoes,
+@ POKéNAV and Exp. Share) and registers herself in the POKéNAV.
 LittlerootTown_EventScript_GiveRunningShoes::
 	msgbox LittlerootTown_Text_WearTheseRunningShoes, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_ITEM
@@ -899,6 +901,16 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	waitfanfare
 	setflag FLAG_RECEIVED_RUNNING_SHOES
 	msgbox LittlerootTown_Text_ExplainRunningShoes, MSGBOX_DEFAULT
+	msgbox LittlerootTown_Text_HereIsAPokenav, MSGBOX_DEFAULT
+	playfanfare MUS_OBTAIN_ITEM
+	message LittlerootTown_Text_ReceivedPokenav
+	waitfanfare
+	setflag FLAG_SYS_POKENAV_GET
+	msgbox LittlerootTown_Text_ExplainPokenav, MSGBOX_DEFAULT
+	setflag FLAG_ENABLE_MOM_MATCH_CALL
+	msgbox LittlerootTown_Text_TakeThisExpShare, MSGBOX_DEFAULT
+	giveitem ITEM_EXP_SHARE
+	msgbox LittlerootTown_Text_ExplainExpShare, MSGBOX_DEFAULT
 	msgbox LittlerootTown_Text_ComeHomeIfAnythingHappens, MSGBOX_DEFAULT
 	closemessage
 	delay 30
@@ -911,6 +923,8 @@ LittlerootTown_Text_OurNewHomeLetsGoInside:
 	.string "Well, this is LITTLEROOT TOWN.\p"
 	.string "How do you like it?\n"
 	.string "This is our new home!\p"
+	.string "It's so peaceful after all those\n"
+	.string "years in the big city.\p"
 	.string "It has a quaint feel, but it seems to be\n"
 	.string "an easy place to live, don't you think?\p"
 	.string "And, you get your own room, {PLAYER}!\n"
@@ -924,10 +938,11 @@ LittlerootTown_Text_WearTheseRunningShoes:
 	.string "introduce yourself to PROF. BIRCH?\p"
 	.string "Oh! What an adorable POKéMON!\n"
 	.string "You got it from PROF. BIRCH. How nice!\p"
-	.string "You're your father's child, all right.\n"
-	.string "You look good together with POKéMON!\p"
-	.string "Here, honey! If you're going out on an\n"
-	.string "adventure, wear these RUNNING SHOES.\p"
+	.string "So you're really going out on an\n"
+	.string "adventure…\p"
+	.string "I knew this day would come, so I've\n"
+	.string "prepared a few things for you.\p"
+	.string "First, wear these RUNNING SHOES.\n"
 	.string "They'll put a zip in your step!$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
@@ -942,14 +957,41 @@ LittlerootTown_Text_ExplainRunningShoes:
 	.string "“Slip on these RUNNING SHOES and race\n"
 	.string "in the great outdoors!”$"
 
+LittlerootTown_Text_HereIsAPokenav:
+	.string "MOM: Next, this is a POKéNAV.\p"
+	.string "It has a map of the whole HOENN\n"
+	.string "region, so you won't get lost.$"
+
+LittlerootTown_Text_ReceivedPokenav:
+	.string "{PLAYER} received a POKéNAV.$"
+
+LittlerootTown_Text_ExplainPokenav:
+	.string "MOM: I've registered myself in it,\n"
+	.string "too.\p"
+	.string "So don't you forget to call your\n"
+	.string "mom, okay?$"
+
+LittlerootTown_Text_TakeThisExpShare:
+	.string "MOM: And one last thing.\n"
+	.string "Take this EXP. SHARE.$"
+
+LittlerootTown_Text_ExplainExpShare:
+	.string "MOM: A POKéMON holding it gets some\n"
+	.string "EXP. Points, even if it didn't battle.\p"
+	.string "It's perfect for raising a weaker\n"
+	.string "POKéMON alongside your partner.$"
+
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
 	.string "To think that you have your very own\n"
-	.string "POKéMON now…\l"
-	.string "Your father will be overjoyed.\p"
-	.string "…But please be careful.\n"
-	.string "If anything happens, you can come home.\p"
+	.string "POKéMON now…\p"
+	.string "…Please be careful out there, honey.\n"
+	.string "With all those attacks on the news…\p"
+	.string "Come home and tell me how you're\n"
+	.string "doing every now and then, okay?\p"
+	.string "If anything happens, you can always\n"
+	.string "come home.\p"
 	.string "Go on, go get them, honey!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:

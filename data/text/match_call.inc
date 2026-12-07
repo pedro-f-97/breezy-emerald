@@ -2015,22 +2015,21 @@ MatchCall_BattlePyramidText14::
 	.string "See you again!$"
 
 MatchCall_Text_Mom1::
-	.string "MOM: Your father and you…\n"
-	.string "Everyone is captivated by POKéMON.\p"
-	.string "What is the charm of POKéMON?\p"
-	.string "Me?\n"
-	.string "I adore POKéMON that help me with\l"
-	.string "my everyday chores.$"
+	.string "MOM: Hi, honey! It's your mom.\p"
+	.string "Are you eating properly? Are you\n"
+	.string "getting enough sleep?\p"
+	.string "…Sorry, sorry. I just worry about\n"
+	.string "you, that's all.\p"
+	.string "Come home and tell me about your\n"
+	.string "adventure sometime, okay?$"
 
 MatchCall_Text_Mom2::
 	.string "MOM: Hi, {PLAYER}!\n"
-	.string "Your father keeps himself locked\l"
-	.string "away in the PETALBURG GYM.\p"
-	.string "He comes home every so often.\n"
-	.string "But he goes back to the GYM when\l"
-	.string "he's eaten everything he can.\p"
-	.string "I'm guessing that losing to you\n"
-	.string "was a big blow to his pride!$"
+	.string "Everyone in town is talking about\l"
+	.string "how you beat NORMAN at the\l"
+	.string "PETALBURG GYM!\p"
+	.string "I'm so proud of you, honey.\n"
+	.string "But don't forget to rest, too!$"
 
 MatchCall_Text_Mom3::
 	.string "MOM: {PLAYER}…\n"

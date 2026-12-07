@@ -316,3 +316,24 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Poké Marts sell the Escape Rope for ¥550, and it can be bought more than once.
   - [ ] It goes to the Items pocket (grouped with field items such as Repels).
   - [ ] Using it in a cave returns the player to the entrance and removes one from the Bag.
+- [ ] **New opening and Mom's beginner pack** (new game required) — in-game testing pending.
+  - [ ] In the truck, Mom says the town is peaceful after years in the big city; nothing mentions Dad.
+  - [ ] Going downstairs, the TV shows a news report on the Team Magma and Team Aqua attacks; Mom presents Prof. Birch as the neighbour.
+  - [ ] After choosing the starter and rescuing Birch, Birch gives the Pokédex in the same lab scene, then asks the player to go to Route 103; the DexNav appears in the START menu.
+  - [ ] Leaving Littleroot Town to the north, Mom stops the player and gives the Running Shoes, the PokéNav and the Exp. Share, in that order, with her lines about coming home and giving news; the text fits in the boxes.
+  - [ ] The PokéNav is in the START menu (region map works); Match Call is not available yet.
+  - [ ] After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town.
+  - [ ] Before that battle, the west exit of Oldale Town to Route 102 is still blocked; after it, it is open.
+  - [ ] Talking to Birch in the lab after the battle uses his normal lines (no second Pokédex scene).
+  - [ ] Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it; her first call has no reference to Dad.
+- [ ] **Mom reacts to Gym Badges** — in-game testing pending.
+  - [ ] Talking to Mom after earning a badge shows that badge's line once, then she heals the party; talking again shows only the heal.
+  - [ ] With several new badges at once, she shows each badge's line in order.
+  - [ ] With the Balance Badge she still gives the Amulet Coin, with the new line.
+- [ ] **Mom gives the S.S. Ticket** (after the Hall of Fame) — in-game testing pending.
+  - [ ] Back home after the Hall of Fame, Mom (not Dad) notices the player, walks up, gives the S.S. Ticket and talks about the ports; Dad never appears.
+  - [ ] The Latios/Latias TV news follows as before (male and female player).
+- [ ] **Mr. Stone's TMs** (Devon Corporation 3F) — in-game testing pending.
+  - [ ] When asked to deliver the letter, Mr. Stone gives TM54 False Swipe instead of the PokéNav.
+  - [ ] After delivering the letter, he gives TM66 Payback with the "paying you back" line instead of the Exp. Share.
+  - [ ] Mr. Briney's house and the later Devon scenes still behave as before (they use `FLAG_RECEIVED_POKENAV`).

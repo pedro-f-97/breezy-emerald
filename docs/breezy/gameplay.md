@@ -528,7 +528,8 @@ is actually being developed or modified.
   Held items keep the existing level-0 formula; the `SEARCHLEVEL*_ITEM`
   values are unused and were left unchanged. The Hidden Ability chance
   only applies to species already caught. The DexNav is granted together
-  with the Pokédex in Professor Birch's lab:
+  with the Pokédex in Professor Birch's lab, right after the starter (see
+  "Littleroot Town" in `world.md`):
   `LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex` sets
   `DN_FLAG_DEXNAV_GET` next to `FLAG_SYS_POKEDEX_GET`. Detector mode is
   not granted (no script sets `DN_FLAG_DETECTOR_MODE`). The DexNav
@@ -612,7 +613,9 @@ is actually being developed or modified.
   Exp. Share is a held item, and only the Pokémon holding it gains
   experience without battling. The Generation VI+ key item that gives
   experience to the whole party is not used. Provided by
-  pokeemerald-expansion; trusted without project testing.
+  pokeemerald-expansion; trusted without project testing. Since
+  2026-12-07 it is given by Mom at the start of the game (see
+  "Littleroot Town" in `world.md`).
 - **Experience gain**: intentionally kept at the modern rules provided by
   pokeemerald-expansion (`include/config/battle.h`, all `GEN_LATEST`):
   `B_SPLIT_EXP` (every participant gets full experience, not split),
