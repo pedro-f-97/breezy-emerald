@@ -462,6 +462,18 @@ region map section and name popup shared with Petalburg Woods
   tint, so the extra darkness also applies at night
   (`IsDeepShadeActive` and `DEEP_SHADE_BRIGHTNESS` in
   `src/field_weather.c`). Other shaded maps are unchanged.
+- **Fog** (Implemented – Untested): on this map only, the shade also
+  shows the horizontal fog sprites drifting over the map, as in
+  `WEATHER_FOG_HORIZONTAL` (same sprites, scroll and blend 12/8; object
+  shadows turn grey as in fog). The map weather stays `WEATHER_SHADE`,
+  because the game allows one weather per map and the extra darkness
+  only works with the shade; the fog is added in `Shade_InitVars`,
+  `Shade_Main`, `Shade_InitAll` and `Shade_Finish`
+  (`src/field_weather_effect.c`, map check
+  `IsCurrentMapDeepPetalburgWoods` in `src/field_weather.c`). The fog
+  sprites are darkened with the rest of the map. No battle effect (the
+  weather is not fog, and overworld fog has none either, see
+  `gameplay.md`).
 - **Diving spot**: drawn as the sea's dive spots are: a dark cross in
   the middle of the pond (x 31, y 22; x 30–32, y 23; x 31, y 24;
   General metatile 0x14F) with a ring of intermediate shade around it

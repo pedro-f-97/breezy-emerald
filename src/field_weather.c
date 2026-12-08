@@ -68,11 +68,15 @@ static const u8 *sPaletteColorMapTypes;
 // (and after the time-of-day tint, so it stacks with night).
 #define DEEP_SHADE_BRIGHTNESS 11
 
+bool32 IsCurrentMapDeepPetalburgWoods(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DEEP_PETALBURG_WOODS)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DEEP_PETALBURG_WOODS);
+}
+
 static bool32 IsDeepShadeActive(void)
 {
-    return gWeatherPtr->currWeather == WEATHER_SHADE
-        && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DEEP_PETALBURG_WOODS)
-        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DEEP_PETALBURG_WOODS);
+    return gWeatherPtr->currWeather == WEATHER_SHADE && IsCurrentMapDeepPetalburgWoods();
 }
 
 static const u8 sDarkenedContrastColorMaps[NUM_WEATHER_COLOR_MAPS][32] =

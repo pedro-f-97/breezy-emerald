@@ -359,6 +359,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In Petalburg Woods, after the first ledge of the Cut route, stepping on either tile of the fenced opening in the east wall (x 46, y 14–15) and walking east leads to Deep Petalburg Woods (x 0, y 17 or 18); walking west on its exit tiles leads back to the matching tile of the opening. Both sides look right.
   - [ ] Walking past the opening without stepping into it does not warp the player; standing on it without walking east does not warp either.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
+  - [ ] Fog: the horizontal fog drifts over Deep Petalburg Woods (darkened with the map) from the moment the map appears, and after battles, menus and the Norman/Shelly scenes; it is gone in Petalburg Woods and underwater. Object shadows look right. No pink tint or wrong colors on the fog.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
 - [ ] **AI levels for Gym Leaders and notable trainers** — in-game testing pending.

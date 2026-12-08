@@ -2253,6 +2253,18 @@ static void UpdateSandstormSwirlSprite(struct Sprite *sprite)
 // WEATHER_SHADE
 //------------------------------------------------------------------------------
 
+// Breezy Emerald: Deep Petalburg Woods keeps the (darker) shade and adds
+// the horizontal fog sprites on top of it.
+static void UpdateFogHorizontalScroll(void)
+{
+    gWeatherPtr->fogHScrollPosX = (gSpriteCoordOffsetX - gWeatherPtr->fogHScrollOffset) & 0xFF;
+    if (++gWeatherPtr->fogHScrollCounter > 3)
+    {
+        gWeatherPtr->fogHScrollCounter = 0;
+        gWeatherPtr->fogHScrollOffset++;
+    }
+}
+
 void Shade_InitVars(void)
 {
     gWeatherPtr->initStep = 0;
@@ -2260,19 +2272,54 @@ void Shade_InitVars(void)
     gWeatherPtr->colorMapStepDelay = 20;
     Weather_SetBlendCoeffs(8, BASE_SHADOW_INTENSITY); // preserve shadow darkness
     gWeatherPtr->noShadows = FALSE;
+    gWeatherPtr->weatherGfxLoaded = TRUE;
+    if (IsCurrentMapDeepPetalburgWoods())
+    {
+        gWeatherPtr->weatherGfxLoaded = FALSE;
+        if (!gWeatherPtr->fogHSpritesCreated)
+        {
+            gWeatherPtr->fogHScrollCounter = 0;
+            gWeatherPtr->fogHScrollOffset = 0;
+            gWeatherPtr->fogHScrollPosX = 0;
+        }
+    }
 }
 
 void Shade_InitAll(void)
 {
     Shade_InitVars();
+    while (!gWeatherPtr->weatherGfxLoaded)
+        Shade_Main();
 }
 
 void Shade_Main(void)
 {
+    if (!IsCurrentMapDeepPetalburgWoods())
+        return;
+
+    UpdateFogHorizontalScroll();
+    switch (gWeatherPtr->initStep)
+    {
+    case 0:
+        CreateFogHorizontalSprites();
+        Weather_SetTargetBlendCoeffs(12, 8, 3);
+        UpdateShadowColor(RGB_GRAY);
+        gWeatherPtr->initStep++;
+        break;
+    case 1:
+        if (Weather_UpdateBlend())
+        {
+            gWeatherPtr->weatherGfxLoaded = TRUE;
+            gWeatherPtr->initStep++;
+        }
+        break;
+    }
 }
 
 bool8 Shade_Finish(void)
 {
+    if (gWeatherPtr->fogHSpritesCreated)
+        return FogHorizontal_Finish();
     return FALSE;
 }
 

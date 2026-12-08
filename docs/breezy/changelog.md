@@ -40,6 +40,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Deep Petalburg Woods: horizontal fog drifts over the map, on top of
+  its darker shade. See `world.md`.
 - Petalburg Woods: five breakable rocks (Rock Smash) added on open
   ground, blocking no path. See `world.md`.
 - Petalburg Woods: the Devon researcher asks about Combee instead of
