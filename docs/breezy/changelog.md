@@ -91,6 +91,9 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Dynamax is disabled for every battler, including the AI
+  (`B_DYNAMAX_ENABLED = FALSE`, new option). See "Implementation Notes"
+  in `gameplay.md`.
 - Overworld fog no longer affects battles (`B_OVERWORLD_FOG = GEN_3`,
   was `GEN_LATEST`). Before, it set Misty Terrain, with a pink battle
   background, in every battle on foggy maps (e.g. Rusturf Tunnel,

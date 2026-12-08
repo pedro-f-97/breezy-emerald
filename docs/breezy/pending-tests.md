@@ -410,6 +410,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After each battle the full party is back in the same order; experience, level-ups and evolutions of the chosen Pokémon are kept.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
   - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
+- [ ] **Dynamax disabled** (`B_DYNAMAX_ENABLED = FALSE`) — in-game testing pending.
+  - [ ] No Dynamax trigger appears in the player's move menu.
+  - [ ] Trainers never Dynamax (e.g. Tucker's three battles in Rustboro City, rival battles, Gym Leaders).
 - [ ] **Old Rod fisherman in Petalburg City** — in-game testing pending.
   - [ ] The fisherman stands by the west pond of Petalburg City (x 7, y 20), facing the water, from the start of the game.
   - [ ] Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).

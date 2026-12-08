@@ -68,6 +68,21 @@ state" was verified in the code when the decision was recorded.
 Record relevant implementation details only when a feature
 is actually being developed or modified.
 
+- **Dynamax disabled** (Implemented – Untested): new option
+  `B_DYNAMAX_ENABLED` in `include/config/battle.h`, set to `FALSE`.
+  `CanDynamax()` (`src/battle_dynamax.c`) returns `FALSE` when it is off,
+  so no battler can Dynamax or Gigantamax, player or AI. Before, the
+  player was already blocked (no Dynamax Band, `B_FLAG_DYNAMAX_BATTLE` =
+  0), but the AI could Dynamax any Pokémon not built from trainer party
+  data (trainer data marks its Pokémon with `BLOCK_AI_DYNAMAX` unless a
+  Dynamax Level is set), e.g. the Lv. 2 Zigzagoon of the early rival
+  battle bug below. `include/config/test.h` sets the option to `TRUE`
+  so the engine's Dynamax tests still run (`make check TESTS="Dynamax"`:
+  90 passed, 4 to-do). The rest of the Dynamax code (Max Moves,
+  Dynamax Level data, the unused Dynamax Candy handler, the debug menu's
+  Dynamax Level field) is kept unused; Gigantamax forms were already off
+  (`P_GIGANTAMAX_FORMS = FALSE`) and the Dynamax items were already
+  removed.
 - **Early rival battle flags fix** (Implemented – Untested): in
   pokeemerald-expansion, `RIVAL_BATTLE_TUTORIAL` (3) includes the
   `RIVAL_BATTLE_HEAL_AFTER` bit (1), and `BattleSetup_StartTrainerBattle`
@@ -392,6 +407,8 @@ is actually being developed or modified.
     - `HasPlayerUnlockedGimmick()` (`src/battle_gimmick.c`) now only
       unlocks Mega Evolution (Mega Ring), so the player can never use
       Ultra Burst, Z-Moves, Dynamax or Terastallization;
+    - Dynamax is also blocked for the AI (see "Dynamax disabled" in
+      "Implementation Notes");
     - the signature Z-Move table was removed from `src/battle_z_move.c`
       (`GetSignatureZMove()` always returns `MOVE_NONE`), and Arceus no
       longer changes form when holding a Z-Crystal
