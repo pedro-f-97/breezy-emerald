@@ -8,6 +8,15 @@ TMs & HMs, items) where everything already placed in the game is greyed
 out and everything still missing stands out. It is a planning aid for
 distributing Pokémon, TMs and items across the world.
 
+A second mode, **Trainers** (switch at the top of the page), shows the
+trainers of each place: clicking a place lists its trainers by map, with
+their class and name, position (and sight range, or the trigger that
+starts the battle), constant, AI, bag items and team (level, held item,
+ability, nature, IVs, EVs and moves; default level-up moves are
+computed and marked "default"), plus their rematch teams. Below the map,
+every placed trainer is listed and can be searched by name, class,
+Pokémon or move, or filtered by place.
+
 The page is generated from the game's own source files, so it always
 shows the state of the commit it was generated from (shown in its
 header).
@@ -63,6 +72,9 @@ Republish all five files from `build/world_viewer/` after regenerating.
 | Roaming Pokémon | `TryAddRoamer` in `src/roamer.c` |
 | Pokédex, names, icons, evolutions | `src/pokemon.c` run through the C preprocessor, so only species enabled by the configuration are listed |
 | Items, TMs & HMs | `src/item.c` run through the C preprocessor, `include/constants/tms_hms.h`, `src/data/moves_info.h` |
+| Trainers and where they battle | `trainerbattle*` and `setmultitrainerbattle` commands in each map's `scripts.inc`; position from the object or trigger (`map.json`) whose script reaches the battle through `goto`/`call` (up to five jumps) |
+| Trainer teams | `src/data/trainers.party`; default moves from the level-up learnsets in `src/pokemon.c` run through the C preprocessor (the learnset generation set in the configuration) |
+| Rematches | `gRematchTable` (`REMATCH(...)`) in `src/battle_setup.c` |
 
 ## Limits
 
@@ -75,3 +87,7 @@ Republish all five files from `build/world_viewer/` after regenerating.
   Shared-script sources with no calling map are listed in the page's
   footer.
 - Debug, link (cable club), Mystery Gift and FRLG scripts are ignored.
+- Trainers are only found in map scripts: battles started from shared
+  scripts (Gabby & Ty, Trainer Hill, Battle Frontier) are not listed. A
+  battle reached only from another map's script, or through a variable,
+  is listed without a position.

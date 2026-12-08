@@ -87,6 +87,27 @@ section.l h3 small{font:400 13px Inter,sans-serif;color:var(--soft);margin-left:
 .card .n{font-size:13px;line-height:1.2;overflow:hidden;text-overflow:ellipsis}
 .card .d{font-size:11px;color:var(--soft);display:block}
 .card.sel{outline:2px solid var(--em);opacity:1}
+.modes{max-width:1500px;margin:0 auto;padding:16px max(4vw,16px) 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.modes .seg button{font:600 15px Inter,sans-serif;padding:8px 16px}
+.tr{border-top:1px solid var(--line);padding:10px 0 6px}
+.tr:first-of-type{border-top:0}
+.tr.sel{background:var(--em2);border-radius:10px;padding:10px 10px 6px;margin:0 -10px}
+.tr .t{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;cursor:pointer}
+.tr .t b{font:700 17px "Pixelify Sans",Inter,sans-serif}
+.tr .w{color:var(--soft);font-size:12px;margin:0 0 4px}
+.pm{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:0 8px;align-items:center;padding:3px 0}
+.pm .ico{grid-row:span 2}
+.pm.lk{cursor:pointer;border-radius:8px}
+.pm.lk:hover{background:var(--em2)}
+.pm .x{grid-column:2/4;font-size:12px;color:var(--soft);line-height:1.35}
+.pm .x i{font-style:normal;color:var(--ink)}
+.tr details{margin-top:4px;font-size:13px}
+.tr details summary{cursor:pointer;color:var(--soft)}
+.tr details .rm{margin:6px 0 0 10px}
+.tcard{flex-direction:column;align-items:stretch;gap:2px;padding:6px 8px}
+.tcard .n{font-weight:600}
+.tcard .ms{display:flex;flex-wrap:wrap;margin:0 -4px}
+.tcard .ms .ico{width:32px;height:32px;margin:-4px -2px}
 footer{color:var(--soft);font-size:13px;padding:0 max(4vw,16px) 30px;max-width:1500px;margin:0 auto}
 footer details{margin-top:6px}
 .warn{background:#fff3cd;color:#5c4400;border-radius:8px;padding:6px 10px;display:inline-block;margin-top:6px}
@@ -100,6 +121,7 @@ footer details{margin-top:6px}
   <div><h1>Breezy Emerald world</h1><p id="gen">Reading the game data…</p></div>
   <div class="tot" id="tot"></div>
 </header>
+<div class="modes" id="modes" hidden><div class="seg" id="mode"><button data-m="world" aria-pressed="true">Pokémon &amp; items</button><button data-m="trainers" aria-pressed="false">Trainers</button></div></div>
 <div id="loading">Loading data.json…</div>
 <main id="main" hidden>
   <div>
@@ -110,6 +132,14 @@ footer details{margin-top:6px}
   </div>
   <aside class="panel" id="panel" aria-live="polite"></aside>
 </main>
+<div class="lists" id="tlists" hidden>
+  <div class="bar">
+    <h2>Trainers</h2>
+    <input id="tq" type="search" placeholder="Search trainer, class, Pokémon or move" aria-label="Search trainers">
+    <select id="tloc" aria-label="Location"><option value="">All locations</option></select>
+  </div>
+  <div id="tout"></div>
+</div>
 <div class="lists" id="lists" hidden>
   <div class="bar">
     <h2>What is placed</h2>
@@ -134,7 +164,7 @@ const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'old rod'
   gift:'Gift', static:'Static encounter', trade:'In-game trade', egg:'Egg', roaming:'Roaming', ground:'On the ground', hidden:'Hidden',
   found:'Found', shop:'Shop', 'berry tree':'Berry tree', pickup:'Pickup', frontier:'Frontier exchange', 'wild held':'Held by wild Pokémon'};
 const TYPE = {Normal:'#a8a77a',Fire:'#ee8130',Water:'#6390f0',Electric:'#f7d02c',Grass:'#7ac74c',Ice:'#96d9d6',Fighting:'#c22e28',Poison:'#a33ea1',Ground:'#e2bf65',Flying:'#a98ff3',Psychic:'#f95587',Bug:'#a6b91a',Rock:'#b6a136',Ghost:'#735797',Dragon:'#6f35fc',Dark:'#705746',Steel:'#b7b7ce',Fairy:'#d685ad'};
-let D, LOC = {}, sel = null, show = {mon:true, tm:true, item:false}, filt = 'all';
+let D, LOC = {}, sel = null, show = {mon:true, tm:true, item:false}, filt = 'all', mode = 'world', TR = {};
 const pos = (i, s) => `background-position:-${(i % 32) * s}px -${Math.floor(i / 32) * s}px`;
 const monIco = id => { const i = D.mon_icons[id]; return i == null ? '<span class="ico"></span>' : `<span class="ico" style="${pos(i, 32)}"></span>`; };
 const itemIco = id => { const i = D.item_icons[id]; return i == null ? '<span class="iti"></span>' : `<span class="iti" style="${pos(i, 24)}"></span>`; };
@@ -222,20 +252,90 @@ function entryPanel(kind, e) {
   return h;
 }
 
+const cap = s => String(s || '').toLowerCase().replace(/(^|[\s&.\-'])([a-z])/g, (m, a, b) => a + b.toUpperCase());
+const trTitle = t => `${t.class} ${cap(t.name)}`.trim();
+const ivs = v => { if (!v) return ''; const n = [...new Set(v.match(/\d+/g) || [])]; return n.length === 1 ? 'IVs ' + n[0] : 'IVs ' + v; };
+const trWhere = t => {
+  if (!t.at.length) return 'Battle started by a script (position not detected)';
+  const o = t.at.filter(a => a.kind === 'object').map(a => ({...a, sight: +a.sight > 0 ? a.sight : null})), g = t.at.filter(a => a.kind === 'trigger');
+  const xy = a => `x ${a.x}, y ${a.y}`;
+  return [o.length ? (o.map(xy).join(' / ') + (o.some(a => a.sight) ? ' · sight ' + [...new Set(o.filter(a => a.sight).map(a => a.sight))].join('/') : ' · talk to start')) : '',
+    g.length ? 'trigger at ' + g.map(xy).join(' / ') : ''].filter(Boolean).join(' · ');
+};
+function monRows(t) {
+  return t.mons.map(m => {
+    const extra = [m.item ? `@ <i>${esc(m.item)}</i>` : '', m.ability ? esc(m.ability) : '', m.nature ? esc(m.nature) : '', esc(ivs(m.ivs)), m.evs ? 'EVs ' + esc(m.evs) : ''].filter(Boolean).join(' · ');
+    const mv = m.moves.length ? m.moves.map(esc).join(', ') + (m.default_moves ? ' <span class="tag">default</span>' : '') : '';
+    return `<div class="pm ${m.species ? 'lk' : ''}" ${m.species ? `data-mon="${esc(m.species)}"` : ''}>${m.species ? monIco(m.species) : '<span class="ico"></span>'}<span>${esc(m.nick ? `${m.nick} (${m.name})` : m.name)}</span><span class="r">Lv. ${esc(m.level || '100')}</span><span class="x">${extra}${extra && mv ? '<br>' : ''}${mv}</span></div>`;
+  }).join('');
+}
+function trBlock(t, key) {
+  const tags = [t.double ? '<span class="tag">Double battle</span>' : '', t.rematches.length ? `<span class="tag">${t.rematches.length} rematch${t.rematches.length > 1 ? 'es' : ''}</span>` : '', t.items ? `<span class="tag">Items: ${esc(t.items)}</span>` : ''].join(' ');
+  const rm = t.rematches.length ? `<details><summary>Rematch teams</summary>${t.rematches.map((r, i) => `<div class="rm"><b>Rematch ${i + 1}</b> <code>${esc(r.id)}</code>${monRows(r)}</div>`).join('')}</details>` : '';
+  return `<div class="tr ${sel?.k === 'tr' && sel.id === key ? 'sel' : ''}" id="tr-${esc(key)}"><div class="t" data-tr="${esc(key)}"><b>${esc(trTitle(t))}</b>${tags}</div>`
+    + `<p class="w">${esc(trWhere(t))} · <code>${esc(t.id)}</code>${t.ai ? ' · AI: ' + esc(t.ai) : ''}</p>${monRows(t)}${rm}</div>`;
+}
+function trLocPanel(l, focus) {
+  const maps = l.maps.filter(m => m.trainers?.length);
+  const n = maps.reduce((a, m) => a + m.trainers.length, 0);
+  let h = `<h2>${esc(l.name)}</h2><p class="sub">${n} trainer${n === 1 ? '' : 's'}</p>`;
+  if (!n) return h + '<p class="empty">No trainers are placed here.</p>';
+  for (const m of maps) h += `<h3>${esc(shortMap(m.name, l))}</h3>` + m.trainers.map(t => trBlock(t, m.id + '|' + t.id)).join('');
+  return h;
+}
+
 function select(k, id) {
   sel = {k, id};
   let locs = new Set();
-  if (k === 'loc') { $('panel').innerHTML = locPanel(LOC[id]); }
+  if (k === 'loc') { $('panel').innerHTML = mode === 'trainers' ? trLocPanel(LOC[id]) : locPanel(LOC[id]); $('panel').scrollTop = 0; }
+  else if (k === 'tr') {
+    const e = TR[id]; if (!e) return;
+    $('panel').innerHTML = trLocPanel(LOC[e.loc]);
+    locs = new Set([e.loc]);
+    highlight(locs);
+    for (const g of $('svg').querySelectorAll('g')) g.classList.toggle('sel', g.dataset.loc === e.loc);
+    $('panel').querySelector(`[id="tr-${CSS.escape(id)}"]`)?.scrollIntoView({block: 'nearest'});
+    for (const c of $('tout').querySelectorAll('.card')) c.classList.toggle('sel', c.dataset.id === id);
+    try { localStorage.setItem('bew-sel-' + mode, JSON.stringify(sel)); } catch {}
+    return;
+  }
   else {
     const e = k === 'mon' ? D.pokedex.find(p => p.id === id || D.species[id]?.dex === p.dex) : (k === 'tm' ? D.tms : D.items).find(x => x.id === id);
     if (!e) return;
     sel.id = e.id;
     $('panel').innerHTML = entryPanel(k, e);
+    $('panel').scrollTop = 0;
     locs = new Set(e.where.map(w => w.loc).filter(Boolean));
   }
   highlight(locs);
   for (const c of $('out').querySelectorAll('.card')) c.classList.toggle('sel', c.dataset.k === sel.k && c.dataset.id === sel.id);
-  try { localStorage.setItem('bew-sel', JSON.stringify(sel)); } catch {}
+  for (const c of $('tout').querySelectorAll('.card')) c.classList.toggle('sel', false);
+  try { localStorage.setItem('bew-sel-' + mode, JSON.stringify(sel)); } catch {}
+}
+
+function trLists() {
+  const q = $('tq').value.trim().toLowerCase(), lf = $('tloc').value;
+  const all = Object.entries(TR);
+  const hit = ([, e]) => (!lf || e.loc === lf) && (!q || [e.t.name, e.t.class, trTitle(e.t), e.t.id, LOC[e.loc].name,
+    ...e.t.mons.flatMap(m => [m.name, m.nick, ...m.moves])].some(x => x && String(x).toLowerCase().includes(q)));
+  const rows = all.filter(hit);
+  $('tout').innerHTML = `<section class="l"><h3>All trainers<small>${all.length} placed · showing ${rows.length}</small></h3><div class="grid">` + rows.map(([key, e]) =>
+    `<button class="card tcard ${sel?.k === 'tr' && sel.id === key ? 'sel' : ''}" data-k="tr" data-id="${esc(key)}"><span class="n">${esc(trTitle(e.t))}</span><span class="d">${esc(LOC[e.loc].name)}${e.t.double ? ' · double' : ''} · Lv. ${esc(lvRange(e.t))}</span><span class="ms">${e.t.mons.map(m => m.species ? monIco(m.species) : '').join('')}</span></button>`).join('') + '</div></section>';
+}
+const lvRange = t => { const l = t.mons.map(m => +(m.level || 100)); const a = Math.min(...l), b = Math.max(...l); return a === b ? a : a + '–' + b; };
+
+function setMode(m) {
+  mode = m;
+  for (const x of $('mode').children) x.setAttribute('aria-pressed', x.dataset.m === m);
+  $('lists').hidden = m !== 'world'; $('tlists').hidden = m !== 'trainers';
+  save();
+  if (m === 'trainers') trLists(); else lists();
+  // Keep the place being looked at; otherwise go back to this mode's last selection.
+  let start = sel?.k === 'loc' ? sel : sel?.k === 'tr' && TR[sel.id] ? {k: 'loc', id: TR[sel.id].loc} : null;
+  if (!start) try { start = JSON.parse(localStorage.getItem('bew-sel-' + m) || 'null'); } catch {}
+  if (!start || !start.k || (m === 'trainers' ? !['loc', 'tr'].includes(start.k) : start.k === 'tr')) start = {k: 'loc', id: 'MAPSEC_ROUTE_101'};
+  select(start.k, start.id);
+  if (!$('panel').innerHTML) select('loc', D.locations[0].id);
 }
 
 function lists() {
@@ -265,7 +365,7 @@ function lists() {
 
 function footer() {
   const g = D.generated;
-  $('foot').innerHTML = `<p>Generated by <code>tools/breezy/world_viewer/generate.py</code> from the game's source files: wild encounters, map items, berry trees, map scripts (gifts, shops, trades, eggs, static encounters), the Pickup table, the Battle Frontier exchange, roaming Pokémon and wild held items. Pokémon count as obtainable through evolution or breeding when a family member is placed; evolution items are not checked.</p>`
+  $('foot').innerHTML = `<p>Generated by <code>tools/breezy/world_viewer/generate.py</code> from the game's source files: wild encounters, map items, berry trees, map scripts (gifts, shops, trades, eggs, static encounters), the Pickup table, the Battle Frontier exchange, roaming Pokémon and wild held items. Pokémon count as obtainable through evolution or breeding when a family member is placed; evolution items are not checked. Trainers come from the battles started in map scripts and their teams from <code>src/data/trainers.party</code>.</p>`
     + (g.dirty ? '<p class="warn">Generated from a working tree with uncommitted changes.</p>' : '')
     + (D.unplaced.length ? `<details><summary>${D.unplaced.length} source(s) found in shared scripts with no map detected</summary><ul>${D.unplaced.map(u => `<li><code>${esc(u)}</code></li>`).join('')}</ul></details>` : '');
 }
@@ -277,7 +377,9 @@ function bind() {
     const r = map.getBoundingClientRect(); tip.textContent = LOC[g.dataset.loc].name; tip.style.display = 'block'; tip.style.left = (e.clientX - r.left) + 'px'; tip.style.top = (e.clientY - r.top) + 'px'; });
   $('svg').addEventListener('mouseleave', () => tip.style.display = 'none');
   $('off').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select('loc', b.dataset.loc); });
-  $('panel').addEventListener('click', e => { const r = e.target.closest('[data-loc],[data-mon],[data-item],[data-tm]'); if (!r) return;
+  $('panel').addEventListener('click', e => { if (e.target.closest('summary')) return; const tr = e.target.closest('[data-tr]'); if (tr) { select('tr', tr.dataset.tr); return; }
+    const r = e.target.closest('[data-loc],[data-mon],[data-item],[data-tm]'); if (!r) return;
+    if (mode === 'trainers' && r.dataset.mon) setMode('world');
     if (r.dataset.loc) select('loc', r.dataset.loc); else if (r.dataset.mon) select('mon', r.dataset.mon); else if (r.dataset.tm) select('tm', r.dataset.tm); else select('item', r.dataset.item);
     if (window.innerWidth <= 900) $('panel').scrollIntoView({behavior: 'smooth', block: 'start'}); });
   $('out').addEventListener('click', e => { const c = e.target.closest('.card'); if (!c) return; select(c.dataset.k, c.dataset.id);
@@ -286,26 +388,29 @@ function bind() {
   $('seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filt = b.dataset.f;
     for (const x of $('seg').children) x.setAttribute('aria-pressed', x === b); save(); lists(); });
   $('q').addEventListener('input', lists);
+  $('tq').addEventListener('input', trLists);
+  $('tloc').addEventListener('change', trLists);
+  $('tout').addEventListener('click', e => { const c = e.target.closest('.card'); if (!c) return; select('tr', c.dataset.id);
+    if (window.innerWidth <= 900) $('map').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  $('mode').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.m !== mode) setMode(b.dataset.m); });
   $('pocket').addEventListener('change', lists);
 }
 
-function save() { try { localStorage.setItem('bew-ui', JSON.stringify({show, filt})); } catch {} }
+function save() { try { localStorage.setItem('bew-ui', JSON.stringify({show, filt, mode})); } catch {} }
 
 load().then(data => {
   D = data;
-  for (const l of D.locations) LOC[l.id] = l;
-  try { const u = JSON.parse(localStorage.getItem('bew-ui') || 'null'); if (u) { show = Object.assign(show, u.show); filt = u.filt || 'all'; } } catch {}
+  for (const l of D.locations) { LOC[l.id] = l; for (const m of l.maps) for (const t of m.trainers || []) TR[m.id + '|' + t.id] = {loc: l.id, map: m.id, t}; }
+  let startMode = 'world';
+  try { const u = JSON.parse(localStorage.getItem('bew-ui') || 'null'); if (u) { show = Object.assign(show, u.show); filt = u.filt || 'all'; startMode = u.mode === 'trainers' ? 'trainers' : 'world'; } } catch {}
+  $('tloc').innerHTML += D.locations.filter(l => l.maps.some(m => m.trainers?.length)).map(l => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
   for (const k of ['mon', 'tm', 'item']) $('t-' + k).setAttribute('aria-pressed', show[k]);
   for (const x of $('seg').children) x.setAttribute('aria-pressed', x.dataset.f === filt);
   const pockets = [...new Set(D.items.map(i => i.pocket))];
   $('pocket').innerHTML += pockets.map(p => `<option>${esc(p)}</option>`).join('');
   header(); drawMap(); footer(); bind();
-  $('loading').hidden = true; $('main').hidden = false; $('lists').hidden = false;
-  lists();
-  let start = {k: 'loc', id: 'MAPSEC_ROUTE_101'};
-  try { const s = JSON.parse(localStorage.getItem('bew-sel') || 'null'); if (s && s.k) start = s; } catch {}
-  select(start.k, start.id);
-  if (!sel || !$('panel').innerHTML) select('loc', D.locations[0].id);
+  $('loading').hidden = true; $('main').hidden = false; $('modes').hidden = false;
+  setMode(startMode);
 }).catch(err => { $('loading').textContent = 'Could not load the data: ' + err.message; });
 }
 </script>

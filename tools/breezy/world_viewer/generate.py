@@ -179,6 +179,7 @@ def load_species(poke_i):
             'pal': c_int(field(body, 'iconPalIndex') or '0') or 0,
             'evos': [(e, p.strip(), t) for e, p, t in evos],
             'items': [x for x in (field(body, 'itemCommon'), field(body, 'itemRare')) if x and x != 'ITEM_NONE'],
+            'learnset': field(body, 'levelUpLearnset'),
             'form': bool(re.search(r'\.is(MegaEvolution|PrimalReversion|UltraBurst|Gigantamax|TeraForm)\s*=\s*TRUE', body)),
         }
     return species
@@ -297,6 +298,100 @@ def script_events(text):
         if m:
             out.append((label, m.group(1), [a.strip() for a in m.group(2).split(',')]))
     return out
+
+
+TRAINER_CMD_RE = re.compile(r'^(trainerbattle\w*|setmultitrainerbattle)\s+(.*)')
+FLOW_RE = re.compile(r'^(?:goto|call|goto_if\w*|call_if\w*)\s+(.*)')
+
+
+def script_trainers(text):
+    """Return ({label: [trainer constants]}, {label: labels it jumps to}) for a script file."""
+    battles, jumps, label = defaultdict(list), defaultdict(set), None
+    for raw in text.split('\n'):
+        line = raw.split('@')[0].strip()
+        m = LABEL_RE.match(line)
+        if m:
+            label = m.group(1)
+            continue
+        if label is None:
+            continue
+        m = TRAINER_CMD_RE.match(line)
+        if m:
+            for t in re.findall(r'\b(TRAINER_[A-Z0-9_]+)\b', m.group(2)):
+                if t != 'TRAINER_NONE' and t not in battles[label]:
+                    battles[label].append(t)
+        m = FLOW_RE.match(line)
+        if m:
+            jumps[label].update(re.findall(r'\b([A-Za-z_]\w*_(?:EventScript|Script)\w*)\b', m.group(1)))
+    return battles, jumps
+
+
+def species_constant(name):
+    """Species name as written in trainers.party -> SPECIES_ constant (as tools/trainerproc does)."""
+    if name.startswith('SPECIES_'):
+        return name
+    name = name.replace('\u2642', '_M').replace('\u2640', '_F').replace('\u00e9', 'E').replace('\u00c9', 'E')
+    name = re.sub(r"['\u2019%]", '', name)
+    return 'SPECIES_' + re.sub(r'[^A-Za-z0-9]+', '_', name).strip('_').upper()
+
+
+def load_parties(text):
+    """Parse src/data/trainers.party into {TRAINER_X: {...}}."""
+    text = re.sub(r'/\*.*?\*/', '', text, flags=re.S)
+    parties = {}
+    for m in re.finditer(r'^=== (TRAINER_\w+) ===\s*\n(.*?)(?=^=== |\Z)', text, re.S | re.M):
+        blocks = [b.strip() for b in re.split(r'\n\s*\n', m.group(2)) if b.strip()]
+        if not blocks:
+            continue
+        head = dict(l.split(':', 1) for l in blocks[0].split('\n') if ':' in l)
+        head = {k.strip(): v.strip() for k, v in head.items()}
+        mons = []
+        for b in blocks[1:]:
+            lines = [l.strip() for l in b.split('\n') if l.strip()]
+            first = lines[0]
+            item = None
+            if ' @ ' in first:
+                first, item = (x.strip() for x in first.split(' @ ', 1))
+            first = re.sub(r'\s*\((M|F)\)\s*$', '', first)
+            nick = None
+            pm = re.match(r'(.*?)\s*\(([^()]+)\)$', first)
+            if pm:
+                nick, first = pm.group(1).strip() or None, pm.group(2).strip()
+            mon = {'name': first, 'species': species_constant(first), 'moves': []}
+            if nick:
+                mon['nick'] = nick
+            if item:
+                mon['item'] = item
+            for l in lines[1:]:
+                if l.startswith('- '):
+                    mon['moves'].append(l[2:].strip())
+                elif ':' in l:
+                    k, v = (x.strip() for x in l.split(':', 1))
+                    if k in ('Level', 'Ability', 'IVs', 'EVs', 'Nature', 'Shiny', 'Ball', 'Happiness', 'Tera Type'):
+                        mon[k.lower().replace(' ', '_')] = v
+                elif l.endswith(' Nature'):
+                    mon['nature'] = l[:-len(' Nature')]
+            mons.append(mon)
+        parties[m.group(1)] = {
+            'name': head.get('Name', ''), 'class': head.get('Class', 'Pkmn Trainer'),
+            'double': head.get('Double Battle', 'No').lower() == 'yes' or head.get('Battle Type', '').lower().startswith('double'),
+            'ai': head.get('AI', ''), 'items': head.get('Items', ''), 'mons': mons,
+        }
+    return parties
+
+
+def default_moves(learnset, level):
+    """The moves a trainer's Pokémon knows when the party lists none (GiveBoxMonInitialMoveset)."""
+    moves = []
+    for lv, mv in learnset:
+        if lv > level:
+            break
+        if lv == 0 or mv in moves:
+            continue
+        if len(moves) == 4:
+            moves.pop(0)
+        moves.append(mv)
+    return moves
 
 
 def mart_lists(texts):
@@ -493,6 +588,82 @@ def main():
             elif any(x.startswith(('ITEM_', 'SPECIES_')) for x in args):
                 unplaced.append(f'{os.path.basename(p)}: {label}: {cmd} {", ".join(args)}')
 
+    # Trainers: battles started in map scripts, placed at the object (or
+    # trigger) whose script reaches the battle through goto/call.
+    learnsets = {}
+    for name, body in re.findall(r'static const struct LevelUpMove (\w+)\[\]\s*=\s*\{(.*?)\};', poke_i, re.S):
+        learnsets[name] = [(int(lv), mv) for mv, lv in re.findall(r'\.move\s*=\s*(MOVE_\w+),\s*\.level\s*=\s*(\d+)', body)]
+    parties = load_parties(read('src', 'data', 'trainers.party'))
+    rematch = {}
+    for row in re.findall(r'REMATCH\(([^)]*)\)', read('src', 'battle_setup.c')):
+        ts = [x.strip() for x in row.split(',')]
+        if len(ts) == 6 and all(t.startswith('TRAINER_') for t in ts[:5]):
+            rematch[ts[0]] = [t for t in ts[1:5] if t != 'TRAINER_NONE']
+
+    def team(tid):
+        p = parties.get(tid)
+        if not p:
+            warnings.append(f'trainer {tid} not found in trainers.party')
+            return None
+        mons = []
+        for mon in p['mons']:
+            e = {k: v for k, v in mon.items() if k != 'species'}
+            sp = mon['species']
+            if sp not in species:
+                # A base name such as Castform stands for its first form (SPECIES_CASTFORM_NORMAL).
+                sp = next((k for k in species if k.startswith(sp + '_')), sp)
+            if sp in species:
+                e['species'] = sp
+            else:
+                warnings.append(f'{tid}: species {mon["name"]} not matched')
+            lv = int(mon.get('level', '100'))
+            if not mon['moves'] and sp in species:
+                ls = learnsets.get(species[sp]['learnset'] or '', [])
+                e['moves'] = [move_names.get(mv, mv) for mv in default_moves(ls, lv)]
+                e['default_moves'] = True
+            mons.append(e)
+        return {'id': tid, 'name': p['name'], 'class': p['class'], 'double': p['double'],
+                'ai': p['ai'], 'items': p['items'], 'mons': mons}
+
+    trainer_maps = defaultdict(list)
+    placed_trainers = set()
+    for mid, text in script_texts.items():
+        battles, jumps = script_trainers(text)
+        if not battles:
+            continue
+        m = maps[mid]['json']
+        entries = []
+        for o in m.get('object_events', []):
+            entries.append((o.get('script'), {'x': o.get('x'), 'y': o.get('y'), 'kind': 'object',
+                                              'sight': o.get('trainer_sight_or_berry_tree_id') if o.get('trainer_type', 'TRAINER_TYPE_NONE') != 'TRAINER_TYPE_NONE' else None,
+                                              'gfx': o.get('graphics_id', '')}))
+        for c in m.get('coord_events', []):
+            entries.append((c.get('script'), {'x': c.get('x'), 'y': c.get('y'), 'kind': 'trigger'}))
+        found = {}
+        for label, at in entries:
+            frontier, seen = [label], {label}
+            for _ in range(5):
+                nxt = []
+                for lab in frontier:
+                    for t in battles.get(lab, []):
+                        found.setdefault(t, [])
+                        if at not in found[t]:
+                            found[t].append(at)
+                    nxt += [j for j in jumps.get(lab, ()) if j not in seen]
+                seen.update(nxt)
+                frontier = nxt
+        for lab, ts in battles.items():
+            for t in ts:
+                found.setdefault(t, [])
+        for t, ats in found.items():
+            tm = team(t)
+            if not tm:
+                continue
+            tm['at'] = ats
+            tm['rematches'] = [x for x in (team(r) for r in rematch.get(t, [])) if x]
+            trainer_maps[part(mid, ats[0]['y'] if ats else None)].append(tm)
+            placed_trainers.add(t)
+
     # Wild encounters.
     wild = json.loads(read('src', 'data', 'wild_encounters.json'))
     group = next(g for g in wild['wild_encounter_groups'] if g['label'] == 'gWildMonHeaders')
@@ -569,8 +740,11 @@ def main():
             'grid': bool(cells.get(sec)),
             'maps': [],
         })
-        if s and (s['wild'] or s['items'] or s['mons']):
-            loc['maps'].append({'id': mid, 'name': nice_name(mp['name']), 'wild': s['wild'], 'items': s['items'], 'mons': s['mons']})
+        trs = sorted(trainer_maps.get(mid, []), key=lambda t: (t['at'][0]['y'] if t['at'] else 999, t['at'][0]['x'] if t['at'] else 999, t['id']))
+        if (s and (s['wild'] or s['items'] or s['mons'])) or trs:
+            s = s or {'wild': {}, 'items': [], 'mons': []}
+            loc['maps'].append({'id': mid, 'name': nice_name(mp['name']), 'wild': s['wild'], 'items': s['items'],
+                                'mons': s['mons'], 'trainers': trs})
     for loc in locations.values():
         n = loc['name'].upper()
         loc['kind'] = 'city' if n.endswith(('TOWN', 'CITY')) else 'route' if n.startswith('ROUTE') else 'place'
@@ -663,6 +837,7 @@ def main():
     print(f"Pokémon: {have}/{len(data['pokedex'])} obtainable")
     print(f"TMs/HMs: {sum(1 for t in data['tms'] if t['where'])}/{len(data['tms'])} with a source")
     print(f"Items:   {sum(1 for i in data['items'] if i['where'])}/{len(data['items'])} with a source")
+    print(f"Trainers: {len(placed_trainers)} placed in map scripts")
     print(f"Locations: {len(data['locations'])}, unplaced shared-script sources: {len(unplaced)}")
     for w in warnings[:20]:
         print('warning:', w, file=sys.stderr)

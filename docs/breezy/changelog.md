@@ -132,6 +132,13 @@ Each entry includes:
   Delcatty and Persian) no longer walk in place between steps. See
   "Wandering overworld Pokémon" in `gameplay.md`.
 
+### Tools — Added
+
+- World viewer: a second mode, "Trainers", lists the trainers of each
+  place (position, sight, AI, items, full team with moves, rematch
+  teams) and all placed trainers in a searchable list. See
+  `tools/breezy/world_viewer/README.md`.
+
 ### Docs
 
 - Test results recorded: the new opening, Mom's beginner pack, the
