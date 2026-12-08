@@ -317,15 +317,16 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] It goes to the Items pocket (grouped with field items such as Repels).
   - [ ] Using it in a cave returns the player to the entrance and removes one from the Bag.
 - [ ] **New opening and Mom's beginner pack** (new game required) — in-game testing pending.
-  - [ ] In the truck, Mom says the town is peaceful after years in the big city; nothing mentions Dad.
-  - [ ] Going downstairs, the TV shows a news report on the Team Magma and Team Aqua attacks; Mom presents Prof. Birch as the neighbour.
-  - [ ] After choosing the starter and rescuing Birch, Birch gives the Pokédex in the same lab scene, then asks the player to go to Route 103; the DexNav appears in the START menu.
-  - [ ] Leaving Littleroot Town to the north, Mom stops the player and gives the Running Shoes, the PokéNav and the Exp. Share, in that order, with her lines about coming home and giving news; the text fits in the boxes.
-  - [ ] The PokéNav is in the START menu (region map works); Match Call is not available yet.
-  - [ ] After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town.
-  - [ ] Before that battle, the west exit of Oldale Town to Route 102 is still blocked; after it, it is open.
-  - [ ] Talking to Birch in the lab after the battle uses his normal lines (no second Pokédex scene).
-  - [ ] Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it; her first call has no reference to Dad.
+  - ✅ In the truck, Mom says the town is peaceful after years in the big city; nothing mentions Dad.
+  - ✅ Going downstairs, the TV shows a news report on the Team Magma and Team Aqua attacks; Mom presents Prof. Birch as the neighbour.
+  - ✅ After choosing the starter and rescuing Birch, Birch gives the Pokédex in the same lab scene, then asks the player to go to Route 103; the DexNav appears in the START menu.
+  - ✅ Leaving Littleroot Town to the north, Mom stops the player and gives the Running Shoes, the PokéNav and the Exp. Share, in that order, with her lines about coming home and giving news; the text fits in the boxes.
+  - ✅ The PokéNav is in the START menu (region map works); Match Call is not available yet.
+  - ✅ After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town.
+  - ✅ Before that battle, the west exit of Oldale Town to Route 102 is still blocked; after it, it is open.
+  - ✅ Talking to Birch in the lab after the battle uses his normal lines (no second Pokédex scene).
+  - ✅ Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it.
+  - [ ] Mom's first Match Call has no reference to Dad.
 - [ ] **Mom reacts to Gym Badges** — in-game testing pending.
   - [ ] Talking to Mom after earning a badge shows that badge's line once, then she heals the party; talking again shows only the heal.
   - [ ] With several new badges at once, she shows each badge's line in order.
@@ -351,9 +352,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Losing sends the player to the Pokémon Center, and the scene starts again when walking west.
   - [ ] Wally's mother is no longer in the city; Wally's parents' lines talk about the battle.
   - [ ] Prof. Birch still moves between his lab, Route 101 and Route 103 on later days.
-- [ ] **Petalburg Gym closed** — in-game testing pending.
-  - [ ] The Gym boy stands in front of the Gym door, blocks it, and explains that Norman is away.
-  - [ ] The Gym cannot be entered.
+- ✅ **Petalburg Gym closed** — tested in-game (closed state; the reopening is checked with the Deep Petalburg Woods event).
+  - ✅ The Gym boy stands in front of the Gym door, blocks it, and explains that Norman is away.
+  - ✅ The Gym cannot be entered.
 - [ ] **Deep Petalburg Woods sketch** — in-game testing pending.
   - [ ] In Petalburg Woods, after the first ledge of the Cut route, stepping on either tile of the fenced opening in the east wall (x 46, y 14–15) and walking east leads to Deep Petalburg Woods (x 0, y 17 or 18); walking west on its exit tiles leads back to the matching tile of the opening. Both sides look right.
   - [ ] Walking past the opening without stepping into it does not warp the player; standing on it without walking east does not warp either.

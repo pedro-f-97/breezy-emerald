@@ -379,7 +379,7 @@ Part of the story rework (point 4 in `roadmap.md`).
 - Wally's parents (`PetalburgCity_WallysHouse`) now thank the player for
   battling Wally instead of helping him catch a Pokémon.
 
-### Gym closed while Norman is away (Implemented – Untested)
+### Gym closed while Norman is away (Implemented – Validated; reopening untested)
 
 - **Added** — the Gym boy (`LOCALID_GYM_BOY`) now stands in front of the
   Gym door (x 15, y 9) and blocks it, explaining that Norman left to look

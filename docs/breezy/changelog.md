@@ -21,6 +21,13 @@ Each entry includes:
   area). Surfacing tiles, corridor and Dome Fossil position are
   unchanged. See "Underwater Deep Petalburg Woods" in `world.md`.
 
+## 2026-12-08
+
+### Docs
+
+- Test results recorded: the new opening, Mom's beginner pack, the
+  first rival battle and the closed Petalburg Gym work as expected.
+
 ## 2026-12-07
 
 ### World — Modified

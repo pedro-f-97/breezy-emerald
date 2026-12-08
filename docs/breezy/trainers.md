@@ -15,7 +15,7 @@ Records trainer changes: identity, location, team composition, levels, and notab
 
 ## Route 103
 
-### Rival, first battle (`TRAINER_MAY_ROUTE_103_*`, `TRAINER_BRENDAN_ROUTE_103_*`) — Modified (Implemented – Untested)
+### Rival, first battle (`TRAINER_MAY_ROUTE_103_*`, `TRAINER_BRENDAN_ROUTE_103_*`) — Modified (Implemented – Validated)
 
 - All six versions (May or Brendan, with Treecko, Torchic or Mudkip):
   IVs raised from 0 to 8 in every stat. Team (one starter, Lv. 5),
