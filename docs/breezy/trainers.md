@@ -13,6 +13,26 @@ Records trainer changes: identity, location, team composition, levels, and notab
 - **Battle style**: Set style is mandatory (`B_FORCE_SET_STYLE = TRUE`):
   the player is not offered a switch when an opposing Pokémon faints.
 
+- **AI levels** (Implemented – Untested):
+  - **Gym Leaders and notable trainers** use "Basic Trainer / Smart
+    Switching / Ace Pokemon": Basic Trainer (avoids moves that fail,
+    goes for KOs, rates moves), plus smarter switching (switches out of
+    bad matchups and picks better replacements) and an ace (the last
+    Pokémon in the party is kept for last). They do not know the
+    player's moves, abilities or items in advance (no Omniscient).
+    Applied to every entry of the classes Leader (all Gym Leaders and
+    their rematches), Rival (May, Brendan and Wally in every battle,
+    Steven, and the unused Red and Leaf entries), Aqua Admin, Magma
+    Admin, Aqua Leader, Magma Leader, Elite Four and Champion, and to
+    Tucker in Scott's challenge (`TRAINER_TUCKER_RUSTBORO_1`–`_3`), 99
+    entries in all. Extra flags these entries already had were kept:
+    Risky (Winona) and Force Setup First Turn (Sidney and some rival
+    battles). Before, they used "Basic Trainer" or less (some rival and
+    Tabitha battles used only "Check Bad Move"; Red and Leaf had none).
+  - **Other trainers**: unchanged (mostly "Check Bad Move").
+  - **Planned**: a stronger level for late-game battles (e.g. the last
+    Gyms, the Elite Four and the Champion), not yet decided.
+
 ## Route 103
 
 ### Rival, first battle (`TRAINER_MAY_ROUTE_103_*`, `TRAINER_BRENDAN_ROUTE_103_*`) — Modified (Implemented – Validated)

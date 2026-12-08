@@ -533,7 +533,7 @@ Gender: Male
 Music: Aqua
 Items: Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mightyena
 Level: 34
@@ -563,7 +563,7 @@ Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Carvanha
 Level: 28
@@ -580,7 +580,7 @@ Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Sharpedo
 Level: 37
@@ -598,7 +598,7 @@ Gender: Male
 Music: Aqua
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mightyena
 Level: 41
@@ -4594,7 +4594,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Force Setup First Turn
 Mugshot: Purple
 
 Mightyena
@@ -4645,7 +4645,7 @@ Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 Mugshot: Green
 
 Dusclops
@@ -4696,7 +4696,7 @@ Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 Mugshot: Pink
 
 Sealeo
@@ -4747,7 +4747,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 Mugshot: Blue
 
 Shelgon
@@ -4798,7 +4798,7 @@ Gender: Female
 Music: Female
 Items: Potion / Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Geodude
 Level: 12
@@ -4832,7 +4832,7 @@ Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Machop
 Level: 16
@@ -4866,7 +4866,7 @@ Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Voltorb
 Level: 20
@@ -4908,7 +4908,7 @@ Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Numel
 Level: 24
@@ -4950,7 +4950,7 @@ Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Spinda
 Level: 27
@@ -4992,7 +4992,7 @@ Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
 
 Swablu
 Level: 29
@@ -5042,7 +5042,7 @@ Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Claydol
 Level: 41
@@ -5084,7 +5084,7 @@ Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Luvdisc
 Level: 41
@@ -6250,7 +6250,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 Mugshot: Yellow
 
 Wailord
@@ -8421,7 +8421,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Clauncher
 Level: 15
@@ -9383,7 +9383,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 Multi Party: Half
 
 Camerupt
@@ -9474,7 +9474,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Altaria
 Level: 44
@@ -9523,7 +9523,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Treecko
 Level: 5
@@ -9536,7 +9536,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slugma
 Level: 18
@@ -9557,7 +9557,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slugma
 Level: 29
@@ -9578,7 +9578,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Force Setup First Turn
 
 Torchic
 Level: 5
@@ -9591,7 +9591,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 18
@@ -9612,7 +9612,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Pelipper
 Level: 29
@@ -9633,7 +9633,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mudkip
 Level: 5
@@ -9646,7 +9646,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Lombre
 Level: 18
@@ -9667,7 +9667,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Lombre
 Level: 29
@@ -9688,7 +9688,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Treecko
 Level: 5
@@ -9701,7 +9701,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 18
@@ -9722,7 +9722,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slugma
 Level: 29
@@ -9743,7 +9743,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Torchic
 Level: 5
@@ -9756,7 +9756,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 18
@@ -9777,7 +9777,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Pelipper
 Level: 29
@@ -9798,7 +9798,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mudkip
 Level: 5
@@ -9811,7 +9811,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Lombre
 Level: 18
@@ -9832,7 +9832,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Lombre
 Level: 29
@@ -10717,7 +10717,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tynamo
 Level: 16
@@ -10880,7 +10880,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 15
@@ -10913,7 +10913,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 15
@@ -10993,7 +10993,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Numel
 Level: 18
@@ -11036,7 +11036,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 15
@@ -11069,7 +11069,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Force Setup First Turn
 
 Wingull
 Level: 15
@@ -11103,7 +11103,7 @@ Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mightyena
 Level: 37
@@ -11125,7 +11125,7 @@ Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mightyena
 Level: 24
@@ -11687,7 +11687,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Seviper
 Level: 17
@@ -12142,7 +12142,7 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Ralts
 Level: 16
@@ -12156,7 +12156,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Altaria
 Level: 47
@@ -12206,7 +12206,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Altaria
 Level: 50
@@ -12256,7 +12256,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Altaria
 Level: 53
@@ -12306,7 +12306,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Altaria
 Level: 56
@@ -12355,7 +12355,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tropius
 Level: 31
@@ -12380,7 +12380,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tropius
 Level: 31
@@ -12405,7 +12405,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tropius
 Level: 31
@@ -12430,7 +12430,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tropius
 Level: 31
@@ -12455,7 +12455,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tropius
 Level: 31
@@ -12480,7 +12480,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Tropius
 Level: 31
@@ -13593,7 +13593,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Numel
 Level: 26
@@ -13636,7 +13636,7 @@ Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 Multi Party: Half
 
 Mightyena
@@ -14232,7 +14232,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 15
@@ -14265,7 +14265,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull
 Level: 15
@@ -14299,7 +14299,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Golem
 Level: 32
@@ -14341,7 +14341,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Omanyte
 Level: 37
@@ -14391,7 +14391,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Omastar
 Level: 42
@@ -14441,7 +14441,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Aerodactyl
 Level: 47
@@ -14499,7 +14499,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Machamp @ Sitrus Berry
 Level: 33
@@ -14541,7 +14541,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Machamp @ Sitrus Berry
 Level: 38
@@ -14583,7 +14583,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Hitmonchan
 Level: 40
@@ -14633,7 +14633,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Hitmonlee
 Level: 46
@@ -14691,7 +14691,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Mareep
 Level: 36
@@ -14733,7 +14733,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Pikachu
 Level: 39
@@ -14783,7 +14783,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Raichu
 Level: 44
@@ -14833,7 +14833,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Electabuzz
 Level: 50
@@ -14891,7 +14891,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Magcargo @ White Herb
 Level: 38
@@ -14933,7 +14933,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Growlithe
 Level: 41
@@ -14983,7 +14983,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Houndour
 Level: 46
@@ -15041,7 +15041,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Arcanine
 Level: 51
@@ -15099,7 +15099,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Chansey
 Level: 42
@@ -15141,7 +15141,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slaking @ Sitrus Berry
 Level: 47
@@ -15191,7 +15191,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slaking @ Sitrus Berry
 Level: 52
@@ -15241,7 +15241,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slaking @ Sitrus Berry
 Level: 57
@@ -15299,7 +15299,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
 
 Dratini @ Sitrus Berry
 Level: 40
@@ -15349,7 +15349,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
 
 Hoothoot
 Level: 43
@@ -15407,7 +15407,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
 
 Noctowl
 Level: 48
@@ -15465,7 +15465,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
 
 Noctowl
 Level: 53
@@ -15523,7 +15523,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Slowpoke
 Level: 48
@@ -15573,7 +15573,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Drowzee
 Level: 53
@@ -15631,7 +15631,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Hypno
 Level: 58
@@ -15689,7 +15689,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Hypno
 Level: 63
@@ -15747,7 +15747,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Poliwag
 Level: 46
@@ -15797,7 +15797,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Poliwhirl
 Level: 50
@@ -15847,7 +15847,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Lapras
 Level: 56
@@ -15905,7 +15905,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Lapras
 Level: 61
@@ -15999,7 +15999,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Skarmory
 Level: 77
@@ -16971,6 +16971,7 @@ Pic: Red
 Gender: Male
 Music: Male
 Double Battle: No
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Charmander
 Level: 5
@@ -16983,6 +16984,7 @@ Pic: Leaf
 Gender: Female
 Music: Male
 Double Battle: No
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Bulbasaur
 Level: 5
@@ -17019,7 +17021,7 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Ralts
 Level: 7
@@ -17180,7 +17182,7 @@ Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull @ Damp Rock
 Level: 22

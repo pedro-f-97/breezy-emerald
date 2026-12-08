@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-08
 
+### Trainers — Modified
+
+- AI levels: Gym Leaders and notable trainers (rival, Wally, Steven,
+  Team Aqua and Team Magma Admins and Leaders, Elite Four, Champion,
+  Tucker in Scott's challenge) now use "Basic Trainer / Smart Switching
+  / Ace Pokemon" (99 entries). See "Global Trainer Rules" in
+  `trainers.md`.
+
 ### World — Modified
 
 - Underwater Deep Petalburg Woods: redrawn in Porymap (rock edges

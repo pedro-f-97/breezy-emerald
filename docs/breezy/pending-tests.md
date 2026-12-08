@@ -361,6 +361,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+- [ ] **AI levels for Gym Leaders and notable trainers** — in-game testing pending.
+  - [ ] Roxanne (and later Leaders, rivals and Admins) switch out of clearly bad matchups now and then and pick a sensible replacement.
+  - [ ] Their last Pokémon is always sent out last.
+  - [ ] Battles with a single Pokémon (rival on Route 103) and double battles (Tate and Liza) work normally.
 - [ ] **Rustboro City: mandatory rival battle and Scott's Battle Dome challenge** (new game required) — in-game testing pending.
   - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 15–16, see `trainers.md`).
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
