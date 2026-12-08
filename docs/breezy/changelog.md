@@ -19,6 +19,14 @@ Each entry includes:
 - Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock
   Smash table). See `pokemon.md`.
 
+### Trainers — Added
+
+- Rustboro Pond: Fisherman Barrett (Barboach Lv. 9, Goldeen Lv. 10) on
+  the south pier and Young Couple Ivy & Owen (double battle; Hoppip
+  and Exeggcute, Lv. 10) next to the Pretty Petal Flower Shop. They reuse
+  the unused `TRAINER_AMY_AND_LIV_3` and `TRAINER_GINA_AND_MIA_2`
+  entries. See `trainers.md`.
+
 ### World — Modified
 
 - Rustboro Pond: second Porymap redesign (pond water and the two piers

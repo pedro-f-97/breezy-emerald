@@ -163,6 +163,38 @@ may use TM moves).
 | Carvanha | 22 | Speed Boost (Hidden) | Adamant | — | Bite, Ice Fang, Poison Fang, Aqua Jet |
 | Lombre | 22 | Swift Swim | Modest | Oran Berry | Fake Out, Mega Drain, Water Gun, Knock Off |
 
+## Rustboro Pond
+
+The vanilla trainers moved here from Route 104 (Haley, Winston, Gina &
+Mia, Ivan) keep their vanilla teams. Map positions: "Rustboro Pond" in
+`world.md`.
+
+### Fisherman Barrett and Young Couple Ivy & Owen — Added (Implemented – Untested)
+
+- **Entries**: reuse the last two vanilla entries that nothing
+  referenced, renamed: `TRAINER_AMY_AND_LIV_3` (ID 485) →
+  `TRAINER_BARRETT`, `TRAINER_GINA_AND_MIA_2` (ID 486) →
+  `TRAINER_IVY_AND_OWEN`. Their old teams (Twins: Plusle and Minun
+  Lv. 9; Duskull and Shroomish Lv. 10) were replaced. No new trainer
+  slot is used (still two free slots below `MAX_TRAINERS_COUNT_EMERALD`).
+- AI "Check Bad Move", IVs 10 in every stat, no held items, no natures
+  set. Moves are level-up moves at or below each level.
+- Levels sit between the Petalburg Woods trainers (Lv. 3–8) and the
+  Rustboro Gym trainers (Lv. 10–12).
+
+| Trainer | Class / battle | Pokémon (level, ability: moves) |
+|---|---|---|
+| Barrett (`TRAINER_BARRETT`) | Fisherman (Hiker music), single | Barboach 9, Oblivious: Water Gun, Mud-Slap, Rest, Snore · Goldeen 10, Swift Swim: Water Pulse, Supersonic, Peck, Tail Whip |
+| Ivy & Owen (`TRAINER_IVY_AND_OWEN`) | Young Couple (Girl music), double | Hoppip 10, Chlorophyll: Fairy Wind, Absorb, Stun Spore, Poison Powder · Exeggcute 10, Chlorophyll: Hypnosis, Leech Seed, Reflect, Absorb |
+
+- Ivy & Owen: a status pair. Hoppip paralyzes or poisons, Exeggcute puts
+  a target to sleep, sets Leech Seed and Reflect. Exeggcute knows every
+  move it learns by Lv. 10 (four in all). Chlorophyll has no effect
+  without sun; it is the default ability of both.
+- Ivy & Owen's lines: the pond is their favorite date spot (Owen asked
+  Ivy out there; they walk around the pond and stop by the flower shop).
+  Barrett mentions Ivan after the battle.
+
 ## Rustboro City
 
 ### Roxanne, Rustboro Gym (`TRAINER_ROXANNE_1`) — Modified (Implemented – Untested)

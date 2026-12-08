@@ -8887,43 +8887,59 @@ Dustox
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_AMY_AND_LIV_3 ===
-Name: AMY & LIV
-Class: Twins
-Pic: Twins
+=== TRAINER_BARRETT ===
+Name: BARRETT
+Class: Fisherman
+Pic: Fisherman
 Gender: Male
-Music: Twins
+Music: Hiker
+Double Battle: No
+AI: Check Bad Move
+
+Barboach
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Oblivious
+- Water Gun
+- Mud-Slap
+- Rest
+- Snore
+
+Goldeen
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swift Swim
+- Water Pulse
+- Supersonic
+- Peck
+- Tail Whip
+
+=== TRAINER_IVY_AND_OWEN ===
+Name: IVY & OWEN
+Class: Young Couple
+Pic: Young Couple
+Gender: Male
+Music: Girl
 Double Battle: Yes
 AI: Check Bad Move
 
-Plusle
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Minun
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_GINA_AND_MIA_2 ===
-Name: GINA & MIA
-Class: Twins
-Pic: Twins
-Gender: Male
-Music: Twins
-Double Battle: Yes
-AI: Check Bad Move
-
-Duskull
+Hoppip
 Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Night Shade
-- Disable
-
-Shroomish
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+- Fairy Wind
 - Absorb
+- Stun Spore
+- Poison Powder
+
+Exeggcute
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+- Hypnosis
 - Leech Seed
+- Reflect
+- Absorb
 
 === TRAINER_AMY_AND_LIV_4 ===
 Name: AMY & LIV

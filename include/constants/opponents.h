@@ -489,8 +489,8 @@
 #define TRAINER_AMY_AND_LIV_2               482
 #define TRAINER_GINA_AND_MIA_1              483
 #define TRAINER_MIU_AND_YUKI                484
-#define TRAINER_AMY_AND_LIV_3               485
-#define TRAINER_GINA_AND_MIA_2              486
+#define TRAINER_BARRETT                     485 // Breezy Emerald: reuses the unused TRAINER_AMY_AND_LIV_3 entry
+#define TRAINER_IVY_AND_OWEN                486 // Breezy Emerald: reuses the unused TRAINER_GINA_AND_MIA_2 entry
 #define TRAINER_AMY_AND_LIV_4               487
 #define TRAINER_AMY_AND_LIV_5               488
 #define TRAINER_AMY_AND_LIV_6               489

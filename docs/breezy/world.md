@@ -726,6 +726,19 @@ Drawn in Porymap on top of the first version.
 
   The berry trees stand on soil tiles (collision set, as in vanilla);
   the other objects stand on walkable tiles.
+- **New trainers** (teams in `trainers.md`, "Rustboro Pond"):
+  - Fisherman Barrett (`TRAINER_BARRETT`) at the end of the south pier,
+    (24, 20), facing up (towards the pond), sight 0: battle only when
+    talked to, like Ivan on the north pier.
+  - Young Couple Ivy & Owen (`TRAINER_IVY_AND_OWEN`, double battle)
+    south of the Pretty Petal Flower Shop, below its east flower beds:
+    Ivy (`OBJ_EVENT_GFX_WOMAN_4`) at (9, 22) and Owen
+    (`OBJ_EVENT_GFX_MAN_4`) at (10, 22), side by side, both facing down,
+    sight 2. Each sees two tiles down, (9 or 10, 23–24), so a player
+    walking along the dirt path (row 24) is spotted. Talking to either
+    starts the battle. With only one Pokémon, they refuse to battle.
+  - Scripts and texts in `data/maps/RustboroPond/scripts.inc`
+    (`RustboroPond_EventScript_Barrett`, `_Ivy`, `_Owen`).
 - **Note (not changed):** the fence tiles on the east side of the
   flower shop yard (x 10, y 14–19) have no collision, so the player can
   walk through them; this was already so before this redesign.

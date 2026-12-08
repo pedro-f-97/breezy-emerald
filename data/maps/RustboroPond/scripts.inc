@@ -178,6 +178,66 @@ RustboroPond_EventScript_Mia::
 	release
 	end
 
+@ Breezy Emerald: new trainers
+RustboroPond_EventScript_Barrett::
+	trainerbattle_single TRAINER_BARRETT, RustboroPond_Text_BarrettIntro, RustboroPond_Text_BarrettDefeat
+	msgbox RustboroPond_Text_BarrettPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+RustboroPond_EventScript_Ivy::
+	trainerbattle_double TRAINER_IVY_AND_OWEN, RustboroPond_Text_IvyIntro, RustboroPond_Text_IvyDefeat, RustboroPond_Text_IvyNotEnoughMons
+	msgbox RustboroPond_Text_IvyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+RustboroPond_EventScript_Owen::
+	trainerbattle_double TRAINER_IVY_AND_OWEN, RustboroPond_Text_OwenIntro, RustboroPond_Text_OwenDefeat, RustboroPond_Text_OwenNotEnoughMons
+	msgbox RustboroPond_Text_OwenPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+RustboroPond_Text_BarrettIntro:
+	.string "Shh! The fish bite best at this end\n"
+	.string "of the pier. Don't scare them off!$"
+
+RustboroPond_Text_BarrettDefeat:
+	.string "You scared off more than the fish…$"
+
+RustboroPond_Text_BarrettPostBattle:
+	.string "IVAN fishes from the north pier.\n"
+	.string "He says this end has nothing but\l"
+	.string "MAGIKARP. He's wrong, you know.$"
+
+RustboroPond_Text_IvyIntro:
+	.string "IVY: This pond is our favorite date\n"
+	.string "spot! The flowers, the water…\p"
+	.string "Don't spoil the mood! Let's battle!$"
+
+RustboroPond_Text_IvyDefeat:
+	.string "IVY: Our date is ruined…$"
+
+RustboroPond_Text_IvyPostBattle:
+	.string "IVY: OWEN asked me out right here,\n"
+	.string "by the pond. I'll never forget it!$"
+
+RustboroPond_Text_IvyNotEnoughMons:
+	.string "IVY: We're a couple, so we battle\n"
+	.string "as a pair. Bring two POKéMON!$"
+
+RustboroPond_Text_OwenIntro:
+	.string "OWEN: I was about to buy IVY some\n"
+	.string "flowers! Fine, let's battle first!$"
+
+RustboroPond_Text_OwenDefeat:
+	.string "OWEN: Not in front of IVY…$"
+
+RustboroPond_Text_OwenPostBattle:
+	.string "OWEN: Every weekend we walk around\n"
+	.string "the pond, then stop by the FLOWER\l"
+	.string "SHOP. Best dates in HOENN!$"
+
+RustboroPond_Text_OwenNotEnoughMons:
+	.string "OWEN: Only one POKéMON? Sorry, we\n"
+	.string "only battle two-on-two.$"
+
 RustboroPond_Text_LikeFillingMouthWithSeedsTakeThis:
 	.string "I like filling my mouth with seeds,\n"
 	.string "then spitting them out fast!\p"
