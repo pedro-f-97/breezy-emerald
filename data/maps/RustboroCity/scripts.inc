@@ -841,12 +841,31 @@ RustboroCity_EventScript_BattleBrendanMudkip::
 @ beaten three times. Before each battle Scott heals the party, Tucker shows
 @ his two Pokémon and the player chooses up to two. A loss does not white out:
 @ the party is healed and the same battle can be retried.
+@ The player first walks along row 57 to stand right in front of Scott (x 15)
+@ or Tucker (x 16), so they do not talk from a distance.
 RustboroCity_EventScript_ScottChallengeTrigger::
 	lockall
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_lt VAR_TEMP_0, 15, RustboroCity_EventScript_ScottChallengeWalkRight
+	call_if_gt VAR_TEMP_0, 16, RustboroCity_EventScript_ScottChallengeWalkLeft
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	goto RustboroCity_EventScript_ScottChallenge
 	end
+
+RustboroCity_EventScript_ScottChallengeWalkRight::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkRight
+	waitmovement 0
+	addvar VAR_TEMP_0, 1
+	goto_if_lt VAR_TEMP_0, 15, RustboroCity_EventScript_ScottChallengeWalkRight
+	return
+
+RustboroCity_EventScript_ScottChallengeWalkLeft::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkLeft
+	waitmovement 0
+	subvar VAR_TEMP_0, 1
+	goto_if_gt VAR_TEMP_0, 16, RustboroCity_EventScript_ScottChallengeWalkLeft
+	return
 
 RustboroCity_EventScript_Scott::
 	lockall

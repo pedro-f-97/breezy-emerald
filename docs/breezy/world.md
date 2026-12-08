@@ -983,7 +983,10 @@ Drawn in Porymap on top of the first version.
   hidden by `FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE` (set at new game,
   cleared when the rival is defeated).
 - **Blocking**: eight triggers on row 57 (x 12–19), active while
-  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 1, stop the player. The first
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 1, stop the player. The player
+  then walks along row 57 to stand right in front of Scott (x 15, coming
+  from x 12–14) or Tucker (x 16, coming from x 17–19) and faces south,
+  so the scene is not played from a distance. The first
   time, Scott greets the player (they met in Petalburg City, where he
   did not ask the player's name; he asks it here), introduces
   Tucker and explains the challenge

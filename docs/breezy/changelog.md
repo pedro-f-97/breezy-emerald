@@ -36,6 +36,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Scott's challenge (Rustboro City): when the row 57 trigger stops the
+  player, the player first walks to stand right in front of Scott or
+  Tucker. See `world.md`.
 - Match Call from the start: the PokéNav Mom gives in Littleroot Town
   already has Match Call, so compatible trainers register from the first
   routes (rematches still need 5 badges). The Devon scientist scene in

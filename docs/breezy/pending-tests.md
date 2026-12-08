@@ -404,6 +404,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
   - [ ] After winning, the Mr. Briney hint is shown, the rival no longer stops the player, and Scott and Tucker are at the south exit (x 15–16, y 58).
   - [ ] Walking onto row 57 (any column, x 12–19): Scott notices the player and explains the challenge (first time only); "No" makes the player step back north; walking south again asks again.
+  - [ ] From any column of row 57, the player first walks to stand right in front of Scott (from x 12–14) or Tucker (from x 17–19) and faces them; at x 15–16 the player does not move.
   - [ ] Talking to Scott or Tucker runs the same script.
   - [ ] Before each battle Scott heals the party, Tucker names his two Pokémon with a picture of each (the box closes after each line), and the party menu lets the player choose one or two Pokémon; cancelling goes back to the "ready?" question with the full party.
   - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md` (retest after the early rival flags fix: before, he sent out a Lv. 2 Zigzagoon that could Dynamax).
