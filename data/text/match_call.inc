@@ -2850,12 +2850,14 @@ MatchCall_Text_UnusedProfBirch:
 	.string "the POKéDEX and POKéNAV, studying\l"
 	.string "POKéMON becomes more fun, eh?$"
 
+@ Breezy Emerald: no longer assumes Devon added Match Call to the POKéNAV
 MatchCall_Text_MrStone1::
 	.string "MR. STONE: Oh? {PLAYER}{KUN}!\p"
-	.string "Since you called me, the POKéNAV\n"
-	.string "must be working properly!\p"
-	.string "Other people will be registered,\n"
-	.string "so try calling them up, too!\p"
+	.string "I registered my number while you\n"
+	.string "were in my office. I'm glad you\l"
+	.string "called!\p"
+	.string "That POKéNAV is one of our DEVON\n"
+	.string "models, you know. Wahahaha!\p"
 	.string "Good! Good!\n"
 	.string "You seem to be quite happy!\p"
 	.string "Hm…\n"

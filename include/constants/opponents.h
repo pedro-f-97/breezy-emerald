@@ -489,8 +489,8 @@
 #define TRAINER_AMY_AND_LIV_2               482
 #define TRAINER_GINA_AND_MIA_1              483
 #define TRAINER_MIU_AND_YUKI                484
-#define TRAINER_LIAM                        485
-#define TRAINER_RORY                        486
+#define TRAINER_BARRETT                     485 // Breezy Emerald: reuses the unused TRAINER_AMY_AND_LIV_3 entry
+#define TRAINER_IVY_AND_OWEN                486 // Breezy Emerald: reuses the unused TRAINER_GINA_AND_MIA_2 entry
 #define TRAINER_AMY_AND_LIV_4               487
 #define TRAINER_AMY_AND_LIV_5               488
 #define TRAINER_AMY_AND_LIV_6               489
@@ -857,8 +857,8 @@
 #define TRAINER_EVERETT                     850
 #define TRAINER_RED                         851
 #define TRAINER_LEAF                        852
-#define TRAINER_BRENDAN_PLACEHOLDER         853
-#define TRAINER_MAY_PLACEHOLDER             854
+#define TRAINER_HAZEL                       853 // Breezy Emerald: reuses the unused TRAINER_BRENDAN_PLACEHOLDER entry
+#define TRAINER_TIA_AND_NIA                 854 // Breezy Emerald: reuses the unused TRAINER_MAY_PLACEHOLDER entry
 #define TRAINER_WALLY_PETALBURG             855 // Breezy Emerald
 #define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1 856 // Breezy Emerald
 #define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_2 857 // Breezy Emerald
@@ -866,12 +866,14 @@
 #define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_4 859 // Breezy Emerald
 #define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_5 860 // Breezy Emerald
 #define TRAINER_SHELLY_DEEP_PETALBURG_WOODS 861 // Breezy Emerald
+#define TRAINER_LIAM                        862 // Breezy Emerald
+#define TRAINER_RORY                        863 // Breezy Emerald
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 8 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     862
+#define TRAINERS_COUNT_EMERALD     864
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
 #if IS_FRLG

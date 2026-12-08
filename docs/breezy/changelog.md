@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-08
 
+### Gameplay — Fixed
+
+- Tucker (Scott's challenge, Rustboro City) used a Lv. 2 Zigzagoon,
+  which could Dynamax, instead of his team: an engine bug marked every
+  early rival battle that heals afterwards as the tutorial battle. See
+  "Implementation Notes" in `gameplay.md`.
+
 ### Pokémon — Added
 
 - Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock
@@ -23,8 +30,47 @@ Each entry includes:
 
 - Deep Petalburg Woods: Bug Catchers Liam and Rory (Lv. 18–20, three
   bug Pokémon each) stand by the pond from the next visit after the
-  event; they reuse the unused `TRAINER_AMY_AND_LIV_3` and
-  `TRAINER_GINA_AND_MIA_2` entries. See `trainers.md`.
+  event; they use the last two free trainer slots
+  (IDs 862–863). See `trainers.md`.
+
+- Petalburg Woods: Picnicker Hazel (Oddish and Skitty) and Twins Tia &
+  Nia (double battle, Plusle and Minun), reusing the unused
+  `TRAINER_BRENDAN_PLACEHOLDER` and `TRAINER_MAY_PLACEHOLDER` entries.
+  See `trainers.md` and `world.md`.
+
+- Rustboro Pond: Fisherman Barrett (Barboach Lv. 9, Goldeen Lv. 10) on
+  the south pier and Young Couple Ivy & Owen (double battle; Hoppip
+  and Exeggcute, Lv. 10) next to the Pretty Petal Flower Shop. They reuse
+  the unused `TRAINER_AMY_AND_LIV_3` and `TRAINER_GINA_AND_MIA_2`
+  entries. See `trainers.md`.
+
+### World — Modified
+
+- Deep Petalburg Woods event: Norman now gives TM102 Echoed Voice
+  before leaving, and all five Team Aqua Grunts leave the map with
+  Shelly and Matt. See `world.md` and `moves.md`.
+- Scott's challenge (Rustboro City): when the row 57 trigger stops the
+  player, the player first walks to stand right in front of Scott or
+  Tucker. See `world.md`.
+- Match Call from the start: the PokéNav Mom gives in Littleroot Town
+  already has Match Call, so compatible trainers register from the first
+  routes (rematches still need 5 badges). The Devon scientist scene in
+  Rustboro City that added it was removed; Mr. Stone is listed in Match
+  Call only after meeting him. See "Littleroot Town" and "Rustboro City"
+  in `world.md`.
+- Rustboro Pond: second Porymap redesign (pond water and the two piers
+  around the east side of the pond); Haley, Gina & Mia, Winston, the
+  Chesto Berry woman and three berry trees moved. See `world.md`.
+- Deep Petalburg Woods: horizontal fog drifts over the map, on top of
+  its darker shade. See `world.md`.
+- Petalburg Woods: five breakable rocks (Rock Smash) added on open
+  ground, blocking no path. See `world.md`.
+- Petalburg Woods: the Devon researcher asks about Combee instead of
+  Shroomish, which is not found in the woods. See `world.md`.
+- Underwater Deep Petalburg Woods: redrawn in Porymap (rock edges
+  polished, a decorative walled-off room added north of the diving
+  area). Surfacing tiles, corridor and Dome Fossil position are
+  unchanged. See "Underwater Deep Petalburg Woods" in `world.md`.
 
 ### Trainers — Modified
 
@@ -45,23 +91,22 @@ Each entry includes:
   instead of only Geodude), and two trainers were added, Picnicker Jade
   and Ruin Maniac Slate (Lv. 11–12). See `trainers.md`.
 
-### World — Modified
-
-- Deep Petalburg Woods event: Norman now gives TM102 Echoed Voice
-  before leaving, and all five Team Aqua Grunts leave the map with
-  Shelly and Matt. See `world.md` and `moves.md`.
-- Deep Petalburg Woods: horizontal fog drifts over the map, on top of
-  its darker shade. See `world.md`.
-- Petalburg Woods: five breakable rocks (Rock Smash) added on open
-  ground, blocking no path. See `world.md`.
-- Petalburg Woods: the Devon researcher asks about Combee instead of
-  Shroomish, which is not found in the woods. See `world.md`.
-- Underwater Deep Petalburg Woods: redrawn in Porymap (rock edges
-  polished, a decorative walled-off room added north of the diving
-  area). Surfacing tiles, corridor and Dome Fossil position are
-  unchanged. See "Underwater Deep Petalburg Woods" in `world.md`.
-
 ### World — Fixed
+
+- Petalburg Woods: redrawn in Porymap so the Cut route's ledges can no
+  longer leave the player stuck south of the Combee swarm; two new
+  cuttable trees, and some items, NPCs and breakable rocks moved. The
+  two new cuttable trees use their own temporary flags (they shared
+  `FLAG_TEMP_11` with the first Cut tree). See `world.md`.
+
+- Deep Petalburg Woods: trees on tall grass can no longer be walked into
+  (51 trunk tiles had no collision), four walkable-looking tiles at the
+  entrance are no longer blocked, and the Grunts' sight lines were fixed
+  (Grunt 3 now covers the whole corridor to the pond; Grunts 2, 4 and 5
+  see their whole corridor; Grunt 4 faces west). See `world.md`.
+
+- Rustboro Pond: the fence on the east side of the flower shop yard can
+  no longer be walked through (collision added). See `world.md`.
 
 - The screen no longer stays darker after the fade at the end of Wally's
   battle in Petalburg City; the same fix was applied to the Deep
@@ -71,6 +116,12 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Dynamax is disabled for every battler, including the AI
+  (`B_DYNAMAX_ENABLED = FALSE`, new option). See "Implementation Notes"
+  in `gameplay.md`.
+- Terastallization is disabled for every battler, including the AI
+  (`B_TERA_ENABLED = FALSE`, new option). See "Implementation Notes" in
+  `gameplay.md`.
 - Overworld fog no longer affects battles (`B_OVERWORLD_FOG = GEN_3`,
   was `GEN_LATEST`). Before, it set Misty Terrain, with a pink battle
   background, in every battle on foggy maps (e.g. Rusturf Tunnel,

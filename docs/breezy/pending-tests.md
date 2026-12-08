@@ -79,6 +79,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The border with Rustboro City looks right (columns 10–16 of the top row) and walking across it works.
   - ✅ Haley (17, 4), Ivan (25, 10) and the PP Up item (39, 11) can be reached; Haley and Ivan still see and battle the player.
   - ✅ Wild encounters happen in the new grass and when surfing on the larger pond.
+- [ ] **Rustboro Pond redesign, second version, and new trainers** — in-game testing pending.
+  - [ ] The changed areas (north-east and south-east of the pond) have no walls, water or grass in the wrong place; both piers can be walked on.
+  - [ ] The fence east of the flower shop yard (x 10, y 14–19) blocks the player; the yard is still reachable from the flower beds to the south.
+  - [ ] Haley (16, 11), Gina & Mia (12, 2)/(13, 2) and Winston (15, 23) can be reached and still see and battle the player; the Chesto Berry woman (31, 4) and the berry trees (33, 5–7) can be reached and used.
+  - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
+  - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
+  - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
@@ -321,12 +328,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Going downstairs, the TV shows a news report on the Team Magma and Team Aqua attacks; Mom presents Prof. Birch as the neighbour.
   - ✅ After choosing the starter and rescuing Birch, Birch gives the Pokédex in the same lab scene, then asks the player to go to Route 103; the DexNav appears in the START menu.
   - ✅ Leaving Littleroot Town to the north, Mom stops the player and gives the Running Shoes, the PokéNav and the Exp. Share, in that order, with her lines about coming home and giving news; the text fits in the boxes.
-  - ✅ The PokéNav is in the START menu (region map works); Match Call is not available yet.
+  - ✅ The PokéNav is in the START menu (region map works); Match Call is not available yet. (Superseded: Match Call now comes with the PokéNav, see "Match Call from the start".)
   - ✅ After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town.
   - ✅ Before that battle, the west exit of Oldale Town to Route 102 is still blocked; after it, it is open.
   - ✅ Talking to Birch in the lab after the battle uses his normal lines (no second Pokédex scene).
-  - ✅ Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it.
+  - ✅ Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it. (Superseded: the scene was removed, see "Match Call from the start".)
   - [ ] Mom's first Match Call has no reference to Dad.
+- [ ] **Match Call from the start** (new game required) — in-game testing pending.
+  - [ ] Mom's beginner pack: she explains Match Call; right after, the PokéNav menu has Match Call and Mom is listed in it.
+  - [ ] Beating Calvin (Route 102) registers him in Match Call after the battle (registration line and fanfare); he is listed with his location.
+  - [ ] Mr. Stone is not listed before meeting him; after Devon Corporation 3F he is, and his first call says he registered his number in his office.
+  - [ ] Leaving Devon Corporation after Mr. Stone: no scientist scene; the map name popup shows normally; the rival battle at the south exit and the Route 104 events still happen.
+  - [ ] Talking to Prof. Birch in the lab registers him once; afterwards he rates the Pokédex as before.
+  - [ ] Registered trainers do not offer rematches before 5 badges.
 - [ ] **Mom reacts to Gym Badges** — in-game testing pending.
   - [ ] Talking to Mom after earning a badge shows that badge's line once, then she heals the party; talking again shows only the heal.
   - [ ] With several new badges at once, she shows each badge's line in order.
@@ -362,6 +376,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fog: the horizontal fog drifts over Deep Petalburg Woods (darkened with the map) from the moment the map appears, and after battles, menus and the Norman/Shelly scenes; it is gone in Petalburg Woods and underwater. Object shadows look right. No pink tint or wrong colors on the fog.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+  - [ ] Trees on tall grass block on both halves of the trunk (no walking into the left half); the tall grass at x 0–3, y 19 near the entrance can be walked on.
+  - [ ] Grunt 3 (x 31, y 14) spots the player on any tile of x 32–35, y 14; the pond cannot be reached without battling Grunts 1 and 3.
+  - [ ] Grunt 2 sees x 20, y 14–15; Grunt 4 (now facing west) sees x 9–12, y 18; Grunt 5 sees x 22–26, y 24.
 - [ ] **AI levels for Gym Leaders and notable trainers** — in-game testing pending.
   - [ ] Roxanne (and later Leaders, rivals and Admins) switch out of clearly bad matchups now and then and pick a sensible replacement.
   - [ ] Their last Pokémon is always sent out last.
@@ -374,9 +391,16 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
   - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
 - [ ] **Petalburg Woods: Rock Smash rocks and Dwebble** — in-game testing pending.
-  - [ ] The five rocks (x 13, y 11; x 22, y 26; x 10, y 34; x 35, y 31; x 40, y 11) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
+  - [ ] The five rocks (x 6, y 8; x 18, y 25; x 31, y 17; x 35, y 31; x 37, y 4) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
   - [ ] With Rock Smash and the Dynamo Badge, the rocks can be smashed and sometimes start a battle with a Dwebble Lv. 18–22.
   - [ ] The rocks come back after leaving and re-entering the woods; the Cut trees still work (their flags `FLAG_TEMP_11`–`FLAG_TEMP_12` are unchanged).
+  - [ ] The two new cuttable trees (x 31, y 34–35) can be cut one by one; cutting one does not remove the other or the trees at x 19, y 10–11; all come back after re-entering the map.
+  - [ ] After jumping either ledge (x 14–18, y 14 or x 41–45, y 8), the player can walk back to the north exit (with Cut), also while the Combee swarm blocks the central corridor.
+  - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; X Attack (x 37, y 22) and the girl NPC (x 32, y 15) are in their new places.
+- [ ] **Petalburg Woods: Picnicker Hazel and Twins Tia & Nia** — in-game testing pending.
+  - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun, Lv. 8) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
+  - [ ] Picnicker Hazel (x 32, y 29) spots the player on x 33–35, y 29 and battles with Oddish Lv. 8 and Skitty Lv. 9; her post-battle line is shown afterwards.
+  - [ ] Both trainer pics, names ("TIA & NIA", "HAZEL") and classes (Twins, Picnicker) look right in battle; no leftover Brendan/May placeholder data.
   - [ ] The Pokédex area map and the DexNav show Dwebble in Petalburg Woods.
 - [ ] **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — in-game testing pending.
   - [ ] In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.
@@ -390,12 +414,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
   - [ ] After winning, the Mr. Briney hint is shown, the rival no longer stops the player, and Scott and Tucker are at the south exit (x 15–16, y 58).
   - [ ] Walking onto row 57 (any column, x 12–19): Scott notices the player and explains the challenge (first time only); "No" makes the player step back north; walking south again asks again.
+  - [ ] From any column of row 57, the player first walks to stand right in front of Scott (from x 12–14) or Tucker (from x 17–19) and faces them; at x 15–16 the player does not move.
   - [ ] Talking to Scott or Tucker runs the same script.
   - [ ] Before each battle Scott heals the party, Tucker names his two Pokémon with a picture of each (the box closes after each line), and the party menu lets the player choose one or two Pokémon; cancelling goes back to the "ready?" question with the full party.
-  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md`.
+  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md` (retest after the early rival flags fix: before, he sent out a Lv. 2 Zigzagoon that could Dynamax).
   - [ ] After each battle the full party is back in the same order; experience, level-ups and evolutions of the chosen Pokémon are kept.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
   - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
+- [ ] **Dynamax disabled** (`B_DYNAMAX_ENABLED = FALSE`) — in-game testing pending.
+  - [ ] No Dynamax trigger appears in the player's move menu.
+  - [ ] Trainers never Dynamax (e.g. Tucker's three battles in Rustboro City, rival battles, Gym Leaders).
+- [ ] **Terastallization disabled** (`B_TERA_ENABLED = FALSE`) — in-game testing pending.
+  - [ ] No Tera trigger appears in the player's move menu.
+  - [ ] Trainers never Terastallize (rival battles, Gym Leaders, Team Aqua and Team Magma Admins).
 - [ ] **Old Rod fisherman in Petalburg City** — in-game testing pending.
   - [ ] The fisherman stands by the west pond of Petalburg City (x 7, y 20), facing the water, from the start of the game.
   - [ ] Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).

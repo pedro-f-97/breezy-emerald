@@ -75,6 +75,10 @@ bool32 CanDynamax(enum BattlerId battler)
     enum Species species = GetBattlerVisualSpecies(battler);
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
 
+    // Breezy Emerald: Dynamax is not part of the project.
+    if (!B_DYNAMAX_ENABLED)
+        return FALSE;
+
     if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler))
         return FALSE;
 

@@ -277,12 +277,32 @@ Gym Badge.
   starter and the Pokédex (before, after the Route 103 rival battle and
   the return to the lab). Mom gives, in this order: the Running Shoes
   (`FLAG_SYS_B_DASH`, as before), the PokéNav (`FLAG_SYS_POKENAV_GET`;
-  region map, Condition; Match Call is still added later by the Devon
-  scientist in Rustboro City), and the Exp. Share (held item). She
-  registers herself in the PokéNav (`FLAG_ENABLE_MOM_MATCH_CALL`, so
-  she appears in Match Call as soon as it is added) and asks the player
-  to come home and tell her how they are doing. Lines about "your
-  father" were removed.
+  region map, Condition and Match Call), and the Exp. Share (held item).
+  She registers herself in the PokéNav (`FLAG_ENABLE_MOM_MATCH_CALL`)
+  and asks the player to come home and tell her how they are doing.
+  Lines about "your father" were removed.
+- **Match Call from the start** (Implemented – Untested) — **Modified**:
+  the PokéNav from Mom already has Match Call (`FLAG_HAS_MATCH_CALL`
+  and `FLAG_ADDED_MATCH_CALL_TO_POKENAV` are set right after
+  `FLAG_SYS_POKENAV_GET`), and Mom explains it in
+  `LittlerootTown_Text_ExplainPokenav`. Before, the Devon scientist added
+  it in Rustboro City after the visit to Mr. Stone (that scene was
+  removed, see "Devon Corporation 3F" below). Effects:
+  - Trainers with a rematch entry (e.g. Calvin on Route 102, James in
+    Petalburg Woods, Haley and Winston on Rustboro Pond) register in
+    Match Call after the first battle, from the start of the game, and
+    can call the player.
+  - Rematches still need 5 badges (`OW_REMATCH_BADGE_COUNT = 5`,
+    unchanged), so registering early does not give early rematches.
+  - Prof. Birch registers himself the next time the player talks to him
+    in the lab (vanilla behavior when the player has Match Call, line
+    `MatchCall_Text_BirchRegisterCall`).
+  - Mr. Stone is listed in Match Call only after meeting him in Devon
+    Corporation 3F (`sMrStoneMatchCallHeader` in
+    `src/pokenav_match_call_data.c`: flag `FLAG_RECEIVED_POKENAV`
+    instead of always). His first call (`MatchCall_Text_MrStone1`) now
+    says he registered his number while the player was in his office,
+    instead of thanking the player for testing Devon's new feature.
 - **Talking to Mom at home** (`PlayersHouse_1F_EventScript_Mom`) —
   **Added**: after the player has rescued Prof. Birch, Mom reacts once to
   each Gym Badge obtained since the last talk, one line per badge
@@ -431,6 +451,16 @@ region map section and name popup shared with Petalburg Woods
   0x188–0x19A), with the shoreline tile 0x002 under its south edge.
   Grunt 3 moved to (31, 14), Grunt 4 to (13, 18), Grunt 5 to (27, 24)
   and the Silver Powder to (17, 25); all are on walkable tiles.
+- **Small Porymap adjustments and tree collision fix** (Implemented –
+  Untested): 30 metatiles changed in Porymap (a tree added at
+  x 22–23, y 16–17, with a boulder at x 23, y 15; some grass tiles in
+  the pond area turned into tall grass). Collision fixed on the whole
+  map: the 51 left trunk tiles of trees standing on tall grass
+  (metatile 0x1E4) had no collision, while the right ones (0x1E5) did,
+  so the player could walk into the left half of those trees; they
+  now block. The four canopy-edge tiles over tall grass at x 0–3, y 19
+  (0x1C6/0x1C7, walkable everywhere else on the map) were blocked; they
+  are now walkable, like row 16 above the entrance.
 - **Entrance and exit (the only one)**: a two-tile opening in the east
   wall of Petalburg Woods (x 46, y 14–15), in the right-hand column
   reached after the first ledge of the Cut route, drawn in Porymap as a
@@ -555,39 +585,65 @@ the coordinates match those of the pond).
 - **Breakable rocks** — five Rock Smash rocks (`EventScript_RockSmash`,
   temporary flags `FLAG_TEMP_13`–`FLAG_TEMP_17`, so they come back when
   the map is entered again) on open ground, away from the narrow
-  passages, so they block no path: x 13, y 11 (west of the Cut trees);
-  x 22, y 26 (centre); x 10, y 34 (south-west, near the south exit);
-  x 35, y 31 (east corridor); x 40, y 11 (north-east). Smashing them can
-  start a wild battle with Dwebble (see `pokemon.md`).
-- **Known issue (map change pending)**: the ledges of the Cut route only
-  go down, so a player who skips Deep Petalburg Woods and jumps the
-  second ledge ends up south of the swarm and cannot return north
-  through the woods. For now Mr. Briney's boat avoids a softlock; once
-  the boat is removed, the map must offer a way back up (to be drawn in
-  Porymap).
+  passages, so they block no path: x 6, y 8 (north-west); x 18, y 25
+  (centre); x 31, y 17 (north of the swarm corridor); x 35, y 31 (east
+  corridor); x 37, y 4 (north-east). Positions changed in the Porymap
+  redraw below. Smashing them can start a wild battle with Dwebble (see
+  `pokemon.md`).
+- **Porymap redraw to prevent getting stuck** (Implemented – Untested):
+  the layout was redrawn in Porymap so that the Cut route no longer
+  traps the player. Only two ledges remain, both one-way south: x 14–18,
+  y 14 and x 41–45, y 8. Walking north through the Cut trees (x 19,
+  y 10–11) and the east side of the map now leads back to the north
+  exit, so a player south of the Combee swarm can always return north
+  (this fixes the former known issue with the Cut route's ledges). Two
+  new cuttable trees at x 31, y 34–35 (`EventScript_CutTree`, temporary
+  flags `FLAG_TEMP_18` and `FLAG_TEMP_19`) separate the south-west part
+  of the woods from the south-east part. Objects moved: X Attack to
+  x 37, y 22; the girl NPC to x 32, y 15; the five breakable rocks (see
+  above). Checked with a script on the map data: from every tile the
+  player can reach, with or without Cut and with or without the swarm,
+  a map exit is still reachable; the breakable rocks block no path.
+  Without Cut, the south-west entrance (x 16–17, y 38) still leads to
+  the north exit (x 14–15, y 5) while the swarm is absent; the
+  south-east entrance (x 36–37, y 38) leads only to the Deep Petalburg
+  Woods opening.
+- **New trainers** (Implemented – Untested, teams in `trainers.md`):
+  - Twins Tia & Nia (double battle) at x 12–13, y 24, facing south,
+    sight 3 (x 12–13, y 25–27). Every path from the south-west entrance
+    to the north exit crosses their line of sight. As with every double
+    battle trainer, a player with a single Pokémon is not stopped.
+  - Picnicker Hazel at x 32, y 29, facing east, sight 3 (x 33–35,
+    y 29): the full width of the corridor between the south-east
+    entrance and the Deep Petalburg Woods opening.
 
 ### Deep Petalburg Woods event (Implemented – Untested)
 
 Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
 
-- **Grunts** (Team Aqua, battle on sight):
-  - Required, on the only path to the pond: Grunt 1 at x 10, y 13
-    (facing east, across the two-tile path), Grunt 2 at x 20, y 16
-    (facing north, over the one-tile path at x 20, y 15) and Grunt 3 at
-    x 31, y 14 (facing east; moved in the Porymap redraw from x 25,
-    y 19, the pond's entrance).
-  - Whether each Grunt still blocks the only path, or stands in a dead
-    end, after the redraw is not yet verified (facing directions were
-    not changed).
-  - In dead ends (optional): Grunt 4 at x 13, y 18 (facing south; moved
-    from x 33, y 16), and a **Silver Powder** at x 17, y 25 (moved from
-    x 36, y 17)
-    (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER`, former
-    `FLAG_UNUSED_0x470`); Grunt 5 at x 27, y 24 (facing west, sight 4;
-    moved from x 25, y 27),
-    next to a **Super Potion** at x 24, y 26
+- **Grunts** (Team Aqua, battle on sight). Sight lines checked against
+  the current collision (Implemented – Untested); each sight value
+  covers the whole line the Grunt watches, up to the first obstacle:
+  - Required (every path to the pond crosses their line of sight):
+    Grunt 1 at x 10, y 13 (facing east, sight 1: x 11, y 13, the free
+    half of the two-tile path) and Grunt 3 at x 31, y 14 (facing east,
+    sight 4, was 1: x 32–35, y 14, the full width of the x 33–35
+    corridor that leads to the pond).
+  - Optional (not on the only path since the Porymap redraw): Grunt 2
+    at x 20, y 16 (facing north, sight 2, was 1: x 20, y 14–15, the
+    entrance of the side pocket at x 20–21, y 14–17); Grunt 4 at x 13,
+    y 18 (facing west, was south; sight 4, was 1: x 9–12, y 18, the
+    one-tile-high corridor from the entrance towards the Silver Powder
+    area); Grunt 5 at x 27, y 24 (facing west, sight 5, was 4: x 22–26,
+    y 24, the full width of that row north of the Super Potion).
+  - Items: **Silver Powder** at x 17, y 25 (moved from x 36, y 17;
+    `FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER`, former
+    `FLAG_UNUSED_0x470`) and **Super Potion** at x 24, y 26
     (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SUPER_POTION`, former
-    `FLAG_UNUSED_0x468`).
+    `FLAG_UNUSED_0x468`). Neither is in a true dead end: the Silver
+    Powder area can also be entered from x 4–5, y 19–21 (its only
+    chokepoint is x 15–16, y 23), and the Super Potion from the pond's
+    south shore, so Grunts 4 and 5 can be avoided.
 - **Matt and Shelly** stand in the pond's north-east corner (Matt x 33,
   y 20; Shelly x 34, y 20), searching for the Blue Orb and not finding
   it (Mt. Pyre is unchanged). It is implied, not shown, that Team Aqua
@@ -715,6 +771,50 @@ Drawn in Porymap; experimental, may still change after in-game testing.
   All are on walkable tiles.
 - Wild encounter tables unchanged (`gRustboroPond`); the larger grass
   area only changes where they can happen.
+
+### Map redesign, second version (Implemented – Untested)
+
+Drawn in Porymap on top of the first version.
+
+- **Tiles:** 112 metatiles changed (`data/layouts/RustboroPond/map.bin`),
+  in two areas: north-east of the pond (x 25–37, y 3–9: the path east of
+  the north pier and the berry patch) and south-east of the pond
+  (x 24–32, y 15–26: the south pier and the shore). Pond water went
+  from 280 to 301 tiles and bridge reflection tiles from 26 to 8; tall
+  grass is unchanged. Row 0 (Rustboro City border) and the bottom row
+  are unchanged.
+- **Objects moved:**
+
+| Object | First version | Now |
+|---|---|---|
+| Lass Haley | (17, 4) | (16, 11) |
+| Berry trees (Cheri, soil, Leppa) | (34, 6), (35, 6), (36, 6) | (33, 5), (33, 6), (33, 7) |
+| Chesto Berry woman (Expert F) | (37, 8) | (31, 4) |
+| Twins Gina & Mia | (27, 15), (28, 15) | (12, 2), (13, 2) |
+| Rich Boy Winston | (21, 25) | (15, 23) |
+
+  The berry trees stand on soil tiles (collision set, as in vanilla);
+  the other objects stand on walkable tiles.
+- **New trainers** (teams in `trainers.md`, "Rustboro Pond"):
+  - Fisherman Barrett (`TRAINER_BARRETT`) at the end of the south pier,
+    (24, 20), facing up (towards the pond), sight 0: battle only when
+    talked to, like Ivan on the north pier.
+  - Young Couple Ivy & Owen (`TRAINER_IVY_AND_OWEN`, double battle)
+    south of the Pretty Petal Flower Shop, below its east flower beds:
+    Ivy (`OBJ_EVENT_GFX_WOMAN_4`) at (9, 22) and Owen
+    (`OBJ_EVENT_GFX_MAN_4`) at (10, 22), side by side, both facing down,
+    sight 2. Each sees two tiles down, (9 or 10, 23–24), so a player
+    walking along the dirt path (row 24) is spotted. Talking to either
+    starts the battle. With only one Pokémon, they refuse to battle.
+  - Scripts and texts in `data/maps/RustboroPond/scripts.inc`
+    (`RustboroPond_EventScript_Barrett`, `_Ivy`, `_Owen`).
+- **Fence collision fixed** (Implemented – Untested): the fence on the
+  east side of the flower shop yard (corner at x 10, y 14 and vertical
+  fence at x 10, y 15–19; metatiles 0x13A and 0x142) had no collision,
+  so the player could walk through it; collision is now set on those six
+  tiles. The yard is still reachable from the south (x 9–10, y 20, the
+  flower beds). The other fences of the map (y 14 north of the shop,
+  y 27–28 along Petalburg Woods) already had collision.
 
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 
@@ -932,7 +1032,10 @@ Drawn in Porymap; experimental, may still change after in-game testing.
   hidden by `FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE` (set at new game,
   cleared when the rival is defeated).
 - **Blocking**: eight triggers on row 57 (x 12–19), active while
-  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 1, stop the player. The first
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 1, stop the player. The player
+  then walks along row 57 to stand right in front of Scott (x 15, coming
+  from x 12–14) or Tucker (x 16, coming from x 17–19) and faces south,
+  so the scene is not played from a distance. The first
   time, Scott greets the player (they met in Petalburg City, where he
   did not ask the player's name; he asks it here), introduces
   Tucker and explains the challenge
@@ -976,9 +1079,16 @@ Drawn in Porymap; experimental, may still change after in-game testing.
   instead of the Exp. Share ("my way of paying you back").
   `FLAG_RECEIVED_EXP_SHARE` still marks this reward (it also unlocks his
   fourth Match Call line).
-- The Devon scientist who adds Match Call outside the building no longer
-  says the PokéNav was given by the president
-  (`RustboroCity_Text_DevelopedNewPokenavFeature`).
+- **Removed** — the Devon scientist scene outside the building, which
+  added Match Call to the PokéNav and opened the PokéNav tutorial (Match
+  Call now comes from Mom, see "Littleroot Town"). Mr. Stone's scene now
+  sets `VAR_RUSTBORO_CITY_STATE` straight to 7 (the rival battle at the
+  south exit) instead of 6, and sets `VAR_ROUTE104_STATE` to 1 as the
+  scene did. Removed from `data/maps/RustboroCity/`: the scientist
+  object (`LOCALID_RUSTBORO_SCIENTIST`), the `OnFrame` trigger, the
+  state 6 code in `OnTransition`, the scene script with its movements
+  and its four texts. `FLAG_HIDE_RUSTBORO_CITY_SCIENTIST` is still set
+  at new game but no longer used.
 
 ## Granite Cave
 

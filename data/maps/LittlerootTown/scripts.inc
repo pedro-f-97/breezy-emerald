@@ -893,7 +893,7 @@ LittlerootTown_EventScript_SetReceivedRunningShoes::
 	end
 
 @ Breezy Emerald: Mom gives a beginner trainer pack (Running Shoes,
-@ POKéNAV and Exp. Share) and registers herself in the POKéNAV.
+@ POKéNAV with Match Call and Exp. Share) and registers herself in it.
 LittlerootTown_EventScript_GiveRunningShoes::
 	msgbox LittlerootTown_Text_WearTheseRunningShoes, MSGBOX_DEFAULT
 	playfanfare MUS_OBTAIN_ITEM
@@ -906,6 +906,9 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	message LittlerootTown_Text_ReceivedPokenav
 	waitfanfare
 	setflag FLAG_SYS_POKENAV_GET
+	@ Breezy Emerald: the POKéNAV comes with Match Call from the start
+	setflag FLAG_HAS_MATCH_CALL
+	setflag FLAG_ADDED_MATCH_CALL_TO_POKENAV
 	msgbox LittlerootTown_Text_ExplainPokenav, MSGBOX_DEFAULT
 	setflag FLAG_ENABLE_MOM_MATCH_CALL
 	msgbox LittlerootTown_Text_TakeThisExpShare, MSGBOX_DEFAULT
@@ -966,7 +969,11 @@ LittlerootTown_Text_ReceivedPokenav:
 	.string "{PLAYER} received a POKéNAV.$"
 
 LittlerootTown_Text_ExplainPokenav:
-	.string "MOM: I've registered myself in it,\n"
+	.string "MOM: It also has MATCH CALL.\p"
+	.string "When you battle certain TRAINERS,\n"
+	.string "they get registered in it, so you\l"
+	.string "can call each other later.\p"
+	.string "I've registered myself in it,\n"
 	.string "too.\p"
 	.string "So don't you forget to call your\n"
 	.string "mom, okay?$"

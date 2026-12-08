@@ -543,6 +543,16 @@ PetalburgWoods_Movement_DeepGruntRunInside:
 	walk_fast_right
 	step_end
 
+PetalburgWoods_EventScript_Hazel::
+	trainerbattle_single TRAINER_HAZEL, PetalburgWoods_Text_HazelIntro, PetalburgWoods_Text_HazelDefeat
+	msgbox PetalburgWoods_Text_HazelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_EventScript_TiaAndNia::
+	trainerbattle_double TRAINER_TIA_AND_NIA, PetalburgWoods_Text_TiaAndNiaIntro, PetalburgWoods_Text_TiaAndNiaDefeat, PetalburgWoods_Text_TiaAndNiaNotEnoughMons
+	msgbox PetalburgWoods_Text_TiaAndNiaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 PetalburgWoods_Text_CombeeSwarm:
 	.string "A swarm of COMBEE is buzzing angrily\n"
 	.string "around a VESPIQUEN!\p"
@@ -573,3 +583,33 @@ PetalburgWoods_Text_DeepGruntDefeat:
 
 PetalburgWoods_Text_DeepGruntPostBattle:
 	.string "Tch! I've got to warn the ADMINS!$"
+
+PetalburgWoods_Text_HazelIntro:
+	.string "I came here for a picnic, and look\n"
+	.string "who followed me from ROUTE 104!\p"
+	.string "They want a battle before lunch!$"
+
+PetalburgWoods_Text_HazelDefeat:
+	.string "Now I'm hungry AND beaten…$"
+
+PetalburgWoods_Text_HazelPostBattle:
+	.string "My POKéMON came from the fields\n"
+	.string "outside, but they love this shade.$"
+
+PetalburgWoods_Text_TiaAndNiaIntro:
+	.string "TIA: We're exploring the woods!\n"
+	.string "NIA: Together! Battle us together!$"
+
+PetalburgWoods_Text_TiaAndNiaDefeat:
+	.string "TIA: We lost…\n"
+	.string "NIA: …together.$"
+
+PetalburgWoods_Text_TiaAndNiaNotEnoughMons:
+	.string "TIA: You only have one POKéMON?\n"
+	.string "NIA: We battle two at a time!$"
+
+PetalburgWoods_Text_TiaAndNiaPostBattle:
+	.string "TIA: We caught PLUSLE and MINUN\n"
+	.string "on ROUTE 101, one each!\p"
+	.string "NIA: They always cheer each other\n"
+	.string "on, just like us!$"

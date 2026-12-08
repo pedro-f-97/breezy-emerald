@@ -8887,47 +8887,59 @@ Dustox
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_LIAM ===
-Name: LIAM
-Class: Bug Catcher
-Pic: Bug Catcher
+=== TRAINER_BARRETT ===
+Name: BARRETT
+Class: Fisherman
+Pic: Fisherman
 Gender: Male
-Music: Male
+Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Dustox
-Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Barboach
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Oblivious
+- Water Gun
+- Mud-Slap
+- Rest
+- Snore
 
-Nincada
-Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Goldeen
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swift Swim
+- Water Pulse
+- Supersonic
+- Peck
+- Tail Whip
 
-Volbeat
-Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-
-=== TRAINER_RORY ===
-Name: RORY
-Class: Bug Catcher
-Pic: Bug Catcher
+=== TRAINER_IVY_AND_OWEN ===
+Name: IVY & OWEN
+Class: Young Couple
+Pic: Young Couple
 Gender: Male
-Music: Male
-Double Battle: No
+Music: Girl
+Double Battle: Yes
 AI: Check Bad Move
 
-Beautifly
-Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Hoppip
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+- Fairy Wind
+- Absorb
+- Stun Spore
+- Poison Powder
 
-Surskit
-Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-
-Paras
-Level: 20
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Exeggcute
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+- Hypnosis
+- Leech Seed
+- Reflect
+- Absorb
 
 === TRAINER_AMY_AND_LIV_4 ===
 Name: AMY & LIV
@@ -17058,29 +17070,59 @@ Bulbasaur
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BRENDAN_PLACEHOLDER ===
-Name: BRENDAN
-Class: RS Protag
-Pic: RS Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-
-Groudon
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_MAY_PLACEHOLDER ===
-Name: MAY
-Class: RS Protag
-Pic: RS May
+=== TRAINER_HAZEL ===
+Name: HAZEL
+Class: Picnicker
+Pic: Picnicker
 Gender: Female
-Music: Male
+Music: Girl
 Double Battle: No
+AI: Check Bad Move
 
-Kyogre
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Oddish
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+- Absorb
+- Acid
+- Sweet Scent
+- Growth
+
+Skitty
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Cute Charm
+- Fake Out
+- Tackle
+- Sing
+- Tail Whip
+
+=== TRAINER_TIA_AND_NIA ===
+Name: TIA & NIA
+Class: Twins
+Pic: Twins
+Gender: Female
+Music: Twins
+Double Battle: Yes
+AI: Check Bad Move
+
+Plusle
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Plus
+- Spark
+- Nuzzle
+- Helping Hand
+- Quick Attack
+
+Minun
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Minus
+- Spark
+- Thunder Wave
+- Helping Hand
+- Quick Attack
 
 === TRAINER_WALLY_PETALBURG ===
 Name: WALLY
@@ -17281,3 +17323,45 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Mega Drain
 - Water Gun
 - Knock Off
+
+=== TRAINER_LIAM ===
+Name: LIAM
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Dustox
+Level: 18
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+
+Nincada
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+
+Volbeat
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+
+=== TRAINER_RORY ===
+Name: RORY
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Beautifly
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+
+Surskit
+Level: 19
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+
+Paras
+Level: 20
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe

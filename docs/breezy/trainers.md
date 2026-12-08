@@ -118,13 +118,51 @@ Records trainer changes: identity, location, team composition, levels, and notab
   Lyle (three Wurmple, Lv. 3) and Bug Catcher James (two Nincada,
   Lv. 6).
 
+### Picnicker Hazel (`TRAINER_HAZEL`) and Twins Tia & Nia (`TRAINER_TIA_AND_NIA`) — Added (Implemented – Untested)
+
+- **Entries**: reuse the unused entries `TRAINER_BRENDAN_PLACEHOLDER`
+  (ID 853, now `TRAINER_HAZEL`) and `TRAINER_MAY_PLACEHOLDER` (ID 854,
+  now `TRAINER_TIA_AND_NIA`), which no script referenced, so no new
+  trainer slot is used.
+- **Picnicker Hazel**: Petalburg Woods, x 32, y 29, facing east,
+  sight 3; on the only path between the south-east entrance and the
+  Deep Petalburg Woods opening. Picnicker sprite, Girl encounter music,
+  single battle, AI "Check Bad Move", no held items.
+
+| Pokémon | Level | Ability | IVs | Moves |
+|---|---|---|---|---|
+| Oddish | 8 | Chlorophyll | 10 in every stat | Absorb, Acid, Sweet Scent, Growth |
+| Skitty | 9 | Cute Charm | 10 in every stat | Fake Out, Tackle, Sing, Tail Whip |
+
+- **Twins Tia & Nia**: Petalburg Woods, x 12 and x 13, y 24 (two
+  `OBJ_EVENT_GFX_TWIN` objects sharing one script), both facing south,
+  sight 3; on every path from the south-west entrance to the north
+  exit. Twins sprite and music, double battle, AI "Check Bad Move", no
+  held items.
+
+| Pokémon | Level | Ability | IVs | Moves |
+|---|---|---|---|---|
+| Plusle | 8 | Plus | 10 in every stat | Spark, Nuzzle, Helping Hand, Quick Attack |
+| Minun | 8 | Minus | 10 in every stat | Spark, Thunder Wave, Helping Hand, Quick Attack |
+
+- Species come from the surrounding areas: Oddish (Route 104, Rustboro
+  Pond), Skitty (Rustboro Pond), Plusle and Minun (Route 101).
+- All moves are level-up moves at or below the Pokémon's level
+  (Oddish: Absorb 1, Growth 1, Acid 4, Sweet Scent 8; Skitty: Fake Out 1,
+  Growl 1, Tail Whip 1, Tackle 4, Sing 7; Plusle and Minun: Nuzzle 1,
+  Quick Attack 1, Thunder Wave 1, Helping Hand 4, Spark 7).
+- Levels sit between the other Petalburg Woods trainers (Lyle Lv. 3,
+  James Lv. 6, Eldon Lv. 7–8) and Roxanne (Lv. 12–15). Not registered
+  for Match Call, no rematches.
+
 ## Deep Petalburg Woods
 
 Event and positions in `world.md` ("Deep Petalburg Woods event"). New
 entries `TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1`–`_5` and
 `TRAINER_SHELLY_DEEP_PETALBURG_WOODS` (IDs 856–861;
-`TRAINERS_COUNT_EMERALD` is now 862, leaving two free slots below
-`MAX_TRAINERS_COUNT_EMERALD` 864). The vanilla Matt and Shelly entries
+`TRAINERS_COUNT_EMERALD` became 862; Bug Catchers Liam and Rory
+later took IDs 862–863, so it is now 864, equal to
+`MAX_TRAINERS_COUNT_EMERALD`). The vanilla Matt and Shelly entries
 are unchanged. Matt has no battle here: Norman battles him (simulated, not fought).
 
 Levels are deliberately above the next vanilla Gym (Brawly's ace is
@@ -169,11 +207,12 @@ may use TM moves).
   (from the next visit after Shelly is beaten; see `world.md`). Liam at
   x 33, y 20 (Matt's old spot), facing east, sight 2; Rory at x 37,
   y 24, facing west, sight 2 (over the east path to the pond).
-- **Entries**: reuse the unused vanilla entries `TRAINER_AMY_AND_LIV_3`
-  (ID 485, renamed to `TRAINER_LIAM`) and `TRAINER_GINA_AND_MIA_2`
-  (ID 486, renamed to `TRAINER_RORY`), so no new trainer slot is used.
-  Their old teams (Twins double battles: Plusle and Minun Lv. 9;
-  Duskull and Shroomish Lv. 10) were replaced.
+- **Entries**: new IDs 862 (`TRAINER_LIAM`) and 863 (`TRAINER_RORY`);
+  `TRAINERS_COUNT_EMERALD` is now 864, equal to
+  `MAX_TRAINERS_COUNT_EMERALD`, so **no free trainer slot is left**
+  (no unused vanilla entry was left either). More trainers will need
+  existing entries to be replaced or the maximum to be raised (which
+  moves the system flags and breaks existing saves).
 - **Class / sprite**: Bug Catcher, "Male" encounter music. Single
   battles, AI "Check Bad Move", IVs 8 in every stat (as the Grunts), no
   natures, abilities or held items set. Levels 18–20, at the Grunts'
@@ -186,6 +225,38 @@ may use TM moves).
 
 Default moves were read from the Generation IX level-up learnsets
 (`P_LVL_UP_LEARNSETS` = `GEN_LATEST`); not yet checked in game.
+
+## Rustboro Pond
+
+The vanilla trainers moved here from Route 104 (Haley, Winston, Gina &
+Mia, Ivan) keep their vanilla teams. Map positions: "Rustboro Pond" in
+`world.md`.
+
+### Fisherman Barrett and Young Couple Ivy & Owen — Added (Implemented – Untested)
+
+- **Entries**: reuse the last two vanilla entries that nothing
+  referenced, renamed: `TRAINER_AMY_AND_LIV_3` (ID 485) →
+  `TRAINER_BARRETT`, `TRAINER_GINA_AND_MIA_2` (ID 486) →
+  `TRAINER_IVY_AND_OWEN`. Their old teams (Twins: Plusle and Minun
+  Lv. 9; Duskull and Shroomish Lv. 10) were replaced. No new trainer
+  slot is used.
+- AI "Check Bad Move", IVs 10 in every stat, no held items, no natures
+  set. Moves are level-up moves at or below each level.
+- Levels sit between the Petalburg Woods trainers (Lv. 3–8) and the
+  Rustboro Gym trainers (Lv. 10–12).
+
+| Trainer | Class / battle | Pokémon (level, ability: moves) |
+|---|---|---|
+| Barrett (`TRAINER_BARRETT`) | Fisherman (Hiker music), single | Barboach 9, Oblivious: Water Gun, Mud-Slap, Rest, Snore · Goldeen 10, Swift Swim: Water Pulse, Supersonic, Peck, Tail Whip |
+| Ivy & Owen (`TRAINER_IVY_AND_OWEN`) | Young Couple (Girl music), double | Hoppip 10, Chlorophyll: Fairy Wind, Absorb, Stun Spore, Poison Powder · Exeggcute 10, Chlorophyll: Hypnosis, Leech Seed, Reflect, Absorb |
+
+- Ivy & Owen: a status pair. Hoppip paralyzes or poisons, Exeggcute puts
+  a target to sleep, sets Leech Seed and Reflect. Exeggcute knows every
+  move it learns by Lv. 10 (four in all). Chlorophyll has no effect
+  without sun; it is the default ability of both.
+- Ivy & Owen's lines: the pond is their favorite date spot (Owen asked
+  Ivy out there; they walk around the pond and stop by the flower shop).
+  Barrett mentions Ivan after the battle.
 
 ## Rustboro City
 

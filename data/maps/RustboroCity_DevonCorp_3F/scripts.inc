@@ -70,7 +70,10 @@ RustboroCity_DevonCorp_3F_EventScript_MeetPresident::
 	setvar VAR_BRINEY_LOCATION, 1
 	clearflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
 	setvar VAR_DEVON_CORP_3F_STATE, 1
-	setvar VAR_RUSTBORO_CITY_STATE, 6
+	@ Breezy Emerald: skips state 6 (the removed Devon scientist Match Call
+	@ scene outside); state 7 is the rival battle at the south exit.
+	setvar VAR_ROUTE104_STATE, 1
+	setvar VAR_RUSTBORO_CITY_STATE, 7
 	releaseall
 	end
 
