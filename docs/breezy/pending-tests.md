@@ -346,9 +346,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Wally's first battle in Petalburg City** (new game required) — in-game testing pending.
   - [ ] Arriving from Route 102, Wally stands at the west entrance; no Gym boy scene and no catching tutorial.
   - [ ] Walking west on each of the four rows (y 10–13 at x 8), Wally notices the player, walks up correctly and the battle starts after his lines.
-  - [ ] His team is Ralts Lv. 7 (Synchronize, Confusion, Disarming Voice, Double Team, Growl) and Swablu Lv. 7 (Natural Cure, Peck, Disarming Voice, Growl).
+  - ✅ His team is Ralts Lv. 7 (Synchronize, Confusion, Disarming Voice, Double Team, Growl) and Swablu Lv. 7 (Natural Cure, Peck, Disarming Voice, Growl).
   - [ ] His intro says he is a beginner Trainer who caught his first Pokémon recently; the text fits in the boxes.
-  - [ ] After winning, the screen fades, Wally is gone and the west exit to Route 104 is open; Scott's scene still happens further west.
+  - [ ] After winning, the screen fades, Wally is gone and the west exit to Route 104 is open; Scott's scene still happens further west. Retest: after the fade the colours must be normal for the time of day. First test: the screen stayed much darker after the fade until the player changed maps; fixed by using `fadescreenswapbuffers` (see `world.md`).
   - [ ] Losing sends the player to the Pokémon Center, and the scene starts again when walking west.
   - [ ] Wally's mother is no longer in the city; Wally's parents' lines talk about the battle.
   - [ ] Prof. Birch still moves between his lab, Route 101 and Route 103 on later days.

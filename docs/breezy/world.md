@@ -354,6 +354,14 @@ belong to the Norman and Wally part of the story rework, still planned
 
 ### Wally's first battle (`PetalburgCity`) (Implemented – Untested)
 
+- **Fixed** — the fade after the battle (and the in-place fades in the
+  Deep Petalburg Woods event and at the end of Scott's challenge in
+  Rustboro City) now use `fadescreenswapbuffers` instead of
+  `fadescreen`. With the day/night cycle, `fadescreen` fading out and
+  back in on the same map applied the time-of-day tint twice, so the
+  screen stayed darker until the next map change. The vanilla scripts
+  were already converted by pokeemerald-expansion.
+
 Part of the story rework (point 4 in `roadmap.md`).
 
 - **Removed** — the Gym boy leading the player to the Gym on the first

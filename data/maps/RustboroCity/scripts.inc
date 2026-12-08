@@ -1113,12 +1113,12 @@ RustboroCity_EventScript_ScottChallengeReward::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox RustboroCity_Text_ScottExplainLowSweep, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_RUSTBORO_SCOTT
 	removeobject LOCALID_RUSTBORO_TUCKER
 	setflag FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE
 	setvar VAR_RUSTBORO_SCOTT_CHALLENGE_STATE, 2
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	releaseall
 	end
 

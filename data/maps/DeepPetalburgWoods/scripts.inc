@@ -109,22 +109,22 @@ DeepPetalburgWoods_EventScript_BattleShelly::
 	msgbox DeepPetalburgWoods_Text_ShellyThisIsntOver, MSGBOX_DEFAULT
 	msgbox DeepPetalburgWoods_Text_MattWerePullingOut, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_DEEP_PETALBURG_WOODS_MATT
 	removeobject LOCALID_DEEP_PETALBURG_WOODS_SHELLY
 	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_MATT
 	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_SHELLY
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox DeepPetalburgWoods_Text_NormanThankYou, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_DEEP_PETALBURG_WOODS_NORMAN
 	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_NORMAN
 	setflag FLAG_HIDE_PETALBURG_WOODS_COMBEE_SWARM
 	setflag FLAG_HIDE_PETALBURG_WOODS_DEEP_GRUNT
 	setflag FLAG_NORMAN_RETURNED
 	setvar VAR_DEEP_PETALBURG_WOODS_STATE, 2
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	releaseall
 	end
 

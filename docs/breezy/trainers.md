@@ -23,7 +23,7 @@ Records trainer changes: identity, location, team composition, levels, and notab
 
 ## Petalburg City
 
-### Wally (`TRAINER_WALLY_PETALBURG`) — Added (Implemented – Untested)
+### Wally (`TRAINER_WALLY_PETALBURG`) — Added (Implemented – Validated)
 
 - **Map**: Petalburg City, west entrance (first visit, required battle;
   see "Petalburg City" in `world.md`).

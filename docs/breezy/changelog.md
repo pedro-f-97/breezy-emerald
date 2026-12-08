@@ -21,7 +21,13 @@ Each entry includes:
   area). Surfacing tiles, corridor and Dome Fossil position are
   unchanged. See "Underwater Deep Petalburg Woods" in `world.md`.
 
-## 2026-12-08
+### World — Fixed
+
+- The screen no longer stays darker after the fade at the end of Wally's
+  battle in Petalburg City; the same fix was applied to the Deep
+  Petalburg Woods event and the end of Scott's challenge in Rustboro
+  City (`fadescreenswapbuffers` instead of `fadescreen`). Wally's team
+  was confirmed in-game. See "Wally's first battle" in `world.md`.
 
 ### Gameplay — Modified
 

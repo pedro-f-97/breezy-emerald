@@ -185,7 +185,7 @@ PetalburgCity_EventScript_WallyBattle::
 	trainerbattle_no_intro TRAINER_WALLY_PETALBURG, PetalburgCity_Text_WallyDefeated
 	msgbox PetalburgCity_Text_WallyPostBattle, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_PETALBURG_WALLY
 	setflag FLAG_HIDE_PETALBURG_CITY_WALLY
 	setflag FLAG_HIDE_PETALBURG_CITY_WALLYS_MOM
@@ -193,7 +193,7 @@ PetalburgCity_EventScript_WallyBattle::
 	special InitBirchState
 	setvar VAR_PETALBURG_CITY_STATE, 3
 	setvar VAR_PETALBURG_GYM_STATE, 2
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	fadedefaultbgm
 	releaseall
 	end
