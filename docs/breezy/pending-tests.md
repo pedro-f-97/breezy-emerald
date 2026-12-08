@@ -446,6 +446,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
   - [ ] The opening then leads to Deep Petalburg Woods.
   - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
+- [ ] **Miracle Seed girl text** (Petalburg Woods) — talking to her before beating Roxanne: she praises the player's Pokémon instead of mentioning the Rustboro Gym Badge, then gives the Miracle Seed once.
 - [ ] **Deep Petalburg Woods event** (new game required) — in-game testing pending.
   - [ ] Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 31, y 14) cannot be walked past without a battle; after each battle the path is free.
   - [ ] Grunt 4 (x 13, y 18) and Grunt 5 (x 27, y 24) spot the player; the Silver Powder (x 17, y 25) and the Super Potion (x 24, y 26) can be picked up once.

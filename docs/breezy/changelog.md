@@ -46,6 +46,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Petalburg Woods: the Miracle Seed girl no longer mentions the
+  Rustboro Gym Badge, which the player may not have yet. See `world.md`.
 - Deep Petalburg Woods event: Norman now gives TM102 Echoed Voice
   before leaving, and all five Team Aqua Grunts leave the map with
   Shelly and Matt. See `world.md` and `moves.md`.

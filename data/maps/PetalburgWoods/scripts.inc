@@ -441,7 +441,7 @@ PetalburgWoods_Text_HiddenItemsExplanation:
 
 PetalburgWoods_Text_TryUsingThisItem:
 	.string "Oh, neat!\n"
-	.string "That's the BADGE from RUSTBORO GYM!\p"
+	.string "Your POKéMON look really strong!\p"
 	.string "You must be a TRAINER.\n"
 	.string "You should try using this item.$"
 

@@ -568,6 +568,11 @@ the coordinates match those of the pond).
   the player has seen a Combee instead of a Shroomish (Shroomish is not
   found in Petalburg Woods). Only the text changed
   (`PetalburgWoods_Text_HaveYouSeenCombee`).
+- **Miracle Seed girl** — the vanilla girl who gives the Miracle Seed
+  no longer mentions the Rustboro Gym Badge, since the player can reach
+  her before Roxanne. She now says "Your POKéMON look really strong!"
+  instead (`PetalburgWoods_Text_TryUsingThisItem`). Same item, flag and
+  position.
 - **Team Aqua Grunt** — from the same point, a Grunt
   (`TRAINER_GRUNT_PETALBURG_WOODS_2`, see `trainers.md`) stands at the
   opening (x 45, y 14, facing west) and battles the player on sight.
