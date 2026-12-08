@@ -83,6 +83,12 @@ Each entry includes:
 
 ### World — Fixed
 
+- Petalburg Woods: redrawn in Porymap so the Cut route's ledges can no
+  longer leave the player stuck south of the Combee swarm; two new
+  cuttable trees, and some items, NPCs and breakable rocks moved. The
+  two new cuttable trees use their own temporary flags (they shared
+  `FLAG_TEMP_11` with the first Cut tree). See `world.md`.
+
 - Deep Petalburg Woods: trees on tall grass can no longer be walked into
   (51 trunk tiles had no collision), four walkable-looking tiles at the
   entrance are no longer blocked, and the Grunts' sight lines were fixed

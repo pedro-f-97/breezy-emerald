@@ -585,16 +585,29 @@ the coordinates match those of the pond).
 - **Breakable rocks** — five Rock Smash rocks (`EventScript_RockSmash`,
   temporary flags `FLAG_TEMP_13`–`FLAG_TEMP_17`, so they come back when
   the map is entered again) on open ground, away from the narrow
-  passages, so they block no path: x 13, y 11 (west of the Cut trees);
-  x 22, y 26 (centre); x 10, y 34 (south-west, near the south exit);
-  x 35, y 31 (east corridor); x 40, y 11 (north-east). Smashing them can
-  start a wild battle with Dwebble (see `pokemon.md`).
-- **Known issue (map change pending)**: the ledges of the Cut route only
-  go down, so a player who skips Deep Petalburg Woods and jumps the
-  second ledge ends up south of the swarm and cannot return north
-  through the woods. For now Mr. Briney's boat avoids a softlock; once
-  the boat is removed, the map must offer a way back up (to be drawn in
-  Porymap).
+  passages, so they block no path: x 6, y 8 (north-west); x 18, y 25
+  (centre); x 31, y 17 (north of the swarm corridor); x 35, y 31 (east
+  corridor); x 37, y 4 (north-east). Positions changed in the Porymap
+  redraw below. Smashing them can start a wild battle with Dwebble (see
+  `pokemon.md`).
+- **Porymap redraw to prevent getting stuck** (Implemented – Untested):
+  the layout was redrawn in Porymap so that the Cut route no longer
+  traps the player. Only two ledges remain, both one-way south: x 14–18,
+  y 14 and x 41–45, y 8. Walking north through the Cut trees (x 19,
+  y 10–11) and the east side of the map now leads back to the north
+  exit, so a player south of the Combee swarm can always return north
+  (this fixes the former known issue with the Cut route's ledges). Two
+  new cuttable trees at x 31, y 34–35 (`EventScript_CutTree`, temporary
+  flags `FLAG_TEMP_18` and `FLAG_TEMP_19`) separate the south-west part
+  of the woods from the south-east part. Objects moved: X Attack to
+  x 37, y 22; the girl NPC to x 32, y 15; the five breakable rocks (see
+  above). Checked with a script on the map data: from every tile the
+  player can reach, with or without Cut and with or without the swarm,
+  a map exit is still reachable; the breakable rocks block no path.
+  Without Cut, the south-west entrance (x 16–17, y 38) still leads to
+  the north exit (x 14–15, y 5) while the swarm is absent; the
+  south-east entrance (x 36–37, y 38) leads only to the Deep Petalburg
+  Woods opening.
 
 ### Deep Petalburg Woods event (Implemented – Untested)
 

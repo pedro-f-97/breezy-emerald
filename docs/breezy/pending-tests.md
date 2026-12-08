@@ -391,9 +391,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
   - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
 - [ ] **Petalburg Woods: Rock Smash rocks and Dwebble** — in-game testing pending.
-  - [ ] The five rocks (x 13, y 11; x 22, y 26; x 10, y 34; x 35, y 31; x 40, y 11) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
+  - [ ] The five rocks (x 6, y 8; x 18, y 25; x 31, y 17; x 35, y 31; x 37, y 4) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
   - [ ] With Rock Smash and the Dynamo Badge, the rocks can be smashed and sometimes start a battle with a Dwebble Lv. 18–22.
   - [ ] The rocks come back after leaving and re-entering the woods; the Cut trees still work (their flags `FLAG_TEMP_11`–`FLAG_TEMP_12` are unchanged).
+  - [ ] The two new cuttable trees (x 31, y 34–35) can be cut one by one; cutting one does not remove the other or the trees at x 19, y 10–11; all come back after re-entering the map.
+  - [ ] After jumping either ledge (x 14–18, y 14 or x 41–45, y 8), the player can walk back to the north exit (with Cut), also while the Combee swarm blocks the central corridor.
+  - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; X Attack (x 37, y 22) and the girl NPC (x 32, y 15) are in their new places.
   - [ ] The Pokédex area map and the DexNav show Dwebble in Petalburg Woods.
 - [ ] **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — in-game testing pending.
   - [ ] In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.
