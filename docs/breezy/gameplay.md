@@ -595,6 +595,11 @@ is actually being developed or modified.
   poisoning. The poison faded away!" is shown (`src/strings.c`). Pokémon
   never faint from overworld poison and lose no friendship. No damage is
   dealt inside Secret Bases. In-battle poison is unaffected.
+- **Wandering overworld Pokémon** (Implemented – Untested):
+  `OW_MON_WANDER_WALK` set to `FALSE` in `include/config/overworld.h`
+  (was `TRUE`). Pokémon object events with a wander movement type now
+  stand still between steps instead of walking in place, which looked
+  like "moonwalking". Currently only Mom's Delcatty and Persian use it.
 - **Fishing**: `I_FISHING_MINIGAME` set to `GEN_2` in
   `include/config/fishing.h` (previously `GEN_3`). After casting, the
   dots appear as before, but pressing A during them no longer cancels the

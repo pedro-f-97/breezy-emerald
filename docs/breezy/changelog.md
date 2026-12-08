@@ -23,6 +23,12 @@ Each entry includes:
 
 ## 2026-12-08
 
+### Gameplay — Modified
+
+- `OW_MON_WANDER_WALK` disabled: wandering overworld Pokémon (Mom's
+  Delcatty and Persian) no longer walk in place between steps. See
+  "Wandering overworld Pokémon" in `gameplay.md`.
+
 ### Docs
 
 - Test results recorded: the new opening, Mom's beginner pack, the
