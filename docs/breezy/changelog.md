@@ -21,6 +21,13 @@ Each entry includes:
   Tucker in Scott's challenge) now use "Basic Trainer / Smart Switching
   / Ace Pokemon" (99 entries). See "Global Trainer Rules" in
   `trainers.md`.
+- Roxanne (Rustboro Gym): Cranidos (Lv. 13) replaces one Geodude,
+  Dwebble (Lv. 13) is added (four Pokémon), and IVs are higher (16, and
+  28 for Nosepass). See `trainers.md`.
+- Rustboro Gym trainers: Josh, Tommy and Marc have new teams
+  (Roggenrola, Bonsly, Binacle, Geodude, Onix, Rhyhorn; Lv. 10–11
+  instead of only Geodude), and two trainers were added, Picnicker Jade
+  and Ruin Maniac Slate (Lv. 11–12). See `trainers.md`.
 
 ### World — Modified
 

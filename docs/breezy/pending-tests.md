@@ -365,6 +365,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Roxanne (and later Leaders, rivals and Admins) switch out of clearly bad matchups now and then and pick a sensible replacement.
   - [ ] Their last Pokémon is always sent out last.
   - [ ] Battles with a single Pokémon (rival on Route 103) and double battles (Tate and Liza) work normally.
+- [ ] **Roxanne's new team** (Rustboro Gym) — in-game testing pending.
+  - [ ] Roxanne uses Geodude Lv. 12, Dwebble Lv. 13, Cranidos Lv. 13 and Nosepass Lv. 15 with the moves, abilities and items in `trainers.md`.
+  - [ ] After the battle she still gives the Stone Badge and TM39 Rock Tomb, and the stolen Devon Goods scene starts when leaving the Gym.
+- [ ] **Rustboro Gym trainers** — in-game testing pending.
+  - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
+  - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
+  - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
 - [ ] **Rustboro City: mandatory rival battle and Scott's Battle Dome challenge** (new game required) — in-game testing pending.
   - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 15–16, see `trainers.md`).
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.

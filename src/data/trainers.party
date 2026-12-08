@@ -2176,21 +2176,32 @@ Numel
 Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CINDY_2 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
+=== TRAINER_JADE ===
+Name: JADE
+Class: Picnicker
+Pic: Picnicker
 Gender: Female
-Music: Female
-Items: Full Restore
+Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon @ Nugget
+Bonsly
 Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Tail Whip
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Ability: Sturdy
+- Rock Throw
+- Flail
+- Fake Tears
+- Copycat
+
+Binacle
+Level: 11
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Ability: Tough Claws
+- Water Gun
+- Mud-Slap
+- Scratch
+- Withdraw
 
 === TRAINER_BRIANNA ===
 Name: BRIANNA
@@ -4802,23 +4813,35 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Geodude
 Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Tackle
 - Defense Curl
 - Rock Throw
 - Rock Tomb
 
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
+Dwebble
+Level: 13
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Sturdy
+Impish Nature
+- Smack Down
+- Bug Bite
+- Withdraw
+- Sand Attack
+
+Cranidos
+Level: 13
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Mold Breaker
+Adamant Nature
+- Headbutt
 - Rock Tomb
+- Rock Smash
+- Focus Energy
 
 Nosepass @ Oran Berry
 Level: 15
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Block
 - Harden
 - Tackle
@@ -5981,10 +6004,23 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
+Roggenrola
 Level: 10
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Sturdy
 - Tackle
+- Stealth Rock
+- Harden
+- Sand Attack
+
+Bonsly
+Level: 10
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Sturdy
+- Rock Throw
+- Flail
+- Fake Tears
+- Copycat
 
 === TRAINER_TOMMY ===
 Name: TOMMY
@@ -5995,13 +6031,23 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 8
+Binacle
+Level: 10
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Ability: Tough Claws
+- Water Gun
+- Mud-Slap
+- Scratch
+- Withdraw
 
 Geodude
-Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Level: 11
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Ability: Sturdy
+- Rollout
+- Defense Curl
+- Rock Polish
+- Tackle
 
 === TRAINER_JOEY ===
 Name: JOEY
@@ -10575,13 +10621,23 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 8
+Onix
+Level: 11
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Ability: Sturdy
+- Smack Down
+- Rock Throw
+- Bind
+- Harden
 
-Geodude
-Level: 8
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Rhyhorn
+Level: 11
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Ability: Rock Head
+- Smack Down
+- Bulldoze
+- Tail Whip
+- Tackle
 
 === TRAINER_BRENDEN ===
 Name: BRENDEN
@@ -11665,20 +11721,32 @@ Baltoy
 Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_LUCAS_2 ===
-Name: LUCAS
-Class: Hiker
-Pic: Hiker
+=== TRAINER_SLATE ===
+Name: SLATE
+Class: Ruin Maniac
+Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Splash
-- Water Gun
+Rhyhorn
+Level: 12
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Ability: Rock Head
+- Smack Down
+- Bulldoze
+- Tail Whip
+- Tackle
+
+Roggenrola
+Level: 12
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Ability: Sturdy
+- Tackle
+- Mud-Slap
+- Stealth Rock
+- Harden
 
 === TRAINER_TUCKER_RUSTBORO_3 ===
 Name: TUCKER

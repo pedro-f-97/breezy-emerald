@@ -138,6 +138,51 @@ may use TM moves).
 
 ## Rustboro City
 
+### Roxanne, Rustboro Gym (`TRAINER_ROXANNE_1`) — Modified (Implemented – Untested)
+
+- First Gym battle. Class, music and reward unchanged; AI as in "AI
+  levels" above. Her `Items:` line (2 Potions) is still ignored (no trainer
+  bag items). Rematch entries (`TRAINER_ROXANNE_2`–`_5`) unchanged.
+- Now four Pokémon instead of three: one of the two Geodude was
+  replaced by Cranidos and Dwebble was added. IVs raised from 12 to 16
+  (Geodude, Dwebble, Cranidos) and from 24 to 28 (Nosepass). Rock Tomb
+  is a TM move (TM39, her own reward).
+
+| Pokémon | Level | Ability | Nature | Item | Moves | Vanilla |
+|---|---|---|---|---|---|---|
+| Geodude | 12 | (default) | (default) | — | Tackle, Defense Curl, Rock Throw, Rock Tomb | Unchanged except IVs |
+| Dwebble | 13 | Sturdy | Impish | — | Smack Down, Bug Bite, Withdraw, Sand Attack | Added |
+| Cranidos | 13 | Mold Breaker | Adamant | — | Headbutt, Rock Tomb (TM), Rock Smash, Focus Energy | Replaces the second Geodude (Lv. 12) |
+| Nosepass | 15 | (default) | (default) | Oran Berry | Block, Harden, Tackle, Rock Tomb | Unchanged except IVs |
+
+### Rustboro Gym trainers — Modified, Added (Implemented – Untested)
+
+- The three vanilla trainers only had Geodude (five in all). Their teams
+  were replaced and two trainers were added, so the Gym now has five
+  trainers before Roxanne. Only partly or fully Rock-type species are
+  used; the two new trainers reuse species of the other three. Moves
+  are level-up moves at or below each level. AI "Check Bad Move" (the
+  regular-trainer level), no held items, no natures set.
+- **New entries** reuse vanilla entries that nothing referenced, renamed:
+  `TRAINER_CINDY_2` (ID 117) → `TRAINER_JADE`, `TRAINER_LUCAS_2`
+  (ID 633) → `TRAINER_SLATE`. No new trainer slot is used.
+- Map positions: `RustboroCity_Gym` (see `world.md`).
+
+| Trainer | Class | Position (facing, sight) | Pokémon (level, ability: moves) | Vanilla team |
+|---|---|---|---|---|
+| Josh (`TRAINER_JOSH`) | Youngster | (5, 13) (down, 2) | Roggenrola 10, Sturdy: Tackle, Stealth Rock, Harden, Sand Attack · Bonsly 10, Sturdy: Rock Throw, Flail, Fake Tears, Copycat (IVs 12) | Geodude 10 |
+| Tommy (`TRAINER_TOMMY`) | Youngster | (3, 9) (left, 3) | Binacle 10, Tough Claws: Water Gun, Mud-Slap, Scratch, Withdraw · Geodude 11, Sturdy: Rollout, Defense Curl, Rock Polish, Tackle (IVs 13) | Geodude 8, Geodude 8 |
+| Marc (`TRAINER_MARC`) | Hiker | (1, 6) (down, 3) | Onix 11, Sturdy: Smack Down, Rock Throw, Bind, Harden · Rhyhorn 11, Rock Head: Smack Down, Bulldoze, Tail Whip, Tackle (IVs 14) | Geodude 8, Geodude 8 |
+| Jade (`TRAINER_JADE`) — Added | Picnicker | (8, 14) (left, 3) | Bonsly 11, Sturdy (moves as Josh's) · Binacle 11, Tough Claws (moves as Tommy's) (IVs 13) | — |
+| Slate (`TRAINER_SLATE`) — Added | Ruin Maniac (Hiker sprite) | (4, 5) (left, 3) | Rhyhorn 12, Rock Head (moves as Marc's) · Roggenrola 12, Sturdy: Tackle, Mud-Slap, Stealth Rock, Harden (IVs 14) | — |
+
+- Roggenrola learns no Rock-type attack by level 12 in its current
+  learnset; it was kept for Sturdy and Stealth Rock.
+- Slate stands in the top room: the player walks into his line of sight
+  when coming up from the left corridor, so he is in practice the last
+  required battle before Roxanne. The others can be avoided depending
+  on the path.
+
 ### Rival (`TRAINER_MAY_RUSTBORO_*`, `TRAINER_BRENDAN_RUSTBORO_*`) — Modified (Implemented – Untested)
 
 - Now a required battle (see "Rival battle, south exit" in `world.md`).

@@ -857,6 +857,15 @@ Drawn in Porymap; experimental, may still change after in-game testing.
 
 ## Rustboro City
 
+### Gym (`RustboroCity_Gym`) (Implemented – Untested)
+
+- **Added** — two trainers: Picnicker Jade at (8, 14), facing left,
+  sight 3 (`RustboroCity_Gym_EventScript_Jade`), and Ruin Maniac Slate
+  (Hiker sprite) at (4, 5), facing left, sight 3, in the top room before
+  Roxanne (`RustboroCity_Gym_EventScript_Slate`). The vanilla trainers
+  keep their positions. Teams and the other Gym trainers' new teams in
+  `trainers.md`. Layout unchanged.
+
 ### Rival battle, south exit (`RustboroCity`) (Implemented – Untested)
 
 - **Modified** — the rival battle after Mr. Stone's request is now

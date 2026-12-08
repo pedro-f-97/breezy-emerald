@@ -121,7 +121,7 @@
 #define TRAINER_CINDY_1                     114
 #define TRAINER_DAPHNE                      115
 #define TRAINER_GRUNT_SPACE_CENTER_2        116
-#define TRAINER_CINDY_2                     117
+#define TRAINER_JADE                        117 // Breezy Emerald: reuses the unused TRAINER_CINDY_2 entry
 #define TRAINER_BRIANNA                     118
 #define TRAINER_NAOMI                       119
 #define TRAINER_CINDY_3                     120
@@ -637,7 +637,7 @@
 #define TRAINER_ALAN                        630
 #define TRAINER_CLARK                       631
 #define TRAINER_ERIC                        632
-#define TRAINER_LUCAS_2                     633
+#define TRAINER_SLATE                       633 // Breezy Emerald: reuses the unused TRAINER_LUCAS_2 entry
 #define TRAINER_TUCKER_RUSTBORO_3           634 // Breezy Emerald: reuses the unused TRAINER_MIKE_1 entry
 #define TRAINER_MIKE_2                      635
 #define TRAINER_TRENT_2                     636

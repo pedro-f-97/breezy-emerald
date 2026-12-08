@@ -53,6 +53,17 @@ RustboroCity_Gym_EventScript_Marc::
 	msgbox RustboroCity_Gym_Text_MarcPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ Breezy Emerald: two new Gym trainers
+RustboroCity_Gym_EventScript_Jade::
+	trainerbattle_single TRAINER_JADE, RustboroCity_Gym_Text_JadeIntro, RustboroCity_Gym_Text_JadeDefeat
+	msgbox RustboroCity_Gym_Text_JadePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+RustboroCity_Gym_EventScript_Slate::
+	trainerbattle_single TRAINER_SLATE, RustboroCity_Gym_Text_SlateIntro, RustboroCity_Gym_Text_SlateDefeat
+	msgbox RustboroCity_Gym_Text_SlatePostBattle, MSGBOX_AUTOCLOSE
+	end
+
 RustboroCity_Gym_EventScript_GymGuide::
 	lock
 	faceplayer
@@ -281,3 +292,26 @@ RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons:
 	.string "You only have one POKéMON with you?\p"
 	.string "Please return with at least one more\n"
 	.string "POKéMON.$"
+
+RustboroCity_Gym_Text_JadeIntro:
+	.string "I hike in the hills every weekend.\n"
+	.string "My POKéMON are as tough as rocks!$"
+
+RustboroCity_Gym_Text_JadeDefeat:
+	.string "Oh no!\n"
+	.string "They cracked!$"
+
+RustboroCity_Gym_Text_JadePostBattle:
+	.string "ROCK-type POKéMON are tough, but\n"
+	.string "WATER and GRASS moves hit them hard.$"
+
+RustboroCity_Gym_Text_SlateIntro:
+	.string "I've explored ruins all over HOENN.\n"
+	.string "Let's see if you can dig past me!$"
+
+RustboroCity_Gym_Text_SlateDefeat:
+	.string "I've hit bedrock…$"
+
+RustboroCity_Gym_Text_SlatePostBattle:
+	.string "ROXANNE is just ahead. She studies\n"
+	.string "every battle like a scholar.$"
