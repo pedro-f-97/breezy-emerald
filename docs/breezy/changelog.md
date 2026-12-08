@@ -12,6 +12,15 @@ Each entry includes:
 
 ---
 
+## 2026-12-08
+
+### World — Modified
+
+- Underwater Deep Petalburg Woods: redrawn in Porymap (rock edges
+  polished, a decorative walled-off room added north of the diving
+  area). Surfacing tiles, corridor and Dome Fossil position are
+  unchanged. See "Underwater Deep Petalburg Woods" in `world.md`.
+
 ## 2026-12-07
 
 ### World — Modified

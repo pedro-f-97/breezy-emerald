@@ -466,7 +466,7 @@ region map section and name popup shared with Petalburg Woods
   encounter table yet; species to be decided, Bug and Dark types,
   Bug or Water types in the water, without repeating Surskit).
 
-### Underwater Deep Petalburg Woods (`Underwater_DeepPetalburgWoods`) — sketch (Implemented – Untested)
+### Underwater Deep Petalburg Woods (`Underwater_DeepPetalburgWoods`) (Implemented – Untested)
 
 New map (`MAP_UNDERWATER_DEEP_PETALBURG_WOODS`, group
 `gMapGroup_Dungeons`, layout `LAYOUT_UNDERWATER_DEEP_PETALBURG_WOODS`,
@@ -476,14 +476,15 @@ weather `WEATHER_UNDERWATER_BUBBLES`, map type Underwater), reached by
 diving from the Deep Petalburg Woods pond (dive and emerge connections;
 the coordinates match those of the pond).
 
-- **Layout**: a first sketch, to be redrawn in Porymap. Below the diving
-  spot, a rounded open area (copied from Underwater Route 124; the
-  player can surface from x 29–32, y 21–24, all under the pond's water;
-  x 29, y 24, x 30–31, y 25, x 32, y 24–25 and x 33, y 24 were opened
-  as well, so every deep-water tile above has open floor below it; the
-  corridor's first tile, x 33, y 23, is under the ring too, so diving
-  there works but surfacing does not).
-  From it, a small corridor leads east and keeps getting narrower: two
+- **Layout**: redrawn in Porymap. Below the diving spot, an open area
+  whose floor allows surfacing on every tile under the pond's deep
+  water (x 30–31, y 21; x 29–32, y 22–23; x 29–33, y 24; x 30–32,
+  y 25). The corridor's first tile, x 33, y 23, is under the ring too,
+  so diving there works but surfacing does not.
+  A small walled-off room north of it (open floor at x 28–31, y 16–18,
+  walls at x 27–32, y 15–19) is decoration only: it has no opening and
+  cannot be reached.
+  From the open area, a small corridor leads east and keeps getting narrower: two
   tiles wide (x 34–38, y 22–23), then one tile wide (x 39–43, y 22). The
   corridor floor does not allow surfacing (`MB_NO_SURFACING`); the rest
   is rock. The corridor lies under the forest, so the map is wider than
