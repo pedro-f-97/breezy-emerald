@@ -91,6 +91,33 @@ Records trainer changes: identity, location, team composition, levels, and notab
 - For comparison: Roxanne's Geodude is Lv. 12; the vanilla Petalburg
   Woods grunt has a Lv. 9 Poochyena.
 
+### Hiker Eldon (`TRAINER_ELDON`) — Added (Implemented – Untested)
+
+- **Map**: Petalburg Woods, x 17, y 9, next to the cuttable trees
+  (x 19, y 10–11), facing west, sight 5. This is the former Cut hint
+  Hiker (an NPC), now a trainer. Facing west he watches row 9 between
+  x 12 and x 16, which a player coming south from the north exit
+  (x 14–15, y 5) has to cross.
+- **Entry**: reuses the unused vanilla entry `TRAINER_DUDLEY` (ID 173,
+  renamed to `TRAINER_ELDON`), so no new trainer slot is used. Its old
+  team (Swimmer M with Tentacool, Wingull and Tentacruel, Lv. 33) was
+  replaced.
+- **Class / sprite**: Hiker, Hiker music. Single battle, AI "Check Bad
+  Move", no held items.
+- **Team** (Petalburg Woods species):
+
+| Pokémon | Level | IVs | Moves |
+|---|---|---|---|
+| Wurmple | 7 | 0 in every stat | Default level-up moves (Tackle, String Shot, Poison Sting) |
+| Combee | 8 | 0 in every stat | Default level-up moves (Gust, Sweet Scent, Bug Bite, Struggle Bug) |
+
+- **After the battle**: right after winning, and whenever the player
+  talks to him later, he says that Pokémon can cut the small trees and
+  that the Cutter in Rustboro City gives HM Cut.
+- For comparison: the other Petalburg Woods trainers are Bug Catcher
+  Lyle (three Wurmple, Lv. 3) and Bug Catcher James (two Nincada,
+  Lv. 6).
+
 ## Deep Petalburg Woods
 
 Event and positions in `world.md` ("Deep Petalburg Woods event"). New

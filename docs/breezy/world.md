@@ -517,8 +517,15 @@ the coordinates match those of the pond).
   closer…", and the player steps back. The only way south is then the
   Cut route (trees at x 19, y 10–11) and its ledges. The swarm leaves at
   the end of the Deep Petalburg Woods event (see below).
-- **Cut hint** — a Hiker (x 17, y 9, always present) next to the
-  cuttable trees says that the Cutter in Rustboro City gives HM01 Cut.
+- **Cut hint** — Hiker Eldon (x 17, y 9, always present, facing west,
+  sight 5) next to the cuttable trees is a trainer (see `trainers.md`).
+  After his battle he says that the Cutter in Rustboro City gives HM01
+  Cut. Before, he was an NPC facing down who gave the hint when talked
+  to.
+- **Devon researcher** — the vanilla Devon employee now asks whether
+  the player has seen a Combee instead of a Shroomish (Shroomish is not
+  found in Petalburg Woods). Only the text changed
+  (`PetalburgWoods_Text_HaveYouSeenCombee`).
 - **Team Aqua Grunt** — from the same point, a Grunt
   (`TRAINER_GRUNT_PETALBURG_WOODS_2`, see `trainers.md`) stands at the
   opening (x 45, y 14, facing west) and battles the player on sight.

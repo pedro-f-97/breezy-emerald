@@ -6,7 +6,7 @@ PetalburgWoods_EventScript_DevonResearcherLeft::
 	call PetalburgWoods_EventScript_DevonResearcherIntro
 	applymovement LOCALID_PETALBURG_WOODS_DEVON_EMPLOYEE, PetalburgWoods_Movement_DevonResearcherApproachPlayerLeft
 	waitmovement 0
-	msgbox PetalburgWoods_Text_HaveYouSeenShroomish, MSGBOX_DEFAULT
+	msgbox PetalburgWoods_Text_HaveYouSeenCombee, MSGBOX_DEFAULT
 	closemessage
 	playbgm MUS_ENCOUNTER_AQUA, FALSE
 	applymovement LOCALID_PETALBURG_WOODS_GRUNT, PetalburgWoods_Movement_AquaEntrance
@@ -43,7 +43,7 @@ PetalburgWoods_EventScript_DevonResearcherRight::
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	msgbox PetalburgWoods_Text_HaveYouSeenShroomish, MSGBOX_DEFAULT
+	msgbox PetalburgWoods_Text_HaveYouSeenCombee, MSGBOX_DEFAULT
 	closemessage
 	playbgm MUS_ENCOUNTER_AQUA, FALSE
 	applymovement LOCALID_PETALBURG_WOODS_GRUNT, PetalburgWoods_Movement_AquaEntrance
@@ -319,9 +319,9 @@ PetalburgWoods_Text_NotAOneToBeFound:
 	.string "Hmmm…\n"
 	.string "Not a one to be found…$"
 
-PetalburgWoods_Text_HaveYouSeenShroomish:
+PetalburgWoods_Text_HaveYouSeenCombee:
 	.string "Hello, have you seen any POKéMON\n"
-	.string "called SHROOMISH around here?\p"
+	.string "called COMBEE around here?\p"
 	.string "I really love that POKéMON.$"
 
 PetalburgWoods_Text_IWasGoingToAmbushYou:
@@ -512,9 +512,15 @@ PetalburgWoods_EventScript_SwarmBlockSouth::
 PetalburgWoods_EventScript_SwarmNotThere::
 	end
 
-@ Breezy Emerald: hint about the Cutter, next to the cuttable trees
+@ Breezy Emerald: Hiker Eldon, next to the cuttable trees; hints about the Cutter after his battle
 PetalburgWoods_EventScript_CutHintHiker::
-	msgbox PetalburgWoods_Text_CutHintHiker, MSGBOX_NPC
+	trainerbattle_single TRAINER_ELDON, PetalburgWoods_Text_EldonIntro, PetalburgWoods_Text_EldonDefeat, PetalburgWoods_EventScript_EldonCutHint
+	msgbox PetalburgWoods_Text_CutHintHiker, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_EventScript_EldonCutHint::
+	msgbox PetalburgWoods_Text_CutHintHiker, MSGBOX_DEFAULT
+	release
 	end
 
 @ Breezy Emerald: Team Aqua Grunt at the Deep Petalburg Woods opening
@@ -541,6 +547,14 @@ PetalburgWoods_Text_CombeeSwarm:
 	.string "A swarm of COMBEE is buzzing angrily\n"
 	.string "around a VESPIQUEN!\p"
 	.string "You don't dare get any closer…$"
+
+PetalburgWoods_Text_EldonIntro:
+	.string "Hold it! I've been watching this\n"
+	.string "forest's POKéMON all morning.\p"
+	.string "Let me show you what I found!$"
+
+PetalburgWoods_Text_EldonDefeat:
+	.string "Ha! You know your stuff!$"
 
 PetalburgWoods_Text_CutHintHiker:
 	.string "Those small trees block the way,\n"

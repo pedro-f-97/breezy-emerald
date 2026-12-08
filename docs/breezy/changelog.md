@@ -16,6 +16,10 @@ Each entry includes:
 
 ### Trainers — Modified
 
+- Petalburg Woods: the Cut hint Hiker is now a trainer, Hiker Eldon
+  (Wurmple Lv. 7, Combee Lv. 8; reuses the unused `TRAINER_DUDLEY`
+  entry). He faces the north exit path and gives the Cutter hint after
+  the battle. See `trainers.md`.
 - AI levels: Gym Leaders and notable trainers (rival, Wally, Steven,
   Team Aqua and Team Magma Admins and Leaders, Elite Four, Champion,
   Tucker in Scott's challenge) now use "Basic Trainer / Smart Switching
@@ -31,6 +35,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Petalburg Woods: the Devon researcher asks about Combee instead of
+  Shroomish, which is not found in the woods. See `world.md`.
 - Underwater Deep Petalburg Woods: redrawn in Porymap (rock edges
   polished, a decorative walled-off room added north of the diving
   area). Surfacing tiles, corridor and Dome Fossil position are

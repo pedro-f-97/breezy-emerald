@@ -372,6 +372,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
   - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
+- [ ] **Petalburg Woods: Hiker Eldon and Devon researcher text** — in-game testing pending.
+  - [ ] Hiker Eldon (x 17, y 9) faces west and spots the player who comes south from the north exit; he battles with Wurmple Lv. 7 and Combee Lv. 8.
+  - [ ] Right after winning he gives the Cutter hint; talking to him afterwards repeats it. The texts fit in the boxes.
+  - [ ] The Devon researcher asks about COMBEE instead of SHROOMISH (both before and after the Team Aqua scene).
 - [ ] **Rustboro City: mandatory rival battle and Scott's Battle Dome challenge** (new game required) — in-game testing pending.
   - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 15–16, see `trainers.md`).
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
