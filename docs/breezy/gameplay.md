@@ -68,6 +68,20 @@ state" was verified in the code when the decision was recorded.
 Record relevant implementation details only when a feature
 is actually being developed or modified.
 
+- **Early rival battle flags fix** (Implemented – Untested): in
+  pokeemerald-expansion, `RIVAL_BATTLE_TUTORIAL` (3) includes the
+  `RIVAL_BATTLE_HEAL_AFTER` bit (1), and `BattleSetup_StartTrainerBattle`
+  (`src/battle_setup.c`) tested `flags & RIVAL_BATTLE_TUTORIAL`, so every
+  `trainerbattle_earlyrival` battle with `RIVAL_BATTLE_HEAL_AFTER` was
+  also marked as the tutorial battle (`BATTLE_TYPE_FIRST_BATTLE`). In
+  Emerald that battle replaces the opponent with a Lv. 2 wild Zigzagoon
+  (`src/battle_controllers.c`), which the AI could also Dynamax because
+  it was not built from trainer data. The check now requires both bits
+  (`== RIVAL_BATTLE_TUTORIAL`). The only `RIVAL_BATTLE_HEAL_AFTER`
+  battles are Tucker's in Scott's challenge (Rustboro City); the FRLG
+  tutorial battles (`RIVAL_BATTLE_TUTORIAL`) and the FRLG Route 22 rival
+  (flags 0) are unaffected.
+
 - **Features provided by pokeemerald-expansion**: the Physical/Special
   split (`B_PHYSICAL_SPECIAL_SPLIT = GEN_LATEST` in
   `include/config/battle.h`) and the Fairy type are part of the base

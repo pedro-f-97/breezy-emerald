@@ -1467,7 +1467,10 @@ void BattleSetup_StartTrainerBattle(void)
         }
     }
 
-    if (TRAINER_BATTLE_PARAM.earlyRival && GetRivalBattleFlags() & RIVAL_BATTLE_TUTORIAL)
+    // Breezy Emerald: RIVAL_BATTLE_TUTORIAL (3) includes the RIVAL_BATTLE_HEAL_AFTER bit (1),
+    // so a plain "& RIVAL_BATTLE_TUTORIAL" also matched heal-after battles and turned them
+    // into the tutorial battle (Emerald replaces the opponent with a Lv. 2 wild Zigzagoon).
+    if (TRAINER_BATTLE_PARAM.earlyRival && (GetRivalBattleFlags() & RIVAL_BATTLE_TUTORIAL) == RIVAL_BATTLE_TUTORIAL)
         gBattleTypeFlags |= BATTLE_TYPE_FIRST_BATTLE;
 
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)

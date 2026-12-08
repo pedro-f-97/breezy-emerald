@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-08
 
+### Gameplay — Fixed
+
+- Tucker (Scott's challenge, Rustboro City) used a Lv. 2 Zigzagoon,
+  which could Dynamax, instead of his team: an engine bug marked every
+  early rival battle that heals afterwards as the tutorial battle. See
+  "Implementation Notes" in `gameplay.md`.
+
 ### Pokémon — Added
 
 - Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock

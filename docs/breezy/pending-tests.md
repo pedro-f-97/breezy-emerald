@@ -405,7 +405,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Walking onto row 57 (any column, x 12–19): Scott notices the player and explains the challenge (first time only); "No" makes the player step back north; walking south again asks again.
   - [ ] Talking to Scott or Tucker runs the same script.
   - [ ] Before each battle Scott heals the party, Tucker names his two Pokémon with a picture of each (the box closes after each line), and the party menu lets the player choose one or two Pokémon; cancelling goes back to the "ready?" question with the full party.
-  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md`.
+  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md` (retest after the early rival flags fix: before, he sent out a Lv. 2 Zigzagoon that could Dynamax).
   - [ ] After each battle the full party is back in the same order; experience, level-ups and evolutions of the chosen Pokémon are kept.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
   - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
