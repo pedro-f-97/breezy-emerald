@@ -540,6 +540,13 @@ the coordinates match those of the pond).
   (`RustboroCity_DevonCorp_3F_EventScript_StartPetalburgWoodsEvent`,
   called only while `FLAG_NORMAN_RETURNED` is unset).
 - **Combee** as a wild Pokémon in Petalburg Woods (see `pokemon.md`).
+- **Breakable rocks** — five Rock Smash rocks (`EventScript_RockSmash`,
+  temporary flags `FLAG_TEMP_13`–`FLAG_TEMP_17`, so they come back when
+  the map is entered again) on open ground, away from the narrow
+  passages, so they block no path: x 13, y 11 (west of the Cut trees);
+  x 22, y 26 (centre); x 10, y 34 (south-west, near the south exit);
+  x 35, y 31 (east corridor); x 40, y 11 (north-east). Smashing them can
+  start a wild battle with Dwebble (see `pokemon.md`).
 - **Known issue (map change pending)**: the ledges of the Cut route only
   go down, so a player who skips Deep Petalburg Woods and jumps the
   second ledge ends up south of the swarm and cannot return north

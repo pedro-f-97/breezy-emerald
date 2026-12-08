@@ -14,6 +14,11 @@ Each entry includes:
 
 ## 2026-12-08
 
+### Pokémon — Added
+
+- Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock
+  Smash table). See `pokemon.md`.
+
 ### Trainers — Modified
 
 - Petalburg Woods: the Cut hint Hiker is now a trainer, Hiker Eldon
@@ -35,6 +40,8 @@ Each entry includes:
 
 ### World — Modified
 
+- Petalburg Woods: five breakable rocks (Rock Smash) added on open
+  ground, blocking no path. See `world.md`.
 - Petalburg Woods: the Devon researcher asks about Combee instead of
   Shroomish, which is not found in the woods. See `world.md`.
 - Underwater Deep Petalburg Woods: redrawn in Porymap (rock edges

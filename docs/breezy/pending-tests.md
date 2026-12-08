@@ -372,6 +372,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
   - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
+- [ ] **Petalburg Woods: Rock Smash rocks and Dwebble** — in-game testing pending.
+  - [ ] The five rocks (x 13, y 11; x 22, y 26; x 10, y 34; x 35, y 31; x 40, y 11) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
+  - [ ] With Rock Smash and the Dynamo Badge, the rocks can be smashed and sometimes start a battle with a Dwebble Lv. 18–22.
+  - [ ] The rocks come back after leaving and re-entering the woods; the Cut trees still work (their flags `FLAG_TEMP_11`–`FLAG_TEMP_12` are unchanged).
+  - [ ] The Pokédex area map and the DexNav show Dwebble in Petalburg Woods.
 - [ ] **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — in-game testing pending.
   - [ ] In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.
   - [ ] The fog is still shown on the map.

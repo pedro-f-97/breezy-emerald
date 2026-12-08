@@ -470,6 +470,18 @@ are provisional and will be reviewed.
   by evolving a female Combee (level 21; only 12.5% of Combee are
   female). Part of the Deep Petalburg Woods event (see `world.md`).
 
+### Dwebble (Implemented – Untested)
+
+- **Dwebble** added to Petalburg Woods (Rock Smash, all day, 100%,
+  Lv. 18–22, encounter rate 20 as the other Rock Smash tables). Petalburg
+  Woods had no Rock Smash table before; five breakable rocks were added
+  to the map for it (positions in `world.md`). Dwebble was not found in
+  the wild before. Crustle is obtained by evolving Dwebble (level 34,
+  unchanged).
+- Rock Smash (HM06, Mauville City) is needed, and it works in the
+  field only with the Dynamo Badge, so these rocks are for a later
+  visit to the woods.
+
 ### Fishing species (deferred)
 
 Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
@@ -489,6 +501,7 @@ fishing redesign.
 | Rustboro Pond (former Route 104 north) | All day | Surskit 35%, Oddish 30%, Taillow 25%, Skitty 10% (Lv. 4–6) | `gRustboroPond` |
 | Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
 | Petalburg Woods | All day | Wurmple 50%, Combee 30%, Silcoon 10%, Cascoon 10% (Lv. 5–6) | Temporary |
+| Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
 | Route 116 | All day | Taillow 75%, Abra 25% (Lv. 6–8) | Temporary; only two species |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
