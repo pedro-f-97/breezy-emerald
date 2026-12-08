@@ -83,6 +83,19 @@ is actually being developed or modified.
   Dynamax Level field) is kept unused; Gigantamax forms were already off
   (`P_GIGANTAMAX_FORMS = FALSE`) and the Dynamax items were already
   removed.
+- **Terastallization disabled** (Implemented – Untested): new option
+  `B_TERA_ENABLED` in `include/config/battle.h`, set to `FALSE`, same
+  approach as Dynamax. `CanTerastallize()` (`src/battle_terastal.c`)
+  returns `FALSE` when it is off, so no battler can Terastallize, player
+  or AI. Before, the player was already blocked (no Tera Orb), but the
+  AI could Terastallize any Pokémon whose Tera Type was set, which
+  includes Pokémon not built from trainer party data (trainer data sets
+  an invalid Tera Type unless one is given). `include/config/test.h`
+  sets the option to `TRUE` so the engine's tests still run
+  (`make check TESTS="(TERA)"`: 50 passed, 2 skipped because they need
+  Generation VII Pokémon). `ActivateTera()` has no other caller. Tera
+  Blast and Tera Starstorm stay as ordinary moves; the Tera forms were
+  already off (`P_TERA_FORMS`) and the Tera items already removed.
 - **Early rival battle flags fix** (Implemented – Untested): in
   pokeemerald-expansion, `RIVAL_BATTLE_TUTORIAL` (3) includes the
   `RIVAL_BATTLE_HEAL_AFTER` bit (1), and `BattleSetup_StartTrainerBattle`
@@ -407,7 +420,8 @@ is actually being developed or modified.
     - `HasPlayerUnlockedGimmick()` (`src/battle_gimmick.c`) now only
       unlocks Mega Evolution (Mega Ring), so the player can never use
       Ultra Burst, Z-Moves, Dynamax or Terastallization;
-    - Dynamax is also blocked for the AI (see "Dynamax disabled" in
+    - Dynamax and Terastallization are also blocked for the AI (see
+      "Dynamax disabled" and "Terastallization disabled" in
       "Implementation Notes");
     - the signature Z-Move table was removed from `src/battle_z_move.c`
       (`GetSignatureZMove()` always returns `MOVE_NONE`), and Arceus no

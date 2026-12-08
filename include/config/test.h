@@ -14,6 +14,8 @@
 #define P_GIGANTAMAX_FORMS               TRUE
 #undef B_DYNAMAX_ENABLED
 #define B_DYNAMAX_ENABLED                TRUE
+#undef B_TERA_ENABLED
+#define B_TERA_ENABLED                   TRUE
 #undef P_TERA_FORMS
 #define P_TERA_FORMS                     TRUE
 #undef P_FUSION_FORMS
