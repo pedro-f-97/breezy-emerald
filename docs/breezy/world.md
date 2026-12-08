@@ -759,9 +759,13 @@ Drawn in Porymap on top of the first version.
     starts the battle. With only one Pokémon, they refuse to battle.
   - Scripts and texts in `data/maps/RustboroPond/scripts.inc`
     (`RustboroPond_EventScript_Barrett`, `_Ivy`, `_Owen`).
-- **Note (not changed):** the fence tiles on the east side of the
-  flower shop yard (x 10, y 14–19) have no collision, so the player can
-  walk through them; this was already so before this redesign.
+- **Fence collision fixed** (Implemented – Untested): the fence on the
+  east side of the flower shop yard (corner at x 10, y 14 and vertical
+  fence at x 10, y 15–19; metatiles 0x13A and 0x142) had no collision,
+  so the player could walk through it; collision is now set on those six
+  tiles. The yard is still reachable from the south (x 9–10, y 20, the
+  flower beds). The other fences of the map (y 14 north of the shop,
+  y 27–28 along Petalburg Woods) already had collision.
 
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 

@@ -80,6 +80,9 @@ Each entry includes:
 
 ### World — Fixed
 
+- Rustboro Pond: the fence on the east side of the flower shop yard can
+  no longer be walked through (collision added). See `world.md`.
+
 - The screen no longer stays darker after the fade at the end of Wally's
   battle in Petalburg City; the same fix was applied to the Deep
   Petalburg Woods event and the end of Scott's challenge in Rustboro
