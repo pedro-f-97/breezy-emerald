@@ -397,6 +397,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The two new cuttable trees (x 31, y 34–35) can be cut one by one; cutting one does not remove the other or the trees at x 19, y 10–11; all come back after re-entering the map.
   - [ ] After jumping either ledge (x 14–18, y 14 or x 41–45, y 8), the player can walk back to the north exit (with Cut), also while the Combee swarm blocks the central corridor.
   - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; X Attack (x 37, y 22) and the girl NPC (x 32, y 15) are in their new places.
+- [ ] **Petalburg Woods: Picnicker Hazel and Twins Tia & Nia** — in-game testing pending.
+  - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun, Lv. 8) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
+  - [ ] Picnicker Hazel (x 32, y 29) spots the player on x 33–35, y 29 and battles with Oddish Lv. 8 and Skitty Lv. 9; her post-battle line is shown afterwards.
+  - [ ] Both trainer pics, names ("TIA & NIA", "HAZEL") and classes (Twins, Picnicker) look right in battle; no leftover Brendan/May placeholder data.
   - [ ] The Pokédex area map and the DexNav show Dwebble in Petalburg Woods.
 - [ ] **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — in-game testing pending.
   - [ ] In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.

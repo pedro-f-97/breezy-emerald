@@ -17070,29 +17070,59 @@ Bulbasaur
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BRENDAN_PLACEHOLDER ===
-Name: BRENDAN
-Class: RS Protag
-Pic: RS Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-
-Groudon
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_MAY_PLACEHOLDER ===
-Name: MAY
-Class: RS Protag
-Pic: RS May
+=== TRAINER_HAZEL ===
+Name: HAZEL
+Class: Picnicker
+Pic: Picnicker
 Gender: Female
-Music: Male
+Music: Girl
 Double Battle: No
+AI: Check Bad Move
 
-Kyogre
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Oddish
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+- Absorb
+- Acid
+- Sweet Scent
+- Growth
+
+Skitty
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Cute Charm
+- Fake Out
+- Tackle
+- Sing
+- Tail Whip
+
+=== TRAINER_TIA_AND_NIA ===
+Name: TIA & NIA
+Class: Twins
+Pic: Twins
+Gender: Female
+Music: Twins
+Double Battle: Yes
+AI: Check Bad Move
+
+Plusle
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Plus
+- Spark
+- Nuzzle
+- Helping Hand
+- Quick Attack
+
+Minun
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Minus
+- Spark
+- Thunder Wave
+- Helping Hand
+- Quick Attack
 
 === TRAINER_WALLY_PETALBURG ===
 Name: WALLY

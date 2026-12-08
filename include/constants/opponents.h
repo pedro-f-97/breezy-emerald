@@ -857,8 +857,8 @@
 #define TRAINER_EVERETT                     850
 #define TRAINER_RED                         851
 #define TRAINER_LEAF                        852
-#define TRAINER_BRENDAN_PLACEHOLDER         853
-#define TRAINER_MAY_PLACEHOLDER             854
+#define TRAINER_HAZEL                       853 // Breezy Emerald: reuses the unused TRAINER_BRENDAN_PLACEHOLDER entry
+#define TRAINER_TIA_AND_NIA                 854 // Breezy Emerald: reuses the unused TRAINER_MAY_PLACEHOLDER entry
 #define TRAINER_WALLY_PETALBURG             855 // Breezy Emerald
 #define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1 856 // Breezy Emerald
 #define TRAINER_GRUNT_DEEP_PETALBURG_WOODS_2 857 // Breezy Emerald

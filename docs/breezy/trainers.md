@@ -118,6 +118,43 @@ Records trainer changes: identity, location, team composition, levels, and notab
   Lyle (three Wurmple, Lv. 3) and Bug Catcher James (two Nincada,
   Lv. 6).
 
+### Picnicker Hazel (`TRAINER_HAZEL`) and Twins Tia & Nia (`TRAINER_TIA_AND_NIA`) — Added (Implemented – Untested)
+
+- **Entries**: reuse the unused entries `TRAINER_BRENDAN_PLACEHOLDER`
+  (ID 853, now `TRAINER_HAZEL`) and `TRAINER_MAY_PLACEHOLDER` (ID 854,
+  now `TRAINER_TIA_AND_NIA`), which no script referenced, so no new
+  trainer slot is used.
+- **Picnicker Hazel**: Petalburg Woods, x 32, y 29, facing east,
+  sight 3; on the only path between the south-east entrance and the
+  Deep Petalburg Woods opening. Picnicker sprite, Girl encounter music,
+  single battle, AI "Check Bad Move", no held items.
+
+| Pokémon | Level | Ability | IVs | Moves |
+|---|---|---|---|---|
+| Oddish | 8 | Chlorophyll | 10 in every stat | Absorb, Acid, Sweet Scent, Growth |
+| Skitty | 9 | Cute Charm | 10 in every stat | Fake Out, Tackle, Sing, Tail Whip |
+
+- **Twins Tia & Nia**: Petalburg Woods, x 12 and x 13, y 24 (two
+  `OBJ_EVENT_GFX_TWIN` objects sharing one script), both facing south,
+  sight 3; on every path from the south-west entrance to the north
+  exit. Twins sprite and music, double battle, AI "Check Bad Move", no
+  held items.
+
+| Pokémon | Level | Ability | IVs | Moves |
+|---|---|---|---|---|
+| Plusle | 8 | Plus | 10 in every stat | Spark, Nuzzle, Helping Hand, Quick Attack |
+| Minun | 8 | Minus | 10 in every stat | Spark, Thunder Wave, Helping Hand, Quick Attack |
+
+- Species come from the surrounding areas: Oddish (Route 104, Rustboro
+  Pond), Skitty (Rustboro Pond), Plusle and Minun (Route 101).
+- All moves are level-up moves at or below the Pokémon's level
+  (Oddish: Absorb 1, Growth 1, Acid 4, Sweet Scent 8; Skitty: Fake Out 1,
+  Growl 1, Tail Whip 1, Tackle 4, Sing 7; Plusle and Minun: Nuzzle 1,
+  Quick Attack 1, Thunder Wave 1, Helping Hand 4, Spark 7).
+- Levels sit between the other Petalburg Woods trainers (Lyle Lv. 3,
+  James Lv. 6, Eldon Lv. 7–8) and Roxanne (Lv. 12–15). Not registered
+  for Match Call, no rematches.
+
 ## Deep Petalburg Woods
 
 Event and positions in `world.md` ("Deep Petalburg Woods event"). New

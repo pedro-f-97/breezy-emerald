@@ -608,6 +608,14 @@ the coordinates match those of the pond).
   the north exit (x 14–15, y 5) while the swarm is absent; the
   south-east entrance (x 36–37, y 38) leads only to the Deep Petalburg
   Woods opening.
+- **New trainers** (Implemented – Untested, teams in `trainers.md`):
+  - Twins Tia & Nia (double battle) at x 12–13, y 24, facing south,
+    sight 3 (x 12–13, y 25–27). Every path from the south-west entrance
+    to the north exit crosses their line of sight. As with every double
+    battle trainer, a player with a single Pokémon is not stopped.
+  - Picnicker Hazel at x 32, y 29, facing east, sight 3 (x 33–35,
+    y 29): the full width of the corridor between the south-east
+    entrance and the Deep Petalburg Woods opening.
 
 ### Deep Petalburg Woods event (Implemented – Untested)
 

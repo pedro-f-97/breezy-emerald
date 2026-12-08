@@ -28,6 +28,11 @@ Each entry includes:
 
 ### Trainers — Added
 
+- Petalburg Woods: Picnicker Hazel (Oddish and Skitty) and Twins Tia &
+  Nia (double battle, Plusle and Minun), reusing the unused
+  `TRAINER_BRENDAN_PLACEHOLDER` and `TRAINER_MAY_PLACEHOLDER` entries.
+  See `trainers.md` and `world.md`.
+
 - Rustboro Pond: Fisherman Barrett (Barboach Lv. 9, Goldeen Lv. 10) on
   the south pier and Young Couple Ivy & Owen (double battle; Hoppip
   and Exeggcute, Lv. 10) next to the Pretty Petal Flower Shop. They reuse
