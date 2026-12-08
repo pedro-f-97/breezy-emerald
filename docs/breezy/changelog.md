@@ -83,6 +83,12 @@ Each entry includes:
 
 ### World — Fixed
 
+- Deep Petalburg Woods: trees on tall grass can no longer be walked into
+  (51 trunk tiles had no collision), four walkable-looking tiles at the
+  entrance are no longer blocked, and the Grunts' sight lines were fixed
+  (Grunt 3 now covers the whole corridor to the pond; Grunts 2, 4 and 5
+  see their whole corridor; Grunt 4 faces west). See `world.md`.
+
 - Rustboro Pond: the fence on the east side of the flower shop yard can
   no longer be walked through (collision added). See `world.md`.
 

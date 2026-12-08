@@ -376,6 +376,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fog: the horizontal fog drifts over Deep Petalburg Woods (darkened with the map) from the moment the map appears, and after battles, menus and the Norman/Shelly scenes; it is gone in Petalburg Woods and underwater. Object shadows look right. No pink tint or wrong colors on the fog.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
+  - [ ] Trees on tall grass block on both halves of the trunk (no walking into the left half); the tall grass at x 0–3, y 19 near the entrance can be walked on.
+  - [ ] Grunt 3 (x 31, y 14) spots the player on any tile of x 32–35, y 14; the pond cannot be reached without battling Grunts 1 and 3.
+  - [ ] Grunt 2 sees x 20, y 14–15; Grunt 4 (now facing west) sees x 9–12, y 18; Grunt 5 sees x 22–26, y 24.
 - [ ] **AI levels for Gym Leaders and notable trainers** — in-game testing pending.
   - [ ] Roxanne (and later Leaders, rivals and Admins) switch out of clearly bad matchups now and then and pick a sensible replacement.
   - [ ] Their last Pokémon is always sent out last.

@@ -451,6 +451,16 @@ region map section and name popup shared with Petalburg Woods
   0x188–0x19A), with the shoreline tile 0x002 under its south edge.
   Grunt 3 moved to (31, 14), Grunt 4 to (13, 18), Grunt 5 to (27, 24)
   and the Silver Powder to (17, 25); all are on walkable tiles.
+- **Small Porymap adjustments and tree collision fix** (Implemented –
+  Untested): 30 metatiles changed in Porymap (a tree added at
+  x 22–23, y 16–17, with a boulder at x 23, y 15; some grass tiles in
+  the pond area turned into tall grass). Collision fixed on the whole
+  map: the 51 left trunk tiles of trees standing on tall grass
+  (metatile 0x1E4) had no collision, while the right ones (0x1E5) did,
+  so the player could walk into the left half of those trees; they
+  now block. The four canopy-edge tiles over tall grass at x 0–3, y 19
+  (0x1C6/0x1C7, walkable everywhere else on the map) were blocked; they
+  are now walkable, like row 16 above the entrance.
 - **Entrance and exit (the only one)**: a two-tile opening in the east
   wall of Petalburg Woods (x 46, y 14–15), in the right-hand column
   reached after the first ledge of the Cut route, drawn in Porymap as a
@@ -590,24 +600,29 @@ the coordinates match those of the pond).
 
 Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
 
-- **Grunts** (Team Aqua, battle on sight):
-  - Required, on the only path to the pond: Grunt 1 at x 10, y 13
-    (facing east, across the two-tile path), Grunt 2 at x 20, y 16
-    (facing north, over the one-tile path at x 20, y 15) and Grunt 3 at
-    x 31, y 14 (facing east; moved in the Porymap redraw from x 25,
-    y 19, the pond's entrance).
-  - Whether each Grunt still blocks the only path, or stands in a dead
-    end, after the redraw is not yet verified (facing directions were
-    not changed).
-  - In dead ends (optional): Grunt 4 at x 13, y 18 (facing south; moved
-    from x 33, y 16), and a **Silver Powder** at x 17, y 25 (moved from
-    x 36, y 17)
-    (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER`, former
-    `FLAG_UNUSED_0x470`); Grunt 5 at x 27, y 24 (facing west, sight 4;
-    moved from x 25, y 27),
-    next to a **Super Potion** at x 24, y 26
+- **Grunts** (Team Aqua, battle on sight). Sight lines checked against
+  the current collision (Implemented – Untested); each sight value
+  covers the whole line the Grunt watches, up to the first obstacle:
+  - Required (every path to the pond crosses their line of sight):
+    Grunt 1 at x 10, y 13 (facing east, sight 1: x 11, y 13, the free
+    half of the two-tile path) and Grunt 3 at x 31, y 14 (facing east,
+    sight 4, was 1: x 32–35, y 14, the full width of the x 33–35
+    corridor that leads to the pond).
+  - Optional (not on the only path since the Porymap redraw): Grunt 2
+    at x 20, y 16 (facing north, sight 2, was 1: x 20, y 14–15, the
+    entrance of the side pocket at x 20–21, y 14–17); Grunt 4 at x 13,
+    y 18 (facing west, was south; sight 4, was 1: x 9–12, y 18, the
+    one-tile-high corridor from the entrance towards the Silver Powder
+    area); Grunt 5 at x 27, y 24 (facing west, sight 5, was 4: x 22–26,
+    y 24, the full width of that row north of the Super Potion).
+  - Items: **Silver Powder** at x 17, y 25 (moved from x 36, y 17;
+    `FLAG_ITEM_DEEP_PETALBURG_WOODS_SILVER_POWDER`, former
+    `FLAG_UNUSED_0x470`) and **Super Potion** at x 24, y 26
     (`FLAG_ITEM_DEEP_PETALBURG_WOODS_SUPER_POTION`, former
-    `FLAG_UNUSED_0x468`).
+    `FLAG_UNUSED_0x468`). Neither is in a true dead end: the Silver
+    Powder area can also be entered from x 4–5, y 19–21 (its only
+    chokepoint is x 15–16, y 23), and the Super Potion from the pond's
+    south shore, so Grunts 4 and 5 can be avoided.
 - **Matt and Shelly** stand in the pond's north-east corner (Matt x 33,
   y 20; Shelly x 34, y 20), searching for the Blue Orb and not finding
   it (Mt. Pyre is unchanged). It is implied, not shown, that Team Aqua
