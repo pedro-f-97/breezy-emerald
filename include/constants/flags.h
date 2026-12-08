@@ -67,8 +67,8 @@
 #define FLAG_HIDE_DEEP_PETALBURG_WOODS_MATT     0x2D // Breezy Emerald: Matt at the Deep Petalburg Woods pond
 #define FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE 0x2E // Breezy Emerald: Scott and Tucker at the Rustboro City south exit
 #define FLAG_RUSTBORO_SCOTT_CHALLENGE_EXPLAINED 0x2F // Breezy Emerald: Scott has explained his Battle Dome challenge
-#define FLAG_UNUSED_0x030    0x30 // Unused Flag
-#define FLAG_UNUSED_0x031    0x31 // Unused Flag
+#define FLAG_HIDE_DEEP_PETALBURG_WOODS_GRUNTS        0x30 // Breezy Emerald: the five Team Aqua Grunts in Deep Petalburg Woods
+#define FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS  0x31 // Breezy Emerald: the two Bug Catchers at the Deep Petalburg Woods pond
 #define FLAG_UNUSED_0x032    0x32 // Unused Flag
 #define FLAG_UNUSED_0x033    0x33 // Unused Flag
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag

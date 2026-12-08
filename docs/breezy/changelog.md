@@ -19,6 +19,13 @@ Each entry includes:
 - Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock
   Smash table). See `pokemon.md`.
 
+### Trainers — Added
+
+- Deep Petalburg Woods: Bug Catchers Liam and Rory (Lv. 18–20, three
+  bug Pokémon each) stand by the pond from the next visit after the
+  event; they reuse the unused `TRAINER_AMY_AND_LIV_3` and
+  `TRAINER_GINA_AND_MIA_2` entries. See `trainers.md`.
+
 ### Trainers — Modified
 
 - Petalburg Woods: the Cut hint Hiker is now a trainer, Hiker Eldon
@@ -40,6 +47,9 @@ Each entry includes:
 
 ### World — Modified
 
+- Deep Petalburg Woods event: Norman now gives TM102 Echoed Voice
+  before leaving, and all five Team Aqua Grunts leave the map with
+  Shelly and Matt. See `world.md` and `moves.md`.
 - Deep Petalburg Woods: horizontal fog drifts over the map, on top of
   its darker shade. See `world.md`.
 - Petalburg Woods: five breakable rocks (Rock Smash) added on open

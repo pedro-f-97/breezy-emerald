@@ -107,7 +107,7 @@ excluded because Terastallization is not part of Breezy Emerald.
 | TM99 | Flame Charge | V (Black/White TM list) | None yet |
 | TM100 | Low Sweep | V (Black/White TM list) | Rustboro City, south exit — Scott, after the player beats Tucker three times (Scott's Battle Dome challenge) |
 | TM101 | Round | V (Black/White TM list) | None yet |
-| TM102 | Echoed Voice | V (Black/White TM list) | None yet |
+| TM102 | Echoed Voice | V (Black/White TM list) | Deep Petalburg Woods — Norman, at the end of the Deep Petalburg Woods event (once) |
 | TM103 | Ally Switch | V (Black/White TM list) | None yet |
 | TM104 | Scald | V (Black/White TM list) | None yet |
 | TM105 | Sky Drop | V (Black/White TM list) | None yet |

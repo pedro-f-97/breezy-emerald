@@ -425,4 +425,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Losing whites out; coming back, Norman, Matt and Shelly are still there with the same facing; talking to Shelly starts the battle again; Norman and Matt only talk.
   - [ ] After beating Shelly, Shelly and Matt talk and leave after a fade; Norman talks and leaves; none of them comes back.
   - [ ] Afterwards, the Combee swarm and the opening Grunt are gone from Petalburg Woods, and the Gym boy no longer blocks the Petalburg Gym door (the Gym interior is still vanilla: not part of this test).
+  - [ ] Before leaving, Norman gives TM102 Echoed Voice (once) and explains it.
+  - [ ] All five Grunts, beaten or not, are gone after the fade and never come back.
+  - [ ] The Bug Catchers are not there before or right after the event; after leaving and entering the map again, Liam (x 33, y 20, facing east) and Rory (x 37, y 24, facing west) stand by the pond, spot the player and battle once; teams match `trainers.md`.
   - [ ] Doing the whole event before Mr. Stone's request (after getting Cut): Mr. Stone no longer brings out the swarm or the opening Grunt.

@@ -163,6 +163,30 @@ may use TM moves).
 | Carvanha | 22 | Speed Boost (Hidden) | Adamant | — | Bite, Ice Fang, Poison Fang, Aqua Jet |
 | Lombre | 22 | Swift Swim | Modest | Oran Berry | Fake Out, Mega Drain, Water Gun, Knock Off |
 
+### Bug Catchers Liam and Rory (`TRAINER_LIAM`, `TRAINER_RORY`) — Added (Implemented – Untested)
+
+- **Map**: Deep Petalburg Woods, by the pond, only after the event
+  (from the next visit after Shelly is beaten; see `world.md`). Liam at
+  x 33, y 20 (Matt's old spot), facing east, sight 2; Rory at x 37,
+  y 24, facing west, sight 2 (over the east path to the pond).
+- **Entries**: reuse the unused vanilla entries `TRAINER_AMY_AND_LIV_3`
+  (ID 485, renamed to `TRAINER_LIAM`) and `TRAINER_GINA_AND_MIA_2`
+  (ID 486, renamed to `TRAINER_RORY`), so no new trainer slot is used.
+  Their old teams (Twins double battles: Plusle and Minun Lv. 9;
+  Duskull and Shroomish Lv. 10) were replaced.
+- **Class / sprite**: Bug Catcher, "Male" encounter music. Single
+  battles, AI "Check Bad Move", IVs 8 in every stat (as the Grunts), no
+  natures, abilities or held items set. Levels 18–20, at the Grunts'
+  level. Moves are the default level-up moves.
+
+| Trainer | Pokémon (level: default moves) |
+|---|---|
+| Liam | Dustox 18: Bug Bite, Confusion, Poison Powder, Moonlight · Nincada 19: Scratch, Harden, False Swipe, Mud-Slap · Volbeat 19: Confuse Ray, Quick Attack, Struggle Bug, Moonlight |
+| Rory | Beautifly 19: Bug Bite, Absorb, Stun Spore, Morning Sun · Surskit 19: Quick Attack, Sweet Scent, Soak, Bubble Beam · Paras 20: Stun Spore, Poison Powder, Absorb, Fury Cutter |
+
+Default moves were read from the Generation IX level-up learnsets
+(`P_LVL_UP_LEARNSETS` = `GEN_LATEST`); not yet checked in game.
+
 ## Rustboro City
 
 ### Roxanne, Rustboro Gym (`TRAINER_ROXANNE_1`) — Modified (Implemented – Untested)

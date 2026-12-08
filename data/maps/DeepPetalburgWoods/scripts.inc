@@ -4,13 +4,35 @@ DeepPetalburgWoods_MapScripts::
 
 DeepPetalburgWoods_OnTransition:
 	call_if_eq VAR_DEEP_PETALBURG_WOODS_STATE, 1, DeepPetalburgWoods_EventScript_SetNormanAndMattFacing
+	call_if_ne VAR_DEEP_PETALBURG_WOODS_STATE, 2, DeepPetalburgWoods_EventScript_HideBugCatchers
+	call_if_eq VAR_DEEP_PETALBURG_WOODS_STATE, 2, DeepPetalburgWoods_EventScript_ShowBugCatchers
 	end
+
+@ The two Bug Catchers only come to the pond after Team Aqua has left. Since this runs
+@ when the map loads, they appear on the next visit, not right after the event.
+DeepPetalburgWoods_EventScript_HideBugCatchers::
+	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS
+	return
+
+DeepPetalburgWoods_EventScript_ShowBugCatchers::
+	clearflag FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS
+	return
 
 @ While the player has not beaten Shelly, Norman and Matt stand facing each other
 DeepPetalburgWoods_EventScript_SetNormanAndMattFacing::
 	setobjectmovementtype LOCALID_DEEP_PETALBURG_WOODS_NORMAN, MOVEMENT_TYPE_FACE_LEFT
 	setobjectmovementtype LOCALID_DEEP_PETALBURG_WOODS_MATT, MOVEMENT_TYPE_FACE_DOWN
 	return
+
+DeepPetalburgWoods_EventScript_BugCatcher1::
+	trainerbattle_single TRAINER_LIAM, DeepPetalburgWoods_Text_LiamIntro, DeepPetalburgWoods_Text_LiamDefeat
+	msgbox DeepPetalburgWoods_Text_LiamPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+DeepPetalburgWoods_EventScript_BugCatcher2::
+	trainerbattle_single TRAINER_RORY, DeepPetalburgWoods_Text_RoryIntro, DeepPetalburgWoods_Text_RoryDefeat
+	msgbox DeepPetalburgWoods_Text_RoryPostBattle, MSGBOX_AUTOCLOSE
+	end
 
 DeepPetalburgWoods_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1, DeepPetalburgWoods_Text_Grunt1Intro, DeepPetalburgWoods_Text_Grunt1Defeat
@@ -112,10 +134,18 @@ DeepPetalburgWoods_EventScript_BattleShelly::
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_DEEP_PETALBURG_WOODS_MATT
 	removeobject LOCALID_DEEP_PETALBURG_WOODS_SHELLY
+	removeobject LOCALID_DEEP_PETALBURG_WOODS_GRUNT_1
+	removeobject LOCALID_DEEP_PETALBURG_WOODS_GRUNT_2
+	removeobject LOCALID_DEEP_PETALBURG_WOODS_GRUNT_3
+	removeobject LOCALID_DEEP_PETALBURG_WOODS_GRUNT_4
+	removeobject LOCALID_DEEP_PETALBURG_WOODS_GRUNT_5
 	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_MATT
 	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_SHELLY
+	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_GRUNTS
 	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox DeepPetalburgWoods_Text_NormanThankYou, MSGBOX_DEFAULT
+	giveitem ITEM_TM_ECHOED_VOICE
+	msgbox DeepPetalburgWoods_Text_NormanGoingBack, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_DEEP_PETALBURG_WOODS_NORMAN
@@ -294,7 +324,36 @@ DeepPetalburgWoods_Text_NormanThankYou:
 	.string "TEAM AQUA stirred up the COMBEE\n"
 	.string "hive. Now that they're gone,\l"
 	.string "the swarm should calm down.\p"
+	.string "You've earned this.\n"
+	.string "Take it as my thanks.$"
+
+DeepPetalburgWoods_Text_NormanGoingBack:
+	.string "NORMAN: That TM is ECHOED VOICE.\n"
+	.string "It grows stronger each turn\l"
+	.string "it is used in a row.\p"
 	.string "I'm heading back to PETALBURG.\n"
 	.string "My GYM is open again.\p"
 	.string "Come and challenge me there.\n"
 	.string "I'll be waiting!$"
+
+DeepPetalburgWoods_Text_LiamIntro:
+	.string "TEAM AQUA is finally gone!\n"
+	.string "Now the pond's bugs are all mine!$"
+
+DeepPetalburgWoods_Text_LiamDefeat:
+	.string "My bugs got squashed!$"
+
+DeepPetalburgWoods_Text_LiamPostBattle:
+	.string "Those guys scared everything away.\n"
+	.string "The bugs are only now coming back.$"
+
+DeepPetalburgWoods_Text_RoryIntro:
+	.string "I waited outside for days until\n"
+	.string "TEAM AQUA left. Let's battle!$"
+
+DeepPetalburgWoods_Text_RoryDefeat:
+	.string "Aww, I wasted my waiting!$"
+
+DeepPetalburgWoods_Text_RoryPostBattle:
+	.string "With the swarm calm again, this\n"
+	.string "is the best bug spot in HOENN!$"

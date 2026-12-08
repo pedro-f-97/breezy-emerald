@@ -617,6 +617,19 @@ Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
   `FLAG_UNUSED_0x02C`, set at the start of a new game). The Combee swarm
   and the opening Grunt are hidden, `FLAG_NORMAN_RETURNED` is set (the
   Gym boy leaves the Petalburg Gym door) and the variable becomes 2.
+- **Norman's reward**: before he leaves, Norman thanks the player and
+  gives **TM102 Echoed Voice** (`ITEM_TM_ECHOED_VOICE`; once, as part of
+  the one-time scene), then explains the move and says he is going back
+  to his Gym.
+- **Grunts leave**: all five Grunts (beaten or not) are removed during
+  the fade in which Shelly and Matt leave, and never come back
+  (`FLAG_HIDE_DEEP_PETALBURG_WOODS_GRUNTS`, former `FLAG_UNUSED_0x030`).
+- **Bug Catchers**: from the next visit after the event (the map must
+  be left and entered again), Bug Catchers Liam (x 33, y 20) and Rory
+  (x 37, y 24) stand by the pond (`trainers.md`). They are hidden by
+  `FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS` (former
+  `FLAG_UNUSED_0x031`), which `DeepPetalburgWoods_OnTransition` sets on
+  every map load while the variable is not 2 and clears once it is 2.
 - **Not yet done**: the Petalburg Gym interior is still vanilla (Norman
   stands at the entrance and uses the vanilla texts that call the player
   his child, and his battle needs four badges); the Norman Gym rework is
