@@ -19,6 +19,12 @@ Each entry includes:
 - Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock
   Smash table). See `pokemon.md`.
 
+### World — Modified
+
+- Rustboro Pond: second Porymap redesign (pond water and the two piers
+  around the east side of the pond); Haley, Gina & Mia, Winston, the
+  Chesto Berry woman and three berry trees moved. See `world.md`.
+
 ### Trainers — Modified
 
 - Petalburg Woods: the Cut hint Hiker is now a trainer, Hiker Eldon

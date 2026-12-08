@@ -79,6 +79,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The border with Rustboro City looks right (columns 10–16 of the top row) and walking across it works.
   - ✅ Haley (17, 4), Ivan (25, 10) and the PP Up item (39, 11) can be reached; Haley and Ivan still see and battle the player.
   - ✅ Wild encounters happen in the new grass and when surfing on the larger pond.
+- [ ] **Rustboro Pond redesign, second version** — in-game testing pending.
+  - [ ] The changed areas (north-east and south-east of the pond) have no walls, water or grass in the wrong place; both piers can be walked on.
+  - [ ] Haley (16, 11), Gina & Mia (12, 2)/(13, 2) and Winston (15, 23) can be reached and still see and battle the player; the Chesto Berry woman (31, 4) and the berry trees (33, 5–7) can be reached and used.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).

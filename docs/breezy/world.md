@@ -703,6 +703,33 @@ Drawn in Porymap; experimental, may still change after in-game testing.
 - Wild encounter tables unchanged (`gRustboroPond`); the larger grass
   area only changes where they can happen.
 
+### Map redesign, second version (Implemented – Untested)
+
+Drawn in Porymap on top of the first version.
+
+- **Tiles:** 112 metatiles changed (`data/layouts/RustboroPond/map.bin`),
+  in two areas: north-east of the pond (x 25–37, y 3–9: the path east of
+  the north pier and the berry patch) and south-east of the pond
+  (x 24–32, y 15–26: the south pier and the shore). Pond water went
+  from 280 to 301 tiles and bridge reflection tiles from 26 to 8; tall
+  grass is unchanged. Row 0 (Rustboro City border) and the bottom row
+  are unchanged.
+- **Objects moved:**
+
+| Object | First version | Now |
+|---|---|---|
+| Lass Haley | (17, 4) | (16, 11) |
+| Berry trees (Cheri, soil, Leppa) | (34, 6), (35, 6), (36, 6) | (33, 5), (33, 6), (33, 7) |
+| Chesto Berry woman (Expert F) | (37, 8) | (31, 4) |
+| Twins Gina & Mia | (27, 15), (28, 15) | (12, 2), (13, 2) |
+| Rich Boy Winston | (21, 25) | (15, 23) |
+
+  The berry trees stand on soil tiles (collision set, as in vanilla);
+  the other objects stand on walkable tiles.
+- **Note (not changed):** the fence tiles on the east side of the
+  flower shop yard (x 10, y 14–19) have no collision, so the player can
+  walk through them; this was already so before this redesign.
+
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 
 - **Modified** — the shop owner now sells Berries instead of 6 plant
