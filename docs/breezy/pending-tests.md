@@ -327,12 +327,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Going downstairs, the TV shows a news report on the Team Magma and Team Aqua attacks; Mom presents Prof. Birch as the neighbour.
   - ✅ After choosing the starter and rescuing Birch, Birch gives the Pokédex in the same lab scene, then asks the player to go to Route 103; the DexNav appears in the START menu.
   - ✅ Leaving Littleroot Town to the north, Mom stops the player and gives the Running Shoes, the PokéNav and the Exp. Share, in that order, with her lines about coming home and giving news; the text fits in the boxes.
-  - ✅ The PokéNav is in the START menu (region map works); Match Call is not available yet.
+  - ✅ The PokéNav is in the START menu (region map works); Match Call is not available yet. (Superseded: Match Call now comes with the PokéNav, see "Match Call from the start".)
   - ✅ After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town.
   - ✅ Before that battle, the west exit of Oldale Town to Route 102 is still blocked; after it, it is open.
   - ✅ Talking to Birch in the lab after the battle uses his normal lines (no second Pokédex scene).
-  - ✅ Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it.
+  - ✅ Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it. (Superseded: the scene was removed, see "Match Call from the start".)
   - [ ] Mom's first Match Call has no reference to Dad.
+- [ ] **Match Call from the start** (new game required) — in-game testing pending.
+  - [ ] Mom's beginner pack: she explains Match Call; right after, the PokéNav menu has Match Call and Mom is listed in it.
+  - [ ] Beating Calvin (Route 102) registers him in Match Call after the battle (registration line and fanfare); he is listed with his location.
+  - [ ] Mr. Stone is not listed before meeting him; after Devon Corporation 3F he is, and his first call says he registered his number in his office.
+  - [ ] Leaving Devon Corporation after Mr. Stone: no scientist scene; the map name popup shows normally; the rival battle at the south exit and the Route 104 events still happen.
+  - [ ] Talking to Prof. Birch in the lab registers him once; afterwards he rates the Pokédex as before.
+  - [ ] Registered trainers do not offer rematches before 5 badges.
 - [ ] **Mom reacts to Gym Badges** — in-game testing pending.
   - [ ] Talking to Mom after earning a badge shows that badge's line once, then she heals the party; talking again shows only the heal.
   - [ ] With several new badges at once, she shows each badge's line in order.

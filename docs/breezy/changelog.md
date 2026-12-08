@@ -29,6 +29,12 @@ Each entry includes:
 
 ### World — Modified
 
+- Match Call from the start: the PokéNav Mom gives in Littleroot Town
+  already has Match Call, so compatible trainers register from the first
+  routes (rematches still need 5 badges). The Devon scientist scene in
+  Rustboro City that added it was removed; Mr. Stone is listed in Match
+  Call only after meeting him. See "Littleroot Town" and "Rustboro City"
+  in `world.md`.
 - Rustboro Pond: second Porymap redesign (pond water and the two piers
   around the east side of the pond); Haley, Gina & Mia, Winston, the
   Chesto Berry woman and three berry trees moved. See `world.md`.

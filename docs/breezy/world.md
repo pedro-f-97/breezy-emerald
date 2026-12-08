@@ -277,12 +277,32 @@ Gym Badge.
   starter and the Pokédex (before, after the Route 103 rival battle and
   the return to the lab). Mom gives, in this order: the Running Shoes
   (`FLAG_SYS_B_DASH`, as before), the PokéNav (`FLAG_SYS_POKENAV_GET`;
-  region map, Condition; Match Call is still added later by the Devon
-  scientist in Rustboro City), and the Exp. Share (held item). She
-  registers herself in the PokéNav (`FLAG_ENABLE_MOM_MATCH_CALL`, so
-  she appears in Match Call as soon as it is added) and asks the player
-  to come home and tell her how they are doing. Lines about "your
-  father" were removed.
+  region map, Condition and Match Call), and the Exp. Share (held item).
+  She registers herself in the PokéNav (`FLAG_ENABLE_MOM_MATCH_CALL`)
+  and asks the player to come home and tell her how they are doing.
+  Lines about "your father" were removed.
+- **Match Call from the start** (Implemented – Untested) — **Modified**:
+  the PokéNav from Mom already has Match Call (`FLAG_HAS_MATCH_CALL`
+  and `FLAG_ADDED_MATCH_CALL_TO_POKENAV` are set right after
+  `FLAG_SYS_POKENAV_GET`), and Mom explains it in
+  `LittlerootTown_Text_ExplainPokenav`. Before, the Devon scientist added
+  it in Rustboro City after the visit to Mr. Stone (that scene was
+  removed, see "Devon Corporation 3F" below). Effects:
+  - Trainers with a rematch entry (e.g. Calvin on Route 102, James in
+    Petalburg Woods, Haley and Winston on Rustboro Pond) register in
+    Match Call after the first battle, from the start of the game, and
+    can call the player.
+  - Rematches still need 5 badges (`OW_REMATCH_BADGE_COUNT = 5`,
+    unchanged), so registering early does not give early rematches.
+  - Prof. Birch registers himself the next time the player talks to him
+    in the lab (vanilla behavior when the player has Match Call, line
+    `MatchCall_Text_BirchRegisterCall`).
+  - Mr. Stone is listed in Match Call only after meeting him in Devon
+    Corporation 3F (`sMrStoneMatchCallHeader` in
+    `src/pokenav_match_call_data.c`: flag `FLAG_RECEIVED_POKENAV`
+    instead of always). His first call (`MatchCall_Text_MrStone1`) now
+    says he registered his number while the player was in his office,
+    instead of thanking the player for testing Devon's new feature.
 - **Talking to Mom at home** (`PlayersHouse_1F_EventScript_Mom`) —
   **Added**: after the player has rescued Prof. Birch, Mom reacts once to
   each Gym Badge obtained since the last talk, one line per badge
@@ -1003,9 +1023,16 @@ Drawn in Porymap on top of the first version.
   instead of the Exp. Share ("my way of paying you back").
   `FLAG_RECEIVED_EXP_SHARE` still marks this reward (it also unlocks his
   fourth Match Call line).
-- The Devon scientist who adds Match Call outside the building no longer
-  says the PokéNav was given by the president
-  (`RustboroCity_Text_DevelopedNewPokenavFeature`).
+- **Removed** — the Devon scientist scene outside the building, which
+  added Match Call to the PokéNav and opened the PokéNav tutorial (Match
+  Call now comes from Mom, see "Littleroot Town"). Mr. Stone's scene now
+  sets `VAR_RUSTBORO_CITY_STATE` straight to 7 (the rival battle at the
+  south exit) instead of 6, and sets `VAR_ROUTE104_STATE` to 1 as the
+  scene did. Removed from `data/maps/RustboroCity/`: the scientist
+  object (`LOCALID_RUSTBORO_SCIENTIST`), the `OnFrame` trigger, the
+  state 6 code in `OnTransition`, the scene script with its movements
+  and its four texts. `FLAG_HIDE_RUSTBORO_CITY_SCIENTIST` is still set
+  at new game but no longer used.
 
 ## Granite Cave
 
