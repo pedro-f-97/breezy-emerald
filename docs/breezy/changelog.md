@@ -52,6 +52,10 @@ Each entry includes:
 
 ### Gameplay — Modified
 
+- Overworld fog no longer affects battles (`B_OVERWORLD_FOG = GEN_3`,
+  was `GEN_LATEST`). Before, it set Misty Terrain, with a pink battle
+  background, in every battle on foggy maps (e.g. Rusturf Tunnel,
+  Lavaridge Gym). See `gameplay.md`.
 - `OW_MON_WANDER_WALK` disabled: wandering overworld Pokémon (Mom's
   Delcatty and Persian) no longer walk in place between steps. See
   "Wandering overworld Pokémon" in `gameplay.md`.

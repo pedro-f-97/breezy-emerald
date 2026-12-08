@@ -372,6 +372,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
   - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
+- [ ] **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — in-game testing pending.
+  - [ ] In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.
+  - [ ] The fog is still shown on the map.
 - [ ] **Petalburg Woods: Hiker Eldon and Devon researcher text** — in-game testing pending.
   - [ ] Hiker Eldon (x 17, y 9) faces west and spots the player who comes south from the north exit; he battles with Wurmple Lv. 7 and Combee Lv. 8.
   - [ ] Right after winning he gives the Cutter hint; talking to him afterwards repeats it. The texts fit in the boxes.

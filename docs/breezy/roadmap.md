@@ -29,6 +29,8 @@ Approved objectives and current implementation status.
 | Mandatory Set Battle Style | Implemented – Untested | `B_FORCE_SET_STYLE = TRUE`; Options menu locked to SET |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | Move Reminder: ¥500 per move, NPC only (summary-screen relearner disabled). Move Tutors: ¥250 per move, reusable |
 | No Item Use in Trainer Battles | Implemented – Untested | Player: Bag disabled in trainer battles (`B_NO_BAG_AGAINST_TRAINERS = TRUE`); Bag still available in wild battles. Trainers: bag items disabled (`B_NO_TRAINER_ITEMS = TRUE`); held items unaffected |
+| Overworld Fog Without Battle Effect | Implemented – Untested | `B_OVERWORLD_FOG = GEN_3`: map fog is only visual, as in Emerald (no Misty Terrain in battle, no pink battle background; see `gameplay.md`) |
+| Accuracy-Lowering Fog for Specific Situations | Planned | The Generation IV fog weather (accuracy × 0.6) is not used for map fog; it may be used later for specific battles or events (where and how not yet defined) |
 | Following Pokémon | Planned | Optional; revisit after the world redesign |
 | Hidden Abilities | Planned | Already obtainable through the DexNav (8%, caught species only); other sources not yet defined |
 | IVs, EVs, Natures | Implemented – Validated | IVs/EVs display enabled on summary; Nature display already in base game; tested in-game |
