@@ -14,6 +14,16 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World / Trainers — Modified (Rustboro Gym layout redesign)
+
+- The Rustboro Gym (`RustboroCity_Gym`) layout was redrawn in Porymap:
+  a single corridor now leads to Roxanne and all five Gym trainers are
+  required. Josh, Marc, Slate and Tommy moved to new positions (Jade
+  stays at (8, 14)). Josh and Jade, and Slate and Tommy, spot the player
+  at the same time, so they are fought as double battles when the
+  player has at least two usable Pokémon (kept on purpose). Details in
+  `world.md` and `trainers.md`.
+
 ### World / Trainers / Gameplay — Added (Scott's Battle Palace challenge)
 
 - After Norman's Gym, Scott and Spenser (Palace Maven) block the

@@ -486,8 +486,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After the battle she still gives the Stone Badge and TM39 Rock Tomb; no robbery scene starts afterwards (it now comes before the Gym).
 - [ ] **Rustboro Gym trainers** — in-game testing pending.
   - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
-  - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
-  - [ ] Slate cannot be walked past on the way to Roxanne; no trainer blocks the only path.
+  - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 2, y 8) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
+- [ ] **Rustboro Gym layout redesign** — in-game testing pending.
+  - [ ] The new layout looks right (no wrong or mismatched tiles) and the player can walk from the entrance to Roxanne; no wall can be walked through and no floor tile is blocked by mistake.
+  - [ ] Josh (4, 14), Jade (8, 14), Marc (6, 13), Slate (2, 8) and Tommy (8, 8) stand on the right tiles and face the right way; none of them can be walked past.
+  - [ ] With two or more usable Pokémon, stepping on (5, 14) starts a double battle against Josh and Jade, and stepping on (5, 8) a double battle against Slate and Tommy; both double battles work (intro and defeat texts, both trainers marked as beaten).
+  - [ ] With only one usable Pokémon, the same pairs battle one at a time, and the second trainer still battles afterwards.
+  - [ ] Marc spots the player at (5, 13) and battles normally.
 - [ ] **Petalburg Woods: Rock Smash rocks and Dwebble** — in-game testing pending.
   - [ ] The five rocks (x 6, y 8; x 18, y 25; x 31, y 17; x 35, y 31; x 37, y 4) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
   - [ ] With Rock Smash and the Dynamo Badge, the rocks can be smashed and sometimes start a battle with a Dwebble Lv. 18–22.

@@ -527,18 +527,19 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
 
 | Trainer | Class | Position (facing, sight) | Pokémon (level, ability: moves) | Vanilla team |
 |---|---|---|---|---|
-| Josh (`TRAINER_JOSH`) | Youngster | (5, 13) (down, 2) | Roggenrola 10, Sturdy: Tackle, Stealth Rock, Harden, Sand Attack · Bonsly 10, Sturdy: Rock Throw, Flail, Fake Tears, Copycat (IVs 12) | Geodude 10 |
-| Tommy (`TRAINER_TOMMY`) | Youngster | (3, 9) (left, 3) | Binacle 10, Tough Claws: Water Gun, Mud-Slap, Scratch, Withdraw · Geodude 11, Sturdy: Rollout, Defense Curl, Rock Polish, Tackle (IVs 13) | Geodude 8, Geodude 8 |
-| Marc (`TRAINER_MARC`) | Hiker | (1, 6) (down, 3) | Onix 11, Sturdy: Smack Down, Rock Throw, Bind, Harden · Rhyhorn 11, Rock Head: Smack Down, Bulldoze, Tail Whip, Tackle (IVs 14) | Geodude 8, Geodude 8 |
+| Josh (`TRAINER_JOSH`) | Youngster | (4, 14) (right, 2) | Roggenrola 10, Sturdy: Tackle, Stealth Rock, Harden, Sand Attack · Bonsly 10, Sturdy: Rock Throw, Flail, Fake Tears, Copycat (IVs 12) | Geodude 10 |
+| Tommy (`TRAINER_TOMMY`) | Youngster | (8, 8) (left, 3) | Binacle 10, Tough Claws: Water Gun, Mud-Slap, Scratch, Withdraw · Geodude 11, Sturdy: Rollout, Defense Curl, Rock Polish, Tackle (IVs 13) | Geodude 8, Geodude 8 |
+| Marc (`TRAINER_MARC`) | Hiker | (6, 13) (left, 3) | Onix 11, Sturdy: Smack Down, Rock Throw, Bind, Harden · Rhyhorn 11, Rock Head: Smack Down, Bulldoze, Tail Whip, Tackle (IVs 14) | Geodude 8, Geodude 8 |
 | Jade (`TRAINER_JADE`) — Added | Picnicker | (8, 14) (left, 3) | Bonsly 11, Sturdy (moves as Josh's) · Binacle 11, Tough Claws (moves as Tommy's) (IVs 13) | — |
-| Slate (`TRAINER_SLATE`) — Added | Ruin Maniac (Hiker sprite) | (4, 5) (left, 3) | Rhyhorn 12, Rock Head (moves as Marc's) · Roggenrola 12, Sturdy: Tackle, Mud-Slap, Stealth Rock, Harden (IVs 14) | — |
+| Slate (`TRAINER_SLATE`) — Added | Ruin Maniac (Hiker sprite) | (2, 8) (right, 3) | Rhyhorn 12, Rock Head (moves as Marc's) · Roggenrola 12, Sturdy: Tackle, Mud-Slap, Stealth Rock, Harden (IVs 14) | — |
 
 - Roggenrola learns no Rock-type attack by level 12 in its current
   learnset; it was kept for Sturdy and Stealth Rock.
-- Slate stands in the top room: the player walks into his line of sight
-  when coming up from the left corridor, so he is in practice the last
-  required battle before Roxanne. The others can be avoided depending
-  on the path.
+- Since the layout redesign (see "Gym (`RustboroCity_Gym`)" in
+  `world.md`) all five trainers are required. With at least two usable
+  Pokémon, Josh and Jade are fought together as a double battle, and so
+  are Slate and Tommy, because each pair spots the player at the same
+  time; with one usable Pokémon, they battle one at a time.
 
 ### Rival (`TRAINER_MAY_RUSTBORO_*`, `TRAINER_BRENDAN_RUSTBORO_*`) — Modified (Implemented – Untested)
 

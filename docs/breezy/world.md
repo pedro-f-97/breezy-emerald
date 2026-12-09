@@ -1236,12 +1236,38 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
 
 ### Gym (`RustboroCity_Gym`) (Implemented – Untested)
 
-- **Added** — two trainers: Picnicker Jade at (8, 14), facing left,
-  sight 3 (`RustboroCity_Gym_EventScript_Jade`), and Ruin Maniac Slate
-  (Hiker sprite) at (4, 5), facing left, sight 3, in the top room before
-  Roxanne (`RustboroCity_Gym_EventScript_Slate`). The vanilla trainers
-  keep their positions. Teams and the other Gym trainers' new teams in
-  `trainers.md`. Layout unchanged.
+- **Added** — two trainers: Picnicker Jade
+  (`RustboroCity_Gym_EventScript_Jade`) and Ruin Maniac Slate (Hiker
+  sprite, `RustboroCity_Gym_EventScript_Slate`). Teams and the other Gym
+  trainers' new teams in `trainers.md`.
+- **Modified** — layout redrawn in Porymap
+  (`data/layouts/RustboroCity_Gym/map.bin`; same size, 11 × 20, same
+  tilesets, entrance warps and statues). The side paths of the vanilla
+  Gym were closed: a single corridor now leads from the entrance hall
+  up to Roxanne, through two narrow points where two trainers face each
+  other. All five trainers are required. Trainer positions
+  (x, y, facing, sight):
+
+| Trainer | Position | Facing | Sight | Vanilla position |
+|---|---|---|---|---|
+| Youngster Josh | (4, 14) | Right | 2 | (5, 13), down |
+| Picnicker Jade | (8, 14) | Left | 3 | — (added) |
+| Hiker Marc | (6, 13) | Left | 3 | (1, 6), down |
+| Ruin Maniac Slate | (2, 8) | Right | 3 | — (added; earlier at (4, 5), left) |
+| Youngster Tommy | (8, 8) | Left | 3 | (3, 9), left |
+
+- Route through the Gym: from the entrance hall the player goes up
+  column 5 and enters the lower corridor (row 14) at (5, 14), seen by
+  both Josh and Jade; then (5, 13), seen by Marc; then up column 5 to
+  (5, 8), seen by both Slate and Tommy; then through (5, 7) and (5, 6)
+  to Roxanne's room. There is no other way up.
+- **Double battles**: when two trainers spot the player at the same
+  time and the player has at least two usable Pokémon, the game starts
+  a double battle against both (`TrySecondTrainerApproach` in
+  `src/trainer_see.c`); with only one usable Pokémon, the trainers
+  battle one at a time. So with two or more Pokémon, Josh and Jade at
+  (5, 14) and Slate and Tommy at (5, 8) are fought as two double
+  battles. Kept on purpose.
 
 ### Rival battle, south exit (`RustboroCity`) (Implemented – Untested)
 
