@@ -7,6 +7,7 @@ PetalburgCity_OnTransition:
 	setflag FLAG_VISITED_PETALBURG_CITY
 	call_if_eq VAR_PETALBURG_CITY_STATE, 0, PetalburgCity_EventScript_MoveWallyToWestEntrance
 	call_if_unset FLAG_NORMAN_RETURNED, PetalburgCity_EventScript_MoveGymBoyToGymDoor
+	call_if_set FLAG_NORMAN_RETURNED, PetalburgCity_EventScript_ReadyGymAfterNormanReturned
 	call_if_eq VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_EventScript_DisableMapNameAndMusic
 	call_if_eq VAR_PETALBURG_GYM_STATE, 8, PetalburgCity_EventScript_SetGymDoorsUnlocked
 	end
@@ -22,6 +23,14 @@ PetalburgCity_EventScript_MoveWallyToWestEntrance::
 PetalburgCity_EventScript_MoveGymBoyToGymDoor::
 	setobjectxyperm LOCALID_GYM_BOY, 15, 9
 	setobjectmovementtype LOCALID_GYM_BOY, MOVEMENT_TYPE_FACE_DOWN
+	return
+
+@ Breezy Emerald: Norman's Gym is the second Gym; it is ready for his battle
+@ as soon as Norman is back (no longer after four badges)
+PetalburgCity_EventScript_ReadyGymAfterNormanReturned::
+	goto_if_ge VAR_PETALBURG_GYM_STATE, 6, Common_EventScript_NopReturn
+	setvar VAR_PETALBURG_GYM_STATE, 6
+	call Common_EventScript_ReadyPetalburgGymForBattle
 	return
 
 PetalburgCity_EventScript_DisableMapNameAndMusic::

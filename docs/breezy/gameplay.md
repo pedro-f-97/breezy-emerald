@@ -68,6 +68,21 @@ state" was verified in the code when the decision was recorded.
 Record relevant implementation details only when a feature
 is actually being developed or modified.
 
+- **Obedience by badge count** (Implemented – Untested):
+  `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the
+  obedience level from the number of badges owned, not from which
+  badges: 10 with no badge, +10 per badge (20, 30, … 80 with seven),
+  and every Pokémon obeys with all eight. Before, each badge flag gave a
+  fixed level (Stone 20, Knuckle 30, Dynamo 40, Heat 50, Balance 60,
+  Feather 70, Mind 80; Rain: always obeys). The change was needed
+  because Norman's Balance Badge (`FLAG_BADGE05_GET`) is now the second
+  badge, which would have raised the level to 60 after two Gyms. With
+  `B_OBEDIENCE_MECHANICS = GEN_LATEST`, the limit also applies to the
+  player's own Pokémon, by their met level, so it covers caught Pokémon
+  too, not only traded ones. In the vanilla badge order the result is
+  the same as before. The levels per badge may be raised later (30 with
+  two badges may be too low for this level curve); kept for now.
+
 - **Dynamax disabled** (Implemented – Untested): new option
   `B_DYNAMAX_ENABLED` in `include/config/battle.h`, set to `FALSE`.
   `CanDynamax()` (`src/battle_dynamax.c`) returns `FALSE` when it is off,

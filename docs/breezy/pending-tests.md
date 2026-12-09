@@ -44,6 +44,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
+- [ ] **Norman's Gym as the second Gym** — in-game testing pending.
+  - [ ] After the Deep Petalburg Woods event, entering Petalburg City opens the Gym; inside, Norman waits in the Leader's room at the back and the Gym guide is at the entrance.
+  - [ ] Room doors open as each trainer is beaten; each trainer has the new two-Pokémon team (Lv. 20–21).
+  - [ ] Norman's battle: Tauros, Cinccino, Linoone, Munchlax and Vigoroth (Lv. 22–25), with the new texts (no "DAD").
+  - [ ] Balance Badge, TM42 Facade, then Wally's father takes the player home and gives HM03 Surf; Surf works in the field.
+  - [ ] No line in the reachable Gym texts calls the player Norman's child.
+  - [ ] Mr. Briney is still in his cottage after the Balance Badge.
+  - [ ] Wattson is still in the Mauville Gym until beaten; afterwards he is in Mauville City.
+  - [ ] Later badges (Dewford, Mauville, Lavaridge) do not start Norman's rematch.
+  - [ ] An old save that finished the Deep Woods event before this change: the Gym opens on entering Petalburg City.
+  - [ ] Obedience after the Stone and Balance Badges is level 30: a traded Pokémon (or one met above level 30) may disobey, one at or below level 30 obeys.
+
 - ✅ **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — tested in-game.
   - ✅ Using a TM teaches the move and the TM stays in the bag.
   - ✅ The TM pocket does not show a quantity for TMs.

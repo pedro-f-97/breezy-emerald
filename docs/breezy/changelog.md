@@ -14,6 +14,24 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World / Trainers — Modified (Petalburg Gym)
+
+- Norman's Gym is now the second Gym: ready for battle once Norman is
+  back from the Deep Petalburg Woods event (no longer needs four
+  badges); other Gyms no longer add to `VAR_PETALBURG_GYM_STATE`.
+  Reachable texts no longer treat the player as Norman's child. Mr.
+  Briney is no longer hidden after the Balance Badge; Wattson moves to
+  Mauville City after his own Gym (see `world.md`).
+- Norman: Tauros 22, Cinccino 23, Linoone 23, Munchlax 24, Vigoroth 25
+  (ace); Slaking removed. Seven Gym trainers: two Normal-type Pokémon
+  each, Lv. 20–21 (were one Pokémon, Lv. 26) (see `trainers.md`).
+
+### Gameplay — Modified
+
+- Obedience level now depends on the number of badges (10 + 10 per
+  badge, all obey with eight) instead of on specific badges, since the
+  Balance Badge is now the second badge (see `gameplay.md`).
+
 ### Pokémon — Modified (surfing)
 
 - Surfing tables, first pass: Routes 103, 104, 106, 109, Dewford Town

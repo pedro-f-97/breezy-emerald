@@ -366,7 +366,8 @@ Gym Badge.
 ### Not yet changed: other references to the player's father
 
 About a dozen lines elsewhere still treat the player as Norman's child
-(for example in the Petalburg Gym, Wally's house and Oldale Town). They
+(for example in Wally's house and Oldale Town; the Petalburg Gym lines
+that can still be reached were rewritten, see "Petalburg Gym"). They
 belong to the Norman and Wally part of the story rework, still planned
 (see `roadmap.md`).
 
@@ -418,10 +419,9 @@ Part of the story rework (point 4 in `roadmap.md`).
   Petalburg Woods event (see "Petalburg Woods and Deep Petalburg Woods").
   Once the flag is set, the Gym boy goes back to his old spot (x 12,
   y 15) and his old line.
-- **Consequence for now**: the Gym interior is still vanilla (Norman's
-  battle needs four badges), so the Balance Badge and HM03 Surf (given
-  by Wally's father after Norman) cannot be obtained yet, and the game
-  cannot be completed past the points that need Surf.
+- **Consequence**: once Norman is back, his Gym is ready for battle (see
+  "Petalburg Gym" below); the Balance Badge and HM03 Surf (given by
+  Wally's father after Norman) can now be obtained.
 
 ### Old Rod fisherman (Implemented – Untested)
 
@@ -432,6 +432,55 @@ Part of the story rework (point 4 in `roadmap.md`).
   unchanged), except his first line: "This pond is a great fishing
   spot." instead of "This is a renowned fishing spot." He is there from
   the start of the game. He no longer appears in Dewford Town.
+
+### Petalburg Gym (`PetalburgCity_Gym`) — Norman as the second Gym (Implemented – Untested)
+
+- **Modified** — the Gym is ready for Norman's battle as soon as Norman
+  is back (`FLAG_NORMAN_RETURNED`, end of the Deep Petalburg Woods
+  event), instead of after four badges.
+  `PetalburgCity_EventScript_ReadyGymAfterNormanReturned` (Petalburg
+  City `OnTransition`) sets `VAR_PETALBURG_GYM_STATE` to 6 (battle ready)
+  and runs `Common_EventScript_ReadyPetalburgGymForBattle` (Gym guide
+  shown, Petalburg Mart expanded items) the first time the city is
+  entered with the flag set, if the state is below 6. This also fixes
+  saves where the event was already done.
+- The other Gyms no longer add 1 to `VAR_PETALBURG_GYM_STATE` (Dewford,
+  Mauville, Lavaridge; Rustboro still does, before Norman returns):
+  otherwise, once Norman is beaten (state 7), the next badge would set
+  the state to 8, Norman's rematch state.
+- With state 6 on entry, Norman stands in the Leader's room at the back
+  (x 4, y 2) and the room doors open as their trainers are beaten, as
+  in vanilla. The badge-count lines (states 2–5) and Wally's catching
+  tutorial in the Gym (states 0–1) can no longer be reached; their
+  scripts and texts are still in the file.
+- **Badge**: still the Balance Badge (`FLAG_BADGE05_GET`), so Surf keeps
+  working with it. The trainer card shows it in the fifth slot.
+  Obedience now depends on the number of badges, not on which ones (see
+  "Obedience by badge count" in `gameplay.md`), so two badges give
+  level 30 as expected.
+- **Other checks tied to the Balance Badge flag** (unchanged, so they now
+  happen after the second Gym): Mom's Amulet Coin and her Balance Badge
+  line (`data/scripts/players_house.inc`), and the Trick House puzzle
+  that needs the Balance Badge (`Route110_TrickHouseEntrance`). To be
+  reviewed.
+- **Texts** — Norman no longer treats the player as his child: his
+  intro (he recognises the player from the fight against Team Aqua and
+  Shelly; his theme is balance), defeat, badge and TM42 Facade lines,
+  his post-battle and rematch lines, Wally's father's line ("Let me
+  borrow {PLAYER}"), and the Gym guide's, George's, Berke's and Jody's
+  lines that called the player "the Leader's kid" or mentioned "your
+  father". The Balance Badge line no longer mentions a Defense boost
+  (badges do not boost stats, `B_BADGE_BOOST = GEN_LATEST`).
+- **After the battle** (unchanged): TM42 Facade, then Wally's father
+  takes the player to his house and gives HM03 Surf.
+- **Removed from the victory script**: `EventScript_HideMrBriney` (Mr.
+  Briney stays in his cottage; his boat trips were already removed) and
+  the Wattson flags, which now move to Wattson's own victory in the
+  Mauville Gym (`FLAG_HIDE_MAUVILLE_GYM_WATTSON` set,
+  `FLAG_HIDE_MAUVILLE_CITY_WATTSON` cleared), because Wattson is now
+  battled after Norman.
+- Trainers and Norman's team: see `trainers.md` ("Petalburg Gym").
+- Gym map layout unchanged (vanilla rooms and doors).
 
 ## Petalburg Woods and Deep Petalburg Woods
 
@@ -696,10 +745,8 @@ Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
   `FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS` (former
   `FLAG_UNUSED_0x031`), which `DeepPetalburgWoods_OnTransition` sets on
   every map load while the variable is not 2 and clears once it is 2.
-- **Not yet done**: the Petalburg Gym interior is still vanilla (Norman
-  stands at the entrance and uses the vanilla texts that call the player
-  his child, and his battle needs four badges); the Norman Gym rework is
-  the next step. The scene's movements follow the sketch: if the
+- **Petalburg Gym**: ready for Norman's battle once he is back (see
+  "Petalburg Gym" under "Petalburg City"). The scene's movements follow the sketch: if the
   Porymap redraw moves the pond corner, the trigger tiles, positions and
   movements must be updated.
 
@@ -1041,9 +1088,8 @@ Drawn in Porymap on top of the first version.
   rival battle).
 - **Consequence**: Dewford Town, Slateport City and the sea routes are
   reached only by Surf, after Norman (see "Petalburg Woods and Deep
-  Petalburg Woods"). Until Norman's Gym is implemented, the game cannot
-  go past Rustboro City, Route 116, Rusturf Tunnel and the routes
-  already open by land.
+  Petalburg Woods"); Surf is given after Norman's Gym (Implemented –
+  Untested).
 
 ## Rustboro City
 
