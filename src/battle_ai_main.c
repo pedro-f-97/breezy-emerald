@@ -968,7 +968,7 @@ static void DoAIScoreProcessing(enum BattlerId battlerAtk, enum BattlerId battle
     gAiThinkingStruct->aiLogicId = 0;
     gAiThinkingStruct->movesetIndex = MOVESLOT_0;
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+    if (IsPalaceStyleBattle())
         BattleAI_SetupAIData(gBattleStruct->palaceFlags >> 4, battlerAtk);
     else
         BattleAI_SetupAIData(0xF, battlerAtk);

@@ -379,6 +379,9 @@ PetalburgCity_Gym_EventScript_NormanBattle::
 	setvar VAR_PETALBURG_GYM_STATE, 7
 	setflag FLAG_BADGE05_GET
 	special ResetHealLocationFromDewford
+	@ Breezy Emerald: Scott and Spenser now wait at the Rustboro City north exit
+	setvar VAR_RUSTBORO_SCOTT_CHALLENGE_STATE, 3
+	clearflag FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE
 	@ Breezy Emerald: Mr. Briney is no longer hidden here (his boat trips are
 	@ removed), and Wattson's move to the city happens after his own Gym
 	setvar VAR_0x8008, 5

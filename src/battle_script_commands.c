@@ -2797,7 +2797,7 @@ static void Cmd_switchindataupdate(void)
 
     SwitchInClearSetData(battler, &oldData.volatiles);
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_PALACE)
+    if (IsPalaceStyleBattle()
         && gBattleMons[battler].maxHP / 2 >= gBattleMons[battler].hp
         && IsBattlerAlive(battler)
         && !(gBattleMons[battler].status1 & STATUS1_SLEEP))
@@ -8814,7 +8814,7 @@ void BS_EndTurnEvents(void)
     if (gBattleOutcome != 0)
         return;
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+    if (IsPalaceStyleBattle())
         BattleScriptCall(BattleScript_PalacePrintFlavorTextRet);
     else if (HasAnyBattleFlags(BATTLE_TYPE_ARENA) && gBattleStruct->eventState.arenaTurn == 0)
         BattleScriptCall(BattleScript_ArenaTurnBeginningRet);

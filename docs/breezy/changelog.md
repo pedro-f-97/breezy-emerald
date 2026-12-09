@@ -14,6 +14,23 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World / Trainers / Gameplay — Added (Scott's Battle Palace challenge)
+
+- After Norman's Gym, Scott and Spenser (Palace Maven) block the
+  Rustboro City north exit to Route 115. The player chooses three
+  Pokémon and battles Spenser (Golbat 22, Delibird 23, Durant 25) in a
+  Battle Palace style battle: every Pokémon picks its own moves by
+  Nature, and the player can still switch. No whiteout on a loss; the
+  battle can be retried. Reward: TM75 Swords Dance.
+- New battle mode: `FLAG_PALACE_STYLE_BATTLE` makes a scripted trainer
+  battle use the Battle Palace move selection without the other Battle
+  Frontier rules (see `gameplay.md`).
+- New trainer `TRAINER_SPENSER_RUSTBORO` (ID 866); new flags
+  `FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE` (0x37) and
+  `FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED` (0x38);
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` gains values 3 and 4. Details in
+  `world.md` and `trainers.md`.
+
 ### World — Modified (Wally's father's Surf texts)
 
 - The texts of Wally's father in Wally's house (Petalburg City), before

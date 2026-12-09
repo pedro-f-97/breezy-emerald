@@ -3823,7 +3823,7 @@ static void HandleTurnActionSelectionState(void)
         case STATE_TURN_START_RECORD: // Recorded battle related action on start of every turn.
             RecordedBattle_CopyBattlerMoves(battler);
             gBattleCommunication[battler] = STATE_BEFORE_ACTION_CHOSEN;
-            bool32 isAiBattler = (BattleTypeHasAi() || IsWildMonSmart()) && (BattlerHasAi(battler) && !HasAnyBattleFlags(BATTLE_TYPE_PALACE));
+            bool32 isAiBattler = (BattleTypeHasAi() || IsWildMonSmart()) && (BattlerHasAi(battler) && !IsPalaceStyleBattle());
             if (isAiBattler)
             {
                 ComputeAiBattlerDecisions(battler); // Do AI score computations here so we can use them in AI_TrySwitchOrUseItem
@@ -4031,7 +4031,7 @@ static void HandleTurnActionSelectionState(void)
                     {
                         RecordedBattle_ClearBattlerAction(GetPartnerBattler(battler), 1);
                     }
-                    else if (HasAnyBattleFlags(BATTLE_TYPE_PALACE)
+                    else if (IsPalaceStyleBattle()
                              && gChosenActionByBattler[GetPartnerBattler(battler)] == B_ACTION_USE_MOVE)
                     {
                         gRngValue = gBattlePalaceMoveSelectionRngValue;
@@ -4132,7 +4132,7 @@ static void HandleTurnActionSelectionState(void)
                         }
                         else
                         {
-                            if (!HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+                            if (!IsPalaceStyleBattle())
                             {
                                 RecordedBattle_SetBattlerAction(battler, gBattleResources->bufferB[battler][2]);
                                 RecordedBattle_SetBattlerAction(battler, gBattleResources->bufferB[battler][3]);
@@ -5819,6 +5819,16 @@ void ScriptSetTotemBoost(struct ScriptContext *ctx)
 bool32 IsWildMonSmart(void)
 {
     return (FlagGet(WE_SMART_WILD_AI_FLAG));
+}
+
+// Breezy Emerald: the Battle Palace move selection (each Pokémon picks its own
+// move by Nature) is also used in normal trainer battles while a script has set
+// FLAG_PALACE_STYLE_BATTLE. The other Battle Frontier rules (no experience,
+// Frontier trainer data, Frontier battle end) are not applied.
+bool32 IsPalaceStyleBattle(void)
+{
+    return HasAnyBattleFlags(BATTLE_TYPE_PALACE)
+        || (IsTrainerBattle() && FlagGet(FLAG_PALACE_STYLE_BATTLE));
 }
 
 s32 Factorial(s32 n)

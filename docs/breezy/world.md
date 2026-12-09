@@ -1311,6 +1311,55 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   not limited to three Pokémon; only "see the two foes, pick two" is
   simulated.
 
+### Scott's Battle Palace challenge (`RustboroCity`) (Implemented – Untested)
+
+- **Added** — after Norman's Gym (the Balance Badge), Scott and Spenser
+  (Palace Maven of the Battle Frontier, "scouting" with weaker Pokémon)
+  stand on the road at the north exit to Route 115: Scott at (21, 2),
+  Spenser at (22, 2), facing south. They are hidden by
+  `FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE` (set at new game, cleared by
+  Norman's victory script in `PetalburgCity_Gym`, which also sets
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` to 3). Before Norman's Gym nothing
+  blocks the north exit, by design: the player is expected to need Surf
+  (from Norman) to get far on Route 115 (not verified on the map).
+- **Blocking**: five triggers on row 3 (x 19–23, the whole width of the
+  road; the only way north on foot), active while
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` is 3. The player walks along
+  row 3 to stand in front of Scott (x 21, from x 19–20) or Spenser
+  (x 22, from x 23) and faces north. The first time, Scott congratulates
+  the player on beating Norman, introduces Spenser, Spenser explains the
+  Battle Palace and Scott explains the rules
+  (`FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED`). "No" to the "ready?"
+  question makes the player step back south (to row 4). Talking to Scott
+  or Spenser runs the same script. The west strip of water along the
+  north edge (x 2–9) also touches Route 115, but it cannot be reached
+  from Rustboro City, even with Surf (checked on the collision map).
+- **The challenge**: one battle against Spenser
+  (`TRAINER_SPENSER_RUSTBORO`). Scott heals the party, then the player
+  chooses three Pokémon in the party menu (`choosepartyforbattle 3`;
+  cancelling goes back to the "ready?" question). Spenser's team is not
+  shown beforehand. The battle is a **Battle Palace style battle**: the
+  script sets `FLAG_PALACE_STYLE_BATTLE` right before it and clears it
+  right after, and while it is set each Pokémon (the player's and
+  Spenser's) picks its own move according to its Nature (see
+  `gameplay.md`). The action menu stays: the player still chooses FIGHT
+  (the move is then picked automatically) or switches Pokémon. The
+  chosen Pokémon are written back to the party afterwards (experience,
+  levels and evolutions kept), with the same steps as Tucker's challenge.
+- **Losing**: no whiteout (`trainerbattle_earlyrival` with
+  `RIVAL_BATTLE_HEAL_AFTER`): the party is healed, Scott encourages the
+  player and offers a retry at once; "No" steps the player back. The
+  trainer flag is cleared before each attempt, as for Tucker.
+- **Reward**: after the win (`VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND` 4),
+  Spenser invites the player to the Battle Palace and Scott gives
+  **TM75 Swords Dance**. Then they leave
+  (`FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE` set,
+  `VAR_RUSTBORO_SCOTT_CHALLENGE_STATE` 4) and the road north is free. If
+  the TM could not be given (full pocket), the reward is given the next
+  time the player talks to them.
+- Not a real Battle Palace: no level limits, no streak, the player still
+  controls switching; only the move selection by Nature is used.
+
 ### Devon Corporation 3F, Mr. Stone (`RustboroCity_DevonCorp_3F`) (Implemented – Untested)
 
 - **Modified** — when Mr. Stone asks the player to deliver the letter to

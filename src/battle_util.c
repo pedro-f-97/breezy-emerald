@@ -570,7 +570,7 @@ void HandleAction_UseMove(void)
     gMultiHitCounter = 0;
     gBattlerTarget = gBattleStruct->moveTarget[gBattlerAttacker];
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_PALACE) && gProtectStructs[gBattlerAttacker].palaceUnableToUseMove)
+    if (IsPalaceStyleBattle() && gProtectStructs[gBattlerAttacker].palaceUnableToUseMove)
     {
         // Battle Palace, select battle script for failure to use move
         if (!IsBattlerAlive(gBattlerAttacker))
@@ -1246,7 +1246,7 @@ static bool32 SetCantSelectScript(enum BattlerId battler, enum Move move, const 
 {
     gCurrentMove = move;
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+    if (IsPalaceStyleBattle())
     {
         gPalaceSelectionBattleScripts[battler] = palaceScript;
         gProtectStructs[battler].palaceUnableToUseMove = TRUE;
@@ -1297,7 +1297,7 @@ u32 TrySetCantSelectMoveBattleScript(enum BattlerId battler)
     if (dynamaxBypassCheck && zMoveBypassCheck && move == gLastMoves[battler] && move != MOVE_STRUGGLE && (gBattleMons[battler].volatiles.torment == TRUE))
     {
         CancelMultiTurnMoves(battler);
-        if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+        if (IsPalaceStyleBattle())
         {
             gPalaceSelectionBattleScripts[battler] = BattleScript_SelectingTormentedMoveInPalace;
             gProtectStructs[battler].palaceUnableToUseMove = TRUE;
@@ -1429,7 +1429,7 @@ u32 TrySetCantSelectMoveBattleScript(enum BattlerId battler)
 
     if (gBattleMons[battler].pp[moveId] == 0)
     {
-        if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+        if (IsPalaceStyleBattle())
         {
             gProtectStructs[battler].palaceUnableToUseMove = TRUE;
         }
@@ -1442,7 +1442,7 @@ u32 TrySetCantSelectMoveBattleScript(enum BattlerId battler)
 
     if (moveEffect == EFFECT_PLACEHOLDER)
     {
-        if (HasAnyBattleFlags(BATTLE_TYPE_PALACE))
+        if (IsPalaceStyleBattle())
         {
             gPalaceSelectionBattleScripts[battler] = BattleScript_SelectingNotAllowedPlaceholderInPalace;
             gProtectStructs[battler].palaceUnableToUseMove = TRUE;

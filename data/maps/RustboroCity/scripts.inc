@@ -1081,6 +1081,124 @@ RustboroCity_EventScript_ScottChallengeReward::
 	releaseall
 	end
 
+@ Breezy Emerald: Scott's Battle Palace challenge. After Norman's Gym, Scott
+@ and Spenser wait at the north exit (VAR_RUSTBORO_SCOTT_CHALLENGE_STATE 3) and
+@ the row 3 triggers keep the player from going north to Route 115 until
+@ Spenser has been beaten once. The player chooses three Pokémon; during the
+@ battle each Pokémon picks its own move by Nature (FLAG_PALACE_STYLE_BATTLE),
+@ and the player can still switch. A loss does not white out: the party is
+@ healed and the battle can be retried. VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND
+@ becomes 4 when Spenser is beaten (3 = Tucker's challenge done).
+RustboroCity_EventScript_ScottPalaceTrigger::
+	lockall
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_lt VAR_TEMP_0, 21, RustboroCity_EventScript_ScottPalaceWalkRight
+	call_if_gt VAR_TEMP_0, 22, RustboroCity_EventScript_ScottPalaceWalkLeft
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	goto RustboroCity_EventScript_ScottPalace
+	end
+
+RustboroCity_EventScript_ScottPalaceWalkRight::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkRight
+	waitmovement 0
+	addvar VAR_TEMP_0, 1
+	goto_if_lt VAR_TEMP_0, 21, RustboroCity_EventScript_ScottPalaceWalkRight
+	return
+
+RustboroCity_EventScript_ScottPalaceWalkLeft::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkLeft
+	waitmovement 0
+	subvar VAR_TEMP_0, 1
+	goto_if_gt VAR_TEMP_0, 22, RustboroCity_EventScript_ScottPalaceWalkLeft
+	return
+
+RustboroCity_EventScript_ScottNorth::
+	lockall
+	goto RustboroCity_EventScript_ScottPalace
+	end
+
+RustboroCity_EventScript_Spenser::
+	lockall
+	goto RustboroCity_EventScript_ScottPalace
+	end
+
+RustboroCity_EventScript_ScottPalace::
+	goto_if_eq VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND, 4, RustboroCity_EventScript_ScottPalaceReward
+	goto_if_set FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED, RustboroCity_EventScript_ScottPalaceAskReady
+	playse SE_PIN
+	applymovement LOCALID_RUSTBORO_SCOTT_NORTH, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_RUSTBORO_SCOTT_NORTH, Common_Movement_Delay48
+	waitmovement 0
+	msgbox RustboroCity_Text_ScottPalaceIntro, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_SpenserIntro, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_ScottExplainPalace, MSGBOX_DEFAULT
+	setflag FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED
+RustboroCity_EventScript_ScottPalaceAskReady::
+	msgbox RustboroCity_Text_ScottReadyForSpenser, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_EventScript_ScottPalaceNotReady
+	goto RustboroCity_EventScript_ScottPalaceBattle
+	end
+
+RustboroCity_EventScript_ScottPalaceNotReady::
+	msgbox RustboroCity_Text_ScottTakeYourTime, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkDown
+	waitmovement 0
+	releaseall
+	end
+
+RustboroCity_EventScript_ScottPalaceBattle::
+	msgbox RustboroCity_Text_ScottLetMeHeal, MSGBOX_DEFAULT
+	call Common_EventScript_OutOfCenterPartyHeal
+	closemessage
+	fadescreen FADE_TO_BLACK
+	choosepartyforbattle 3
+	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottPalaceCancelled
+	call RustboroCity_EventScript_ScottChallengeReduceParty
+	setflag FLAG_PALACE_STYLE_BATTLE
+	cleartrainerflag TRAINER_SPENSER_RUSTBORO
+	trainerbattle_earlyrival TRAINER_SPENSER_RUSTBORO, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_SpenserDefeat, RustboroCity_Text_SpenserVictory
+	clearflag FLAG_PALACE_STYLE_BATTLE
+	copyvar VAR_TEMP_1, VAR_RESULT
+	setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SAVE_PARTY
+	special CallFrontierUtilFunc
+	special LoadPlayerParty
+	callnative ClearSelectedPartyOrder
+	goto_if_eq VAR_TEMP_1, TRUE, RustboroCity_EventScript_ScottPalaceLost
+	setvar VAR_RUSTBORO_SCOTT_CHALLENGE_ROUND, 4
+	goto RustboroCity_EventScript_ScottPalaceReward
+	end
+
+RustboroCity_EventScript_ScottPalaceCancelled::
+	msgbox RustboroCity_Text_ScottChangedYourMind, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_ScottPalaceAskReady
+	end
+
+RustboroCity_EventScript_ScottPalaceLost::
+	msgbox RustboroCity_Text_ScottPalaceEncouragement, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_ScottTryAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_EventScript_ScottPalaceNotReady
+	goto RustboroCity_EventScript_ScottPalaceBattle
+	end
+
+RustboroCity_EventScript_ScottPalaceReward::
+	msgbox RustboroCity_Text_SpenserWon, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_ScottPalacePrize, MSGBOX_DEFAULT
+	giveitem ITEM_TM_SWORDS_DANCE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox RustboroCity_Text_ScottExplainSwordsDance, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_RUSTBORO_SCOTT_NORTH
+	removeobject LOCALID_RUSTBORO_SPENSER
+	setflag FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE
+	setvar VAR_RUSTBORO_SCOTT_CHALLENGE_STATE, 4
+	fadescreenswapbuffers FADE_FROM_BLACK
+	releaseall
+	end
+
 RustboroCity_Movement_RivalApproachPlayer0:
 	walk_down
 	walk_left
@@ -1552,3 +1670,64 @@ RustboroCity_Text_SchoolPolicemanGoodsStolen:
 	.string "A robbery at DEVON?\p"
 	.string "I have to stay here and keep\n"
 	.string "the children safe.$"
+
+RustboroCity_Text_ScottPalaceIntro:
+	.string "SCOTT: Hey, {PLAYER}{KUN}! I heard you\n"
+	.string "beat NORMAN. Way to go!\p"
+	.string "I brought another friend from the\n"
+	.string "BATTLE FRONTIER to meet you.\p"
+	.string "This is SPENSER, the PALACE MAVEN!$"
+
+RustboroCity_Text_SpenserIntro:
+	.string "SPENSER: Hohoho… So you are the\n"
+	.string "TRAINER SCOTT keeps talking about.\p"
+	.string "In my BATTLE PALACE, TRAINERS do not\n"
+	.string "give orders. POKéMON fight as their\l"
+	.string "hearts and natures tell them.\p"
+	.string "Let me see the bond between you\n"
+	.string "and your POKéMON.$"
+
+RustboroCity_Text_ScottExplainPalace:
+	.string "SCOTT: Here's how it works. Choose\n"
+	.string "three of your POKéMON.\p"
+	.string "In this battle they pick their own\n"
+	.string "moves, based on their natures.\l"
+	.string "You can still switch them out.\p"
+	.string "Win, and there's a prize for you.\p"
+	.string "Sorry, but the road north stays\n"
+	.string "closed until then!$"
+
+RustboroCity_Text_ScottReadyForSpenser:
+	.string "SCOTT: So, are you ready to take on\n"
+	.string "SPENSER?$"
+
+RustboroCity_Text_SpenserDefeat:
+	.string "Hohoho! Your POKéMON believe in\n"
+	.string "you. It shows in every move.$"
+
+RustboroCity_Text_SpenserVictory:
+	.string "Hm. Your hearts are not yet\n"
+	.string "in tune.$"
+
+RustboroCity_Text_ScottPalaceEncouragement:
+	.string "SCOTT: Don't let it get you down!\n"
+	.string "The BATTLE PALACE is tricky.\p"
+	.string "Think about your POKéMON's natures\n"
+	.string "and the moves they know. Choose your\l"
+	.string "three carefully. You can do this!$"
+
+RustboroCity_Text_SpenserWon:
+	.string "SPENSER: Hohoho… You and your\n"
+	.string "POKéMON understand each other well.\p"
+	.string "Come to my BATTLE PALACE one day.\n"
+	.string "I will be waiting.$"
+
+RustboroCity_Text_ScottPalacePrize:
+	.string "SCOTT: That was great! Here's your\n"
+	.string "prize, as promised!$"
+
+RustboroCity_Text_ScottExplainSwordsDance:
+	.string "SCOTT: That's SWORDS DANCE.\n"
+	.string "It sharply raises ATTACK.\p"
+	.string "Well, the road north is all yours.\n"
+	.string "See you around, {PLAYER}{KUN}!$"

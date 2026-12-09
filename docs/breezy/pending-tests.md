@@ -520,6 +520,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
   - [ ] After a loss, retrying the same battle (both at once and after answering "No" and talking to Scott or Tucker again) starts the battle instead of showing the loss text again (retest after the trainer flag fix).
   - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
+- [ ] **Scott's Battle Palace challenge** (Rustboro City, north exit; new game or a save from before Norman's Gym) — in-game testing pending.
+  - [ ] Before Norman's Gym, Scott and Spenser are not at the north exit and the road to Route 115 is free.
+  - [ ] After beating Norman, Scott (x 21, y 2) and Spenser (x 22, y 2) stand on the north road facing south, with correct sprites.
+  - [ ] Walking onto any tile of row 3 (x 19–23) stops the player, who walks to stand in front of Scott (from x 19–20) or Spenser (from x 23) and faces north; Route 115 cannot be reached on foot before the challenge is done.
+  - [ ] First time: Scott's "!" and greeting, Spenser's introduction and Scott's rules; the texts fit in the boxes. Later: only the "ready?" question. Talking to Scott or Spenser runs the same script. "No" steps the player back south.
+  - [ ] Scott heals the party; the party menu asks for three Pokémon; cancelling goes back to the "ready?" question with the full party.
+  - [ ] In the battle, choosing FIGHT does not open the move list: the Pokémon picks its own move, with Battle Palace messages; switching Pokémon still works. Spenser's Pokémon also pick by Nature. Experience is gained.
+  - [ ] Spenser's team matches `trainers.md` (Golbat 22, Delibird 23, Durant 25).
+  - [ ] After the battle the full party is back in the same order; experience, level-ups and evolutions are kept.
+  - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry; retrying (at once or later) starts the battle again.
+  - [ ] A normal trainer battle afterwards (e.g. on Route 115) uses the normal move menu again.
+  - [ ] After the win Spenser's and Scott's lines play, Scott gives TM75 Swords Dance and both leave; they do not come back, and the road north is free.
 - [ ] **Dynamax disabled** (`B_DYNAMAX_ENABLED = FALSE`) — in-game testing pending.
   - [ ] No Dynamax trigger appears in the player's move menu.
   - [ ] Trainers never Dynamax (e.g. Tucker's three battles in Rustboro City, rival battles, Gym Leaders).

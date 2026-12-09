@@ -18467,3 +18467,40 @@ Adamant Nature
 - Poison Sting
 - Water Gun
 - Harden
+
+=== TRAINER_SPENSER_RUSTBORO ===
+Name: SPENSER
+Class: Palace Maven
+Pic: Palace Maven Spenser
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Golbat
+Level: 22
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Inner Focus
+Jolly Nature
+- Poison Fang
+- Astonish
+- Supersonic
+- Screech
+
+Delibird
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Vital Spirit
+Hasty Nature
+- Present
+- Protect
+
+Durant
+Level: 25
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Swarm
+Jolly Nature
+- Metal Claw
+- Bug Bite
+- Bite
+- Agility

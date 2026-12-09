@@ -31,6 +31,7 @@ Status values follow the definitions in `roadmap.md`.
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
 | Experience Gain | Keep modern experience rules | Implemented – Validated |
 | Mega Evolution | Restricted to legendary, sub-legendary and mythical Pokémon (Primal Reversion included); disabled until implemented | Planned |
+| Battle Palace Style Battles | Scripted trainer battles where every Pokémon picks its own move by Nature, as in the Battle Palace, without the other Battle Frontier rules (used in Scott's Battle Palace challenge) | Implemented – Untested |
 
 ## Design Constraints
 
@@ -67,6 +68,29 @@ state" was verified in the code when the decision was recorded.
 
 Record relevant implementation details only when a feature
 is actually being developed or modified.
+
+- **Battle Palace style battles** (Implemented – Untested): a script
+  sets `FLAG_PALACE_STYLE_BATTLE` (alias of the temporary flag
+  `FLAG_TEMP_10`, `include/constants/flags.h`) right before a trainer
+  battle and clears it right after. While it is set,
+  `IsPalaceStyleBattle()` (`src/battle_main.c`) is true, and the Battle
+  Palace code paths that used to check `BATTLE_TYPE_PALACE` now check
+  this function instead: move selection for the player
+  (`src/battle_controller_player.c`) and the opponent
+  (`src/battle_controller_opponent.c`), the AI move filter
+  (`src/battle_ai_main.c`), action recording and the AI pre-pass in
+  `src/battle_main.c`, the "can't use this move" handling
+  (`src/battle_util.c`) and the low-HP move groups and Palace flavour
+  text (`src/battle_script_commands.c`). Each Pokémon picks a move group
+  (attack, defense or support) with its Nature's Battle Palace odds
+  (different below half HP) and then a move of that group. The battle
+  type flag `BATTLE_TYPE_PALACE` is not set, so the other Battle
+  Frontier rules do not apply: experience is gained, the trainer's own
+  data, music and battle background are used, and the battle ends as a
+  normal trainer battle. The action menu stays, so the player can still
+  switch. The flag only works in trainer battles, and being a temporary
+  flag it is cleared on every warp even if a script fails to clear it.
+  Used by Scott's Battle Palace challenge (see `world.md`).
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

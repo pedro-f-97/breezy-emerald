@@ -42,8 +42,9 @@ Records trainer changes: identity, location, team composition, levels, and notab
   start at 0x880 instead of 0x860 (`include/constants/flags.h`).
   **Saves made before this change are not compatible** (badges and other
   system flags would be read from the wrong place): a new game is needed.
-- `TRAINERS_COUNT_EMERALD` is 866 (IDs 864–865 used by the Route 116 and
-  Rusturf Tunnel Grunts), so 30 slots are free.
+- `TRAINERS_COUNT_EMERALD` is 867 (IDs 864–865 used by the Route 116 and
+  Rusturf Tunnel Grunts, ID 866 by Spenser in Scott's Battle Palace
+  challenge), so 29 slots are free.
 
 ## Route 103
 
@@ -582,6 +583,33 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
 | 2 | Diglett | 16 | Arena Trap | Jolly | Bulldoze, Mud-Slap, Astonish, Sand Attack |
 | 3 | Seviper | 17 | Shed Skin | Adamant | Poison Tail, Bite, Wrap, Screech |
 | 3 | Tyrogue | 17 | Guts | Adamant | Fake Out, Low Sweep (TM), Bulk Up (TM), Tackle |
+
+### Spenser, Scott's Battle Palace challenge (`TRAINER_SPENSER_RUSTBORO`) — Added (Implemented – Untested)
+
+- **Map**: Rustboro City, north exit, after Norman's Gym (see "Scott's
+  Battle Palace challenge" in `world.md`). One battle; a loss does not
+  white out and the battle can be retried. The player chooses three
+  Pokémon, and every Pokémon picks its own moves by Nature (Battle
+  Palace style battle, see `gameplay.md`).
+- **Entry**: new ID 866 (`TRAINERS_COUNT_EMERALD` 867). The vanilla
+  `TRAINER_SPENSER` (Battle Frontier) is unchanged.
+- **Class / sprite**: Palace Maven, Palace Maven Spenser. Single battle,
+  AI "Basic Trainer" (in this battle the Nature decides the move group;
+  the AI only picks among the moves of that group), IVs 12 in every
+  stat, no held items. Levels at Norman's (Lv. 22–25), because the
+  battle is partly luck. Spenser is "scouting", so these are not his
+  Battle Frontier Pokémon (Crobat, Slaking, Lapras); Golbat previews his
+  Crobat. Moves are level-up moves at or below each level, except
+  Delibird's Protect (TM): at Lv. 23 Delibird only knows Present by
+  level-up, so it has two moves.
+
+| Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|
+| Golbat | 22 | Inner Focus | Jolly | Poison Fang, Astonish, Supersonic, Screech |
+| Delibird | 23 | Vital Spirit | Hasty | Present, Protect (TM) |
+| Durant | 25 | Swarm | Jolly | Metal Claw, Bug Bite, Bite, Agility |
+
+Truant (Durant's Hidden Ability) is avoided.
 
 ## Route 116 and Rusturf Tunnel
 

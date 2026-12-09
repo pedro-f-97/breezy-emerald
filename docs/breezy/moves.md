@@ -61,7 +61,7 @@ unchanged.
 | TM72 | Avalanche | None yet |
 | TM73 | Thunder Wave | None yet |
 | TM74 | Gyro Ball | None yet |
-| TM75 | Swords Dance | None yet |
+| TM75 | Swords Dance | Rustboro City, north exit — Scott, after the player beats Spenser (Scott's Battle Palace challenge, after Norman's Gym) |
 | TM76 | Stealth Rock | None yet |
 | TM77 | Psych Up | None yet |
 | TM78 | Captivate | None yet |

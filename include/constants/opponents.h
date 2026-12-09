@@ -870,6 +870,7 @@
 #define TRAINER_RORY                        863 // Breezy Emerald
 #define TRAINER_GRUNT_ROUTE_116             864 // Breezy Emerald
 #define TRAINER_GRUNT_RUSTURF_TUNNEL_2      865 // Breezy Emerald
+#define TRAINER_SPENSER_RUSTBORO            866 // Breezy Emerald: Scott's Battle Palace challenge
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 8 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
@@ -877,7 +878,7 @@
 
 // Breezy Emerald: MAX_TRAINERS_COUNT_EMERALD raised from 864 to 896 (32 more trainer flags);
 // this moves the system flags and makes older saves incompatible.
-#define TRAINERS_COUNT_EMERALD     866
+#define TRAINERS_COUNT_EMERALD     867
 #define MAX_TRAINERS_COUNT_EMERALD 896
 
 #if IS_FRLG

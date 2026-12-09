@@ -26,7 +26,7 @@
 #define FLAG_TEMP_D      (TEMP_FLAGS_START + 0xD)  // Unused Flag
 #define FLAG_TEMP_E      (TEMP_FLAGS_START + 0xE)  // When set, follower Pokémon won't be spawned
 #define FLAG_TEMP_F      (TEMP_FLAGS_START + 0xF)  // Unused Flag
-#define FLAG_TEMP_10     (TEMP_FLAGS_START + 0x10) // Unused Flag
+#define FLAG_TEMP_10     (TEMP_FLAGS_START + 0x10) // Breezy Emerald: FLAG_PALACE_STYLE_BATTLE
 #define FLAG_TEMP_11     (TEMP_FLAGS_START + 0x11)
 #define FLAG_TEMP_12     (TEMP_FLAGS_START + 0x12)
 #define FLAG_TEMP_13     (TEMP_FLAGS_START + 0x13)
@@ -43,6 +43,11 @@
 #define FLAG_TEMP_1E     (TEMP_FLAGS_START + 0x1E)
 #define FLAG_TEMP_1F     (TEMP_FLAGS_START + 0x1F)
 #define TEMP_FLAGS_END   FLAG_TEMP_1F
+
+// Breezy Emerald: set by a script right before a trainer battle to use the
+// Battle Palace move selection (each Pokémon picks its own move by Nature).
+// Temporary, so it is cleared on every warp even if a script fails to clear it.
+#define FLAG_PALACE_STYLE_BATTLE FLAG_TEMP_10
 #define NUM_TEMP_FLAGS   (TEMP_FLAGS_END - TEMP_FLAGS_START + 1)
 
 #if IS_FRLG
@@ -74,8 +79,8 @@
 #define FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2        0x34 // Breezy Emerald: second Team Aqua Grunt near the Route 116 entrance of Rusturf Tunnel
 #define FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY        0x35 // Breezy Emerald: Mr. Briney's thank-you gift for rescuing Peeko
 #define FLAG_ROUTE105_AQUA_BLOCKADE_GONE    0x36 // Breezy Emerald: Team Aqua blockade on Route 105 removed (was FLAG_UNUSED_0x036)
-#define FLAG_UNUSED_0x037    0x37 // Unused Flag
-#define FLAG_UNUSED_0x038    0x38 // Unused Flag
+#define FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE    0x37 // Breezy Emerald: Scott and Spenser at the Rustboro City north exit (was FLAG_UNUSED_0x037)
+#define FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED    0x38 // Breezy Emerald: Scott has explained his Battle Palace challenge (was FLAG_UNUSED_0x038)
 #define FLAG_UNUSED_0x039    0x39 // Unused Flag
 #define FLAG_UNUSED_0x03A    0x3A // Unused Flag
 #define FLAG_UNUSED_0x03B    0x3B // Unused Flag
