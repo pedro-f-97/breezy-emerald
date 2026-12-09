@@ -484,6 +484,33 @@ belong to the Norman and Wally part of the story rework, still planned
 
 ## Petalburg City
 
+### Map changes (`PetalburgCity`) (Implemented – Untested)
+
+- **Modified** — layout edited in Porymap
+  (`data/layouts/PetalburgCity/map.bin`; same size, 30 × 30, same
+  tilesets; connections unchanged):
+  - **Poké Mart moved** from the north-east corner (door at (25, 12))
+    to the right of the Pokémon Center: building at x 23–27,
+    y 13–16, door at (25, 16) (warp 5, `MAP_PETALBURG_CITY_MART`; the
+    Mart's exit warps still point to warp 5, so they now lead to
+    (25, 16)); the two Mart signs moved from (26, 12) and (27, 12) to
+    (26, 16) and (27, 16).
+  - The old Mart site (x 24–27, y 9–12) is now open ground with
+    flowers, and a strip east of the north-east pond (x 26–27,
+    y 2–9) was opened (a dead end); the pond lost one tile at (25, 8).
+  - New hedges/fences (blocked): x 18, y 13–16 (between the Gym path
+    and the Pokémon Center), x 23, y 13–16 (between the Pokémon Center
+    and the Mart), and around the house at (10, 19): x 9–14, y 16 and
+    x 13–14, y 17–19.
+  - Paths and flower beds redrawn around the town centre and the south
+    houses (walkable either way).
+- Unchanged: all NPCs, items, other warps and signs, trigger tiles and
+  the Fly landing tile (20, 17). Wally's first battle, Scott's scene and
+  the walk to Wally's house after the Gym were checked against the new
+  layout: none of their paths crosses a newly blocked tile. Every warp,
+  NPC and sign can still be reached (the Gym door stays blocked by the
+  Gym boy until Norman returns, as before).
+
 ### Wally's first battle (`PetalburgCity`) (Implemented – Untested)
 
 - **Fixed** — the fade after the battle (and the in-place fades in the

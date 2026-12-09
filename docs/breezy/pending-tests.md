@@ -240,6 +240,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
   - [ ] Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
   - [ ] They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
+- [ ] **Petalburg City map changes** — in-game testing pending.
+  - [ ] The Poké Mart stands to the right of the Pokémon Center; entering at (25, 16) leads into the Mart and leaving the Mart comes back out at (25, 16); both Mart signs (26, 16) and (27, 16) can be read.
+  - [ ] The old Mart site, the strip east of the pond and the new hedges look right (no wrong tiles); hedges cannot be walked through.
+  - [ ] Wally's first battle, Scott's scene and the walk to Wally's house after Norman's Gym still play correctly.
+  - [ ] Flying to Petalburg City lands in front of the Pokémon Center; the town connects to Route 104 and Route 102 as before.
 - [ ] **Route 102 map changes and new items** (new save recommended: new item flags) — in-game testing pending.
   - [ ] The new pond, tall grass, ledges and trees look right; trees cannot be walked through; the ledges at x 16–19, y 6 and x 25–30, y 8 jump south and those at x 18 and x 28 jump east, and none can be climbed back.
   - [ ] The route can be crossed between Oldale Town and Petalburg City both ways.

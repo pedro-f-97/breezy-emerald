@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Petalburg City map)
+
+- Petalburg City layout edited in Porymap: the Poké Mart moved from the
+  north-east corner to the right of the Pokémon Center (door (25, 16)),
+  its old site and a strip east of the pond opened up, and new hedges
+  were added around the Pokémon Center, the Mart and the house at
+  (10, 19). Details in `world.md`.
+
 ### World — Modified (Route 102 map, NPCs and items)
 
 - Route 102 layout edited in Porymap: a new pond in the middle, more
