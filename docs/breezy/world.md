@@ -473,7 +473,15 @@ Part of the story rework (point 4 in `roadmap.md`).
   father". The Balance Badge line no longer mentions a Defense boost
   (badges do not boost stats, `B_BADGE_BOOST = GEN_LATEST`).
 - **After the battle** (unchanged): TM42 Facade, then Wally's father
-  takes the player to his house and gives HM03 Surf.
+  takes the player to his house and gives HM03 Surf. His house texts
+  (`PetalburgCity_WallysHouse`, Implemented – Untested) were rewritten:
+  before the gift he thanks the player for standing up to Team Aqua
+  with Norman and mentions that Wally has been getting stronger (no
+  more Verdanturf recovery story or "battle when Wally left town");
+  after it he explains that a Pokémon that knows Surf can carry the
+  player across the water, and that there is a lot of sea to explore
+  (it avoids implying that Mr. Briney's boat was the only way to
+  cross water).
 - **Removed from the victory script**: `EventScript_HideMrBriney` (Mr.
   Briney stays in his cottage; his boat trips were already removed) and
   the Wattson flags, which now move to Wattson's own victory in the

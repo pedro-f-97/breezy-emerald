@@ -85,25 +85,22 @@ PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:
 	.string "I wonder how our WALLY is doing?$"
 
 PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
-	.string "{PLAYER}{KUN}! Please excuse us for\n"
-	.string "dragging you here this way.\p"
-	.string "But our WALLY's become very healthy\n"
-	.string "since he went to VERDANTURF TOWN.\p"
-	.string "We owe it all to you!\p"
-	.string "When WALLY left town, you had\n"
-	.string "a battle with him, right?\p"
-	.string "I think that made WALLY really\n"
-	.string "happy.\p"
-	.string "Actually, not just WALLY.\n"
-	.string "It made me, his father, happy too.\p"
-	.string "Happy that he's gained such a great\n"
-	.string "friend as you.\p"
+	.string "{PLAYER}{KUN}! Please forgive us for\n"
+	.string "borrowing you like this.\p"
+	.string "NORMAN told us what happened in the\n"
+	.string "woods. You and your POKéMON stood up\l"
+	.string "to TEAM AQUA.\p"
+	.string "WALLY has been getting stronger, too.\n"
+	.string "I think meeting a friend like you\l"
+	.string "helped.\p"
 	.string "This isn't a bribe or anything, but\n"
 	.string "I'd really like you to have this.$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "If your POKéMON can SURF, you'll be\n"
-	.string "able to go to all sorts of places.$"
+	.string "A POKéMON that knows SURF can carry\n"
+	.string "you across the water by itself.\p"
+	.string "There's a lot of sea out there to\n"
+	.string "explore. Enjoy it!$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
 	.string "WALLY's coming home soon.\n"

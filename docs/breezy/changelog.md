@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Wally's father's Surf texts)
+
+- The texts of Wally's father in Wally's house (Petalburg City), before
+  and after he gives HM03 Surf, were rewritten to fit the new story
+  (Norman and the player stood up to Team Aqua; Wally is getting
+  stronger; Surf as a way to explore the sea). Details in `world.md`.
+
 ### Trainers — Modified (Team Aqua teams follow the species lines)
 
 - Eleven existing Team Aqua trainers now use the agreed Team Aqua species
