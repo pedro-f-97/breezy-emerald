@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Petalburg Gym rooms)
+
+- Norman's Gym rooms are now sequential and all seven trainers are
+  mandatory (Randall, Mary, Parker, Alexia, George, Jody, Berke, then
+  Norman). Rooms with two doors keep one decoy door that warps back to
+  the room entrance; door signs no longer name the next room; Gym
+  guide's advice rewritten (see `world.md`).
+
 ### World — Planned
 
 - Rustboro Gym layout redesign in Porymap (see `roadmap.md`).

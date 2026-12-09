@@ -47,6 +47,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Norman's Gym as the second Gym** — in-game testing pending.
   - [ ] After the Deep Petalburg Woods event, entering Petalburg City opens the Gym; inside, Norman waits in the Leader's room at the back and the Gym guide is at the entrance.
   - [ ] Room doors open as each trainer is beaten; each trainer has the new two-Pokémon team (Lv. 20–21).
+  - [ ] Sequential rooms: Lobby → Randall → Mary → Parker → Alexia → George → Jody → Berke → Norman; no room can be skipped.
+  - [ ] Decoy doors (Lobby right, Randall's left, Mary's right, Alexia's left) open with the real one and warp back to the Gym entrance / room entrance.
+  - [ ] Walking back out of each room returns to the real door of the previous room.
+  - [ ] Every door only asks "Do you want to go through?"; the Gym guide's new advice shows.
+  - [ ] Leaving and re-entering the Gym midway keeps the beaten trainers' doors and the next room's entrance open; after Norman, all doors are open.
   - [ ] Norman's battle: Tauros, Cinccino, Linoone, Munchlax and Vigoroth (Lv. 22–25), with the new texts (no "DAD").
   - [ ] Balance Badge, TM42 Facade, then Wally's father takes the player home and gives HM03 Surf; Surf works in the field.
   - [ ] No line in the reachable Gym texts calls the player Norman's child.

@@ -84,7 +84,9 @@ Records trainer changes: identity, location, team composition, levels, and notab
 Norman is now the second Gym (see "Petalburg Gym" in `world.md`), right
 after the Deep Petalburg Woods event (Shelly Lv. 22), so his Gym was
 brought down from the vanilla fourth-Gym levels and every team was
-widened. All seven trainers are Normal-type specialists (one per room);
+widened. All seven trainers are Normal-type specialists (one per room,
+all mandatory, in the order Randall, Mary, Parker, Alexia, George, Jody,
+Berke; see "Sequential rooms" in `world.md`);
 moves are level-up moves at or below each level, or TM moves. Class,
 music, AI and the `Items:` lines (ignored) unchanged. Rematch entries
 (`TRAINER_NORMAN_2`–`_5`) unchanged.

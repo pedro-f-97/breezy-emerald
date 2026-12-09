@@ -449,8 +449,8 @@ Part of the story rework (point 4 in `roadmap.md`).
   otherwise, once Norman is beaten (state 7), the next badge would set
   the state to 8, Norman's rematch state.
 - With state 6 on entry, Norman stands in the Leader's room at the back
-  (x 4, y 2) and the room doors open as their trainers are beaten, as
-  in vanilla. The badge-count lines (states 2–5) and Wally's catching
+  (x 4, y 2) and the room doors open as their trainers are beaten
+  (see "Sequential rooms" below). The badge-count lines (states 2–5) and Wally's catching
   tutorial in the Gym (states 0–1) can no longer be reached; their
   scripts and texts are still in the file.
 - **Badge**: still the Balance Badge (`FLAG_BADGE05_GET`), so Surf keeps
@@ -480,7 +480,37 @@ Part of the story rework (point 4 in `roadmap.md`).
   `FLAG_HIDE_MAUVILLE_CITY_WATTSON` cleared), because Wattson is now
   battled after Norman.
 - Trainers and Norman's team: see `trainers.md` ("Petalburg Gym").
-- Gym map layout unchanged (vanilla rooms and doors).
+- **Sequential rooms** (Implemented – Untested) — **Modified**: in
+  vanilla the player picks one of two doors in most rooms and only has
+  to beat three of the seven trainers. Now every room is mandatory, in
+  this order: Lobby → Speed Room (Randall) → Accuracy Room (Mary) →
+  Confusion Room (Parker) → Defense Room (Alexia) → Recovery Room
+  (George) → Strength Room (Jody) → One-Hit KO Room (Berke) → Norman.
+  - Each room's door(s) open when its trainer is beaten (the lobby
+    doors once the Gym is ready, state 6), with the vanilla sliding
+    animation (`PetalburgGymSlideOpenRoomDoors`, unchanged).
+  - **Decoy doors**: the four rooms with two doors keep both, but one
+    is a decoy that warps the player back to where they came in: Lobby
+    right door (7, 105) → Gym entrance (4, 111); Speed Room left door
+    (1, 79) → (7, 85); Accuracy Room right door (7, 92) → (1, 98);
+    Defense Room left door (1, 53) → (1, 59).
+  - Real doors: Lobby left (1, 105) → Speed Room (7, 85); Speed Room
+    right (7, 79) → Accuracy Room (1, 98); Accuracy Room left (1, 92)
+    → Confusion Room (7, 46); Confusion Room (7, 40) → Defense Room
+    (1, 59); Defense Room right (7, 53) → Recovery Room (1, 72);
+    Recovery Room (1, 66) → Strength Room (7, 20); Strength Room
+    (7, 14) → One-Hit KO Room (1, 33); One-Hit KO Room (1, 27) →
+    Norman (7, 7). The way back out of each room returns to the real
+    door of the previous room (`warp_events` in `map.json`).
+  - Door signs no longer name the room behind them: every door only
+    asks "Do you want to go through?". Door scripts renamed after their
+    position (e.g. `PetalburgCity_Gym_EventScript_SpeedRoomRightDoor`).
+  - The entrance arches no longer reached (Defense Room right, Strength
+    Room left, One-Hit KO Room right, Norman's room left) stay closed;
+    they are only decoration.
+  - Gym guide's advice rewritten: every trainer must be beaten, and not
+    every door leads where you want to go.
+  - Map layout itself unchanged (vanilla rooms, no Porymap edits).
 
 ## Petalburg Woods and Deep Petalburg Woods
 
