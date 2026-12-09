@@ -1001,6 +1001,23 @@ Drawn in Porymap on top of the first version.
 - **Modified** — after the Knuckle Badge, Brawly says the badge allows
   using the HM move ROCK CLIMB outside of battle (was FLASH).
 
+## Route 104 (`Route104`)
+
+### Breakable rocks on the beach (Implemented – Untested)
+
+- **Added** — four Rock Smash rocks (`OBJ_EVENT_GFX_BREAKABLE_ROCK`,
+  `EventScript_RockSmash`, temporary flags `FLAG_TEMP_11`–`FLAG_TEMP_14`,
+  so they come back when the map is entered again) on the sand beach
+  south of Mr. Briney's Cottage: x 20, y 28; x 23, y 31; x 24, y 35;
+  x 24, y 40 (elevation 3). They were appended to the end of the
+  object list, so the existing local IDs are unchanged.
+- Placed on open sand, away from the trainers and hidden items; a
+  walkability check confirmed that every tile reachable before is
+  still reachable, so they block no path.
+- Smashing them can start a wild battle with Binacle (new Rock Smash
+  table, see `pokemon.md`). Rock Smash (HM06, Mauville City) works in
+  the field only with the Dynamo Badge, so they are for a later visit.
+
 ## Mr. Briney's Cottage (`Route104_MrBrineysHouse`)
 
 ### No more boat trips (Implemented – Untested)

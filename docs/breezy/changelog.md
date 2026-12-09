@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Pokémon — Added
+
+- Shellos (West Sea, 20%) and Pidgey (30%, replacing Oddish) on
+  Route 104 south (Lv. 5–6). See "Third pass" in `pokemon.md`.
+- Binacle on Route 104 (Rock Smash, 100%, Lv. 18–22), with four new
+  breakable rocks on the beach. See `pokemon.md` and `world.md`.
+
 ### Pokémon — Modified
 
 - Wild encounters, third pass (see "Third pass" in `pokemon.md`):

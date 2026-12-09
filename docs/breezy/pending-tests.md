@@ -20,7 +20,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Route 103: Hoppip, Farfetch'd, Slowpoke and Buizel (Lv. 2–4); no Lotad.
   - [ ] Rustboro Pond grass: Surskit, Oddish, Ducklett, Meowth and Skitty (Lv. 6–8); no Taillow.
   - [ ] Petalburg Woods: Wurmple, Caterpie, Sewaddle, Combee, Silcoon and Cascoon (Lv. 5–7).
-  - [ ] Route 104 south grass is Lv. 4–6 and Route 116 grass is Lv. 7–9.
+  - [ ] Route 104 south grass: Taillow, Pidgey, Wingull and Shellos (West Sea form), Lv. 4–6; no Oddish.
+  - [ ] Route 116 grass is Lv. 7–9.
+  - [ ] Route 104 beach: four breakable rocks (x 20 y 28, x 23 y 31, x 24 y 35, x 24 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
   - [ ] Deep Petalburg Woods tall grass now has encounters: Venipede, Spinarak and rare Beedrill (Lv. 13–16).
   - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
   - [ ] Route 121: Nuzleaf and Mightyena (Lv. 25–28), Mightyena more common at night.

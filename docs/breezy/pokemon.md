@@ -318,6 +318,8 @@ Neither was found in the wild before.
 - **Gloom** no longer found in the wild for now; obtainable by evolving
   Oddish (level 21). Removed from Routes 121 and 123 and from the Safari
   Zone. Vileplume and Bellossom are not found in the wild (unchanged).
+- Changed again: Oddish removed from Route 104 south; now only in
+  Rustboro Pond (former Route 104 north, 20%). See "Third pass".
 
 ### Budew and Roselia
 
@@ -543,6 +545,18 @@ for these locations come from other generations (all Generation I–VI).
   40% (was 60%), Swablu 40%, Kirlia 20%. Ralts is obtained by breeding
   Kirlia; Gardevoir and Gallade by evolving Kirlia. Wally's Ralts is
   unchanged.
+- **Route 104** (south): **Shellos** 20% (new, West Sea form,
+  `SPECIES_SHELLOS`, Lv. 5–6) in a Taillow slot (10%) and a Wingull slot
+  (10%): Taillow 30% (was 40%), Wingull 20% (was 30%). **Pidgey** 30%
+  (new) in Oddish's former slots (Lv. 5–6); Oddish removed there (30%),
+  it stays in Rustboro Pond. Shellos and Pidgey were not found in Hoenn
+  before; Gastrodon is obtained by evolving Shellos (level 30), Pidgeotto
+  and Pidgeot by evolving Pidgey.
+- **Binacle** on Route 104 (Rock Smash, all day, 100%, Lv. 18–22,
+  encounter rate 20, as Dwebble in Petalburg Woods). Route 104 had no
+  Rock Smash table before; four breakable rocks were added to the beach
+  for it (positions in `world.md`). Binacle was not found in Hoenn
+  before; Barbaracle is obtained by evolving it (level 39).
 - **Rustboro Pond** (former Route 104 north): grass levels raised by 2
   in every slot (Lv. 6–8, was Lv. 4–6). **Ducklett** 25% (new) in
   Taillow's former slots; Taillow removed there (25%). **Meowth** 15%
@@ -573,7 +587,8 @@ fishing redesign.
 | Route 101 | All day | Zigzagoon 20%, Sentret 20%, Lillipup 20%, Plusle 15%, Minun 15%, Farfetch'd 10% (Lv. 2–3) | Night table removed |
 | Route 102 | All day | Zigzagoon 35%, Lillipup 35%, Mareep 20%, Tauros 5%, Ponyta 5% (Lv. 4–5) | Night table removed |
 | Route 103 | All day | Hoppip 30%, Farfetch'd 30%, Slowpoke 20%, Buizel 20% (Lv. 2–4) | |
-| Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 4–6) | Levels raised by 1 (third pass) |
+| Route 104 (south) | All day | Taillow 30%, Pidgey 30%, Wingull 20%, Shellos 20% (Lv. 4–6) | |
+| Rock Smash, Route 104 (new) | All day | Binacle 100% (Lv. 18–22) | |
 | Rustboro Pond (former Route 104 north) | All day | Surskit 25%, Ducklett 25%, Oddish 20%, Meowth 15%, Skitty 15% (Lv. 6–8) | `gRustboroPond` |
 | Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
 | Petalburg Woods | All day | Wurmple 30%, Caterpie 20%, Sewaddle 20%, Combee 20%, Silcoon 5%, Cascoon 5% (Lv. 5–7) | |
