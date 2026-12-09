@@ -432,6 +432,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md` (retest after the early rival flags fix: before, he sent out a Lv. 2 Zigzagoon that could Dynamax).
   - [ ] After each battle the full party is back in the same order; experience, level-ups and evolutions of the chosen Pokémon are kept.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
+  - [ ] After a loss, retrying the same battle (both at once and after answering "No" and talking to Scott or Tucker again) starts the battle instead of showing the loss text again (retest after the trainer flag fix).
   - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
 - [ ] **Dynamax disabled** (`B_DYNAMAX_ENABLED = FALSE`) — in-game testing pending.
   - [ ] No Dynamax trigger appears in the player's move menu.

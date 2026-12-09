@@ -976,6 +976,7 @@ RustboroCity_EventScript_ScottChallengeRound1::
 	call RustboroCity_EventScript_ScottChallengeChooseParty
 	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottChallengeCancelled
 	call RustboroCity_EventScript_ScottChallengeReduceParty
+	cleartrainerflag TRAINER_TUCKER_RUSTBORO_1
 	trainerbattle_earlyrival TRAINER_TUCKER_RUSTBORO_1, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_TuckerDefeat1, RustboroCity_Text_TuckerVictory
 	goto RustboroCity_EventScript_ScottChallengeAfterBattle
 	end
@@ -990,6 +991,7 @@ RustboroCity_EventScript_ScottChallengeRound2::
 	call RustboroCity_EventScript_ScottChallengeChooseParty
 	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottChallengeCancelled
 	call RustboroCity_EventScript_ScottChallengeReduceParty
+	cleartrainerflag TRAINER_TUCKER_RUSTBORO_2
 	trainerbattle_earlyrival TRAINER_TUCKER_RUSTBORO_2, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_TuckerDefeat2, RustboroCity_Text_TuckerVictory
 	goto RustboroCity_EventScript_ScottChallengeAfterBattle
 	end
@@ -1004,6 +1006,7 @@ RustboroCity_EventScript_ScottChallengeRound3::
 	call RustboroCity_EventScript_ScottChallengeChooseParty
 	goto_if_eq VAR_RESULT, 0, RustboroCity_EventScript_ScottChallengeCancelled
 	call RustboroCity_EventScript_ScottChallengeReduceParty
+	cleartrainerflag TRAINER_TUCKER_RUSTBORO_3
 	trainerbattle_earlyrival TRAINER_TUCKER_RUSTBORO_3, RIVAL_BATTLE_HEAL_AFTER, RustboroCity_Text_TuckerDefeat3, RustboroCity_Text_TuckerVictory
 	goto RustboroCity_EventScript_ScottChallengeAfterBattle
 	end
@@ -1030,6 +1033,8 @@ RustboroCity_EventScript_ScottChallengeCancelled::
 	end
 
 @ trainerbattle_earlyrival sets VAR_RESULT to TRUE if the player lost.
+@ It also sets the trainer flag even after a loss, so each round clears its
+@ flag before the battle; otherwise a retry skips straight to this script.
 RustboroCity_EventScript_ScottChallengeAfterBattle::
 	copyvar VAR_TEMP_1, VAR_RESULT
 	setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SAVE_PARTY

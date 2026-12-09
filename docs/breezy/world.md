@@ -1154,7 +1154,10 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
 - **Losing**: no whiteout (`trainerbattle_earlyrival` with
   `RIVAL_BATTLE_HEAL_AFTER`): the party is healed, Scott encourages the
   player and offers to retry the same battle at once; "No" steps the
-  player back, and the battles already won are kept.
+  player back, and the battles already won are kept. Because
+  `trainerbattle_earlyrival` sets the trainer flag even after a loss,
+  each round runs `cleartrainerflag` on its Tucker trainer right before
+  the battle, so a retry (at once or later) always starts the battle.
 - **Reward**: after the third win, Tucker and Scott congratulate the
   player and Scott gives **TM100 Low Sweep**. Then they leave
   (`FLAG_HIDE_RUSTBORO_CITY_SCOTT_CHALLENGE` set,

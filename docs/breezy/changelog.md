@@ -12,6 +12,17 @@ Each entry includes:
 
 ---
 
+## 2026-12-09
+
+### World — Fixed
+
+- Scott's challenge (Rustboro City): after losing to Tucker, retrying
+  the same battle skipped it and showed the loss text again, blocking
+  progress. `trainerbattle_earlyrival` sets the trainer flag even when
+  the player loses; each round now clears its Tucker trainer flag right
+  before the battle. Also fixes saves already in that state. See
+  `world.md`.
+
 ## 2026-12-08
 
 ### Gameplay — Fixed
