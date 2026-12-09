@@ -171,6 +171,10 @@ RustboroCity_EventScript_Man2::
 	release
 	end
 
+@ Breezy Emerald: the scene starts on row y 25 (x 18-23), at the top of the
+@ central street, so it plays further from the Gym; the old triggers at
+@ x 23, y 20-24 stay as a fallback for a player who goes around by the west.
+@ VAR_0x8004 is not read by the scene, so the new triggers reuse Trigger0.
 RustboroCity_EventScript_StolenGoodsTrigger0::
 	lockall
 	setobjectxyperm LOCALID_RUSTBORO_DEVON_EMPLOYEE, 14, 21

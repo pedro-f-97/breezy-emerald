@@ -505,7 +505,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Team Aqua robbery before the Rustboro Gym** (new game required: trainer and system flags moved) — in-game testing pending.
   - [ ] Badges, Pokédex, running shoes and other system features work normally on a new game (the system flags moved from 0x860 to 0x880).
   - [ ] Three police officers stand at x 27, y 20 (blocking the Gym door), x 13, y 16 (next to Devon Corp.) and x 28, y 35 (next to the Pokémon School); the sprite and its colours look right; the Devon and School doors can still be entered.
-  - [ ] Walking across x 23, y 20–24 on the first visit plays the robbery scene (Grunt runs off, Devon employee chases him); the officers' lines change after it.
+  - [ ] The three officers are visible (they were invisible before the FRLG sprite fix).
+  - [ ] Walking north across x 18–23, y 25 on the first visit plays the robbery scene (Grunt runs off, Devon employee chases him), and the Grunt is on screen when he starts running; the officers' lines change after it.
+  - [ ] Going around by the west (x 7–8 street or the west edge) and then walking across x 23, y 20–24 still plays the scene once; it never plays twice.
   - [ ] Route 116: the Grunt at x 47, y 9 spots the player from x 47, y 10–12, battles (Remoraid Lv. 11, Wingull Lv. 12), then walks into the tunnel and does not come back; Mr. Briney's scene plays afterwards on x 47, y 9.
   - [ ] Rusturf Tunnel: the Grunt at x 5, y 7 spots the player on x 4, y 7 (on the way north) and battles (Seel, Tentacool, Qwilfish, Lv. 12–13); she does not block the path.
   - [ ] The Grunt holding Peeko has three Pokémon (Chinchou, Wingull Lv. 13, Carvanha Lv. 14); after his scene, both tunnel Grunts are gone.

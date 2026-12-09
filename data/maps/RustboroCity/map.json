@@ -464,6 +464,60 @@
     },
     {
       "type": "trigger",
+      "x": 18,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "0",
+      "script": "RustboroCity_EventScript_StolenGoodsTrigger0"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "0",
+      "script": "RustboroCity_EventScript_StolenGoodsTrigger0"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "0",
+      "script": "RustboroCity_EventScript_StolenGoodsTrigger0"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "0",
+      "script": "RustboroCity_EventScript_StolenGoodsTrigger0"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "0",
+      "script": "RustboroCity_EventScript_StolenGoodsTrigger0"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "0",
+      "script": "RustboroCity_EventScript_StolenGoodsTrigger0"
+    },
+    {
+      "type": "trigger",
       "x": 30,
       "y": 9,
       "elevation": 3,

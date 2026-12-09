@@ -1355,7 +1355,17 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
 
 - **Police** (new; `OBJ_EVENT_GFX_POLICEMAN`, the FRLG police officer
   sprite): three officers stand in Rustboro City from the start of the
-  game:
+  game. **Fixed**: they were invisible in game (they could still be
+  talked to), because pokeemerald-expansion only builds the FRLG
+  object graphics when `IS_FRLG` is set, so the Emerald build had no
+  graphics for `OBJ_EVENT_GFX_POLICEMAN`. The policeman's picture, frame
+  table, graphics info and pointer entry were moved out of the
+  `#if IS_FRLG` blocks (`src/data/object_events/object_event_graphics.h`,
+  `object_event_pic_tables.h`, `object_event_graphics_info.h`,
+  `object_event_graphics_info_pointers.h`), so the sprite is built in
+  both games; it uses the Emerald NPC blue palette
+  (`OBJ_EVENT_PAL_TAG_NPC_BLUE`). Rustboro City is the only non-FRLG map
+  that uses an FRLG-only sprite. Officers:
   - at the Gym door (x 27, y 20, facing south): he **blocks the door**
     (the only tile that leads to it). He says Team Aqua has been spotted
     in Rustboro and the Gym is closed while the police protect the
@@ -1374,8 +1384,15 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   which opens the Gym.
 - **Robbery**: the vanilla stolen goods scene (the Grunt runs off with
   the Devon Goods, the Devon employee chases him) now plays the first
-  time the player walks across x 23, y 20–24 (the only way to the Gym's
-  area) while `VAR_RUSTBORO_CITY_STATE` is 0, instead of 1 (set before
+  time the player walks across x 18–23, y 25 (the top of the central
+  street coming from the south, 6 new triggers; they reuse
+  `RustboroCity_EventScript_StolenGoodsTrigger0`, since the scene does
+  not depend on the trigger) while `VAR_RUSTBORO_CITY_STATE` is 0. The
+  original triggers at x 23, y 20–24 (the only way into the Gym's area,
+  right next to the Gym) are kept as a fallback: the city can also be
+  crossed by the x 7–8 street or the west edge (x 0–2), and a player
+  coming that way still sees the scene before reaching the Gym. The
+  scene used to start at state 1 (set before
   when Roxanne was beaten; `RustboroCity_Gym_EventScript_RoxanneDefeated`
   no longer changes the variable). The rest of the vanilla chain is
   unchanged: the employee asks for help (state 2–3), the player recovers

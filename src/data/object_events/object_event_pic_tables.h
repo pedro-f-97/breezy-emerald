@@ -1465,10 +1465,6 @@ static const struct SpriteFrameImage sPicTable_GreenVSSeekerBike[] = {
     overworld_ascending_frames(gObjectEventPic_GreenVSSeekerBike, 4, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_Policeman[] = {
-    overworld_ascending_frames(gObjectEventPic_Policeman, 2, 4),
-};
-
 static const struct SpriteFrameImage sPicTable_LittleBoyFrlg[] = {
     overworld_ascending_frames(gObjectEventPic_LittleBoyFrlg, 2, 2),
 };
@@ -2494,3 +2490,8 @@ static const struct SpriteFrameImage sPicTable_MomFrlg[] = {
 };
 
 #endif // IS_FRLG
+
+// Breezy Emerald: the policeman sprite is also built outside FRLG (Rustboro City police)
+static const struct SpriteFrameImage sPicTable_Policeman[] = {
+    overworld_ascending_frames(gObjectEventPic_Policeman, 2, 4),
+};
