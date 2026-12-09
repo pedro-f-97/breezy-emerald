@@ -14,6 +14,11 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Fixed (Petalburg Woods boulder collisions)
+
+- Three large boulders in Petalburg Woods that could be walked through now have
+  collision (12 tiles). Details in `world.md`.
+
 ### Trainers — Modified (Route 116 levels)
 
 - The ten Route 116 trainers raised to Lv. 12–13 (were 10–11) and the

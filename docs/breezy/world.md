@@ -859,6 +859,15 @@ the coordinates match those of the pond).
     y 29): the full width of the corridor between the south-east
     entrance and the Deep Petalburg Woods opening.
 
+### Petalburg Woods missing boulder collisions (Implemented – Untested)
+
+- **Fixed** in Porymap (`data/layouts/PetalburgWoods/map.bin`): three
+  large 2 × 2 boulders could be walked through. Their 12 tiles now have
+  collision: (32–33, 4–5), (34–35, 20–21) and (26–27, 28–29). Same
+  metatiles; elevation 3 → 0 with the collision. No other tile became
+  unreachable, no object stands on them, and the scripted scenes and
+  trainer lines of sight are not affected.
+
 ### Deep Petalburg Woods event (Implemented – Untested)
 
 Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
