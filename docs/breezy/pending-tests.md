@@ -44,6 +44,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
+- [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.
+  - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Wurmple 8), Devon scene Grunt (Poochyena 8, Carvanha 9), Eldon (Dwebble 7, Geodude 8), Tia & Nia (Plusle, Minun, Volbeat, Illumise, Lv. 8; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
+  - [ ] Rustboro Pond: Haley (Lotad 9, Shroomish 10), Winston (Meowth 9, Ponyta 10 @ Nugget), Gina & Mia (Lotad 9, Surskit 9), Ivan (Poliwag 9, Finneon 10).
+  - [ ] Moves, abilities and natures match `trainers.md`.
+  - [ ] Later (five badges): James's, Haley's and Winston's rematches show the new teams.
+
 - [ ] **Route 102 and Route 104 trainers** — in-game testing pending.
   - [ ] Route 102: Calvin (Lillipup 5, Poochyena 6), Rick (Spinarak 5, Venipede 6), Tiana (Hoppip 5, Marill 6), Allen (Taillow 5, Meowth 6).
   - [ ] Route 104: Cindy (Ducklett 7, Zigzagoon 8 @ Nugget), Billy (Surskit 7, Sewaddle 8), Darian (Krabby 7, Skrelp 8).

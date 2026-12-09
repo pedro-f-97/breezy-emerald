@@ -231,11 +231,26 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Poochyena
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Quick Feet
+Adamant Nature
+- Tackle
+- Howl
+- Sand Attack
+
+Carvanha
 Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Rough Skin
+Adamant Nature
+- Aqua Jet
+- Poison Fang
+- Leer
+- Focus Energy
 
 === TRAINER_MARCEL ===
 Name: MARCEL
@@ -2724,11 +2739,27 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Zigzagoon @ Nugget
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Meowth
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Technician
+Jolly Nature
+- Fake Out
+- Feint
+- Scratch
+- Growl
+
+Ponyta @ Nugget
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Flash Fire
+Jolly Nature
+- Ember
+- Tackle
+- Tail Whip
+- Growl
 
 === TRAINER_MOLLIE ===
 Name: MOLLIE
@@ -2769,11 +2800,27 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Linoone @ Nugget
+Persian
+Level: 26
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Technician
+Jolly Nature
+- Fake Out
+- Bite
+- Pay Day
+- Assurance
+
+Rapidash @ Nugget
 Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Flash Fire
+Jolly Nature
+- Flame Wheel
+- Flame Charge
+- Smart Strike
+- Agility
 
 === TRAINER_WINSTON_3 ===
 Name: WINSTON
@@ -2783,11 +2830,37 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Linoone @ Nugget
+Persian
+Level: 29
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Technician
+Jolly Nature
+- Fake Out
+- Bite
+- Pay Day
+- Assurance
+
+Furfrou
+Level: 29
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Fur Coat
+Adamant Nature
+- Headbutt
+- Bite
+- Baby-Doll Eyes
+- Tail Whip
+
+Rapidash @ Nugget
 Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Flash Fire
+Jolly Nature
+- Flame Wheel
+- Stomp
+- Smart Strike
+- Agility
 
 === TRAINER_WINSTON_4 ===
 Name: WINSTON
@@ -2797,11 +2870,37 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Linoone @ Nugget
+Persian
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Technician
+Jolly Nature
+- Fake Out
+- Fury Swipes
+- Bite
+- Taunt
+
+Furfrou
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Fur Coat
+Adamant Nature
+- Retaliate
+- Headbutt
+- Bite
+- Baby-Doll Eyes
+
+Rapidash @ Nugget
 Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Flash Fire
+Jolly Nature
+- Flame Wheel
+- Stomp
+- Smart Strike
+- Agility
 
 === TRAINER_WINSTON_5 ===
 Name: WINSTON
@@ -2811,15 +2910,37 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Linoone @ Nugget
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Persian
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Technician
+Jolly Nature
+- Fake Out
 - Fury Swipes
-- Mud Sport
-- Odor Sleuth
-- Sand Attack
+- Bite
+- Taunt
+
+Furfrou
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Fur Coat
+Adamant Nature
+- Take Down
+- Retaliate
+- Bite
+- Baby-Doll Eyes
+
+Rapidash @ Nugget
+Level: 36
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Flash Fire
+Jolly Nature
+- Flame Wheel
+- Stomp
+- Smart Strike
+- Agility
 
 === TRAINER_STEVE_1 ===
 Name: STEVE
@@ -3270,15 +3391,26 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Wurmple
+Dwebble
 Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Sturdy
+Impish Nature
+- Fury Cutter
+- Sand Attack
+- Withdraw
 
-Combee
+Geodude
 Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Sturdy
+Adamant Nature
+- Tackle
+- Defense Curl
+- Rock Polish
+- Mud-Slap
 
 === TRAINER_CHAD ===
 Name: CHAD
@@ -6681,19 +6813,24 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Magikarp
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Poliwag
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Water Absorb
+Modest Nature
+- Water Gun
+- Hypnosis
+- Pound
 
-Magikarp
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Magikarp
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Finneon
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swift Swim
+Timid Nature
+- Water Gun
+- Pound
 
 === TRAINER_CLAUDE ===
 Name: CLAUDE
@@ -9170,15 +9307,26 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
-
-Seedot
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+AI: Basic Trainer
 
 Lotad
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Own Tempo
+Modest Nature
+- Water Gun
+- Absorb
+- Mist
+- Astonish
+
+Surskit
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swift Swim
+Timid Nature
+- Water Gun
+- Quick Attack
+- Sweet Scent
 
 === TRAINER_MIU_AND_YUKI ===
 Name: MIU & YUKI
@@ -9204,7 +9352,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Barboach
 Level: 9
@@ -9231,7 +9379,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer
 
 Hoppip
 Level: 10
@@ -10890,15 +11038,27 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Poochyena
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Quick Feet
+Adamant Nature
+- Bite
+- Tackle
+- Howl
+- Sand Attack
 
 Carvanha
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Rough Skin
+Adamant Nature
+- Aqua Jet
+- Poison Fang
+- Scary Face
+- Focus Energy
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
 Name: GRUNT
@@ -11551,15 +11711,27 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Lotad
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 9
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swift Swim
+Modest Nature
+- Water Gun
+- Absorb
+- Astonish
+- Growl
 
 Shroomish
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Effect Spore
+Careful Nature
+- Tackle
+- Absorb
+- Stun Spore
+- Leech Seed
 
 === TRAINER_JANICE ===
 Name: JANICE
@@ -11602,15 +11774,27 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Lombre
 Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Swift Swim
+Modest Nature
+- Bubble Beam
+- Mega Drain
+- Fake Out
+- Knock Off
 
-Shroomish
-Level: 26
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Breloom
+Level: 27
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Technician
+Adamant Nature
+- Mach Punch
+- Headbutt
+- Stun Spore
+- Mega Drain
 
 === TRAINER_HALEY_3 ===
 Name: HALEY
@@ -11619,15 +11803,37 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Swellow
+Level: 28
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Quick Attack
+- Pluck
+- Double Team
 
 Lombre
 Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Swift Swim
+Modest Nature
+- Bubble Beam
+- Mega Drain
+- Fake Out
+- Knock Off
 
 Breloom
-Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Level: 30
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Technician
+Adamant Nature
+- Force Palm
+- Mach Punch
+- Stun Spore
+- Mega Drain
 
 === TRAINER_HALEY_4 ===
 Name: HALEY
@@ -11636,15 +11842,37 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Lombre
+Swellow
+Level: 31
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Quick Attack
+- Pluck
+- Double Team
+
+Ludicolo
 Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Swift Swim
+Modest Nature
+- Bubble Beam
+- Energy Ball
+- Fake Out
+- Rain Dance
 
 Breloom
-Level: 32
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Level: 33
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Technician
+Adamant Nature
+- Force Palm
+- Mach Punch
+- Stun Spore
+- Mega Drain
 
 === TRAINER_HALEY_5 ===
 Name: HALEY
@@ -11653,19 +11881,37 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Swellow
 Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Guts
+Jolly Nature
+- Brave Bird
+- Aerial Ace
+- Quick Attack
+- Agility
 
-Lombre
+Ludicolo
 Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Swift Swim
+Modest Nature
+- Bubble Beam
+- Energy Ball
+- Fake Out
+- Rain Dance
 
 Breloom
-Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Technician
+Adamant Nature
+- Mach Punch
+- Force Palm
+- Spore
+- Mega Drain
 
 === TRAINER_SALLY ===
 Name: SALLY
@@ -11765,23 +12011,32 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Caterpie
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Shield Dust
+Adamant Nature
+- Tackle
+- String Shot
+
+Weedle
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Shield Dust
+Adamant Nature
+- Poison Sting
+- String Shot
 
 Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Shield Dust
+Adamant Nature
+- Tackle
+- Poison Sting
+- String Shot
 
 === TRAINER_JOSE ===
 Name: JOSE
@@ -11854,15 +12109,25 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Nincada
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Compound Eyes
+Adamant Nature
+- Scratch
+- Sand Attack
+- Harden
 
-Nincada
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wurmple
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Shield Dust
+Adamant Nature
+- Tackle
+- Poison Sting
+- String Shot
 
 === TRAINER_JAMES_2 ===
 Name: JAMES
@@ -11871,11 +12136,27 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Dustox
+Level: 26
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Shield Dust
+Bold Nature
+- Psybeam
+- Venoshock
+- Moonlight
+- Poison Powder
 
 Ninjask
 Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Speed Boost
+Jolly Nature
+- Aerial Ace
+- Fury Cutter
+- Dig
+- Double Team
 
 === TRAINER_JAMES_3 ===
 Name: JAMES
@@ -11884,15 +12165,37 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Masquerain
+Level: 28
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Intimidate
+Modest Nature
+- Air Cutter
+- Water Gun
+- Stun Spore
+- Scary Face
 
 Dustox
 Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Shield Dust
+Bold Nature
+- Psybeam
+- Venoshock
+- Moonlight
+- Light Screen
 
 Ninjask
 Level: 29
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Speed Boost
+Jolly Nature
+- Bug Bite
+- Aerial Ace
+- Dig
+- Double Team
 
 === TRAINER_JAMES_4 ===
 Name: JAMES
@@ -11901,19 +12204,37 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Surskit
+Masquerain
 Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Intimidate
+Modest Nature
+- Air Cutter
+- Water Gun
+- Stun Spore
+- Scary Face
 
 Dustox
 Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Shield Dust
+Bold Nature
+- Psybeam
+- Venoshock
+- Moonlight
+- Light Screen
 
 Ninjask
-Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Speed Boost
+Jolly Nature
+- Bug Bite
+- Aerial Ace
+- Dig
+- Double Team
 
 === TRAINER_JAMES_5 ===
 Name: JAMES
@@ -11922,23 +12243,47 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Surskit
+Masquerain
 Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Ninjask
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Intimidate
+Modest Nature
+- Air Slash
+- Stun Spore
+- Scary Face
+- Quick Attack
 
 Dustox
 Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Shield Dust
+Bold Nature
+- Psybeam
+- Venoshock
+- Toxic
+- Moonlight
+
+Shedinja
+Level: 32
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Wonder Guard
+Adamant Nature
+- Shadow Sneak
+- Shadow Claw
+- Confuse Ray
+- Grudge
 
 Ninjask
-Level: 33
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Level: 34
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Speed Boost
+Jolly Nature
+- Bug Bite
+- Aerial Ace
+- Dig
+- Double Team
 
 === TRAINER_BRICE ===
 Name: BRICE
@@ -17421,7 +17766,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Oddish
 Level: 8
@@ -17448,7 +17793,7 @@ Pic: Twins
 Gender: Female
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer
 
 Plusle
 Level: 8
@@ -17467,6 +17812,24 @@ Ability: Minus
 - Thunder Wave
 - Helping Hand
 - Quick Attack
+
+Volbeat
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swarm
+Bold Nature
+- Tackle
+- Double Team
+- Confuse Ray
+
+Illumise
+Level: 8
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Tinted Lens
+Calm Nature
+- Tackle
+- Play Nice
+- Sweet Scent
 
 === TRAINER_WALLY_PETALBURG ===
 Name: WALLY

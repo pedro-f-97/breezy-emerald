@@ -14,6 +14,20 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Petalburg Woods and Rustboro Pond)
+
+- Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James
+  (Nincada 8, Wurmple 8) and the Devon scene Grunt (Poochyena 8,
+  Carvanha 9), IVs 8; Hiker Eldon now Dwebble 7 and Geodude 8; Twins
+  Tia & Nia gain Volbeat and Illumise; the Deep Woods opening Grunt gets
+  hand-picked moves.
+- Rustboro Pond: Haley (Lotad 9, Shroomish 10), Winston (Meowth 9,
+  Ponyta 10 @ Nugget), Gina & Mia (Lotad 9, Surskit 9), Ivan (Poliwag 9,
+  Finneon 10), IVs 10.
+- James's, Haley's and Winston's rematches widened (vanilla levels
+  kept). Every trainer in both places now uses AI "Basic Trainer" (see
+  `trainers.md`).
+
 ### Trainers — Modified (Routes 102 and 104)
 
 - Route 102 (Calvin, Rick, Tiana, Allen): two Pokémon each, Lv. 5–6,

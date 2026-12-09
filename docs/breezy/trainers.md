@@ -220,17 +220,16 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   (ID 568, renamed), so no new trainer slot is used. Its old team
   (female Team Magma grunt with Wailmer and Zubat, Lv. 31) was replaced.
 - **Class / sprite**: Team Aqua, Aqua Grunt M, Aqua music. Single
-  battle, AI "Check Bad Move" (as the vanilla Petalburg Woods grunt),
-  no held items.
-- **Team (provisional)**:
+  battle, AI "Basic Trainer" (was "Check Bad Move"), no held items.
+- **Team** (moves chosen by hand, level-up moves at or below Lv. 13):
 
-| Pokémon | Level | IVs | Moves |
-|---|---|---|---|
-| Poochyena | 13 | 8 in every stat | Default level-up moves |
-| Carvanha | 13 | 8 in every stat | Default level-up moves |
+| Pokémon | Level | IVs | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Poochyena | 13 | 8 in every stat | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Carvanha | 13 | 8 in every stat | Rough Skin | Adamant | Aqua Jet, Poison Fang, Scary Face, Focus Energy |
 
-- For comparison: Roxanne's Geodude is Lv. 12; the vanilla Petalburg
-  Woods grunt has a Lv. 9 Poochyena.
+- For comparison: Roxanne's Geodude is Lv. 12; the Grunt of the Devon
+  researcher scene has Poochyena 8 and Carvanha 9.
 
 ### Hiker Eldon (`TRAINER_ELDON`) — Added (Implemented – Untested)
 
@@ -243,21 +242,23 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   renamed to `TRAINER_ELDON`), so no new trainer slot is used. Its old
   team (Swimmer M with Tentacool, Wingull and Tentacruel, Lv. 33) was
   replaced.
-- **Class / sprite**: Hiker, Hiker music. Single battle, AI "Check Bad
-  Move", no held items.
-- **Team** (Petalburg Woods species):
+- **Class / sprite**: Hiker, Hiker music. Single battle, AI "Basic
+  Trainer", no held items.
+- **Team** — Modified: Rock-type, fitting a Hiker (was Wurmple 7 and
+  Combee 8, IVs 0, default moves). Dwebble is found by smashing rocks in
+  Petalburg Woods. Mud-Slap is a TM move (Geodude learns no Rock or
+  Ground move by level-up at Lv. 8); the other moves are level-up moves.
 
-| Pokémon | Level | IVs | Moves |
-|---|---|---|---|
-| Wurmple | 7 | 0 in every stat | Default level-up moves (Tackle, String Shot, Poison Sting) |
-| Combee | 8 | 0 in every stat | Default level-up moves (Gust, Sweet Scent, Bug Bite, Struggle Bug) |
+| Pokémon | Level | IVs | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Dwebble | 7 | 8 in every stat | Sturdy | Impish | Fury Cutter, Sand Attack, Withdraw |
+| Geodude | 8 | 8 in every stat | Sturdy | Adamant | Tackle, Defense Curl, Rock Polish, Mud-Slap |
 
 - **After the battle**: right after winning, and whenever the player
   talks to him later, he says that Pokémon can cut the small trees and
   that the Cutter in Rustboro City gives HM Cut.
-- For comparison: the other Petalburg Woods trainers are Bug Catcher
-  Lyle (three Wurmple, Lv. 3) and Bug Catcher James (two Nincada,
-  Lv. 6).
+- For comparison: Bug Catcher Lyle (Lv. 7–8) and Bug Catcher James
+  (Lv. 8), see below.
 
 ### Picnicker Hazel (`TRAINER_HAZEL`) and Twins Tia & Nia (`TRAINER_TIA_AND_NIA`) — Added (Implemented – Untested)
 
@@ -268,7 +269,8 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
 - **Picnicker Hazel**: Petalburg Woods, x 32, y 29, facing east,
   sight 3; on the only path between the south-east entrance and the
   Deep Petalburg Woods opening. Picnicker sprite, Girl encounter music,
-  single battle, AI "Check Bad Move", no held items.
+  single battle, AI "Basic Trainer" (was "Check Bad Move"), no held
+  items.
 
 | Pokémon | Level | Ability | IVs | Moves |
 |---|---|---|---|---|
@@ -278,23 +280,62 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
 - **Twins Tia & Nia**: Petalburg Woods, x 12 and x 13, y 24 (two
   `OBJ_EVENT_GFX_TWIN` objects sharing one script), both facing south,
   sight 3; on every path from the south-west entrance to the north
-  exit. Twins sprite and music, double battle, AI "Check Bad Move", no
-  held items.
+  exit. Twins sprite and music, double battle, AI "Basic Trainer" (was
+  "Check Bad Move"), no held items. Four Pokémon (Volbeat and Illumise
+  added, one more for each twin; another matching pair).
 
-| Pokémon | Level | Ability | IVs | Moves |
-|---|---|---|---|---|
-| Plusle | 8 | Plus | 10 in every stat | Spark, Nuzzle, Helping Hand, Quick Attack |
-| Minun | 8 | Minus | 10 in every stat | Spark, Thunder Wave, Helping Hand, Quick Attack |
+| Pokémon | Level | Ability | IVs | Nature | Moves |
+|---|---|---|---|---|---|
+| Plusle | 8 | Plus | 10 in every stat | — | Spark, Nuzzle, Helping Hand, Quick Attack |
+| Minun | 8 | Minus | 10 in every stat | — | Spark, Thunder Wave, Helping Hand, Quick Attack |
+| Volbeat | 8 | Swarm | 10 in every stat | Bold | Tackle, Double Team, Confuse Ray |
+| Illumise | 8 | Tinted Lens | 10 in every stat | Calm | Tackle, Play Nice, Sweet Scent |
 
 - Species come from the surrounding areas: Oddish (Route 104, Rustboro
-  Pond), Skitty (Rustboro Pond), Plusle and Minun (Route 101).
+  Pond), Skitty (Rustboro Pond), Plusle and Minun (Route 101); Volbeat
+  and Illumise are not found in the wild nearby.
 - All moves are level-up moves at or below the Pokémon's level
   (Oddish: Absorb 1, Growth 1, Acid 4, Sweet Scent 8; Skitty: Fake Out 1,
   Growl 1, Tail Whip 1, Tackle 4, Sing 7; Plusle and Minun: Nuzzle 1,
-  Quick Attack 1, Thunder Wave 1, Helping Hand 4, Spark 7).
-- Levels sit between the other Petalburg Woods trainers (Lyle Lv. 3,
-  James Lv. 6, Eldon Lv. 7–8) and Roxanne (Lv. 12–15). Not registered
-  for Match Call, no rematches.
+  Quick Attack 1, Thunder Wave 1, Helping Hand 4, Spark 7; Volbeat:
+  Tackle 1, Double Team 5, Confuse Ray 8; Illumise: Tackle 1, Play
+  Nice 1, Sweet Scent 5).
+- Levels sit between the other Petalburg Woods trainers (Lv. 7–9) and
+  Roxanne (Lv. 12–13). Not registered for Match Call, no rematches.
+
+### Vanilla Petalburg Woods trainers (`TRAINER_LYLE`, `TRAINER_JAMES_1`–`_5`, `TRAINER_GRUNT_PETALBURG_WOODS`) — Modified (Implemented – Untested)
+
+Lv. 7–9 (were Lv. 3–9), IVs 8 (were 0), AI "Basic Trainer" (was "Check
+Bad Move"). Moves are level-up moves at or below each level (level 1
+moves included in the rematches).
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Bug Catcher Lyle | Caterpie | 7 | Shield Dust | Adamant | Tackle, String Shot |
+| | Weedle | 7 | Shield Dust | Adamant | Poison Sting, String Shot |
+| | Wurmple | 8 | Shield Dust | Adamant | Tackle, Poison Sting, String Shot |
+| Bug Catcher James | Nincada | 8 | Compound Eyes | Adamant | Scratch, Sand Attack, Harden |
+| | Wurmple | 8 | Shield Dust | Adamant | Tackle, Poison Sting, String Shot |
+| Team Aqua Grunt (Devon researcher scene) | Poochyena | 8 | Quick Feet | Adamant | Tackle, Howl, Sand Attack |
+| | Carvanha | 9 | Rough Skin | Adamant | Aqua Jet, Poison Fang, Leer, Focus Energy |
+
+Vanilla teams: Lyle Wurmple 3 ×4; James Nincada 6 ×2; Grunt Poochyena 9.
+Weedle is not found in the wild nearby (Beedrill is, in Deep Petalburg
+Woods).
+
+**James's rematches** (rematches start after five badges, levels kept
+from vanilla). Dustox: Shield Dust, Bold. Ninjask: Speed Boost, Jolly.
+Masquerain: Intimidate, Modest. Shedinja: Wonder Guard, Adamant.
+
+| Entry | IVs | Team |
+|---|---|---|
+| `_2` | 12 | Dustox 26 (Psybeam, Venoshock, Moonlight, Poison Powder), Ninjask 27 (Aerial Ace, Fury Cutter, Dig, Double Team) |
+| `_3` | 15 | Masquerain 28 (Air Cutter, Water Gun, Stun Spore, Scary Face), Dustox 29 (Psybeam, Venoshock, Moonlight, Light Screen), Ninjask 29 (Bug Bite, Aerial Ace, Dig, Double Team) |
+| `_4` | 18 | As `_3`, Lv. 31, 31 and 32 |
+| `_5` | 21 | Masquerain 33 (Air Slash, Stun Spore, Scary Face, Quick Attack), Dustox 33 (Psybeam, Venoshock, Toxic, Moonlight), Shedinja 32 (Shadow Sneak, Shadow Claw, Confuse Ray, Grudge), Ninjask 34 (as `_3`) |
+
+Vanilla rematches: Ninjask 27; Dustox 29, Ninjask 29; Surskit 31, Dustox
+31, Ninjask 31; Surskit 33, Ninjask 33, Dustox 33, Ninjask 33.
 
 ## Deep Petalburg Woods
 
@@ -367,9 +408,44 @@ Default moves were read from the Generation IX level-up learnsets
 
 ## Rustboro Pond
 
-The vanilla trainers moved here from Route 104 (Haley, Winston, Gina &
-Mia, Ivan) keep their vanilla teams. Map positions: "Rustboro Pond" in
-`world.md`.
+Map positions: "Rustboro Pond" in `world.md`. All trainers here use AI
+"Basic Trainer" (were "Check Bad Move").
+
+### Vanilla trainers moved from Route 104 (`TRAINER_HALEY_1`–`_5`, `TRAINER_WINSTON_1`–`_5`, `TRAINER_GINA_AND_MIA_1`, `TRAINER_IVAN`) — Modified (Implemented – Untested)
+
+Lv. 9–10 (were Lv. 5–7), IVs 10 (were 0), as Barrett and Ivy & Owen.
+Moves are level-up moves at or below each level (level 1 moves included
+in the rematches).
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Lass Haley | Lotad | 9 | Swift Swim | Modest | Water Gun, Absorb, Astonish, Growl |
+| | Shroomish | 10 | Effect Spore | Careful | Tackle, Absorb, Stun Spore, Leech Seed |
+| Rich Boy Winston | Meowth | 9 | Technician | Jolly | Fake Out, Feint, Scratch, Growl |
+| | Ponyta @ Nugget | 10 | Flash Fire | Jolly | Ember, Tackle, Tail Whip, Growl |
+| Twins Gina & Mia (double) | Lotad | 9 | Own Tempo | Modest | Water Gun, Absorb, Mist, Astonish |
+| | Surskit | 9 | Swift Swim | Timid | Water Gun, Quick Attack, Sweet Scent |
+| Fisherman Ivan | Poliwag | 9 | Water Absorb | Modest | Water Gun, Hypnosis, Pound |
+| | Finneon | 10 | Swift Swim | Timid | Water Gun, Pound |
+
+Vanilla teams: Haley Lotad 6, Shroomish 6; Winston Zigzagoon 7 @ Nugget;
+Gina & Mia Seedot 6, Lotad 6; Ivan Magikarp 5, 6, 7.
+
+**Rematches** (start after five badges, levels kept from vanilla, IVs
+12, 15, 18 and 21). Haley: Lombre and Ludicolo Swift Swim, Modest;
+Breloom Technician, Adamant; Swellow Guts, Jolly. Winston: Persian
+Technician, Jolly; Furfrou Fur Coat, Adamant; Rapidash Flash Fire,
+Jolly, holding the Nugget.
+
+| Entry | Haley | Winston |
+|---|---|---|
+| `_2` | Lombre 26 (Bubble Beam, Mega Drain, Fake Out, Knock Off), Breloom 27 (Mach Punch, Headbutt, Stun Spore, Mega Drain) | Persian 26 (Fake Out, Bite, Pay Day, Assurance), Rapidash 27 (Flame Wheel, Flame Charge, Smart Strike, Agility) |
+| `_3` | Swellow 28 (Aerial Ace, Quick Attack, Pluck, Double Team), Lombre 29 (as `_2`), Breloom 30 (Force Palm, Mach Punch, Stun Spore, Mega Drain) | Persian 29 (as `_2`), Furfrou 29 (Headbutt, Bite, Baby-Doll Eyes, Tail Whip), Rapidash 30 (Flame Wheel, Stomp, Smart Strike, Agility) |
+| `_4` | Swellow 31 (as `_3`), Ludicolo 32 (Bubble Beam, Energy Ball, Fake Out, Rain Dance), Breloom 33 (as `_3`) | Persian 32 (Fake Out, Fury Swipes, Bite, Taunt), Furfrou 32 (Retaliate, Headbutt, Bite, Baby-Doll Eyes), Rapidash 33 (as `_3`) |
+| `_5` | Swellow 34 (Brave Bird, Aerial Ace, Quick Attack, Agility), Ludicolo 34 (as `_4`), Breloom 35 (Mach Punch, Force Palm, Spore, Mega Drain) | Persian 35 (as `_4`), Furfrou 35 (Take Down, Retaliate, Bite, Baby-Doll Eyes), Rapidash 36 (as `_3`) |
+
+Vanilla rematches: Haley Lombre and Shroomish/Breloom Lv. 26–32, plus
+Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
 
 ### Fisherman Barrett and Young Couple Ivy & Owen — Added (Implemented – Untested)
 
@@ -379,9 +455,10 @@ Mia, Ivan) keep their vanilla teams. Map positions: "Rustboro Pond" in
   `TRAINER_IVY_AND_OWEN`. Their old teams (Twins: Plusle and Minun
   Lv. 9; Duskull and Shroomish Lv. 10) were replaced. No new trainer
   slot is used.
-- AI "Check Bad Move", IVs 10 in every stat, no held items, no natures
-  set. Moves are level-up moves at or below each level.
-- Levels sit between the Petalburg Woods trainers (Lv. 3–8) and the
+- AI "Basic Trainer" (was "Check Bad Move"), IVs 10 in every stat, no
+  held items, no natures set. Moves are level-up moves at or below each
+  level.
+- Levels sit between the Petalburg Woods trainers (Lv. 7–9) and the
   Rustboro Gym trainers (Lv. 10–12).
 
 | Trainer | Class / battle | Pokémon (level, ability: moves) |
