@@ -358,12 +358,12 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_SLOWPOKE"
+                "species": "SPECIES_PSYDUCK"
               },
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_BUIZEL"
+                "species": "SPECIES_PSYDUCK"
               }
             ]
           },

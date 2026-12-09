@@ -167,6 +167,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Route 103 Psyduck surf blocker** — in-game testing pending.
+  - [ ] Nine Psyducks show on the west beach (positions in `world.md`) with correct sprites.
+  - [ ] With Surf usable, the sea cannot be entered from the west beach, and surfing from the east side cannot land on it.
+  - [ ] Talking to a Psyduck plays its cry and shows the headache message; without the Soothing Tea nothing else happens.
+  - [ ] The old woman at (44, 7) on the east side gives the Soothing Tea once, then reminds the player; after the Psyducks are cured she thanks the player.
+  - [ ] With the Soothing Tea, answering yes removes the item and all nine Psyducks; they stay gone after leaving and coming back.
+  - [ ] Wild Psyduck (Lv. 4) can appear, rarely, in the Route 103 grass.
+  - [ ] The Soothing Tea shows in the Key Items pocket with the Tea icon and its description.
 - [ ] **Route 116 trainer levels** — in-game testing pending.
   - [ ] The ten Route 116 trainers have Lv. 12–13 Pokémon with the moves listed in `trainers.md`; the Grunt at the Rusturf Tunnel door has Remoraid 13 (with Psybeam) and Wingull 14.
   - [ ] The difficulty fits between the Route 116 wild Pokémon (Lv. 8–11) and the Rustboro Gym (Lv. 13–15).

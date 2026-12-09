@@ -1004,6 +1004,9 @@ enum __attribute__((packed)) Item
     ITEM_TM299 = 868,
     ITEM_TM300 = 869,
 
+    // Breezy Emerald: new key items.
+    ITEM_SOOTHING_TEA = 870,
+
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,
 

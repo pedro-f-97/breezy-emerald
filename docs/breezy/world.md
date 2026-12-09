@@ -480,7 +480,49 @@ belong to the Norman and Wally part of the story rework, still planned
   stay clear; the tiles it lands on after jumping the ledge ((9, 6) or
   (10, 6), then down) are now tall grass, which does not affect the
   scene. Surfing east can still start at (21, 10)–(22, 12) (see "Early
-  Surf Blockers" in `roadmap.md`).
+  Surf Blockers" in `roadmap.md`); now blocked by the Psyducks below.
+
+### Psyducks with headaches (surf blocker) (Implemented – Untested)
+
+- **Added**: nine Psyducks (`OBJ_EVENT_GFX_SPECIES(PSYDUCK)`, local IDs
+  `LOCALID_ROUTE103_PSYDUCK_1`–`_9`, elevation 3) on the west beach,
+  so the sea cannot be surfed from Oldale Town's side of the route to
+  the east part and Route 110 (or the other way round), even after
+  Surf is unlocked by Norman's badge.
+  - Blockers, on every land tile next to the west side of the sea:
+    (21, 8) facing west, (21, 9) facing south, (21, 10) facing west,
+    (21, 11) facing north, (22, 12) facing west.
+  - For the look of a group, only on their own tiles (no other tile
+    becomes unreachable): (20, 8) facing east, (21, 12) facing south,
+    (22, 13) facing north, (19, 10) facing south.
+  - Wild Psyducks are also found, rarely, in the Route 103 grass
+    (see `pokemon.md`).
+- **Talking to any of them** (`Route103_EventScript_Psyduck`): Psyduck
+  cry and a message saying it holds its head in pain and won't move.
+  If the player has the **Soothing Tea** key item, they are asked to
+  give it; on yes the Soothing Tea is taken, the screen fades, all nine
+  Psyducks are removed and `FLAG_HIDE_ROUTE_103_PSYDUCKS` (0x497,
+  former `FLAG_UNUSED_0x497`) is set, so they stay gone. No reward.
+- **Soothing Tea** (`ITEM_SOOTHING_TEA`, 870, new; given by the old
+  woman below): key item, price 0,
+  cannot be used from the bag, Tea icon (`gItemIcon_Tea`); description
+  "A soothing herbal tea said to ease even bad headaches."
+- **Old woman** (added) at (44, 7), the tip of the sand spit on the
+  east side, facing west across the sea
+  (`Route103_EventScript_OldWoman`, `OBJ_EVENT_GFX_OLD_WOMAN`). She
+  brewed a Soothing Tea for the Psyducks' headaches, but they swam
+  across the sea and she cannot follow, so she asks the player to give
+  it to them and gives the **Soothing Tea** (`FLAG_RECEIVED_SOOTHING_TEA`,
+  0x498, former `FLAG_UNUSED_0x498`). Afterwards she reminds the player
+  where they are; once they are cured she thanks the player. The east
+  side of Route 103 can only be reached on foot from Route 110, so the
+  blocker can only be removed after reaching Route 110 (when that
+  happens in the progression is not yet decided).
+- Checked: with the Psyducks in place, no water tile can be entered
+  from the land reached from Oldale Town; nothing else on the west part
+  becomes unreachable; the old woman blocks no path. The Man at
+  (49, 12) still says crossing the sea
+  is a shortcut to Oldale Town, which is only true once they are gone.
 
 ## Petalburg City
 

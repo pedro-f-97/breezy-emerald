@@ -198,6 +198,58 @@ Route103_EventScript_Boy::
 	msgbox Route103_Text_ShouldHaveBroughtPotion, MSGBOX_NPC
 	end
 
+@ Breezy Emerald: Psyducks with headaches block the west beach, so the
+@ sea cannot be surfed to or from Oldale Town's side until they are cured.
+Route103_EventScript_Psyduck::
+	lock
+	faceplayer
+	playmoncry SPECIES_PSYDUCK, CRY_MODE_NORMAL
+	msgbox Route103_Text_PsyduckHeadache, MSGBOX_DEFAULT
+	waitmoncry
+	checkitem ITEM_SOOTHING_TEA
+	goto_if_eq VAR_RESULT, FALSE, Route103_EventScript_PsyduckEnd
+	msgbox Route103_Text_GiveSoothingTea, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route103_EventScript_PsyduckEnd
+	removeitem ITEM_SOOTHING_TEA
+	msgbox Route103_Text_PsyducksDrankTea, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_ROUTE_103_PSYDUCKS
+	removeobject LOCALID_ROUTE103_PSYDUCK_1
+	removeobject LOCALID_ROUTE103_PSYDUCK_2
+	removeobject LOCALID_ROUTE103_PSYDUCK_3
+	removeobject LOCALID_ROUTE103_PSYDUCK_4
+	removeobject LOCALID_ROUTE103_PSYDUCK_5
+	removeobject LOCALID_ROUTE103_PSYDUCK_6
+	removeobject LOCALID_ROUTE103_PSYDUCK_7
+	removeobject LOCALID_ROUTE103_PSYDUCK_8
+	removeobject LOCALID_ROUTE103_PSYDUCK_9
+	fadescreen FADE_FROM_BLACK
+	msgbox Route103_Text_PsyducksSwamAway, MSGBOX_DEFAULT
+Route103_EventScript_PsyduckEnd::
+	release
+	end
+
+@ Breezy Emerald: gives the Soothing Tea for the Psyducks on the west beach.
+Route103_EventScript_OldWoman::
+	lock
+	faceplayer
+	goto_if_set FLAG_HIDE_ROUTE_103_PSYDUCKS, Route103_EventScript_OldWomanThanks
+	goto_if_set FLAG_RECEIVED_SOOTHING_TEA, Route103_EventScript_OldWomanReminder
+	msgbox Route103_Text_OldWomanPsyducksCrossedSea, MSGBOX_DEFAULT
+	giveitem ITEM_SOOTHING_TEA
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_SOOTHING_TEA
+Route103_EventScript_OldWomanReminder::
+	msgbox Route103_Text_OldWomanPleaseGiveTea, MSGBOX_DEFAULT
+	release
+	end
+
+Route103_EventScript_OldWomanThanks::
+	msgbox Route103_Text_OldWomanThanks, MSGBOX_DEFAULT
+	release
+	end
+
 Route103_EventScript_Man::
 	msgbox Route103_Text_ShortcutToOldale, MSGBOX_NPC
 	end
@@ -374,6 +426,50 @@ Route103_Text_ShortcutToOldale:
 	.string "If you cross the sea from here,\n"
 	.string "it'll be a shortcut to OLDALE TOWN.\p"
 	.string "Fufufu, that's useful, isn't it?$"
+
+Route103_Text_PsyduckHeadache:
+	.string "PSYDUCK: Psy… Psyyy…\p"
+	.string "It's holding its head in pain.\n"
+	.string "It won't budge from the beach.\p"
+	.string "All the PSYDUCK here seem to have\n"
+	.string "the same terrible headache…$"
+
+Route103_Text_GiveSoothingTea:
+	.string "Give the SOOTHING TEA\n"
+	.string "to the PSYDUCK?$"
+
+Route103_Text_PsyducksDrankTea:
+	.string "{PLAYER} shared the SOOTHING TEA\n"
+	.string "with the PSYDUCK.\p"
+	.string "… … … … … …$"
+
+Route103_Text_PsyducksSwamAway:
+	.string "The PSYDUCK's headaches are gone!\n"
+	.string "They happily swam away.$"
+
+Route103_Text_OldWomanPsyducksCrossedSea:
+	.string "Oh, dear, oh dear…\n"
+	.string "Those poor PSYDUCK…\p"
+	.string "They've been holding their heads\n"
+	.string "with dreadful headaches for days.\p"
+	.string "I brewed a SOOTHING TEA to ease\n"
+	.string "their pain, but they swam across\l"
+	.string "the sea before I could give it.\p"
+	.string "At my age, I can't cross the water\n"
+	.string "to go after them…\p"
+	.string "Young one, would you take this tea\n"
+	.string "to them for me?$"
+
+Route103_Text_OldWomanPleaseGiveTea:
+	.string "They're on the beach across the\n"
+	.string "sea, near OLDALE TOWN.\p"
+	.string "Please give them the tea, dear.$"
+
+Route103_Text_OldWomanThanks:
+	.string "Oh, you gave them my tea!\n"
+	.string "Thank you, dear.\p"
+	.string "The poor things must be feeling\n"
+	.string "much better now.$"
 
 Route103_Text_RouteSign:
 	.string "ROUTE 103\n"

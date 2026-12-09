@@ -14689,6 +14689,24 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_MetalAlloy,
     },
 
+    // Breezy Emerald: cures the Route 103 Psyducks' headaches (reuses the Tea icon).
+    [ITEM_SOOTHING_TEA] =
+    {
+        .name = ITEM_NAME("Soothing Tea"),
+        .pluralName = ITEM_PLURAL_NAME("Soothing Tea"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A soothing herbal\n"
+            "tea said to ease\n"
+            "even bad headaches."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_Tea,
+        .iconPalette = gItemIconPalette_Tea,
+    },
+
 };
 
 #undef ITEM_NAME

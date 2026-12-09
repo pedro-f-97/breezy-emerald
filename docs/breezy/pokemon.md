@@ -538,7 +538,9 @@ for these locations come from other generations (all Generation I–VI).
   5% (new, rare: strong for the start of the game), **Ponyta** 5% (new,
   in Ralts' former slots). Ralts removed (was 4%).
 - **Route 103** (Lv. 2–4): **Hoppip** 30%, **Farfetch'd** 30%,
-  **Slowpoke** 20%, **Buizel** 20% (all new; Lotad removed).
+  **Slowpoke** 19%, **Buizel** 19% (all new; Lotad removed), **Psyduck**
+  2% (rare, Lv. 4, in the last two slots, which were Slowpoke 1% and
+  Buizel 1%; added with the Route 103 Psyduck event, see `world.md`).
 - **Petalburg Woods** (Lv. 5–7, was Lv. 5–6; each slot's maximum
   raised by 1): Wurmple 30% (was 50%), **Caterpie**
   20% (new), **Sewaddle** 20% (new), Combee 20% (was 30%), Silcoon 5%
@@ -729,7 +731,7 @@ encounter rate 20, all day, no night table), Lv. 7–9 (Rustboro Pond is
 |---|---|---|---|
 | Route 101 | All day | Zigzagoon 20%, Sentret 20%, Lillipup 20%, Plusle 15%, Minun 15%, Farfetch'd 10% (Lv. 2–3) | Night table removed |
 | Route 102 | All day | Zigzagoon 35%, Lillipup 35%, Mareep 20%, Tauros 5%, Ponyta 5% (Lv. 4–5) | Night table removed |
-| Route 103 | All day | Hoppip 30%, Farfetch'd 30%, Slowpoke 20%, Buizel 20% (Lv. 2–4) | |
+| Route 103 | All day | Hoppip 30%, Farfetch'd 30%, Slowpoke 19%, Buizel 19% (Lv. 2–4), Psyduck 2% (Lv. 4) | |
 | Route 104 (south) | All day | Taillow 30%, Pidgey 30%, Wingull 20%, Shellos 20% (Lv. 4–6) | |
 | Rock Smash, Route 104 (new) | All day | Binacle 100% (Lv. 18–22) | |
 | Rustboro City (new) | All day | Rattata 30%, Pidove 30%, Trubbish 20%, Meowth 20% (Lv. 7–9) | `gRustboroCity` |

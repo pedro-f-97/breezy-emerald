@@ -14,6 +14,18 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Added (Route 103 Psyduck surf blocker and Soothing Tea)
+
+- Nine Psyducks with headaches on the Route 103 west beach block
+  surfing between Oldale Town's side and the east part of the route.
+  Giving them the new **Soothing Tea** key item (`ITEM_SOOTHING_TEA`,
+  Tea icon) makes them leave (`FLAG_HIDE_ROUTE_103_PSYDUCKS`, 0x497).
+  An old woman on the east side of the route, reached from Route 110,
+  gives the Soothing Tea (`FLAG_RECEIVED_SOOTHING_TEA`, 0x498).
+  Details in `world.md`.
+- Psyduck added to the Route 103 grass as a rare encounter (2%, Lv. 4);
+  Slowpoke and Buizel 20% → 19%. Details in `pokemon.md`.
+
 ### World — Fixed (Petalburg Woods boulder collisions)
 
 - Three large boulders in Petalburg Woods that could be walked through now have
