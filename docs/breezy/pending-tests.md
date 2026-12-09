@@ -44,6 +44,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
+- [ ] **Route 102 and Route 104 trainers** — in-game testing pending.
+  - [ ] Route 102: Calvin (Lillipup 5, Poochyena 6), Rick (Spinarak 5, Venipede 6), Tiana (Hoppip 5, Marill 6), Allen (Taillow 5, Meowth 6).
+  - [ ] Route 104: Cindy (Ducklett 7, Zigzagoon 8 @ Nugget), Billy (Surskit 7, Sewaddle 8), Darian (Krabby 7, Skrelp 8).
+  - [ ] Moves, abilities and natures match `trainers.md`; difficulty feels right before Wally (Lv. 7) and Petalburg Woods.
+  - [ ] Later (five badges): Calvin's and Cindy's rematches show the new teams.
+
 - [ ] **Norman's Gym as the second Gym** — in-game testing pending.
   - [ ] After the Deep Petalburg Woods event, entering Petalburg City opens the Gym; inside, Norman waits in the Leader's room at the back and the Gym guide is at the entrance.
   - [ ] Room doors open as each trainer is beaten; each trainer has the new two-Pokémon team (Lv. 20–21).

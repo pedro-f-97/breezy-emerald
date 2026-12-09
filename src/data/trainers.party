@@ -2205,11 +2205,25 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Ducklett
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Gun
+- Defog
 
 Zigzagoon @ Nugget
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Pickup
+Jolly Nature
+- Tackle
+- Growl
+- Sand Attack
+- Tail Whip
 
 === TRAINER_DAPHNE ===
 Name: DAPHNE
@@ -2321,11 +2335,27 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Swanna
+Level: 26
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Aerial Ace
+- Aqua Ring
+- Feather Dance
 
 Linoone @ Nugget
 Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Pickup
+Adamant Nature
+- Slash
+- Headbutt
+- Fury Swipes
+- Hone Claws
 
 === TRAINER_CINDY_4 ===
 Name: CINDY
@@ -2335,11 +2365,37 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Swanna
+Level: 29
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Keen Eye
+Modest Nature
+- Air Slash
+- Water Pulse
+- Aqua Ring
+- Feather Dance
+
+Delcatty
+Level: 29
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Normalize
+Adamant Nature
+- Fake Out
+- Double-Edge
+- Sing
+- Charm
 
 Linoone @ Nugget
 Level: 30
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Pickup
+Adamant Nature
+- Slash
+- Take Down
+- Headbutt
+- Hone Claws
 
 === TRAINER_CINDY_5 ===
 Name: CINDY
@@ -2349,11 +2405,37 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Swanna
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Keen Eye
+Modest Nature
+- Air Slash
+- Water Pulse
+- Roost
+- Feather Dance
+
+Delcatty
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Normalize
+Adamant Nature
+- Fake Out
+- Double-Edge
+- Sing
+- Charm
 
 Linoone @ Nugget
 Level: 33
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Pickup
+Adamant Nature
+- Slash
+- Take Down
+- Hone Claws
+- Rest
 
 === TRAINER_CINDY_6 ===
 Name: CINDY
@@ -2363,15 +2445,37 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Swanna
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Keen Eye
+Modest Nature
+- Air Slash
+- Water Pulse
+- Roost
+- Feather Dance
+
+Delcatty
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Normalize
+Adamant Nature
+- Fake Out
+- Double-Edge
+- Sing
+- Charm
 
 Linoone @ Nugget
 Level: 36
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-- Fury Swipes
-- Mud Sport
-- Odor Sleuth
-- Sand Attack
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Pickup
+Adamant Nature
+- Slash
+- Take Down
+- Hone Claws
+- Rest
 
 === TRAINER_MELISSA ===
 Name: MELISSA
@@ -6068,11 +6172,24 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Lillipup
+Level: 5
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Vital Spirit
+Adamant Nature
+- Tackle
+- Leer
+- Work Up
 
 Poochyena
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 6
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Quick Feet
+Jolly Nature
+- Tackle
+- Howl
 
 === TRAINER_BILLY ===
 Name: BILLY
@@ -6081,15 +6198,24 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Zigzagoon
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Seedot
+Surskit
 Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Swift Swim
+Timid Nature
+- Water Gun
+- Quick Attack
+
+Sewaddle
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Swarm
+Adamant Nature
+- Tackle
+- String Shot
+- Bug Bite
 
 === TRAINER_JOSH ===
 Name: JOSH
@@ -6268,11 +6394,27 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Herdier
+Level: 26
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Intimidate
+Adamant Nature
+- Play Rough
+- Bite
+- Retaliate
+- Work Up
 
 Mightyena
 Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Fire Fang
+- Assurance
+- Howl
 
 === TRAINER_CALVIN_3 ===
 Name: CALVIN
@@ -6281,15 +6423,37 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Swellow
 Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Quick Attack
+- Pluck
+- Double Team
+
+Herdier
+Level: 28
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Intimidate
+Adamant Nature
+- Play Rough
+- Bite
+- Retaliate
+- Work Up
 
 Mightyena
 Level: 30
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Fire Fang
+- Assurance
+- Scary Face
 
 === TRAINER_CALVIN_4 ===
 Name: CALVIN
@@ -6298,19 +6462,37 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Swellow
 Level: 31
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Quick Attack
+- Pluck
+- Double Team
 
-Linoone
-Level: 29
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Stoutland
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Play Rough
+- Retaliate
+- Work Up
 
 Mightyena
 Level: 33
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Fire Fang
+- Thunder Fang
+- Assurance
 
 === TRAINER_CALVIN_5 ===
 Name: CALVIN
@@ -6319,19 +6501,37 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Swellow
 Level: 34
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Guts
+Jolly Nature
+- Brave Bird
+- Aerial Ace
+- Quick Attack
+- Agility
 
-Linoone
-Level: 32
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Stoutland
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Play Rough
+- Ice Fang
+- Work Up
 
 Mightyena
 Level: 36
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Fire Fang
+- Thunder Fang
+- Taunt
 
 === TRAINER_EDDIE ===
 Name: EDDIE
@@ -6357,15 +6557,25 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
-
-Zigzagoon
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+AI: Basic Trainer
 
 Taillow
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 5
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Guts
+Jolly Nature
+- Peck
+- Growl
+- Focus Energy
+
+Meowth
+Level: 6
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Technician
+Jolly Nature
+- Fake Out
+- Feint
+- Growl
 
 === TRAINER_TIMMY ===
 Name: TIMMY
@@ -11314,15 +11524,25 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Zigzagoon
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hoppip
+Level: 5
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Chlorophyll
+Timid Nature
+- Tackle
+- Tail Whip
 
-Shroomish
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Marill
+Level: 6
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Thick Fat
+Bold Nature
+- Water Gun
+- Bubble Beam
+- Defense Curl
+- Rollout
 
 === TRAINER_HALEY_1 ===
 Name: HALEY
@@ -11518,15 +11738,25 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Wurmple
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Spinarak
+Level: 5
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Swarm
+Modest Nature
+- Poison Sting
+- String Shot
+- Absorb
 
-Wurmple
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Venipede
+Level: 6
+IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+Ability: Poison Point
+Impish Nature
+- Poison Sting
+- Defense Curl
+- Rollout
 
 === TRAINER_LYLE ===
 Name: LYLE
@@ -13257,11 +13487,25 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Magikarp
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krabby
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Hyper Cutter
+Adamant Nature
+- Water Gun
+- Leer
+- Harden
+
+Skrelp
+Level: 8
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Poison Point
+Modest Nature
+- Tackle
+- Smokescreen
+- Acid
 
 === TRAINER_HAILEY ===
 Name: HAILEY

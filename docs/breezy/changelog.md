@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Routes 102 and 104)
+
+- Route 102 (Calvin, Rick, Tiana, Allen): two Pokémon each, Lv. 5–6,
+  IVs 5. Route 104 (Cindy, Billy, Darian): two Pokémon each, Lv. 7–8,
+  IVs 8. Species include Pokémon from Petalburg Woods, Deep Petalburg
+  Woods and Rustboro Pond. Calvin's and Cindy's rematches widened to
+  two or three Pokémon (vanilla levels kept). All use AI "Basic
+  Trainer" (see `trainers.md`).
+
 ### World — Modified (Petalburg Gym rooms)
 
 - Norman's Gym rooms are now sequential and all seven trainers are

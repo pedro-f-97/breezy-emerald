@@ -53,6 +53,48 @@ Records trainer changes: identity, location, team composition, levels, and notab
   IVs raised from 0 to 8 in every stat. Team (one starter, Lv. 5),
   moves and AI unchanged.
 
+## Route 102
+
+### Route 102 trainers (`TRAINER_CALVIN_1`–`_5`, `TRAINER_RICK`, `TRAINER_TIANA`, `TRAINER_ALLEN`) — Modified (Implemented – Untested)
+
+Lv. 5–6 (were Lv. 3–5, one or two Pokémon), IVs 5 (were 0), as a warm-up
+before Wally (Lv. 7) in Petalburg City. Species from Route 102 and from
+areas met later (Petalburg Woods, Deep Petalburg Woods, Rustboro Pond).
+All entries now use AI "Basic Trainer" (were "Check Bad Move"); class,
+sprite, music and the `Items:` lines (ignored) unchanged. Moves are
+level-up moves at or below each level (level 1 moves included in the
+rematches), so some early Pokémon have only two or three moves.
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Youngster Calvin | Lillipup | 5 | Vital Spirit | Adamant | Tackle, Leer, Work Up |
+| | Poochyena | 6 | Quick Feet | Jolly | Tackle, Howl |
+| Bug Catcher Rick | Spinarak | 5 | Swarm | Modest | Poison Sting, String Shot, Absorb |
+| | Venipede | 6 | Poison Point | Impish | Poison Sting, Defense Curl, Rollout |
+| Lass Tiana | Hoppip | 5 | Chlorophyll | Timid | Tackle, Tail Whip |
+| | Marill | 6 | Thick Fat | Bold | Water Gun, Bubble Beam, Defense Curl, Rollout |
+| Youngster Allen | Taillow | 5 | Guts | Jolly | Peck, Growl, Focus Energy |
+| | Meowth | 6 | Technician | Jolly | Fake Out, Feint, Growl |
+
+Vanilla teams: Calvin Poochyena 5; Rick Wurmple 4 ×2; Tiana Zigzagoon 4,
+Shroomish 4; Allen Zigzagoon 4, Taillow 3.
+
+**Calvin's rematches** (`TRAINER_CALVIN_2`–`_5`, same map; rematches
+only start after five badges, `OW_REMATCH_BADGE_COUNT`, and each stage
+unlocks the next). Levels kept from vanilla (27–36), to be reviewed with
+the Gym levels. Intimidate on Herdier, Stoutland and Mightyena (Adamant),
+Guts on Swellow (Jolly).
+
+| Entry | IVs | Team |
+|---|---|---|
+| `_2` | 12 | Herdier 26 (Play Rough, Bite, Retaliate, Work Up), Mightyena 27 (Crunch, Fire Fang, Assurance, Howl) |
+| `_3` | 15 | Swellow 28 (Aerial Ace, Quick Attack, Pluck, Double Team), Herdier 28 (as `_2`), Mightyena 30 (Crunch, Fire Fang, Assurance, Scary Face) |
+| `_4` | 18 | Swellow 31 (as `_3`), Stoutland 32 (Crunch, Play Rough, Retaliate, Work Up), Mightyena 33 (Crunch, Fire Fang, Thunder Fang, Assurance) |
+| `_5` | 21 | Swellow 34 (Brave Bird, Aerial Ace, Quick Attack, Agility), Stoutland 35 (Crunch, Play Rough, Ice Fang, Work Up), Mightyena 36 (Crunch, Fire Fang, Thunder Fang, Taunt) |
+
+Vanilla rematches: Mightyena 27; Swellow 28, Mightyena 30; Swellow 31,
+Linoone 29, Mightyena 33; Swellow 34, Linoone 32, Mightyena 36.
+
 ## Petalburg City
 
 ### Wally (`TRAINER_WALLY_PETALBURG`) — Added (Implemented – Validated)
@@ -76,7 +118,7 @@ Records trainer changes: identity, location, team composition, levels, and notab
   own entries: Mauville City (`TRAINER_WALLY_MAUVILLE`) and Victory Road
   (`TRAINER_WALLY_VR_1`; `_VR_2` to `_VR_5` are the post-game battle and
   its rematches).
-- For comparison: the Route 102 trainers are at Lv. 3–5 and the rival on
+- For comparison: the Route 102 trainers are at Lv. 5–6 and the rival on
   Route 103 at Lv. 5.
 
 ### Petalburg Gym (`TRAINER_NORMAN_1` and the seven Gym trainers) — Modified (Implemented – Untested)
@@ -125,6 +167,46 @@ George's Slakoth (Sitrus Berry, unchanged).
 
 - Diggersby uses Cheek Pouch, not its Hidden Ability Huge Power (too
   strong at this point); Jody has no Vigoroth so that it stays Norman's ace.
+
+## Route 104
+
+### Route 104 trainers (`TRAINER_CINDY_1`, `_3`–`_6`, `TRAINER_BILLY`, `TRAINER_DARIAN`) — Modified (Implemented – Untested)
+
+Lv. 7–8, IVs 8 (were 0), between Wally (Lv. 7) and the Petalburg Woods
+trainers (Lv. 7–9). Species from Route 104 and from areas met later
+(Petalburg Woods, Rustboro Pond, Route 105 surfing).
+All entries now use AI "Basic Trainer" (were "Check Bad Move"); class,
+sprite, music and the `Items:` lines (ignored) unchanged. Moves are
+level-up moves at or below each level (level 1 moves included in the
+rematches), so some early Pokémon have only two or three moves.
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Lady Cindy | Ducklett | 7 | Keen Eye | Modest | Water Gun, Defog |
+| | Zigzagoon @ Nugget | 8 | Pickup | Jolly | Tackle, Growl, Sand Attack, Tail Whip |
+| Youngster Billy | Surskit | 7 | Swift Swim | Timid | Water Gun, Quick Attack |
+| | Sewaddle | 8 | Swarm | Adamant | Tackle, String Shot, Bug Bite |
+| Fisherman Darian | Krabby | 7 | Hyper Cutter | Adamant | Water Gun, Leer, Harden |
+| | Skrelp | 8 | Poison Point | Modest | Tackle, Smokescreen, Acid |
+
+Vanilla teams: Cindy Zigzagoon 7 @ Nugget; Billy Zigzagoon 5, Seedot 7;
+Darian Magikarp 9.
+
+**Cindy's rematches** (`TRAINER_CINDY_3`–`_6`; there is no `_2`, the
+rematch table uses `_1`, `_3`, `_4`, `_5`, `_6`). Same rules as Calvin's
+rematches (five badges, levels kept from vanilla, 27–36). Swanna: Keen
+Eye, Modest. Delcatty: Normalize (all its moves become Normal-type with
+a 1.2× boost), Adamant. Linoone: Pickup, Adamant, always holding the
+Nugget.
+
+| Entry | IVs | Team |
+|---|---|---|
+| `_3` | 12 | Swanna 26 (Water Pulse, Aerial Ace, Aqua Ring, Feather Dance), Linoone 27 (Slash, Headbutt, Fury Swipes, Hone Claws) |
+| `_4` | 15 | Swanna 29 (Air Slash, Water Pulse, Aqua Ring, Feather Dance), Delcatty 29 (Fake Out, Double-Edge, Sing, Charm), Linoone 30 (Slash, Take Down, Headbutt, Hone Claws) |
+| `_5` | 18 | Swanna 32 (Air Slash, Water Pulse, Roost, Feather Dance), Delcatty 32 (as `_4`), Linoone 33 (Slash, Take Down, Hone Claws, Rest) |
+| `_6` | 21 | Swanna 35, Delcatty 35, Linoone 36 (as `_5`) |
+
+Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
 
 ## Petalburg Woods
 
