@@ -240,6 +240,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
   - [ ] Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
   - [ ] They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
+- [ ] **Route 102 map changes and new items** (new save recommended: new item flags) — in-game testing pending.
+  - [ ] The new pond, tall grass, ledges and trees look right; trees cannot be walked through; the ledges at x 16–19, y 6 and x 25–30, y 8 jump south and those at x 18 and x 28 jump east, and none can be climbed back.
+  - [ ] The route can be crossed between Oldale Town and Petalburg City both ways.
+  - [ ] Calvin (35, 8), Rick (25, 12), Tiana (13, 6) and Allen (25, 9) stand on the right tiles, face the right way and spot the player; the Little Boy is at (19, 9).
+  - [ ] Stepping on (25, 10) or (25, 11) with two or more usable Pokémon starts a double battle against Allen and Rick; with one usable Pokémon they battle one at a time.
+  - [ ] Poké Ball at (30, 7) and Potion at (27, 15) can be picked up once each and do not come back; the old Potion at (11, 15) still works.
+  - [ ] Surfing and fishing on the new pond use the Route 102 tables (after getting Surf / a rod).
 - [ ] **Route 103 map changes, west part** — in-game testing pending.
   - [ ] The new tall grass, the row of small trees at (14–19, 5–6), the rocks at (20–21, 6–7) and (19–20, 11–12) and the small trees at (23, 12), (4, 14) and (6–7, 19–21) look right and the trees and rocks cannot be walked through.
   - [ ] The new tall grass gives wild encounters from the Route 103 grass table.

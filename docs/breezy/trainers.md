@@ -77,6 +77,10 @@ rematches), so some early Pokémon have only two or three moves.
 | Youngster Allen | Taillow | 5 | Guts | Jolly | Peck, Growl, Focus Energy |
 | | Meowth | 6 | Technician | Jolly | Fake Out, Feint, Growl |
 
+Map positions changed with the Route 102 map changes (Calvin (35, 8),
+Rick (25, 12), Tiana (13, 6), Allen (25, 9)); see "Route 102" in
+`world.md`.
+
 Vanilla teams: Calvin Poochyena 5; Rick Wurmple 4 ×2; Tiana Zigzagoon 4,
 Shroomish 4; Allen Zigzagoon 4, Taillow 3.
 

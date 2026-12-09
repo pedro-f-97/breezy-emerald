@@ -408,6 +408,52 @@ belong to the Norman and Wally part of the story rework, still planned
   at (5, 13), facing each other), the bag at (7, 14), the "don't leave"
   trigger tiles and everything after the player opens the bag.
 
+## Route 102 (`Route102`)
+
+### Map changes (Implemented – Untested)
+
+- **Modified** — layout edited in Porymap
+  (`data/layouts/Route102/map.bin`; same size, 50 × 20, same tilesets;
+  warps, signs and connections unchanged):
+  - New pond (L-shaped, 18 water tiles): x 29–33, y 4–6, and x 31–33,
+    y 7. It uses Route 102's existing surfing and fishing tables.
+  - Trees removed to open the middle of the route: new walkable ground
+    at x 26–30, y 7, x 31–33, y 8, x 26–29, y 9, x 26–28, y 10,
+    x 26–27, y 11–12, x 35, y 10–13, and a new passage at x 12–17,
+    y 14–15 (south-west, towards the Potion at x 11, y 15).
+  - Tall grass added: x 2–5, y 2–3; x 16–19, y 7; x 16–17, y 8;
+    (16, 9); (33, 14); and a new patch at x 28–34, y 9–13 (where there
+    were trees).
+  - Ledges: the vanilla ledge at x 20–25, y 6 was removed; new ledges
+    jumping south at x 16–19, y 6 and x 25–30, y 8; new ledges jumping
+    east at x 18, y 12–15 and x 28, y 15–18 (x 34, y 4–7 and
+    x 8–11, y 13 unchanged).
+  - New trees (blocked): x 16–17, y 12–13; x 25–27, y 13–14; x 28,
+    y 13–14.
+- **Modified** — NPC positions (x, y, facing, sight):
+
+| NPC | New position | Vanilla position |
+|---|---|---|
+| Little Boy (`Route102_EventScript_LittleBoy`) | (19, 9), looks around | (18, 11) |
+| Youngster Calvin | (35, 8), down, sight 3 | (33, 14), down |
+| Bug Catcher Rick | (25, 12), up, sight 2 | (25, 15), up |
+| Lass Tiana | (13, 6), up, sight 3 | (8, 7), down and right |
+| Youngster Allen | (25, 9), down, sight 3 | (19, 4), down |
+
+- All four trainers can be avoided; the route can be crossed both ways
+  without battling. Allen and Rick face each other: both see (25, 10)
+  and (25, 11), so stepping there with at least two usable Pokémon
+  starts a double battle against both (see "Gym (`RustboroCity_Gym`)"
+  for how this works).
+- **Added** — two items on the ground (`Common_EventScript_FindItem`):
+
+| Item | Position | Flag |
+|---|---|---|
+| Poké Ball | (30, 7), in the inner corner of the new pond | `FLAG_ITEM_ROUTE_102_POKE_BALL` (0x479, was `FLAG_UNUSED_0x479`) |
+| Potion | (27, 15), below the tree south of Bug Catcher Rick, next to the ledge at x 28 | `FLAG_ITEM_ROUTE_102_POTION_2` (0x493, was `FLAG_UNUSED_0x493`) |
+
+  The vanilla Potion at (11, 15) (`FLAG_ITEM_ROUTE_102_POTION`) stays.
+
 ## Route 103 (`Route103`)
 
 ### Map changes, west part (Implemented – Untested)

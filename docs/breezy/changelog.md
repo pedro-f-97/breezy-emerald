@@ -14,6 +14,16 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Route 102 map, NPCs and items)
+
+- Route 102 layout edited in Porymap: a new pond in the middle, more
+  open ground and tall grass where there were trees, new ledges and
+  trees; the four trainers and the Little Boy moved. Two items added on
+  the ground: a Poké Ball at the pond's corner (30, 7) and a Potion near
+  the ledge below Bug Catcher Rick (27, 15), with new flags
+  `FLAG_ITEM_ROUTE_102_POKE_BALL` (0x479) and
+  `FLAG_ITEM_ROUTE_102_POTION_2` (0x493). Details in `world.md`.
+
 ### World — Modified (Route 103 map, west part)
 
 - Route 103 layout edited in Porymap between Oldale Town and the water:
