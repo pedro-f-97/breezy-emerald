@@ -1048,6 +1048,10 @@ Drawn in Porymap on top of the first version.
   tiles. The yard is still reachable from the south (x 9–10, y 20, the
   flower beds). The other fences of the map (y 14 north of the shop,
   y 27–28 along Petalburg Woods) already had collision.
+- **Grass collision fixed** (Implemented – Untested): the plain grass
+  tile at (27, 22), on the shore just east of the south pier (metatile
+  0x002, no special behavior), had collision set by mistake; it is now
+  walkable. Only this tile changed.
 
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 

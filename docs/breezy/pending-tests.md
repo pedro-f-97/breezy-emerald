@@ -160,6 +160,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Rustboro Pond redesign, second version, and new trainers** — in-game testing pending.
   - [ ] The changed areas (north-east and south-east of the pond) have no walls, water or grass in the wrong place; both piers can be walked on.
   - [ ] The fence east of the flower shop yard (x 10, y 14–19) blocks the player; the yard is still reachable from the flower beds to the south.
+  - [ ] The grass tile at (27, 22), on the shore east of the south pier, can be walked on.
   - [ ] Haley (16, 11), Gina & Mia (12, 2)/(13, 2) and Winston (15, 23) can be reached and still see and battle the player; the Chesto Berry woman (31, 4) and the berry trees (33, 5–7) can be reached and used.
   - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
   - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
