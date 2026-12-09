@@ -112,6 +112,17 @@ is actually being developed or modified.
   flag it is cleared on every warp even if a script fails to clear it.
   Used by Scott's Battle Palace challenge (see `world.md`).
 
+- **Fast text speed by default** (Implemented – Untested):
+  `SetDefaultOptions()` (`src/new_game.c`) now sets the text speed
+  option to FAST (1 frame per character) instead of MID (4 frames per
+  character). The defaults are applied at boot only when there is no
+  save (empty or corrupt; `CB2_InitCopyrightScreenAfterBootup()` in
+  `src/intro.c`), so the Options menu and Birch's intro start on FAST.
+  A save that already exists keeps its option, also when a new game is
+  started over it. SLOW, MID and FAST can still be chosen in the
+  Options menu. The per-speed modifiers in `include/config/text.h` are
+  unchanged (FAST still prints one character per frame).
+
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the
   obedience level from the number of badges owned, not from which

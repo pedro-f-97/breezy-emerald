@@ -14,6 +14,11 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Gameplay — Modified (default text speed)
+
+- With no save, the text speed option now starts on FAST (was MID);
+  existing saves keep theirs. Details in `gameplay.md`.
+
 ### Docs — Modified (Early Surf Blockers)
 
 - Route 115 is no longer going to be blocked; the early surf blockers

@@ -167,6 +167,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Fast text speed by default** — in-game testing pending.
+  - [ ] With no save (fresh ROM/emulator save), the Options menu shows FAST selected and Birch's intro prints at FAST speed.
+  - [ ] An existing save keeps its own text speed option, also when starting a new game over it.
 - [ ] **Route 103 Psyduck surf blocker** — in-game testing pending.
   - [ ] Nine Psyducks show on the west beach (positions in `world.md`) with correct sprites.
   - [ ] With Surf usable, the sea cannot be entered from the west beach, and surfing from the east side cannot land on it.
