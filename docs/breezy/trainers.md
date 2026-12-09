@@ -566,12 +566,15 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
   level). Combusken's Flamethrower and Grovyle's Energy Ball are
   level 1 moves in their current learnsets (`gen_9.h`), so they are
   legal at Lv. 16.
+- **Levels raised to match Roxanne** (after her Gym went up by 3,
+  Lv. 15–18): the two support Pokémon are Lv. 16 (were 15) and the
+  starter Lv. 18 (was 16). Moves unchanged.
 
 | Player's starter | Pokémon (level: moves) | Vanilla team |
 |---|---|---|
-| Treecko | Wingull 15: Wing Attack, Water Gun, Quick Attack, Supersonic · Lotad 15: Mega Drain, Water Gun, Astonish, Growl · Combusken 16: Double Kick, Flamethrower, Quick Attack, Sand Attack | Lotad 13, Torchic 15 |
-| Torchic | Wingull 15 (as above) · Slugma 15: Ember, Rock Throw, Yawn, Harden · Marshtomp 16: Mud Shot, Water Gun, Rock Throw, Protect | May: Torkoal 13, Mudkip 15; Brendan: Slugma 13, Mudkip 15 |
-| Mudkip | Wingull 15 (as above) · Slugma 15 (as above) · Grovyle 16: Energy Ball, Fury Cutter, Quick Attack, Detect | Wingull 13, Treecko 15 |
+| Treecko | Wingull 16: Wing Attack, Water Gun, Quick Attack, Supersonic · Lotad 16: Mega Drain, Water Gun, Astonish, Growl · Combusken 18: Double Kick, Flamethrower, Quick Attack, Sand Attack | Lotad 13, Torchic 15 |
+| Torchic | Wingull 16 (as above) · Slugma 16: Ember, Rock Throw, Yawn, Harden · Marshtomp 18: Mud Shot, Water Gun, Rock Throw, Protect | May: Torkoal 13, Mudkip 15; Brendan: Slugma 13, Mudkip 15 |
+| Mudkip | Wingull 16 (as above) · Slugma 16 (as above) · Grovyle 18: Energy Ball, Fury Cutter, Quick Attack, Detect | Wingull 13, Treecko 15 |
 
 ### Tucker, Scott's challenge (`TRAINER_TUCKER_RUSTBORO_1`–`_3`) — Added (Implemented – Untested)
 

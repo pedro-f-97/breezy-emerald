@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Rustboro rival levels)
+
+- The Rustboro rival now matches Roxanne's levels: support Pokémon
+  Lv. 16 (were 15), starter Lv. 18 (was 16), all six versions. Teams
+  and moves unchanged. Details in `trainers.md`.
+
 ### Trainers — Modified (Rustboro Gym levels)
 
 - After testing Roxanne in game, the whole Rustboro Gym was raised by 3

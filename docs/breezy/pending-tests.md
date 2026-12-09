@@ -168,6 +168,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Rustboro Gym levels raised by 3** — in-game testing pending.
   - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18.
   - [ ] The difficulty feels right for a player arriving after Route 116, Rusturf Tunnel and the Team Aqua Grunts.
+  - [ ] The Rustboro rival (south exit, after Roxanne) has Wingull 16, Lotad or Slugma 16 and the evolved starter at 18.
 - [ ] **Rustboro City layout update and urban encounters** — in-game testing pending.
   - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish and Meowth (Lv. 7–9), day and night.
   - [ ] Cutter's house (door at (10, 38)) and the south-west flat (door at (9, 51)) can be entered, and leaving them puts the player outside the right door.
