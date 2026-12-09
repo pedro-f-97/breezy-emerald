@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Route 101 map and Birch rescue scene)
+
+- Route 101 layout edited in Porymap: five small trees added and the
+  west part of the ledge below the northern tall grass replaced with
+  trees. The Birch rescue scene was adapted: the player stops one tile
+  lower, and Birch and the Zigzagoon run around x 4–7, y 12–13 instead
+  of x 4–7, y 11–13, so nobody walks through the new trees. Details in
+  `world.md`.
+
 ### World / Trainers — Modified (Rustboro Gym layout redesign)
 
 - The Rustboro Gym (`RustboroCity_Gym`) layout was redrawn in Porymap:

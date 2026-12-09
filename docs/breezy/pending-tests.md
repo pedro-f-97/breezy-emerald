@@ -234,6 +234,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Ground items back to the item ball sprite** (bag sprite reverted) — in-game testing pending.
   - [ ] A non-ball item on the ground (e.g. Route 104 Potion) shows the item ball sprite again and can be picked up.
   - [ ] The Route 101 intro with Birch's bag still shows the bag.
+- [ ] **Route 101 map changes and Birch rescue scene** (new game required) — in-game testing pending.
+  - [ ] The five new small trees ((4, 10), (10, 7), (11, 14), (19, 11), (7, 16), two tiles each) look right and cannot be walked through; the redrawn tiles around them show no wrong graphics.
+  - [ ] The west side of the northern tall grass is closed; the ledge at (6–10, 6) can still be jumped south; Oldale Town can still be reached.
+  - [ ] Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
+  - [ ] Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
+  - [ ] They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
 - [ ] **Dowsing Machine removed** — in-game testing pending.
   - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
   - [ ] Birch's Pokédex rating at 30–39 species shows the new text.

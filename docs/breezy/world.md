@@ -372,6 +372,42 @@ that can still be reached were rewritten, see "Petalburg Gym"). They
 belong to the Norman and Wally part of the story rework, still planned
 (see `roadmap.md`).
 
+## Route 101 (`Route101`)
+
+### Map changes (Implemented – Untested)
+
+- **Modified** — layout edited in Porymap
+  (`data/layouts/Route101/map.bin`; same size, 20 × 20, same tilesets;
+  objects, warps, signs, trigger tiles and connections unchanged):
+  - Five small trees added (top / trunk, both tiles blocked): (4, 10) /
+    (4, 11), (10, 7) / (10, 8), (11, 14) / (11, 15), (19, 11) /
+    (19, 12) and (7, 16) / (7, 17).
+  - The west part of the ledge between the northern tall grass and the
+    route sign area (vanilla (2–6, 7)) was replaced with trees; the rest
+    of the ledge, (6–10, 6), still lets the player jump south. The
+    northern tall grass can no longer be left southwards on the west
+    side.
+  - A few tall grass and tree-edge tiles around the new trees were
+    redrawn ((4, 5), (5, 5), (2, 6), (3, 6), (17, 10), (19, 10),
+    (17, 11), (18, 11)); the tall grass keeps its tall grass behavior,
+    so wild encounters are unchanged.
+
+### Birch rescue scene (`data/maps/Route101/scripts.inc`) (Implemented – Untested)
+
+- **Modified** — the scene's movements were adapted to the new trees:
+  - `Route101_Movement_EnterScene`: the player walks 3 steps up
+    instead of 4 and stops at (10, 16) or (11, 16) (the scene starts on
+    (10, 19) or (11, 19)), because a tree now stands at (11, 15).
+  - `Route101_Movement_BirchRunInCircles` and
+    `Route101_Movement_ZigzagoonChaseInCircles`: Birch runs three laps
+    around x 4–7, y 12–13 (vanilla: x 4–7, y 11–13), with the
+    Zigzagoon one step behind, because a tree now stands at (4, 11).
+    Both have 24 steps (vanilla 30).
+- Unchanged: start positions ((0, 15) and (0, 16)), the first run to
+  (4, 13) and (4, 14), the end positions (Birch at (4, 13), Zigzagoon
+  at (5, 13), facing each other), the bag at (7, 14), the "don't leave"
+  trigger tiles and everything after the player opens the bag.
+
 ## Petalburg City
 
 ### Wally's first battle (`PetalburgCity`) (Implemented – Untested)

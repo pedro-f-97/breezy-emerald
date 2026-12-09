@@ -80,34 +80,29 @@ Route101_Movement_PreventExitNorth:
 	walk_down
 	step_end
 
+@ Breezy Emerald: one step behind Birch around x 4-7, y 12-13 (row 11 has a tree at x 4)
 Route101_Movement_ZigzagoonChaseInCircles:
 	walk_fast_up
 	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	walk_fast_up
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
 	walk_fast_down
-	walk_fast_down
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_up
-	walk_fast_up
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
-	walk_fast_down
-	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_up
-	walk_fast_up
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_down
 	walk_fast_down
 	walk_fast_left
 	walk_fast_left
@@ -132,41 +127,36 @@ Route101_Movement_ZigzagoonFaceBirch:
 	walk_in_place_fast_left
 	step_end
 
+@ Breezy Emerald: three steps, so the player stops at y 16 (a tree stands at (11, 15))
 Route101_Movement_EnterScene:
-	walk_fast_up
 	walk_fast_up
 	walk_fast_up
 	walk_fast_up
 	walk_in_place_faster_left
 	step_end
 
+@ Breezy Emerald: three laps around x 4-7, y 12-13, ending at (4, 13)
 Route101_Movement_BirchRunInCircles:
 	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	walk_fast_up
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
 	walk_fast_down
-	walk_fast_down
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_up
-	walk_fast_up
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
-	walk_fast_down
-	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_up
-	walk_fast_up
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_down
 	walk_fast_down
 	walk_fast_left
 	walk_fast_left
