@@ -999,7 +999,97 @@ Drawn in Porymap on top of the first version.
 - **Modified** — after the Knuckle Badge, Brawly says the badge allows
   using the HM move ROCK CLIMB outside of battle (was FLASH).
 
+## Mr. Briney's Cottage (`Route104_MrBrineysHouse`)
+
+### No more boat trips (Implemented – Untested)
+
+- **Modified** — Team Aqua stole Mr. Briney's boat when they took
+  Peeko, so he no longer sails (the boat trips were to be removed, see
+  `roadmap.md`). The first time the player talks to him after rescuing
+  Peeko (he is home from Mr. Stone's request, as before), he thanks the
+  player and gives a **Macho Brace** (`FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY`,
+  former `FLAG_UNUSED_0x035`), explains it, and says Team Aqua stole his
+  boat. Afterwards he only says his boat was stolen. If the bag is full,
+  the gift is offered again next time.
+- The sailing scripts (`Route104_MrBrineysHouse_EventScript_SailingIntro`
+  and the "Sail…" scripts, the Route 104 boat scene) are still in the
+  files but can no longer be reached. The cottage no longer hides the
+  Rustboro rival on entry (`Route104_MrBrineysHouse_OnTransition`; it
+  hid him once Mr. Stone's request was done, which would now skip the
+  rival battle).
+- **Consequence**: Dewford Town, Slateport City and the sea routes are
+  reached only by Surf, after Norman (see "Petalburg Woods and Deep
+  Petalburg Woods"). Until Norman's Gym is implemented, the game cannot
+  go past Rustboro City, Route 116, Rusturf Tunnel and the routes
+  already open by land.
+
 ## Rustboro City
+
+### Team Aqua robbery before the Gym (`RustboroCity`, `Route116`, `RusturfTunnel`) (Implemented – Untested)
+
+The vanilla order is reversed: the player has to deal with the Team Aqua
+robbery of the Devon Corporation before the Rustboro Gym opens.
+
+- **Police** (new; `OBJ_EVENT_GFX_POLICEMAN`, the FRLG police officer
+  sprite): three officers stand in Rustboro City from the start of the
+  game:
+  - at the Gym door (x 27, y 20, facing south): he **blocks the door**
+    (the only tile that leads to it). He says Team Aqua has been spotted
+    in Rustboro and the Gym is closed while the police protect the
+    citizens;
+  - next to the Devon Corporation door (x 13, y 16, facing south; the
+    door tiles x 11–12, y 15 stay free), guarding Devon;
+  - next to the Pokémon School door (x 28, y 35, facing south; the door
+    at x 27, y 34 stays free), keeping the children safe.
+
+  Their lines change once the Devon Goods are stolen
+  (`FLAG_DEVON_GOODS_STOLEN`; the Gym officer says the thief ran toward
+  Route 116) and once they are recovered (`FLAG_RECOVERED_DEVON_GOODS`:
+  "return it to the man from Devon"). All three leave when the goods are
+  returned to the Devon employee (`FLAG_HIDE_RUSTBORO_CITY_POLICE`, former
+  `FLAG_UNUSED_0x032`, set in `RustboroCity_EventScript_ReturnGoods`),
+  which opens the Gym.
+- **Robbery**: the vanilla stolen goods scene (the Grunt runs off with
+  the Devon Goods, the Devon employee chases him) now plays the first
+  time the player walks across x 23, y 20–24 (the only way to the Gym's
+  area) while `VAR_RUSTBORO_CITY_STATE` is 0, instead of 1 (set before
+  when Roxanne was beaten; `RustboroCity_Gym_EventScript_RoxanneDefeated`
+  no longer changes the variable). The rest of the vanilla chain is
+  unchanged: the employee asks for help (state 2–3), the player recovers
+  the goods in Rusturf Tunnel (state 4), returns them (state 5, warp to
+  Mr. Stone) and Mr. Stone's request follows. Mr. Stone's request now
+  comes before Roxanne and sets the variable to **6** (it was 7). The
+  rival battle and Scott's challenge at the south exit still come after
+  the Stone Badge: beating Roxanne while the variable is 6
+  (`RustboroCity_Gym_EventScript_StartRivalBattle`) shows the rival
+  (`FLAG_HIDE_RUSTBORO_CITY_RIVAL` cleared, moved here from Mr. Stone's
+  scene), sets `VAR_ROUTE104_STATE` to 1 (also moved from Mr. Stone)
+  and sets the variable to 7. Between Mr. Stone and Roxanne the south
+  exit is open; Mr. Briney no longer sails (see "Mr. Briney's cottage"
+  below), so Dewford Town cannot be reached early.
+- **Route 116 Grunt** (new): from the robbery, a Team Aqua Grunt
+  (`TRAINER_GRUNT_ROUTE_116`, see `trainers.md`) stands directly in
+  front of the Rusturf Tunnel entrance: on x 47, y 9, the tile right
+  below the tunnel door (x 47, y 8), which is the only tile the door can
+  be entered from. He faces south, sight 3 (x 47, y 10–12). After losing he
+  says the others inside will deal with the player, walks into the
+  tunnel and disappears (`FLAG_HIDE_ROUTE_116_AQUA_GRUNT`, former
+  `FLAG_UNUSED_0x033`, set at new game, cleared by the robbery and set
+  again after his defeat). Mr. Briney's scene (stepping on x 47, y 9)
+  can only play after that.
+- **Rusturf Tunnel Grunt** (new): from the robbery, a second Grunt
+  (`TRAINER_GRUNT_RUSTURF_TUNNEL_2`) stands in the entrance room from
+  Route 116, at x 5, y 7, facing west, sight 2: the player has to cross
+  x 4, y 7 to reach the passage north (x 4, y 6), so she cannot be
+  avoided. She does not block the path. She leaves together with the
+  Grunt holding Peeko, at the end of his scene
+  (`FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2`, former `FLAG_UNUSED_0x034`,
+  set at new game and cleared by the robbery).
+- The Grunt holding Peeko and his scene are vanilla; only his team
+  changed (see `trainers.md`).
+- Not yet reviewed: whether other NPC lines elsewhere assume the Stone
+  Badge comes before the robbery (none found in the Rustboro City, Gym,
+  Route 116 and Rusturf Tunnel scripts).
 
 ### Gym (`RustboroCity_Gym`) (Implemented – Untested)
 
@@ -1012,8 +1102,9 @@ Drawn in Porymap on top of the first version.
 
 ### Rival battle, south exit (`RustboroCity`) (Implemented – Untested)
 
-- **Modified** — the rival battle after Mr. Stone's request is now
-  mandatory. The rival still waits at the vanilla spot (x 16, y 50,
+- **Modified** — the rival now appears only after the Stone Badge
+  (before, after Mr. Stone's request; see "Team Aqua robbery before the
+  Gym"). The battle is mandatory. The rival still waits at the vanilla spot (x 16, y 50,
   visible from `VAR_RUSTBORO_CITY_STATE` 7) and still comes to the
   player when the player walks past on row 53 (x 12–19). The Yes/No
   question was removed: the rival goes straight to the battle.
@@ -1087,9 +1178,10 @@ Drawn in Porymap on top of the first version.
 - **Removed** — the Devon scientist scene outside the building, which
   added Match Call to the PokéNav and opened the PokéNav tutorial (Match
   Call now comes from Mom, see "Littleroot Town"). Mr. Stone's scene now
-  sets `VAR_RUSTBORO_CITY_STATE` straight to 7 (the rival battle at the
-  south exit) instead of 6, and sets `VAR_ROUTE104_STATE` to 1 as the
-  scene did. Removed from `data/maps/RustboroCity/`: the scientist
+  sets `VAR_RUSTBORO_CITY_STATE` to 6, which now means "request done,
+  Gym not yet beaten"; Roxanne's victory sets it to 7 (the rival battle
+  at the south exit), shows the rival and sets `VAR_ROUTE104_STATE` to 1
+  (see "Team Aqua robbery before the Gym"). Removed from `data/maps/RustboroCity/`: the scientist
   object (`LOCALID_RUSTBORO_SCIENTIST`), the `OnFrame` trigger, the
   state 6 code in `OnTransition`, the scene script with its movements
   and its four texts. `FLAG_HIDE_RUSTBORO_CITY_SCIENTIST` is still set

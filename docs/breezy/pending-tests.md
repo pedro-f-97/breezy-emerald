@@ -383,9 +383,21 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Roxanne (and later Leaders, rivals and Admins) switch out of clearly bad matchups now and then and pick a sensible replacement.
   - [ ] Their last Pokémon is always sent out last.
   - [ ] Battles with a single Pokémon (rival on Route 103) and double battles (Tate and Liza) work normally.
+- [ ] **Team Aqua robbery before the Rustboro Gym** (new game required: trainer and system flags moved) — in-game testing pending.
+  - [ ] Badges, Pokédex, running shoes and other system features work normally on a new game (the system flags moved from 0x860 to 0x880).
+  - [ ] Three police officers stand at x 27, y 20 (blocking the Gym door), x 13, y 16 (next to Devon Corp.) and x 28, y 35 (next to the Pokémon School); the sprite and its colours look right; the Devon and School doors can still be entered.
+  - [ ] Walking across x 23, y 20–24 on the first visit plays the robbery scene (Grunt runs off, Devon employee chases him); the officers' lines change after it.
+  - [ ] Route 116: the Grunt at x 47, y 9 spots the player from x 47, y 10–12, battles (Poochyena Lv. 11, Wingull Lv. 12), then walks into the tunnel and does not come back; Mr. Briney's scene plays afterwards on x 47, y 9.
+  - [ ] Rusturf Tunnel: the Grunt at x 5, y 7 spots the player on x 4, y 7 (on the way north) and battles (Zubat, Tentacool, Poochyena, Lv. 12–13); she does not block the path.
+  - [ ] The Grunt holding Peeko has three Pokémon (Poochyena, Wingull Lv. 13, Carvanha Lv. 14); after his scene, both tunnel Grunts are gone.
+  - [ ] Returning the goods: the officers are gone, the Gym can be entered, and Mr. Stone's request still works.
+  - [ ] Before Roxanne, the rival and Scott are not at the south exit and the exit is open; after beating Roxanne, the rival waits at the south exit, the battle and then Scott's challenge work as before.
+  - [ ] Beating Roxanne no longer starts the robbery scene again.
+  - [ ] Mr. Briney's cottage (after Mr. Stone): Mr. Briney thanks the player, gives the Macho Brace once, says Team Aqua stole his boat, and never offers to sail; visiting the cottage does not hide the rival in Rustboro City.
+  - [ ] Rusturf Tunnel wild Pokémon: Whismur and Noibat appear (about 3 in 10 Noibat), Lv. 8–11.
 - [ ] **Roxanne's new team** (Rustboro Gym) — in-game testing pending.
   - [ ] Roxanne uses Geodude Lv. 12, Dwebble Lv. 13, Cranidos Lv. 13 and Nosepass Lv. 15 with the moves, abilities and items in `trainers.md`.
-  - [ ] After the battle she still gives the Stone Badge and TM39 Rock Tomb, and the stolen Devon Goods scene starts when leaving the Gym.
+  - [ ] After the battle she still gives the Stone Badge and TM39 Rock Tomb; no robbery scene starts afterwards (it now comes before the Gym).
 - [ ] **Rustboro Gym trainers** — in-game testing pending.
   - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 4, y 5) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.

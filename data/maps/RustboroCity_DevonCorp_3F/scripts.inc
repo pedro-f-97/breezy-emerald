@@ -68,12 +68,12 @@ RustboroCity_DevonCorp_3F_EventScript_MeetPresident::
 	clearflag FLAG_HIDE_BRINEYS_HOUSE_MR_BRINEY
 	clearflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
 	setvar VAR_BRINEY_LOCATION, 1
-	clearflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
 	setvar VAR_DEVON_CORP_3F_STATE, 1
-	@ Breezy Emerald: skips state 6 (the removed Devon scientist Match Call
-	@ scene outside); state 7 is the rival battle at the south exit.
-	setvar VAR_ROUTE104_STATE, 1
-	setvar VAR_RUSTBORO_CITY_STATE, 7
+	@ Breezy Emerald: state 6 now means "Mr. Stone's request done, Gym not yet
+	@ beaten" (the Devon scientist scene that used it was removed). The rival
+	@ battle and Scott's challenge at the south exit (state 7) start when
+	@ Roxanne is beaten (RustboroCity_Gym_EventScript_StartRivalBattle).
+	setvar VAR_RUSTBORO_CITY_STATE, 6
 	releaseall
 	end
 

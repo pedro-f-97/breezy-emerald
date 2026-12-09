@@ -69,10 +69,10 @@
 #define FLAG_RUSTBORO_SCOTT_CHALLENGE_EXPLAINED 0x2F // Breezy Emerald: Scott has explained his Battle Dome challenge
 #define FLAG_HIDE_DEEP_PETALBURG_WOODS_GRUNTS        0x30 // Breezy Emerald: the five Team Aqua Grunts in Deep Petalburg Woods
 #define FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS  0x31 // Breezy Emerald: the two Bug Catchers at the Deep Petalburg Woods pond
-#define FLAG_UNUSED_0x032    0x32 // Unused Flag
-#define FLAG_UNUSED_0x033    0x33 // Unused Flag
-#define FLAG_UNUSED_0x034    0x34 // Unused Flag
-#define FLAG_UNUSED_0x035    0x35 // Unused Flag
+#define FLAG_HIDE_RUSTBORO_CITY_POLICE               0x32 // Breezy Emerald: the police officers in Rustboro City (Gym, Devon Corp., Pokémon School)
+#define FLAG_HIDE_ROUTE_116_AQUA_GRUNT               0x33 // Breezy Emerald: Team Aqua Grunt at the Rusturf Tunnel door on Route 116
+#define FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2        0x34 // Breezy Emerald: second Team Aqua Grunt near the Route 116 entrance of Rusturf Tunnel
+#define FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY        0x35 // Breezy Emerald: Mr. Briney's thank-you gift for rescuing Peeko
 #define FLAG_UNUSED_0x036    0x36 // Unused Flag
 #define FLAG_UNUSED_0x037    0x37 // Unused Flag
 #define FLAG_UNUSED_0x038    0x38 // Unused Flag
@@ -1337,15 +1337,15 @@
 #define FLAG_UNUSED_0x4FF                                           0x4FF // Unused Flag
 
 // Trainer Flags
-// Trainer flags occupy 0x500 - 0x85F, the last 9 of which are unused
+// Trainer flags occupy 0x500 - 0x87F (Breezy Emerald: MAX_TRAINERS_COUNT_EMERALD raised from 864 to 896)
 // See constants/opponents.h. The values there + FLAG_TRAINER_FLAG_START are the flag IDs
 
 #define TRAINER_FLAGS_START                                         0x500
-#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x85F
+#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x87F
 
 // System Flags
 
-#define SYSTEM_FLAGS                                   (TRAINER_FLAGS_END + 1) // 0x860
+#define SYSTEM_FLAGS                                   (TRAINER_FLAGS_END + 1) // 0x880
 
 #define FLAG_SYS_POKEMON_GET                         (SYSTEM_FLAGS + 0x0) // FLAG_0x860
 #define FLAG_SYS_POKEDEX_GET                         (SYSTEM_FLAGS + 0x1)

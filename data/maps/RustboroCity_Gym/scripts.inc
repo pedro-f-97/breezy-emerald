@@ -17,13 +17,21 @@ RustboroCity_Gym_EventScript_RoxanneDefeated::
 	msgbox RustboroCity_Gym_Text_StoneBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_RUSTBORO_GYM
 	setflag FLAG_BADGE01_GET
-	setvar VAR_RUSTBORO_CITY_STATE, 1
+	call_if_eq VAR_RUSTBORO_CITY_STATE, 6, RustboroCity_Gym_EventScript_StartRivalBattle
 	addvar VAR_PETALBURG_GYM_STATE, 1
 	setvar VAR_0x8008, 1
 	call Common_EventScript_SetGymTrainers
 	call_if_eq VAR_PETALBURG_GYM_STATE, 6, Common_EventScript_ReadyPetalburgGymForBattle
 	goto RustboroCity_Gym_EventScript_GiveRockTomb
 	end
+
+@ Breezy Emerald: the rival waits at the south exit of the city only after
+@ the Stone Badge (Scott's challenge follows the rival battle).
+RustboroCity_Gym_EventScript_StartRivalBattle::
+	clearflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+	setvar VAR_ROUTE104_STATE, 1
+	setvar VAR_RUSTBORO_CITY_STATE, 7
+	return
 
 RustboroCity_Gym_EventScript_GiveRockTomb::
 	giveitem ITEM_TM_ROCK_TOMB

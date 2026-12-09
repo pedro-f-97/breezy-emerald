@@ -131,6 +131,28 @@ Route116_EventScript_TrainerTipsBagHasPockets::
 	msgbox Route116_Text_TrainerTipsBagHasPockets, MSGBOX_SIGN
 	end
 
+@ Breezy Emerald: after the Devon Goods are stolen, a Grunt guards the Rusturf
+@ Tunnel door. Once beaten, he goes into the tunnel and does not come back.
+Route116_EventScript_AquaGrunt::
+	trainerbattle_single TRAINER_GRUNT_ROUTE_116, Route116_Text_AquaGruntIntro, Route116_Text_AquaGruntDefeat, Route116_EventScript_AquaGruntDefeated
+	msgbox Route116_Text_AquaGruntPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route116_EventScript_AquaGruntDefeated::
+	msgbox Route116_Text_AquaGruntPostBattle, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ROUTE116_AQUA_GRUNT, Route116_Movement_AquaGruntEnterTunnel
+	waitmovement 0
+	removeobject LOCALID_ROUTE116_AQUA_GRUNT
+	setflag FLAG_HIDE_ROUTE_116_AQUA_GRUNT
+	release
+	end
+
+Route116_Movement_AquaGruntEnterTunnel:
+	face_up
+	walk_up
+	step_end
+
 Route116_EventScript_Briney::
 	lock
 	faceplayer
@@ -468,3 +490,14 @@ Route116_Text_TrainerTipsBagHasPockets:
 	.string "No TRAINER can afford to be without\n"
 	.string "a BAG of their own.$"
 
+Route116_Text_AquaGruntIntro:
+	.string "Hold it! Nobody goes into this\n"
+	.string "tunnel. TEAM AQUA's orders!$"
+
+Route116_Text_AquaGruntDefeat:
+	.string "Wha… I lost to a kid?$"
+
+Route116_Text_AquaGruntPostBattle:
+	.string "Fine, go in!\n"
+	.string "The others in there will deal\l"
+	.string "with you!$"

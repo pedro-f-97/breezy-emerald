@@ -9,6 +9,56 @@ RustboroCity_OnTransition:
 	call Common_EventScript_SetupRivalGfxId
 	end
 
+@ Breezy Emerald: the police guard the city until the Devon Goods are returned.
+@ The officer at the Gym door blocks it, so the Gym opens only after the
+@ Team Aqua robbery is dealt with (FLAG_HIDE_RUSTBORO_CITY_POLICE).
+RustboroCity_EventScript_GymPoliceman::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECOVERED_DEVON_GOODS, RustboroCity_EventScript_PolicemanGoodsRecovered
+	goto_if_set FLAG_DEVON_GOODS_STOLEN, RustboroCity_EventScript_GymPolicemanGoodsStolen
+	msgbox RustboroCity_Text_GymPolicemanClosed, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_GymPolicemanGoodsStolen::
+	msgbox RustboroCity_Text_GymPolicemanGoodsStolen, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_PolicemanGoodsRecovered::
+	msgbox RustboroCity_Text_PolicemanGoodsRecovered, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_DevonPoliceman::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECOVERED_DEVON_GOODS, RustboroCity_EventScript_PolicemanGoodsRecovered
+	goto_if_set FLAG_DEVON_GOODS_STOLEN, RustboroCity_EventScript_DevonPolicemanGoodsStolen
+	msgbox RustboroCity_Text_DevonPolicemanGuarding, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_DevonPolicemanGoodsStolen::
+	msgbox RustboroCity_Text_DevonPolicemanGoodsStolen, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_SchoolPoliceman::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECOVERED_DEVON_GOODS, RustboroCity_EventScript_PolicemanGoodsRecovered
+	goto_if_set FLAG_DEVON_GOODS_STOLEN, RustboroCity_EventScript_SchoolPolicemanGoodsStolen
+	msgbox RustboroCity_Text_SchoolPolicemanGuarding, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_SchoolPolicemanGoodsStolen::
+	msgbox RustboroCity_Text_SchoolPolicemanGoodsStolen, MSGBOX_DEFAULT
+	release
+	end
+
 RustboroCity_EventScript_FatMan::
 	lock
 	faceplayer
@@ -187,6 +237,8 @@ RustboroCity_EventScript_StolenGoodsScene::
 	clearflag FLAG_HIDE_ROUTE_116_MR_BRINEY
 	clearflag FLAG_HIDE_RUSTURF_TUNNEL_PEEKO
 	clearflag FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2
+	clearflag FLAG_HIDE_ROUTE_116_AQUA_GRUNT
 	setflag FLAG_HIDE_BRINEYS_HOUSE_MR_BRINEY
 	setflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
 	releaseall
@@ -479,6 +531,7 @@ RustboroCity_EventScript_ReturnGoods::
 	closemessage
 	setflag FLAG_RETURNED_DEVON_GOODS
 	setflag FLAG_HIDE_RUSTBORO_CITY_DEVON_EMPLOYEE_1
+	setflag FLAG_HIDE_RUSTBORO_CITY_POLICE
 	setvar VAR_RUSTBORO_CITY_STATE, 5
 	delay 30
 	warp MAP_RUSTBORO_CITY_DEVON_CORP_3F, 2, 2
@@ -1454,3 +1507,43 @@ RustboroCity_Text_ScottExplainLowSweep:
 	.string "and everywhere else!\p"
 	.string "Well, we'll be off.\n"
 	.string "Keep it up, {PLAYER}{KUN}!$"
+
+RustboroCity_Text_GymPolicemanClosed:
+	.string "Sorry, kid. The GYM is closed.\p"
+	.string "TEAM AQUA has been spotted around\n"
+	.string "RUSTBORO, so we're here to protect\l"
+	.string "the citizens.\p"
+	.string "Nobody goes in until the city\n"
+	.string "is safe again.$"
+
+RustboroCity_Text_GymPolicemanGoodsStolen:
+	.string "TEAM AQUA robbed DEVON!\n"
+	.string "The thief ran off toward ROUTE 116.\p"
+	.string "I can't leave my post…\n"
+	.string "The GYM stays closed until this\l"
+	.string "is sorted out.$"
+
+RustboroCity_Text_PolicemanGoodsRecovered:
+	.string "You got DEVON's package back?\n"
+	.string "Amazing!\p"
+	.string "Hurry and return it to the man\n"
+	.string "from DEVON!$"
+
+RustboroCity_Text_DevonPolicemanGuarding:
+	.string "I'm guarding DEVON CORPORATION.\p"
+	.string "Their research is exactly what a gang\n"
+	.string "like TEAM AQUA would be after.$"
+
+RustboroCity_Text_DevonPolicemanGoodsStolen:
+	.string "They got past us and stole a package\n"
+	.string "from DEVON…\p"
+	.string "How embarrassing!$"
+
+RustboroCity_Text_SchoolPolicemanGuarding:
+	.string "The children at the POKéMON SCHOOL\n"
+	.string "are safe while I'm on duty!$"
+
+RustboroCity_Text_SchoolPolicemanGoodsStolen:
+	.string "A robbery at DEVON?\p"
+	.string "I have to stay here and keep\n"
+	.string "the children safe.$"

@@ -23,10 +23,16 @@ Each entry includes:
 
 ### Pokémon — Added
 
+- Noibat in Rusturf Tunnel (30%, Lv. 8–11); Whismur there now
+  Lv. 8–11 (was Lv. 5–8). See `pokemon.md`.
 - Dwebble in Petalburg Woods: Rock Smash, 100%, Lv. 18–22 (new Rock
   Smash table). See `pokemon.md`.
 
 ### Trainers — Added
+
+- Route 116 and Rusturf Tunnel: two new Team Aqua Grunts (Lv. 11–13,
+  two and three Pokémon), at the tunnel door and in its entrance room.
+  See `trainers.md`.
 
 - Deep Petalburg Woods: Bug Catchers Liam and Rory (Lv. 18–20, three
   bug Pokémon each) stand by the pond from the next visit after the
@@ -46,6 +52,16 @@ Each entry includes:
 
 ### World — Modified
 
+- Rustboro City: the Team Aqua robbery of Devon now happens before the
+  Gym. The robbery plays on the first visit, police officers guard the
+  city (one blocks the Gym door) until the Devon Goods are returned, and
+  Grunts guard the Rusturf Tunnel door on Route 116 and its entrance
+  room. Mr. Stone's request now comes before the Gym; the rival battle
+  and Scott's challenge still come after it. See "Team Aqua robbery
+  before the Gym" in `world.md`.
+- Mr. Briney no longer sails: Team Aqua stole his boat. He gives a
+  Macho Brace for rescuing Peeko instead. See "Mr. Briney's Cottage" in
+  `world.md`.
 - Petalburg Woods: the Miracle Seed girl no longer mentions the
   Rustboro Gym Badge, which the player may not have yet. See `world.md`.
 - Deep Petalburg Woods event: Norman now gives TM102 Echoed Voice
@@ -76,6 +92,10 @@ Each entry includes:
 
 ### Trainers — Modified
 
+- Rusturf Tunnel: the Grunt holding Peeko now has Poochyena, Wingull
+  (Lv. 13) and Carvanha (Lv. 14) instead of Poochyena Lv. 11.
+- `MAX_TRAINERS_COUNT_EMERALD` raised from 864 to 896: the system flags
+  moved, so older saves are not compatible. See `trainers.md`.
 - Petalburg Woods: the Cut hint Hiker is now a trainer, Hiker Eldon
   (Wurmple Lv. 7, Combee Lv. 8; reuses the unused `TRAINER_DUDLEY`
   entry). He faces the north exit path and gives the Cutter hint after

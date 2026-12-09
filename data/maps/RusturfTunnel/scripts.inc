@@ -330,6 +330,8 @@ RusturfTunnel_EventScript_Grunt::
 	waitmovement 0
 	removeobject LOCALID_RUSTURF_TUNNEL_BRINEY
 	removeobject LOCALID_RUSTURF_TUNNEL_PEEKO
+	removeobject LOCALID_RUSTURF_TUNNEL_GRUNT_2
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2
 	clearflag FLAG_DEVON_GOODS_STOLEN
 	setflag FLAG_RECOVERED_DEVON_GOODS
 	setvar VAR_RUSTBORO_CITY_STATE, 4
@@ -410,6 +412,13 @@ RusturfTunnel_Movement_PeekoExit:
 	walk_left
 	walk_left
 	step_end
+
+@ Breezy Emerald: a second Grunt keeps watch on the way from the Route 116
+@ entrance to the Grunt holding Peeko. She leaves with him.
+RusturfTunnel_EventScript_Grunt2::
+	trainerbattle_single TRAINER_GRUNT_RUSTURF_TUNNEL_2, RusturfTunnel_Text_Grunt2Intro, RusturfTunnel_Text_Grunt2Defeat
+	msgbox RusturfTunnel_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
+	end
 
 RusturfTunnel_EventScript_Mike::
 	trainerbattle_single TRAINER_MIKE_2, RusturfTunnel_Text_MikeIntro, RusturfTunnel_Text_MikeDefeat
@@ -523,3 +532,13 @@ RusturfTunnel_Text_MikePostBattle:
 	.string "protect POKéMON, right?\l"
 	.string "There's a feel-good story!$"
 
+RusturfTunnel_Text_Grunt2Intro:
+	.string "You got past the lookout outside?\n"
+	.string "Then I'll stop you myself!$"
+
+RusturfTunnel_Text_Grunt2Defeat:
+	.string "Ugh, you're tougher than you look!$"
+
+RusturfTunnel_Text_Grunt2PostBattle:
+	.string "Our guy with the package is just\n"
+	.string "up ahead. Much good may it do you!$"

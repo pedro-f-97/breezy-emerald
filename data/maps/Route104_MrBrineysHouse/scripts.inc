@@ -5,7 +5,6 @@ Route104_MrBrineysHouse_MapScripts::
 Route104_MrBrineysHouse_OnTransition:
 	setflag FLAG_LANDMARK_MR_BRINEY_HOUSE
 	call_if_eq VAR_BRINEY_HOUSE_STATE, 1, Route104_MrBrineysHouse_EventScript_SetBrineyPeekoPos
-	call_if_set FLAG_RECEIVED_POKENAV, Route104_MrBrineysHouse_EventScript_HideRustboroRival
 	end
 
 Route104_MrBrineysHouse_EventScript_HideRustboroRival::
@@ -19,13 +18,25 @@ Route104_MrBrineysHouse_EventScript_SetBrineyPeekoPos::
 	setobjectmovementtype LOCALID_BRINEYS_HOUSE_PEEKO, MOVEMENT_TYPE_WALK_SEQUENCE_LEFT_UP_RIGHT_DOWN
 	return
 
+@ Breezy Emerald: Team Aqua stole Mr. Briney's boat, so he no longer sails.
+@ He thanks the player for rescuing Peeko with a Macho Brace. The sailing
+@ scripts below are kept in the file but can no longer be reached.
 Route104_MrBrineysHouse_EventScript_Briney::
 	lock
 	faceplayer
-	call_if_unset FLAG_MR_BRINEY_SAILING_INTRO, Route104_MrBrineysHouse_EventScript_SailingIntro
-	goto_if_unset FLAG_DELIVERED_STEVEN_LETTER, Route104_MrBrineysHouse_EventScript_SailBothDeliveries
-	goto_if_unset FLAG_DELIVERED_DEVON_GOODS, Route104_MrBrineysHouse_EventScript_SailDeliverPackage
-	goto Route104_MrBrineysHouse_EventScript_WhereAreWeBound
+	goto_if_set FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY, Route104_MrBrineysHouse_EventScript_BoatStolen
+	msgbox Route104_MrBrineysHouse_Text_WaitUpPeeko, MSGBOX_DEFAULT
+	msgbox Route104_MrBrineysHouse_Text_ThanksForSavingPeeko, MSGBOX_DEFAULT
+	giveitem ITEM_MACHO_BRACE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY
+	msgbox Route104_MrBrineysHouse_Text_ExplainMachoBraceNoBoat, MSGBOX_DEFAULT
+	release
+	end
+
+Route104_MrBrineysHouse_EventScript_BoatStolen::
+	msgbox Route104_MrBrineysHouse_Text_BoatStolen, MSGBOX_DEFAULT
+	release
 	end
 
 Route104_MrBrineysHouse_EventScript_SailingIntro::
@@ -156,3 +167,24 @@ Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
 Route104_MrBrineysHouse_Text_Peeko:
 	.string "PEEKO: Pii piihyoro!$"
 
+Route104_MrBrineysHouse_Text_ThanksForSavingPeeko:
+	.string "Hm? You're {PLAYER}{KUN}!\n"
+	.string "You saved my darling PEEKO!\l"
+	.string "We owe so much to you!\p"
+	.string "Here, take this as my thanks.$"
+
+Route104_MrBrineysHouse_Text_ExplainMachoBraceNoBoat:
+	.string "MR. BRINEY: A POKéMON holding that\n"
+	.string "MACHO BRACE grows stronger faster,\l"
+	.string "though it slows down in battle.\p"
+	.string "I'd gladly take you anywhere by boat\n"
+	.string "to repay you, but…\p"
+	.string "Those TEAM AQUA thugs stole my boat\n"
+	.string "when they took PEEKO!\p"
+	.string "An old sea dog with no boat…\n"
+	.string "What a sorry sight I am.$"
+
+Route104_MrBrineysHouse_Text_BoatStolen:
+	.string "MR. BRINEY: TEAM AQUA stole my boat…\p"
+	.string "At least I have my darling PEEKO\n"
+	.string "back, thanks to you!$"

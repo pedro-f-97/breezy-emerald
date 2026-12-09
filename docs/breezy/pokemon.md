@@ -192,11 +192,20 @@ the notes below keep the old name.
 
 ### Whismur and Loudred
 
-- **Whismur** only in Rusturf Tunnel (100%, unchanged). Removed from
+- **Whismur** only in Rusturf Tunnel (70%, Lv. 8–11; was 100%,
+  Lv. 5–8; see "Noibat" below). Removed from
   Route 116 (40%), Desert Underpass (34%) and Victory Road 1F (5%).
 - **Loudred** no longer found in the wild for now; obtainable by
   evolving Whismur (level 20). Removed from Desert Underpass (16%) and
   Victory Road 1F (10%). Exploud is not found in the wild (unchanged).
+
+### Noibat (Implemented – Untested)
+
+- **Noibat** added to Rusturf Tunnel (cave, all day, 30%, Lv. 8–11), in
+  three 10% slots (Lv. 8, 9 and 10–11) that were Whismur. Noibat was not
+  found in the wild before. Noivern is obtained by evolving Noibat
+  (level 48).
+- Whismur levels raised in the same table: now Lv. 8–11 (was Lv. 5–8).
 
 ### Marill
 
@@ -503,6 +512,7 @@ fishing redesign.
 | Petalburg Woods | All day | Wurmple 50%, Combee 30%, Silcoon 10%, Cascoon 10% (Lv. 5–6) | Temporary |
 | Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
 | Route 116 | All day | Taillow 75%, Abra 25% (Lv. 6–8) | Temporary; only two species |
+| Rusturf Tunnel | All day | Whismur 70%, Noibat 30% (Lv. 8–11) | |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
 | Route 118 | All day | Wobbuffet 100% (Lv. 24–27) | Temporary; only one species |

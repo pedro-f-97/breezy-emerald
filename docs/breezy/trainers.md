@@ -33,6 +33,18 @@ Records trainer changes: identity, location, team composition, levels, and notab
   - **Planned**: a stronger level for late-game battles (e.g. the last
     Gyms, the Elite Four and the Champion), not yet decided.
 
+### Trainer slots (`MAX_TRAINERS_COUNT_EMERALD`) — Modified (Implemented – Untested)
+
+- `MAX_TRAINERS_COUNT_EMERALD` raised from 864 to 896
+  (`include/constants/opponents.h`), because every free slot and every
+  unused vanilla entry had been used. Each trainer has a "defeated"
+  flag, so the trainer flags now take 0x500–0x87F and the system flags
+  start at 0x880 instead of 0x860 (`include/constants/flags.h`).
+  **Saves made before this change are not compatible** (badges and other
+  system flags would be read from the wrong place): a new game is needed.
+- `TRAINERS_COUNT_EMERALD` is 866 (IDs 864–865 used by the Route 116 and
+  Rusturf Tunnel Grunts), so 30 slots are free.
+
 ## Route 103
 
 ### Rival, first battle (`TRAINER_MAY_ROUTE_103_*`, `TRAINER_BRENDAN_ROUTE_103_*`) — Modified (Implemented – Validated)
@@ -207,12 +219,10 @@ may use TM moves).
   (from the next visit after Shelly is beaten; see `world.md`). Liam at
   x 33, y 20 (Matt's old spot), facing east, sight 2; Rory at x 37,
   y 24, facing west, sight 2 (over the east path to the pond).
-- **Entries**: new IDs 862 (`TRAINER_LIAM`) and 863 (`TRAINER_RORY`);
-  `TRAINERS_COUNT_EMERALD` is now 864, equal to
-  `MAX_TRAINERS_COUNT_EMERALD`, so **no free trainer slot is left**
-  (no unused vanilla entry was left either). More trainers will need
-  existing entries to be replaced or the maximum to be raised (which
-  moves the system flags and breaks existing saves).
+- **Entries**: new IDs 862 (`TRAINER_LIAM`) and 863 (`TRAINER_RORY`),
+  the last two free slots below the old maximum (864; no unused vanilla
+  entry was left either). The maximum was raised to 896 afterwards (see
+  "Trainer slots" under "Global Trainer Rules").
 - **Class / sprite**: Bug Catcher, "Male" encounter music. Single
   battles, AI "Check Bad Move", IVs 8 in every stat (as the Grunts), no
   natures, abilities or held items set. Levels 18–20, at the Grunts'
@@ -348,3 +358,44 @@ Mia, Ivan) keep their vanilla teams. Map positions: "Rustboro Pond" in
 | 2 | Diglett | 16 | Arena Trap | Jolly | Bulldoze, Mud-Slap, Astonish, Sand Attack |
 | 3 | Seviper | 17 | Shed Skin | Adamant | Poison Tail, Bite, Wrap, Screech |
 | 3 | Tyrogue | 17 | Guts | Adamant | Fake Out, Low Sweep (TM), Bulk Up (TM), Tackle |
+
+## Route 116 and Rusturf Tunnel
+
+Event in `world.md` ("Team Aqua robbery before the Gym"). All three
+Grunts: Team Aqua class, Aqua music, single battles, AI "Check Bad Move",
+IVs 8 in every stat, no natures, abilities or held items set, default
+level-up moves (read from the Generation IX learnsets; not yet checked
+in game). Levels sit between the Rustboro Gym trainers (Lv. 10–12) and
+Roxanne, who now comes after them. Species are provisional (Team Aqua
+roster still to be defined).
+
+### Team Aqua Grunt, Route 116 (`TRAINER_GRUNT_ROUTE_116`) — Added (Implemented – Untested)
+
+New ID 864. Aqua Grunt M sprite, at the Rusturf Tunnel door (x 47, y 9),
+facing south, sight 3.
+
+| Pokémon | Level | Default moves |
+|---|---|---|
+| Poochyena | 11 | Tackle, Howl, Sand Attack, Bite |
+| Wingull | 12 | Growl, Water Gun, Quick Attack, Supersonic |
+
+### Team Aqua Grunt, Rusturf Tunnel entrance (`TRAINER_GRUNT_RUSTURF_TUNNEL_2`) — Added (Implemented – Untested)
+
+New ID 865. Aqua Grunt F sprite, x 5, y 7, facing west, sight 2.
+
+| Pokémon | Level | Default moves |
+|---|---|---|
+| Zubat | 12 | Absorb, Supersonic, Astonish, Mean Look |
+| Tentacool | 12 | Water Gun, Acid, Wrap, Supersonic |
+| Poochyena | 13 | Howl, Sand Attack, Bite, Leer |
+
+### Team Aqua Grunt with Peeko (`TRAINER_GRUNT_RUSTURF_TUNNEL`) — Modified (Implemented – Untested)
+
+Vanilla entry and scene (he holds Peeko and the Devon Goods). Team
+changed from Poochyena Lv. 11 (IVs 0) to three Pokémon, IVs 8:
+
+| Pokémon | Level | Default moves |
+|---|---|---|
+| Poochyena | 13 | Howl, Sand Attack, Bite, Leer |
+| Wingull | 13 | Growl, Water Gun, Quick Attack, Supersonic |
+| Carvanha | 14 | Leer, Poison Fang, Focus Energy, Scary Face |
