@@ -512,9 +512,11 @@ region map section and name popup shared with Petalburg Woods
   connection to
   Underwater Deep Petalburg Woods (see below). Reaching it needs Surf
   (the pond is surfable from its shore) and Dive.
-- **Not yet implemented**: wild encounters (the tall grass has no
-  encounter table yet; species to be decided, Bug and Dark types,
-  Bug or Water types in the water, without repeating Surskit).
+- **Wild encounters** (Implemented – Untested): tall grass table
+  `gDeepPetalburgWoods`, Venipede 45%, Spinarak 45%, Beedrill 10%
+  (Lv. 13–16); see "Third pass" in `pokemon.md`. Not yet implemented:
+  a surfing table for the pond (Bug or Water types, without repeating
+  Surskit).
 
 ### Underwater Deep Petalburg Woods (`Underwater_DeepPetalburgWoods`) (Implemented – Untested)
 

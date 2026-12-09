@@ -14,6 +14,20 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Pokémon — Modified
+
+- Wild encounters, third pass (see "Third pass" in `pokemon.md`):
+  Poochyena line moved from Routes 101–102 to Route 121 (as Mightyena,
+  with a new night table); Lotad removed from Route 103 (Lotad line
+  only on Route 114); Ralts line moved from Route 102 to Route 123 (as
+  Kirlia); Route 101 and 102 night tables removed.
+- Added: Sentret, Lillipup and Farfetch'd (Route 101); Lillipup, Mareep,
+  rare Tauros and rare Ponyta (Route 102, now Lv. 4–5); Hoppip, Farfetch'd, Slowpoke and Buizel
+  (Route 103); Ducklett, replacing Taillow, and Meowth (Rustboro Pond); Caterpie and Sewaddle (Petalburg Woods); new Deep
+  Petalburg Woods table with Venipede, Spinarak and Beedrill.
+- Grass levels raised: Route 104 south Lv. 4–6, Petalburg Woods
+  Lv. 5–7, Rustboro Pond Lv. 6–8, Route 116 Lv. 7–9.
+
 ### World — Fixed
 
 - Scott's challenge (Rustboro City): after losing to Tucker, retrying

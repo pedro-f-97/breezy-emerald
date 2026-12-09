@@ -79,6 +79,8 @@ redesigned.
 - **Mightyena** no longer found in the wild for now; obtainable by
   evolving Poochyena (level 18). Removed from Routes 120 (30%),
   121 (20%) and 123 (20%).
+- Changed again: the Poochyena line moved to Route 121 as Mightyena
+  (see "Third pass").
 
 ### Zigzagoon and Linoone
 
@@ -106,6 +108,8 @@ redesigned.
 - **Lombre** kept on Route 114 (20%, unchanged), in the same table as
   Lotad (an approved exception to guideline 4). Ludicolo is not found in
   the wild (unchanged).
+- Changed again: Lotad removed from Route 103; the Lotad line is now
+  only on Route 114 (see "Third pass").
 
 ### Seedot
 
@@ -491,6 +495,71 @@ are provisional and will be reviewed.
   field only with the Dynamo Badge, so these rocks are for a later
   visit to the woods.
 
+### Third pass (Routes 101–103, Rustboro Pond, Petalburg Woods, Deep Petalburg Woods, Routes 121 and 123) (Implemented – Untested)
+
+Grass (`land_mons`) tables, encounter rate 20 as before. New species
+for these locations come from other generations (all Generation I–VI).
+
+- **Poochyena line** moved from Routes 101 and 102 to **Route 121**,
+  where it appears as **Mightyena** (Lv. 25–28; Poochyena evolves at
+  level 18): 40% during the day, 60% at night (new night table
+  `gRoute121_Night`), next to Nuzleaf (60% day, 40% night). Removed:
+  Poochyena from Route 101 (10% day, 40% night) and Route 102 (36% day,
+  75% night). Poochyena is obtained by breeding Mightyena. Team Aqua
+  trainers still use Poochyena (trainer parties are unchanged).
+- **Route 101 and Route 102 night tables removed**
+  (`gRoute101_Night`, `gRoute102_Night`): they only existed to make
+  Poochyena more common at night. Both routes now use the same table
+  all day.
+- **Lotad line** only on Route 114 (Lotad 51%, Lombre 30%, unchanged).
+  Removed: Lotad from Route 103 (100%).
+- **Route 101** (Lv. 2–3): Zigzagoon 20% (was 40% day, 10% night),
+  **Sentret** 20% (new), **Lillipup** 20% (new), Plusle 15% and Minun
+  15% (were 25% each), **Farfetch'd** 10% (new).
+- **Route 102** (Lv. 4–5, was Lv. 3–4): Zigzagoon 35% (was 60% day,
+  21% night), **Lillipup** 35% (new), **Mareep** 20% (new), **Tauros**
+  5% (new, rare: strong for the start of the game), **Ponyta** 5% (new,
+  in Ralts' former slots). Ralts removed (was 4%).
+- **Route 103** (Lv. 2–4): **Hoppip** 30%, **Farfetch'd** 30%,
+  **Slowpoke** 20%, **Buizel** 20% (all new; Lotad removed).
+- **Petalburg Woods** (Lv. 5–7, was Lv. 5–6; each slot's maximum
+  raised by 1): Wurmple 30% (was 50%), **Caterpie**
+  20% (new), **Sewaddle** 20% (new), Combee 20% (was 30%), Silcoon 5%
+  and Cascoon 5% (were 10% each, kept equal).
+- **Deep Petalburg Woods** (new table `gDeepPetalburgWoods`, all day,
+  Lv. 13–16): **Venipede** 45%, **Spinarak** 45%, **Beedrill** 10%. The
+  map had no encounter table before. The Weedle line follows its
+  evolution levels (Kakuna at 7, Beedrill at 10), so at these levels it
+  appears as Beedrill, in rare slots (guideline 4); Weedle and Kakuna
+  are obtained by breeding Beedrill. Venipede and Spinarak evolve at
+  level 22.
+- None of the new species was found in Hoenn before (Ponyta included),
+  except Spinarak
+  and Mareep, which are also in the Safari Zone (Southeast, unchanged);
+  Mareep is also in Altering Cave (unchanged).
+- **Ralts line** moved from Route 102 to **Route 123**, where it
+  appears as **Kirlia** (20%, Lv. 26–28, in three former Breloom slots;
+  Ralts evolves at level 20, Kirlia at 30). Route 123 is now Breloom
+  40% (was 60%), Swablu 40%, Kirlia 20%. Ralts is obtained by breeding
+  Kirlia; Gardevoir and Gallade by evolving Kirlia. Wally's Ralts is
+  unchanged.
+- **Rustboro Pond** (former Route 104 north): grass levels raised by 2
+  in every slot (Lv. 6–8, was Lv. 4–6). **Ducklett** 25% (new) in
+  Taillow's former slots; Taillow removed there (25%). **Meowth** 15%
+  (new). Surskit 25% (was 35%), Oddish 20% (was 30%), Skitty 15% (was
+  10%); the slots were reassigned to reach these rates, keeping each
+  slot's level. Taillow stays on Route 104 south (40%) and Route 116 (75%).
+  Ducklett and Meowth were not found in Hoenn before; Persian is
+  obtained by evolving Meowth.
+- **Level progression** of the early areas, raised by 1 in every slot
+  (grass only; surfing, fishing and Rock Smash unchanged):
+  Route 104 south Lv. 4–6 (was 3–5), Route 116 Lv. 7–9 (was 6–8).
+  Order: Route 101 (2–3), Route 103 (2–4), Route 102 (4–5), Route 104
+  south (4–6), Petalburg Woods (5–7), Rustboro Pond (6–8), Route 116
+  (7–9), Rusturf Tunnel (8–11), Deep Petalburg Woods (13–16).
+- Not yet checked: whether the DexNav shows the new species correctly
+  on these maps.
+
 ### Fishing species (deferred)
 
 Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
@@ -501,17 +570,16 @@ fishing redesign.
 
 | Location | Period | Table (levels) | Note |
 |---|---|---|---|
-| Route 101 | Day | Zigzagoon 40%, Plusle 25%, Minun 25%, Poochyena 10% (Lv. 2–3) | |
-| Route 101 | Night (new) | Poochyena 40%, Plusle 25%, Minun 25%, Zigzagoon 10% (Lv. 2–3) | |
-| Route 102 | Day | Zigzagoon 60%, Poochyena 36%, Ralts 4% (Lv. 3–4) | Temporary |
-| Route 102 | Night (new) | Poochyena 75%, Zigzagoon 21%, Ralts 4% (Lv. 3–4) | Temporary |
-| Route 103 | All day | Lotad 100% (Lv. 2–4) | Temporary; only one species left (Wingull removed, see above) |
-| Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 3–5) | |
-| Rustboro Pond (former Route 104 north) | All day | Surskit 35%, Oddish 30%, Taillow 25%, Skitty 10% (Lv. 4–6) | `gRustboroPond` |
+| Route 101 | All day | Zigzagoon 20%, Sentret 20%, Lillipup 20%, Plusle 15%, Minun 15%, Farfetch'd 10% (Lv. 2–3) | Night table removed |
+| Route 102 | All day | Zigzagoon 35%, Lillipup 35%, Mareep 20%, Tauros 5%, Ponyta 5% (Lv. 4–5) | Night table removed |
+| Route 103 | All day | Hoppip 30%, Farfetch'd 30%, Slowpoke 20%, Buizel 20% (Lv. 2–4) | |
+| Route 104 (south) | All day | Taillow 40%, Oddish 30%, Wingull 30% (Lv. 4–6) | Levels raised by 1 (third pass) |
+| Rustboro Pond (former Route 104 north) | All day | Surskit 25%, Ducklett 25%, Oddish 20%, Meowth 15%, Skitty 15% (Lv. 6–8) | `gRustboroPond` |
 | Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
-| Petalburg Woods | All day | Wurmple 50%, Combee 30%, Silcoon 10%, Cascoon 10% (Lv. 5–6) | Temporary |
+| Petalburg Woods | All day | Wurmple 30%, Caterpie 20%, Sewaddle 20%, Combee 20%, Silcoon 5%, Cascoon 5% (Lv. 5–7) | |
+| Deep Petalburg Woods (new) | All day | Venipede 45%, Spinarak 45%, Beedrill 10% (Lv. 13–16) | `gDeepPetalburgWoods` |
 | Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
-| Route 116 | All day | Taillow 75%, Abra 25% (Lv. 6–8) | Temporary; only two species |
+| Route 116 | All day | Taillow 75%, Abra 25% (Lv. 7–9) | Temporary; only two species |
 | Rusturf Tunnel | All day | Whismur 70%, Noibat 30% (Lv. 8–11) | |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
@@ -520,8 +588,9 @@ fishing redesign.
 | Route 115 | All day | Jigglypuff 60%, Wingull 30%, Swellow 10% (Lv. 23–26) | Temporary |
 | Route 119 | All day | Gulpin 60%, Kecleon 10%, Swalot 10%, Vigoroth 10%, Tropius 10% (Lv. 24–27) | |
 | Route 120 | All day | Ninjask 70%, Kecleon 30% (Lv. 25–27) | Temporary; only two species |
-| Route 121 | All day | Nuzleaf 100% (Lv. 25–28) | Temporary; only one species |
-| Route 123 | All day | Breloom 60%, Swablu 40% (Lv. 25–28) | Temporary |
+| Route 121 | Day | Nuzleaf 60%, Mightyena 40% (Lv. 25–28) | |
+| Route 121 | Night (new) | Mightyena 60%, Nuzleaf 40% (Lv. 25–28) | `gRoute121_Night` |
+| Route 123 | All day | Breloom 40%, Swablu 40%, Kirlia 20% (Lv. 25–28) | Temporary |
 | Desert Underpass | All day | Ditto 100% (Lv. 35–45) | Temporary; only one species left |
 | Victory Road 1F | All day | Golbat 61%, Hariyama 34%, Medicham 5% (Lv. 36–40) | Temporary |
 | Victory Road B1F | All day | Hariyama 46%, Golbat 44%, Medicham 5%, Mawile 5% (Lv. 38–42) | Temporary |

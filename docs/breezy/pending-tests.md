@@ -14,6 +14,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 
 ## Features
 
+- [ ] **Wild encounters, third pass** (Routes 101–103, Rustboro Pond, Petalburg Woods, Deep Petalburg Woods, Routes 121 and 123) — in-game testing pending.
+  - [ ] Route 101: Zigzagoon, Sentret, Lillipup, Plusle, Minun and Farfetch'd (Lv. 2–3), the same at night; no Poochyena.
+  - [ ] Route 102: Zigzagoon, Lillipup, Mareep, rare Tauros and rare Ponyta (Lv. 4–5), the same at night; no Poochyena and no Ralts.
+  - [ ] Route 103: Hoppip, Farfetch'd, Slowpoke and Buizel (Lv. 2–4); no Lotad.
+  - [ ] Rustboro Pond grass: Surskit, Oddish, Ducklett, Meowth and Skitty (Lv. 6–8); no Taillow.
+  - [ ] Petalburg Woods: Wurmple, Caterpie, Sewaddle, Combee, Silcoon and Cascoon (Lv. 5–7).
+  - [ ] Route 104 south grass is Lv. 4–6 and Route 116 grass is Lv. 7–9.
+  - [ ] Deep Petalburg Woods tall grass now has encounters: Venipede, Spinarak and rare Beedrill (Lv. 13–16).
+  - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
+  - [ ] Route 121: Nuzleaf and Mightyena (Lv. 25–28), Mightyena more common at night.
+  - [ ] DexNav and the Pokédex area screen show the new species on these maps.
+
 - ✅ **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — tested in-game.
   - ✅ Using a TM teaches the move and the TM stays in the bag.
   - ✅ The TM pocket does not show a quantity for TMs.
