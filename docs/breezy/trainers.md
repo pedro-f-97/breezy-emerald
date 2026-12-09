@@ -568,40 +568,103 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
 ## Route 116 and Rusturf Tunnel
 
 Event in `world.md` ("Team Aqua robbery before the Gym"). All three
-Grunts: Team Aqua class, Aqua music, single battles, AI "Check Bad Move",
-IVs 8 in every stat, no natures, abilities or held items set, default
-level-up moves (read from the Generation IX learnsets; not yet checked
-in game). Levels sit between the Rustboro Gym trainers (Lv. 10–12) and
+Grunts: Team Aqua class, Aqua music, single battles, AI "Basic Trainer"
+(was "Check Bad Move"), IVs 8 in every stat, no held items; abilities,
+natures and moves chosen by hand (level-up moves at or below each
+level). Levels sit between the Rustboro Gym trainers (Lv. 10–12) and
 Roxanne, who now comes after them. Species are provisional (Team Aqua
 roster still to be defined).
+
+### Route 116 trainers (`TRAINER_JOEY`, `TRAINER_JOSE`, `TRAINER_JERRY_1`–`_5`, `TRAINER_KAREN_1`–`_5`, `TRAINER_JANICE`, `TRAINER_CLARK`, `TRAINER_DEVAN`, `TRAINER_JOHNSON`, `TRAINER_DAWSON`, `TRAINER_SARAH`) — Modified (Implemented – Untested)
+
+Route 116 now comes before Roxanne (in vanilla, after her). Lv. 10–11
+(were Lv. 8–9, one or two Pokémon), IVs 10 (were 0–6), AI "Basic
+Trainer" (was "Check Bad Move"). Species from Route 116, Rusturf Tunnel
+and nearby areas (Petalburg Woods, Rustboro Pond, Route 104), plus a few
+not found in the wild nearby (Machop, Drilbur, Jigglypuff, Snubbull,
+Eevee, Spritzee, Swirlix, Swablu, Ralts; Beautifly evolves from the
+Petalburg Woods Silcoon). Moves are
+level-up moves at or below each level (level 1 moves included).
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Youngster Joey | Machop | 10 | Guts | Adamant | Low Kick, Revenge, Leer, Focus Energy |
+| | Pidgey | 11 | Keen Eye | Jolly | Gust, Tackle, Sand Attack |
+| Bug Catcher Jose | Combee | 10 | Hustle | Adamant | Bug Bite, Gust, Struggle Bug, Sweet Scent |
+| | Beautifly | 11 | Swarm | Modest | Gust, Bug Bite, Poison Sting, String Shot |
+| School Kid Jerry | Ralts | 10 | Synchronize | Modest | Confusion, Disarming Voice, Hypnosis, Double Team |
+| | Oddish | 11 | Chlorophyll | Modest | Absorb, Acid, Sweet Scent, Growth |
+| School Kid Karen | Whismur | 10 | Soundproof | Modest | Echoed Voice, Pound, Astonish, Howl |
+| | Swablu | 11 | Natural Cure | Modest | Disarming Voice, Peck, Mist, Growl |
+| Lass Janice | Jigglypuff | 10 | Cute Charm | Modest | Sing, Echoed Voice, Disarming Voice, Defense Curl |
+| | Snubbull | 11 | Intimidate | Adamant | Bite, Fire Fang, Charm, Scary Face |
+| Hiker Clark | Roggenrola | 10 | Sturdy | Impish | Tackle, Sand Attack, Harden, Stealth Rock |
+| | Onix | 11 | Sturdy | Impish | Rock Throw, Smack Down, Bind, Rock Polish |
+| Hiker Devan | Drilbur | 10 | Sand Rush | Adamant | Mud-Slap, Scratch, Rapid Spin, Hone Claws |
+| | Dwebble | 11 | Sturdy | Impish | Smack Down, Fury Cutter, Withdraw, Sand Attack |
+| Youngster Johnson | Taillow | 10 | Guts | Jolly | Peck, Quick Attack, Growl, Focus Energy |
+| | Noibat | 11 | Infiltrator | Timid | Gust, Absorb, Supersonic, Tackle |
+| Rich Boy Dawson | Skitty | 10 | Cute Charm | Jolly | Fake Out, Tackle, Sing, Attract |
+| | Eevee @ Nugget | 11 | Adaptability | Jolly | Quick Attack, Tackle, Sand Attack, Tail Whip |
+| Lady Sarah | Spritzee | 10 | Healer | Calm | Fairy Wind, Echoed Voice, Sweet Kiss, Sweet Scent |
+| | Swirlix @ Nugget | 11 | Sweet Veil | Bold | Fairy Wind, Tackle, Play Nice, Aromatherapy |
+
+Vanilla teams: Joey Machop 9; Jose Wurmple 8, Nincada 8; Jerry Ralts 9;
+Karen Shroomish 9; Janice Marill 9; Clark Geodude 8; Devan Geodude 8 ×2;
+Johnson Shroomish 8, Lotad 8; Dawson Zigzagoon 8 @ Nugget, Poochyena 8;
+Sarah Lotad 8, Zigzagoon 8 @ Nugget. Clark's Roggenrola and Onix repeat
+species of the Rustboro Gym trainers (Josh, Marc).
+
+**Rematches** (start after five badges, levels kept from vanilla, IVs
+12, 15, 18 and 21). Forms respect evolution levels, so the vanilla
+Medicham (Lv. 37), Exploud (Lv. 40) and Banette (Lv. 37) are gone.
+Jerry: Kirlia and Gardevoir Synchronize, Modest; Gloom and Vileplume
+Chlorophyll, Modest; Sableye Keen Eye, Impish. Karen: Loudred
+Soundproof, Adamant; Swablu and Altaria Natural Cure, Modest; Floette
+(Red Flower) Flower Veil, Modest.
+
+| Entry | Jerry | Karen |
+|---|---|---|
+| `_2` | Kirlia 26 (Psybeam, Draining Kiss, Hypnosis, Life Dew), Gloom 27 (Giga Drain, Acid, Sleep Powder, Poison Powder) | Loudred 26 (Stomp, Bite, Echoed Voice, Howl), Swablu 27 (Dragon Breath, Disarming Voice, Round, Mist) |
+| `_3` | Sableye 28 (Knock Off, Shadow Sneak, Fake Out, Night Shade), Kirlia 29 (Psybeam, Draining Kiss, Hypnosis, Charm), Gloom 29 (Giga Drain, Acid, Sleep Powder, Toxic) | Floette 28 (Magical Leaf, Fairy Wind, Wish, Safeguard), Loudred 29 (as `_2`), Swablu 30 (Dragon Breath, Disarming Voice, Sing, Round) |
+| `_4` | Sableye 31 (as `_3`), Gardevoir 32 (Psybeam, Draining Kiss, Mystical Fire, Wish), Vileplume 32 (Giga Drain, Moonblast, Sleep Powder, Toxic) | Floette 31 (as `_3`), Loudred 32 (as `_2`), Swablu 33 (Dragon Breath, Disarming Voice, Sing, Cotton Guard) |
+| `_5` | Sableye 34 (Shadow Claw, Knock Off, Fake Out, Night Shade), Gardevoir 35 (Dazzling Gleam, Psybeam, Mystical Fire, Calm Mind), Vileplume 35 (as `_4`) | Floette 34 (Magical Leaf, Fairy Wind, Wish, Petal Blizzard), Loudred 35 (as `_2`), Altaria 36 (Dragon Pulse, Disarming Voice, Sing, Cotton Guard) |
+
+Vanilla rematches: Jerry Ralts/Kirlia with Meditite/Medicham (Lv. 26–32),
+plus Banette at Lv. 34; Karen Shroomish/Breloom with Whismur, Loudred and
+Exploud (Lv. 26–35).
+
+Hiker Mike (`TRAINER_MIKE_2`, Rusturf Tunnel, east side) is unchanged:
+he is only reached later, from Verdanturf Town; to be reviewed with
+that part of the route.
 
 ### Team Aqua Grunt, Route 116 (`TRAINER_GRUNT_ROUTE_116`) — Added (Implemented – Untested)
 
 New ID 864. Aqua Grunt M sprite, at the Rusturf Tunnel door (x 47, y 9),
 facing south, sight 3.
 
-| Pokémon | Level | Default moves |
-|---|---|---|
-| Poochyena | 11 | Tackle, Howl, Sand Attack, Bite |
-| Wingull | 12 | Growl, Water Gun, Quick Attack, Supersonic |
+| Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|
+| Poochyena | 11 | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Wingull | 12 | Keen Eye | Modest | Water Gun, Quick Attack, Supersonic, Growl |
 
 ### Team Aqua Grunt, Rusturf Tunnel entrance (`TRAINER_GRUNT_RUSTURF_TUNNEL_2`) — Added (Implemented – Untested)
 
 New ID 865. Aqua Grunt F sprite, x 5, y 7, facing west, sight 2.
 
-| Pokémon | Level | Default moves |
-|---|---|---|
-| Zubat | 12 | Absorb, Supersonic, Astonish, Mean Look |
-| Tentacool | 12 | Water Gun, Acid, Wrap, Supersonic |
-| Poochyena | 13 | Howl, Sand Attack, Bite, Leer |
+| Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|
+| Zubat | 12 | Inner Focus | Jolly | Astonish, Absorb, Supersonic, Mean Look |
+| Tentacool | 12 | Clear Body | Modest | Acid, Water Gun, Wrap, Supersonic |
+| Poochyena | 13 | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
 
 ### Team Aqua Grunt with Peeko (`TRAINER_GRUNT_RUSTURF_TUNNEL`) — Modified (Implemented – Untested)
 
 Vanilla entry and scene (he holds Peeko and the Devon Goods). Team
 changed from Poochyena Lv. 11 (IVs 0) to three Pokémon, IVs 8:
 
-| Pokémon | Level | Default moves |
-|---|---|---|
-| Poochyena | 13 | Howl, Sand Attack, Bite, Leer |
-| Wingull | 13 | Growl, Water Gun, Quick Attack, Supersonic |
-| Carvanha | 14 | Leer, Poison Fang, Focus Energy, Scary Face |
+| Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|
+| Poochyena | 13 | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Wingull | 13 | Keen Eye | Modest | Water Gun, Quick Attack, Supersonic, Growl |
+| Carvanha | 14 | Rough Skin | Adamant | Aqua Jet, Poison Fang, Scary Face, Focus Energy |

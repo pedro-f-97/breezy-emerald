@@ -44,6 +44,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
+- [ ] **Route 116 and Rusturf Tunnel trainers** — in-game testing pending.
+  - [ ] Route 116: Joey (Machop 10, Pidgey 11), Jose (Combee 10, Beautifly 11), Jerry (Ralts 10, Oddish 11), Karen (Whismur 10, Swablu 11), Janice (Jigglypuff 10, Snubbull 11), Clark (Roggenrola 10, Onix 11), Devan (Drilbur 10, Dwebble 11), Johnson (Taillow 10, Noibat 11), Dawson (Skitty 10, Eevee 11 @ Nugget), Sarah (Spritzee 10, Swirlix 11 @ Nugget).
+  - [ ] The three Grunts use the new moves (`trainers.md`).
+  - [ ] Note the player's levels on reaching Roxanne (Lv. 12–15) to decide whether her Gym needs higher levels (see "Roxanne's Level Check" in `roadmap.md`).
+  - [ ] Later (five badges): Jerry's and Karen's rematches show the new teams.
+
 - [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.
   - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Wurmple 8), Devon scene Grunt (Poochyena 8, Carvanha 9), Eldon (Dwebble 7, Geodude 8), Tia & Nia (Plusle, Minun, Volbeat, Illumise, Lv. 8; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
   - [ ] Rustboro Pond: Haley (Lotad 9, Shroomish 10), Winston (Meowth 9, Ponyta 10 @ Nugget), Gina & Mia (Lotad 9, Surskit 9), Ivan (Poliwag 9, Finneon 10).

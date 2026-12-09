@@ -337,19 +337,37 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Poochyena
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Quick Feet
+Adamant Nature
+- Bite
+- Tackle
+- Howl
+- Sand Attack
 
 Wingull
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Gun
+- Quick Attack
+- Supersonic
+- Growl
 
 Carvanha
 Level: 14
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Rough Skin
+Adamant Nature
+- Aqua Jet
+- Poison Fang
+- Scary Face
+- Focus Energy
 
 === TRAINER_GRUNT_WEATHER_INST_1 ===
 Name: GRUNT
@@ -5488,11 +5506,27 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Ralts
-Level: 9
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Synchronize
+Modest Nature
+- Confusion
+- Disarming Voice
+- Hypnosis
+- Double Team
+
+Oddish
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Chlorophyll
+Modest Nature
+- Absorb
+- Acid
+- Sweet Scent
+- Growth
 
 === TRAINER_TED ===
 Name: TED
@@ -5535,15 +5569,27 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Ralts
+Kirlia
 Level: 26
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Synchronize
+Modest Nature
+- Psybeam
+- Draining Kiss
+- Hypnosis
+- Life Dew
 
-Meditite
-Level: 26
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Gloom
+Level: 27
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Acid
+- Sleep Powder
+- Poison Powder
 
 === TRAINER_JERRY_3 ===
 Name: JERRY
@@ -5552,15 +5598,37 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
+
+Sableye
+Level: 28
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Keen Eye
+Impish Nature
+- Knock Off
+- Shadow Sneak
+- Fake Out
+- Night Shade
 
 Kirlia
 Level: 29
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Synchronize
+Modest Nature
+- Psybeam
+- Draining Kiss
+- Hypnosis
+- Charm
 
-Meditite
+Gloom
 Level: 29
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Acid
+- Sleep Powder
+- Toxic
 
 === TRAINER_JERRY_4 ===
 Name: JERRY
@@ -5569,15 +5637,37 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Kirlia
-Level: 32
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Sableye
+Level: 31
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Keen Eye
+Impish Nature
+- Knock Off
+- Shadow Sneak
+- Fake Out
+- Night Shade
 
-Medicham
+Gardevoir
 Level: 32
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Synchronize
+Modest Nature
+- Psybeam
+- Draining Kiss
+- Mystical Fire
+- Wish
+
+Vileplume
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Moonblast
+- Sleep Powder
+- Toxic
 
 === TRAINER_JERRY_5 ===
 Name: JERRY
@@ -5586,19 +5676,37 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Kirlia
+Sableye
 Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Keen Eye
+Impish Nature
+- Shadow Claw
+- Knock Off
+- Fake Out
+- Night Shade
 
-Banette
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Gardevoir
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Synchronize
+Modest Nature
+- Dazzling Gleam
+- Psybeam
+- Mystical Fire
+- Calm Mind
 
-Medicham
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Vileplume
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Moonblast
+- Sleep Powder
+- Toxic
 
 === TRAINER_KAREN_1 ===
 Name: KAREN
@@ -5607,11 +5715,27 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Shroomish
-Level: 9
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Whismur
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Soundproof
+Modest Nature
+- Echoed Voice
+- Pound
+- Astonish
+- Howl
+
+Swablu
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Natural Cure
+Modest Nature
+- Disarming Voice
+- Peck
+- Mist
+- Growl
 
 === TRAINER_GEORGIA ===
 Name: GEORGIA
@@ -5637,15 +5761,27 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Shroomish
+Loudred
 Level: 26
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Soundproof
+Adamant Nature
+- Stomp
+- Bite
+- Echoed Voice
+- Howl
 
-Whismur
-Level: 26
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Swablu
+Level: 27
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Breath
+- Disarming Voice
+- Round
+- Mist
 
 === TRAINER_KAREN_3 ===
 Name: KAREN
@@ -5654,15 +5790,37 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Shroomish
-Level: 29
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Floette
+Level: 28
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Flower Veil
+Modest Nature
+- Magical Leaf
+- Fairy Wind
+- Wish
+- Safeguard
 
 Loudred
 Level: 29
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Soundproof
+Adamant Nature
+- Stomp
+- Bite
+- Echoed Voice
+- Howl
+
+Swablu
+Level: 30
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Breath
+- Disarming Voice
+- Sing
+- Round
 
 === TRAINER_KAREN_4 ===
 Name: KAREN
@@ -5671,15 +5829,37 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Breloom
-Level: 32
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Floette
+Level: 31
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Flower Veil
+Modest Nature
+- Magical Leaf
+- Fairy Wind
+- Wish
+- Safeguard
 
 Loudred
 Level: 32
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Soundproof
+Adamant Nature
+- Stomp
+- Bite
+- Echoed Voice
+- Howl
+
+Swablu
+Level: 33
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Breath
+- Disarming Voice
+- Sing
+- Cotton Guard
 
 === TRAINER_KAREN_5 ===
 Name: KAREN
@@ -5688,15 +5868,37 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Breloom
-Level: 35
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Floette
+Level: 34
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Flower Veil
+Modest Nature
+- Magical Leaf
+- Fairy Wind
+- Wish
+- Petal Blizzard
 
-Exploud
+Loudred
 Level: 35
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Soundproof
+Adamant Nature
+- Stomp
+- Bite
+- Echoed Voice
+- Howl
+
+Altaria
+Level: 36
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Pulse
+- Disarming Voice
+- Sing
+- Cotton Guard
 
 === TRAINER_KATE_AND_JOY ===
 Name: KATE & JOY
@@ -6410,11 +6612,26 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Machop
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Low Kick
+- Revenge
+- Leer
+- Focus Energy
+
+Pidgey
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Keen Eye
+Jolly Nature
+- Gust
+- Tackle
+- Sand Attack
 
 === TRAINER_BEN ===
 Name: BEN
@@ -11740,11 +11957,27 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Marill
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jigglypuff
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Cute Charm
+Modest Nature
+- Sing
+- Echoed Voice
+- Disarming Voice
+- Defense Curl
+
+Snubbull
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Intimidate
+Adamant Nature
+- Bite
+- Fire Fang
+- Charm
+- Scary Face
 
 === TRAINER_VIVI ===
 Name: VIVI
@@ -12045,15 +12278,27 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Wurmple
-Level: 8
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Combee
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Hustle
+Adamant Nature
+- Bug Bite
+- Gust
+- Struggle Bug
+- Sweet Scent
 
-Nincada
-Level: 8
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Beautifly
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Swarm
+Modest Nature
+- Gust
+- Bug Bite
+- Poison Sting
+- String Shot
 
 === TRAINER_DOUG ===
 Name: DOUG
@@ -12385,11 +12630,27 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Geodude
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Roggenrola
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Sturdy
+Impish Nature
+- Tackle
+- Sand Attack
+- Harden
+- Stealth Rock
+
+Onix
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Sturdy
+Impish Nature
+- Rock Throw
+- Smack Down
+- Bind
+- Rock Polish
 
 === TRAINER_ERIC ===
 Name: ERIC
@@ -13797,15 +14058,27 @@ Pic: Rich Boy
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Zigzagoon @ Nugget
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skitty
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Cute Charm
+Jolly Nature
+- Fake Out
+- Tackle
+- Sing
+- Attract
 
-Poochyena
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Eevee @ Nugget
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Adaptability
+Jolly Nature
+- Quick Attack
+- Tackle
+- Sand Attack
+- Tail Whip
 
 === TRAINER_SARAH ===
 Name: SARAH
@@ -13815,15 +14088,27 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Lotad
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Spritzee
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Healer
+Calm Nature
+- Fairy Wind
+- Echoed Voice
+- Sweet Kiss
+- Sweet Scent
 
-Zigzagoon @ Nugget
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swirlix @ Nugget
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Sweet Veil
+Bold Nature
+- Fairy Wind
+- Tackle
+- Play Nice
+- Aromatherapy
 
 === TRAINER_DARIAN ===
 Name: DARIAN
@@ -14730,15 +15015,27 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Geodude
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Drilbur
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Sand Rush
+Adamant Nature
+- Mud-Slap
+- Scratch
+- Rapid Spin
+- Hone Claws
 
-Geodude
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dwebble
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Sturdy
+Impish Nature
+- Smack Down
+- Fury Cutter
+- Withdraw
+- Sand Attack
 
 === TRAINER_JOHNSON ===
 Name: JOHNSON
@@ -14747,15 +15044,27 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Shroomish
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Taillow
+Level: 10
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Guts
+Jolly Nature
+- Peck
+- Quick Attack
+- Growl
+- Focus Energy
 
-Lotad
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Noibat
+Level: 11
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ability: Infiltrator
+Timid Nature
+- Gust
+- Absorb
+- Supersonic
+- Tackle
 
 === TRAINER_MELINA ===
 Name: MELINA
@@ -18080,15 +18389,27 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Poochyena
 Level: 11
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Quick Feet
+Adamant Nature
+- Bite
+- Tackle
+- Howl
+- Sand Attack
 
 Wingull
 Level: 12
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Gun
+- Quick Attack
+- Supersonic
+- Growl
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL_2 ===
 Name: GRUNT
@@ -18097,16 +18418,34 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Zubat
 Level: 12
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Inner Focus
+Jolly Nature
+- Astonish
+- Absorb
+- Supersonic
+- Mean Look
 
 Tentacool
 Level: 12
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Clear Body
+Modest Nature
+- Acid
+- Water Gun
+- Wrap
+- Supersonic
 
 Poochyena
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Quick Feet
+Adamant Nature
+- Bite
+- Tackle
+- Howl
+- Sand Attack

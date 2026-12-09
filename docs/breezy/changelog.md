@@ -14,6 +14,19 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Route 116 and Rusturf Tunnel)
+
+- Route 116: ten trainers with two Pokémon each, Lv. 10–11, IVs 10 (see
+  `trainers.md`); Jerry's and Karen's rematches redone (forms respect
+  evolution levels). The three Team Aqua Grunts get hand-picked moves,
+  abilities and natures. All use AI "Basic Trainer". Hiker Mike
+  (Rusturf Tunnel, east side) left for later.
+
+### Trainers — Planned
+
+- Check Roxanne's levels in game, now that Route 116 and the Grunts come
+  before her (see `roadmap.md`).
+
 ### Trainers — Modified (Petalburg Woods and Rustboro Pond)
 
 - Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James
