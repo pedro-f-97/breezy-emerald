@@ -167,6 +167,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Route 116 redraw, Rock Climb test wall and Revive** — in-game testing pending.
+  - [ ] The redrawn west part has no walls, grass or ledges in the wrong place.
+  - [ ] Every moved trainer battles when spotting the player (positions in `world.md`); Jose & Clark and Karen & Johnson battle as double battles with two usable Pokémon.
+  - [ ] With the Dewford Gym badge and a Pokémon that knows Rock Climb, facing the wall at (54, 8) from (54, 9) offers Rock Climb; the player climbs to (54, 7) and can climb back down.
+  - [ ] The Revive at (56, 7) can be picked up once.
+  - [ ] Without the badge, the wall cannot be climbed.
 - [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
   - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
 - [ ] **Petalburg Woods entrance Grunt levels** — in-game testing pending.

@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Route 116 redraw, Rock Climb test wall and Revive)
+
+- Route 116 redrawn in Porymap: trainers, items and Cut trees moved,
+  former Secret Base entrances replaced, a Rock Climb test wall at
+  (54, 8) leading to a platform with a new **Revive** at (56, 7), new
+  flag `FLAG_ITEM_ROUTE_116_REVIVE` (0x496). Details in `world.md`.
+
 ### World — Added (Escape Rope in Deep Petalburg Woods)
 
 - Escape Rope on the ground in Deep Petalburg Woods (x 12, y 4, the

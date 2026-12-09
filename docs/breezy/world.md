@@ -175,7 +175,7 @@ replaced with the surrounding normal wall, tree or shrub metatile:
 | Route 113 | (49, 8) |
 | Route 114 | (9, 47), (30, 51), (11, 62), (19, 70), (11, 27), (12, 27), (32, 57) |
 | Route 115 | (32, 6), (21, 18), (8, 30), (32, 39), (26, 15), (23, 8), (32, 46), (7, 20), (8, 20), (25, 24), (20, 53) |
-| Route 116 | (71, 4), (79, 11), (56, 6), (55, 15) |
+| Route 116 | (71, 4), (79, 11), (56, 6), (55, 15) — replaced in the Porymap redraw (see "Route 116") |
 | Route 118 | (47, 14), (67, 6), (29, 5), (47, 5), (46, 5) |
 | Route 119 | (5, 2), (4, 89), (5, 15), (7, 101), (34, 24), (31, 73), (16, 81), (16, 28), (26, 81), (19, 76), (18, 76), (4, 15), (6, 2) |
 | Route 120 | (28, 62), (30, 62), (26, 10), (29, 85), (18, 12), (38, 54), (31, 23), (5, 76) |
@@ -1659,6 +1659,49 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   state 6 code in `OnTransition`, the scene script with its movements
   and its four texts. `FLAG_HIDE_RUSTBORO_CITY_SCIENTIST` is still set
   at new game but no longer used.
+
+## Route 116
+
+### Porymap redraw, Rock Climb test wall and Revive (Implemented – Untested)
+
+- **Layout** redrawn in Porymap (84 metatiles changed in
+  `data/layouts/Route116/map.bin`, x 4–79), mostly in the west part
+  (x 4–36). The four former Secret Base entrances (71, 4), (79, 11),
+  (56, 6) and (55, 15) were replaced. The east part reached from Rusturf
+  Tunnel's east exit and the Terra Cave entrances is unchanged.
+- **Rock Climb wall** (for testing): one Rock Climb tile at (54, 8)
+  (metatile 0x1A1, behavior `MB_ROCK_CLIMB`), climbed from (54, 9). It
+  leads to a new platform at x 53–56, y 7 (elevation 5), which can only
+  be reached by Rock Climb. Rock Climb is a field move
+  (`OW_ROCK_CLIMB_FIELD_MOVE = TRUE`) unlocked by the Dewford Gym badge
+  (`src/field_move.c`), so the platform is for later in the game.
+- **Revive** (added) at (56, 7), the east end of the platform, away
+  from the landing tile (54, 7) (`Common_EventScript_FindItem`,
+  `FLAG_ITEM_ROUTE_116_REVIVE`, 0x496, former `FLAG_UNUSED_0x496`;
+  object elevation 5, as the platform).
+- **Objects moved** (teams in `trainers.md`):
+
+| Object | Before | Now |
+|---|---|---|
+| Youngster Joey | (12, 7), facing up and right | (3, 11), rotating clockwise, sight 3 |
+| Bug Catcher Jose | (13, 17), rotating | (36, 13), facing down, sight 2 |
+| Lass Janice | (26, 6), facing right | (11, 9), facing up, sight 2 |
+| School Kid Karen | (22, 16), facing down and up | (22, 19), facing up, sight 3 |
+| Lady Sarah | (33, 8) | (12, 19), facing up, sight 1 |
+| Rich Boy Dawson | (33, 5) | (15, 4), facing down, sight 2 |
+| Youngster Johnson | (36, 22), facing down and right | (22, 13), facing down, sight 5 |
+| Hiker Devan | (42, 13) | (18, 16), facing left, sight 5 |
+| Ether (item) | (19, 6) | (25, 4) |
+| Potion (item) | (34, 7) | (14, 2) |
+| Cut trees | (21, 6), (32, 10), (28, 11) | (25, 5), (28, 5), (16, 2) |
+
+- **Double battles** (intentional): two pairs of trainers now see the same tiles, so
+  with at least two usable Pokémon they battle together: Jose (36, 13)
+  and Clark (36, 17) on (36, 14)–(36, 15); Karen (22, 19) and Johnson
+  (22, 13) on (22, 16)–(22, 18).
+- Checked: every trainer, NPC, sign and item can be reached; the Ether
+  (25, 4), the Potion (14, 2) and the Super Potion (22, 9) need Cut
+  (Stone Badge), so they are picked up when coming back after Roxanne.
 
 ## Granite Cave
 
