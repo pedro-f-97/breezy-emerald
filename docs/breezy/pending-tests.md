@@ -167,6 +167,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Route 116 trainer levels** — in-game testing pending.
+  - [ ] The ten Route 116 trainers have Lv. 12–13 Pokémon with the moves listed in `trainers.md`; the Grunt at the Rusturf Tunnel door has Remoraid 13 (with Psybeam) and Wingull 14.
+  - [ ] The difficulty fits between the Route 116 wild Pokémon (Lv. 8–11) and the Rustboro Gym (Lv. 13–15).
 - [ ] **Route 116 redraw, Rock Climb test wall and Revive** — in-game testing pending.
   - [ ] The redrawn west part has no walls, grass or ledges in the wrong place.
   - [ ] Every moved trainer battles when spotting the player (positions in `world.md`); Jose & Clark and Karen & Johnson battle as double battles with two usable Pokémon.

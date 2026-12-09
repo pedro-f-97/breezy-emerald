@@ -664,8 +664,10 @@ roster still to be defined).
 
 ### Route 116 trainers (`TRAINER_JOEY`, `TRAINER_JOSE`, `TRAINER_JERRY_1`–`_5`, `TRAINER_KAREN_1`–`_5`, `TRAINER_JANICE`, `TRAINER_CLARK`, `TRAINER_DEVAN`, `TRAINER_JOHNSON`, `TRAINER_DAWSON`, `TRAINER_SARAH`) — Modified (Implemented – Untested)
 
-Route 116 now comes before Roxanne (in vanilla, after her). Lv. 10–11
-(were Lv. 8–9, one or two Pokémon), IVs 10 (were 0–6), AI "Basic
+Route 116 now comes before Roxanne (in vanilla, after her). Lv. 12–13
+(were Lv. 8–9 in vanilla, one or two Pokémon; first set to 10–11, then
+raised by 2 so they sit above the Route 116 wild Pokémon, Lv. 8–11, and
+below the Rustboro Gym, Lv. 13–15), IVs 10 (were 0–6), AI "Basic
 Trainer" (was "Check Bad Move"). Species from Route 116, Rusturf Tunnel
 and nearby areas (Petalburg Woods, Rustboro Pond, Route 104), plus a few
 not found in the wild nearby (Machop, Drilbur, Jigglypuff, Snubbull,
@@ -675,26 +677,36 @@ level-up moves at or below each level (level 1 moves included).
 
 | Trainer | Pokémon | Level | Ability | Nature | Moves |
 |---|---|---|---|---|---|
-| Youngster Joey | Machop | 10 | Guts | Adamant | Low Kick, Revenge, Leer, Focus Energy |
-| | Pidgey | 11 | Keen Eye | Jolly | Gust, Tackle, Sand Attack |
-| Bug Catcher Jose | Combee | 10 | Hustle | Adamant | Bug Bite, Gust, Struggle Bug, Sweet Scent |
-| | Beautifly | 11 | Swarm | Modest | Gust, Bug Bite, Poison Sting, String Shot |
-| School Kid Jerry | Ralts | 10 | Synchronize | Modest | Confusion, Disarming Voice, Hypnosis, Double Team |
-| | Oddish | 11 | Chlorophyll | Modest | Absorb, Acid, Sweet Scent, Growth |
-| School Kid Karen | Whismur | 10 | Soundproof | Modest | Echoed Voice, Pound, Astonish, Howl |
-| | Swablu | 11 | Natural Cure | Modest | Disarming Voice, Peck, Mist, Growl |
-| Lass Janice | Jigglypuff | 10 | Cute Charm | Modest | Sing, Echoed Voice, Disarming Voice, Defense Curl |
-| | Snubbull | 11 | Intimidate | Adamant | Bite, Fire Fang, Charm, Scary Face |
-| Hiker Clark | Roggenrola | 10 | Sturdy | Impish | Tackle, Sand Attack, Harden, Stealth Rock |
-| | Onix | 11 | Sturdy | Impish | Rock Throw, Smack Down, Bind, Rock Polish |
-| Hiker Devan | Drilbur | 10 | Sand Rush | Adamant | Mud-Slap, Scratch, Rapid Spin, Hone Claws |
-| | Dwebble | 11 | Sturdy | Impish | Smack Down, Fury Cutter, Withdraw, Sand Attack |
-| Youngster Johnson | Taillow | 10 | Guts | Jolly | Peck, Quick Attack, Growl, Focus Energy |
-| | Noibat | 11 | Infiltrator | Timid | Gust, Absorb, Supersonic, Tackle |
-| Rich Boy Dawson | Skitty | 10 | Cute Charm | Jolly | Fake Out, Tackle, Sing, Attract |
-| | Eevee @ Nugget | 11 | Adaptability | Jolly | Quick Attack, Tackle, Sand Attack, Tail Whip |
-| Lady Sarah | Spritzee | 10 | Healer | Calm | Fairy Wind, Echoed Voice, Sweet Kiss, Sweet Scent |
-| | Swirlix @ Nugget | 11 | Sweet Veil | Bold | Fairy Wind, Tackle, Play Nice, Aromatherapy |
+| Youngster Joey | Machop | 12 | Guts | Adamant | Low Kick, Revenge, Low Sweep, Focus Energy |
+| | Pidgey | 13 | Keen Eye | Jolly | Gust, Quick Attack, Tackle, Sand Attack |
+| Bug Catcher Jose | Combee | 12 | Hustle | Adamant | Bug Bite, Gust, Struggle Bug, Sweet Scent |
+| | Beautifly | 13 | Swarm | Modest | Gust, Bug Bite, Poison Sting, Absorb |
+| School Kid Jerry | Ralts | 12 | Synchronize | Modest | Confusion, Disarming Voice, Hypnosis, Draining Kiss |
+| | Oddish | 13 | Chlorophyll | Modest | Mega Drain, Acid, Sweet Scent, Growth |
+| School Kid Karen | Whismur | 12 | Soundproof | Modest | Echoed Voice, Pound, Astonish, Howl |
+| | Swablu | 13 | Natural Cure | Modest | Disarming Voice, Peck, Fury Attack, Mist |
+| Lass Janice | Jigglypuff | 12 | Cute Charm | Modest | Sing, Echoed Voice, Disarming Voice, Defense Curl |
+| | Snubbull | 13 | Intimidate | Adamant | Bite, Fire Fang, Charm, Scary Face |
+| Hiker Clark | Roggenrola | 12 | Sturdy | Impish | Tackle, Mud-Slap, Harden, Stealth Rock |
+| | Onix | 13 | Sturdy | Impish | Rock Throw, Smack Down, Dragon Breath, Rock Polish |
+| Hiker Devan | Drilbur | 12 | Sand Rush | Adamant | Mud-Slap, Fury Swipes, Rapid Spin, Hone Claws |
+| | Dwebble | 13 | Sturdy | Impish | Smack Down, Bug Bite, Withdraw, Sand Attack |
+| Youngster Johnson | Taillow | 12 | Guts | Jolly | Peck, Quick Attack, Growl, Focus Energy |
+| | Noibat | 13 | Infiltrator | Timid | Gust, Absorb, Supersonic, Tackle |
+| Rich Boy Dawson | Skitty | 12 | Cute Charm | Jolly | Fake Out, Tackle, Sing, Attract |
+| | Eevee @ Nugget | 13 | Adaptability | Jolly | Quick Attack, Tackle, Sand Attack, Tail Whip |
+| Lady Sarah | Spritzee | 12 | Healer | Calm | Fairy Wind, Draining Kiss, Sweet Kiss, Sweet Scent |
+| | Swirlix @ Nugget | 13 | Sweet Veil | Bold | Fairy Wind, Draining Kiss, Play Nice, Aromatherapy |
+
+Moves changed with the level raise (new level-up moves at or below the
+new levels): Machop Low Sweep (12) for Leer; Pidgey Quick Attack (13)
+added; Beautifly Absorb (12) for String Shot; Ralts Draining Kiss (12)
+for Double Team; Oddish Mega Drain (12) for Absorb; Swablu Fury Attack
+(12) for Growl; Roggenrola Mud-Slap (12) for Sand Attack; Onix Dragon
+Breath (12) for Bind; Drilbur Fury Swipes (12) for Scratch; Dwebble Bug
+Bite (12) for Fury Cutter; Spritzee Draining Kiss (12) for Echoed Voice;
+Swirlix Draining Kiss (12) for Tackle. The other Pokémon learn nothing
+more useful by the new level and keep their moves.
 
 Vanilla teams: Joey Machop 9; Jose Wurmple 8, Nincada 8; Jerry Ralts 9;
 Karen Shroomish 9; Janice Marill 9; Clark Geodude 8; Devan Geodude 8 ×2;
@@ -732,12 +744,13 @@ facing south, sight 3.
 
 | Pokémon | Level | Ability | Nature | Moves |
 |---|---|---|---|---|
-| Remoraid | 11 | Hustle | Modest | Water Gun, Water Pulse, Focus Energy |
-| Wingull | 12 | Keen Eye | Modest | Water Gun, Quick Attack, Supersonic, Growl |
+| Remoraid | 13 | Hustle | Modest | Water Gun, Water Pulse, Psybeam, Focus Energy |
+| Wingull | 14 | Keen Eye | Modest | Water Gun, Quick Attack, Supersonic, Growl |
 
 Remoraid replaced Poochyena 11 (Quick Feet, Adamant; Bite, Tackle,
-Howl, Sand Attack). Remoraid has only three moves: there is no useful
-fourth level-up move at Lv. 11.
+Howl, Sand Attack). Levels raised by 2 (were Remoraid 11, Wingull 12)
+with the Route 116 trainers; Remoraid gained Psybeam (level 12) as its
+fourth move (it had only three at Lv. 11).
 
 ### Team Aqua Grunt, Rusturf Tunnel entrance (`TRAINER_GRUNT_RUSTURF_TUNNEL_2`) — Added (Implemented – Untested)
 

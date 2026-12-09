@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Route 116 levels)
+
+- The ten Route 116 trainers raised to Lv. 12–13 (were 10–11) and the
+  Route 116 Team Aqua Grunt to Lv. 13–14 (was 11–12), with new level-up
+  moves where useful. Details in `trainers.md`.
+
 ### World — Modified (Route 116 redraw, Rock Climb test wall and Revive)
 
 - Route 116 redrawn in Porymap: trainers, items and Cut trees moved,

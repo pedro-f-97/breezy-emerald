@@ -5510,21 +5510,21 @@ Double Battle: No
 AI: Basic Trainer
 
 Ralts
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Synchronize
 Modest Nature
 - Confusion
 - Disarming Voice
 - Hypnosis
-- Double Team
+- Draining Kiss
 
 Oddish
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Chlorophyll
 Modest Nature
-- Absorb
+- Mega Drain
 - Acid
 - Sweet Scent
 - Growth
@@ -5719,7 +5719,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Whismur
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Soundproof
 Modest Nature
@@ -5729,14 +5729,14 @@ Modest Nature
 - Howl
 
 Swablu
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Natural Cure
 Modest Nature
 - Disarming Voice
 - Peck
+- Fury Attack
 - Mist
-- Growl
 
 === TRAINER_GEORGIA ===
 Name: GEORGIA
@@ -6616,21 +6616,22 @@ Double Battle: No
 AI: Basic Trainer
 
 Machop
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Guts
 Adamant Nature
 - Low Kick
 - Revenge
-- Leer
+- Low Sweep
 - Focus Energy
 
 Pidgey
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Keen Eye
 Jolly Nature
 - Gust
+- Quick Attack
 - Tackle
 - Sand Attack
 
@@ -11961,7 +11962,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Jigglypuff
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Cute Charm
 Modest Nature
@@ -11971,7 +11972,7 @@ Modest Nature
 - Defense Curl
 
 Snubbull
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Intimidate
 Adamant Nature
@@ -12282,7 +12283,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Combee
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Hustle
 Adamant Nature
@@ -12292,14 +12293,14 @@ Adamant Nature
 - Sweet Scent
 
 Beautifly
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Swarm
 Modest Nature
 - Gust
 - Bug Bite
 - Poison Sting
-- String Shot
+- Absorb
 
 === TRAINER_DOUG ===
 Name: DOUG
@@ -12634,23 +12635,23 @@ Double Battle: No
 AI: Basic Trainer
 
 Roggenrola
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Sturdy
 Impish Nature
 - Tackle
-- Sand Attack
+- Mud-Slap
 - Harden
 - Stealth Rock
 
 Onix
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Sturdy
 Impish Nature
 - Rock Throw
 - Smack Down
-- Bind
+- Dragon Breath
 - Rock Polish
 
 === TRAINER_ERIC ===
@@ -14062,7 +14063,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Skitty
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Cute Charm
 Jolly Nature
@@ -14072,7 +14073,7 @@ Jolly Nature
 - Attract
 
 Eevee @ Nugget
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Adaptability
 Jolly Nature
@@ -14092,22 +14093,22 @@ Double Battle: No
 AI: Basic Trainer
 
 Spritzee
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Healer
 Calm Nature
 - Fairy Wind
-- Echoed Voice
+- Draining Kiss
 - Sweet Kiss
 - Sweet Scent
 
 Swirlix @ Nugget
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Sweet Veil
 Bold Nature
 - Fairy Wind
-- Tackle
+- Draining Kiss
 - Play Nice
 - Aromatherapy
 
@@ -15019,22 +15020,22 @@ Double Battle: No
 AI: Basic Trainer
 
 Drilbur
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Sand Rush
 Adamant Nature
 - Mud-Slap
-- Scratch
+- Fury Swipes
 - Rapid Spin
 - Hone Claws
 
 Dwebble
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Sturdy
 Impish Nature
 - Smack Down
-- Fury Cutter
+- Bug Bite
 - Withdraw
 - Sand Attack
 
@@ -15048,7 +15049,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Taillow
-Level: 10
+Level: 12
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Guts
 Jolly Nature
@@ -15058,7 +15059,7 @@ Jolly Nature
 - Focus Energy
 
 Noibat
-Level: 11
+Level: 13
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Infiltrator
 Timid Nature
@@ -18411,16 +18412,17 @@ Double Battle: No
 AI: Basic Trainer
 
 Remoraid
-Level: 11
+Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Hustle
 Modest Nature
 - Water Gun
 - Water Pulse
+- Psybeam
 - Focus Energy
 
 Wingull
-Level: 12
+Level: 14
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Keen Eye
 Modest Nature
