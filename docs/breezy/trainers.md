@@ -30,6 +30,12 @@ Records trainer changes: identity, location, team composition, levels, and notab
     battles). Before, they used "Basic Trainer" or less (some rival and
     Tabitha battles used only "Check Bad Move"; Red and Leaf had none).
   - **Other trainers**: unchanged (mostly "Check Bad Move").
+  - **Stat-lowering moves** (Implemented – Untested; see "AI use of
+    stat-lowering moves" in `gameplay.md`): AIs with "Basic Trainer"
+    (the rate-moves part, Check Viability) now use a move like Leer,
+    Growl or Tail Whip at most once per stat on the same target, and not
+    at all when they can already KO the target in one or two hits. Before,
+    they used it up to three times before attacking.
   - **Planned**: a stronger level for late-game battles (e.g. the last
     Gyms, the Elite Four and the Champion), not yet decided.
 

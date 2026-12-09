@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Gameplay — Modified (AI use of stat-lowering moves)
+
+- Trainers with the "Basic Trainer" AI use stat-lowering moves (Leer,
+  Growl, Tail Whip, Sand Attack…) at most once per stat on the same
+  target, and not when they can KO in one or two hits (before: up to
+  three times before attacking). `IncreaseStatDownScore` in
+  `src/battle_ai_util.c`. Details in `gameplay.md`.
+
 ### Trainers — Modified (Rustboro rival levels)
 
 - The Rustboro rival now matches Roxanne's levels: support Pokémon

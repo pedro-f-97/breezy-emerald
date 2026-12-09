@@ -165,6 +165,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
   - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
+- [ ] **AI use of stat-lowering moves** — in-game testing pending.
+  - [ ] Tucker's Quilava (Scott's challenge, Rustboro City) uses Leer or Smokescreen at most once each, then attacks.
+  - [ ] A trainer that can KO the player's Pokémon in two hits attacks instead of using Leer, Growl or Tail Whip.
+  - [ ] Gym Leaders and rivals still use a stat-lowering move once when it helps (e.g. early in the battle).
 - [ ] **Rustboro Gym levels raised by 3** — in-game testing pending.
   - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18.
   - [ ] The difficulty feels right for a player arriving after Route 116, Rusturf Tunnel and the Team Aqua Grunts.

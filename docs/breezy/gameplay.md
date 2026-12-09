@@ -69,6 +69,26 @@ state" was verified in the code when the decision was recorded.
 Record relevant implementation details only when a feature
 is actually being developed or modified.
 
+- **AI use of stat-lowering moves** (Implemented – Untested; approved):
+  in pokeemerald-expansion, the Check Viability AI (part of "Basic
+  Trainer") gave a move that lowers the target's Attack, Defense,
+  Sp. Atk or Sp. Def +2 (`DECENT_EFFECT`) until the stat reached −3,
+  while the best damaging move only got +1 (`BEST_DAMAGE_MOVE`). So a
+  trainer such as Tucker's Quilava used Leer three times before
+  attacking, even when it could KO in a few hits. `IncreaseStatDownScore`
+  (`src/battle_ai_util.c`) now gives no bonus when:
+  - that stat of the target is already lowered (each stat is lowered at
+    most once; Speed keeps its own rule: only while the AI is slower);
+  - the AI's best move KOs the target in one **or two** hits (was one;
+    part of the expansion's own TODO in that function).
+
+  The same rule applies to the stat-lowering secondary effects of
+  damaging moves (e.g. Mud-Slap's accuracy drop), which use the same
+  function. Accuracy and evasion drops (Sand Attack, Smokescreen) only
+  had +1 and are limited the same way. Expansion AI tests
+  (`make check TESTS="AI"`): 437 passed, none failed (5 known failing
+  and 5 to-do, as before).
+
 - **Battle Palace style battles** (Implemented – Untested): a script
   sets `FLAG_PALACE_STYLE_BATTLE` (alias of the temporary flag
   `FLAG_TEMP_10`, `include/constants/flags.h`) right before a trainer
