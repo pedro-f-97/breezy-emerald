@@ -28,6 +28,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Route 121: Nuzleaf and Mightyena (Lv. 25–28), Mightyena more common at night.
   - [ ] DexNav and the Pokédex area screen show the new species on these maps.
 
+- [ ] **Old Rod tables** (first fishing pass) — in-game testing pending.
+  - [ ] Route 102: Magikarp and Poliwag (Lv. 5–10).
+  - [ ] Rustboro Pond: Goldeen and Magikarp (Lv. 5–10).
+  - [ ] Routes 103, 104 and 110: Tentacool and Krabby (Lv. 5–10).
+  - [ ] Dewford Town and Routes 105–107: Tentacool and Finneon (Lv. 5–10).
+  - [ ] Route 115: Tentacool and Remoraid (Lv. 5–10).
+  - [ ] Deep Petalburg Woods pond: Old Rod gives only Magikarp; Good Rod gives Magikarp and Basculin (Red-Striped common, Blue-Striped rare); Super Rod gives both Basculin forms, Magikarp and rare Gyarados.
+  - [ ] Good Rod and Super Rod tables on these maps are unchanged.
+
 - ✅ **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — tested in-game.
   - ✅ Using a TM teaches the move and the TM stays in the bag.
   - ✅ The TM pocket does not show a quantity for TMs.

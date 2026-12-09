@@ -14,6 +14,21 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Pokémon — Modified
+
+- Old Rod tables (first fishing pass): Route 102 Magikarp/Poliwag,
+  Rustboro Pond Goldeen/Magikarp, Routes 103, 104 and 110
+  Tentacool/Krabby, Dewford Town and Routes 105–107 Tentacool/Finneon,
+  Route 115 Tentacool/Remoraid (70%/30%, Lv. 5–10). New fishing table
+  in Deep Petalburg Woods: Old Rod Magikarp; Good and Super Rod with
+  Basculin (Red- and Blue-Striped, new to Hoenn), Magikarp and Gyarados. Good Rod, Super Rod
+  and surfing unchanged (see `pokemon.md`).
+
+### World — Planned
+
+- Route 103 water blocker (rapids or similar) to stop the player from
+  surfing to Route 110 after Norman's Gym (see `roadmap.md`).
+
 ### Tools — Fixed
 
 - World viewer: species written with an alias constant (e.g.

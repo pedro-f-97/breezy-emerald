@@ -190,8 +190,10 @@ the notes below keep the old name.
 - Route 104 north surfing: Surskit 64%, Marill 36% (levels of the Route
   104 surf slots, Lv. 10–30). No Tentacool or Pelipper: the pond is
   fresh water.
-- Route 104 north fishing: same table as the rest of Route 104
-  (Magikarp 100%).
+- Route 104 north fishing: was the same table as the rest of Route 104
+  (Magikarp 100%). Old Rod changed again in the Old Rod pass (now
+  Rustboro Pond, Goldeen 70%, Magikarp 30%; see "Old Rod (first fishing
+  pass)").
 - Masquerain is not found in the wild.
 
 ### Whismur and Loudred
@@ -574,11 +576,48 @@ for these locations come from other generations (all Generation I–VI).
 - Not yet checked: whether the DexNav shows the new species correctly
   on these maps.
 
+### Old Rod (first fishing pass) (Implemented – Untested)
+
+Only the two Old Rod slots (70% and 30%) of `fishing_mons` were changed;
+levels stay Lv. 5–10 as before. Good Rod and Super Rod slots are
+unchanged. The Old Rod is given by the fisherman in Petalburg City.
+
+| Location | Old Rod (Lv. 5–10) | Before |
+|---|---|---|
+| Route 102 | Magikarp 70%, Poliwag 30% | Magikarp 70%, Goldeen 30% |
+| Rustboro Pond | Goldeen 70%, Magikarp 30% | Magikarp 100% |
+| Routes 103, 104 (south), 110 | Tentacool 70%, Krabby 30% | Route 103 and 110: Magikarp 70%, Tentacool 30%; Route 104: Magikarp 100% |
+| Dewford Town, Routes 105, 106, 107 | Tentacool 70%, Finneon 30% | Magikarp 70%, Tentacool 30% |
+| Route 115 | Tentacool 70%, Remoraid 30% | Magikarp 70%, Tentacool 30% |
+| Deep Petalburg Woods pond (new fishing table) | Magikarp 100% (Good and Super Rod: see below) | No fishing table |
+
+- Poliwag, Krabby, Finneon and Remoraid were not found in Hoenn before
+  (Poliwag, Krabby and Remoraid only in the Safari Zone or the Kanto
+  and Sevii maps; Finneon nowhere). Their evolutions (Poliwhirl,
+  Poliwrath, Politoed, Kingler, Lumineon, Octillery) are obtained by
+  evolving them.
+- Unchanged for now: Petalburg City and Route 117 (Magikarp 70%,
+  Goldeen 30%) and every other fishing table.
+- Deep Petalburg Woods had no fishing table; one was added (encounter
+  rate 30, the same as Rustboro Pond), with the Rustboro Pond slot
+  levels (kept until the Good and Super Rod sources are decided):
+  - Old Rod: Magikarp 100% (Lv. 5–10).
+  - Good Rod: Magikarp 60% (Lv. 10–30), **Basculin** Red-Striped 37%
+    (Lv. 10–30), Basculin Blue-Striped 3% (Lv. 10–30).
+  - Super Rod: Basculin Red-Striped 40% (Lv. 25–30), Basculin
+    Blue-Striped 40% (Lv. 30–35), Magikarp 15% (Lv. 20–25), Gyarados 4%
+    (Lv. 35–40), Gyarados 1% (Lv. 40–45).
+  - Basculin was not found in Hoenn before. White-Striped Basculin
+    (Hisuian form) stays excluded. The Good Rod (Route 118) and the
+    Super Rod (Mossdeep City) are obtained later, so Basculin is caught
+    when the player comes back.
+  - Surfing there still has no table.
+
 ### Fishing species (deferred)
 
 Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
-Their tables are unchanged for now and will be reviewed with the
-fishing redesign.
+The Good Rod, Super Rod and surfing tables are unchanged for now and
+will be reviewed with the fishing redesign.
 
 ### Current tables of the changed locations
 
@@ -591,6 +630,12 @@ fishing redesign.
 | Rock Smash, Route 104 (new) | All day | Binacle 100% (Lv. 18–22) | |
 | Rustboro Pond (former Route 104 north) | All day | Surskit 25%, Ducklett 25%, Oddish 20%, Meowth 15%, Skitty 15% (Lv. 6–8) | `gRustboroPond` |
 | Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
+| Old Rod, Route 102 | All day | Magikarp 70%, Poliwag 30% (Lv. 5–10) | |
+| Old Rod, Rustboro Pond | All day | Goldeen 70%, Magikarp 30% (Lv. 5–10) | |
+| Old Rod, Routes 103, 104 (south), 110 | All day | Tentacool 70%, Krabby 30% (Lv. 5–10) | |
+| Old Rod, Dewford Town, Routes 105–107 | All day | Tentacool 70%, Finneon 30% (Lv. 5–10) | |
+| Old Rod, Route 115 | All day | Tentacool 70%, Remoraid 30% (Lv. 5–10) | |
+| Fishing, Deep Petalburg Woods (new) | All day | Old Rod: Magikarp 100%. Good Rod: Magikarp 60%, Basculin Red-Striped 37%, Blue-Striped 3%. Super Rod: Basculin Red-Striped 40%, Blue-Striped 40%, Magikarp 15%, Gyarados 5% | `gDeepPetalburgWoods` |
 | Petalburg Woods | All day | Wurmple 30%, Caterpie 20%, Sewaddle 20%, Combee 20%, Silcoon 5%, Cascoon 5% (Lv. 5–7) | |
 | Deep Petalburg Woods (new) | All day | Venipede 45%, Spinarak 45%, Beedrill 10% (Lv. 13–16) | `gDeepPetalburgWoods` |
 | Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
