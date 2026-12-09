@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Planned
+
+- Rustboro Gym layout redesign in Porymap (see `roadmap.md`).
+- Urban wild encounters (tall grass) in Rustboro City and Mauville City
+  (see `roadmap.md`).
+
 ### World — Added
 
 - Route 105: Team Aqua blocks the way south with Mr. Briney's stolen
