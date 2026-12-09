@@ -2116,6 +2116,43 @@ static void SetTypeIconPosAndPal(u8 typeId, u8 x, u8 y, u8 spriteArrayId)
     SetSpriteInvisibility(spriteArrayId, FALSE);
 }
 
+#if USE_DEXNAV_SEARCH_LEVELS == FALSE
+static const u8 sText_EvHp[] = _("HP");
+static const u8 sText_EvAtk[] = _("Atk");
+static const u8 sText_EvDef[] = _("Def");
+static const u8 sText_EvSpA[] = _("SpA");
+static const u8 sText_EvSpD[] = _("SpD");
+static const u8 sText_EvSpe[] = _("Spe");
+
+// Writes the EV yield as "2 Atk" or "1 Atk 1 SpA"
+static void GetSpeciesEvYieldString(enum Species species, u8 *dst)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SanitizeSpeciesId(species)];
+    const u8 yields[NUM_STATS] = {
+        info->evYield_HP, info->evYield_Attack, info->evYield_Defense,
+        info->evYield_SpAttack, info->evYield_SpDefense, info->evYield_Speed,
+    };
+    const u8 *const names[NUM_STATS] = {
+        sText_EvHp, sText_EvAtk, sText_EvDef, sText_EvSpA, sText_EvSpD, sText_EvSpe,
+    };
+    bool32 first = TRUE;
+    u32 i;
+
+    *dst = EOS;
+    for (i = 0; i < NUM_STATS; i++)
+    {
+        if (yields[i] == 0)
+            continue;
+        if (!first)
+            *dst++ = CHAR_SPACE;
+        first = FALSE;
+        dst = ConvertIntToDecimalStringN(dst, yields[i], STR_CONV_MODE_LEFT_ALIGN, 1);
+        *dst++ = CHAR_SPACE;
+        dst = StringCopy(dst, names[i]);
+    }
+}
+#endif
+
 static void PrintCurrentSpeciesInfo(void)
 {
     enum Species species = DexNavGetSpecies();
@@ -2163,7 +2200,18 @@ static void PrintCurrentSpeciesInfo(void)
         AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
     }
 #else
-    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+    // Breezy: search levels are disabled, so this slot shows the species' EV yield
+    if (species == SPECIES_NONE)
+    {
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+    }
+    else
+    {
+        GetSpeciesEvYieldString(species, gStringVar4);
+        // Three-stat yields do not fit the window in FONT_SMALL
+        AddTextPrinterParameterized3(WINDOW_INFO, GetFontIdToFit(gStringVar4, FONT_SMALL, 0, sDexNavGuiWindowTemplates[WINDOW_INFO].width * 8),
+                                     0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
+    }
 #endif
 
     //hidden ability

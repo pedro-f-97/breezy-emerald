@@ -603,11 +603,29 @@ is actually being developed or modified.
   `MOVE:` line shows the Pokémon's first move (the egg move when one is
   generated), followed by the ability, the held item (when present) and
   the potential stars (when present). The dynamic search-level value is
-  hidden: the GUI `SEARCH LEVEL` row shows `--------` and the
-  hidden-search window omits its `SEARCH Lv. 0` line. The `SEARCH LEVEL`
-  and `SEARCH 0` header labels remain visible because they are baked into
-  the GUI art (`graphics/dexnav/gui_tiles.png` and `gui_tilemap.bin`),
-  not drawn by code.
+  hidden: the hidden-search window omits its `SEARCH Lv. 0` line, and
+  the GUI box that showed it now shows the EV yield (see below). The
+  `SEARCH 0` header label remains visible because it is baked into the
+  GUI art (`graphics/dexnav/gui_tiles.png` and `gui_tilemap.bin`), not
+  drawn by code.
+- **DexNav EV yield** (Implemented – Untested) — the
+  "SEARCH LEVEL" box, which always showed "--------" because search
+  levels are disabled, now shows the selected species' EV yield,
+  labelled "EV YIELD". Shown as soon as the species is seen (like its
+  name), "--------" otherwise. Format: amount and stat, e.g. "2 Atk",
+  "1 Atk 1 SpA" (stats: HP, Atk, Def, SpA, SpD, Spe). Yields with
+  three stats (e.g. Kingdra, Infernape, Mesprit) are too wide for the
+  72 px window in the small font, so the narrower font is picked
+  automatically (`GetFontIdToFit`). Code: `GetSpeciesEvYieldString`
+  and the `USE_DEXNAV_SEARCH_LEVELS == FALSE` branch of
+  `PrintCurrentSpeciesInfo` (`src/dexnav.c`). The label is part of
+  the background graphics: the "SEARCH LEVEL" tiles in
+  `graphics/dexnav/gui_tiles.png` (tiles 93–107) were redrawn with
+  "EV YIELD" using letters from the other labels, and the bottom-left
+  tile, which was shared with "SPECIES", now uses the free tile 167
+  (`graphics/dexnav/gui_tilemap.bin`). If search levels are ever
+  enabled, this box would show them again and the EV yield would need
+  another place.
 - **DexNav egg moves**: the generated egg move is picked only from the
   species' egg moves that the Pokémon does not already know
   (`GetRandomEggMove()` in `src/dexnav.c`). Previously it was picked from

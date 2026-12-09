@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Gameplay — Modified (DexNav)
+
+- The DexNav info panel shows the species' EV yield (e.g. "2 Atk",
+  "1 Atk 1 SpA") in the former "SEARCH LEVEL" box, now labelled "EV
+  YIELD", once the species is seen (see `gameplay.md`).
+
 ### Trainers — Modified (Route 116 and Rusturf Tunnel)
 
 - Route 116: ten trainers with two Pokémon each, Lv. 10–11, IVs 10 (see

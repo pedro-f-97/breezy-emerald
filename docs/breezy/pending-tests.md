@@ -44,6 +44,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
+- [ ] **DexNav EV yield** — in-game testing pending.
+  - [ ] The info panel label reads "EV YIELD" and looks like the other labels (the "SPECIES" label is unchanged).
+  - [ ] A seen species shows its EV yield (e.g. Zigzagoon "1 Spe", Machop "1 Atk"); an unseen one shows "--------".
+  - [ ] A three-stat yield (e.g. Kingdra or Infernape, if seen) fits the box (narrower font).
+
 - [ ] **Route 116 and Rusturf Tunnel trainers** — in-game testing pending.
   - [ ] Route 116: Joey (Machop 10, Pidgey 11), Jose (Combee 10, Beautifly 11), Jerry (Ralts 10, Oddish 11), Karen (Whismur 10, Swablu 11), Janice (Jigglypuff 10, Snubbull 11), Clark (Roggenrola 10, Onix 11), Devan (Drilbur 10, Dwebble 11), Johnson (Taillow 10, Noibat 11), Dawson (Skitty 10, Eevee 11 @ Nugget), Sarah (Spritzee 10, Swirlix 11 @ Nugget).
   - [ ] The three Grunts use the new moves (`trainers.md`).
