@@ -14,6 +14,18 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Petalburg Woods entrance Grunt levels)
+
+- The Team Aqua Grunt at the Deep Petalburg Woods opening
+  (`TRAINER_GRUNT_PETALBURG_WOODS_2`) now has Corphish 18 and Carvanha 18
+  (were 13), with Knock Off and Bite. Details in `trainers.md`.
+
+### Trainers — Modified (Picnicker Hazel levels)
+
+- Picnicker Hazel (Petalburg Woods, south-east area reached with Cut)
+  now has Oddish 17 and Skitty 18 (were 8 and 9), with moves for those
+  levels, since Cut needs the Stone Badge. Details in `trainers.md`.
+
 ### Gameplay — Modified (AI use of stat-lowering moves)
 
 - Trainers with the "Basic Trainer" AI use stat-lowering moves (Leer,

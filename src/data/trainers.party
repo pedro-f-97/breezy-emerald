@@ -11259,24 +11259,24 @@ Double Battle: No
 AI: Basic Trainer
 
 Corphish
-Level: 13
+Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Hyper Cutter
 Adamant Nature
+- Knock Off
 - Bubble Beam
 - Taunt
-- Water Gun
 - Harden
 
 Carvanha
-Level: 13
+Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Rough Skin
 Adamant Nature
+- Bite
 - Aqua Jet
 - Poison Fang
 - Scary Face
-- Focus Energy
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
 Name: GRUNT
@@ -18079,22 +18079,22 @@ Double Battle: No
 AI: Basic Trainer
 
 Oddish
-Level: 8
+Level: 17
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Chlorophyll
-- Absorb
+- Mega Drain
 - Acid
-- Sweet Scent
-- Growth
+- Stun Spore
+- Poison Powder
 
 Skitty
-Level: 9
+Level: 18
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ability: Cute Charm
 - Fake Out
-- Tackle
+- Disarming Voice
+- Fury Swipes
 - Sing
-- Tail Whip
 
 === TRAINER_TIA_AND_NIA ===
 Name: TIA & NIA

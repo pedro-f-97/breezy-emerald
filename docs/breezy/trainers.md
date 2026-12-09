@@ -235,16 +235,24 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   (female Team Magma grunt with Wailmer and Zubat, Lv. 31) was replaced.
 - **Class / sprite**: Team Aqua, Aqua Grunt M, Aqua music. Single
   battle, AI "Basic Trainer" (was "Check Bad Move"), no held items.
-- **Team** (moves chosen by hand, level-up moves at or below Lv. 13;
+- **Team** (moves chosen by hand, level-up moves at or below the level;
   Poochyena replaced by Corphish when the Team Aqua species lines were
   applied, see `roadmap.md`):
 
 | Pokémon | Level | IVs | Ability | Nature | Moves |
 |---|---|---|---|---|---|
-| Corphish | 13 | 8 in every stat | Hyper Cutter | Adamant | Bubble Beam, Taunt, Water Gun, Harden |
-| Carvanha | 13 | 8 in every stat | Rough Skin | Adamant | Aqua Jet, Poison Fang, Scary Face, Focus Energy |
+| Corphish | 18 | 8 in every stat | Hyper Cutter | Adamant | Knock Off, Bubble Beam, Taunt, Harden |
+| Carvanha | 18 | 8 in every stat | Rough Skin | Adamant | Bite, Aqua Jet, Poison Fang, Scary Face |
 
-- For comparison: Roxanne's Geodude is Lv. 15 (was 12); the Grunt of the Devon
+- **Levels raised** to 18 (were 13; Corphish: Bubble Beam, Taunt, Water
+  Gun, Harden · Carvanha: Aqua Jet, Poison Fang, Scary Face, Focus
+  Energy): he stands in the south-east area of the woods, reached only
+  with Cut (Stone Badge), so he is met after Roxanne and the rival, like
+  Picnicker Hazel. New moves: Knock Off (Corphish, level 16) and Bite
+  (Carvanha, level 16). The Deep Petalburg Woods Grunts (Lv. 17–19) and
+  Shelly (Lv. 22) are unchanged.
+
+- For comparison (when the team was set): Roxanne's Geodude is Lv. 15 (was 12); the Grunt of the Devon
   researcher scene has Tentacool 8 and Carvanha 9.
 - Previous team: Poochyena 13 (Quick Feet, Adamant; Bite, Tackle, Howl,
   Sand Attack) and the same Carvanha.
@@ -292,8 +300,17 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
 
 | Pokémon | Level | Ability | IVs | Moves |
 |---|---|---|---|---|
-| Oddish | 8 | Chlorophyll | 10 in every stat | Absorb, Acid, Sweet Scent, Growth |
-| Skitty | 9 | Cute Charm | 10 in every stat | Fake Out, Tackle, Sing, Tail Whip |
+| Oddish | 17 | Chlorophyll | 10 in every stat | Mega Drain, Acid, Stun Spore, Poison Powder |
+| Skitty | 18 | Cute Charm | 10 in every stat | Fake Out, Disarming Voice, Fury Swipes, Sing |
+
+- **Hazel's levels raised** (were Oddish 8, Skitty 9: Absorb, Acid,
+  Sweet Scent, Growth · Fake Out, Tackle, Sing, Tail Whip): her area
+  (the south-east part of the woods, with the Deep Petalburg Woods
+  opening) is only reached with Cut, which needs the Stone Badge, so the
+  player meets her after Roxanne (Lv. 15–18) and the Rustboro rival
+  (Lv. 16–18). Moves updated to level-up moves at or below the new
+  levels (Oddish: Mega Drain 12, Poison Powder 14, Stun Spore 16;
+  Skitty: Disarming Voice 13, Fury Swipes 16).
 
 - **Twins Tia & Nia**: Petalburg Woods, x 12 and x 13, y 24 (two
   `OBJ_EVENT_GFX_TWIN` objects sharing one script), both facing south,
@@ -313,13 +330,14 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   Pond), Skitty (Rustboro Pond), Plusle and Minun (Route 101); Volbeat
   and Illumise are not found in the wild nearby.
 - All moves are level-up moves at or below the Pokémon's level
-  (Oddish: Absorb 1, Growth 1, Acid 4, Sweet Scent 8; Skitty: Fake Out 1,
-  Growl 1, Tail Whip 1, Tackle 4, Sing 7; Plusle and Minun: Nuzzle 1,
+  (Hazel's Oddish and Skitty: see above; Plusle and Minun: Nuzzle 1,
   Quick Attack 1, Thunder Wave 1, Helping Hand 4, Spark 7; Volbeat:
   Tackle 1, Double Team 5, Confuse Ray 8; Illumise: Tackle 1, Play
   Nice 1, Sweet Scent 5).
-- Levels sit between the other Petalburg Woods trainers (Lv. 7–9) and
-  Roxanne (Lv. 12–13 when they were set; her team is now Lv. 15–18). Not registered for Match Call, no rematches.
+- Tia & Nia's levels sit between the other Petalburg Woods trainers
+  (Lv. 7–9) and Roxanne (Lv. 12–13 when they were set; her team is now
+  Lv. 15–18); Hazel comes after Roxanne (see above). Not registered for
+  Match Call, no rematches.
 
 ### Vanilla Petalburg Woods trainers (`TRAINER_LYLE`, `TRAINER_JAMES_1`–`_5`, `TRAINER_GRUNT_PETALBURG_WOODS`) — Modified (Implemented – Untested)
 
