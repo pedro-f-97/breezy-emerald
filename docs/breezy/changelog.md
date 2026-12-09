@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Route 103 map, west part)
+
+- Route 103 layout edited in Porymap between Oldale Town and the water:
+  more tall grass, the ledge below the northern grass shortened to one
+  row with a row of small trees below it, two large rocks and a few
+  small trees; the south exit was widened and still lines up with
+  Oldale Town (x 8–11). Rival scene unchanged. Details in `world.md`.
+
 ### World — Modified (Route 101 map and Birch rescue scene)
 
 - Route 101 layout edited in Porymap: five small trees added and the

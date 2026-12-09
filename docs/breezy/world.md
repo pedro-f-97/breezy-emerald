@@ -408,6 +408,34 @@ belong to the Norman and Wally part of the story rework, still planned
   at (5, 13), facing each other), the bag at (7, 14), the "don't leave"
   trigger tiles and everything after the player opens the bag.
 
+## Route 103 (`Route103`)
+
+### Map changes, west part (Implemented – Untested)
+
+- **Modified** — layout edited in Porymap
+  (`data/layouts/Route103/map.bin`; same size, 80 × 22, same tilesets;
+  objects, warps, signs, trigger tiles and connections unchanged). All
+  changes are in x 4–23 (the area between Oldale Town and the water):
+  - Tall grass added: (4, 3), (4–6, 4), (9–11, 6), (9–10, 7), (18, 11),
+    (4–6, 13), (10, 13), (19–22, 13), (5–6, 14), (10, 14), (5–6, 15),
+    (11, 15), (6, 16), (11, 16), (6, 17). It uses the normal tall grass
+    behavior, so it uses the existing Route 103 grass table.
+  - The ledge below the northern tall grass now runs along row 5 from
+    x 6 to x 13 (still jumpable south). Its old lower part, (13–19, 6),
+    and the tall grass at (14–17, 5) were replaced with a row of small
+    trees ((14–19, 5–6)); (13, 6) is now walkable grass.
+  - Two large rocks (2 × 2, blocked): (20–21, 6–7) and (19–20, 11–12).
+  - Small trees (blocked): (23, 12) / (23, 13) and (4, 14) / (4, 15).
+  - South exit to Oldale Town: rows 17–18 widened to x 6–11; rows
+    19–21 keep the path at x 8–11, matching Oldale Town's north edge
+    (connection offset 0), with two small trees side by side at x 6
+    and x 7 on the left.
+- Unchanged: the rival scene at (10, 3). Both exit paths of the rival
+  stay clear; the tiles it lands on after jumping the ledge ((9, 6) or
+  (10, 6), then down) are now tall grass, which does not affect the
+  scene. Surfing east can still start at (21, 10)–(22, 12) (see "Early
+  Surf Blockers" in `roadmap.md`).
+
 ## Petalburg City
 
 ### Wally's first battle (`PetalburgCity`) (Implemented – Untested)

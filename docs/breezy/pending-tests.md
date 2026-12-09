@@ -240,6 +240,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
   - [ ] Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
   - [ ] They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
+- [ ] **Route 103 map changes, west part** — in-game testing pending.
+  - [ ] The new tall grass, the row of small trees at (14–19, 5–6), the rocks at (20–21, 6–7) and (19–20, 11–12) and the small trees at (23, 12), (4, 14) and (6–7, 19–21) look right and the trees and rocks cannot be walked through.
+  - [ ] The new tall grass gives wild encounters from the Route 103 grass table.
+  - [ ] The ledge on row 5 (x 6–13) can be jumped south and not climbed north.
+  - [ ] Walking between Route 103 and Oldale Town on each column x 8–11 works both ways; the path lines up with Oldale Town's path with no tree in the way.
+  - [ ] Rival battle at (10, 3): talking to the rival from each side, the rival walks off, jumps the ledge and leaves without walking through trees.
 - [ ] **Dowsing Machine removed** — in-game testing pending.
   - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
   - [ ] Birch's Pokédex rating at 30–39 species shows the new text.
