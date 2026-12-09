@@ -79,6 +79,51 @@ Records trainer changes: identity, location, team composition, levels, and notab
 - For comparison: the Route 102 trainers are at Lv. 3–5 and the rival on
   Route 103 at Lv. 5.
 
+### Petalburg Gym (`TRAINER_NORMAN_1` and the seven Gym trainers) — Modified (Implemented – Untested)
+
+Norman is now the second Gym (see "Petalburg Gym" in `world.md`), right
+after the Deep Petalburg Woods event (Shelly Lv. 22), so his Gym was
+brought down from the vanilla fourth-Gym levels and every team was
+widened. All seven trainers are Normal-type specialists (one per room);
+moves are level-up moves at or below each level, or TM moves. Class,
+music, AI and the `Items:` lines (ignored) unchanged. Rematch entries
+(`TRAINER_NORMAN_2`–`_5`) unchanged.
+
+**Norman** (`TRAINER_NORMAN_1`): five Pokémon instead of four, IVs 24
+(ace 28; vanilla 24/30). AI "Basic Trainer / Smart Switching / Ace
+Pokemon" (unchanged).
+
+| Pokémon | Level | Ability | Nature | Item | Moves |
+|---|---|---|---|---|---|
+| Tauros | 22 | Intimidate | Jolly | — | Horn Attack, Payback, Rock Tomb (TM), Work Up |
+| Cinccino | 23 | Skill Link | Jolly | — | Tail Slap, Rock Blast, Bullet Seed, Encore |
+| Linoone | 23 | Gluttony | Adamant | Sitrus Berry | Slash, Headbutt, Hone Claws, Seed Bomb (TM) |
+| Munchlax | 24 | Thick Fat | Careful | Eviolite | Body Slam (TM), Bite, Stockpile, Swallow |
+| Vigoroth (ace) | 25 | Vital Spirit | Adamant | Silk Scarf | Slash, Facade (TM), Shadow Claw (TM), Bulk Up (TM) |
+
+- Vanilla team: Spinda 27, Vigoroth 27, Linoone 29, Slaking 31 (Sitrus
+  Berry). Slaking was removed (approved): no Pokémon below its
+  evolution level; Vigoroth is the ace instead. Munchlax (Snorlax line)
+  is the bulky member; Cinccino (Shiny Stone evolution, no level) is
+  a fast, frail attacker. Cinccino's moves are all level 1 moves.
+
+**Gym trainers**: two Pokémon each instead of one, Lv. 20–21 (vanilla:
+one Pokémon, Lv. 26), IVs 16 (vanilla 31), no held items except
+George's Slakoth (Sitrus Berry, unchanged).
+
+| Trainer (room) | Pokémon (level, ability: moves) | Vanilla |
+|---|---|---|
+| Randall (Speed) | Linoone 20: Slash, Headbutt, Fury Swipes, Sand Attack · Aipom 20: Fury Swipes, Astonish, Baton Pass, Sand Attack | Swellow 26 |
+| Mary (Accuracy) | Pidgeotto 20, Keen Eye: Aerial Ace (TM), Quick Attack, Gust, Sand Attack · Furret 20, Keen Eye: Swift (TM), Fury Swipes, Quick Attack, Agility | Delcatty 26 |
+| Parker (Confusion) | Spinda 20, Own Tempo: Psybeam, Hypnosis, Copycat, Tackle · Girafarig 21: Psybeam, Stomp, Assurance, Confusion | Spinda 26 |
+| Alexia (Defense) | Lickitung 20: Rollout, Defense Curl, Supersonic, Wrap · Dunsparce 20, Serene Grace: Ancient Power, Glare, Rollout, Defense Curl | Wigglytuff 26 |
+| George (Recovery) | Slakoth 20 @ Sitrus Berry: Slack Off, Headbutt, Yawn, Encore · Audino 21, Regenerator: Disarming Voice, Zen Headbutt, Play Nice, Baby-Doll Eyes | Slakoth 26 |
+| Jody (Strength) | Herdier 20, Intimidate: Retaliate, Bite, Work Up, Rock Tomb (TM) · Diggersby 21, Cheek Pouch: Mud Shot, Double Kick, Quick Attack, Flail | Zangoose 26 |
+| Berke (One-hit KO / critical hits) | Zangoose 21: Slash, Night Slash, Hone Claws, Quick Attack · Stantler 21, Intimidate: Take Down, Stomp, Hypnosis, Astonish | Vigoroth 26 |
+
+- Diggersby uses Cheek Pouch, not its Hidden Ability Huge Power (too
+  strong at this point); Jody has no Vigoroth so that it stays Norman's ace.
+
 ## Petalburg Woods
 
 ### Team Aqua Grunt (`TRAINER_GRUNT_PETALBURG_WOODS_2`) — Added (Implemented – Untested)
