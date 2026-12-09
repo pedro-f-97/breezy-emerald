@@ -165,6 +165,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
   - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
+- [ ] **Route 116 and Route 113 grass tables (fourth pass)** — in-game testing pending.
+  - [ ] Route 116 grass gives Shinx, Buneary, Electrike and Bunnelby (Lv. 7–9), Eevee rarely; no Taillow or Abra, day and night.
+  - [ ] Route 113 grass gives Abra (Lv. 14) along with Spinda, Meditite and Skarmory.
+  - [ ] The DexNav and the Pokédex area screen show the new species on both routes.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).

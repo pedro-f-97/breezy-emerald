@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Pokémon — Modified (Route 116 and Route 113 grass)
+
+- Route 116: Shinx 30%, Buneary 30%, Electrike 20%, Bunnelby 18% and
+  Eevee 2% (Lv. 7–9) replace Taillow and Abra. Route 113: Abra added
+  (20%, Lv. 14) in Spinda slots. Details in `pokemon.md`.
+
 ### World — Fixed (Rustboro City police, robbery trigger and lines)
 
 - The three Rustboro City police officers were invisible: the FRLG

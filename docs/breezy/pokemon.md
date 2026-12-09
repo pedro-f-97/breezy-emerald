@@ -129,6 +129,8 @@ redesigned.
   there. Removed from Petalburg Woods (5%) and Route 115 (40%).
 - **Swellow** kept alone on Route 115 (10%, Lv. 25); Taillow's slots
   there went to Swablu and Jigglypuff.
+- Changed again: Taillow removed from Route 116; only on Route 104
+  south now (see "Route 116 and Abra (fourth pass)").
 
 ### Wingull and Pelipper
 
@@ -176,6 +178,8 @@ sea, and no longer appears while surfing.
 - Kadabra and Alakazam are not found in the wild in Hoenn (unchanged).
 - Granite Cave and Route 116 changed again (Makuhita and Nincada
   removed, see "Second pass").
+- Changed again: Abra moved from Route 116 to Route 113 (see "Route 116
+  and Abra (fourth pass)").
 
 ### Surskit (Route 104 north)
 
@@ -311,6 +315,9 @@ Neither was found in the wild before.
   evolving Electrike (level 26). Removed from Route 118 (30%).
 - Route 118 grass is temporarily Kecleon 100% (Lv. 24–27): Kecleon was
   the only species left.
+- Changed again: Electrike added to Route 116 (20%, Lv. 7–8), a place
+  where it is not found in vanilla; still on Route 110 (see "Route 116
+  and Abra (fourth pass)").
 
 ### Plusle and Minun
 
@@ -655,6 +662,37 @@ Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
 The Good Rod, Super Rod and surfing tables are unchanged for now and
 will be reviewed with the fishing redesign.
 
+### Route 116 and Abra (fourth pass) (Implemented – Untested)
+
+Grass (`land_mons`) only; Route 116 and Route 113 have no night table,
+so both tables apply all day. Slot levels are unchanged.
+
+- **Route 116** (Lv. 7–9), was Taillow 75%, Abra 25%:
+
+  | Species | Rate | Levels | Slots |
+  |---|---|---|---|
+  | Shinx | 30% | 7 | 20% + 10% |
+  | Buneary | 30% | 7–8 | 20% + 10% |
+  | Bunnelby | 18% | 8–9 | 5% + 5% + 4% + 4% |
+  | Electrike | 20% | 7–8 | 10% + 10% |
+  | Eevee | 2% | 8–9 | 1% + 1% (rare) |
+
+  - **Taillow** removed from Route 116 (75%); still on Route 104 south.
+  - **Abra** removed from Route 116 (25%), moved to Route 113 (below).
+  - Shinx, Buneary, Bunnelby and Eevee were not found in Hoenn before.
+    Their evolutions use the pokeemerald-expansion methods, unchanged:
+    Luxio at level 15 and Luxray at 30; Lopunny by friendship;
+    Diggersby at level 20; Eevee by stone (Fire, Water, Thunder, Leaf,
+    Ice), by friendship (Espeon by day, Umbreon at night, Sylveon with a
+    Fairy-type move), and Leafeon or Glaceon also by levelling up in
+    Petalburg Woods or in Shoal Cave's ice room.
+  - **Electrike** is now also on Route 116, outside its vanilla
+    locations (Routes 110 and 118); it stays on Route 110 (92%).
+- **Route 113** (Lv. 14–16): **Abra** 20% (Lv. 14, two 10% slots that
+  were Spinda). Spinda 45% (was 65%), Meditite 30% and Skarmory 5%
+  unchanged. Abra is now only found on Route 113; Kadabra and Alakazam
+  are still not found in the wild.
+
 ### Current tables of the changed locations
 
 | Location | Period | Table (levels) | Note |
@@ -675,7 +713,7 @@ will be reviewed with the fishing redesign.
 | Petalburg Woods | All day | Wurmple 30%, Caterpie 20%, Sewaddle 20%, Combee 20%, Silcoon 5%, Cascoon 5% (Lv. 5–7) | |
 | Deep Petalburg Woods (new) | All day | Venipede 45%, Spinarak 45%, Beedrill 10% (Lv. 13–16) | `gDeepPetalburgWoods` |
 | Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
-| Route 116 | All day | Taillow 75%, Abra 25% (Lv. 7–9) | Temporary; only two species |
+| Route 116 | All day | Shinx 30%, Buneary 30%, Electrike 20%, Bunnelby 18%, Eevee 2% (Lv. 7–9) | |
 | Rusturf Tunnel | All day | Whismur 70%, Noibat 30% (Lv. 8–11) | |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
@@ -697,7 +735,7 @@ will be reviewed with the fishing redesign.
 | Route 112 | All day | Numel 100% (Lv. 14–16) | Temporary; only one species left |
 | Magma Hideout (all floors) | All day | Graveler 70%, Torkoal 30% (Lv. 27–33) | |
 | Rock Smash, Victory Road B1F | All day | Graveler 100% (Lv. 30–40) | |
-| Route 113 | All day | Spinda 65%, Meditite 30%, Skarmory 5% (Lv. 14–16) | Temporary |
+| Route 113 | All day | Spinda 45%, Meditite 30%, Abra 20%, Skarmory 5% (Lv. 14–16) | Temporary |
 | Fiery Path | All day | Numel 40%, Koffing 30%, Torkoal 18%, Slugma 10%, Grimer 2% (Lv. 14–16) | Temporary |
 | Sky Pillar 1F, 3F | All day | Golbat 50%, Claydol 35%, Banette 15% (Lv. 33–38) | Temporary |
 | Sky Pillar 5F | All day | Golbat 50%, Claydol 29%, Banette 15%, Altaria 6% (Lv. 33–39) | Temporary |
