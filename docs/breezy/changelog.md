@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Rustboro Gym levels)
+
+- After testing Roxanne in game, the whole Rustboro Gym was raised by 3
+  levels: Roxanne Lv. 15–18 (was 12–15), her five Gym trainers Lv. 13–15
+  (was 10–12). Teams and moves unchanged. Details in `trainers.md`.
+
 ### World / Pokémon — Modified (Rustboro City layout and urban encounters)
 
 - Rustboro City redrawn in Porymap: four tall grass patches (58 tiles),

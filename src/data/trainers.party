@@ -2316,7 +2316,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Bonsly
-Level: 11
+Level: 14
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Ability: Sturdy
 - Rock Throw
@@ -2325,7 +2325,7 @@ Ability: Sturdy
 - Copycat
 
 Binacle
-Level: 11
+Level: 14
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Ability: Tough Claws
 - Water Gun
@@ -5145,7 +5145,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Geodude
-Level: 12
+Level: 15
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Tackle
 - Defense Curl
@@ -5153,7 +5153,7 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 - Rock Tomb
 
 Dwebble
-Level: 13
+Level: 16
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Ability: Sturdy
 Impish Nature
@@ -5163,7 +5163,7 @@ Impish Nature
 - Sand Attack
 
 Cranidos
-Level: 13
+Level: 16
 IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 Ability: Mold Breaker
 Adamant Nature
@@ -5173,7 +5173,7 @@ Adamant Nature
 - Focus Energy
 
 Nosepass @ Oran Berry
-Level: 15
+Level: 18
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Block
 - Harden
@@ -6562,7 +6562,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Roggenrola
-Level: 10
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Ability: Sturdy
 - Tackle
@@ -6571,7 +6571,7 @@ Ability: Sturdy
 - Sand Attack
 
 Bonsly
-Level: 10
+Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Ability: Sturdy
 - Rock Throw
@@ -6589,7 +6589,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Binacle
-Level: 10
+Level: 13
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Ability: Tough Claws
 - Water Gun
@@ -6598,7 +6598,7 @@ Ability: Tough Claws
 - Withdraw
 
 Geodude
-Level: 11
+Level: 14
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 Ability: Sturdy
 - Rollout
@@ -11322,7 +11322,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Onix
-Level: 11
+Level: 14
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Ability: Sturdy
 - Smack Down
@@ -11331,7 +11331,7 @@ Ability: Sturdy
 - Harden
 
 Rhyhorn
-Level: 11
+Level: 14
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Ability: Rock Head
 - Smack Down
@@ -12680,7 +12680,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Rhyhorn
-Level: 12
+Level: 15
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Ability: Rock Head
 - Smack Down
@@ -12689,7 +12689,7 @@ Ability: Rock Head
 - Tackle
 
 Roggenrola
-Level: 12
+Level: 15
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 Ability: Sturdy
 - Tackle

@@ -238,7 +238,7 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
 | Corphish | 13 | 8 in every stat | Hyper Cutter | Adamant | Bubble Beam, Taunt, Water Gun, Harden |
 | Carvanha | 13 | 8 in every stat | Rough Skin | Adamant | Aqua Jet, Poison Fang, Scary Face, Focus Energy |
 
-- For comparison: Roxanne's Geodude is Lv. 12; the Grunt of the Devon
+- For comparison: Roxanne's Geodude is Lv. 15 (was 12); the Grunt of the Devon
   researcher scene has Tentacool 8 and Carvanha 9.
 - Previous team: Poochyena 13 (Quick Feet, Adamant; Bite, Tackle, Howl,
   Sand Attack) and the same Carvanha.
@@ -313,7 +313,7 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   Tackle 1, Double Team 5, Confuse Ray 8; Illumise: Tackle 1, Play
   Nice 1, Sweet Scent 5).
 - Levels sit between the other Petalburg Woods trainers (Lv. 7–9) and
-  Roxanne (Lv. 12–13). Not registered for Match Call, no rematches.
+  Roxanne (Lv. 12–13 when they were set; her team is now Lv. 15–18). Not registered for Match Call, no rematches.
 
 ### Vanilla Petalburg Woods trainers (`TRAINER_LYLE`, `TRAINER_JAMES_1`–`_5`, `TRAINER_GRUNT_PETALBURG_WOODS`) — Modified (Implemented – Untested)
 
@@ -485,7 +485,7 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
   held items, no natures set. Moves are level-up moves at or below each
   level.
 - Levels sit between the Petalburg Woods trainers (Lv. 7–9) and the
-  Rustboro Gym trainers (Lv. 10–12).
+  Rustboro Gym trainers (Lv. 10–12 when they were set; now Lv. 13–15).
 
 | Trainer | Class / battle | Pokémon (level, ability: moves) |
 |---|---|---|
@@ -511,13 +511,17 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
   replaced by Cranidos and Dwebble was added. IVs raised from 12 to 16
   (Geodude, Dwebble, Cranidos) and from 24 to 28 (Nosepass). Rock Tomb
   is a TM move (TM39, her own reward).
+- **Levels raised by 3** after in-game testing (the player reached her
+  overleveled, see "Roxanne's Level Check" in `roadmap.md`): Lv. 15–18,
+  were 12–15. Moves unchanged (still level-up moves at or below each
+  level, plus the TM).
 
 | Pokémon | Level | Ability | Nature | Item | Moves | Vanilla |
 |---|---|---|---|---|---|---|
-| Geodude | 12 | (default) | (default) | — | Tackle, Defense Curl, Rock Throw, Rock Tomb | Unchanged except IVs |
-| Dwebble | 13 | Sturdy | Impish | — | Smack Down, Bug Bite, Withdraw, Sand Attack | Added |
-| Cranidos | 13 | Mold Breaker | Adamant | — | Headbutt, Rock Tomb (TM), Rock Smash, Focus Energy | Replaces the second Geodude (Lv. 12) |
-| Nosepass | 15 | (default) | (default) | Oran Berry | Block, Harden, Tackle, Rock Tomb | Unchanged except IVs |
+| Geodude | 15 | (default) | (default) | — | Tackle, Defense Curl, Rock Throw, Rock Tomb | Unchanged except IVs |
+| Dwebble | 16 | Sturdy | Impish | — | Smack Down, Bug Bite, Withdraw, Sand Attack | Added |
+| Cranidos | 16 | Mold Breaker | Adamant | — | Headbutt, Rock Tomb (TM), Rock Smash, Focus Energy | Replaces the second Geodude (Lv. 12) |
+| Nosepass | 18 | (default) | (default) | Oran Berry | Block, Harden, Tackle, Rock Tomb | Unchanged except IVs |
 
 ### Rustboro Gym trainers — Modified, Added (Implemented – Untested)
 
@@ -531,16 +535,18 @@ Swellow at Lv. 34; Winston Linoone @ Nugget only, Lv. 27, 30, 33, 36.
   `TRAINER_CINDY_2` (ID 117) → `TRAINER_JADE`, `TRAINER_LUCAS_2`
   (ID 633) → `TRAINER_SLATE`. No new trainer slot is used.
 - Map positions: `RustboroCity_Gym` (see `world.md`).
+- **Levels raised by 3** with Roxanne's: Lv. 13–15, were 10–12. Moves
+  unchanged.
 
 | Trainer | Class | Position (facing, sight) | Pokémon (level, ability: moves) | Vanilla team |
 |---|---|---|---|---|
-| Josh (`TRAINER_JOSH`) | Youngster | (4, 14) (right, 2) | Roggenrola 10, Sturdy: Tackle, Stealth Rock, Harden, Sand Attack · Bonsly 10, Sturdy: Rock Throw, Flail, Fake Tears, Copycat (IVs 12) | Geodude 10 |
-| Tommy (`TRAINER_TOMMY`) | Youngster | (8, 8) (left, 3) | Binacle 10, Tough Claws: Water Gun, Mud-Slap, Scratch, Withdraw · Geodude 11, Sturdy: Rollout, Defense Curl, Rock Polish, Tackle (IVs 13) | Geodude 8, Geodude 8 |
-| Marc (`TRAINER_MARC`) | Hiker | (6, 13) (left, 3) | Onix 11, Sturdy: Smack Down, Rock Throw, Bind, Harden · Rhyhorn 11, Rock Head: Smack Down, Bulldoze, Tail Whip, Tackle (IVs 14) | Geodude 8, Geodude 8 |
-| Jade (`TRAINER_JADE`) — Added | Picnicker | (8, 14) (left, 3) | Bonsly 11, Sturdy (moves as Josh's) · Binacle 11, Tough Claws (moves as Tommy's) (IVs 13) | — |
-| Slate (`TRAINER_SLATE`) — Added | Ruin Maniac (Hiker sprite) | (2, 8) (right, 3) | Rhyhorn 12, Rock Head (moves as Marc's) · Roggenrola 12, Sturdy: Tackle, Mud-Slap, Stealth Rock, Harden (IVs 14) | — |
+| Josh (`TRAINER_JOSH`) | Youngster | (4, 14) (right, 2) | Roggenrola 13, Sturdy: Tackle, Stealth Rock, Harden, Sand Attack · Bonsly 13, Sturdy: Rock Throw, Flail, Fake Tears, Copycat (IVs 12) | Geodude 10 |
+| Tommy (`TRAINER_TOMMY`) | Youngster | (8, 8) (left, 3) | Binacle 13, Tough Claws: Water Gun, Mud-Slap, Scratch, Withdraw · Geodude 14, Sturdy: Rollout, Defense Curl, Rock Polish, Tackle (IVs 13) | Geodude 8, Geodude 8 |
+| Marc (`TRAINER_MARC`) | Hiker | (6, 13) (left, 3) | Onix 14, Sturdy: Smack Down, Rock Throw, Bind, Harden · Rhyhorn 14, Rock Head: Smack Down, Bulldoze, Tail Whip, Tackle (IVs 14) | Geodude 8, Geodude 8 |
+| Jade (`TRAINER_JADE`) — Added | Picnicker | (8, 14) (left, 3) | Bonsly 14, Sturdy (moves as Josh's) · Binacle 14, Tough Claws (moves as Tommy's) (IVs 13) | — |
+| Slate (`TRAINER_SLATE`) — Added | Ruin Maniac (Hiker sprite) | (2, 8) (right, 3) | Rhyhorn 15, Rock Head (moves as Marc's) · Roggenrola 15, Sturdy: Tackle, Mud-Slap, Stealth Rock, Harden (IVs 14) | — |
 
-- Roggenrola learns no Rock-type attack by level 12 in its current
+- Roggenrola learns no Rock-type attack by level 12 (when its moves were chosen) in its current
   learnset; it was kept for Sturdy and Stealth Rock.
 - Since the layout redesign (see "Gym (`RustboroCity_Gym`)" in
   `world.md`) all five trainers are required. With at least two usable
@@ -625,8 +631,8 @@ Event in `world.md` ("Team Aqua robbery before the Gym"). All three
 Grunts: Team Aqua class, Aqua music, single battles, AI "Basic Trainer"
 (was "Check Bad Move"), IVs 8 in every stat, no held items; abilities,
 natures and moves chosen by hand (level-up moves at or below each
-level). Levels sit between the Rustboro Gym trainers (Lv. 10–12) and
-Roxanne, who now comes after them. Species are provisional (Team Aqua
+level). Levels were set between the Rustboro Gym trainers (then
+Lv. 10–12, now 13–15) and Roxanne, who now comes after them. Species are provisional (Team Aqua
 roster still to be defined).
 
 ### Route 116 trainers (`TRAINER_JOEY`, `TRAINER_JOSE`, `TRAINER_JERRY_1`–`_5`, `TRAINER_KAREN_1`–`_5`, `TRAINER_JANICE`, `TRAINER_CLARK`, `TRAINER_DEVAN`, `TRAINER_JOHNSON`, `TRAINER_DAWSON`, `TRAINER_SARAH`) — Modified (Implemented – Untested)

@@ -165,6 +165,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
   - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
+- [ ] **Rustboro Gym levels raised by 3** — in-game testing pending.
+  - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18.
+  - [ ] The difficulty feels right for a player arriving after Route 116, Rusturf Tunnel and the Team Aqua Grunts.
 - [ ] **Rustboro City layout update and urban encounters** — in-game testing pending.
   - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish and Meowth (Lv. 7–9), day and night.
   - [ ] Cutter's house (door at (10, 38)) and the south-west flat (door at (9, 51)) can be entered, and leaving them puts the player outside the right door.
