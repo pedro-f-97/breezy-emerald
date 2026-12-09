@@ -1373,7 +1373,9 @@ RustboroCity_Text_YoureLoadedWithItems:
 	.string "I can't give you this GREAT BALL.$"
 
 RustboroCity_Text_PleaseComeWithMe:
-	.string "Excuse me, please!\n"
+	.string "I'll tell the police the goods are\n"
+	.string "back, so they can stand down.\p"
+	.string "But first, excuse me, please!\n"
 	.string "Please come with me!$"
 
 RustboroCity_Text_MayHiLetsRegister:
@@ -1637,9 +1639,9 @@ RustboroCity_Text_ScottExplainLowSweep:
 
 RustboroCity_Text_GymPolicemanClosed:
 	.string "Sorry, kid. The GYM is closed.\p"
-	.string "TEAM AQUA has been spotted around\n"
-	.string "RUSTBORO, so we're here to protect\l"
-	.string "the citizens.\p"
+	.string "Criminal activity has been on the\n"
+	.string "rise lately, so the police are on\l"
+	.string "alert all over RUSTBORO.\p"
 	.string "Nobody goes in until the city\n"
 	.string "is safe again.$"
 
@@ -1657,9 +1659,11 @@ RustboroCity_Text_PolicemanGoodsRecovered:
 	.string "from DEVON!$"
 
 RustboroCity_Text_DevonPolicemanGuarding:
-	.string "I'm guarding DEVON CORPORATION.\p"
-	.string "Their research is exactly what a gang\n"
-	.string "like TEAM AQUA would be after.$"
+	.string "There's been more and more crime\n"
+	.string "around here lately.\p"
+	.string "DEVON CORPORATION's research is\n"
+	.string "exactly what crooks would be after,\l"
+	.string "so I'm on alert.$"
 
 RustboroCity_Text_DevonPolicemanGoodsStolen:
 	.string "They got past us and stole a package\n"
@@ -1667,6 +1671,8 @@ RustboroCity_Text_DevonPolicemanGoodsStolen:
 	.string "How embarrassing!$"
 
 RustboroCity_Text_SchoolPolicemanGuarding:
+	.string "We're on alert because of all the\n"
+	.string "crime lately.\p"
 	.string "The children at the POKéMON SCHOOL\n"
 	.string "are safe while I'm on duty!$"
 

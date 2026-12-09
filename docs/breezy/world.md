@@ -1367,13 +1367,18 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   (`OBJ_EVENT_PAL_TAG_NPC_BLUE`). Rustboro City is the only non-FRLG map
   that uses an FRLG-only sprite. Officers:
   - at the Gym door (x 27, y 20, facing south): he **blocks the door**
-    (the only tile that leads to it). He says Team Aqua has been spotted
-    in Rustboro and the Gym is closed while the police protect the
-    citizens;
+    (the only tile that leads to it). He says the police are on alert
+    all over Rustboro because criminal activity has been on the rise
+    lately, and the Gym is closed until the city is safe again;
   - next to the Devon Corporation door (x 13, y 16, facing south; the
-    door tiles x 11–12, y 15 stay free), guarding Devon;
+    door tiles x 11–12, y 15 stay free), on alert because of the rising
+    crime, guarding Devon's research;
   - next to the Pokémon School door (x 28, y 35, facing south; the door
-    at x 27, y 34 stays free), keeping the children safe.
+    at x 27, y 34 stays free), on alert because of the crime, keeping
+    the children safe.
+
+  Before the robbery none of them names Team Aqua (they only mention
+  the rising crime).
 
   Their lines change once the Devon Goods are stolen
   (`FLAG_DEVON_GOODS_STOLEN`; the Gym officer says the thief ran toward
@@ -1381,7 +1386,10 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   "return it to the man from Devon"). All three leave when the goods are
   returned to the Devon employee (`FLAG_HIDE_RUSTBORO_CITY_POLICE`, former
   `FLAG_UNUSED_0x032`, set in `RustboroCity_EventScript_ReturnGoods`),
-  which opens the Gym.
+  which opens the Gym. To explain why they leave, the employee now says
+  he will tell the police the goods are back so they can stand down,
+  before asking the player to come with him
+  (`RustboroCity_Text_PleaseComeWithMe`).
 - **Robbery**: the vanilla stolen goods scene (the Grunt runs off with
   the Devon Goods, the Devon employee chases him) now plays the first
   time the player walks across x 18–23, y 25 (the top of the central

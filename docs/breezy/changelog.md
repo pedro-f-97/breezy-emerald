@@ -14,13 +14,16 @@ Each entry includes:
 
 ## 2026-12-09
 
-### World — Fixed (Rustboro City police and robbery trigger)
+### World — Fixed (Rustboro City police, robbery trigger and lines)
 
 - The three Rustboro City police officers were invisible: the FRLG
   policeman sprite was only built for FireRed/LeafGreen. Its graphics
   are now built in the Emerald game too.
 - The Team Aqua robbery scene now starts at x 18–23, y 25, further from
   the Gym; the old triggers at x 23, y 20–24 stay as a fallback.
+- The officers' lines before the robbery now say they are on alert
+  because of rising crime, and the Devon employee says he will tell the
+  police when the goods are returned (why the officers leave).
   Details in `world.md`.
 
 ### World — Modified (Route 104 beach, Full Heal and Team Aqua blockade)
