@@ -14,6 +14,20 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Modified (Route 104 beach, Full Heal and Team Aqua blockade)
+
+- Route 104 beach south of Mr. Briney's Cottage redrawn in Porymap: a
+  water inlet now cuts off a sandy cape, the lower beach ends in a
+  cliff with a new grassy area south of it, and new sea rocks narrow
+  the sea to a channel at x 15–20; Billy, a girl and the four Rock
+  Smash rocks moved. Added a Full Heal at (22, 41), new flag
+  `FLAG_ITEM_ROUTE_104_FULL_HEAL` (0x494).
+- Team Aqua's boat blockade moved from Route 105 to that channel
+  (boat at x 17, y 44, triggers on y 42); the Grunt standing on the boat
+  was removed and the warning is now shouted from the boat; the flag was
+  renamed `FLAG_ROUTE104_AQUA_BLOCKADE_GONE` (same value, 0x36).
+  Details in `world.md`.
+
 ### World — Modified (Petalburg City map)
 
 - Petalburg City layout edited in Porymap: the Poké Mart moved from the

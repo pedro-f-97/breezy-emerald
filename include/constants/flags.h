@@ -78,7 +78,7 @@
 #define FLAG_HIDE_ROUTE_116_AQUA_GRUNT               0x33 // Breezy Emerald: Team Aqua Grunt at the Rusturf Tunnel door on Route 116
 #define FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2        0x34 // Breezy Emerald: second Team Aqua Grunt near the Route 116 entrance of Rusturf Tunnel
 #define FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY        0x35 // Breezy Emerald: Mr. Briney's thank-you gift for rescuing Peeko
-#define FLAG_ROUTE105_AQUA_BLOCKADE_GONE    0x36 // Breezy Emerald: Team Aqua blockade on Route 105 removed (was FLAG_UNUSED_0x036)
+#define FLAG_ROUTE104_AQUA_BLOCKADE_GONE    0x36 // Breezy Emerald: Team Aqua boat blockade at the south of Route 104 removed (was FLAG_UNUSED_0x036)
 #define FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE    0x37 // Breezy Emerald: Scott and Spenser at the Rustboro City north exit (was FLAG_UNUSED_0x037)
 #define FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED    0x38 // Breezy Emerald: Scott has explained his Battle Palace challenge (was FLAG_UNUSED_0x038)
 #define FLAG_UNUSED_0x039    0x39 // Unused Flag
@@ -1228,7 +1228,7 @@
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL                  0x492
 
 #define FLAG_ITEM_ROUTE_102_POTION_2                                0x493 // Breezy Emerald
-#define FLAG_UNUSED_0x494                                           0x494 // Unused Flag
+#define FLAG_ITEM_ROUTE_104_FULL_HEAL                               0x494 // Breezy Emerald
 #define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
 #define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
 #define FLAG_UNUSED_0x497                                           0x497 // Unused Flag

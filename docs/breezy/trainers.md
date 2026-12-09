@@ -194,6 +194,9 @@ rematches), so some early Pokémon have only two or three moves.
 | Fisherman Darian | Krabby | 7 | Hyper Cutter | Adamant | Water Gun, Leer, Harden |
 | | Skrelp | 8 | Poison Point | Modest | Tackle, Smokescreen, Acid |
 
+Billy's map position changed with the Route 104 beach redesign: (30, 34),
+facing left, sight 2 (see "Route 104" in `world.md`).
+
 Vanilla teams: Cindy Zigzagoon 7 @ Nugget; Billy Zigzagoon 5, Seedot 7;
 Darian Magikarp 9.
 

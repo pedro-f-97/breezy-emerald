@@ -1234,9 +1234,11 @@ Drawn in Porymap on top of the first version.
 - **Added** — four Rock Smash rocks (`OBJ_EVENT_GFX_BREAKABLE_ROCK`,
   `EventScript_RockSmash`, temporary flags `FLAG_TEMP_11`–`FLAG_TEMP_14`,
   so they come back when the map is entered again) on the sand beach
-  south of Mr. Briney's Cottage: x 20, y 28; x 23, y 31; x 24, y 35;
-  x 24, y 40 (elevation 3). They were appended to the end of the
-  object list, so the existing local IDs are unchanged.
+  south of Mr. Briney's Cottage (elevation 3). They were appended to the
+  end of the object list, so the existing local IDs are unchanged.
+  Positions since the beach redesign below: x 14, y 28; x 14, y 31;
+  x 18, y 39; x 20, y 40 (were x 20, y 28; x 23, y 31; x 24, y 35;
+  x 24, y 40).
 - Placed on open sand, away from the trainers and hidden items; a
   walkability check confirmed that every tile reachable before is
   still reachable, so they block no path.
@@ -1244,30 +1246,66 @@ Drawn in Porymap on top of the first version.
   table, see `pokemon.md`). Rock Smash (HM06, Mauville City) works in
   the field only with the Dynamo Badge, so they are for a later visit.
 
-## Route 105 (`Route105`)
+### Beach redesign and Full Heal (Implemented – Untested)
 
-### Team Aqua blockade (Implemented – Untested)
+- **Modified** — the beach south of Mr. Briney's Cottage was redrawn in
+  Porymap (`data/layouts/Route104/map.bin`, x 6–33, y 29–45; same size,
+  40 × 46, same tilesets; warps and connections unchanged):
+  - A water inlet (x 14–23, y 29–32) now separates a sandy cape
+    (x 14–19, y 25–31, with the Heart Scale at (16, 30)) from the lower
+    beach.
+  - The lower beach (x 16–30, y 32–40) was reshaped and ends in a cliff
+    along y 40; south of it there is a new grassy area with trees and
+    tall grass (x 22–33, y 40–44), reached by a corridor at x 32–33,
+    y 33–39. Its tall grass uses the existing Route 104 grass table.
+  - New sea rocks at x 5–14, y 42–45 narrow the sea at the south of the
+    route: the only way south to Route 105 by water is now a channel at
+    x 15–20, y 43–44 (the strip of water at x 0–4 is not connected to
+    it). Team Aqua blocks this channel (see "Team Aqua boat blockade"
+    below).
+- **Modified** — NPCs: Youngster Billy moved from (18, 33) (walking a
+  down-right-up-left loop) to (30, 34), facing left, sight 2 (sees
+  (29, 34) and (28, 34)). The girl `Route104_EventScript_Girl2` (not a
+  trainer) moved from (28, 40), facing up, to (16, 36) on the beach,
+  facing left.
+- **Added** — **Full Heal** at (22, 41), on the grassy point at the
+  west end of the cliff (`Common_EventScript_FindItem`,
+  `FLAG_ITEM_ROUTE_104_FULL_HEAL`, 0x494, was `FLAG_UNUSED_0x494`). The
+  tile itself is blocked, so the ball is picked up from (21, 41) or
+  (22, 42).
+- A walkability check from the Petalburg City side confirmed that every
+  NPC and item can be reached, and that the Rock Smash rocks do not
+  close off any area.
 
-- **Added** — Team Aqua blocks the way south on Route 105 with Mr.
-  Briney's stolen boat, so the player cannot surf from Route 104 to
-  Route 105 (and on to Route 106 and Dewford Town). Part of the planned
-  route rework after Norman (see `roadmap.md`, "Route Rework After
-  Norman").
-- **Objects** (appended, existing local IDs unchanged): Mr. Briney's
-  boat (`OBJ_EVENT_GFX_MR_BRINEYS_BOAT`, x 16, y 3, facing left,
-  `Route105_EventScript_AquaBlockadeBoat`: "It's Mr. Briney's boat!")
-  and an Aqua Grunt on it (`OBJ_EVENT_GFX_AQUA_MEMBER_M`, x 16, y 2,
-  facing down, `Route105_EventScript_AquaBlockadeGrunt`). No battle.
-- **Triggers**: Route 105 has no narrow passage (the water is 23–36
-  tiles wide on every row), so the block is a row of 27 trigger tiles
-  on y 1, every water tile of the row (x 0–6, 9–25, 28–30, elevation 1).
-  Stepping on one shows the Grunt's warning
-  (`Route105_EventScript_AquaBlockade`) and moves the player one tile
-  back: north if they were heading south, south otherwise (for a
-  player coming up from Route 106 later).
-- **Flag**: `FLAG_ROUTE105_AQUA_BLOCKADE_GONE` (new, former
-  `FLAG_UNUSED_0x036`) hides the boat and the Grunt and turns the
-  triggers off. Nothing sets it yet: when and how the blockade is
+### Team Aqua boat blockade (Implemented – Untested)
+
+- **Added** — Team Aqua blocks the narrow channel at the south of
+  Route 104 (x 15–20, y 43–44) with Mr. Briney's stolen boat, so the
+  player cannot surf from Route 104 to Route 105 (and on to Route 106
+  and Dewford Town). Part of the planned route rework after Norman (see
+  `roadmap.md`, "Route Rework After Norman"). **Moved** from Route 105,
+  where it was first placed (boat at x 16, y 3, a Grunt at x 16, y 2
+  and 27 triggers on y 1; all removed from `Route105`, which is back to
+  its previous state).
+- **Object** (appended, existing local IDs unchanged): Mr. Briney's
+  boat (`OBJ_EVENT_GFX_MR_BRINEYS_BOAT`, x 17, y 44, facing left,
+  elevation 1, `Route104_EventScript_AquaBlockadeBoat`: "It's Mr.
+  Briney's boat!"). No Grunt is shown (one standing on the boat did not
+  look right); the Team Aqua member speaks from inside the boat. No
+  battle.
+- **Triggers**: a row of 10 trigger tiles on y 42, x 11–20 (every water
+  tile of that row that leads to the channel, elevation 1). Stepping on
+  one shows a warning shouted from the boat ("A voice shouts from MR.
+  BRINEY's boat…", then the Team Aqua warning;
+  `Route104_EventScript_AquaBlockade`)
+  and moves the player one tile back: north if they were heading south,
+  south otherwise (for a player coming up from Route 105 later). A
+  check confirmed that the south edge cannot be reached by water
+  without crossing the row.
+- **Flag**: `FLAG_ROUTE104_AQUA_BLOCKADE_GONE` (0x36, former
+  `FLAG_UNUSED_0x036`; renamed from `FLAG_ROUTE105_AQUA_BLOCKADE_GONE`)
+  hides the boat and turns the triggers off. Nothing sets
+  it yet: when and how the blockade is
   removed is not yet decided (planned: after the Slateport City and
   Dewford Town events).
 - **For now**: Dewford Town and Slateport City can still be reached
@@ -1291,7 +1329,8 @@ Drawn in Porymap on top of the first version.
   (`FLAG_HIDE_ROUTE_104_MR_BRINEY_BOAT` set at new game and on every
   entry to Route 104 in `Route104_OnTransition`, which also covers old
   saves and the vanilla whiteout script that clears it). Team Aqua uses
-  it to block Route 105 (see "Route 105").
+  it to block the way to Route 105 (see "Team Aqua boat blockade" in
+  "Route 104").
 - The sailing scripts (`Route104_MrBrineysHouse_EventScript_SailingIntro`
   and the "Sail…" scripts, the Route 104 boat scene) are still in the
   files but can no longer be reached. The cottage no longer hides the

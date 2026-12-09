@@ -13,8 +13,8 @@ Route104_EventScript_StartSailToDewford::
 	end
 
 Route104_OnTransition:
-	@ Breezy Emerald: Team Aqua stole Mr. Briney's boat (now on Route 105),
-	@ so it is no longer docked by his cottage
+	@ Breezy Emerald: Team Aqua stole Mr. Briney's boat (now blocking the sea
+	@ at the south of this route), so it is no longer docked by his cottage
 	setflag FLAG_HIDE_ROUTE_104_MR_BRINEY_BOAT
 	call Common_EventScript_SetupRivalGfxId
 	call Route104_EventScript_TrySetRivalPos
@@ -950,3 +950,53 @@ Route104_Text_BrendanPostBattle:
 	.string "making POKéMON battle.\p"
 	.string "Like MR. BRINEY, it's important to\n"
 	.string "become friends with your POKéMON.$"
+
+@ Breezy Emerald: Team Aqua blocks the narrow sea at the south of Route 104
+@ (the way to Route 105) with Mr. Briney's stolen boat (row 42 triggers;
+@ FLAG_ROUTE104_AQUA_BLOCKADE_GONE removes it, not set yet)
+Route104_EventScript_AquaBlockade::
+	lockall
+	specialvar VAR_RESULT, GetPlayerFacingDirection
+	copyvar VAR_0x8008, VAR_RESULT
+	msgbox Route104_Text_AquaBlockadeTurnBack, MSGBOX_DEFAULT
+	closemessage
+	call_if_eq VAR_0x8008, DIR_SOUTH, Route104_EventScript_AquaBlockadePushNorth
+	call_if_ne VAR_0x8008, DIR_SOUTH, Route104_EventScript_AquaBlockadePushSouth
+	releaseall
+	end
+
+Route104_EventScript_AquaBlockadePushNorth::
+	applymovement LOCALID_PLAYER, Route104_Movement_PushNorth
+	waitmovement 0
+	return
+
+Route104_EventScript_AquaBlockadePushSouth::
+	applymovement LOCALID_PLAYER, Route104_Movement_PushSouth
+	waitmovement 0
+	return
+
+Route104_Movement_PushNorth:
+	walk_up
+	step_end
+
+Route104_Movement_PushSouth:
+	walk_down
+	step_end
+
+Route104_EventScript_AquaBlockadeBoat::
+	msgbox Route104_Text_AquaBlockadeBoat, MSGBOX_SIGN
+	end
+
+Route104_Text_AquaBlockadeTurnBack:
+	.string "A voice shouts from MR. BRINEY's\n"
+	.string "boat…\p"
+	.string "Hey! You there!\p"
+	.string "These waters belong to TEAM AQUA\n"
+	.string "now! Nobody gets through!\p"
+	.string "Turn back, or you'll be sleeping\n"
+	.string "with the WAILMER!$"
+
+Route104_Text_AquaBlockadeBoat:
+	.string "It's MR. BRINEY's boat!\n"
+	.string "TEAM AQUA is using it to block\l"
+	.string "the way south.$"

@@ -84,12 +84,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] An old save that finished the Deep Woods event before this change: the Gym opens on entering Petalburg City.
   - [ ] Obedience after the Stone and Balance Badges is level 30: a traded Pokémon (or one met above level 30) may disobey, one at or below level 30 obeys.
 
-- [ ] **Route 105 Team Aqua blockade** — in-game testing pending.
-  - [ ] Surfing south from Route 104 into Route 105: on row y 1 the Grunt's warning shows and the player is moved back north, on every water tile of the row (x 0–6, 9–25, 28–30).
-  - [ ] Mr. Briney's boat and an Aqua Grunt are visible at x 16, y 2–3 and look right (the Grunt on the boat); both can be talked to.
+- [ ] **Team Aqua boat blockade** (moved from Route 105 to the south of Route 104) — in-game testing pending.
+  - [ ] Surfing south on Route 104 towards the channel at x 15–20: on row y 42 (x 11–20) the warning shouted from the boat shows and the player is moved back north, on every tile of the row.
+  - [ ] Mr. Briney's boat is visible at x 17, y 44, looks right in the channel and can be talked to ("It's MR. BRINEY's boat!"); no Grunt is shown.
+  - [ ] Route 105 no longer has the boat, the Grunt or the warning on its first row.
+  - [ ] The warning text fits in the boxes.
   - [ ] Mr. Briney's boat is no longer docked by his cottage on Route 104 (also after a whiteout).
   - [ ] The surf blob follows the player when pushed back.
-  - [ ] Check the boat and Grunt placement in Porymap (Route 105, x 16, y 2–3) and adjust if the Grunt does not sit on the boat.
 
 - ✅ **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — tested in-game.
   - ✅ Using a TM teaches the move and the TM stays in the bag.
@@ -240,6 +241,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
   - [ ] Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
   - [ ] They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
+- [ ] **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — in-game testing pending.
+  - [ ] The cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees, rocks and the cliff cannot be walked through.
+  - [ ] Full Heal at (22, 41) can be picked up once (from (21, 41) or (22, 42)); the Heart Scale (16, 30) and Antidote (16, 38) still work.
+  - [ ] Billy (30, 34) faces left and spots the player at (29, 34) or (28, 34).
+  - [ ] The grassy area south of the cliff can be reached through the corridor at x 32–33 and gives wild encounters.
+  - [ ] The Rock Smash rocks at (14, 28), (14, 31), (18, 39) and (20, 40) show correctly and can be smashed later.
+  - [ ] The girl at (16, 36) faces left and can be talked to.
 - [ ] **Petalburg City map changes** — in-game testing pending.
   - [ ] The Poké Mart stands to the right of the Pokémon Center; entering at (25, 16) leads into the Mart and leaving the Mart comes back out at (25, 16); both Mart signs (26, 16) and (27, 16) can be read.
   - [ ] The old Mart site, the strip east of the pond and the new hedges look right (no wrong tiles); hedges cannot be walked through.
