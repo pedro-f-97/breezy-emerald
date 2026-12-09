@@ -1375,9 +1375,10 @@ Drawn in Porymap on top of the first version.
   it yet: when and how the blockade is
   removed is not yet decided (planned: after the Slateport City and
   Dewford Town events).
-- **For now**: Dewford Town and Slateport City can still be reached
-  another way (e.g. surfing east on Route 103 to Route 110, not yet
-  blocked; see "Early Surf Blockers" in `roadmap.md`).
+- **Other ways**: surfing east on Route 103 to Route 110 is blocked by
+  the Psyducks on the Route 103 west beach (see "Route 103"), so the
+  blockade and the Psyducks together close the early sea routes (see
+  "Early Surf Blockers" in `roadmap.md`).
 
 ## Mr. Briney's Cottage (`Route104_MrBrineysHouse`)
 

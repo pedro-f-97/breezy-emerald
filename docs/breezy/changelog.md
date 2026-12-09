@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Docs — Modified (Early Surf Blockers)
+
+- Route 115 is no longer going to be blocked; the early surf blockers
+  are Route 103 (Psyducks) and Route 104 (Team Aqua blockade). Roadmap
+  and `world.md` updated.
+
 ### World — Added (Route 103 Psyduck surf blocker and Soothing Tea)
 
 - Nine Psyducks with headaches on the Route 103 west beach block
