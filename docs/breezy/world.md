@@ -686,6 +686,13 @@ region map section and name popup shared with Petalburg Woods
   now block. The four canopy-edge tiles over tall grass at x 0–3, y 19
   (0x1C6/0x1C7, walkable everywhere else on the map) were blocked; they
   are now walkable, like row 16 above the entrance.
+- **Further small Porymap fixes** (Implemented – Untested): the boulder
+  next to the new tree moved from x 23, y 15 to x 24, y 15 (x 23, y 15 is
+  now walkable grass), and 10 canopy-edge tiles (0x1C6/0x1C7, walkable)
+  were added under trees around the pond: x 36–37, y 25; x 26–27 and
+  x 34–35, y 27; x 28–29 and x 32–33, y 29. Checked: every object and
+  the scene trigger are still reachable, the Grunts' sight lines are
+  unchanged, and Grunts 1 and 3 are still on every path to the pond.
 - **Entrance and exit (the only one)**: a two-tile opening in the east
   wall of Petalburg Woods (x 46, y 14–15), in the right-hand column
   reached after the first ledge of the Cut route, drawn in Porymap as a

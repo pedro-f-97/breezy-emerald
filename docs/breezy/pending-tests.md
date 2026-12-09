@@ -165,6 +165,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
   - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
+- [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
+  - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
 - [ ] **Petalburg Woods entrance Grunt levels** — in-game testing pending.
   - [ ] The Grunt at the Deep Petalburg Woods opening (x 45, y 14) has Corphish 18 (Knock Off, Bubble Beam, Taunt, Harden) and Carvanha 18 (Bite, Aqua Jet, Poison Fang, Scary Face).
 - [ ] **Picnicker Hazel levels** — in-game testing pending.
