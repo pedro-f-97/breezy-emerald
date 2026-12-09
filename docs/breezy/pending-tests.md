@@ -51,12 +51,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 
 - [ ] **Route 116 and Rusturf Tunnel trainers** — in-game testing pending.
   - [ ] Route 116: Joey (Machop 10, Pidgey 11), Jose (Combee 10, Beautifly 11), Jerry (Ralts 10, Oddish 11), Karen (Whismur 10, Swablu 11), Janice (Jigglypuff 10, Snubbull 11), Clark (Roggenrola 10, Onix 11), Devan (Drilbur 10, Dwebble 11), Johnson (Taillow 10, Noibat 11), Dawson (Skitty 10, Eevee 11 @ Nugget), Sarah (Spritzee 10, Swirlix 11 @ Nugget).
-  - [ ] The three Grunts use the new moves (`trainers.md`).
+  - [ ] The three Grunts use the new moves and the Team Aqua species (`trainers.md`): Route 116 Grunt Remoraid 11 and Wingull 12; Peeko Grunt Chinchou 13, Wingull 13, Carvanha 14; tunnel entrance Grunt Seel 12, Tentacool 12, Qwilfish 13.
   - [ ] Note the player's levels on reaching Roxanne (Lv. 12–15) to decide whether her Gym needs higher levels (see "Roxanne's Level Check" in `roadmap.md`).
   - [ ] Later (five badges): Jerry's and Karen's rematches show the new teams.
 
 - [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.
-  - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Wurmple 8), Devon scene Grunt (Poochyena 8, Carvanha 9), Eldon (Dwebble 7, Geodude 8), Tia & Nia (Plusle, Minun, Volbeat, Illumise, Lv. 8; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
+  - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Wurmple 8), Devon scene Grunt (Tentacool 8, Carvanha 9), Eldon (Dwebble 7, Geodude 8), Tia & Nia (Plusle, Minun, Volbeat, Illumise, Lv. 8; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
   - [ ] Rustboro Pond: Haley (Lotad 9, Shroomish 10), Winston (Meowth 9, Ponyta 10 @ Nugget), Gina & Mia (Lotad 9, Surskit 9), Ivan (Poliwag 9, Finneon 10).
   - [ ] Moves, abilities and natures match `trainers.md`.
   - [ ] Later (five badges): James's, Haley's and Winston's rematches show the new teams.
@@ -473,9 +473,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Badges, Pokédex, running shoes and other system features work normally on a new game (the system flags moved from 0x860 to 0x880).
   - [ ] Three police officers stand at x 27, y 20 (blocking the Gym door), x 13, y 16 (next to Devon Corp.) and x 28, y 35 (next to the Pokémon School); the sprite and its colours look right; the Devon and School doors can still be entered.
   - [ ] Walking across x 23, y 20–24 on the first visit plays the robbery scene (Grunt runs off, Devon employee chases him); the officers' lines change after it.
-  - [ ] Route 116: the Grunt at x 47, y 9 spots the player from x 47, y 10–12, battles (Poochyena Lv. 11, Wingull Lv. 12), then walks into the tunnel and does not come back; Mr. Briney's scene plays afterwards on x 47, y 9.
-  - [ ] Rusturf Tunnel: the Grunt at x 5, y 7 spots the player on x 4, y 7 (on the way north) and battles (Zubat, Tentacool, Poochyena, Lv. 12–13); she does not block the path.
-  - [ ] The Grunt holding Peeko has three Pokémon (Poochyena, Wingull Lv. 13, Carvanha Lv. 14); after his scene, both tunnel Grunts are gone.
+  - [ ] Route 116: the Grunt at x 47, y 9 spots the player from x 47, y 10–12, battles (Remoraid Lv. 11, Wingull Lv. 12), then walks into the tunnel and does not come back; Mr. Briney's scene plays afterwards on x 47, y 9.
+  - [ ] Rusturf Tunnel: the Grunt at x 5, y 7 spots the player on x 4, y 7 (on the way north) and battles (Seel, Tentacool, Qwilfish, Lv. 12–13); she does not block the path.
+  - [ ] The Grunt holding Peeko has three Pokémon (Chinchou, Wingull Lv. 13, Carvanha Lv. 14); after his scene, both tunnel Grunts are gone.
   - [ ] Returning the goods: the officers are gone, the Gym can be entered, and Mr. Stone's request still works.
   - [ ] Before Roxanne, the rival and Scott are not at the south exit and the exit is open; after beating Roxanne, the rival waits at the south exit, the battle and then Scott's challenge work as before.
   - [ ] Beating Roxanne no longer starts the robbery scene again.
@@ -541,7 +541,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Before Mr. Stone's request, the corridor is free, there is no Grunt at the opening, and the opening already leads to Deep Petalburg Woods.
   - [ ] After Mr. Stone gives TM54 False Swipe, three Combee and a Vespiquen fill the central corridor with correct sprites; approaching from the north (or the south) plays the cry, shows the message and the player steps back; talking to them does the same.
   - [ ] The Hiker next to the cuttable trees mentions the Cutter in Rustboro City.
-  - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Poochyena and Carvanha, Lv. 13).
+  - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Corphish and Carvanha, Lv. 13).
   - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
   - [ ] The opening then leads to Deep Petalburg Woods.
   - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
@@ -549,7 +549,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Deep Petalburg Woods event** (new game required) — in-game testing pending.
   - [ ] Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 31, y 14) cannot be walked past without a battle; after each battle the path is free.
   - [ ] Grunt 4 (x 13, y 18) and Grunt 5 (x 27, y 24) spot the player; the Silver Powder (x 17, y 25) and the Super Potion (x 24, y 26) can be picked up once.
-  - [ ] Teams, levels, abilities, natures and held items match `trainers.md` (Shelly's Wingull uses Rain Dance; Damp Rock makes the rain last 8 turns).
+  - [ ] Teams, levels, abilities, natures and held items match `trainers.md` (Shelly's Wingull uses Rain Dance; Damp Rock makes the rain last 8 turns; Shelly's third Pokémon is Mantyke with Swift Swim, Oran Berry).
+  - [ ] Deep Petalburg Woods Grunts: 1 Qwilfish 17 and Staryu 17; 2 Wingull 17 and Carvanha 18; 3 Tentacool 18, Chinchou 18 and Remoraid 18; 4 Slowpoke 19 and Corphish 19; 5 Seel 19 and Mantyke 19. No Zubat or Poochyena.
   - [ ] The pond can only be reached from the north-west and walked around one way to the north-east corner; the trees added to the sketch block the old paths.
   - [ ] Stepping on x 35 or 36, y 23 walks the player to x 34, y 21 facing Shelly; Matt and Shelly talk, show "!" and face the player; Norman speaks off-screen, walks in from the south without crossing the player and stops at x 35, y 21.
   - [ ] Norman challenges Matt; Norman (facing west) and Matt (facing south) stay on screen, and the battle against Shelly starts right away, with no question.

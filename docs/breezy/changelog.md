@@ -14,6 +14,19 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Trainers — Modified (Team Aqua teams follow the species lines)
+
+- Eleven existing Team Aqua trainers now use the agreed Team Aqua species
+  lines (see `roadmap.md`): the Devon researcher scene Grunt and Grunt 2
+  in Petalburg Woods, the five Deep Petalburg Woods Grunts, the Route 116
+  Grunt, both Rusturf Tunnel Grunts and Shelly. Zubat and Poochyena were
+  removed; Purrloin, Krabby and Lombre were replaced.
+- The Deep Petalburg Woods Grunts now use the AI "Basic Trainer" (was
+  "Check Bad Move"). Levels, IVs and unchanged Pokémon are kept. Shelly's
+  Lombre became Mantyke (Swift Swim, rain partner). Details in
+  `trainers.md`. Team Magma trainers and the later vanilla Team Aqua
+  trainers are not changed yet.
+
 ### Gameplay — Added (Rock Climb walls)
 
 - Four climbable-wall metatiles (`MB_ROCK_CLIMB`) in the General

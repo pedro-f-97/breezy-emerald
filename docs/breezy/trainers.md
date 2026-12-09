@@ -221,15 +221,19 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   (female Team Magma grunt with Wailmer and Zubat, Lv. 31) was replaced.
 - **Class / sprite**: Team Aqua, Aqua Grunt M, Aqua music. Single
   battle, AI "Basic Trainer" (was "Check Bad Move"), no held items.
-- **Team** (moves chosen by hand, level-up moves at or below Lv. 13):
+- **Team** (moves chosen by hand, level-up moves at or below Lv. 13;
+  Poochyena replaced by Corphish when the Team Aqua species lines were
+  applied, see `roadmap.md`):
 
 | Pokémon | Level | IVs | Ability | Nature | Moves |
 |---|---|---|---|---|---|
-| Poochyena | 13 | 8 in every stat | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Corphish | 13 | 8 in every stat | Hyper Cutter | Adamant | Bubble Beam, Taunt, Water Gun, Harden |
 | Carvanha | 13 | 8 in every stat | Rough Skin | Adamant | Aqua Jet, Poison Fang, Scary Face, Focus Energy |
 
 - For comparison: Roxanne's Geodude is Lv. 12; the Grunt of the Devon
-  researcher scene has Poochyena 8 and Carvanha 9.
+  researcher scene has Tentacool 8 and Carvanha 9.
+- Previous team: Poochyena 13 (Quick Feet, Adamant; Bite, Tackle, Howl,
+  Sand Attack) and the same Carvanha.
 
 ### Hiker Eldon (`TRAINER_ELDON`) — Added (Implemented – Untested)
 
@@ -316,10 +320,12 @@ moves included in the rematches).
 | | Wurmple | 8 | Shield Dust | Adamant | Tackle, Poison Sting, String Shot |
 | Bug Catcher James | Nincada | 8 | Compound Eyes | Adamant | Scratch, Sand Attack, Harden |
 | | Wurmple | 8 | Shield Dust | Adamant | Tackle, Poison Sting, String Shot |
-| Team Aqua Grunt (Devon researcher scene) | Poochyena | 8 | Quick Feet | Adamant | Tackle, Howl, Sand Attack |
+| Team Aqua Grunt (Devon researcher scene) | Tentacool | 8 | Clear Body | Modest | Poison Sting, Water Gun, Acid, Wrap |
 | | Carvanha | 9 | Rough Skin | Adamant | Aqua Jet, Poison Fang, Leer, Focus Energy |
 
 Vanilla teams: Lyle Wurmple 3 ×4; James Nincada 6 ×2; Grunt Poochyena 9.
+The Grunt's Poochyena 8 was replaced by Tentacool 8 when the Team Aqua
+species lines were applied.
 Weedle is not found in the wild nearby (Beedrill is, in Deep Petalburg
 Woods).
 
@@ -352,23 +358,31 @@ Lv. 19): the project raises the mid-game level curve with more battles.
 Planned (after in-game testing): add more trainer battles before this
 event (number and places not yet decided) so that reaching these levels
 does not need grinding.
-No Pokémon is below its normal evolution level. The Grunt species are
-provisional: the Team Aqua and Team Magma rosters are still to be
-defined with the expanded Pokédex (see `roadmap.md`).
+No Pokémon is below its normal evolution level. The Grunt and Shelly
+teams follow the agreed Team Aqua species lines (see `roadmap.md`):
+Zubat, Poochyena, Purrloin, Krabby and Lombre were replaced.
 
 ### Team Aqua Grunts (`TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1`–`_5`) — Added (Implemented – Untested)
 
 Team Aqua class, Aqua Grunt M/F sprites, Aqua music, single battles,
-AI "Check Bad Move", IVs 8 in every stat, no natures, abilities or held
-items set.
+AI "Basic Trainer" (was "Check Bad Move"), IVs 8 in every stat, no held
+items. Abilities and natures are set on the Pokémon that were replaced
+by the Team Aqua species lines (Grunts 1, 3, 4 and 5); Grunt 2's team
+keeps no abilities or natures (only its AI changed). Moves are level-up
+moves at or below each level.
 
-| Grunt | Where | Pokémon (level: moves) |
+| Grunt | Where | Pokémon (level, ability, nature: moves) |
 |---|---|---|
-| 1 (M) | Required, first | Zubat 17: Poison Fang, Astonish, Supersonic, Absorb · Poochyena 17: Bite, Howl, Sand Attack, Leer |
-| 2 (F) | Required, second | Wingull 17: Wing Attack, Water Gun, Quick Attack, Supersonic · Carvanha 18: Bite, Poison Fang, Aqua Jet, Scary Face |
-| 3 (M) | Required, pond entrance | Tentacool 18: Water Pulse, Acid, Wrap, Supersonic · Zubat 18: Poison Fang, Astonish, Supersonic, Mean Look · Poochyena 18: Bite, Roar, Howl, Sand Attack |
-| 4 (F) | Dead end (Silver Powder) | Purrloin 19: Fake Out, Fury Swipes, Torment, Sand Attack · Corphish 19: Knock Off, Bubble Beam, Taunt, Harden |
-| 5 (M) | Dead end (Super Potion) | Krabby 19: Metal Claw, Mud Shot, Water Gun, Protect · Zubat 19: Poison Fang, Astonish, Supersonic, Mean Look |
+| 1 (M) | Required, first | Qwilfish 17, Poison Point, Adamant: Fell Stinger, Poison Sting, Water Gun, Harden · Staryu 17, Natural Cure, Modest: Water Gun, Confuse Ray, Rapid Spin, Harden |
+| 2 (F) | Required, second | Wingull 17: Wing Attack, Water Gun, Quick Attack, Supersonic · Carvanha 18: Bite, Poison Fang, Aqua Jet, Scary Face (unchanged) |
+| 3 (M) | Required, pond entrance | Tentacool 18, Clear Body, Modest: Water Pulse, Acid, Wrap, Supersonic · Chinchou 18, Volt Absorb, Modest: Bubble Beam, Confuse Ray, Thunder Wave, Supersonic · Remoraid 18, Hustle, Modest: Water Pulse, Psybeam, Aurora Beam, Focus Energy |
+| 4 (F) | Dead end (Silver Powder) | Slowpoke 19, Oblivious, Bold: Water Pulse, Confusion, Yawn, Disable · Corphish 19, Hyper Cutter, Adamant: Knock Off, Bubble Beam, Taunt, Harden |
+| 5 (M) | Dead end (Super Potion) | Seel 19, Thick Fat, Calm: Icy Wind, Ice Shard, Headbutt, Encore · Mantyke 19, Water Absorb, Modest: Water Pulse, Wing Attack, Supersonic, Water Gun |
+
+Previous teams: Grunt 1 Zubat 17, Poochyena 17; Grunt 3 Tentacool 18,
+Zubat 18, Poochyena 18; Grunt 4 Purrloin 19 (Fake Out, Fury Swipes,
+Torment, Sand Attack), Corphish 19; Grunt 5 Krabby 19 (Metal Claw, Mud
+Shot, Water Gun, Protect), Zubat 19. AI was "Check Bad Move".
 
 ### Shelly (`TRAINER_SHELLY_DEEP_PETALBURG_WOODS`) — Added (Implemented – Untested)
 
@@ -381,7 +395,11 @@ may use TM moves).
 |---|---|---|---|---|---|
 | Wingull | 22 | Hydration | Modest | Damp Rock | Rain Dance (TM), Water Pulse, Wing Attack, Supersonic |
 | Carvanha | 22 | Speed Boost (Hidden) | Adamant | — | Bite, Ice Fang, Poison Fang, Aqua Jet |
-| Lombre | 22 | Swift Swim | Modest | Oran Berry | Fake Out, Mega Drain, Water Gun, Knock Off |
+| Mantyke | 22 | Swift Swim | Modest | Oran Berry | Water Pulse, Wing Attack, Agility, Supersonic |
+
+Mantyke replaced Lombre (Swift Swim, Modest, Oran Berry; Fake Out, Mega
+Drain, Water Gun, Knock Off) because Lombre is not in the Team Aqua
+species lines; Mantyke keeps the Swift Swim rain partner role.
 
 ### Bug Catchers Liam and Rory (`TRAINER_LIAM`, `TRAINER_RORY`) — Added (Implemented – Untested)
 
@@ -645,8 +663,12 @@ facing south, sight 3.
 
 | Pokémon | Level | Ability | Nature | Moves |
 |---|---|---|---|---|
-| Poochyena | 11 | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Remoraid | 11 | Hustle | Modest | Water Gun, Water Pulse, Focus Energy |
 | Wingull | 12 | Keen Eye | Modest | Water Gun, Quick Attack, Supersonic, Growl |
+
+Remoraid replaced Poochyena 11 (Quick Feet, Adamant; Bite, Tackle,
+Howl, Sand Attack). Remoraid has only three moves: there is no useful
+fourth level-up move at Lv. 11.
 
 ### Team Aqua Grunt, Rusturf Tunnel entrance (`TRAINER_GRUNT_RUSTURF_TUNNEL_2`) — Added (Implemented – Untested)
 
@@ -654,9 +676,12 @@ New ID 865. Aqua Grunt F sprite, x 5, y 7, facing west, sight 2.
 
 | Pokémon | Level | Ability | Nature | Moves |
 |---|---|---|---|---|
-| Zubat | 12 | Inner Focus | Jolly | Astonish, Absorb, Supersonic, Mean Look |
+| Seel | 12 | Thick Fat | Calm | Icy Wind, Charm, Headbutt, Growl |
 | Tentacool | 12 | Clear Body | Modest | Acid, Water Gun, Wrap, Supersonic |
-| Poochyena | 13 | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Qwilfish | 13 | Poison Point | Adamant | Fell Stinger, Poison Sting, Water Gun, Harden |
+
+Seel replaced Zubat 12 (Inner Focus, Jolly) and Qwilfish replaced
+Poochyena 13 (Quick Feet, Adamant).
 
 ### Team Aqua Grunt with Peeko (`TRAINER_GRUNT_RUSTURF_TUNNEL`) — Modified (Implemented – Untested)
 
@@ -665,6 +690,9 @@ changed from Poochyena Lv. 11 (IVs 0) to three Pokémon, IVs 8:
 
 | Pokémon | Level | Ability | Nature | Moves |
 |---|---|---|---|---|
-| Poochyena | 13 | Quick Feet | Adamant | Bite, Tackle, Howl, Sand Attack |
+| Chinchou | 13 | Volt Absorb | Modest | Bubble Beam, Thunder Wave, Water Gun, Supersonic |
 | Wingull | 13 | Keen Eye | Modest | Water Gun, Quick Attack, Supersonic, Growl |
 | Carvanha | 14 | Rough Skin | Adamant | Aqua Jet, Poison Fang, Scary Face, Focus Energy |
+
+Chinchou replaced Poochyena 13 (Quick Feet, Adamant) when the Team Aqua
+species lines were applied.

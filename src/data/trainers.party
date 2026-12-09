@@ -233,14 +233,15 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Poochyena
+Tentacool
 Level: 8
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Quick Feet
-Adamant Nature
-- Tackle
-- Howl
-- Sand Attack
+Ability: Clear Body
+Modest Nature
+- Poison Sting
+- Water Gun
+- Acid
+- Wrap
 
 Carvanha
 Level: 9
@@ -339,15 +340,15 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Poochyena
+Chinchou
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Quick Feet
-Adamant Nature
-- Bite
-- Tackle
-- Howl
-- Sand Attack
+Ability: Volt Absorb
+Modest Nature
+- Bubble Beam
+- Thunder Wave
+- Water Gun
+- Supersonic
 
 Wingull
 Level: 13
@@ -11257,15 +11258,15 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Poochyena
+Corphish
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Quick Feet
+Ability: Hyper Cutter
 Adamant Nature
-- Bite
-- Tackle
-- Howl
-- Sand Attack
+- Bubble Beam
+- Taunt
+- Water Gun
+- Harden
 
 Carvanha
 Level: 13
@@ -18175,23 +18176,27 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Zubat
+Qwilfish
 Level: 17
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Poison Fang
-- Astonish
-- Supersonic
-- Absorb
+Ability: Poison Point
+Adamant Nature
+- Fell Stinger
+- Poison Sting
+- Water Gun
+- Harden
 
-Poochyena
+Staryu
 Level: 17
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Bite
-- Howl
-- Sand Attack
-- Leer
+Ability: Natural Cure
+Modest Nature
+- Water Gun
+- Confuse Ray
+- Rapid Spin
+- Harden
 
 === TRAINER_GRUNT_DEEP_PETALBURG_WOODS_2 ===
 Name: GRUNT
@@ -18200,7 +18205,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Wingull
 Level: 17
@@ -18225,31 +18230,37 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
 Tentacool
 Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Clear Body
+Modest Nature
 - Water Pulse
 - Acid
 - Wrap
 - Supersonic
 
-Zubat
+Chinchou
 Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Poison Fang
-- Astonish
+Ability: Volt Absorb
+Modest Nature
+- Bubble Beam
+- Confuse Ray
+- Thunder Wave
 - Supersonic
-- Mean Look
 
-Poochyena
+Remoraid
 Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Bite
-- Roar
-- Howl
-- Sand Attack
+Ability: Hustle
+Modest Nature
+- Water Pulse
+- Psybeam
+- Aurora Beam
+- Focus Energy
 
 === TRAINER_GRUNT_DEEP_PETALBURG_WOODS_4 ===
 Name: GRUNT
@@ -18258,19 +18269,23 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Purrloin
+Slowpoke
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Fake Out
-- Fury Swipes
-- Torment
-- Sand Attack
+Ability: Oblivious
+Bold Nature
+- Water Pulse
+- Confusion
+- Yawn
+- Disable
 
 Corphish
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ability: Hyper Cutter
+Adamant Nature
 - Knock Off
 - Bubble Beam
 - Taunt
@@ -18283,23 +18298,27 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-Krabby
+Seel
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Metal Claw
-- Mud Shot
-- Water Gun
-- Protect
+Ability: Thick Fat
+Calm Nature
+- Icy Wind
+- Ice Shard
+- Headbutt
+- Encore
 
-Zubat
+Mantyke
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Poison Fang
-- Astonish
+Ability: Water Absorb
+Modest Nature
+- Water Pulse
+- Wing Attack
 - Supersonic
-- Mean Look
+- Water Gun
 
 === TRAINER_SHELLY_DEEP_PETALBURG_WOODS ===
 Name: SHELLY
@@ -18312,9 +18331,9 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon
 
 Wingull @ Damp Rock
 Level: 22
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ability: Hydration
 Modest Nature
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Rain Dance
 - Water Pulse
 - Wing Attack
@@ -18322,23 +18341,23 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 Carvanha
 Level: 22
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ability: Speed Boost
 Adamant Nature
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Bite
 - Ice Fang
 - Poison Fang
 - Aqua Jet
 
-Lombre @ Oran Berry
+Mantyke @ Oran Berry
 Level: 22
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 Ability: Swift Swim
 Modest Nature
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Fake Out
-- Mega Drain
-- Water Gun
-- Knock Off
+- Water Pulse
+- Wing Attack
+- Agility
+- Supersonic
 
 === TRAINER_LIAM ===
 Name: LIAM
@@ -18391,15 +18410,14 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Poochyena
+Remoraid
 Level: 11
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Quick Feet
-Adamant Nature
-- Bite
-- Tackle
-- Howl
-- Sand Attack
+Ability: Hustle
+Modest Nature
+- Water Gun
+- Water Pulse
+- Focus Energy
 
 Wingull
 Level: 12
@@ -18420,15 +18438,15 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Zubat
+Seel
 Level: 12
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Inner Focus
-Jolly Nature
-- Astonish
-- Absorb
-- Supersonic
-- Mean Look
+Ability: Thick Fat
+Calm Nature
+- Icy Wind
+- Charm
+- Headbutt
+- Growl
 
 Tentacool
 Level: 12
@@ -18440,12 +18458,12 @@ Modest Nature
 - Wrap
 - Supersonic
 
-Poochyena
+Qwilfish
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Quick Feet
+Ability: Poison Point
 Adamant Nature
-- Bite
-- Tackle
-- Howl
-- Sand Attack
+- Fell Stinger
+- Poison Sting
+- Water Gun
+- Harden
