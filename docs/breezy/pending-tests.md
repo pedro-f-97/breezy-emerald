@@ -56,6 +56,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] An old save that finished the Deep Woods event before this change: the Gym opens on entering Petalburg City.
   - [ ] Obedience after the Stone and Balance Badges is level 30: a traded Pokémon (or one met above level 30) may disobey, one at or below level 30 obeys.
 
+- [ ] **Route 105 Team Aqua blockade** — in-game testing pending.
+  - [ ] Surfing south from Route 104 into Route 105: on row y 1 the Grunt's warning shows and the player is moved back north, on every water tile of the row (x 0–6, 9–25, 28–30).
+  - [ ] Mr. Briney's boat and an Aqua Grunt are visible at x 16, y 2–3 and look right (the Grunt on the boat); both can be talked to.
+  - [ ] Mr. Briney's boat is no longer docked by his cottage on Route 104 (also after a whiteout).
+  - [ ] The surf blob follows the player when pushed back.
+  - [ ] Check the boat and Grunt placement in Porymap (Route 105, x 16, y 2–3) and adjust if the Grunt does not sit on the boat.
+
 - ✅ **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — tested in-game.
   - ✅ Using a TM teaches the move and the TM stays in the bag.
   - ✅ The TM pocket does not show a quantity for TMs.

@@ -73,7 +73,7 @@
 #define FLAG_HIDE_ROUTE_116_AQUA_GRUNT               0x33 // Breezy Emerald: Team Aqua Grunt at the Rusturf Tunnel door on Route 116
 #define FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT_2        0x34 // Breezy Emerald: second Team Aqua Grunt near the Route 116 entrance of Rusturf Tunnel
 #define FLAG_RECEIVED_MACHO_BRACE_FROM_BRINEY        0x35 // Breezy Emerald: Mr. Briney's thank-you gift for rescuing Peeko
-#define FLAG_UNUSED_0x036    0x36 // Unused Flag
+#define FLAG_ROUTE105_AQUA_BLOCKADE_GONE    0x36 // Breezy Emerald: Team Aqua blockade on Route 105 removed (was FLAG_UNUSED_0x036)
 #define FLAG_UNUSED_0x037    0x37 // Unused Flag
 #define FLAG_UNUSED_0x038    0x38 // Unused Flag
 #define FLAG_UNUSED_0x039    0x39 // Unused Flag

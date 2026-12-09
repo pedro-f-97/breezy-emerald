@@ -13,6 +13,9 @@ Route104_EventScript_StartSailToDewford::
 	end
 
 Route104_OnTransition:
+	@ Breezy Emerald: Team Aqua stole Mr. Briney's boat (now on Route 105),
+	@ so it is no longer docked by his cottage
+	setflag FLAG_HIDE_ROUTE_104_MR_BRINEY_BOAT
 	call Common_EventScript_SetupRivalGfxId
 	call Route104_EventScript_TrySetRivalPos
 	end

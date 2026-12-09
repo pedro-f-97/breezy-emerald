@@ -1068,6 +1068,36 @@ Drawn in Porymap on top of the first version.
   table, see `pokemon.md`). Rock Smash (HM06, Mauville City) works in
   the field only with the Dynamo Badge, so they are for a later visit.
 
+## Route 105 (`Route105`)
+
+### Team Aqua blockade (Implemented – Untested)
+
+- **Added** — Team Aqua blocks the way south on Route 105 with Mr.
+  Briney's stolen boat, so the player cannot surf from Route 104 to
+  Route 105 (and on to Route 106 and Dewford Town). Part of the planned
+  route rework after Norman (see `roadmap.md`, "Route Rework After
+  Norman").
+- **Objects** (appended, existing local IDs unchanged): Mr. Briney's
+  boat (`OBJ_EVENT_GFX_MR_BRINEYS_BOAT`, x 16, y 3, facing left,
+  `Route105_EventScript_AquaBlockadeBoat`: "It's Mr. Briney's boat!")
+  and an Aqua Grunt on it (`OBJ_EVENT_GFX_AQUA_MEMBER_M`, x 16, y 2,
+  facing down, `Route105_EventScript_AquaBlockadeGrunt`). No battle.
+- **Triggers**: Route 105 has no narrow passage (the water is 23–36
+  tiles wide on every row), so the block is a row of 27 trigger tiles
+  on y 1, every water tile of the row (x 0–6, 9–25, 28–30, elevation 1).
+  Stepping on one shows the Grunt's warning
+  (`Route105_EventScript_AquaBlockade`) and moves the player one tile
+  back: north if they were heading south, south otherwise (for a
+  player coming up from Route 106 later).
+- **Flag**: `FLAG_ROUTE105_AQUA_BLOCKADE_GONE` (new, former
+  `FLAG_UNUSED_0x036`) hides the boat and the Grunt and turns the
+  triggers off. Nothing sets it yet: when and how the blockade is
+  removed is not yet decided (planned: after the Slateport City and
+  Dewford Town events).
+- **For now**: Dewford Town and Slateport City can still be reached
+  another way (e.g. surfing east on Route 103 to Route 110, not yet
+  blocked; see "Early Surf Blockers" in `roadmap.md`).
+
 ## Mr. Briney's Cottage (`Route104_MrBrineysHouse`)
 
 ### No more boat trips (Implemented – Untested)
@@ -1080,6 +1110,12 @@ Drawn in Porymap on top of the first version.
   former `FLAG_UNUSED_0x035`), explains it, and says Team Aqua stole his
   boat. Afterwards he only says his boat was stolen. If the bag is full,
   the gift is offered again next time.
+- **Boat no longer docked** (Implemented – Untested): the boat by the
+  cottage on Route 104 (x 12, y 20) is hidden from the start
+  (`FLAG_HIDE_ROUTE_104_MR_BRINEY_BOAT` set at new game and on every
+  entry to Route 104 in `Route104_OnTransition`, which also covers old
+  saves and the vanilla whiteout script that clears it). Team Aqua uses
+  it to block Route 105 (see "Route 105").
 - The sailing scripts (`Route104_MrBrineysHouse_EventScript_SailingIntro`
   and the "Sail…" scripts, the Route 104 boat scene) are still in the
   files but can no longer be reached. The cottage no longer hides the

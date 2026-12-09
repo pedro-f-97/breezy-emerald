@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Added
+
+- Route 105: Team Aqua blocks the way south with Mr. Briney's stolen
+  boat (row of triggers on y 1, new `FLAG_ROUTE105_AQUA_BLOCKADE_GONE`,
+  not set yet). The boat is no longer docked on Route 104. First step of
+  the route rework after Norman (see `world.md`, `roadmap.md`).
+
 ### World / Trainers — Modified (Petalburg Gym)
 
 - Norman's Gym is now the second Gym: ready for battle once Norman is
