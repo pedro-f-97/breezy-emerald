@@ -14,6 +14,16 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Pokémon — Modified (surfing)
+
+- Surfing tables, first pass: Routes 103, 104, 106, 109, Dewford Town
+  and Slateport City Tentacool/Wingull/Mantyke; Route 105
+  Tentacool/Skrelp/Mantyke; Routes 107 and 108 Tentacool/Frillish/Skrelp
+  (60/30/10). Wingull is coastal; Skrelp on the open sea. Levels Lv. 15–18 (103, 104),
+  16–19 (105, 106, Dewford), 18–21 (107–109, Slateport). Wingull back on
+  surfing on the coastal tables; Pelipper removed from Route 104 surfing.
+  Mantyke, Frillish and Skrelp new to Hoenn (see `pokemon.md`).
+
 ### Pokémon — Modified
 
 - Old Rod tables (first fishing pass): Route 102 Magikarp/Poliwag,

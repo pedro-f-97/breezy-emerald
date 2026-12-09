@@ -37,6 +37,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Deep Petalburg Woods pond: Old Rod gives only Magikarp; Good Rod gives Magikarp and Basculin (Red-Striped common, Blue-Striped rare); Super Rod gives both Basculin forms, Magikarp and rare Gyarados.
   - [ ] Good Rod and Super Rod tables on these maps are unchanged.
 
+- [ ] **Surfing tables, first pass** (Routes 103–109, Dewford Town, Slateport City) — in-game testing pending.
+  - [ ] Routes 103 and 104: Tentacool, Wingull and Mantyke (Lv. 15–18); no Pelipper on Route 104.
+  - [ ] Route 106 and Dewford Town: Tentacool, Wingull and Mantyke (Lv. 16–19).
+  - [ ] Route 105: Tentacool, Skrelp and Mantyke (Lv. 16–19); no Wingull.
+  - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
+  - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
+
 - ✅ **Reusable TMs** (`I_REUSABLE_TMS = TRUE`) — tested in-game.
   - ✅ Using a TM teaches the move and the TM stays in the bag.
   - ✅ The TM pocket does not show a quantity for TMs.

@@ -148,6 +148,12 @@ sea, and no longer appears while surfing.
   tables are Tentacool 100%; Routes 104, 110 and 115 are Tentacool 95%,
   Pelipper 5%; Route 129 is Tentacool 99%, Wailord 1%. Surf tables will
   be redesigned with species from other generations.
+- **Changed again** (first surf pass, approved): Wingull is back on
+  surfing in the early coastal waters (Routes 103, 104, 106, 109,
+  Dewford Town, Slateport City; on the open-sea Routes 105, 107 and 108
+  Skrelp takes its place), and Pelipper was removed from Route 104 surfing
+  because those levels (Lv. 15–21) are below its evolution level (25).
+  See "Surfing (first pass)".
 
 ### Slakoth and Vigoroth
 
@@ -613,6 +619,36 @@ unchanged. The Old Rod is given by the fisherman in Petalburg City.
     when the player comes back.
   - Surfing there still has no table.
 
+### Surfing (first pass) (Implemented – Untested)
+
+Surf slots are 60/30/5/4/1. Surf is obtained after Norman's Gym (after
+Deep Petalburg Woods, Lv. 13–16), so levels now rise along the sea path
+to Slateport City (every slot has the full range of its area). Before,
+these tables were Tentacool 100% (Route 104: Tentacool 95%, Pelipper
+5%) with the vanilla levels (Lv. 5–35).
+
+| Location | Surfing | Levels |
+|---|---|---|
+| Routes 103, 104 (south) | Tentacool 60%, Wingull 30%, Mantyke 10% | Lv. 15–18 |
+| Route 106, Dewford Town | Tentacool 60%, Wingull 30%, Mantyke 10% | Lv. 16–19 |
+| Route 105 (open sea) | Tentacool 60%, Skrelp 30%, Mantyke 10% | Lv. 16–19 |
+| Routes 107, 108 (open sea) | Tentacool 60%, Frillish 30%, Skrelp 10% | Lv. 18–21 |
+| Route 109, Slateport City | Tentacool 60%, Wingull 30%, Mantyke 10% | Lv. 18–21 |
+
+- Wingull is coastal: it is on the surf tables next to the coast
+  (Routes 103, 104, 106, 109, Dewford Town, Slateport City); on the
+  open-sea routes (105, 107, 108) Skrelp takes its place.
+- No Pelipper on these tables: the levels are below Wingull's
+  evolution level (25). Pelipper stays on Routes 110 and 115 surfing
+  (5%, Lv. 25–30).
+- Mantyke, Frillish and Skrelp were not found in Hoenn before. Skrelp
+  evolves into Dragalge at Lv. 48 (unchanged). Mantyke evolves
+  into Mantine by leveling up with a Remoraid in the party (unchanged;
+  Remoraid: Route 115 Old Rod). Frillish evolves into Jellicent at
+  Lv. 40 (unchanged).
+- Rustboro Pond, Routes 110 and 115 and the other surf tables are
+  unchanged for now.
+
 ### Fishing species (deferred)
 
 Goldeen, Seaking, Magikarp and Gyarados are only found by fishing.
@@ -675,8 +711,13 @@ will be reviewed with the fishing redesign.
 | Jagged Pass | All day | Numel 35%, Machop 25%, Makuhita 20%, Spoink 20% (Lv. 20–22) | |
 | Mt. Pyre summit | All day | Shuppet 80%, Duskull 13%, Chingling 5%, Chimecho 2% (Lv. 24–30) | |
 | Mt. Pyre exterior | All day | Shuppet 61%, Vulpix 31%, Absol 8% (Lv. 25–29) | |
-| Surf, 27 locations | All day | Tentacool 100% | Temporary; see "Wingull and Pelipper" |
-| Surf, Routes 104 (south), 110, 115 | All day | Tentacool 95%, Pelipper 5% | Temporary |
+| Surf, Routes 103, 104 (south) | All day | Tentacool 60%, Wingull 30%, Mantyke 10% (Lv. 15–18) | |
+| Surf, Route 106, Dewford Town | All day | Tentacool 60%, Wingull 30%, Mantyke 10% (Lv. 16–19) | |
+| Surf, Route 105 | All day | Tentacool 60%, Skrelp 30%, Mantyke 10% (Lv. 16–19) | |
+| Surf, Routes 107, 108 | All day | Tentacool 60%, Frillish 30%, Skrelp 10% (Lv. 18–21) | |
+| Surf, Route 109, Slateport City | All day | Tentacool 60%, Wingull 30%, Mantyke 10% (Lv. 18–21) | |
+| Surf, other Hoenn locations (22 tables) | All day | Tentacool 100% | Temporary; see "Wingull and Pelipper" |
+| Surf, Routes 110, 115 | All day | Tentacool 95%, Pelipper 5% | Temporary |
 | Surf, Route 129 | All day | Tentacool 99%, Wailord 1% | Temporary |
 
 ## Fossils
