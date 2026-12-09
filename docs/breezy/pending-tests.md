@@ -167,6 +167,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
+  - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
 - [ ] **Petalburg Woods entrance Grunt levels** — in-game testing pending.
   - [ ] The Grunt at the Deep Petalburg Woods opening (x 45, y 14) has Corphish 18 (Knock Off, Bubble Beam, Taunt, Harden) and Carvanha 18 (Bite, Aqua Jet, Poison Fang, Scary Face).
 - [ ] **Picnicker Hazel levels** — in-game testing pending.

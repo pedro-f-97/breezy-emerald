@@ -886,6 +886,11 @@ Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
     Powder area can also be entered from x 4–5, y 19–21 (its only
     chokepoint is x 15–16, y 23), and the Super Potion from the pond's
     south shore, so Grunts 4 and 5 can be avoided.
+  - **Escape Rope** (added, Implemented – Untested) at x 12, y 4, in the
+    tall grass nook in the north-west, a dead end off the way to the
+    pond and out of every Grunt's sight (`Common_EventScript_FindItem`,
+    `FLAG_ITEM_DEEP_PETALBURG_WOODS_ESCAPE_ROPE`, 0x495, former
+    `FLAG_UNUSED_0x495`).
 - **Matt and Shelly** stand in the pond's north-east corner (Matt x 33,
   y 20; Shelly x 34, y 20), searching for the Blue Orb and not finding
   it (Mt. Pyre is unchanged). It is implied, not shown, that Team Aqua

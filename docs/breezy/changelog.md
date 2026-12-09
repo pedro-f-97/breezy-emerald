@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Added (Escape Rope in Deep Petalburg Woods)
+
+- Escape Rope on the ground in Deep Petalburg Woods (x 12, y 4, the
+  north-west nook), new flag `FLAG_ITEM_DEEP_PETALBURG_WOODS_ESCAPE_ROPE`
+  (0x495). Details in `world.md`.
+
 ### Trainers — Modified (Petalburg Woods entrance Grunt levels)
 
 - The Team Aqua Grunt at the Deep Petalburg Woods opening

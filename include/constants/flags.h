@@ -1229,7 +1229,7 @@
 
 #define FLAG_ITEM_ROUTE_102_POTION_2                                0x493 // Breezy Emerald
 #define FLAG_ITEM_ROUTE_104_FULL_HEAL                               0x494 // Breezy Emerald
-#define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
+#define FLAG_ITEM_DEEP_PETALBURG_WOODS_ESCAPE_ROPE                  0x495 // Breezy Emerald
 #define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
 #define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
 #define FLAG_UNUSED_0x498                                           0x498 // Unused Flag
