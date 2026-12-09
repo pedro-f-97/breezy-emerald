@@ -185,6 +185,18 @@ def load_species(poke_i):
     return species
 
 
+def load_species_aliases():
+    """Aliases from include/constants/species.h (e.g. SPECIES_SHELLOS = SPECIES_SHELLOS_WEST)."""
+    pairs = dict(re.findall(r'^\s*(SPECIES_\w+)\s*=\s*(SPECIES_\w+)\s*,', read('include', 'constants', 'species.h'), re.M))
+    aliases = {}
+    for a in pairs:
+        t = pairs[a]
+        while t in pairs and t != a:
+            t = pairs[t]
+        aliases[a] = t
+    return aliases
+
+
 def build_icon_atlas(entries, size, out_path, loader):
     rows = (len(entries) + ICON_COLS - 1) // ICON_COLS
     atlas = Image.new('RGBA', (ICON_COLS * size, max(1, rows) * size), (0, 0, 0, 0))
@@ -408,6 +420,11 @@ def main():
     item_i = preprocess('src/item.c')
 
     species = load_species(poke_i)
+    aliases = load_species_aliases()
+
+    def canon(sp):
+        """Alias constants (used in maps, tables and parties) -> the gSpeciesInfo key."""
+        return aliases.get(sp, sp)
     item_values, item_by_value, items = load_items(item_i)
     moves_h = read('src', 'data', 'moves_info.h')
     move_names = dict(re.findall(r'\[(MOVE_\w+)\]\s*=\s*\{\s*\.name\s*=\s*COMPOUND_STRING\("([^"]*)"\)', moves_h))
@@ -477,6 +494,7 @@ def main():
         lst.append(entry)
 
     def add_mon(mid, sp, how, extra=''):
+        sp = canon(sp)
         if sp not in species:
             warnings.append(f'{mid}: unknown species {sp}')
             return
@@ -517,7 +535,7 @@ def main():
     for key, body in re.findall(r'\[(INGAME_TRADE_\w+)\]\s*=\s*\{(.*?)\n\s*\},', trade_h, re.S):
         sp = re.search(r'\.species\s*=\s*(SPECIES_\w+)', body)
         req = re.search(r'\.requestedSpecies\s*=\s*(SPECIES_\w+)', body)
-        trades[key] = (sp.group(1) if sp else None, req.group(1) if req else None)
+        trades[key] = (canon(sp.group(1)) if sp else None, canon(req.group(1)) if req else None)
 
     def apply_event(mid, cmd, args):
         a0 = args[0] if args else ''
@@ -608,7 +626,7 @@ def main():
         mons = []
         for mon in p['mons']:
             e = {k: v for k, v in mon.items() if k != 'species'}
-            sp = mon['species']
+            sp = canon(mon['species'])
             if sp not in species:
                 # A base name such as Castform stands for its first form (SPECIES_CASTFORM_NORMAL).
                 sp = next((k for k in species if k.startswith(sp + '_')), sp)
@@ -691,7 +709,7 @@ def main():
                     if i >= len(mons):
                         continue
                     mon = mons[i]
-                    sp = mon['species']
+                    sp = canon(mon['species'])
                     t = table.setdefault(sp, {'species': sp, 'min': mon['min_level'], 'max': mon['max_level'], 'rate': 0})
                     t['min'] = min(t['min'], mon['min_level'])
                     t['max'] = max(t['max'], mon['max_level'])

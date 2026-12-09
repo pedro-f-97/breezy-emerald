@@ -70,7 +70,7 @@ Republish all five files from `build/world_viewer/` after regenerating.
 | Gifts, shops, trades, eggs, static encounters | `giveitem`, `finditem`, `giveitem_msg`, `pokemart` lists, `givemon`, `giveegg`, `setwildbattle`, `seteventmon` and `ingame_trade` (`src/data/trade.h`) in each map's `scripts.inc`, plus shared scripts in `data/scripts/` attributed to the maps that call them |
 | Other item sources | Pickup table (`src/battle_script_commands.c`), Battle Frontier exchange corner, wild held items of species found in the wild |
 | Roaming Pokémon | `TryAddRoamer` in `src/roamer.c` |
-| Pokédex, names, icons, evolutions | `src/pokemon.c` run through the C preprocessor, so only species enabled by the configuration are listed |
+| Pokédex, names, icons, evolutions | `src/pokemon.c` run through the C preprocessor, so only species enabled by the configuration are listed. Species aliases from `include/constants/species.h` (e.g. `SPECIES_SHELLOS` = `SPECIES_SHELLOS_WEST`) are resolved in encounter tables, trainer parties, gifts and trades |
 | Items, TMs & HMs | `src/item.c` run through the C preprocessor, `include/constants/tms_hms.h`, `src/data/moves_info.h` |
 | Trainers and where they battle | `trainerbattle*` and `setmultitrainerbattle` commands in each map's `scripts.inc`; position from the object or trigger (`map.json`) whose script reaches the battle through `goto`/`call` (up to five jumps) |
 | Trainer teams | `src/data/trainers.party`; default moves from the level-up learnsets in `src/pokemon.c` run through the C preprocessor (the learnset generation set in the configuration) |

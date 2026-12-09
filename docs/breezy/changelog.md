@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Tools — Fixed
+
+- World viewer: species written with an alias constant (e.g.
+  `SPECIES_SHELLOS` on Route 104, an alias of `SPECIES_SHELLOS_WEST`)
+  showed the raw constant instead of the name. The generator now
+  resolves the aliases in `include/constants/species.h`. The game was
+  not affected.
+
 ### Pokémon — Added
 
 - Shellos (West Sea, 20%) and Pidgey (30%, replacing Oddish) on
