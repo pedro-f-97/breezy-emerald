@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-09
 
+### Gameplay — Added (Rock Climb walls)
+
+- Four climbable-wall metatiles (`MB_ROCK_CLIMB`) in the General
+  tileset: normal rock-cliff faces with subtle Generation IV style
+  rounded handholds, reusing the unused opened Secret Base entrance metatiles and
+  vine tiles (see `gameplay.md`). Not placed in any map yet.
+
 ### World — Removed (ground item sprites)
 
 - Ground items that are not Poké Balls (246 in 92 maps) use the item

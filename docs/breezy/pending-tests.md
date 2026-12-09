@@ -370,6 +370,17 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With a full TM/HM pocket (if reachable), Scott shows the full-bag text and gives the HM on a later talk.
   - [ ] Before the Knuckle Badge, choosing Rock Climb in the party menu shows the "new badge needed" message; after it, it shows "can't use here" (no climbable walls exist yet).
   - [ ] The Battle Point reward at Scott's House is unchanged (not testable until the Battle Frontier).
+- [ ] **Rock Climb walls (General tileset)** — in-game testing pending (needs walls placed in a map first).
+  - ✅ The game builds.
+  - [ ] In Porymap, metatiles `0x036`, `0x037`, `0x1A1` and `0x1A9` look like the normal rock-cliff faces with small rounded handholds, and show behavior `MB_ROCK_CLIMB`.
+  - [ ] Maps that use the General tileset look unchanged (no handholds on normal cliffs, Secret Base tree and cave entrances unchanged).
+  - [ ] Facing a wall with A, with the Knuckle Badge and a party Pokémon that knows Rock Climb, asks to use Rock Climb; using it climbs the wall and lands on the tile past it.
+  - [ ] The same works from the party menu (Rock Climb option while facing a wall).
+  - [ ] Climbing works upward and downward, over a one-tile face (`0x036`/`0x037`) and a two-tile face (`0x1A1` over `0x1A9`).
+  - [ ] The handholds are visible enough in game to tell climbable walls apart, and they and the cliff are drawn below the player during the climb.
+  - [ ] The player has the correct elevation at the top and at the bottom (walks behind/in front of objects correctly, cannot walk through cliffs).
+  - [ ] Without the Knuckle Badge or without a Pokémon that knows Rock Climb, pressing A on a wall shows the "cliff is steep" text and nothing happens.
+  - [ ] Climbing while on the Bike, and with a following Pokémon, ends with the player on foot and the follower back to normal.
 - [ ] **Trick House final reward** — in-game testing pending.
   - [ ] After the eighth puzzle, the Trick Master gives TM92 Trick Room (no tent menu), explains it, then says farewell and leaves.
   - [ ] If the bag is full (if reachable), Mechadoll 5 at the entrance gives TM92 on a later visit.

@@ -116,6 +116,14 @@ afterwards (see "Removed items" in `gameplay.md`).
   Secret Base activity, so they should no longer appear (unverified).
   The 24 Secret Base interior maps (`SecretBase_*`) and
   `src/secret_base.c` stay in the project but can no longer be reached.
+- **Modified** — the General tileset metatiles of the opened tree
+  (vine, `0x036`/`0x037`) and the opened red and yellow caves
+  (`0x1A1`/`0x1A9`) are now Rock Climb walls (see `gameplay.md`). In
+  `sSecretBaseEntranceMetatiles` (`src/secret_base.c`), the tree, red
+  cave and yellow cave entrances now "open" into their own closed
+  metatile, so the unreachable Secret Base code can never turn an
+  entrance into a climbable wall or a wall into an entrance. The closed
+  entrance tiles in the maps are unchanged.
 - **Modified** — save data: `SECRET_BASES_COUNT` in
   `include/constants/global.h` changed from 20 to 1. Only slot 0 (the
   player's own base) is kept, because other code still reads it directly

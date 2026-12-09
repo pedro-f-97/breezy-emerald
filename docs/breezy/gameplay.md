@@ -23,7 +23,7 @@ Status values follow the definitions in `roadmap.md`.
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Auto-Sorted Bag Pockets | Items pocket always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
-| Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; needs climbable walls in the maps | In Progress |
+| Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3%, see `pokemon.md`) | Implemented – Untested |
 | Good Rod Slot Rates | 60/37/3 instead of 60/20/20 for every map, so the third slot is a rare slot (`fishing_mons` field in `src/data/wild_encounters.json`) | Implemented – Untested |
@@ -277,9 +277,46 @@ is actually being developed or modified.
   `src/field_move.c`; the pokeemerald-expansion default was
   `ALWAYS_UNLOCKED`. The climbing field effect and the interaction check
   (`MB_ROCK_CLIMB` metatiles, `src/field_control_avatar.c`) come from
-  pokeemerald-expansion. No tileset has metatiles with the
-  `MB_ROCK_CLIMB` behavior yet, so Rock Climb cannot be used anywhere
-  until climbable walls are created and placed in the maps.
+  pokeemerald-expansion.
+- **Rock Climb walls (General tileset)**: four climbable-wall metatiles
+  in `data/tilesets/primary/general/`. Each copies the bottom layer of a
+  normal rock-cliff face and adds a top layer of small rounded
+  handholds (Generation IV style) in the cliff's own colors, so they
+  look like the normal cliffs with a few subtle bumps.
+  Behavior `MB_ROCK_CLIMB`, layer type covered (both layers are drawn
+  below the player).
+
+  | Metatile | Label (`include/constants/metatile_labels.h`) | Copies | Use |
+  |---|---|---|---|
+  | `0x036` | `METATILE_General_RockClimb_RockBase` | `0x07C` | One-tile cliff face with rock below |
+  | `0x037` | `METATILE_General_RockClimb_GrassBase` | `0x079` | One-tile cliff face with grass below |
+  | `0x1A1` | `METATILE_General_RockClimb_TallTop` | `0x0A9` | Upper tile of a two-tile cliff face |
+  | `0x1A9` | `METATILE_General_RockClimb_TallBase` | `0x091` | Lower tile of a two-tile cliff face, grass below |
+
+  - The four metatiles and the handhold tiles were free because they belonged
+    to the opened Secret Base entrances (vine `0x036`/`0x037`, red and
+    yellow open caves `0x1A1`/`0x1A9`), which no map uses. The handholds
+    are the primary tiles `0x2E`, `0x2F`, `0x3E` and `0x3F` (formerly
+    the vine graphics, used only by `0x036`/`0x037`), palette 3: one
+    4×4 rounded handhold per tile, color indices 11 (body), 10
+    (highlight), 12 and 14 (shadow); the cliff face is mostly 13/14. No
+    other metatile or tile of the General tileset changed, so no map
+    looks different.
+  - `0x1B1` (blue open cave) is still unused and free for another
+    variant (e.g. side walls or another cliff base).
+  - Only straight walls of these General rock cliffs are covered. Side
+    walls (east/west climbing, which moves diagonally) and the cliffs of
+    secondary tilesets (e.g. Fallarbor, Lavaridge, caves) have no
+    climbable version yet.
+  - **Rules for placing the walls (Porymap)**: set collision to
+    impassable on every wall tile, otherwise the player can walk onto
+    it without the HM. The player climbs in a straight line while the
+    next tile is a Rock Climb wall, then jumps one more tile; that
+    landing tile (at both ends) must be walkable and free of objects,
+    because the code does not check it. Wall elevation still needs to be
+    verified in game.
+  - The walls are not placed in any map yet, so Rock Climb still cannot
+    be used anywhere.
 - **Bag pocket capacities**: `enum BagCounts` in
   `include/constants/global.h`. Items 30 → 150, Key Items 30 → 50,
   Poké Balls 16 → 30, Berries 46 → 70; TMs & HMs were 100 at the time
