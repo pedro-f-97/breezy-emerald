@@ -56,6 +56,7 @@ Each entry includes:
 
 - Route 103 water blocker (rapids or similar) to stop the player from
   surfing to Route 110 after Norman's Gym (see `roadmap.md`).
+- Route 115 also needs a blocker against early surfing (see `roadmap.md`).
 
 ### Tools — Fixed
 
