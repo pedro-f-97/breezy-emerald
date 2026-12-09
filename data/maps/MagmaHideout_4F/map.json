@@ -114,7 +114,7 @@
       "flag": "FLAG_HIDE_MAGMA_HIDEOUT_4F_GROUDON_ASLEEP"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_BIRCHS_BAG",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 3,
       "y": 7,
       "elevation": 0,

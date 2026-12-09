@@ -231,11 +231,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Route 116: the Black Glasses can be picked up and the NPC who lost them reacts as before.
   - [ ] Underwater items (underwater Routes 124, 126, 127 and 128) can be picked up while diving.
   - [ ] No path is permanently blocked (spots listed in `world.md`).
-- [ ] **Bag sprite for non-Poké Ball items** — in-game testing pending.
-  - ✅ A non-ball item on the ground (e.g. Route 104 Potion) shows the bag sprite with correct colours, and can be picked up.
-  - ✅ A Poké Ball-type item (e.g. Route 104 hidden Poké Ball) still shows the ball sprite.
-  - [ ] Voltorb traps in New Mauville still look like item balls and start a battle.
-  - ✅ The Route 101 intro with Birch's bag still works.
+- [ ] **Ground items back to the item ball sprite** (bag sprite reverted) — in-game testing pending.
+  - [ ] A non-ball item on the ground (e.g. Route 104 Potion) shows the item ball sprite again and can be picked up.
+  - [ ] The Route 101 intro with Birch's bag still shows the bag.
 - [ ] **Dowsing Machine removed** — in-game testing pending.
   - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
   - [ ] Birch's Pokédex rating at 30–39 species shows the new text.

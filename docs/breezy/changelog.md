@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World — Removed (ground item sprites)
+
+- Ground items that are not Poké Balls (246 in 92 maps) use the item
+  ball sprite again; the Birch's bag sprite was reverted (see
+  `world.md`).
+
 ### Gameplay — Modified (DexNav)
 
 - The DexNav info panel shows the species' EV yield (e.g. "2 Atk",
