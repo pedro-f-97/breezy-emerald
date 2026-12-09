@@ -1203,21 +1203,25 @@ RustboroCity_EventScript_ScottPalaceReward::
 	releaseall
 	end
 
+@ Breezy Emerald: the rival walks down to row 52 before turning left, because
+@ the flat in the south-west now covers (12, 51) and (13, 51)
 RustboroCity_Movement_RivalApproachPlayer0:
 	walk_down
-	walk_left
-	walk_left
-	walk_left
-	walk_left
 	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	face_down
 	step_end
 
 RustboroCity_Movement_RivalApproachPlayer1:
 	walk_down
-	walk_left
-	walk_left
-	walk_left
 	walk_down
+	walk_left
+	walk_left
+	walk_left
+	face_down
 	step_end
 
 RustboroCity_Movement_RivalApproachPlayer2:

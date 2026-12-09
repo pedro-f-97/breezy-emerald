@@ -1348,6 +1348,41 @@ Drawn in Porymap on top of the first version.
 
 ## Rustboro City
 
+### Layout update and tall grass (`RustboroCity`) (Implemented – Untested)
+
+Drawn in Porymap (271 metatiles changed in `data/layouts/RustboroCity/map.bin`,
+x 3–35, y 16–54).
+
+- **Tall grass** (new; the city had none): 58 tiles in four patches,
+  all walkable and reachable:
+  - west of the Devon Corporation yard: x 8–9, y 18–21;
+  - east side, by the houses: x 33–34, y 27–29 and y 33–36;
+  - west strip next to the flats: x 4–5, y 43–51;
+  - south, above the exit: x 21–29, y 51–52.
+
+  Wild encounters in `gRustboroCity` (see `pokemon.md`, "Rustboro City
+  (urban encounters)").
+- **Buildings and doors moved** (warp indexes unchanged, so the
+  interiors' exits still lead to the right door): Cutter's house door
+  from (9, 38) to (10, 38), its sign from (12, 38) to (13, 38); the flat
+  in the south-west (`RustboroCity_Flat2_1F`) door from (5, 51) to
+  (9, 51).
+- **NPCs moved**: the boy (`RustboroCity_EventScript_Boy2`) from
+  (12, 45) to (11, 41); the little boy and little girl from (24, 51) and
+  (25, 51) to (23, 49) and (24, 49), still facing each other.
+- **Rival scene adjusted**: the south-west flat now covers (12, 51) and
+  (13, 51), which the rival walked through when the player stepped on
+  the rival triggers at (12, 53) or (13, 53). In those two cases
+  (`RustboroCity_Movement_RivalApproachPlayer0` and `1`) he now walks
+  down to row 52 first, then left, and turns to face the player (same
+  final tile as before). The other six cases are unchanged.
+- Checked: every door, NPC, sign and grass patch can be reached; no
+  trigger stands on a blocked tile; the robbery scene still cannot be
+  bypassed on the way to the Gym; the Grunt's and the Devon employee's
+  escape paths only cross tiles whose look changed (no collision); the
+  Scott scenes (y 57–58) are in an unchanged area; the simulated rival
+  paths no longer cross blocked tiles.
+
 ### Team Aqua robbery before the Gym (`RustboroCity`, `Route116`, `RusturfTunnel`) (Implemented – Untested)
 
 The vanilla order is reversed: the player has to deal with the Team Aqua

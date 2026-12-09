@@ -315,7 +315,7 @@ Neither was found in the wild before.
   evolving Electrike (level 26). Removed from Route 118 (30%).
 - Route 118 grass is temporarily Kecleon 100% (Lv. 24–27): Kecleon was
   the only species left.
-- Changed again: Electrike added to Route 116 (20%, Lv. 7–8), a place
+- Changed again: Electrike added to Route 116 (20%, Lv. 9–10), a place
   where it is not found in vanilla; still on Route 110 (see "Route 116
   and Abra (fourth pass)").
 
@@ -665,17 +665,18 @@ will be reviewed with the fishing redesign.
 ### Route 116 and Abra (fourth pass) (Implemented – Untested)
 
 Grass (`land_mons`) only; Route 116 and Route 113 have no night table,
-so both tables apply all day. Slot levels are unchanged.
+so both tables apply all day. Route 113 slot levels are unchanged.
 
-- **Route 116** (Lv. 7–9), was Taillow 75%, Abra 25%:
+- **Route 116** (Lv. 8–11; was Lv. 7–9, raised with the Rustboro City
+  encounters), was Taillow 75%, Abra 25%:
 
   | Species | Rate | Levels | Slots |
   |---|---|---|---|
-  | Shinx | 30% | 7 | 20% + 10% |
-  | Buneary | 30% | 7–8 | 20% + 10% |
-  | Bunnelby | 18% | 8–9 | 5% + 5% + 4% + 4% |
-  | Electrike | 20% | 7–8 | 10% + 10% |
-  | Eevee | 2% | 8–9 | 1% + 1% (rare) |
+  | Shinx | 30% | 8–9 | 20% + 10% |
+  | Buneary | 30% | 8–10 | 20% + 10% |
+  | Bunnelby | 18% | 9–11 | 5% + 5% + 4% + 4% |
+  | Electrike | 20% | 9–10 | 10% + 10% |
+  | Eevee | 2% | 10–11 | 1% + 1% (rare) |
 
   - **Taillow** removed from Route 116 (75%); still on Route 104 south.
   - **Abra** removed from Route 116 (25%), moved to Route 113 (below).
@@ -692,6 +693,35 @@ so both tables apply all day. Slot levels are unchanged.
   were Spinda). Spinda 45% (was 65%), Meditite 30% and Skarmory 5%
   unchanged. Abra is now only found on Route 113; Kadabra and Alakazam
   are still not found in the wild.
+- **Rusturf Tunnel** (raised with Route 116): every slot one level
+  higher, Lv. 9–12 (was 8–11); Whismur 70% and Noibat 30% unchanged.
+  Order of the early areas now: Rustboro Pond (6–8), Rustboro City
+  (7–9), Route 116 (8–11), Rusturf Tunnel (9–12).
+
+### Rustboro City (urban encounters) (Implemented – Untested)
+
+First part of the planned "Urban Wild Encounters" (see `roadmap.md`).
+Rustboro City had no wild encounters; it now has tall grass (positions
+in `world.md`) and a grass table, `gRustboroCity` (`land_mons`,
+encounter rate 20, all day, no night table), Lv. 7–9 (Rustboro Pond is
+6–8, Route 116 8–11):
+
+| Species | Rate | Levels | Slots |
+|---|---|---|---|
+| Rattata | 30% | 7 | 20% + 10% |
+| Pidove | 30% | 7–8 | 20% + 10% |
+| Trubbish | 20% | 7–8 | 10% + 10% |
+| Meowth | 20% | 8–9 | 5% + 5% + 4% + 4% + 1% + 1% |
+
+- Rattata, Pidove and Trubbish were not found in Hoenn before; Meowth
+  is also on Rustboro Pond, next to the city. Regional forms are
+  disabled, so Rattata and Meowth are the Kanto forms. Raticate,
+  Tranquill, Unfezant, Garbodor and Persian are obtained by evolution
+  (expansion methods, unchanged).
+- Split between the two cities (approved for Rustboro): Rustboro takes
+  Rattata, Pidove, Trubbish and Meowth; the other candidates (Patrat,
+  Purrloin, Grimer, Glameow) are left for Mauville City (not yet
+  implemented).
 
 ### Current tables of the changed locations
 
@@ -702,6 +732,7 @@ so both tables apply all day. Slot levels are unchanged.
 | Route 103 | All day | Hoppip 30%, Farfetch'd 30%, Slowpoke 20%, Buizel 20% (Lv. 2–4) | |
 | Route 104 (south) | All day | Taillow 30%, Pidgey 30%, Wingull 20%, Shellos 20% (Lv. 4–6) | |
 | Rock Smash, Route 104 (new) | All day | Binacle 100% (Lv. 18–22) | |
+| Rustboro City (new) | All day | Rattata 30%, Pidove 30%, Trubbish 20%, Meowth 20% (Lv. 7–9) | `gRustboroCity` |
 | Rustboro Pond (former Route 104 north) | All day | Surskit 25%, Ducklett 25%, Oddish 20%, Meowth 15%, Skitty 15% (Lv. 6–8) | `gRustboroPond` |
 | Surf, Rustboro Pond | All day | Surskit 64%, Marill 36% (Lv. 10–30) | `gRustboroPond` |
 | Old Rod, Route 102 | All day | Magikarp 70%, Poliwag 30% (Lv. 5–10) | |
@@ -713,8 +744,8 @@ so both tables apply all day. Slot levels are unchanged.
 | Petalburg Woods | All day | Wurmple 30%, Caterpie 20%, Sewaddle 20%, Combee 20%, Silcoon 5%, Cascoon 5% (Lv. 5–7) | |
 | Deep Petalburg Woods (new) | All day | Venipede 45%, Spinarak 45%, Beedrill 10% (Lv. 13–16) | `gDeepPetalburgWoods` |
 | Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
-| Route 116 | All day | Shinx 30%, Buneary 30%, Electrike 20%, Bunnelby 18%, Eevee 2% (Lv. 7–9) | |
-| Rusturf Tunnel | All day | Whismur 70%, Noibat 30% (Lv. 8–11) | |
+| Route 116 | All day | Shinx 30%, Buneary 30%, Electrike 20%, Bunnelby 18%, Eevee 2% (Lv. 8–11) | |
+| Rusturf Tunnel | All day | Whismur 70%, Noibat 30% (Lv. 9–12) | |
 | Route 110 | All day | Electrike 92%, Wingull 8% (Lv. 12–13) | Temporary |
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
 | Route 118 | All day | Wobbuffet 100% (Lv. 24–27) | Temporary; only one species |

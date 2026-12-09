@@ -165,8 +165,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Fisherman Barrett at the end of the south pier (24, 20) battles when talked to (Barboach Lv. 9, Goldeen Lv. 10) and gives his line afterwards.
   - [ ] Walking along the dirt path south of the flower shop (row 24, below x 9–10), Ivy or Owen (at (9, 22) and (10, 22)) spots the player and Ivy & Owen start a double battle (Hoppip and Exeggcute, Lv. 10); talking to Ivy also starts it.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
+- [ ] **Rustboro City layout update and urban encounters** — in-game testing pending.
+  - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish and Meowth (Lv. 7–9), day and night.
+  - [ ] Cutter's house (door at (10, 38)) and the south-west flat (door at (9, 51)) can be entered, and leaving them puts the player outside the right door.
+  - [ ] The boy (11, 41) and the little boy and girl (23, 49), (24, 49) can be talked to.
+  - [ ] The robbery, rival and Scott scenes still play correctly; stepping on the rival trigger at (12, 53) or (13, 53), the rival walks along row 52 (not through the flat) and faces the player.
+  - [ ] The DexNav and the Pokédex area screen show the new species in Rustboro City.
 - [ ] **Route 116 and Route 113 grass tables (fourth pass)** — in-game testing pending.
-  - [ ] Route 116 grass gives Shinx, Buneary, Electrike and Bunnelby (Lv. 7–9), Eevee rarely; no Taillow or Abra, day and night.
+  - [ ] Route 116 grass gives Shinx, Buneary, Electrike and Bunnelby (Lv. 8–11), Eevee rarely; no Taillow or Abra, day and night.
   - [ ] Route 113 grass gives Abra (Lv. 14) along with Spinda, Meditite and Skarmory.
   - [ ] The DexNav and the Pokédex area screen show the new species on both routes.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
@@ -521,7 +527,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Before Roxanne, the rival and Scott are not at the south exit and the exit is open; after beating Roxanne, the rival waits at the south exit, the battle and then Scott's challenge work as before.
   - [ ] Beating Roxanne no longer starts the robbery scene again.
   - [ ] Mr. Briney's cottage (after Mr. Stone): Mr. Briney thanks the player, gives the Macho Brace once, says Team Aqua stole his boat, and never offers to sail; visiting the cottage does not hide the rival in Rustboro City.
-  - [ ] Rusturf Tunnel wild Pokémon: Whismur and Noibat appear (about 3 in 10 Noibat), Lv. 8–11.
+  - [ ] Rusturf Tunnel wild Pokémon: Whismur and Noibat appear (about 3 in 10 Noibat), Lv. 9–12.
 - [ ] **Roxanne's new team** (Rustboro Gym) — in-game testing pending.
   - [ ] Roxanne uses Geodude Lv. 12, Dwebble Lv. 13, Cranidos Lv. 13 and Nosepass Lv. 15 with the moves, abilities and items in `trainers.md`.
   - [ ] After the battle she still gives the Stone Badge and TM39 Rock Tomb; no robbery scene starts afterwards (it now comes before the Gym).

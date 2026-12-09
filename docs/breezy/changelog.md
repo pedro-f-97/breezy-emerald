@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-09
 
+### World / Pokémon — Modified (Rustboro City layout and urban encounters)
+
+- Rustboro City redrawn in Porymap: four tall grass patches (58 tiles),
+  Cutter's house and the south-west flat moved, three NPCs moved.
+- New grass table `gRustboroCity`: Rattata 30%, Pidove 30%, Trubbish 20%,
+  Meowth 20% (Lv. 7–9). Route 116 grass raised to Lv. 8–11 (was 7–9)
+  and Rusturf Tunnel to Lv. 9–12 (was 8–11).
+  Details in `world.md` and `pokemon.md`.
+
 ### Pokémon — Modified (Route 116 and Route 113 grass)
 
 - Route 116: Shinx 30%, Buneary 30%, Electrike 20%, Bunnelby 18% and
