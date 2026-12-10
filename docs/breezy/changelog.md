@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (item icon and description)
+
+- Getting an item shows its icon; the first time, a box at the top of the
+  screen also shows its description (`OW_SHOW_ITEM_DESCRIPTIONS =
+  OW_ITEM_DESCRIPTIONS_FIRST_TIME`). Works for items from NPCs, item
+  balls, hidden items and Berry trees through the shared item scripts.
+  Changes the save layout (seen items stored in SaveBlock3): new game
+  required.
+
 ### Gameplay — Fixed (Medicine pocket item scripts)
 
 - Getting a Medicine item from an NPC (`giveitem`), an item ball

@@ -25,6 +25,7 @@ Status values follow the definitions in `roadmap.md`.
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
+| Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
 | Auto-Sorted Bag Pockets | Items and Medicine pockets always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
@@ -147,6 +148,28 @@ is actually being developed or modified.
     applied, so existing saves that were on MONO also switch to STEREO.
     The `optionsSound` field stays in the save.
 
+- **Item icon and description when obtaining items** (Implemented –
+  Untested): `OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`
+  in `include/config/overworld.h` (expansion feature, was OFF). The first
+  time the player gets an item, a box at the top of the screen shows its
+  icon and Bag description while the "put the … in the … POCKET" message
+  is shown; every later time, only the icon is shown, at the right end of
+  the message box (`ScriptShowItemDescription()` in `src/overworld.c`).
+  - Covers every item obtained through the shared scripts in
+    `data/scripts/obtain_item.inc`, so no map script needs changing:
+    items given by NPCs (`giveitem`), items on the ground (`finditem`),
+    hidden items, and Berries picked from Berry trees.
+  - Not covered (they add the item with `additem` and their own message):
+    the Mauville Game Corner TM prizes, the Lilycove Department Store
+    rooftop vending machines, the Contest Pass and the Battle Frontier
+    Exchange Service Corner. Decorations show no icon either.
+  - The Mt. Chimney Lava Cookie seller and the Route 109 Seashore House
+    Soda Pop already close the money box before giving the item, so it
+    does not overlap the description box (expansion code).
+  - Which items have been seen is stored in `itemFlags` (one bit per
+    item, 109 bytes) in `struct SaveBlock3` (`include/global.h`), cleared
+    on a new game. This changes the save layout: old saves are not
+    supported, a new game is required.
 - **Fast text speed by default** (Implemented – Untested):
   `SetDefaultOptions()` (`src/new_game.c`) now sets the text speed
   option to FAST (1 frame per character) instead of MID (4 frames per

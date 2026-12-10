@@ -190,6 +190,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With AUTO-RUN on, surfing, biking, diving and the DexNav (holding A creeps) work as before.
   - [ ] Running works inside houses, Pokémon Centers, Poké Marts and caves.
   - [ ] With headphones, music and cries play in stereo (instruments panned left/right), on a new game and on a save that was on MONO.
+- [ ] **Item icon and description when obtaining items** (new game required) — in-game testing pending.
+  - [ ] The first time an item is picked up from the ground (e.g. a Potion on Route 102), a box at the top shows its icon and description during the "put away" message, and it closes afterwards.
+  - [ ] Getting the same item again shows only its icon at the right of the message box, with no top box.
+  - [ ] It also works for items given by NPCs (e.g. the Poké Balls from Prof. Birch), hidden items, TMs and Berries from Berry trees.
+  - [ ] Buying a Lava Cookie (Mt. Chimney) or a Soda Pop (Route 109 Seashore House): the money box closes before the item box appears, with no overlap.
+  - [ ] In a dark cave that needs Flash, the icon is still visible.
+  - [ ] Seen items are remembered after saving and reloading.
 - [ ] **Following Pokémon** — in-game testing pending.
   - [ ] The first non-fainted party Pokémon follows the player, comes out of its own Poké Ball and changes when the party order changes or the lead faints.
   - [ ] Talking to it shows a reaction message and an emote; the text fits in the box.
