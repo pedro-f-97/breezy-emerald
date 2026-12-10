@@ -666,6 +666,7 @@ void BattleLoadMonSpriteGfx(struct Pokemon *mon, enum BattlerId battler)
 
     LoadPalette(paletteData, paletteOffset, PLTT_SIZE_4BPP);
     LoadPalette(paletteData, BG_PLTT_ID(8) + BG_PLTT_ID(battler), PLTT_SIZE_4BPP);
+    TimeMixBattleSpritePalette(paletteOffset);
 
     // transform's pink color
     if (gBattleMons[battler].volatiles.transformed)
@@ -701,7 +702,19 @@ void DecompressTrainerFrontPic(enum TrainerPicID trainerPicId, enum BattlerId ba
 {
     enum BattlerPosition position = GetBattlerPosition(battler);
     DecompressDataWithHeaderWram(GetTrainerFrontPicData(trainerPicId), gMonSpritesGfxPtr->spritesGfx[position]);
-    LoadSpritePaletteWithTag(GetTrainerFrontPicPalette(trainerPicId), GetTrainerPicTag(trainerPicId, TRUE));
+    LoadSpritePaletteWithTagAndBattleTime(GetTrainerFrontPicPalette(trainerPicId), GetTrainerPicTag(trainerPicId, TRUE));
+}
+
+// Loads a tagged sprite palette and applies the battle DNS tint, but only if the palette was not already loaded
+// (tinting an already loaded palette again would darken it twice).
+u32 LoadSpritePaletteWithTagAndBattleTime(const u16 *pal, u16 tag)
+{
+    bool32 alreadyLoaded = (IndexOfSpritePaletteTag(tag) != 0xFF);
+    u32 paletteNum = LoadSpritePaletteWithTag(pal, tag);
+
+    if (!alreadyLoaded && paletteNum != 0xFF)
+        TimeMixBattleSpritePalette(OBJ_PLTT_ID(paletteNum));
+    return paletteNum;
 }
 
 void FreeTrainerFrontPicPalette(enum TrainerPicID trainerPicId)
@@ -713,7 +726,10 @@ bool8 BattleLoadAllHealthBoxesGfx(u8 state)
 {
     if (state == 1)
     {
-        LoadSpritePalette(&sSpritePalettes_HealthBoxHealthBar[0]);
+        bool32 healthboxPalLoaded = (IndexOfSpritePaletteTag(sSpritePalettes_HealthBoxHealthBar[0].tag) != 0xFF);
+        u32 healthboxPalNum = LoadSpritePalette(&sSpritePalettes_HealthBoxHealthBar[0]);
+        if (!healthboxPalLoaded)
+            TimeMixBattleHealthboxPalette(healthboxPalNum);
         LoadSpritePalette(&sSpritePalettes_HealthBoxHealthBar[1]);
         CategoryIcons_LoadSpritesGfx();
     }
@@ -955,6 +971,7 @@ void HandleSpeciesGfxDataChange(enum BattlerId battlerAtk, enum BattlerId battle
     paletteOffset = OBJ_PLTT_ID(battlerAtk);
     paletteData = GetMonSpritePalFromSpeciesAndPersonality(targetSpecies, isShiny, personalityValue);
     LoadPalette(paletteData, paletteOffset, PLTT_SIZE_4BPP);
+    TimeMixBattleSpritePalette(paletteOffset);
 
     if (changeType == SPECIES_GFX_CHANGE_GHOST_UNVEIL)
     {

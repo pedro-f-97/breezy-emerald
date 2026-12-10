@@ -14,6 +14,7 @@ Status values follow the definitions in `roadmap.md`.
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
 | Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Validated |
 | Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Untested |
+| Day/Night Tint in Battles | On maps tinted by the day/night cycle, the battle background, the Pokémon, trainer and Poké Ball sprites and the healthbox shadow are tinted too. Ported from Kasen's `battle-dns` branch | Implemented – Untested |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available: obtainable through the DexNav (8%, caught species only); no other source | Implemented – Validated |
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
@@ -531,6 +532,50 @@ is actually being developed or modified.
       metatiles under the two hot spring old women are normal hot spring
       water (upstream fix for shadows), and the first old woman faces
       down and left.
+- **Day/night tint in battles** (Implemented – Untested): battles take
+  the time-of-day tint of the overworld. Only on maps with natural light
+  (`MapHasNaturalLight()`: towns, cities, routes and ocean routes, with
+  `OW_ENABLE_DNS = TRUE`); battles in buildings, caves and other maps are
+  not tinted. Uses the same tint as the overworld for each period of the
+  game clock (morning, evening, night; no tint by day).
+  - **Settings** (new, `include/config/battle.h`, all at the defaults of
+    the source branch): `B_APPLY_DNS_TO_BACKGROUND = TRUE` (battle
+    background and healthbox shadow), `B_APPLY_DNS_TO_SPRITES = TRUE`
+    (Pokémon, trainer and Poké Ball sprites; not vanilla behaviour),
+    `B_SPRITE_BLEND_LEVEL = 100` (sprite tint strength, 0–100),
+    `B_BLEND_UI_EDGES = TRUE` (also darkens the healthbox edges; meant for
+    the vanilla battle UI, which the project uses).
+  - **Code**: `TimeMixPalettes()` (`src/palette.c`) has a new
+    `spriteBlendWeight` argument (256 = full tint, as before, for every
+    existing caller). New functions in `src/palette.c`:
+    `TimeMixBattleBgPalette()` (battle background, BG palettes 2–4; only
+    palettes 2 and 3 are written back to the unfaded buffer, as in the
+    source branch), `TimeMixBattleHealthboxPalette()` (healthbox colours 5
+    and 6) and `TimeMixBattleSpritePalette()`. New helper
+    `LoadSpritePaletteWithTagAndBattleTime()` (`src/battle_gfx_sfx_util.c`).
+    Tinted at: battle background load (`src/battle_bg.c`), battler sprites
+    and form/Transform changes (`src/battle_gfx_sfx_util.c`), extra Pokémon
+    sprites of move animations (`src/battle_anim_mons.c`), trainer front
+    and back pics (`src/battle_gfx_sfx_util.c`, `src/battle_controllers.c`,
+    `src/reshow_battle_screen.c`), and Poké Balls in battle (`LoadBallGfx()`
+    has a new `inBattle` argument; the summary screen ball is not tinted).
+  - With `B_SPRITE_BLEND_LEVEL = 100`, the sprite tint strength follows
+    `gTimeBlend.weight`, as in the source branch (the strength is computed
+    from that weight, not fixed); not checked in-game yet.
+  - **Source**: Kasen's "Use DNS in battles" feature branch (Team Aqua's
+    Hideout feature branch list; `Kasenn/pokeemerald-expansion-kasen`,
+    branch `battle-dns`, commit `0a3fba5e12`), written for
+    pokeemerald-expansion 1.14.2. Ported by hand to 1.18 (not merged):
+    - 1.18 loads trainer palettes by tag in different places, so the tint
+      was applied at the new places; the source branch's change to the
+      intro ball throw was not needed (1.18 no longer loads a palette
+      there).
+    - Changes from the source: the healthbox palette is found by its tag
+      instead of assuming sprite palette slot 4; tagged palettes (trainers,
+      Poké Balls, healthbox) are only tinted when freshly loaded, so they
+      are never darkened twice; the background/healthbox check uses "or"
+      (the source used "and", which darkened the healthbox shadow at night
+      on maps without natural light, such as caves).
 - **Hidden Abilities** (Implemented – Validated): obtainable through the
   DexNav (see the DexNav entry below). Decision: no other source.
 

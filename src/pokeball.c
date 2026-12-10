@@ -400,7 +400,7 @@ static void Task_DoPokeballSendOutAnim(u8 taskId)
     throwCaseId = gTasks[taskId].tThrowId;
     battler = gTasks[taskId].tBattler;
     ballId = GetBattlerPokeballItemId(battler);
-    LoadBallGfx(ballId);
+    LoadBallGfx(ballId, TRUE);
     ballSpriteId = CreateSprite(&gPokeBalls[ballId].spriteTemplate, 32, 80, 29);
     gSprites[ballSpriteId].data[0] = 0x80;
     gSprites[ballSpriteId].data[1] = 0;
@@ -1374,14 +1374,17 @@ static void SpriteCB_HitAnimHealthoxEffect(struct Sprite *sprite)
     }
 }
 
-void LoadBallGfx(enum PokeBall ballId)
+void LoadBallGfx(enum PokeBall ballId, bool32 inBattle)
 {
     u16 var;
 
     if (GetSpriteTileStartByTag(gPokeBalls[ballId].pic.tag) == 0xFFFF)
     {
         LoadCompressedSpriteSheetUsingHeap(&gPokeBalls[ballId].pic);
-        LoadSpritePalette(&gPokeBalls[ballId].palette);
+        if (inBattle)
+            LoadSpritePaletteWithTagAndBattleTime(gPokeBalls[ballId].palette.data, gPokeBalls[ballId].palette.tag);
+        else
+            LoadSpritePalette(&gPokeBalls[ballId].palette);
     }
 
     switch (ballId)

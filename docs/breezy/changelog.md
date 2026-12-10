@@ -14,6 +14,17 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (Day/night tint in battles)
+
+- On maps tinted by the day/night cycle (towns, cities, routes and ocean
+  routes), battles now take the same time-of-day tint: the battle
+  background, the Pokémon, trainer and Poké Ball sprites and the healthbox
+  shadow. Battles indoors and in caves are not tinted. New settings
+  `B_APPLY_DNS_TO_BACKGROUND`, `B_APPLY_DNS_TO_SPRITES`,
+  `B_SPRITE_BLEND_LEVEL` and `B_BLEND_UI_EDGES` in
+  `include/config/battle.h`. Ported by hand to expansion 1.18 from Kasen's
+  "Use DNS in battles" feature branch, with fixes (see `gameplay.md`).
+
 ### Pokémon — Added (Deep Petalburg Woods at night)
 
 - New night table for the Deep Petalburg Woods grass: Spinarak 30%,

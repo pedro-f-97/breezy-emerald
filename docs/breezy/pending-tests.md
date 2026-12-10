@@ -216,6 +216,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The project's tiles still look right: Rock Climb walls (general tileset) and the Deep Petalburg Woods forest entrances (Rustboro tileset).
   - [ ] Lavaridge Town hot springs: the two old women and their shadows look right.
   - [ ] Fading in and out of buildings and battles at night shows no colour glitches.
+- [ ] **Day/night tint in battles** (play in the morning, evening and at night by the game clock) — in-game testing pending.
+  - [ ] Wild battle on a route at night: the background, both Pokémon and the healthbox shadow are darker, matching the overworld; by day the battle looks as before.
+  - [ ] Trainer battle at night in a town or on a route: the opposing trainer (intro and mid-battle trainer slides) and the player's back sprite are tinted; the Poké Balls thrown at the start and when switching are tinted.
+  - [ ] Battles in buildings, caves and Gyms at night are not tinted at all (background, sprites and healthbox shadow).
+  - [ ] Opening the Bag, the party or the summary screen and returning to the battle keeps the same tint (not darker each time).
+  - [ ] Catching a Pokémon at night: the thrown ball and the capture animation look right; the ball on the summary screen is not tinted.
+  - [ ] Transform, form changes (e.g. Castform) and moves that show an extra Pokémon sprite keep the tint; Transform's pink tint still shows.
+  - [ ] In the morning and evening, and while the tint changes between periods, the sprites are tinted with a sensible strength (no too-light or too-dark sprites compared with the background).
+  - [ ] Double battles at night: all four Pokémon and both healthboxes look right.
 - [ ] **Single Fishing Rod** — in-game testing pending.
   - [ ] The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
   - [ ] At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).

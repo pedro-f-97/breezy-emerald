@@ -30,6 +30,10 @@ Third-party resources used by Breezy Emerald, besides pokeemerald-expansion
   `icon_shadow_fem`) by mudskipper13. The individual artist of each image
   is not recorded there. The code is an original implementation. See
   "Continue screen" in `gameplay.md`.
+- **Kasen's "Use DNS in battles"** (Team Aqua's Hideout feature branch list,
+  `Kasenn/pokeemerald-expansion-kasen`, branch `battle-dns`) — code for the
+  day/night tint in battles, ported to expansion 1.18 with small fixes. See
+  "Day/night tint in battles" in `gameplay.md`.
 
 ## Standards
 
