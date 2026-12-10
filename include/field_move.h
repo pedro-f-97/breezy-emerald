@@ -62,4 +62,8 @@ static inline bool32 FieldMove_IsVisible(enum FieldMove fieldMove)
     return !gFieldMoveInfo[fieldMove].hideIfLocked || IsFieldMoveUnlocked(fieldMove);
 }
 
+// Breezy Emerald: "Can Learn" field moves.
+bool32 MonCanLearnFieldMove(struct Pokemon *mon, enum FieldMove fieldMove);
+u32 GetFieldMoveUserPartySlot(enum FieldMove fieldMove);
+
 #endif //GUARD_FIELD_MOVE_H

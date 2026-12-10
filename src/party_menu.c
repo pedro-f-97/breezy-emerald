@@ -2941,6 +2941,14 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
         }
     }
 
+    // Breezy Emerald: FLY is also listed for a Pokémon that can learn it while
+    // the player has HM02 ("Can Learn"); the badge is checked when it is chosen.
+    if (sPartyMenuInternal->numActions < 1 + MAX_MON_MOVES
+     && FieldMove_IsVisible(FIELD_MOVE_FLY)
+     && !MonKnowsMove(&mons[slotId], FieldMove_GetMoveId(FIELD_MOVE_FLY))
+     && MonCanLearnFieldMove(&mons[slotId], FIELD_MOVE_FLY))
+        AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLY + MENU_FIELD_MOVES);
+
     if (!InBattlePike())
     {
         if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)

@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added ("Can Learn" field moves)
+
+- HM field moves (Cut, Fly, Surf, Strength, Rock Climb, Rock Smash,
+  Waterfall, Dive) can be used by a party Pokémon that can learn the
+  move, without knowing it, if the HM is in the Bag; badges are still
+  required. FLY is listed in the party menu for such Pokémon.
+
 ### Gameplay — Modified (battle pace)
 
 - Pauses after battle messages are half as long

@@ -20,6 +20,7 @@ Status values follow the definitions in `roadmap.md`.
 | DexNav | Include DexNav functionality | Implemented – Untested |
 | Reusable TMs | TMs should be reusable | Implemented – Validated |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
+| "Can Learn" Field Moves | An HM field move can be used by a party Pokémon that can learn it (not only one that knows it) if the HM is in the Bag; badges still required | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
@@ -351,6 +352,38 @@ is actually being developed or modified.
   Badges and is unaffected by `P_CAN_FORGET_HIDDEN_MOVE`. Field moves
   continue to check `IsFieldMoveUnlocked()`, which requires the badge
   mapped in `gFieldMoveInfo` (`src/field_move.c`).
+- **"Can Learn" field moves** (Implemented – Untested): an HM field move
+  can be used by a party Pokémon that does not know it, as long as its
+  species can learn the move and the player has that HM in the Bag
+  (`MonCanLearnFieldMove()` and `GetFieldMoveUserPartySlot()` in
+  `src/field_move.c`). Idea taken from the "QoL Field Moves" feature of
+  the PokemonSanFran pokeemerald fork; implemented on the expansion's own
+  field move system, not merged from it.
+  - Requirements: a Pokémon that knows the move works as before (badge
+    only). A Pokémon that does not know it also needs: its species can
+    learn the move from its TM/HM/tutor list (`CanLearnTeachableMove()`)
+    or its level-up learnset (any level), it is not an Egg, and the HM
+    item is in the Bag. The check uses the move itself, not the TM/HM
+    number. Only HM moves (`IsMoveHM()`) use this rule: Cut, Fly, Surf,
+    Strength, Rock Climb, Rock Smash, Waterfall and Dive. Flash (TM70)
+    and the other field moves still need a Pokémon that knows them.
+  - Badges are unchanged: `IsFieldMoveUnlocked()` is still checked as
+    before.
+  - Which Pokémon is used: the first party Pokémon that knows the move;
+    if none, the first one that can learn it. That Pokémon is the one
+    shown in the field move animation, and if it is the following
+    Pokémon, it performs the move as before.
+  - Where it applies: `checkfieldmove` (`src/scrcmd.c`), used by the
+    Cut tree, Rock Smash rock, Strength boulder, Waterfall, Dive (down
+    and up) and Rock Climb scripts, and `PartyHasMonWithSurf()`
+    (`src/field_player_avatar.c`), used when facing water. No map script
+    was changed.
+  - Party menu: FLY is also listed for a Pokémon that can learn it while
+    HM02 is in the Bag (`SetPartyMonFieldSelectionActions()` in
+    `src/party_menu.c`); choosing it without the badge shows the usual
+    badge message. It is not added when the Pokémon already lists four
+    field moves (menu space). The other HM moves are not added to the
+    party menu: they are used by interacting with the obstacle.
 - **Generation IV TM list**: `FOREACH_TM` in
   `include/constants/tms_hms.h` now lists 92 TMs in the official
   Generation IV order (TM51 Roost … TM92 Trick Room); TM01–TM50 are

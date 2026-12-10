@@ -208,6 +208,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **"Can Learn" field moves** — in-game testing pending.
+  - [ ] With HM01 in the Bag, the Stone Badge and a party Pokémon that can learn Cut but does not know it, interacting with a Cut tree asks to use CUT, names that Pokémon and cuts the tree.
+  - [ ] Without the badge, or with no Pokémon that knows or can learn the move, the tree shows the usual message and is not cut.
+  - [ ] A Pokémon that knows the move is chosen before one that only can learn it; if the chosen Pokémon is the following Pokémon, it performs the move.
+  - [ ] The same works for Rock Smash, Strength, Surf (facing water), Waterfall, Dive (down and surfacing) and Rock Climb, each with its HM and badge.
+  - [ ] FLY appears in the party menu for a Pokémon that can learn it while HM02 is in the Bag; without the Feather Badge it shows the badge message; with it, the Fly map opens and the flight works.
+  - [ ] Eggs never count, and Flash still needs a Pokémon that knows it.
 - [ ] **Faster battle pauses** — in-game testing pending.
   - [ ] Messages that advance on their own in battle ("It's super effective!", "A critical hit!", stat changes, weather, abilities) stay on screen long enough to read, with INSTANT and with FAST text.
   - [ ] The move animation starts right after "X used Y!", with the text still shown.
