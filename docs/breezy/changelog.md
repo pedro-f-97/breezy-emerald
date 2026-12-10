@@ -14,6 +14,18 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (BW-style summary screen)
+
+- The Pokémon summary screen is replaced by RavePossum's Generation V
+  (Black/White) style summary screen: exact IVs and EVs on the Skills page
+  (A cycles stats, IVs and EVs), a friendship heart on the Info page,
+  contest moves page kept, no Tera type, Gen 5 type and status icons,
+  scrolling background, Pokémon shadow and idle animations. Rename works
+  for party and PC Pokémon; the summary-screen Move Reminder stays off.
+  Ported by hand from expansion 1.14 to 1.18, with fixes (damage category
+  icons, caught Poké Ball, hearts hidden for Eggs). The original screen is
+  kept for the Bring X Pick Y enemy team sheet. See `gameplay.md`.
+
 ### Gameplay — Added (Day/night tint in battles)
 
 - On maps tinted by the day/night cycle (towns, cities, routes and ocean

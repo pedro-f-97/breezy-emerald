@@ -30,6 +30,17 @@ Third-party resources used by Breezy Emerald, besides pokeemerald-expansion
   `icon_shadow_fem`) by mudskipper13. The individual artist of each image
   is not recorded there. The code is an original implementation. See
   "Continue screen" in `gameplay.md`.
+- **RavePossum's "BW Summary Screen"** (Team Aqua's Hideout feature branch
+  list, `ravepossum/pokeemerald-expansion`, branch
+  `bw_summary_screen_expansion`) — the Generation V style summary screen
+  (`src/bw_summary_screen.c`, `include/bw_summary_screen.h`,
+  `graphics/summary_screen/bw/`, `graphics/types_bw/`), ported to expansion
+  1.18 with small fixes. Credits listed by the author: Againsts (tiles),
+  Sphericalice (grade sprites), Vexx (auto-format code), Buffelsaft (IV/EV
+  code), Dizzyegg (nature colour code), Zeturic (wrapping summary screen),
+  Greenphx9 (code referenced from their pokefirered version), Skeli (heart
+  indicator graphic based on Unbound's), Zatsu (Tera type icons), Lhea
+  (status icons). See "BW-style summary screen" in `gameplay.md`.
 - **Kasen's "Use DNS in battles"** (Team Aqua's Hideout feature branch list,
   `Kasenn/pokeemerald-expansion-kasen`, branch `battle-dns`) — code for the
   day/night tint in battles, ported to expansion 1.18 with small fixes. See

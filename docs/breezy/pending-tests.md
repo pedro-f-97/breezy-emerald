@@ -216,6 +216,20 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The project's tiles still look right: Rock Climb walls (general tileset) and the Deep Petalburg Woods forest entrances (Rustboro tileset).
   - [ ] Lavaridge Town hot springs: the two old women and their shadows look right.
   - [ ] Fading in and out of buildings and battles at night shows no colour glitches.
+- [ ] **BW-style summary screen** — in-game testing pending.
+  - [ ] From the party menu: the four pages (Info, Skills, Battle Moves, Contest Moves) open and switch with Left/Right; Up/Down change Pokémon (Eggs skipped outside the Info page) and wrap around; the background scrolls; the Pokémon has a shadow and plays its animation again from time to time.
+  - [ ] Info page: species, Pokédex number, OT, ID, item, Nature memo, ability name and description fit their boxes; the friendship heart fills with friendship (try a new catch and a Pokémon with high friendship); a Pokémon cured of Pokérus shows the cured icon; shiny Pokémon show the shiny icon; the caught Poké Ball is the right one (e.g. Great Ball, Premier Ball).
+  - [ ] Skills page: A cycles stats → IVs → EVs → stats with exact numbers; stats raised/lowered by the Nature are red/blue; HP bar and EXP bar are correct.
+  - [ ] Battle Moves page: type icons have the right colours; the damage category icon is right for a physical, a special and a status move; power, accuracy, PP and descriptions fit; moves can be reordered with A.
+  - [ ] Contest Moves page: contest categories and appeal/jam hearts show.
+  - [ ] Eggs: only the Info page; the Egg sprite is right (including species with their own Egg sprite, if any can be obtained); no friendship heart.
+  - [ ] Rename: on the Info page, A opens the naming screen for a Pokémon you caught, from the party and from the PC; the new name is kept; not offered for traded Pokémon, Eggs or in battle.
+  - [ ] From the PC (party and boxes, and while moving a Pokémon): the screen opens and returns to the PC correctly.
+  - [ ] Learning a move with a full moveset (level up in battle, evolution, TM/HM, Move Tutor, Move Reminder): the select-move screen opens, the chosen move is replaced; cancelling keeps the old moves; an HM move can be replaced; underwater, Dive cannot be forgotten by the last Pokémon that knows it.
+  - [ ] Move Tutor / Move Reminder: after choosing (or cancelling) the move to forget, the NPC reacts correctly (uses the result of the choice).
+  - [ ] Move Deleter: choosing the move to delete works.
+  - [ ] In battle (Bag disabled in trainer battles, so open the party): the summary opens with moves locked and returns to the battle; the Battle Factory and trades open it with moves locked.
+  - [ ] No summary-screen Move Reminder prompt appears on the moves pages.
 - [ ] **Day/night tint in battles** (play in the morning, evening and at night by the game clock) — in-game testing pending.
   - [ ] Wild battle on a route at night: the background, both Pokémon and the healthbox shadow are darker, matching the overworld; by day the battle looks as before.
   - [ ] Trainer battle at night in a town or on a route: the opposing trainer (intro and mid-battle trainer slides) and the player's back sprite are tinted; the Poké Balls thrown at the start and when switching are tinted.

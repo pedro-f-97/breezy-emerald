@@ -14,6 +14,7 @@ Status values follow the definitions in `roadmap.md`.
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
 | Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Validated |
 | Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Untested |
+| BW-Style Summary Screen | The Pokémon summary screen is replaced by RavePossum's Generation V (Black/White) style summary screen; exact IVs/EVs, friendship heart, contest moves page kept, no Tera type | Implemented – Untested |
 | Day/Night Tint in Battles | On maps tinted by the day/night cycle, the battle background, the Pokémon, trainer and Poké Ball sprites and the healthbox shadow are tinted too. Ported from Kasen's `battle-dns` branch | Implemented – Untested |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available: obtainable through the DexNav (8%, caught species only); no other source | Implemented – Validated |
@@ -579,14 +580,77 @@ is actually being developed or modified.
 - **Hidden Abilities** (Implemented – Validated): obtainable through the
   DexNav (see the DexNav entry below). Decision: no other source.
 
-- **IVs/EVs display (summary screen)**: `P_SUMMARY_SCREEN_IV_EV_INFO`,
-  `P_SUMMARY_SCREEN_IV_EV_VALUES` and `P_SUMMARY_SCREEN_IV_EV_TILESET`
-  are enabled. The Skills page cycles STATS → IVs → EVs with A and shows
-  numeric IVs/EVs. This works in both the party and PC storage. Nature is
-  already shown in the Info page memo, and stats are coloured by nature
-  (`P_SUMMARY_SCREEN_NATURE_COLORS`). The enemy team sheet continues to
-  hide IVs/EVs through the `BXPY_OPEN_TEAM_SHEET_SHOW_ENEMY_STAT_*`
-  configs, which were left unchanged.
+- **IVs/EVs display (summary screen)**: now provided by the BW-style
+  summary screen (`BW_SUMMARY_IV_EV_DISPLAY = BW_IV_EV_PRECISE`, see
+  "BW-style summary screen" below): the Skills page cycles STATS → IVs →
+  EVs with A and shows exact values, in the party and in PC storage.
+  Stats raised or lowered by the Nature are coloured red/blue
+  (`BW_SUMMARY_NATURE_COLORS`). The expansion settings
+  `P_SUMMARY_SCREEN_IV_EV_INFO`, `P_SUMMARY_SCREEN_IV_EV_VALUES`,
+  `P_SUMMARY_SCREEN_IV_EV_TILESET` and `P_SUMMARY_SCREEN_NATURE_COLORS`
+  stay enabled but now only apply to the original summary screen, which
+  is only used for the enemy team sheet of Bring X Pick Y battles (not
+  used in any Breezy Emerald map). That team sheet continues to hide
+  IVs/EVs through the `BXPY_OPEN_TEAM_SHEET_SHOW_ENEMY_STAT_*` configs,
+  which were left unchanged.
+- **BW-style summary screen** (Implemented – Untested): the summary screen
+  (party, PC, battle, trades, evolution and move learning, Move Reminder,
+  Move Deleter, Battle Factory) is RavePossum's Generation V style summary
+  screen, `src/bw_summary_screen.c`, with its graphics in
+  `graphics/summary_screen/bw/` and `graphics/types_bw/`.
+  - **Settings** (`include/bw_summary_screen.h`): `BW_SUMMARY_SCREEN =
+    TRUE`; `BW_SUMMARY_IV_EV_DISPLAY = BW_IV_EV_PRECISE` (changed: source
+    default hidden); `BW_SUMMARY_SHOW_FRIENDSHIP = TRUE` (changed: source
+    default FALSE) — a heart on the Info page that fills in six steps
+    (friendship 44, 88, 132, 176, 220, 255), hidden for Eggs;
+    `BW_SUMMARY_SHOW_TERA_TYPE = FALSE`; `BW_SUMMARY_SHOW_CONTEST_MOVES =
+    TRUE` (also hidden if `C_HIDE_CONTEST_DATA` is TRUE, which it is not).
+    Other settings at the source defaults: auto-formatted move
+    descriptions, Nature colours (no arrows), damage category icons, Gen 5
+    status and type icons, no decapitalisation, scrolling background,
+    semi-transparent UI, idle animation every 300 frames, Pokémon shadow.
+  - Rename (`P_SUMMARY_SCREEN_RENAME = TRUE`) works from the Info page, also
+    for Pokémon in the PC. The summary-screen Move Reminder stays disabled
+    (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE`). HM moves can still be
+    replaced and Dive cannot be forgotten underwater by the last Pokémon
+    that knows it (`CannotForgetMove()`, as in the original screen).
+  - Hyper Training (31/S display) is not supported by this screen; it is
+    not obtainable in Breezy Emerald.
+  - The original summary screen stays in the game and is still used for
+    the enemy team sheet of Bring X Pick Y battles (`SUMMARY_MODE_BXPY`),
+    because the BW screen does not apply the rules that hide enemy data.
+  - **Code**: `ShowPokemonSummaryScreen()` and
+    `ShowSelectMovePokemonSummaryScreen()` (`src/pokemon_summary_screen.c`)
+    open the BW screen when `BW_SUMMARY_SCREEN` is TRUE, so every caller
+    uses it without changes; `GetMoveSlotToReplace()` and
+    `SummaryScreen_SetAnimDelayTaskId()` forward to it. New font
+    `FONT_BW_SUMMARY_SCREEN` added at the end of the font list
+    (`include/text.h`, `src/text.c`). `PokemonSummaryDoMonAnimation()`
+    (`src/pokemon.c`) has a new `isShadow` argument for the shadow sprite.
+    Build rules for the BW type icons in `graphics_file_rules.mk`.
+  - **Source**: RavePossum's "BW Summary Screen" (Team Aqua's Hideout
+    feature branch list; `ravepossum/pokeemerald-expansion`, branch
+    `bw_summary_screen_expansion`, commit `83ab2da05e`), written for
+    pokeemerald-expansion 1.14.0. Ported by hand to 1.18 (not merged).
+    Every function changed upstream between 1.14.0 and 1.18 in the
+    original summary screen was compared with the BW screen and the
+    changes were applied where they matter: Pokémon in the PC through
+    `PC_MON_CHOSEN`, Move Reminder state (`CanBoxMonRelearnMoves`), renaming
+    PC Pokémon, multi battles (`PlayerAndPartnerSharePartyMenu`, full
+    partner party layouts), Pokérus helpers, species-specific Egg sprites,
+    dynamic move types in battle (correct battler), `gSpecialVar_Result`
+    after choosing a move to forget, `CannotForgetMove()`, graphics
+    includes (`INCGFX`), Poké Ball data (`gPokeBalls`) and the party
+    globals (`gParties`).
+  - **Fixes to the source**: the damage category icon is now indexed by
+    `enum DamageCategory` (`DAMAGE_CATEGORY_NONE` became 0 in expansion
+    1.17, so the source would show the Special icon for physical moves);
+    the caught Poké Ball no longer goes through `ItemIdToBallId()`
+    (`MON_DATA_POKEBALL` is already a ball ID); the BW sprite list was
+    renamed (`BW_SPRITE_ARR_ID_*`) because 1.18 moved the original list into
+    `include/pokemon_summary_screen.h`; the font was added at the end of
+    the list instead of before `FONT_SHORT_NARROWER`, so existing font IDs
+    keep their values, and it has an entry in `sNarrowerFontIds`.
 - **Reusable TMs**: `I_REUSABLE_TMS` is enabled in
   `include/config/item.h`. All TMs now have item importance 1, so they
   are not consumed when used. Because of this importance flag, TMs also
