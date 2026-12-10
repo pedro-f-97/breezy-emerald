@@ -14,6 +14,11 @@ Each entry includes:
 
 ## 2026-12-10
 
+### World — Modified (Pretty Petal Flower Shop)
+
+- The Rustboro Pond flower shop sells its Berries from the start; the
+  third Gym Badge is no longer required. Details in `world.md`.
+
 ### World — Modified (starting Poké Balls)
 
 - Professor Birch now gives the 5 starting Poké Balls in the lab, right

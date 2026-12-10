@@ -1127,8 +1127,12 @@ Drawn in Porymap on top of the first version.
 ### Pretty Petal Flower Shop (`Route104_PrettyPetalFlowerShop`)
 
 - **Modified** — the shop owner now sells Berries instead of 6 plant
-  decorations (which can only be placed in Secret Bases). As before, she
-  only sells after the player has met her and has the third Gym Badge.
+  decorations (which can only be placed in Secret Bases).
+- **Modified** — the shop is open from the start of the game: the third
+  Gym Badge (`FLAG_BADGE03_GET`) is no longer required. The first time
+  the player talks to the owner, she introduces the shop and offers to
+  explain Berries, then opens the shop menu right away; afterwards she
+  stands at the counter and opens it directly.
   Stock (regular `pokemart`, item prices from `src/data/items.h`: ¥20
   each with `I_BERRY_PRICE = GEN_7` in `include/config/item.h`):
   - Status-healing: Cheri, Chesto, Pecha, Rawst, Aspear, Persim.
@@ -1139,7 +1143,8 @@ Drawn in Porymap on top of the first version.
   not sold (approved), so they stay rewards and are not cheap to stock
   up on.
 - **Unchanged** — the Berry explanation, the Wailmer Pail girl and the
-  daily random Berry girl.
+  daily random Berry girl. The White Herb florist outside the shop on
+  Rustboro Pond still appears only after the third Gym Badge.
 
 ## Route 113
 

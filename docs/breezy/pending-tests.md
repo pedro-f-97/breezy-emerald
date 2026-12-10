@@ -365,7 +365,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] During the sale, the sale woman shows the sold-out text and no shop menu opens.
   - [ ] The vending machine still works.
 - [ ] **Route 104 flower shop Berries** — in-game testing pending.
-  - [ ] After meeting the owner and getting the third Gym Badge, she opens a shop with the 14 Berries at ¥20 each.
+  - [ ] Without any Gym Badge, the first talk with the owner shows her introduction and the Berry question, then opens a shop with the 14 Berries at ¥20 each.
+  - [ ] Leaving and coming back, she stands at the counter and opens the shop directly.
   - [ ] Bought Berries go to the Berries pocket and can be used (e.g. an EV-reducing Berry lowers EVs).
 - [ ] **Route 113 Glass Workshop** — in-game testing pending.
   - [ ] The menu lists the five flutes and EXIT only.
