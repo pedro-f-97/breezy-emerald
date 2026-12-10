@@ -734,6 +734,32 @@ encounter rate 20, all day, no night table), Lv. 7–9 (Rustboro Pond is
   Purrloin, Grimer, Glameow) are left for Mauville City (not yet
   implemented).
 
+### Deep Petalburg Woods night table (Implemented – Untested)
+
+New night table `gDeepPetalburgWoods_Night` (tall grass, `land_mons`,
+encounter rate 20, used from 19:00 to 06:00; the day table
+`gDeepPetalburgWoods` is unchanged). Fishing has no night table, so the
+pond uses the day fishing table at night. Every slot is Lv. 13–16, the
+level range of the day table.
+
+| Species | Rate | Slots |
+|---|---|---|
+| Spinarak | 30% | 20% + 10% |
+| Phantump | 20% | 20% |
+| Venipede | 20% | 10% + 10% |
+| Pumpkaboo | 19% | 10% + 5% + 4% |
+| Carnivine | 11% | 5% + 4% + 1% + 1% |
+
+- **Phantump**, **Pumpkaboo** and **Carnivine** were not found in Hoenn
+  before and appear only here, only at night. Beedrill does not appear
+  at night.
+- Pumpkaboo is always the Average size (`SPECIES_PUMPKABOO`); the other
+  sizes are not obtainable in the wild (wild Pumpkaboo sizes are not
+  randomized).
+- Evolutions: Phantump → Trevenant and Pumpkaboo → Gourgeist (same
+  size) at level 36, or by trade (see "Trade evolutions → level 36");
+  Carnivine does not evolve.
+
 ### Current tables of the changed locations
 
 | Location | Period | Table (levels) | Note |
@@ -753,7 +779,8 @@ encounter rate 20, all day, no night table), Lv. 7–9 (Rustboro Pond is
 | Old Rod, Route 115 | All day | Tentacool 70%, Remoraid 30% (Lv. 5–10) | |
 | Fishing, Deep Petalburg Woods (new) | All day | Old Rod: Magikarp 100%. Good Rod: Magikarp 60%, Basculin Red-Striped 37%, Blue-Striped 3%. Super Rod: Basculin Red-Striped 40%, Blue-Striped 40%, Magikarp 15%, Gyarados 5% | `gDeepPetalburgWoods` |
 | Petalburg Woods | All day | Wurmple 30%, Caterpie 20%, Sewaddle 20%, Combee 20%, Silcoon 5%, Cascoon 5% (Lv. 5–7) | |
-| Deep Petalburg Woods (new) | All day | Venipede 45%, Spinarak 45%, Beedrill 10% (Lv. 13–16) | `gDeepPetalburgWoods` |
+| Deep Petalburg Woods (new) | Day | Venipede 45%, Spinarak 45%, Beedrill 10% (Lv. 13–16) | `gDeepPetalburgWoods` |
+| Deep Petalburg Woods | Night (new) | Spinarak 30%, Phantump 20%, Venipede 20%, Pumpkaboo 19%, Carnivine 11% (Lv. 13–16) | `gDeepPetalburgWoods_Night` |
 | Rock Smash, Petalburg Woods (new) | All day | Dwebble 100% (Lv. 18–22) | |
 | Route 116 | All day | Shinx 30%, Buneary 30%, Electrike 20%, Bunnelby 18%, Eevee 2% (Lv. 8–11) | |
 | Rusturf Tunnel | All day | Whismur 70%, Noibat 30% (Lv. 9–12) | |

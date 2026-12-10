@@ -963,7 +963,11 @@ region map section and name popup shared with Petalburg Woods
   (the pond is surfable from its shore) and Dive.
 - **Wild encounters** (Implemented – Untested): tall grass table
   `gDeepPetalburgWoods`, Venipede 45%, Spinarak 45%, Beedrill 10%
-  (Lv. 13–16); see "Third pass" in `pokemon.md`. Fishing in the pond:
+  (Lv. 13–16); see "Third pass" in `pokemon.md`. At night (19:00–06:00,
+  Implemented – Untested) the grass uses `gDeepPetalburgWoods_Night`:
+  Spinarak 30%, Phantump 20%, Venipede 20%, Pumpkaboo 19%, Carnivine
+  11% (Lv. 13–16; no Beedrill); see "Deep Petalburg Woods night table"
+  in `pokemon.md`. Fishing in the pond:
   Old Rod Magikarp only; Good and Super Rod Basculin (Red- and
   Blue-Striped), Magikarp and Gyarados (see "Old Rod (first fishing pass)" in
   `pokemon.md`). Not yet implemented:

@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Pokémon — Added (Deep Petalburg Woods at night)
+
+- New night table for the Deep Petalburg Woods grass: Spinarak 30%,
+  Phantump 20%, Venipede 20%, Pumpkaboo 19%, Carnivine 11% (Lv. 13–16;
+  no Beedrill at night). Phantump, Pumpkaboo and Carnivine are new to Hoenn and
+  appear only there at night. See `pokemon.md`.
+
 ### Gameplay — Added (Continue screen)
 
 - With a saved game, the main menu shows a new continue screen with the

@@ -223,6 +223,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.
   - [ ] Without the rod from Petalburg, the Route 118 (or Mossdeep) fisherman gives the FISHING ROD first, then the bait; the Petalburg fisherman afterwards only asks how the fishing is.
   - [ ] The texts fit the boxes; the FISHING ROD works from SELECT and the registered item list.
+- [ ] **Deep Petalburg Woods night table** — in-game testing pending (play between 19:00 and 06:00 by the game clock).
+  - [ ] At night, the tall grass gives Spinarak, Phantump, Venipede, Pumpkaboo and Carnivine (Lv. 13–16), never Beedrill; Phantump, Pumpkaboo and Carnivine never appear by day.
+  - [ ] By day the table is unchanged (Venipede, Spinarak, Beedrill); fishing in the pond is the same by day and at night.
+  - [ ] The DexNav and the Pokédex area screen show the new species in Deep Petalburg Woods at night.
 - [ ] **Continue screen** — in-game testing pending.
   - [ ] With a saved game, the title screen opens the continue screen (fade from white); the classic menu does not flash first.
   - [ ] Brendan save: Brendan mugshot and blue panels; May save: May mugshot and red panels.
@@ -342,14 +346,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Entering the room for the first time shows no clock screen; the player can go straight back downstairs without being sent back up.
   - ✅ Going downstairs starts the Petalburg Gym TV report; the movers' Vigoroth and boxes are gone.
   - ✅ Checking the wall clock in the room shows the emulator's current time.
-  - ✅ The overworld tint and night tables follow the emulator's clock (for example, Route 101 at 21:00 shows night tables).
+  - ✅ The overworld tint and night tables follow the emulator's clock (for example, Route 101 at 21:00 showed its night table, since removed).
   - ✅ Time-based events work: a planted berry grows over time; daily events change on the next day.
-- ✅ **Time-of-day wild encounters (two periods)** — tested in-game (2026-12-10). Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
+- ✅ **Time-of-day wild encounters (two periods)** — tested in-game (2026-12-10). Night tables exist for grass on Route 121 and in Deep Petalburg Woods and for grass and surfing in Meteor Falls (the Route 101 and 102 night tables were removed after this test); other tables use the day table at night.
   - ✅ During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
   - ✅ Fishing, surfing and Rock Smash still find Pokémon at night.
   - ✅ The DexNav shows the map's species both during the day and at night.
   - ✅ The Pokédex area screen shows the same areas for every time-of-day label.
-  - ✅ Night tables: on Routes 101 and 102, Poochyena is clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00.
+  - ✅ Night tables: on Routes 101 and 102, Poochyena was clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00 (checked while those night tables existed; they were removed later).
   - ✅ Meteor Falls: Solrock appears from 06:00 to 19:00 and Lunatone from 19:00 to 06:00 (grass and surfing).
 - ✅ **DexNav — rare level bonus +5** (`DEXNAV_RARE_LEVEL_BONUS = 5`) — tested in-game (2026-12-10).
   - ✅ DexNav Pokémon are usually at the map's encounter level (e.g. Rustboro Pond Taillow: 4–6); occasionally one is up to 5 levels higher (e.g. Taillow at 9–11), and never 10 levels higher (no level-16 Taillow on Rustboro Pond with a short chain).
