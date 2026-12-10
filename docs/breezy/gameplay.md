@@ -460,6 +460,15 @@ is actually being developed or modified.
     (`gPocketNamesStringsTable`, `src/strings.c`), also used in the
     "put away in the … POCKET" message. The debug "give all items" option
     also fills the Medicine pocket (`src/debug.c`).
+  - Item scripts: the pocket name used by `giveitem`, `finditem`,
+    hidden items and `putitemaway` comes from `STDSTRING_MEDICINE`
+    ("MEDICINE", `include/constants/script_menu.h`,
+    `src/data/script_menu.h`), with a `POCKET_MEDICINE` case in both
+    pocket switches of `data/scripts/obtain_item.inc`. Without it, a
+    Medicine item ended the script early (no message; Poké Balls on the
+    ground and hidden items were not picked up). The Lilycove Department
+    Store rooftop vending machines (Fresh Water, Soda Pop, Lemonade) also
+    name the MEDICINE pocket.
   - Not changed: the external-tool fields in `src/rom_header_gf.c` (no
     field for the new pocket; `bagCountItems` now reads 110), the PC
     item storage (50) and the Battle Pyramid bag.

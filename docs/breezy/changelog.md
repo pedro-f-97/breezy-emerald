@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Fixed (Medicine pocket item scripts)
+
+- Getting a Medicine item from an NPC (`giveitem`), an item ball
+  (`finditem`), a hidden item or `putitemaway` no longer ends the script
+  early: `data/scripts/obtain_item.inc` now has a `POCKET_MEDICINE` case
+  and the new `STDSTRING_MEDICINE` pocket name. The Lilycove rooftop
+  vending machines now say the drinks go to the MEDICINE pocket.
+
 ### Trainers — Modified (AI levels)
 
 - Every trainer now uses one of four AI levels (none omniscient):

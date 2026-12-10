@@ -177,6 +177,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The Bag shows the MEDICINE pocket between ITEMS and POKé BALLS, with the Items pocket picture; ←/→ go through all six pockets in order.
   - [ ] Potions, status healers, Revives, Ethers, vitamins and Rare Candy go to MEDICINE when picked up or bought, and the message says "MEDICINE POCKET"; Repels, X items and held items stay in ITEMS.
   - [ ] MEDICINE is sorted by type and offers Use, Give and Toss; using a Potion on a Pokémon from the field works.
+  - [ ] An NPC giving a Medicine item (`giveitem`) shows the fanfare and the "put the … in the MEDICINE POCKET" message, and the rest of the NPC's script continues.
+  - [ ] An item ball with a Medicine item (e.g. a Potion) is picked up and disappears; a hidden Medicine item is picked up and does not come back.
+  - [ ] The Lilycove Department Store rooftop vending machines say the drink went to the MEDICINE POCKET.
   - [ ] In battle, items from MEDICINE can be used (e.g. a Potion, Full Heal).
   - [ ] Selling from MEDICINE in a Poké Mart and depositing into the PC work.
 - [ ] **Auto-run option and running indoors** — in-game testing pending.
