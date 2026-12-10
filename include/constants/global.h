@@ -273,4 +273,10 @@ enum Connection
 #include "config/test.h"
 #endif
 
+// Breezy Emerald: key items registered for the SELECT button (src/registered_items.c)
+#define REGISTERED_ITEMS_MAX            10
+#define REGISTERED_ITEM_SHORTCUT_L      0 // SELECT + L
+#define REGISTERED_ITEM_SHORTCUT_R      1 // SELECT + R
+#define REGISTERED_ITEM_SHORTCUT_COUNT  2
+
 #endif // GUARD_CONSTANTS_GLOBAL_H

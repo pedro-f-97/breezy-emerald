@@ -30,6 +30,7 @@ Status values follow the definitions in `roadmap.md`.
 | No Extra Save Confirmation | Saving over your own game no longer asks a second time; the warning before overwriting a different game file stays | Implemented – Untested |
 | Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Untested |
 | Single Bike with Two Modes | Rydel gives one BIKE with a Mach mode and an Acro mode; L switches modes while riding (also with L=A); the last mode is remembered | Implemented – Untested |
+| Registered Item List | Up to 10 key items can be registered; SELECT uses the only one or opens a list of them, SELECT + L and SELECT + R use the two items given a shortcut in that list | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
@@ -297,6 +298,49 @@ is actually being developed or modified.
     only when entering in Mach mode, as with the Mach Bike before; NPC lines that mention the MACH
     BIKE or ACRO BIKE (Route 110, Jagged Pass, a Match Call text) are
     unchanged.
+  - SELECT + L is the registered item shortcut (see "Registered item
+    list" below): while SELECT is held, L does not switch the mode.
+
+- **Registered item list** (Implemented – Untested): replaces the single
+  key item registered for SELECT with a list of up to 10 key items
+  (`src/registered_items.c`, `include/registered_items.h`). Original
+  implementation for this project, based on the idea of the Team Aqua's
+  Hideout "register items in a list menu" feature (no code copied).
+  - Registering: REGISTER in the Key Items pocket adds the item to the
+    list; DESELECT removes it (and its shortcut). Every registered item
+    shows the SELECT icon in the Bag. With 10 items registered, REGISTER
+    shows "No more items can be registered. Deselect an item first."
+    (`ItemMenu_Register()`, `src/item_menu.c`). Items no longer in the
+    Bag are dropped from the list automatically.
+  - SELECT in the overworld acts when the button is released: with no
+    item registered, the usual "An item in the BAG can be registered to
+    SELECT" message; with one item, the item is used at once; with two or
+    more, a list of them opens at the top right of the screen.
+  - The list: shows up to 6 items at once (scroll arrows above that) and
+    a hint line at the bottom ("A USE, L R SHORTCUT, START MOVE, B
+    EXIT"). A uses the highlighted item; L or R gives it the SELECT + L
+    or SELECT + R shortcut (pressing the same button again removes it;
+    each item has at most one shortcut and each shortcut one item), and
+    the L or R icon is shown next to the item; START picks the item up
+    (name shown in blue) and A or START drops it in the highlighted
+    position, B cancels the move; B or SELECT closes the list. The order
+    is kept.
+  - Shortcuts: holding SELECT and pressing L or R uses the item with
+    that shortcut; with no item assigned, a failure sound plays. Releasing
+    SELECT after a shortcut does not open the list. While SELECT is held,
+    R does not start a DexNav search and L does not switch the Bike mode
+    or act as A (L=A button mode); in the list, L only acts as A with a
+    real A press.
+  - Not usable where the original registered item was not (Union Room,
+    Battle Pyramid, Battle Pike, multi partner room).
+  - Save data: the list and the two shortcuts are stored in SaveBlock3
+    (`registeredItems[10]`, `registeredItemShortcuts[2]`, at the end of
+    the block). The old `registeredItem` field in SaveBlock1 is no longer
+    used (renamed `registeredItemUnused`), so an item registered in an
+    older save must be registered again. Loading an older save has not
+    been tested; a new game is recommended.
+  - The `SwapRegisteredBike` special now swaps the Mach and Acro Bikes in
+    the list and the shortcuts (not used by any script).
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

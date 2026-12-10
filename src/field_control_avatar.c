@@ -27,6 +27,7 @@
 #include "metatile_behavior.h"
 #include "overworld.h"
 #include "pokemon.h"
+#include "registered_items.h"
 #include "safari_zone.h"
 #include "script.h"
 #include "secret_base.h"
@@ -100,7 +101,44 @@ void FieldClearPlayerInput(struct FieldInput *input)
     input->input_field_1_1 = FALSE;
     input->input_field_1_2 = FALSE;
     input->input_field_1_3 = FALSE;
+    input->pressedSelectL = FALSE;
+    input->pressedSelectR = FALSE;
     input->dpadDirection = 0;
+}
+
+// Breezy Emerald: SELECT acts when released, so that SELECT + L / SELECT + R can
+// use the registered item shortcuts (src/registered_items.c).
+enum
+{
+    SELECT_STATE_NONE,
+    SELECT_STATE_HELD,      // SELECT is held, no shortcut used yet
+    SELECT_STATE_SHORTCUT,  // a shortcut was used while SELECT was held
+};
+
+static EWRAM_DATA u8 sSelectState = SELECT_STATE_NONE;
+static EWRAM_DATA u8 sPendingShortcut = 0; // 0, or the shortcut + 1
+static EWRAM_DATA u32 sSelectLastFrame = 0;
+
+static void UpdateSelectButtonState(u16 newKeys, u16 heldKeys)
+{
+    // Forget a SELECT press if the field input was interrupted (scripts, menus, other screens)
+    if (ArePlayerFieldControlsLocked() || gMain.vblankCounter1 != sSelectLastFrame + 1)
+    {
+        sSelectState = SELECT_STATE_NONE;
+        sPendingShortcut = 0;
+    }
+    sSelectLastFrame = gMain.vblankCounter1;
+
+    if (newKeys & SELECT_BUTTON)
+        sSelectState = SELECT_STATE_HELD;
+    if (sSelectState != SELECT_STATE_NONE && (heldKeys & SELECT_BUTTON))
+    {
+        // With L=A, L also counts as A
+        if ((newKeys & L_BUTTON) && !(gMain.newKeysRaw & A_BUTTON))
+            sPendingShortcut = REGISTERED_ITEM_SHORTCUT_L + 1;
+        else if (newKeys & R_BUTTON)
+            sPendingShortcut = REGISTERED_ITEM_SHORTCUT_R + 1;
+    }
 }
 
 void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
@@ -109,23 +147,41 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
     u8 runningState = gPlayerAvatar.runningState;
     bool8 forcedMove = MetatileBehavior_IsForcedMovementTile(GetPlayerCurMetatileBehavior(runningState));
 
+    UpdateSelectButtonState(newKeys, heldKeys);
+
     if ((tileTransitionState == T_TILE_CENTER && forcedMove == FALSE) || tileTransitionState == T_NOT_MOVING)
     {
         if (GetPlayerSpeed() != PLAYER_SPEED_FASTEST)
         {
             if (newKeys & START_BUTTON)
                 input->pressedStartButton = TRUE;
-            if (newKeys & SELECT_BUTTON)
-                input->pressedSelectButton = TRUE;
+            // Breezy Emerald: registered item shortcuts and SELECT on release
+            if (sPendingShortcut != 0)
+            {
+                if (sPendingShortcut - 1 == REGISTERED_ITEM_SHORTCUT_L)
+                    input->pressedSelectL = TRUE;
+                else
+                    input->pressedSelectR = TRUE;
+                sPendingShortcut = 0;
+                sSelectState = SELECT_STATE_SHORTCUT;
+            }
+            else if (sSelectState != SELECT_STATE_NONE && !(heldKeys & SELECT_BUTTON))
+            {
+                if (sSelectState == SELECT_STATE_HELD)
+                    input->pressedSelectButton = TRUE;
+                sSelectState = SELECT_STATE_NONE;
+            }
             if (newKeys & A_BUTTON)
                 input->pressedAButton = TRUE;
-            // Breezy Emerald: with L=A, L switches the Bike mode while riding instead of acting as A
+            // Breezy Emerald: with L=A, L switches the Bike mode while riding instead of acting as A,
+            // and does nothing else while SELECT is held (SELECT + L shortcut)
             if (input->pressedAButton && (newKeys & L_BUTTON) && !(gMain.newKeysRaw & A_BUTTON)
-             && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
+             && ((heldKeys & SELECT_BUTTON) || TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE)))
                 input->pressedAButton = FALSE;
             if (newKeys & B_BUTTON)
                 input->pressedBButton = TRUE;
-            if (newKeys & R_BUTTON)
+            // Breezy Emerald: R is the SELECT + R shortcut while SELECT is held
+            if ((newKeys & R_BUTTON) && !(heldKeys & SELECT_BUTTON))
                 input->pressedRButton = TRUE;
         }
 
@@ -243,7 +299,12 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     if (input->tookStep && TryFindHiddenPokemon())
         return TRUE;
 
-    if (input->pressedSelectButton && UseRegisteredKeyItemOnField() == TRUE)
+    // Breezy Emerald: registered item list and shortcuts (src/registered_items.c)
+    if (input->pressedSelectButton && UseSelectButtonOnField() == TRUE)
+        return TRUE;
+    if (input->pressedSelectL && UseRegisteredItemShortcutOnField(REGISTERED_ITEM_SHORTCUT_L) == TRUE)
+        return TRUE;
+    if (input->pressedSelectR && UseRegisteredItemShortcutOnField(REGISTERED_ITEM_SHORTCUT_R) == TRUE)
         return TRUE;
 
     if (input->pressedRButton && TryStartDexNavSearch())

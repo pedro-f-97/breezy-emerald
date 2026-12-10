@@ -508,16 +508,24 @@ void CompactPCItems(void)
     BagPocket_CompactItems(&dummyPocket);
 }
 
+// Breezy Emerald: swaps the Mach and Acro Bikes in the registered item list and shortcuts
 void SwapRegisteredBike(void)
 {
-    switch (gSaveBlock1Ptr->registeredItem)
+    u32 i;
+
+    for (i = 0; i < REGISTERED_ITEMS_MAX; i++)
     {
-    case ITEM_MACH_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_ACRO_BIKE;
-        break;
-    case ITEM_ACRO_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_MACH_BIKE;
-        break;
+        if (gSaveBlock3Ptr->registeredItems[i] == ITEM_MACH_BIKE)
+            gSaveBlock3Ptr->registeredItems[i] = ITEM_ACRO_BIKE;
+        else if (gSaveBlock3Ptr->registeredItems[i] == ITEM_ACRO_BIKE)
+            gSaveBlock3Ptr->registeredItems[i] = ITEM_MACH_BIKE;
+    }
+    for (i = 0; i < REGISTERED_ITEM_SHORTCUT_COUNT; i++)
+    {
+        if (gSaveBlock3Ptr->registeredItemShortcuts[i] == ITEM_MACH_BIKE)
+            gSaveBlock3Ptr->registeredItemShortcuts[i] = ITEM_ACRO_BIKE;
+        else if (gSaveBlock3Ptr->registeredItemShortcuts[i] == ITEM_ACRO_BIKE)
+            gSaveBlock3Ptr->registeredItemShortcuts[i] = ITEM_MACH_BIKE;
     }
 }
 

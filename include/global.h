@@ -308,6 +308,9 @@ struct SaveBlock3
     struct PokeblockFeeder pokeblockFeeders[NUM_POKEBLOCK_FEEDERS];
 #endif // !OW_DISABLE_POKEFEEDERS
 #endif // OW_ALLOW_SAFARI_SAVING
+    // Breezy Emerald: kept at the end so the fields above keep their place in existing saves
+    u16 registeredItems[REGISTERED_ITEMS_MAX]; // Breezy Emerald: key items registered for SELECT (src/registered_items.c)
+    u16 registeredItemShortcuts[REGISTERED_ITEM_SHORTCUT_COUNT]; // Breezy Emerald: items used with SELECT + L / SELECT + R
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;
@@ -1121,7 +1124,7 @@ struct SaveBlock1
     /*0x238*/ struct Pokemon playerParty[PARTY_SIZE];
     /*0x490*/ u32 money;
     /*0x494*/ u16 coins;
-    /*0x496*/ u16 registeredItem; // registered for use with SELECT button
+    /*0x496*/ u16 registeredItemUnused; // Breezy Emerald: was registeredItem, replaced by registeredItems in SaveBlock3
     /*0x498*/ struct ItemSlot pcItems[PC_ITEMS_COUNT];
     /*0x560 -> 0x848 is bag storage*/
     /*0x560*/ struct Bag bag;

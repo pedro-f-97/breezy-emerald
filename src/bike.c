@@ -163,12 +163,13 @@ static const struct BikeHistoryInputInfo sAcroBikeTricksList[] =
 // Breezy Emerald: the single Bike has a Mach mode and an Acro mode, switched with L.
 // The switch is only allowed while stopped or riding normally, never in the middle
 // of an Acro trick or on tiles that need a specific mode.
-static bool32 TrySwitchBikeMode(u16 newKeys)
+static bool32 TrySwitchBikeMode(u16 newKeys, u16 heldKeys)
 {
     s16 x, y;
     u8 behavior;
 
-    if (IS_FRLG || !(newKeys & L_BUTTON))
+    // SELECT + L is a registered item shortcut (src/registered_items.c)
+    if (IS_FRLG || !(newKeys & L_BUTTON) || (heldKeys & SELECT_BUTTON))
         return FALSE;
     if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
         return FALSE;
@@ -204,7 +205,7 @@ static bool32 TrySwitchBikeMode(u16 newKeys)
 
 void MovePlayerOnBike(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
-    if (TrySwitchBikeMode(newKeys))
+    if (TrySwitchBikeMode(newKeys, heldKeys))
         return;
     if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
         MovePlayerOnStandardBike(direction, newKeys, heldKeys);

@@ -1,6 +1,7 @@
 #include "global.h"
 #include "clock.h"
 #include "new_game.h"
+#include "registered_items.h"
 #include "random.h"
 #include "clock.h"
 #include "pokemon.h"
@@ -200,7 +201,7 @@ void NewGameInitData(void)
     ZeroPlayerPartyMons();
     ResetPokemonStorageSystem();
     DeactivateAllRoamers();
-    gSaveBlock1Ptr->registeredItem = ITEM_NONE;
+    ClearRegisteredItems(); // Breezy Emerald: registered items list and SELECT shortcuts
     ClearBag();
     NewGameInitPCItems();
     ClearPokeblocks();

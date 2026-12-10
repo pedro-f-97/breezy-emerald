@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (Registered item list)
+
+- Up to 10 key items can be registered. SELECT uses the only registered
+  item or opens a list of them; in the list, L and R assign the
+  SELECT + L and SELECT + R shortcuts and START changes the order. While
+  SELECT is held, L no longer switches the Bike mode and R no longer
+  starts a DexNav search. Stored in SaveBlock3; a registered item from an
+  older save must be registered again.
+
 ### World — Modified (Poké Marts)
 
 - City Poké Marts sell a common stock unlocked by the number of badges

@@ -208,6 +208,17 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **Registered item list** (new game recommended) — in-game testing pending.
+  - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
+  - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).
+  - [ ] SELECT with two or more items opens the list at the top right with the hint line at the bottom; long item names fit; with more than 6 items the scroll arrows appear and scrolling works.
+  - [ ] In the list: A uses the item (BIKE, rods, Itemfinder/Dowsing, etc.); B and SELECT close it and the player can move again; NPCs do not move while it is open.
+  - [ ] L and R mark the highlighted item with the L/R icon; pressing again removes it; giving L to another item moves the L icon; an item cannot have both.
+  - [ ] START picks an item up (blue name), A or START drops it in the new place, B cancels; the order is kept after closing and after saving and reloading.
+  - [ ] Holding SELECT and pressing L or R uses the shortcut item (on foot, on the BIKE, while surfing); with no shortcut, the failure sound plays; releasing SELECT afterwards does not open the list.
+  - [ ] While SELECT is held, R does not start a DexNav search and L does not switch the Bike mode; with BUTTON MODE L=A, SELECT + L does not talk to NPCs, and in the list L does not use the item.
+  - [ ] Tossing or losing a registered item removes it from the list and its shortcut.
+  - [ ] SELECT does nothing unexpected in the Union Room, Battle Pyramid and Battle Pike.
 - [ ] **Single Bike with two modes** — in-game testing pending.
   - [ ] Rydel: answering YES gives the BIKE after his "ridiculously far" lines; answering NO, he jokes that the filthy shoes give it away and gives the BIKE anyway; then he explains both modes and L. Talking to him again gives the reminder line. The texts fit the box.
   - [ ] The BIKE is in Key Items with the new description; it can be registered to SELECT and used from there.
