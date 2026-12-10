@@ -44,10 +44,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
-- [ ] **DexNav EV yield** — in-game testing pending.
-  - [ ] The info panel label reads "EV YIELD" and looks like the other labels (the "SPECIES" label is unchanged).
-  - [ ] A seen species shows its EV yield (e.g. Zigzagoon "1 Spe", Machop "1 Atk"); an unseen one shows "--------".
-  - [ ] A three-stat yield (e.g. Kingdra or Infernape, if seen) fits the box (narrower font).
+- ✅ **DexNav EV yield** — tested in-game (2026-12-10).
+  - ✅ The info panel label reads "EV YIELD" and looks like the other labels (the "SPECIES" label is unchanged).
+  - ✅ A seen species shows its EV yield (e.g. Zigzagoon "1 Spe", Machop "1 Atk"); an unseen one shows "--------".
+  - ✅ A three-stat yield (e.g. Kingdra or Infernape, if seen) fits the box (narrower font).
 
 - [ ] **Route 116 and Rusturf Tunnel trainers** — in-game testing pending.
   - [ ] Route 116: Joey (Machop 10, Pidgey 11), Jose (Combee 10, Beautifly 11), Jerry (Ralts 10, Oddish 11), Karen (Whismur 10, Swablu 11), Janice (Jigglypuff 10, Snubbull 11), Clark (Roggenrola 10, Onix 11), Devan (Drilbur 10, Dwebble 11), Johnson (Taillow 10, Noibat 11), Dawson (Skitty 10, Eevee 11 @ Nugget), Sarah (Spritzee 10, Swirlix 11 @ Nugget).
@@ -106,12 +106,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Cycle works for PC/Box Pokémon.
   - ✅ Adversary team sheet still hides IVs/EVs (shows ? / ???).
   - ✅ Info page trainer memo shows the Nature name (e.g. "Adamant nature").
-- [ ] **HM replacement when learning moves** (`P_CAN_FORGET_HIDDEN_MOVE = TRUE`) — in-game testing pending.
+- ✅ **HM replacement when learning moves** (`P_CAN_FORGET_HIDDEN_MOVE = TRUE`) — tested in-game (2026-12-10).
   - ✅ A Pokémon with 4 moves, one of them an HM, learns a move by level-up or TM and the HM can be selected in the forget-move prompt.
   - ✅ The forgotten HM disappears from that Pokémon's field-move menu and can be re-taught with the HM from the bag.
   - ✅ Without the required badge, the HM still does not work in the overworld (for example, Cut on a tree).
   - ✅ Forgetting Surf from the only Pokémon that knows it is allowed, and Surf can be re-taught afterwards.
-  - [ ] Retest after fix: underwater, the only party Pokémon that knows Dive cannot forget it ("HM moves can't be forgotten now."), by level-up, TM or evolution; with two Pokémon that know Dive, one of them can forget it. (Previously ❌: forgetting the last Dive underwater left the player stuck.)
+  - ✅ Retest after fix: underwater, the only party Pokémon that knows Dive cannot forget it ("HM moves can't be forgotten now."), by level-up, TM or evolution; with two Pokémon that know Dive, one of them can forget it. (Previously ❌: forgetting the last Dive underwater left the player stuck.)
 - ✅ **DexNav — START menu** — after receiving the Pokédex in Birch's lab, the DexNav entry appears in the START menu.
 - ✅ **DexNav — map species GUI** — the GUI shows the species seen on the current map.
 - ✅ **DexNav — search with R** — pressing R starts a search and eventually finds the selected species.
@@ -119,16 +119,16 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ The chain count increases correctly.
   - ✅ The chain resets to 0 when changing maps.
 - ✅ **DexNav — species without egg moves** — searching a species without egg moves (e.g. Wurmple, Magnemite or Voltorb) does not crash. (Tested with Wurmple: several searches, HUD showed only Tackle and Shield Dust, caught without problems.)
-- [ ] **DexNav — Hidden Ability gate** — the Hidden Ability only appears for species already caught.
+- ✅ **DexNav — Hidden Ability gate** — the Hidden Ability only appears for species already caught.
   - ✅ The Hidden Ability appears for a species already caught (a Wurmple with Run Away was caught after many searches).
-  - [ ] A species not yet caught never shows the Hidden Ability (hard to confirm given the 8% chance; optional).
-- [ ] **DexNav — generated bonuses** — egg move, IVs and held item are applied to the Pokémon found via DexNav.
+  - ✅ A species not yet caught never shows the Hidden Ability (hard to confirm given the 8% chance; optional).
+- ✅ **DexNav — generated bonuses** — egg move, IVs and held item are applied to the Pokémon found via DexNav.
   - ✅ IV potential stars match the perfect IVs (a 2★ Poochyena had two stats at 31).
-  - [ ] Retest after fix: the egg move never duplicates a move the Pokémon already knows (e.g. Poochyena should not have Leer twice). (Previously ❌: a Poochyena had Leer twice.)
+  - ✅ Retest after fix: the egg move never duplicates a move the Pokémon already knows (e.g. Poochyena should not have Leer twice). (Previously ❌: a Poochyena had Leer twice.)
   - ✅ The held item is applied (a Pokémon shown with a Pecha Berry in the HUD was holding it when caught).
-- [ ] **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
+- ✅ **DexNav — search HUD bonuses** — when close enough, the HUD shows the egg move (`MOVE:`), ability, held item and potential stars when they exist.
   - ✅ The HUD shows the move, the ability, the held item (Pecha Berry) and the potential stars.
-  - [ ] The HUD shows a generated egg move (retest with the duplicate fix build).
+  - ✅ The HUD shows a generated egg move (retest with the duplicate fix build).
 - ✅ **DexNav — search HUD empty bonuses** — when the generated Pokémon has no held item and no potential stars, nothing appears in those spots, and no leftovers from a previous search remain on screen.
   - ✅ A Wurmple with no held item and no stars showed only its move and ability.
   - ✅ No leftovers remain after a previous search that had a held item or stars.
@@ -139,19 +139,19 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ In the DexNav GUI, pressing R on the registered species shows `R TO REGISTER!` in the top bar; afterwards, pressing R in the overworld shows no message and starts no search.
   - ✅ Pressing R on another species (or on the same species again) registers it, plays its cry and the overworld search works as before.
   - ✅ Closing and reopening the DexNav, and saving and reloading, keep the unregistered state.
-- [ ] **Rustboro Pond (Route 104 north split)** (new game recommended) — in-game testing pending.
-  - [ ] Walking south from Rustboro City enters Rustboro Pond: the map name popup shows "RUSTBORO POND" and the view across the border looks as before.
-  - [ ] The Pretty Petal Flower Shop door, and leaving the shop, work; inside, the popup shows "RUSTBORO POND".
-  - [ ] Petalburg Woods: the north exit leads to Rustboro Pond, the south exits to Route 104; entering the woods from each side lands at the right entrance.
-  - [ ] Route 104 ↔ Petalburg City and Route 104 ↔ Route 105 still connect seamlessly.
-  - [ ] Haley, Winston, Gina & Mia and Ivan battle as before; the Chesto Berry woman, the White Herb florist (after the third badge) and the Bullet Seed boy give their items; the berry trees and items are there.
-  - [ ] Haley's and Winston's rematches work (PokéNav), and they show Rustboro Pond as their location.
-  - [ ] Mr. Briney: sailing from his cottage to Dewford and back still works; after returning, the player appears in front of the cottage. The rival on Route 104 appears at the cottage after registering them.
-  - [ ] Grass on Rustboro Pond: Surskit, Oddish, Taillow and Skitty, no Wingull; surfing on the pond: Surskit and Marill; fishing works.
-  - [ ] Grass on Route 104: Taillow, Oddish and Wingull, no Surskit; surfing in the sea: Tentacool and Pelipper.
-  - [ ] The DexNav shows the right species on each map; the Pokédex area screen highlights the Rustboro Pond cell for Surskit and the Route 104 cells for Wingull.
-  - [ ] Region map and PokéNav: the cell next to Rustboro City is "RUSTBORO POND" (landmark: Pretty Petal Flower Shop); the two cells below are "ROUTE 104" (Petalburg Woods, Mr. Briney's Cottage).
-  - [ ] A Pokémon caught on Rustboro Pond shows "RUSTBORO POND" as its met location.
+- ✅ **Rustboro Pond (Route 104 north split)** (new game recommended) — tested in-game (2026-12-10).
+  - ✅ Walking south from Rustboro City enters Rustboro Pond: the map name popup shows "RUSTBORO POND" and the view across the border looks as before.
+  - ✅ The Pretty Petal Flower Shop door, and leaving the shop, work; inside, the popup shows "RUSTBORO POND".
+  - ✅ Petalburg Woods: the north exit leads to Rustboro Pond, the south exits to Route 104; entering the woods from each side lands at the right entrance.
+  - ✅ Route 104 ↔ Petalburg City and Route 104 ↔ Route 105 still connect seamlessly.
+  - ✅ Haley, Winston, Gina & Mia and Ivan battle as before; the Chesto Berry woman, the White Herb florist (after the third badge) and the Bullet Seed boy give their items; the berry trees and items are there.
+  - ✅ Haley's and Winston's rematches work (PokéNav), and they show Rustboro Pond as their location.
+  - ✅ Mr. Briney: sailing from his cottage to Dewford and back still works; after returning, the player appears in front of the cottage. The rival on Route 104 appears at the cottage after registering them.
+  - ✅ Grass on Rustboro Pond: Surskit, Oddish, Taillow and Skitty, no Wingull; surfing on the pond: Surskit and Marill; fishing works.
+  - ✅ Grass on Route 104: Taillow, Oddish and Wingull, no Surskit; surfing in the sea: Tentacool and Pelipper.
+  - ✅ The DexNav shows the right species on each map; the Pokédex area screen highlights the Rustboro Pond cell for Surskit and the Route 104 cells for Wingull.
+  - ✅ Region map and PokéNav: the cell next to Rustboro City is "RUSTBORO POND" (landmark: Pretty Petal Flower Shop); the two cells below are "ROUTE 104" (Petalburg Woods, Mr. Briney's Cottage).
+  - ✅ A Pokémon caught on Rustboro Pond shows "RUSTBORO POND" as its met location.
 - ✅ **Rustboro Pond redesign (experimental)** — tested in-game.
   - ✅ The new layout has no walls, water or grass in the wrong place: everything that looks walkable is walkable, and nothing lets the player walk through trees, rocks or water.
   - ✅ The border with Rustboro City looks right (columns 10–16 of the top row) and walking across it works.
@@ -337,33 +337,33 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Route 103: only Lotad.
   - [ ] Meteor Falls (every room, grass): Solrock from 06:00 to 19:00, Lunatone from 19:00 to 06:00.
   - ✅ The Pokédex area screen shows no area for a species left without a wild source (Shroomish shows the area as unknown).
-- [ ] **No wall clock setting** (new game) — in-game testing pending.
+- ✅ **No wall clock setting** (new game) — tested in-game (2026-12-10).
   - ✅ Mom's line on entering the house no longer mentions the clock.
   - ✅ Entering the room for the first time shows no clock screen; the player can go straight back downstairs without being sent back up.
   - ✅ Going downstairs starts the Petalburg Gym TV report; the movers' Vigoroth and boxes are gone.
   - ✅ Checking the wall clock in the room shows the emulator's current time.
   - ✅ The overworld tint and night tables follow the emulator's clock (for example, Route 101 at 21:00 shows night tables).
-  - [ ] Time-based events work: a planted berry grows over time; daily events change on the next day.
-- [ ] **Time-of-day wild encounters (two periods)** — in-game testing pending. Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
+  - ✅ Time-based events work: a planted berry grows over time; daily events change on the next day.
+- ✅ **Time-of-day wild encounters (two periods)** — tested in-game (2026-12-10). Night tables exist only for grass on Routes 101 and 102 and for grass and surfing in Meteor Falls; other tables use the day table at night.
   - ✅ During the day (06:00–19:00) and at night (19:00–06:00), wild encounters on a route (for example Route 101) still work and use the existing tables.
-  - [ ] Fishing, surfing and Rock Smash still find Pokémon at night.
+  - ✅ Fishing, surfing and Rock Smash still find Pokémon at night.
   - ✅ The DexNav shows the map's species both during the day and at night.
-  - [ ] The Pokédex area screen shows the same areas for every time-of-day label.
+  - ✅ The Pokédex area screen shows the same areas for every time-of-day label.
   - ✅ Night tables: on Routes 101 and 102, Poochyena is clearly more common from 19:00 to 06:00, and Zigzagoon from 06:00 to 19:00.
-  - [ ] Meteor Falls: Solrock appears from 06:00 to 19:00 and Lunatone from 19:00 to 06:00 (grass and surfing).
-- [ ] **DexNav — rare level bonus +5** (`DEXNAV_RARE_LEVEL_BONUS = 5`) — in-game testing pending.
-  - [ ] DexNav Pokémon are usually at the map's encounter level (e.g. Rustboro Pond Taillow: 4–6); occasionally one is up to 5 levels higher (e.g. Taillow at 9–11), and never 10 levels higher (no level-16 Taillow on Rustboro Pond with a short chain).
-- [ ] **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
-- [ ] **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
-- [ ] **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.
-- [ ] **DexNav — running/biking still flees** — running or biking within 4 tiles still shows "The Pokémon got away! Try moving more slowly."
+  - ✅ Meteor Falls: Solrock appears from 06:00 to 19:00 and Lunatone from 19:00 to 06:00 (grass and surfing).
+- ✅ **DexNav — rare level bonus +5** (`DEXNAV_RARE_LEVEL_BONUS = 5`) — tested in-game (2026-12-10).
+  - ✅ DexNav Pokémon are usually at the map's encounter level (e.g. Rustboro Pond Taillow: 4–6); occasionally one is up to 5 levels higher (e.g. Taillow at 9–11), and never 10 levels higher (no level-16 Taillow on Rustboro Pond with a short chain).
+- ✅ **DexNav — no creeping required** (`DEXNAV_REQUIRE_CREEPING = FALSE`) — walking normally (without holding A) up to the Pokémon starts the battle; holding A still makes the player creep.
+- ✅ **DexNav — 60-second timeout** (`DEXNAV_TIMEOUT = 60`) — the Pokémon only gets away after about 60 seconds without reaching it.
+- ✅ **DexNav — no movement in caves/water** (`DEXNAV_MONS_CAN_MOVE = FALSE`) — in a cave and while surfing, the Pokémon stays in place when approached.
+- ✅ **DexNav — running/biking still flees** — running or biking within 4 tiles still shows "The Pokémon got away! Try moving more slowly."
 - ✅ **DexNav — old save compatibility** — an old save loads correctly with the DexNav enabled.
-- [ ] **Overworld poison (Generation IV)** (`OW_POISON_DAMAGE = GEN_4`) — in-game testing pending.
+- ✅ **Overworld poison (Generation IV)** (`OW_POISON_DAMAGE = GEN_4`) — tested in-game (2026-12-10).
   - ✅ A poisoned Pokémon loses 1 HP every 4 steps outside battle, with the screen flash.
   - ✅ At 1 HP, the message "… survived the poisoning. The poison faded away!" appears and the poison is cured.
-  - [ ] The Pokémon does not faint and the player does not white out, even if the whole party is poisoned.
-- [ ] **Easier fishing** (`I_FISHING_MINIGAME = GEN_2`) — after "Oh! A bite!", waiting a few seconds and then pressing A still hooks the Pokémon, with no extra rounds; pressing A during the dots does not cancel fishing.
-- [ ] **Fishing bite chances** (`I_FISHING_CUSTOM_BITE_ODDS = TRUE`) — the Super Rod always gets a bite on a map with fishing encounters; the Old Rod and Good Rod get bites noticeably more often than before (about 1 in 2 and 3 in 4).
+  - ✅ The Pokémon does not faint and the player does not white out, even if the whole party is poisoned.
+- ✅ **Easier fishing** (`I_FISHING_MINIGAME = GEN_2`) — after "Oh! A bite!", waiting a few seconds and then pressing A still hooks the Pokémon, with no extra rounds; pressing A during the dots does not cancel fishing.
+- ✅ **Fishing bite chances** (`I_FISHING_CUSTOM_BITE_ODDS = TRUE`) — the Super Rod always gets a bite on a map with fishing encounters; the Old Rod and Good Rod get bites noticeably more often than before (about 1 in 2 and 3 in 4).
 - [ ] **Summary-screen Move Reminder disabled** (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE`) — the moves page of the summary screen no longer shows the option to relearn moves; the Fallarbor Move Reminder still works.
 - [ ] **Move Reminder price** (Fallarbor Town) — in-game testing pending.
   - [ ] The NPC introduces himself as MOVE REMINDER and asks for ¥500, with the money box visible.
@@ -378,58 +378,58 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Cancelling the Pokémon selection, or choosing a Pokémon that cannot learn the move, does not remove money.
   - [ ] The same tutor can teach the move again to another Pokémon.
   - [ ] The "This move can be learned only once" prompt no longer appears.
-- [ ] **No Bag in trainer battles** (`B_NO_BAG_AGAINST_TRAINERS = TRUE`) — in-game testing pending.
+- ✅ **No Bag in trainer battles** (`B_NO_BAG_AGAINST_TRAINERS = TRUE`) — tested in-game (2026-12-10).
   - ✅ In a trainer battle, choosing BAG shows "Items can't be used now." and no item is used.
   - ✅ In a wild battle, the Bag works normally (Potions and Poké Balls).
-  - [ ] The restriction still applies after a whiteout and with an old save.
-  - [ ] Items can still be used from the Bag outside battle.
-- [ ] **No trainer bag items** (`B_NO_TRAINER_ITEMS = TRUE`) — a trainer that uses items in vanilla (e.g. a Gym Leader with Hyper Potions or Full Restores) never uses one, even at low HP; held items on their Pokémon (e.g. Sitrus Berry) still activate.
-- [ ] **Mandatory Set battle style** (`B_FORCE_SET_STYLE = TRUE`) — in-game testing pending.
+  - ✅ The restriction still applies after a whiteout and with an old save.
+  - ✅ Items can still be used from the Bag outside battle.
+- ✅ **No trainer bag items** (`B_NO_TRAINER_ITEMS = TRUE`) — a trainer that uses items in vanilla (e.g. a Gym Leader with Hyper Potions or Full Restores) never uses one, even at low HP; held items on their Pokémon (e.g. Sitrus Berry) still activate.
+- ✅ **Mandatory Set battle style** (`B_FORCE_SET_STYLE = TRUE`) — tested in-game (2026-12-10).
   - ✅ When an opposing trainer's Pokémon faints, the game does not ask "Will you change Pokémon?".
   - ✅ In the Options menu, BATTLE STYLE shows SET and pressing left/right does not change it.
-  - [ ] An old save that had SHIFT selected also battles in Set style.
+  - ✅ An old save that had SHIFT selected also battles in Set style.
 - [ ] **Trade evolutions at level 36** (`P_TRADE_EVO_LEVEL = 36`) — a Kadabra (or another species from the table in `pokemon.md`) evolves when it reaches level 36, and the Pokédex/summary shows no errors; a Graveler at level 35 does not evolve.
-- [ ] **Hidden items made visible** — in-game testing pending.
+- ✅ **Hidden items made visible** — tested in-game (2026-12-10).
   - ✅ Former hidden items appear on the ground (e.g. Route 104: Super Potion, Poké Ball and Potion) and can be picked up.
-  - [ ] An item already picked up in an old save does not reappear.
-  - [ ] Abandoned Ship hidden rooms: keys are visible and the doors still open after picking them up.
-  - [ ] Route 116: the Black Glasses can be picked up and the NPC who lost them reacts as before.
-  - [ ] Underwater items (underwater Routes 124, 126, 127 and 128) can be picked up while diving.
-  - [ ] No path is permanently blocked (spots listed in `world.md`).
+  - ✅ An item already picked up in an old save does not reappear.
+  - ✅ Abandoned Ship hidden rooms: keys are visible and the doors still open after picking them up.
+  - ✅ Route 116: the Black Glasses can be picked up and the NPC who lost them reacts as before.
+  - ✅ Underwater items (underwater Routes 124, 126, 127 and 128) can be picked up while diving.
+  - ✅ No path is permanently blocked (spots listed in `world.md`).
 - [ ] **Ground items back to the item ball sprite** (bag sprite reverted) — in-game testing pending.
   - [ ] A non-ball item on the ground (e.g. Route 104 Potion) shows the item ball sprite again and can be picked up.
   - [ ] The Route 101 intro with Birch's bag still shows the bag.
-- [ ] **Route 101 map changes and Birch rescue scene** (new game required) — in-game testing pending.
-  - [ ] The five new small trees ((4, 10), (10, 7), (11, 14), (19, 11), (7, 16), two tiles each) look right and cannot be walked through; the redrawn tiles around them show no wrong graphics.
-  - [ ] The west side of the northern tall grass is closed; the ledge at (6–10, 6) can still be jumped south; Oldale Town can still be reached.
-  - [ ] Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
-  - [ ] Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
-  - [ ] They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
-- [ ] **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — in-game testing pending.
-  - [ ] The cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees, rocks and the cliff cannot be walked through.
+- ✅ **Route 101 map changes and Birch rescue scene** (new game required) — tested in-game (2026-12-10).
+  - ✅ The five new small trees ((4, 10), (10, 7), (11, 14), (19, 11), (7, 16), two tiles each) look right and cannot be walked through; the redrawn tiles around them show no wrong graphics.
+  - ✅ The west side of the northern tall grass is closed; the ledge at (6–10, 6) can still be jumped south; Oldale Town can still be reached.
+  - ✅ Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
+  - ✅ Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
+  - ✅ They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
+- [ ] **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — tested in-game: wrong collisions, to be fixed.
+  - ❌ The cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees, rocks and the cliff cannot be walked through. Wrong collisions found in testing (exact tiles not yet recorded); to be fixed in Porymap and retested.
   - [ ] Full Heal at (22, 41) can be picked up once (from (21, 41) or (22, 42)); the Heart Scale (16, 30) and Antidote (16, 38) still work.
   - [ ] Billy (30, 34) faces left and spots the player at (29, 34) or (28, 34).
   - [ ] The grassy area south of the cliff can be reached through the corridor at x 32–33 and gives wild encounters.
   - [ ] The Rock Smash rocks at (14, 28), (14, 31), (18, 39) and (20, 40) show correctly and can be smashed later.
   - [ ] The girl at (16, 36) faces left and can be talked to.
-- [ ] **Petalburg City map changes** — in-game testing pending.
-  - [ ] The Poké Mart stands to the right of the Pokémon Center; entering at (25, 16) leads into the Mart and leaving the Mart comes back out at (25, 16); both Mart signs (26, 16) and (27, 16) can be read.
-  - [ ] The old Mart site, the strip east of the pond and the new hedges look right (no wrong tiles); hedges cannot be walked through.
-  - [ ] Wally's first battle, Scott's scene and the walk to Wally's house after Norman's Gym still play correctly.
-  - [ ] Flying to Petalburg City lands in front of the Pokémon Center; the town connects to Route 104 and Route 102 as before.
-- [ ] **Route 102 map changes and new items** (new save recommended: new item flags) — in-game testing pending.
-  - [ ] The new pond, tall grass, ledges and trees look right; trees cannot be walked through; the ledges at x 16–19, y 6 and x 25–30, y 8 jump south and those at x 18 and x 28 jump east, and none can be climbed back.
-  - [ ] The route can be crossed between Oldale Town and Petalburg City both ways.
-  - [ ] Calvin (35, 8), Rick (25, 12), Tiana (13, 6) and Allen (25, 9) stand on the right tiles, face the right way and spot the player; the Little Boy is at (19, 9).
-  - [ ] Stepping on (25, 10) or (25, 11) with two or more usable Pokémon starts a double battle against Allen and Rick; with one usable Pokémon they battle one at a time.
-  - [ ] Poké Ball at (30, 7) and Potion at (27, 15) can be picked up once each and do not come back; the old Potion at (11, 15) still works.
-  - [ ] Surfing and fishing on the new pond use the Route 102 tables (after getting Surf / a rod).
-- [ ] **Route 103 map changes, west part** — in-game testing pending.
-  - [ ] The new tall grass, the row of small trees at (14–19, 5–6), the rocks at (20–21, 6–7) and (19–20, 11–12) and the small trees at (23, 12), (4, 14) and (6–7, 19–21) look right and the trees and rocks cannot be walked through.
-  - [ ] The new tall grass gives wild encounters from the Route 103 grass table.
-  - [ ] The ledge on row 5 (x 6–13) can be jumped south and not climbed north.
-  - [ ] Walking between Route 103 and Oldale Town on each column x 8–11 works both ways; the path lines up with Oldale Town's path with no tree in the way.
-  - [ ] Rival battle at (10, 3): talking to the rival from each side, the rival walks off, jumps the ledge and leaves without walking through trees.
+- ✅ **Petalburg City map changes** — tested in-game (2026-12-10).
+  - ✅ The Poké Mart stands to the right of the Pokémon Center; entering at (25, 16) leads into the Mart and leaving the Mart comes back out at (25, 16); both Mart signs (26, 16) and (27, 16) can be read.
+  - ✅ The old Mart site, the strip east of the pond and the new hedges look right (no wrong tiles); hedges cannot be walked through.
+  - ✅ Wally's first battle, Scott's scene and the walk to Wally's house after Norman's Gym still play correctly.
+  - ✅ Flying to Petalburg City lands in front of the Pokémon Center; the town connects to Route 104 and Route 102 as before.
+- ✅ **Route 102 map changes and new items** (new save recommended: new item flags) — tested in-game (2026-12-10).
+  - ✅ The new pond, tall grass, ledges and trees look right; trees cannot be walked through; the ledges at x 16–19, y 6 and x 25–30, y 8 jump south and those at x 18 and x 28 jump east, and none can be climbed back.
+  - ✅ The route can be crossed between Oldale Town and Petalburg City both ways.
+  - ✅ Calvin (35, 8), Rick (25, 12), Tiana (13, 6) and Allen (25, 9) stand on the right tiles, face the right way and spot the player; the Little Boy is at (19, 9).
+  - ✅ Stepping on (25, 10) or (25, 11) with two or more usable Pokémon starts a double battle against Allen and Rick; with one usable Pokémon they battle one at a time.
+  - ✅ Poké Ball at (30, 7) and Potion at (27, 15) can be picked up once each and do not come back; the old Potion at (11, 15) still works.
+  - ✅ Surfing and fishing on the new pond use the Route 102 tables (after getting Surf / a rod).
+- ✅ **Route 103 map changes, west part** — tested in-game (2026-12-10).
+  - ✅ The new tall grass, the row of small trees at (14–19, 5–6), the rocks at (20–21, 6–7) and (19–20, 11–12) and the small trees at (23, 12), (4, 14) and (6–7, 19–21) look right and the trees and rocks cannot be walked through.
+  - ✅ The new tall grass gives wild encounters from the Route 103 grass table.
+  - ✅ The ledge on row 5 (x 6–13) can be jumped south and not climbed north.
+  - ✅ Walking between Route 103 and Oldale Town on each column x 8–11 works both ways; the path lines up with Oldale Town's path with no tree in the way.
+  - ✅ Rival battle at (10, 3): talking to the rival from each side, the rival walks off, jumps the ledge and leaves without walking through trees.
 - [ ] **Dowsing Machine removed** — in-game testing pending.
   - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
   - [ ] Birch's Pokédex rating at 30–39 species shows the new text.
@@ -485,12 +485,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The menu lists the five flutes and EXIT only.
   - [ ] Each flute gives the right flute and subtracts the right amount of ash.
   - [ ] EXIT and the B button close the menu with the usual message.
-- [ ] **Generation IV TM list** (new save required) — in-game testing pending.
-  - [ ] A new game starts, saves and loads correctly (TM/HM pocket enlarged to 100 slots).
-  - [ ] The TM/HM pocket shows TM numbers in order and the HMs after the TMs (three digits since the TM list was extended to TM300).
-  - [ ] A new TM (e.g. via the debug menu) shows its move name, description and type in the bag, and can be taught to a compatible Pokémon.
-  - [ ] Existing TM01–TM50 still teach the same moves.
-  - [ ] The reworded descriptions of TM54, TM74, TM76, TM77, TM78 and TM92 fit inside the Bag description box.
+- ✅ **Generation IV TM list** (new save required) — tested in-game (2026-12-10).
+  - ✅ A new game starts, saves and loads correctly (TM/HM pocket enlarged to 100 slots).
+  - ✅ The TM/HM pocket shows TM numbers in order and the HMs after the TMs (three digits since the TM list was extended to TM300).
+  - ✅ A new TM (e.g. via the debug menu) shows its move name, description and type in the bag, and can be taught to a compatible Pokémon.
+  - ✅ Existing TM01–TM50 still teach the same moves.
+  - ✅ The reworded descriptions of TM54, TM74, TM76, TM77, TM78 and TM92 fit inside the Bag description box.
 - [ ] **TM list up to Generation IX** (new save required) — in-game testing pending.
   - [ ] The game builds (TM item aliases, held item size assert, save size assert) and a new game starts, saves and loads correctly.
   - [ ] Via the debug menu, TM93 (Hone Claws), a TM above TM255 (e.g. TM300 Upper Hand) and an HM all appear in the TM/HM pocket with the right number, move name and type colour.
@@ -498,18 +498,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A new TM can be taught to a compatible Pokémon (e.g. Poochyena: Fire Fang) and is refused by an incompatible one.
   - [ ] With many TMs in the pocket (e.g. more than 255 via the debug menu, if possible), scrolling to the end, the cursor position after closing and reopening the Bag, and the Bag in a wild battle all work.
   - [ ] A Pokémon holding an item with a high ID can be stored in the PC and taken out still holding it (held item field now 11 bits).
-- [ ] **Removed items: mushrooms and bottle caps** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] Pickup still finds items after battles (a Pokémon with Pickup at level 21+ finds Nuggets more often; no Balm Mushroom or Bottle Cap).
-- [ ] **Removed items: Relics and Pretty Feather** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] Wild Wingull and Pelipper can be caught and battled normally, and never hold a Pretty Feather.
-- [ ] **Removed Mulch system** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] Talking to empty soil with Berries in the Bag asks to plant a Berry, and planting works; without Berries, it only shows the soft, loamy soil text.
-  - [ ] A planted Berry grows through its stages and can be picked as before.
-- [ ] **Removed items: Apricorns** — in-game testing pending.
-  - [ ] The game builds.
+- ✅ **Removed items: mushrooms and bottle caps** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ Pickup still finds items after battles (a Pokémon with Pickup at level 21+ finds Nuggets more often; no Balm Mushroom or Bottle Cap).
+- ✅ **Removed items: Relics and Pretty Feather** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ Wild Wingull and Pelipper can be caught and battled normally, and never hold a Pretty Feather.
+- ✅ **Removed Mulch system** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ Talking to empty soil with Berries in the Bag asks to plant a Berry, and planting works; without Berries, it only shows the soft, loamy soil text.
+  - ✅ A planted Berry grows through its stages and can be picked as before.
+- ✅ **Removed items: Apricorns** — tested in-game (2026-12-10).
+  - ✅ The game builds.
 - [ ] **Poké Mart stock by badge count** — in-game testing pending.
   - [ ] Oldale Mart before the adventure starts: Potion, Antidote, Paralyze Heal, Awakening, Burn Heal, Ice Heal and no Poké Balls; afterwards, Poké Ball added.
   - [ ] With 0 badges, a Mart (e.g. Petalburg) shows only the 0-badge items plus its specials (Poké Doll, Honey); after the first badge, Great Ball, Super Potion, Repel, Escape Rope and Lure appear; check a later tier too (e.g. 3 badges: Revive, Super Repel, Super Lure, Ether).
@@ -522,52 +522,52 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] No Poké Mart sells X items, Dire Hit or Guard Spec.; Trainer Hill sells only healing items.
   - [ ] The right clerk on Lilycove Department Store 3F says the counter is being restocked; the left clerk still sells vitamins.
   - [ ] The rewritten lines (Lavaridge, Mauville and Verdanturf Marts) fit the text box.
-- [ ] **Mail sources replaced** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] The Trick House puzzle rooms (1, 2, 3, 4, 6, 7, 8) and Abandoned Ship Rooms 1F have the new ground items listed in `world.md`, and each one stays picked up after leaving the map.
-  - [ ] The Petalburg, Slateport, Fortree, Sootopolis and Lilycove Department Store 2F marts no longer sell Mail.
-  - [ ] The Mauville City woman (House 2) gives the Coin Case on the first talk, then only says it is used at the Game Corner.
-  - [ ] A Pokémon received from an in-game trade holds its new item (e.g. Plusle in Fortree: Magnet; Horsea in Pacifidlog: Dragon Scale), and its summary shows no Mail.
-  - [ ] The Quiz Lady's preset quizzes give PP Up, Nugget or Ultra Ball when answered correctly.
-  - [ ] Trick House Puzzle 5, Mechadoll 3's first quiz asks "Two BURN HEALS or one SUPER POTION?"; the menu shows BURN HEAL / SUPER POTION / Same price, fits on screen, and only SUPER POTION counts as correct.
-- [ ] **Removed Mail system** (new save required) — in-game testing pending.
-  - [ ] The game builds, and a new game starts, saves and loads correctly.
-  - [ ] The bedroom PC shows ITEM STORAGE, DECORATION and TURN OFF; a Pokémon Center PC (player's PC) shows ITEM STORAGE and TURN OFF. Item storage still works.
-  - [ ] In the party menu, a Pokémon's ITEM submenu (GIVE / TAKE) works: giving an item from the Bag, switching held items, and taking an item back.
-  - [ ] Giving a held item from the Bag (GIVE in the Bag) works, including when the Pokémon already holds an item.
-  - [ ] The held item icon shows on party Pokémon holding an item.
-  - [ ] Depositing a Pokémon holding an item in the Day Care and withdrawing it works, and the Day Care man's dialogue has no Mail lines.
-  - [ ] An in-game trade (e.g. Plusle in Fortree City) completes, and the received Pokémon holds its item.
-  - [ ] Trick and Thief work in battle with ordinary held items.
-- [ ] **Removed items: Z-Move, Terastal and Dynamax items** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] Battles show no Z-Move, Dynamax or Tera trigger for the player's Pokémon.
-  - [ ] Arceus holding a Plate still changes form (e.g. via the debug menu).
-- [ ] **Removed items: Mochi, Legends: Arceus items and others** — in-game testing pending.
-  - [ ] The game builds.
-- [ ] **Removed items: Gems** — in-game testing pending.
-  - [ ] The game builds.
-- [ ] **Removed item: Linking Cord** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] Kadabra's Pokédex/summary evolution info shows level 36 (and trade) with no errors.
-- [ ] **Removed items: regional specialties from other regions** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] The Lava Cookie is still sold on Mt. Chimney and cures status in battle.
-- [ ] **Removed items: Oval, Catching and Exp. Charms** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] The Day Care still produces eggs.
-  - [ ] Catching a wild Pokémon and gaining experience still work.
-- [ ] **Removed item: Poké Radar** — in-game testing pending.
-  - [ ] The game builds.
-- [ ] **Item IDs renumbered** (new save required; renumbered twice, now items 1–869) — in-game testing pending.
-  - [ ] A new game starts, saves and loads correctly; the PC's starting Potion is a Potion.
-  - [ ] Items bought in a Poké Mart, picked up from the ground and received from NPCs are the right items (e.g. a ground item ball, a TM from a Gym Leader, a Berry from a tree).
-  - [ ] Trainer and wild Pokémon held items are correct (e.g. an item stolen with Thief, or a trainer's held Berry activating).
-  - [ ] Via the debug menu, the item list shows the right names and icons from the first item to TM300 (ID 869), with no empty or wrong entries.
-- [ ] **Removed items: non-Emerald Poké Balls** — in-game testing pending.
-  - [ ] The game builds.
-  - [ ] Throwing Emerald Poké Balls in a wild battle works, and a caught Pokémon shows the correct ball in its summary.
-  - [ ] The Poké Balls pocket shows only Emerald balls.
+- ✅ **Mail sources replaced** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ The Trick House puzzle rooms (1, 2, 3, 4, 6, 7, 8) and Abandoned Ship Rooms 1F have the new ground items listed in `world.md`, and each one stays picked up after leaving the map.
+  - ✅ The Petalburg, Slateport, Fortree, Sootopolis and Lilycove Department Store 2F marts no longer sell Mail.
+  - ✅ The Mauville City woman (House 2) gives the Coin Case on the first talk, then only says it is used at the Game Corner.
+  - ✅ A Pokémon received from an in-game trade holds its new item (e.g. Plusle in Fortree: Magnet; Horsea in Pacifidlog: Dragon Scale), and its summary shows no Mail.
+  - ✅ The Quiz Lady's preset quizzes give PP Up, Nugget or Ultra Ball when answered correctly.
+  - ✅ Trick House Puzzle 5, Mechadoll 3's first quiz asks "Two BURN HEALS or one SUPER POTION?"; the menu shows BURN HEAL / SUPER POTION / Same price, fits on screen, and only SUPER POTION counts as correct.
+- ✅ **Removed Mail system** (new save required) — tested in-game (2026-12-10).
+  - ✅ The game builds, and a new game starts, saves and loads correctly.
+  - ✅ The bedroom PC shows ITEM STORAGE, DECORATION and TURN OFF; a Pokémon Center PC (player's PC) shows ITEM STORAGE and TURN OFF. Item storage still works.
+  - ✅ In the party menu, a Pokémon's ITEM submenu (GIVE / TAKE) works: giving an item from the Bag, switching held items, and taking an item back.
+  - ✅ Giving a held item from the Bag (GIVE in the Bag) works, including when the Pokémon already holds an item.
+  - ✅ The held item icon shows on party Pokémon holding an item.
+  - ✅ Depositing a Pokémon holding an item in the Day Care and withdrawing it works, and the Day Care man's dialogue has no Mail lines.
+  - ✅ An in-game trade (e.g. Plusle in Fortree City) completes, and the received Pokémon holds its item.
+  - ✅ Trick and Thief work in battle with ordinary held items.
+- ✅ **Removed items: Z-Move, Terastal and Dynamax items** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ Battles show no Z-Move, Dynamax or Tera trigger for the player's Pokémon.
+  - ✅ Arceus holding a Plate still changes form (e.g. via the debug menu).
+- ✅ **Removed items: Mochi, Legends: Arceus items and others** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+- ✅ **Removed items: Gems** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+- ✅ **Removed item: Linking Cord** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ Kadabra's Pokédex/summary evolution info shows level 36 (and trade) with no errors.
+- ✅ **Removed items: regional specialties from other regions** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ The Lava Cookie is still sold on Mt. Chimney and cures status in battle.
+- ✅ **Removed items: Oval, Catching and Exp. Charms** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ The Day Care still produces eggs.
+  - ✅ Catching a wild Pokémon and gaining experience still work.
+- ✅ **Removed item: Poké Radar** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+- ✅ **Item IDs renumbered** (new save required; renumbered twice, now items 1–869) — tested in-game (2026-12-10).
+  - ✅ A new game starts, saves and loads correctly; the PC's starting Potion is a Potion.
+  - ✅ Items bought in a Poké Mart, picked up from the ground and received from NPCs are the right items (e.g. a ground item ball, a TM from a Gym Leader, a Berry from a tree).
+  - ✅ Trainer and wild Pokémon held items are correct (e.g. an item stolen with Thief, or a trainer's held Berry activating).
+  - ✅ Via the debug menu, the item list shows the right names and icons from the first item to TM300 (ID 869), with no empty or wrong entries.
+- ✅ **Removed items: non-Emerald Poké Balls** — tested in-game (2026-12-10).
+  - ✅ The game builds.
+  - ✅ Throwing Emerald Poké Balls in a wild battle works, and a caught Pokémon shows the correct ball in its summary.
+  - ✅ The Poké Balls pocket shows only Emerald balls.
 - [ ] **TM70 Flash** — in-game testing pending.
   - [ ] The Granite Cave 1F Hiker gives TM70 Flash and shows the new explanation.
   - [ ] Flash can be used in Granite Cave without the Knuckle Badge.
@@ -643,10 +643,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Mom gives the S.S. Ticket** (after the Hall of Fame) — in-game testing pending.
   - [ ] Back home after the Hall of Fame, Mom (not Dad) notices the player, walks up, gives the S.S. Ticket and talks about the ports; Dad never appears.
   - [ ] The Latios/Latias TV news follows as before (male and female player).
-- [ ] **Mr. Stone's TMs** (Devon Corporation 3F) — in-game testing pending.
-  - [ ] When asked to deliver the letter, Mr. Stone gives TM54 False Swipe instead of the PokéNav.
-  - [ ] After delivering the letter, he gives TM66 Payback with the "paying you back" line instead of the Exp. Share.
-  - [ ] Mr. Briney's house and the later Devon scenes still behave as before (they use `FLAG_RECEIVED_POKENAV`).
+- ✅ **Mr. Stone's TMs** (Devon Corporation 3F) — tested in-game (2026-12-10).
+  - ✅ When asked to deliver the letter, Mr. Stone gives TM54 False Swipe instead of the PokéNav.
+  - ✅ After delivering the letter, he gives TM66 Payback with the "paying you back" line instead of the Exp. Share.
+  - ✅ Mr. Briney's house and the later Devon scenes still behave as before (they use `FLAG_RECEIVED_POKENAV`).
 - [ ] **Mom's Delcatty and Persian** — in-game testing pending.
   - [ ] Both appear on the ground floor of the player's house (male and female player) with correct sprites and colours, and move around a little. Retest: they must stand still between steps (no walking in place). First test: they walked in place between steps ("moonwalking"); fixed with `OW_MON_WANDER_WALK = FALSE` (see `gameplay.md`).
   - [ ] They do not appear in the rival's house.
@@ -700,12 +700,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Rustboro Gym trainers** — in-game testing pending.
   - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
   - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 2, y 8) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
-- [ ] **Rustboro Gym layout redesign** — in-game testing pending.
-  - [ ] The new layout looks right (no wrong or mismatched tiles) and the player can walk from the entrance to Roxanne; no wall can be walked through and no floor tile is blocked by mistake.
-  - [ ] Josh (4, 14), Jade (8, 14), Marc (6, 13), Slate (2, 8) and Tommy (8, 8) stand on the right tiles and face the right way; none of them can be walked past.
-  - [ ] With two or more usable Pokémon, stepping on (5, 14) starts a double battle against Josh and Jade, and stepping on (5, 8) a double battle against Slate and Tommy; both double battles work (intro and defeat texts, both trainers marked as beaten).
-  - [ ] With only one usable Pokémon, the same pairs battle one at a time, and the second trainer still battles afterwards.
-  - [ ] Marc spots the player at (5, 13) and battles normally.
+- ✅ **Rustboro Gym layout redesign** — tested in-game (2026-12-10).
+  - ✅ The new layout looks right (no wrong or mismatched tiles) and the player can walk from the entrance to Roxanne; no wall can be walked through and no floor tile is blocked by mistake.
+  - ✅ Josh (4, 14), Jade (8, 14), Marc (6, 13), Slate (2, 8) and Tommy (8, 8) stand on the right tiles and face the right way; none of them can be walked past.
+  - ✅ With two or more usable Pokémon, stepping on (5, 14) starts a double battle against Josh and Jade, and stepping on (5, 8) a double battle against Slate and Tommy; both double battles work (intro and defeat texts, both trainers marked as beaten).
+  - ✅ With only one usable Pokémon, the same pairs battle one at a time, and the second trainer still battles afterwards.
+  - ✅ Marc spots the player at (5, 13) and battles normally.
 - [ ] **Petalburg Woods: Rock Smash rocks and Dwebble** — in-game testing pending.
   - [ ] The five rocks (x 6, y 8; x 18, y 25; x 31, y 17; x 35, y 31; x 37, y 4) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
   - [ ] With Rock Smash and the Dynamo Badge, the rocks can be smashed and sometimes start a battle with a Dwebble Lv. 18–22.
@@ -718,9 +718,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Picnicker Hazel (x 32, y 29) spots the player on x 33–35, y 29 and battles with Oddish Lv. 8 and Skitty Lv. 9; her post-battle line is shown afterwards.
   - [ ] Both trainer pics, names ("TIA & NIA", "HAZEL") and classes (Twins, Picnicker) look right in battle; no leftover Brendan/May placeholder data.
   - [ ] The Pokédex area map and the DexNav show Dwebble in Petalburg Woods.
-- [ ] **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — in-game testing pending.
-  - [ ] In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.
-  - [ ] The fog is still shown on the map.
+- ✅ **Overworld fog without battle effect** (`B_OVERWORLD_FOG = GEN_3`) — tested in-game (2026-12-10).
+  - ✅ In Rusturf Tunnel, wild battles (Whismur) and the Team Aqua Grunt battle start without Misty Terrain: no terrain message and no pink background.
+  - ✅ The fog is still shown on the map.
 - [ ] **Petalburg Woods: Hiker Eldon and Devon researcher text** — in-game testing pending.
   - [ ] Hiker Eldon (x 17, y 9) faces west and spots the player who comes south from the north exit; he battles with Wurmple Lv. 7 and Combee Lv. 8.
   - [ ] Right after winning he gives the Cutter hint; talking to him afterwards repeats it. The texts fit in the boxes.

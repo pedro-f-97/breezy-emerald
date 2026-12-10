@@ -12,17 +12,17 @@ Status values follow the definitions in `roadmap.md`.
 | Moves and Abilities | Use the latest moves and abilities | Implemented – Validated |
 | Day/Night Cycle | Tint the overworld by time of day | Implemented – Validated |
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
-| Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Untested |
+| Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Validated |
 | Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Untested |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
-| Hidden Abilities | Make Hidden Abilities available | Planned |
+| Hidden Abilities | Make Hidden Abilities available: obtainable through the DexNav (8%, caught species only); no other source | Implemented – Validated |
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
-| DexNav | Include DexNav functionality | Implemented – Untested |
+| DexNav | Include DexNav functionality | Implemented – Validated |
 | Reusable TMs | TMs should be reusable | Implemented – Validated |
-| Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
+| Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Validated |
 | "Can Learn" Field Moves | An HM field move can be used by a party Pokémon that can learn it (not only one that knows it) if the HM is in the Bag; badges still required | Implemented – Untested |
 | Automatic Field Moves | Walking into a tree, rock, boulder, water, waterfall or climbable wall uses its field move without the question (animation only); FIELD MOVES option AUTO/ASK (default AUTO) replaces BATTLE STYLE | Implemented – Untested |
-| Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
+| Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Validated |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
 | Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Untested |
@@ -37,11 +37,11 @@ Status values follow the definitions in `roadmap.md`.
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
 | Auto-Sorted Bag Pockets | Items and Medicine pockets always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
-| Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
+| Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Validated |
 | Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3% of the Good Rod slots, i.e. 1.8% of casts at Fishing Rod level 2 and 0.9% at level 3; see `pokemon.md`) | Implemented – Untested |
 | Single Fishing Rod | One FISHING ROD (was the Old Rod) with three levels: the Route 118 and Mossdeep City fishermen give better baits instead of the Good and Super Rods. Each cast mixes the unlocked slot groups: level 1 Old 100%; level 2 Old 40% / Good 60%; level 3 Old 20% / Good 30% / Super 50% | Implemented – Untested |
 | Good Rod Slot Rates | 60/37/3 instead of 60/20/20 for every map, so the third slot is a rare slot (`fishing_mons` field in `src/data/wild_encounters.json`) | Implemented – Untested |
-| Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
+| Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Validated |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
 | Experience Gain | Keep modern experience rules | Implemented – Validated |
 | Mega Evolution | Restricted to legendary, sub-legendary and mythical Pokémon (Primal Reversion included); disabled until implemented | Planned |
@@ -62,14 +62,14 @@ state" was verified in the code when the decision was recorded.
 | Decision | Status | Current state / notes |
 |---|---|---|
 | No level cap | Implemented – Validated | `B_LEVEL_CAP_TYPE = LEVEL_CAP_NONE`, `B_EXP_CAP_TYPE = EXP_CAP_NONE` (`include/config/caps.h`) |
-| Set battle style is mandatory | Implemented – Untested | New config `B_FORCE_SET_STYLE = TRUE` (`include/config/battle.h`); the BATTLE STYLE option is locked to SET |
-| No item use in trainer battles (player and trainers) | Implemented – Untested | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
-| Overworld fog has no effect in battle | Implemented – Untested | `B_OVERWORLD_FOG = GEN_3` (`include/config/battle.h`; was `GEN_LATEST`). As in Emerald, the fog of a map (`WEATHER_FOG_HORIZONTAL` / `WEATHER_FOG_DIAGONAL`) is only visual. With `GEN_LATEST` it set Misty Terrain at the start of every battle on those maps (pink battle background through `B_TERRAIN_BG_CHANGE`; grounded Pokémon protected from status and confusion, Dragon moves against them halved): Rusturf Tunnel, Lavaridge Gym 1F and B1F, Mt. Pyre Summit, Seafloor Cavern Room 9, Cave of Origin B1F, Marine Cave and Terra Cave (end rooms). The Generation IV fog weather (`GEN_4`: accuracy of every move × 0.6, cleared by Defog) was not adopted for overworld fog; it is kept as an idea for specific situations (see `roadmap.md`) |
+| Set battle style is mandatory | Implemented – Validated | New config `B_FORCE_SET_STYLE = TRUE` (`include/config/battle.h`); the BATTLE STYLE option is locked to SET |
+| No item use in trainer battles (player and trainers) | Implemented – Validated | Player: `B_NO_BAG_AGAINST_TRAINERS = TRUE` (`include/config/battle.h`) disables the Bag in every trainer battle; wild battles keep the Bag (Poké Balls). Trainers: `B_NO_TRAINER_ITEMS = TRUE` stops opposing trainers from using their bag items; held items are unaffected |
+| Overworld fog has no effect in battle | Implemented – Validated | `B_OVERWORLD_FOG = GEN_3` (`include/config/battle.h`; was `GEN_LATEST`). As in Emerald, the fog of a map (`WEATHER_FOG_HORIZONTAL` / `WEATHER_FOG_DIAGONAL`) is only visual. With `GEN_LATEST` it set Misty Terrain at the start of every battle on those maps (pink battle background through `B_TERRAIN_BG_CHANGE`; grounded Pokémon protected from status and confusion, Dragon moves against them halved): Rusturf Tunnel, Lavaridge Gym 1F and B1F, Mt. Pyre Summit, Seafloor Cavern Room 9, Cave of Origin B1F, Marine Cave and Terra Cave (end rooms). The Generation IV fog weather (`GEN_4`: accuracy of every move × 0.6, cleared by Defog) was not adopted for overworld fog; it is kept as an idea for specific situations (see `roadmap.md`) |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
 | Poké Mart Items by Badge Count | City Poké Marts share a common stock unlocked by the number of badges, plus special items per city (see "Poké Mart Stock by Badge Count" in `world.md`) | Implemented – Untested |
 | No X items in the world | Implemented – Untested | X Attack, X Defense, X Speed, X Sp. Atk, X Sp. Def, X Accuracy, Dire Hit and Guard Spec. stay in the game but have no source: removed from shops, ground items and Battle Pyramid floor items, because the Bag only works in wild battles (see "X Items Removed" in `world.md`) |
-| Remove items out of scope | Implemented – Untested | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review done: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items, Gems, Linking Cord, regional specialties from other regions, Oval/Catching/Exp. Charms, Poké Radar done; items for Pokémon outside the Pokédex, non-legendary Mega Stones and modern competitive held items kept (see "Items kept although out of scope"); item IDs renumbered again with no gaps (items 1–869). See "Removed items" below |
+| Remove items out of scope | Implemented – Validated | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review done: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items, Gems, Linking Cord, regional specialties from other regions, Oval/Catching/Exp. Charms, Poké Radar done; items for Pokémon outside the Pokédex, non-legendary Mega Stones and modern competitive held items kept (see "Items kept although out of scope"); item IDs renumbered again with no gaps (items 1–869). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
 | Move Reminder and Move Tutors cost only money (a small amount) | Implemented – Untested | Move Reminder: ¥500 per move instead of a Heart Scale; the summary-screen relearner was disabled (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE` in `include/config/summary_screen.h`), so the NPC is the only Move Reminder. Move Tutors: ¥250 per move and reusable (previously free and single-use) |
 | Modern breeding (Everstone, Destiny Knot) | Implemented – Validated | `P_NATURE_INHERITANCE` and `P_ABILITY_INHERITANCE` at `GEN_LATEST` (`include/config/pokemon.h`); provided by pokeemerald-expansion |
@@ -531,8 +531,8 @@ is actually being developed or modified.
       metatiles under the two hot spring old women are normal hot spring
       water (upstream fix for shadows), and the first old woman faces
       down and left.
-- **Hidden Abilities**: already obtainable through the DexNav (see the
-  DexNav entry below). Other sources are not yet defined.
+- **Hidden Abilities** (Implemented – Validated): obtainable through the
+  DexNav (see the DexNav entry below). Decision: no other source.
 
 - **IVs/EVs display (summary screen)**: `P_SUMMARY_SCREEN_IV_EV_INFO`,
   `P_SUMMARY_SCREEN_IV_EV_VALUES` and `P_SUMMARY_SCREEN_IV_EV_TILESET`

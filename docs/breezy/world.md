@@ -341,7 +341,7 @@ replaced with the surrounding normal wall, tree or shrub metatile:
   Route 101 scene with Birch's bag (`Route101_EventScript_BirchsBag`)
   keeps the bag sprite.
 
-## Hidden Items Made Visible (all Hoenn)
+## Hidden Items Made Visible (all Hoenn) (Implemented – Validated)
 
 - **Modified** — 111 hidden items in 39 Hoenn maps were converted from
   `hidden_item` background events into visible item objects
@@ -367,7 +367,7 @@ replaced with the surrounding normal wall, tree or shrub metatile:
 
 ## Littleroot Town
 
-### Wall clock (`data/scripts/players_house.inc`) (Implemented – Untested)
+### Wall clock (`data/scripts/players_house.inc`) (Implemented – Validated)
 
 - **Modified** — the player no longer sets the wall clock in their room;
   the game uses the RTC (on an emulator, the emulator's clock) with no
@@ -526,7 +526,7 @@ belong to the Norman and Wally part of the story rework, still planned
 
 ## Route 101 (`Route101`)
 
-### Map changes (Implemented – Untested)
+### Map changes (Implemented – Validated)
 
 - **Modified** — layout edited in Porymap
   (`data/layouts/Route101/map.bin`; same size, 20 × 20, same tilesets;
@@ -562,7 +562,7 @@ belong to the Norman and Wally part of the story rework, still planned
 
 ## Route 102 (`Route102`)
 
-### Map changes (Implemented – Untested)
+### Map changes (Implemented – Validated)
 
 - **Modified** — layout edited in Porymap
   (`data/layouts/Route102/map.bin`; same size, 50 × 20, same tilesets;
@@ -608,7 +608,7 @@ belong to the Norman and Wally part of the story rework, still planned
 
 ## Route 103 (`Route103`)
 
-### Map changes, west part (Implemented – Untested)
+### Map changes, west part (Implemented – Validated)
 
 - **Modified** — layout edited in Porymap
   (`data/layouts/Route103/map.bin`; same size, 80 × 22, same tilesets;
@@ -678,7 +678,7 @@ belong to the Norman and Wally part of the story rework, still planned
 
 ## Petalburg City
 
-### Map changes (`PetalburgCity`) (Implemented – Untested)
+### Map changes (`PetalburgCity`) (Implemented – Validated)
 
 - **Modified** — layout edited in Porymap
   (`data/layouts/PetalburgCity/map.bin`; same size, 30 × 30, same
@@ -1166,7 +1166,7 @@ Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
 
 ## Rustboro Pond (former Route 104 north)
 
-### Separate map (Implemented – Untested)
+### Separate map (Implemented – Validated)
 
 The part of Route 104 north of Petalburg Woods (the Pretty Petal Flower
 Shop and its pond), reachable only through Petalburg Woods or from
@@ -1516,6 +1516,9 @@ Drawn in Porymap on top of the first version.
 
 ### Beach redesign and Full Heal (Implemented – Untested)
 
+> **Known issue:** in-game testing found wrong collisions on the redesigned
+> beach (exact tiles not yet recorded). To be fixed in Porymap and retested.
+
 - **Modified** — the beach south of Mr. Briney's Cottage was redrawn in
   Porymap (`data/layouts/Route104/map.bin`, x 6–33, y 29–45; same size,
   40 × 46, same tilesets; warps and connections unchanged):
@@ -1740,6 +1743,9 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   Route 116 and Rusturf Tunnel scripts).
 
 ### Gym (`RustboroCity_Gym`) (Implemented – Untested)
+
+The layout redesign is Implemented – Validated (tested in-game); the
+trainers and teams are still untested.
 
 - **Added** — two trainers: Picnicker Jade
   (`RustboroCity_Gym_EventScript_Jade`) and Ruin Maniac Slate (Hiker
