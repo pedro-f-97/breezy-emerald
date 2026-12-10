@@ -208,6 +208,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **No extra save confirmation** — in-game testing pending.
+  - [ ] Saving over your own game: after "Would you like to save the game?" → YES, it saves at once, with no "already a saved file" question.
+  - [ ] The first save on an empty save file works.
+  - [ ] Starting a new game over an existing save and saving still shows the "different game file" warning, with NO selected by default; NO cancels without saving.
 - [ ] **Automatic field moves** — in-game testing pending.
   - [ ] The Options menu shows FIELD MOVES (AUTO/ASK) instead of BATTLE STYLE, AUTO on a new game; the choice is kept after closing the menu and after saving and reloading; battles are still SET.
   - [ ] With AUTO, walking into a Cut tree or a Rock Smash rock (badge and a Pokémon that knows or can learn the move) cuts/smashes it with the animation and no text; Rock Smash encounters and items still happen.

@@ -1069,7 +1069,8 @@ static u8 SaveConfirmInputCallback(void)
             sSaveDialogCallback = SaveSavingMessageCallback;
             return SAVE_IN_PROGRESS;
         default:
-            if (SKIP_SAVE_CONFIRMATION)
+            // Breezy Emerald: still warn before overwriting a different game file
+            if (SKIP_SAVE_CONFIRMATION && gDifferentSaveFile == FALSE)
                 sSaveDialogCallback = SaveSavingMessageCallback;
             else
                 sSaveDialogCallback = SaveFileExistsCallback;

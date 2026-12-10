@@ -27,6 +27,7 @@ Status values follow the definitions in `roadmap.md`.
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
 | Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Untested |
 | Faster Battle Pauses | Pauses after battle messages halved (`B_WAIT_TIME_MULTIPLIER` 16 → 8); weather indicator appears instantly | Implemented – Untested |
+| No Extra Save Confirmation | Saving over your own game no longer asks a second time; the warning before overwriting a different game file stays | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
@@ -207,6 +208,17 @@ is actually being developed or modified.
     `B_FAST_INTRO_PKMN_TEXT`, `B_FAST_HP_DRAIN` and `B_FAST_EXP_GROW`
     were already TRUE; the battle intro slide is kept
     (`B_FAST_INTRO_NO_SLIDE` stays FALSE).
+
+- **No extra save confirmation** (Implemented – Untested):
+  `SKIP_SAVE_CONFIRMATION = TRUE` in `include/config/save.h` (was
+  FALSE). Saving over the player's own game file no longer asks the
+  second question ("There is already a saved file. Is it okay to
+  overwrite it?"): after "Would you like to save the game?" → YES, the
+  game saves at once. Change in `SaveConfirmInputCallback()`
+  (`src/start_menu.c`): the warning before overwriting a *different*
+  game file (a new game started over an existing save) is still shown,
+  with NO selected by default; the expansion option alone would have
+  skipped it too.
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

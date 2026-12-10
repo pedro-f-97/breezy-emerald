@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (save confirmation)
+
+- Saving over your own game file no longer asks a second confirmation
+  (`SKIP_SAVE_CONFIRMATION = TRUE`); the warning before overwriting a
+  different game file is kept.
+
 ### Gameplay — Added (automatic field moves)
 
 - Walking into a Cut tree, Rock Smash rock, Strength boulder, surfable
