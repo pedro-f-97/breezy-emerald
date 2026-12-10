@@ -333,9 +333,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Route 116 redraw, Rock Climb test wall and Revive** — in-game testing pending.
   - [ ] The redrawn west part has no walls, grass or ledges in the wrong place.
   - [ ] Every moved trainer battles when spotting the player (positions in `world.md`); Jose & Clark and Karen & Johnson battle as double battles with two usable Pokémon.
-  - [ ] With the Dewford Gym badge and a Pokémon that knows Rock Climb, facing the wall at (54, 8) from (54, 9) offers Rock Climb; the player climbs to (54, 7) and can climb back down.
+  - ✅ With the Dewford Gym badge and a Pokémon that knows Rock Climb, facing the wall at (54, 8) from (54, 9) offers Rock Climb; the player climbs to (54, 7) and can climb back down (tested 2026-12-10).
   - [ ] The Revive at (56, 7) can be picked up once.
-  - [ ] Without the badge, the wall cannot be climbed.
+  - ✅ Without the badge, the wall cannot be climbed (tested 2026-12-10).
 - [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
   - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
 - [ ] **Petalburg Woods entrance Grunt levels** — in-game testing pending.
@@ -611,16 +611,16 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With a full TM/HM pocket (if reachable), Scott shows the full-bag text and gives the HM on a later talk.
   - [ ] Before the Knuckle Badge, choosing Rock Climb in the party menu shows the "new badge needed" message; after it, it shows "can't use here" (no climbable walls exist yet).
   - [ ] The Battle Point reward at Scott's House is unchanged (not testable until the Battle Frontier).
-- [ ] **Rock Climb walls (General tileset)** — in-game testing pending (needs walls placed in a map first).
+- [ ] **Rock Climb walls (General tileset)** — partly tested in-game (2026-12-10) on the Route 116 test wall (one `0x1A1` tile at (54, 8)); the remaining checks are pending.
   - ✅ The game builds.
   - [ ] In Porymap, metatiles `0x036`, `0x037`, `0x1A1` and `0x1A9` look like the normal rock-cliff faces with small rounded handholds, and show behavior `MB_ROCK_CLIMB`.
   - [ ] Maps that use the General tileset look unchanged (no handholds on normal cliffs, Secret Base tree and cave entrances unchanged).
-  - [ ] Facing a wall with A, with the Knuckle Badge and a party Pokémon that knows Rock Climb, asks to use Rock Climb; using it climbs the wall and lands on the tile past it.
+  - ✅ Facing a wall with A, with the Knuckle Badge and a party Pokémon that knows Rock Climb, asks to use Rock Climb; using it climbs the wall and lands on the tile past it.
   - [ ] The same works from the party menu (Rock Climb option while facing a wall).
-  - [ ] Climbing works upward and downward, over a one-tile face (`0x036`/`0x037`) and a two-tile face (`0x1A1` over `0x1A9`).
-  - [ ] The handholds are visible enough in game to tell climbable walls apart, and they and the cliff are drawn below the player during the climb.
+  - [ ] Climbing works upward and downward, over a one-tile face (`0x036`/`0x037`) and a two-tile face (`0x1A1` over `0x1A9`). ✅ Upward and downward over a single `0x1A1` tile (Route 116); the other metatiles are not placed in any map yet.
+  - ✅ The handholds are visible enough in game to tell climbable walls apart, and they and the cliff are drawn below the player during the climb (`0x1A1`).
   - [ ] The player has the correct elevation at the top and at the bottom (walks behind/in front of objects correctly, cannot walk through cliffs).
-  - [ ] Without the Knuckle Badge or without a Pokémon that knows Rock Climb, pressing A on a wall shows the "cliff is steep" text and nothing happens.
+  - [ ] Without the Knuckle Badge or without a Pokémon that knows Rock Climb, pressing A on a wall shows the "cliff is steep" text and nothing happens. ✅ Without the badge the wall cannot be climbed; the message and the case without a Pokémon that knows Rock Climb were not checked.
   - [ ] Climbing while on the Bike, and with a following Pokémon, ends with the player on foot and the follower back to normal.
 - [ ] **Trick House final reward** — in-game testing pending.
   - [ ] After the eighth puzzle, the Trick Master gives TM92 Trick Room (no tent menu), explains it, then says farewell and leaves.

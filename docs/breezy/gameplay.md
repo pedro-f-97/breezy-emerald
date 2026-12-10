@@ -39,7 +39,7 @@ Status values follow the definitions in `roadmap.md`.
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
 | Auto-Sorted Bag Pockets | Items and Medicine pockets always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
-| Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
+| Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles in the General tileset; only one test wall placed so far (Route 116), where climbing up and down and the badge check were tested in-game | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Validated |
 | Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3% of the Good Rod slots, i.e. 1.8% of casts at Fishing Rod level 2 and 0.9% at level 3; see `pokemon.md`) | Implemented – Untested |
 | Single Fishing Rod | One FISHING ROD (was the Old Rod) with three levels: the Route 118 and Mossdeep City fishermen give better baits instead of the Good and Super Rods. Each cast mixes the unlocked slot groups: level 1 Old 100%; level 2 Old 40% / Good 60%; level 3 Old 20% / Good 30% / Super 50% | Implemented – Untested |
@@ -851,8 +851,10 @@ is actually being developed or modified.
     landing tile (at both ends) must be walkable and free of objects,
     because the code does not check it. Wall elevation still needs to be
     verified in game.
-  - The walls are not placed in any map yet, so Rock Climb still cannot
-    be used anywhere.
+  - Only one wall is placed so far: the test wall on Route 116 (one
+    `0x1A1` tile at (54, 8), see `world.md`). Climbing it up and down,
+    the badge check and the look of the handholds were tested in game
+    (2026-12-10).
 - **Bag pocket capacities**: `enum BagCounts` in
   `include/constants/global.h`. Items 30 → 150, Key Items 30 → 50,
   Poké Balls 16 → 30, Berries 46 → 70; TMs & HMs were 100 at the time
