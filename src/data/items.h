@@ -14713,9 +14713,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("Soothing Tea"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A soothing herbal\n"
-            "tea said to ease\n"
-            "even bad headaches."),
+            "A soothing tea\n"
+            "said to ease even\n"
+            "bad headaches."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,

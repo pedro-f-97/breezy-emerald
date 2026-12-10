@@ -658,7 +658,7 @@ belong to the Norman and Wally part of the story rework, still planned
 - **Soothing Tea** (`ITEM_SOOTHING_TEA`, 870, new; given by the old
   woman below): key item, price 0,
   cannot be used from the bag, Tea icon (`gItemIcon_Tea`); description
-  "A soothing herbal tea said to ease even bad headaches."
+  "A soothing tea said to ease even bad headaches."
 - **Old woman** (added) at (44, 7), the tip of the sand spit on the
   east side, facing west across the sea
   (`Route103_EventScript_OldWoman`, `OBJ_EVENT_GFX_OLD_WOMAN`). She
