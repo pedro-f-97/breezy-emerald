@@ -1955,6 +1955,11 @@ trainers and teams are still untested.
   (x 4–36). The four former Secret Base entrances (71, 4), (79, 11),
   (56, 6) and (55, 15) were replaced. The east part reached from Rusturf
   Tunnel's east exit and the Terra Cave entrances is unchanged.
+- **Tall grass added** (2026-12-10): 16 plain ground tiles around Hiker
+  Devan became tall grass (metatile 0x00D, same collision and elevation):
+  (20, 14), (21, 15), (18–20, 16), (15–16, 17), (20–21, 17), (18, 18),
+  (20–21, 18), (13, 19), (15–16, 19) and (19, 19). They use the existing
+  Route 116 grass table.
 - **Rock Climb wall** (for testing): one Rock Climb tile at (54, 8)
   (metatile 0x1A1, behavior `MB_ROCK_CLIMB`), climbed from (54, 9). It
   leads to a new platform at x 53–56, y 7 (elevation 5), which can only
@@ -1969,22 +1974,23 @@ trainers and teams are still untested.
 
 | Object | Before | Now |
 |---|---|---|
-| Youngster Joey | (12, 7), facing up and right | (3, 11), rotating clockwise, sight 3 |
-| Bug Catcher Jose | (13, 17), rotating | (36, 13), facing down, sight 2 |
-| Lass Janice | (26, 6), facing right | (11, 9), facing up, sight 2 |
-| School Kid Karen | (22, 16), facing down and up | (22, 19), facing up, sight 3 |
-| Lady Sarah | (33, 8) | (12, 19), facing up, sight 1 |
-| Rich Boy Dawson | (33, 5) | (15, 4), facing down, sight 2 |
+| Youngster Joey | (12, 7), facing up and right | (22, 3), facing left, sight 3 (the nook with the four Berry trees; was (3, 11), rotating clockwise, before 2026-12-10) |
+| Bug Catcher Jose | (13, 17), rotating | (36, 13), facing down, sight 3 (was 2 before 2026-12-10) |
+| Lass Janice | (26, 6), facing right | (11, 9), facing up, sight 5 (was 2 before 2026-12-10) |
+| School Kid Karen | (22, 16), facing down and up | (22, 19), facing up, sight 5 (was 3 before 2026-12-10) |
+| Lady Sarah | (33, 8) | (12, 19), facing up, sight 4 (was 1 before 2026-12-10) |
+| Rich Boy Dawson | (33, 5) | (15, 4), facing down, sight 4 (was 2 before 2026-12-10) |
 | Youngster Johnson | (36, 22), facing down and right | (22, 13), facing down, sight 5 |
-| Hiker Devan | (42, 13) | (18, 16), facing left, sight 5 |
+| Hiker Devan | (42, 13) | (18, 17), facing left, sight 5 (was (18, 16) before 2026-12-10) |
 | Ether (item) | (19, 6) | (25, 4) |
 | Potion (item) | (34, 7) | (14, 2) |
 | Cut trees | (21, 6), (32, 10), (28, 11) | (25, 5), (28, 5), (16, 2) |
 
 - **Double battles** (intentional): two pairs of trainers now see the same tiles, so
   with at least two usable Pokémon they battle together: Jose (36, 13)
-  and Clark (36, 17) on (36, 14)–(36, 15); Karen (22, 19) and Johnson
-  (22, 13) on (22, 16)–(22, 18).
+  and Clark (36, 17) on (36, 14)–(36, 16); Karen (22, 19) and Johnson
+  (22, 13) on (22, 14)–(22, 18) (since the sight changes of 2026-12-10;
+  no other trainers share sight tiles).
 - Checked: every trainer, NPC, sign and item can be reached; the Ether
   (25, 4), the Potion (14, 2) and the Super Potion (22, 9) need Cut
   (Stone Badge), so they are picked up when coming back after Roxanne.

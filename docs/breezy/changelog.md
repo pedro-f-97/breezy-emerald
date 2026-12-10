@@ -14,6 +14,16 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Trainers — Modified (Route 116 trainers and grass)
+
+- Route 116: Youngster Joey moved from (3, 11) to (22, 3), facing left
+  (sight 3), by the Berry trees; Hiker Devan moved from (18, 16) to
+  (18, 17); longer sight for Sarah (1 → 4), Jose (2 → 3), Janice (2 → 5),
+  Karen (3 → 5) and Dawson (2 → 4). The two double battles (Jose and
+  Clark, Karen and Johnson) now start from more tiles; no new ones.
+  16 tiles of tall grass added around Devan. See "Route 116" in
+  `world.md`.
+
 ### World — Fixed (Rustboro City police colours)
 
 - The three Rustboro City police officers were drawn all black: their FRLG
