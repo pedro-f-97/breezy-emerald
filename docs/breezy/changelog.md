@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (following Pokémon)
+
+- The first Pokémon in the party now follows the player
+  (`OW_FOLLOWERS_ENABLED = TRUE`), with a new flag,
+  `FLAG_FOLLOWERS_DISABLED`, to hide it in story scenes if needed.
+  Details in `gameplay.md`.
+
 ### World — Modified (Pretty Petal Flower Shop)
 
 - The Rustboro Pond flower shop sells its Berries from the start; the

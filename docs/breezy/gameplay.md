@@ -62,7 +62,7 @@ state" was verified in the code when the decision was recorded.
 | Consumable Escape Rope | Implemented – Untested | `I_KEY_ESCAPE_ROPE = GEN_7` (`include/config/item.h`; was `GEN_LATEST`). The Escape Rope is a regular item again: Items pocket, used up on use, ¥550 as in Emerald (fixed in `src/data/items.h`; `I_PRICE = GEN_LATEST` would make it ¥1000). With the Gen 8+ setting it was a reusable Key Item that cost ¥0 in Poké Marts and showed SOLD OUT once owned. Existing sources (5 Poké Marts and 4 item balls) unchanged; one more item ball added in Deep Petalburg Woods (x 12, y 4, see `world.md`) |
 | PC only in vanilla locations | Implemented – Validated | No portable PC added |
 | Vanilla Fly and Teleport | Implemented – Validated | No changes |
-| Following Pokémon | Planned | Optional, for later. `OW_FOLLOWERS_ENABLED = FALSE` (`include/config/overworld.h`). Sprites already included (`OW_POKEMON_OBJECT_EVENTS = TRUE`); main cost is testing and fixing scripted cutscenes. Revisit after the world redesign |
+| Following Pokémon | Implemented – Untested | `OW_FOLLOWERS_ENABLED = TRUE` (`include/config/overworld.h`; was `FALSE`): the first non-fainted party Pokémon follows the player, HGSS style. `B_FLAG_FOLLOWERS_DISABLED = FLAG_FOLLOWERS_DISABLED` (0x39, was `FLAG_UNUSED_0x039`) hides it while set; not used by any script yet. No option to turn it off in the Options menu. Scripted scenes must be tested with a follower. See "Following Pokémon" below |
 
 ## Implementation Notes
 
@@ -767,6 +767,30 @@ is actually being developed or modified.
   poisoning. The poison faded away!" is shown (`src/strings.c`). Pokémon
   never faint from overworld poison and lose no friendship. No damage is
   dealt inside Secret Bases. In-battle poison is unaffected.
+- **Following Pokémon** (Implemented – Untested): `OW_FOLLOWERS_ENABLED`
+  set to `TRUE` in `include/config/overworld.h` (was `FALSE`), using the
+  pokeemerald-expansion implementation (`UpdateFollowingPokemon` in
+  `src/event_object_movement.c`, `src/follower_helper.c`,
+  `data/scripts/follower.inc`). Other follower settings unchanged:
+  - The follower is the first non-fainted Pokémon in the party, with its
+    form, shiny colours and gender; it comes out of the Poké Ball it was
+    caught in (`OW_FOLLOWERS_POKEBALLS = TRUE`) and bobs while idle and
+    walking (`OW_FOLLOWERS_BOBBING = TRUE`).
+  - It is hidden while surfing, diving or cycling and on forced-movement
+    tiles; indoors, Pokémon whose sprite is larger than 32×32 do not
+    follow. It is also removed while a follower NPC walks with the player.
+  - Talking to it shows a reaction based on the map, its type, the weather
+    and friendship, with an emote; it can offer to use Fly.
+  - In scripted scenes (`OW_FOLLOWERS_SCRIPT_MOVEMENT = TRUE`), it only
+    goes back into its Poké Ball when a non-player object walks into it.
+    Scripts can also use `hidefollower` and `updatefollowingmon`.
+  - New flag `FLAG_FOLLOWERS_DISABLED` (0x39, was `FLAG_UNUSED_0x039`,
+    `include/constants/flags.h`), assigned to `B_FLAG_FOLLOWERS_DISABLED`:
+    while set, no follower is shown. It is meant for story scenes that do
+    not work with a follower; no script sets it yet.
+  - Not verified in-game: overworld sprites for every Generation I–VI
+    species and form (the species data defines them, including forms such
+    as Vivillon, Furfrou, Flabébé and Unown).
 - **Wandering overworld Pokémon** (Implemented – Untested):
   `OW_MON_WANDER_WALK` set to `FALSE` in `include/config/overworld.h`
   (was `TRUE`). Pokémon object events with a wander movement type now

@@ -81,7 +81,7 @@
 #define FLAG_ROUTE104_AQUA_BLOCKADE_GONE    0x36 // Breezy Emerald: Team Aqua boat blockade at the south of Route 104 removed (was FLAG_UNUSED_0x036)
 #define FLAG_HIDE_RUSTBORO_CITY_SCOTT_PALACE    0x37 // Breezy Emerald: Scott and Spenser at the Rustboro City north exit (was FLAG_UNUSED_0x037)
 #define FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED    0x38 // Breezy Emerald: Scott has explained his Battle Palace challenge (was FLAG_UNUSED_0x038)
-#define FLAG_UNUSED_0x039    0x39 // Unused Flag
+#define FLAG_FOLLOWERS_DISABLED    0x39 // Breezy Emerald: hides the following Pokémon while set (B_FLAG_FOLLOWERS_DISABLED; was FLAG_UNUSED_0x039)
 #define FLAG_UNUSED_0x03A    0x3A // Unused Flag
 #define FLAG_UNUSED_0x03B    0x3B // Unused Flag
 #define FLAG_UNUSED_0x03C    0x3C // Unused Flag

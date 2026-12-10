@@ -167,6 +167,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Following Pokémon** — in-game testing pending.
+  - [ ] The first non-fainted party Pokémon follows the player, comes out of its own Poké Ball and changes when the party order changes or the lead faints.
+  - [ ] Talking to it shows a reaction message and an emote; the text fits in the box.
+  - [ ] It is hidden while surfing, diving and cycling, and comes back afterwards; indoors, a large Pokémon (e.g. Wailord, Steelix) does not follow.
+  - [ ] Doors, warps, stairs, ledges, Strength boulders, Rock Climb and Waterfall work with a follower.
+  - [ ] Story scenes changed by the project work with a follower: Birch's rescue on Route 101 and the lab scene, Mom's beginner pack at the Littleroot exit, the rival on Route 103, the Route 103 Psyducks, Wally in Petalburg City, Norman's Gym doors, Petalburg Woods and Deep Petalburg Woods (Team Aqua, Norman, Shelly), the Rustboro robbery, Route 116 and Rusturf Tunnel, Scott's challenges in Rustboro City.
+  - [ ] Sprites look right for a few Generation IV–VI species and forms (e.g. Vivillon, Furfrou, Floette).
 - [ ] **Starting Poké Balls from Birch** (new game required) — in-game testing pending.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
