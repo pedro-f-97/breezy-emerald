@@ -41,6 +41,11 @@ gText_NoticesGoldCard::
 	.string "Okay, {PLAYER}, please allow me\n"
 	.string "the honor of resting your POKéMON!$"
 
+@ Breezy Emerald: Gold Card line, no question
+gText_TheUsualRight::
+	.string "Oh, {PLAYER}! Welcome back!\n"
+	.string "The usual? Coming right up!$"
+
 gText_YouWantTheUsual::
 	.string "I'm delighted to see you, {PLAYER}!\n"
 	.string "You want the usual, am I right?$"

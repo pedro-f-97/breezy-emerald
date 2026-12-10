@@ -1,11 +1,16 @@
 @ Breezy Emerald: talking to the nurse heals at once (no "Would you like to rest
-@ your POKéMON?" question, no "I'll take your POKéMON" message, no Gold Card
-@ dialogue); the healing machine animation and jingle are kept, followed by one
-@ short message.
+@ your POKéMON?" question, no "I'll take your POKéMON" message); the healing
+@ machine animation and jingle are kept, followed by one short message. With a
+@ Gold Card (4 Trainer Card stars) the nurse says a short line first, without
+@ asking (the long reaction only the first time).
 Common_EventScript_PkmnCenterNurse::
 	lock
 	faceplayer
 	setvar VAR_0x8004, 0
+.if !IS_FRLG
+	specialvar VAR_RESULT, CountPlayerTrainerStars
+	goto_if_eq VAR_RESULT, 4, EventScript_PkmnCenterNurse_GoldCard
+.endif
 	goto EventScript_PkmnCenterNurse_HealPkmn
 	end
 
@@ -93,8 +98,9 @@ EventScript_PkmnCenterNurse_ExplainPokerus::
 	setflag FLAG_POKERUS_EXPLAINED
 	return
 
+@ Breezy Emerald: no YES/NO question; the nurse heals right after her line.
 EventScript_PkmnCenterNurse_GoldCard::
-	goto_if_set FLAG_NURSE_MENTIONS_GOLD_CARD, EventScript_PkmnCenterNurse_AskForUsual
+	goto_if_set FLAG_NURSE_MENTIONS_GOLD_CARD, EventScript_PkmnCenterNurse_TheUsual
 	setflag FLAG_NURSE_MENTIONS_GOLD_CARD
 	msgbox gText_WelcomeCutShort, MSGBOX_DEFAULT
 	playse SE_PIN
@@ -102,16 +108,12 @@ EventScript_PkmnCenterNurse_GoldCard::
 	waitmovement 0
 	applymovement VAR_0x800B, Common_Movement_Delay48
 	waitmovement 0
-	msgbox gText_NoticesGoldCard, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_GoldCardHealPkmn
-	message gText_WeHopeToSeeYouAgain2
-	return
+	msgbox gText_NoticesGoldCard, MSGBOX_DEFAULT
+	goto EventScript_PkmnCenterNurse_GoldCardHealPkmn
 
-EventScript_PkmnCenterNurse_AskForUsual::
-	msgbox gText_YouWantTheUsual, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_GoldCardHealPkmn
-	message gText_WeHopeToSeeYouAgain2
-	return
+EventScript_PkmnCenterNurse_TheUsual::
+	msgbox gText_TheUsualRight, MSGBOX_DEFAULT
+	goto EventScript_PkmnCenterNurse_GoldCardHealPkmn
 
 EventScript_PkmnCenterNurse_GoldCardHealPkmn::
 	setvar VAR_0x8004, 1

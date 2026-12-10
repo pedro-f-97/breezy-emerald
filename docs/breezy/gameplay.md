@@ -225,16 +225,24 @@ is actually being developed or modified.
   a Pokémon Center nurse heals the party at once
   (`Common_EventScript_PkmnCenterNurse` in
   `data/scripts/pkmn_center_nurse.inc`, used by every Hoenn Pokémon
-  Center). Removed: the "Would you like to rest your POKéMON?" question,
-  the "Okay, I'll take your POKéMON for a few seconds." message, and the
-  Gold Card dialogue (4 Trainer Card stars: "You want the usual,
-  right?"). Kept: the healing machine animation and jingle, and the bow.
+  Center). Removed: the "Would you like to rest your POKéMON?" question
+  and the "Okay, I'll take your POKéMON for a few seconds." message.
+  Kept: the healing machine animation and jingle, and the bow.
   The nurse then says one message, "Your POKéMON are fully healed. We
   hope to see you again!" (new `gText_PkmnHealedSeeYouAgain`,
   `data/text/pkmn_center_nurse.inc`; replaces "Thank you for waiting.
   We've restored your POKéMON to full health." and "We hope to see you
   again!"). Unchanged: the first Pokérus explanation and the Union Room
   reminder, which still follow the healing when they apply.
+  - Gold Card (4 Trainer Card stars, `CountPlayerTrainerStars()`): the
+    nurse still reacts, but without the YES/NO question and heals right
+    after her line. First time (`FLAG_NURSE_MENTIONS_GOLD_CARD`): the
+    original cut-short welcome, "!" and the "Th-that card… Could it be…
+    The GOLD CARD?!" speech. Later times: "Oh, {PLAYER}! Welcome back!
+    The usual? Coming right up!" (new `gText_TheUsualRight`; replaces
+    "You want the usual, am I right?", which asked YES/NO). After healing
+    she says "Thank you for waiting." and "We hope to see you again!", as
+    before for the Gold Card.
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

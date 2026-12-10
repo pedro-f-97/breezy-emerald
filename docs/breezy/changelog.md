@@ -17,8 +17,10 @@ Each entry includes:
 ### Gameplay — Modified (Pokémon Center nurse)
 
 - Talking to a Pokémon Center nurse heals at once: no "Would you like to
-  rest your POKéMON?" question and no Gold Card dialogue; the healing
-  animation and jingle stay, followed by one short message.
+  rest your POKéMON?" question; the healing animation and jingle stay,
+  followed by one short message. With a Gold Card the nurse says a short
+  line first (her long reaction only the first time) and heals without
+  asking.
 
 ### Gameplay — Modified (save confirmation)
 

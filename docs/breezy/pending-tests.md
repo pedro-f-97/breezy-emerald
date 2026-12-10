@@ -212,7 +212,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Talking to a nurse (e.g. Oldale Town) heals at once, with no question: the healing machine animation and jingle play, the nurse bows and says "Your POKéMON are fully healed. We hope to see you again!", and the party is fully healed.
   - [ ] The following Pokémon hides during the healing and comes back after it.
   - [ ] With a Pokémon with Pokérus, the first Pokérus explanation still appears after healing.
-  - [ ] With a Trainer Card of 4 stars, the nurse heals the same way (no Gold Card dialogue).
+  - [ ] With a Gold Card (4 Trainer Card stars): the first time, the nurse cuts her welcome short, shows "!", gives the GOLD CARD speech and heals without asking; later times she says "Oh, {PLAYER}! Welcome back! The usual? Coming right up!" and heals; the texts fit the box.
 - [ ] **No extra save confirmation** — in-game testing pending.
   - [ ] Saving over your own game: after "Would you like to save the game?" → YES, it saves at once, with no "already a saved file" question.
   - [ ] The first save on an empty save file works.
