@@ -88,18 +88,17 @@ Route103_EventScript_StartBrendanBattleMudkip::
 	goto Route103_EventScript_AfterBrendanBattle
 	end
 
-@ Breezy Emerald: the player already has the POKéDEX, so the rival gives the
-@ POKé BALLS here instead of back at the LAB.
+@ Breezy Emerald: the player already has the POKéDEX and the POKé BALLS
+@ (given by PROF. BIRCH with the starter), so the rival no longer sends
+@ the player back to the LAB.
 Route103_EventScript_AfterMayBattle::
 	msgbox Route103_Text_MayTimeToHeadBack, MSGBOX_DEFAULT
-	giveitem ITEM_POKE_BALL, 5
 	msgbox Route103_Text_MayCatchCutePokemon, MSGBOX_DEFAULT
 	goto Route103_EventScript_RivalExit
 	end
 
 Route103_EventScript_AfterBrendanBattle::
 	msgbox Route103_Text_BrendanTimeToHeadBack, MSGBOX_DEFAULT
-	giveitem ITEM_POKE_BALL, 5
 	msgbox Route103_Text_BrendanCatchCoolPokemon, MSGBOX_DEFAULT
 	goto Route103_EventScript_RivalExit
 	end
@@ -370,8 +369,7 @@ Route103_Text_MayTimeToHeadBack:
 	.string "You might be able to befriend any\n"
 	.string "kind of POKéMON easily.\p"
 	.string "And my dad gave you a POKéDEX, too?\n"
-	.string "That's great! Just like me!\p"
-	.string "I've got something for you, too!$"
+	.string "That's great! Just like me!$"
 
 Route103_Text_MayCatchCutePokemon:
 	.string "MAY: It's fun if you can get a lot of\n"
@@ -406,8 +404,7 @@ Route103_Text_BrendanTimeToHeadBack:
 	.string "{PLAYER}, I get the feeling that you\n"
 	.string "could befriend any POKéMON with ease.\p"
 	.string "Huh… So Dad gave you a POKéDEX, too.\n"
-	.string "Well then, here.\l"
-	.string "I'll give you these.$"
+	.string "Guess we're on the same page.$"
 
 Route103_Text_BrendanCatchCoolPokemon:
 	.string "BRENDAN: You know it's more fun to\n"

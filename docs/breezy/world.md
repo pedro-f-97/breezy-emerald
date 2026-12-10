@@ -343,6 +343,12 @@ Gym Badge.
   after the starter, in the same scene
   (`LittlerootTown_ProfessorBirchsLab_EventScript_GivePokedexWithStarter`),
   before Birch asks the player to go and see the rival on Route 103.
+- **Modified** — in the same scene, right after the Pokédex, Birch also
+  gives 5 Poké Balls (`LittlerootTown_ProfessorBirchsLab_Text_TakeThesePokeBalls`).
+  Before, the rival gave them after the Route 103 battle, so the player
+  had to face the rival's type-advantage starter with only their own
+  starter. Now the player can catch Pokémon on Route 101 and Route 103
+  first.
   Leaving that scene sets `VAR_LITTLEROOT_TOWN_STATE` to 3, so Mom
   waits at the exit with the beginner pack.
 - Birch's lines no longer mention the player's father (he heard from
@@ -356,7 +362,9 @@ Gym Badge.
 
 - **Modified** — after the battle, the rival (May or Brendan) no longer
   sends the player back to the lab: they notice the player has a
-  Pokédex too and give the 5 Poké Balls there (before, in the lab).
+  Pokédex too. They no longer give the 5 Poké Balls (Birch now gives
+  them in the lab with the Pokédex); their lines about giving something
+  were removed.
 - The battle still opens the way west of Oldale Town to Route 102
   (`FLAG_ADVENTURE_STARTED`, now set at the end of this battle instead
   of in the lab), so it remains required. `VAR_BIRCH_LAB_STATE` goes

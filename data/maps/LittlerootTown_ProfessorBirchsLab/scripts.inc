@@ -122,12 +122,15 @@ LittlerootTown_ProfessorBirchsLab_EventScript_NicknameStarter::
 	goto LittlerootTown_ProfessorBirchsLab_EventScript_GivePokedexWithStarter
 	end
 
-@ Breezy Emerald: the POKéDEX is given right after the starter, instead of
-@ after defeating the rival on Route 103.
+@ Breezy Emerald: the POKéDEX and the POKé BALLS are given right after the
+@ starter, instead of after defeating the rival on Route 103, so the player
+@ can catch POKéMON before that battle.
 LittlerootTown_ProfessorBirchsLab_EventScript_GivePokedexWithStarter::
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_TakeThisPokedex, MSGBOX_DEFAULT
 	call LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_TakeThesePokeBalls, MSGBOX_DEFAULT
+	giveitem ITEM_POKE_BALL, 5
 	goto LittlerootTown_ProfessorBirchsLab_EventScript_GoSeeRival
 	end
 
@@ -770,6 +773,13 @@ LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
 	.string "and records its data in the POKéDEX,\l"
 	.string "why, {RIVAL} looks for me while I'm out\l"
 	.string "doing fieldwork, and shows me.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_TakeThesePokeBalls:
+	.string "PROF. BIRCH: Take these POKé BALLS,\n"
+	.string "too.\p"
+	.string "Try catching a POKéMON or two on\n"
+	.string "the way. A good team makes any\l"
+	.string "battle easier!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:
 	.string "PROF. BIRCH: Countless POKéMON\n"

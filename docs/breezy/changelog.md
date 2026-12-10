@@ -12,6 +12,15 @@ Each entry includes:
 
 ---
 
+## 2026-12-10
+
+### World — Modified (starting Poké Balls)
+
+- Professor Birch now gives the 5 starting Poké Balls in the lab, right
+  after the Pokédex, so the player can catch Pokémon before the Route 103
+  rival battle. The rival no longer gives them after that battle.
+  Details in `world.md`.
+
 ## 2026-12-09
 
 ### Gameplay — Modified (default text speed)

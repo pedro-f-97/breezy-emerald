@@ -167,6 +167,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Starting Poké Balls from Birch** (new game required) — in-game testing pending.
+  - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
+  - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
+  - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
 - [ ] **Fast text speed by default** — in-game testing pending.
   - [ ] With no save (fresh ROM/emulator save), the Options menu shows FAST selected and Birch's intro prints at FAST speed.
   - [ ] An existing save keeps its own text speed option, also when starting a new game over it.
@@ -494,7 +498,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ After choosing the starter and rescuing Birch, Birch gives the Pokédex in the same lab scene, then asks the player to go to Route 103; the DexNav appears in the START menu.
   - ✅ Leaving Littleroot Town to the north, Mom stops the player and gives the Running Shoes, the PokéNav and the Exp. Share, in that order, with her lines about coming home and giving news; the text fits in the boxes.
   - ✅ The PokéNav is in the START menu (region map works); Match Call is not available yet. (Superseded: Match Call now comes with the PokéNav, see "Match Call from the start".)
-  - ✅ After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town.
+  - ✅ After the Route 103 rival battle, the rival gives 5 Poké Balls there and does not send the player back to the lab; no rival scene in Oldale Town. (Superseded: Birch now gives the Poké Balls, see "Starting Poké Balls from Birch".)
   - ✅ Before that battle, the west exit of Oldale Town to Route 102 is still blocked; after it, it is open.
   - ✅ Talking to Birch in the lab after the battle uses his normal lines (no second Pokédex scene).
   - ✅ Rustboro City: the Devon scientist adds Match Call to the PokéNav and Mom is already registered in it. (Superseded: the scene was removed, see "Match Call from the start".)
