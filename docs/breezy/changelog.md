@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### World — Removed (X items)
+
+- X items, Dire Hit and Guard Spec. no longer have any source: removed
+  from Poké Marts, Lilycove Department Store 3F (right counter now empty)
+  and Trainer Hill; the 7 ground items replaced with useful items; Battle
+  Pyramid floor items replaced with healing items; three NPC lines that
+  recommended them rewritten. The items stay in the game.
+
 ### Gameplay — Modified (Bike)
 
 - Rydel gives one BIKE with a Mach mode and an Acro mode instead of a

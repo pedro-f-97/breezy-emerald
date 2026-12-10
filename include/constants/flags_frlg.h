@@ -2301,13 +2301,13 @@
 
 // Item Ball Flags
 #define FLAG_ITEM_ROUTE_102_POTION                                  0
-#define FLAG_ITEM_ROUTE_116_X_SPECIAL                               0
+#define FLAG_ITEM_ROUTE_116_GREAT_BALL                              0
 #define FLAG_ITEM_ROUTE_104_PP_UP                                   0
 #define FLAG_ITEM_ROUTE_105_IRON                                    0
 #define FLAG_ITEM_ROUTE_106_PROTEIN                                 0
 #define FLAG_ITEM_ROUTE_109_PP_UP                                   0
 #define FLAG_ITEM_ROUTE_110_RARE_CANDY                              0
-#define FLAG_ITEM_ROUTE_110_DIRE_HIT                                0
+#define FLAG_ITEM_ROUTE_110_ELIXIR_2                                0
 #define FLAG_ITEM_ROUTE_111_TM_SANDSTORM                            0
 #define FLAG_ITEM_ROUTE_111_STARDUST                                0
 #define FLAG_ITEM_ROUTE_111_HP_UP                                   0
@@ -2341,7 +2341,7 @@
 #define FLAG_ITEM_ROUTE_133_STAR_PIECE                              0
 #define FLAG_ITEM_PETALBURG_CITY_MAX_REVIVE                         0
 #define FLAG_ITEM_PETALBURG_CITY_ETHER                              0
-#define FLAG_ITEM_RUSTBORO_CITY_X_DEFEND                            0
+#define FLAG_ITEM_RUSTBORO_CITY_SUPER_POTION                        0
 #define FLAG_ITEM_LILYCOVE_CITY_MAX_REPEL                           0
 #define FLAG_ITEM_MOSSDEEP_CITY_NET_BALL                            0
 #define FLAG_ITEM_METEOR_FALLS_1F_1R_TM_IRON_TAIL                   0
@@ -2355,7 +2355,7 @@
 #define FLAG_ITEM_MT_PYRE_5F_LAX_INCENSE                            0
 #define FLAG_ITEM_GRANITE_CAVE_B2F_REPEL                            0
 #define FLAG_ITEM_GRANITE_CAVE_B2F_RARE_CANDY                       0
-#define FLAG_ITEM_PETALBURG_WOODS_X_ATTACK                          0
+#define FLAG_ITEM_PETALBURG_WOODS_HONEY                             0
 #define FLAG_ITEM_PETALBURG_WOODS_GREAT_BALL                        0
 #define FLAG_ITEM_ROUTE_104_POKE_BALL                               0
 #define FLAG_ITEM_PETALBURG_WOODS_ETHER                             0
@@ -2414,9 +2414,9 @@
 #define FLAG_ITEM_FIERY_PATH_FIRE_STONE                             0
 #define FLAG_ITEM_SHOAL_CAVE_ICE_ROOM_TM_HAIL                       0
 #define FLAG_ITEM_SHOAL_CAVE_ICE_ROOM_NEVER_MELT_ICE                0
-#define FLAG_ITEM_ROUTE_103_GUARD_SPEC                              0
-#define FLAG_ITEM_ROUTE_104_X_ACCURACY                              0
-#define FLAG_ITEM_MAUVILLE_CITY_X_SPEED                             0
+#define FLAG_ITEM_ROUTE_103_SUPER_POTION                            0
+#define FLAG_ITEM_ROUTE_104_ETHER                                   0
+#define FLAG_ITEM_MAUVILLE_CITY_REVIVE                              0
 #define FLAG_ITEM_PETALBURG_WOODS_PARALYZE_HEAL                     0
 #define FLAG_ITEM_ROUTE_115_GREAT_BALL                              0
 #define FLAG_ITEM_SAFARI_ZONE_NORTH_CALCIUM                         0

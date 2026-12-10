@@ -475,6 +475,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A planted Berry grows through its stages and can be picked as before.
 - [ ] **Removed items: Apricorns** — in-game testing pending.
   - [ ] The game builds.
+- [ ] **X items removed** — in-game testing pending.
+  - [ ] The new ground items are found at the positions listed in `world.md` (Route 103 Super Potion, Petalburg Woods Honey, Rustboro Pond Ether, Rustboro City Super Potion, Route 116 Great Ball, Mauville City Revive, Route 110 second Elixir) and stay picked up after leaving the map. On a save where the old item was already picked up, the ball does not come back.
+  - [ ] No Poké Mart sells X items, Dire Hit or Guard Spec.; Trainer Hill sells only healing items.
+  - [ ] The right clerk on Lilycove Department Store 3F says the counter is being restocked; the left clerk still sells vitamins.
+  - [ ] The rewritten lines (Lavaridge, Mauville and Verdanturf Marts) fit the text box.
 - [ ] **Mail sources replaced** — in-game testing pending.
   - [ ] The game builds.
   - [ ] The Trick House puzzle rooms (1, 2, 3, 4, 6, 7, 8) and Abandoned Ship Rooms 1F have the new ground items listed in `world.md`, and each one stays picked up after leaving the map.
@@ -665,7 +670,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The rocks come back after leaving and re-entering the woods; the Cut trees still work (their flags `FLAG_TEMP_11`–`FLAG_TEMP_12` are unchanged).
   - [ ] The two new cuttable trees (x 31, y 34–35) can be cut one by one; cutting one does not remove the other or the trees at x 19, y 10–11; all come back after re-entering the map.
   - [ ] After jumping either ledge (x 14–18, y 14 or x 41–45, y 8), the player can walk back to the north exit (with Cut), also while the Combee swarm blocks the central corridor.
-  - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; X Attack (x 37, y 22) and the girl NPC (x 32, y 15) are in their new places.
+  - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; the Honey ball (x 37, y 22; was X Attack) and the girl NPC (x 32, y 15) are in their new places.
 - [ ] **Petalburg Woods: Picnicker Hazel and Twins Tia & Nia** — in-game testing pending.
   - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun, Lv. 8) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
   - [ ] Picnicker Hazel (x 32, y 29) spots the player on x 33–35, y 29 and battles with Oddish Lv. 8 and Skitty Lv. 9; her post-battle line is shown afterwards.

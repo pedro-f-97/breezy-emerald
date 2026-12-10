@@ -80,6 +80,62 @@ afterwards (see "Removed items" in `gameplay.md`).
 - **Unchanged** — NPC dialogue that only mentions Mail as part of the
   world (for example Mossdeep City House 2 and the e-mail signs).
 
+## X Items Removed (all Hoenn)
+
+Implemented – Untested. The battle items X Attack, X Defense, X Speed,
+X Sp. Atk, X Sp. Def, X Accuracy, Dire Hit and Guard Spec. are only usable
+in wild battles (the Bag is disabled in trainer battles, see
+`gameplay.md`), so they no longer have any source in the world. The items
+themselves stay in the game (data unchanged).
+
+- **Ground items** — same position and flag value; the flag was renamed
+  after the new item (`include/constants/flags.h`, with the matching
+  placeholder in `include/constants/flags_frlg.h`):
+
+  | Map | Position | Was | Now | Flag |
+  |---|---|---|---|---|
+  | Route 103 (`Route103`) | (50, 5) | Guard Spec. | Super Potion | `FLAG_ITEM_ROUTE_103_SUPER_POTION` (0x45A) |
+  | Petalburg Woods (`PetalburgWoods`) | (37, 22) | X Attack | Honey | `FLAG_ITEM_PETALBURG_WOODS_HONEY` (0x41F) |
+  | Rustboro Pond (`RustboroPond`) | (37, 22) | X Accuracy | Ether | `FLAG_ITEM_ROUTE_104_ETHER` (0x45B) |
+  | Rustboro City (`RustboroCity`) | (36, 51) | X Defense | Super Potion | `FLAG_ITEM_RUSTBORO_CITY_SUPER_POTION` (0x411) |
+  | Route 116 (`Route116`) | (55, 12) | X Sp. Atk | Great Ball | `FLAG_ITEM_ROUTE_116_GREAT_BALL` (0x3E9) |
+  | Mauville City (`MauvilleCity`) | (28, 19) | X Speed | Revive | `FLAG_ITEM_MAUVILLE_CITY_REVIVE` (0x45C) |
+  | Route 110 (`Route110`) | (30, 69) | Dire Hit | Elixir | `FLAG_ITEM_ROUTE_110_ELIXIR_2` (0x3EF; Route 110 already had an Elixir, `FLAG_ITEM_ROUTE_110_ELIXIR`) |
+
+- **Poké Marts** — X items removed from the stock (nothing added in their
+  place in this step): Petalburg City and Rustboro City (normal and
+  expanded lists), Mauville City, Verdanturf Town, Fallarbor Town,
+  Lavaridge Town, Mossdeep City and Sootopolis City.
+- **Lilycove Department Store 3F** — the right clerk sold only X items;
+  that counter is now empty: the clerk says "I'm sorry, this counter is
+  being restocked. Please come back another time!" (new
+  `LilycoveCity_DepartmentStore_3F_Text_CounterRestocking`). Its future
+  use is not yet defined (see `roadmap.md`). The left clerk (vitamins) is
+  unchanged.
+- **Trainer Hill** (`TrainerHill_Entrance`) — X items removed from both
+  lists; the shop keeps Super Potion, Antidote, Paralyze Heal and
+  Awakening (before the game is cleared) or Hyper Potion, Max Potion,
+  Full Restore, Full Heal and Revive (after).
+- **Battle Pyramid** — random floor items (`sPickupItemsLvl50` and
+  `sPickupItemsLvlOpen` in `src/battle_pyramid.c`): the X items in the
+  second column were replaced: Dire Hit → Full Heal, X Attack → Super
+  Potion, X Defense → Burn Heal, X Speed → Paralyze Heal, X Accuracy →
+  Awakening, X Sp. Atk → Ice Heal, Guard Spec. → Antidote.
+- **NPC lines** that recommended X items were rewritten:
+  - Lavaridge Town Mart, Expert (`LavaridgeTown_Mart_Text_XSpeedFirstStrike`):
+    "In battles against other TRAINERS, you can't use items from your
+    BAG. You have to trust your POKéMON and your strategy!"
+  - Mauville City Mart, Expert
+    (`MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats`): "In
+    TRAINER battles, there's no time to rummage through your BAG. Let
+    your POKéMON hold an item instead. It works all on its own!"
+  - Verdanturf Town Mart, Boy (`VerdanturfTown_Mart_Text_XSpecialIsCrucial`):
+    "A POKéMON holding the right BERRY can heal itself in battle. Even
+    when you can't use your BAG, you can count on that!"
+- **Unchanged** — Pickup (`sPickupTable`) never had X items; the Favor
+  Lady in Lilycove still accepts X items as gifts (not a source); FRLG
+  maps assembled in the build are unchanged.
+
 ## Secret Bases (all Hoenn)
 
 - **Modified** — Secret Bases can no longer be created:
@@ -891,7 +947,7 @@ the coordinates match those of the pond).
   (this fixes the former known issue with the Cut route's ledges). Two
   new cuttable trees at x 31, y 34–35 (`EventScript_CutTree`, temporary
   flags `FLAG_TEMP_18` and `FLAG_TEMP_19`) separate the south-west part
-  of the woods from the south-east part. Objects moved: X Attack to
+  of the woods from the south-east part. Objects moved: the X Attack ball (now Honey, see "X Items Removed") to
   x 37, y 22; the girl NPC to x 32, y 15; the five breakable rocks (see
   above). Checked with a script on the map data: from every tile the
   player can reach, with or without Cut and with or without the swarm,
