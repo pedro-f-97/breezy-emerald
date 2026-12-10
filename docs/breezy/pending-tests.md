@@ -208,6 +208,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **Faster battle pauses** — in-game testing pending.
+  - [ ] Messages that advance on their own in battle ("It's super effective!", "A critical hit!", stat changes, weather, abilities) stay on screen long enough to read, with INSTANT and with FAST text.
+  - [ ] The move animation starts right after "X used Y!", with the text still shown.
+  - [ ] In rain, sun, sandstorm or snow, the weather indicator appears at once when choosing a move and does not overlap other battle elements.
+  - [ ] Double battles, trainer intros, Exp. gain and catching a Pokémon play without anything being cut off.
 - [ ] **Instant text speed by default, FAST or INSTANT only** — in-game testing pending.
   - [ ] With no save (fresh ROM/emulator save), the Options menu shows INSTANT selected and Birch's intro prints each text box at once.
   - [ ] The TEXT SPEED row shows only FAST and INSTANT, fits the window, and ←/→ switch between them; the choice is kept after closing the menu and after saving and reloading.

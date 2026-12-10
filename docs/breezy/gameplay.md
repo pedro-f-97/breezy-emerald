@@ -24,6 +24,7 @@ Status values follow the definitions in `roadmap.md`.
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
 | Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Untested |
+| Faster Battle Pauses | Pauses after battle messages halved (`B_WAIT_TIME_MULTIPLIER` 16 → 8); weather indicator appears instantly | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
@@ -189,6 +190,21 @@ is actually being developed or modified.
     (`TEXT_SPEED_INSTANT` stays FALSE, so the option is not forced), and
     the scenes where the game forces MID speed (`forceMidTextSpeed` in
     `src/text.c`).
+
+- **Faster battle pauses** (Implemented – Untested): in
+  `include/config/battle.h`, `B_WAIT_TIME_MULTIPLIER` is 8 (vanilla 16),
+  so every fixed pause after a battle message is half as long
+  (`B_WAIT_TIME_LONG` 64 → 32 frames, about 0.5 s; `MED`, `SHORT` and
+  `SHORTEST` also halved; `include/constants/battle.h`).
+  `B_INSTANT_WEATHER_INDICATORS` is TRUE (was FALSE): the weather
+  indicator appears at once instead of sliding in.
+  - Already as before: the "X used Y!" message has no pause after it
+    (only the time to print it; two-turn moves keep a short pause), and
+    the move animation starts right after it while the text stays in the
+    box, so with INSTANT text the two appear together.
+    `B_FAST_INTRO_PKMN_TEXT`, `B_FAST_HP_DRAIN` and `B_FAST_EXP_GROW`
+    were already TRUE; the battle intro slide is kept
+    (`B_FAST_INTRO_NO_SLIDE` stays FALSE).
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

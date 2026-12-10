@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (battle pace)
+
+- Pauses after battle messages are half as long
+  (`B_WAIT_TIME_MULTIPLIER` 16 → 8) and the battle weather indicator no
+  longer slides in (`B_INSTANT_WEATHER_INDICATORS = TRUE`).
+
 ### Gameplay — Modified (text speed)
 
 - With no save, the text speed option now starts on INSTANT (was FAST).
