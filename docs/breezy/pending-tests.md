@@ -22,7 +22,7 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Petalburg Woods: Wurmple, Caterpie, Sewaddle, Combee, Silcoon and Cascoon (Lv. 5–7).
   - [ ] Route 104 south grass: Taillow, Pidgey, Wingull and Shellos (West Sea form), Lv. 4–6; no Oddish.
   - [ ] Route 116 grass is Lv. 7–9.
-  - [ ] Route 104 beach: four breakable rocks (x 20 y 28, x 23 y 31, x 24 y 35, x 24 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
+  - [ ] Route 104 beach: four breakable rocks (x 14 y 28, x 14 y 31, x 18 y 39, x 20 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
   - [ ] Deep Petalburg Woods tall grass now has encounters: Venipede, Spinarak and rare Beedrill (Lv. 13–16).
   - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
   - [ ] Route 121: Nuzleaf and Mightyena (Lv. 25–28), Mightyena more common at night.
@@ -432,9 +432,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
   - ✅ Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
   - ✅ They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
-- [ ] **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — tested in-game: wrong collisions, to be fixed.
-  - ❌ The cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees, rocks and the cliff cannot be walked through. Wrong collisions found in testing (exact tiles not yet recorded); to be fixed in Porymap and retested.
-  - [ ] Full Heal at (22, 41) can be picked up once (from (21, 41) or (22, 42)); the Heart Scale (16, 30) and Antidote (16, 38) still work.
+- [ ] **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — wrong collisions found in testing, fixed in Porymap (2026-12-10); retest pending.
+  - [ ] Retest after the collision fix: the cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees (x 22–31, y 41–44), rocks and the cliff cannot be walked through; the player cannot climb from the sand onto the cliff top (y 40) or the grassy area; surfing onto and off the beach sand still works.
+  - [ ] Full Heal at (22, 41) can be picked up once (from (23, 41) on the grass; not from the sand at (22, 40)); the Heart Scale (16, 30) and Antidote (16, 38) still work.
   - [ ] Billy (30, 34) faces left and spots the player at (29, 34) or (28, 34).
   - [ ] The grassy area south of the cliff can be reached through the corridor at x 32–33 and gives wild encounters.
   - [ ] The Rock Smash rocks at (14, 28), (14, 31), (18, 39) and (20, 40) show correctly and can be smashed later.

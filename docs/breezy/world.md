@@ -1506,7 +1506,7 @@ Drawn in Porymap on top of the first version.
 - **Added** — four Rock Smash rocks (`OBJ_EVENT_GFX_BREAKABLE_ROCK`,
   `EventScript_RockSmash`, temporary flags `FLAG_TEMP_11`–`FLAG_TEMP_14`,
   so they come back when the map is entered again) on the sand beach
-  south of Mr. Briney's Cottage (elevation 3). They were appended to the
+  south of Mr. Briney's Cottage (object elevation 3; the sand is elevation 2 since the collision fix). They were appended to the
   end of the object list, so the existing local IDs are unchanged.
   Positions since the beach redesign below: x 14, y 28; x 14, y 31;
   x 18, y 39; x 20, y 40 (were x 20, y 28; x 23, y 31; x 24, y 35;
@@ -1520,8 +1520,25 @@ Drawn in Porymap on top of the first version.
 
 ### Beach redesign and Full Heal (Implemented – Untested)
 
-> **Known issue:** in-game testing found wrong collisions on the redesigned
-> beach (exact tiles not yet recorded). To be fixed in Porymap and retested.
+> **Collision fix (2026-12-10, retest pending):** in-game testing found wrong
+> collisions on the redesigned beach; they were fixed in Porymap (only
+> collision and elevation bits changed, plus two sand edge tiles at (21, 35)
+> and (18, 36)):
+> - The sand of the cape and the lower beach (x 14–30, y 21–40) is now
+>   elevation 2 (was 3); the shore water tiles at its west edge (x 21,
+>   y 32–34; x 18, y 35) are elevation 1. The object events on the sand keep
+>   elevation 3 in `map.json`; objects take the elevation of their tile at
+>   run time, so this does not affect them.
+> - The trees south of the cliff (x 22–31, y 42–44) and the tiles at (24, 40)
+>   and (21, 41) now block movement (they could be walked through); the
+>   tree tops at (22–24, 41) and the cliff top at x 25–31, y 40 can now be
+>   walked on (elevation 3, part of the grassy area). From the sand
+>   (elevation 2) the cliff top and the grassy area cannot be entered.
+> - Other tiles changed only from elevation 3 to 0: blocking trees at
+>   x 32–38, y 25–44, and the walkable ground tiles at (16–17, 20) and
+>   (28–29, 33) (elevation 0 can be entered from any elevation).
+> - A walkability check (collision and elevation) confirmed that every NPC,
+>   item and Rock Smash rock is still reachable.
 
 - **Modified** — the beach south of Mr. Briney's Cottage was redrawn in
   Porymap (`data/layouts/Route104/map.bin`, x 6–33, y 29–45; same size,
@@ -1546,8 +1563,9 @@ Drawn in Porymap on top of the first version.
 - **Added** — **Full Heal** at (22, 41), on the grassy point at the
   west end of the cliff (`Common_EventScript_FindItem`,
   `FLAG_ITEM_ROUTE_104_FULL_HEAL`, 0x494, was `FLAG_UNUSED_0x494`). The
-  tile itself is blocked, so the ball is picked up from (21, 41) or
-  (22, 42).
+  ball is picked up from (23, 41) on the grass (since the collision fix;
+  was (21, 41) or (22, 42)); from the sand at (22, 40) it cannot be
+  reached, because the sand is elevation 2 and the ball elevation 3.
 - A walkability check from the Petalburg City side confirmed that every
   NPC and item can be reached, and that the Rock Smash rocks do not
   close off any area.

@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-10
 
+### World — Fixed (Route 104 beach collisions)
+
+- Fixed the wrong collisions on the redesigned Route 104 beach found in
+  testing: the beach sand is now elevation 2, the trees south of the cliff
+  block movement, and the Full Heal is picked up from (23, 41).
+  Retest pending. See "Route 104" in `world.md`.
+
 ### Gameplay — Modified (BW-style summary screen)
 
 - The Pokémon summary screen is replaced by RavePossum's Generation V
