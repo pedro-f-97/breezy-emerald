@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-10
 
+### World — Added (Night lighting)
+
+- At night, city windows glow, Rustboro City street lamps glow and
+  flicker, and Pokémon Center and Poké Mart signs light up; several city
+  tilesets blend into night palettes. Uses the pokeemerald-expansion
+  day/night lighting and its Hoenn tileset adjustments, merged with the
+  project's tileset changes (Rock Climb walls, Deep Petalburg Woods) and
+  adapted to the moved Petalburg Mart and the redrawn parts of Rustboro.
+
 ### Gameplay — Modified (Fishing Rod)
 
 - One FISHING ROD (the Old Rod, renamed) replaces the three rods. The

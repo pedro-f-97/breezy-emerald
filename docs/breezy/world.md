@@ -189,6 +189,41 @@ sale. How it works: see "Poké Mart items by badge count" in
   Rustboro (Petalburg Woods) and Fortree (the jungle of Routes 119 and
   120). Honey trees are still planned (see `roadmap.md`).
 
+## Night Lights (Implemented – Untested)
+
+- **Added** — light object events (`OBJ_EVENT_GFX_LIGHT_SPRITE`), visible
+  only at night (see "Night lighting effects" in `gameplay.md`). Taken
+  from the upstream pokeemerald-expansion Hoenn adjustments and checked
+  against the project's maps (coordinates are map tiles):
+
+| Map | Lights | Type and position |
+|---|---|---|
+| Dewford Town | 1 | Pokémon Center sign: (4,10) |
+| Ever Grande City | 1 | Pokémon Center sign: (29,48) |
+| Lilycove City | 1 | Pokémon Center sign: (26,14) |
+| Mauville City | 2 | Pokémon Center sign: (24,5); Poké Mart sign: (25,14) |
+| Mossdeep City | 2 | Pokémon Center sign: (30,16); Poké Mart sign: (39,18) |
+| Pacifidlog Town | 1 | Pokémon Center sign: (10,15) |
+| Petalburg City | 2 | Pokémon Center sign: (22,16); Poké Mart sign: (27,16) |
+| Route 102 | 1 | Poké Mart sign: (-3,6) |
+| Rustboro City | 15 | lamp: (19,37), (22,37), (19,30), (22,30), (19,23), (22,23), (22,44), (19,44), (29,48), (14,19), (14,16), (19,15), (22,15), (14,54), (17,54) |
+| Slateport City | 2 | Pokémon Center sign: (21,19); Poké Mart sign: (15,26) |
+| Verdanturf Town | 2 | Pokémon Center sign: (18,3); Poké Mart sign: (14,3) |
+
+- Changes from the upstream positions, because of project map edits:
+  Petalburg City Poké Mart sign moved from (27,12) to (27,16) with the
+  Mart (and its copy on Route 102 from (-3,2) to (-3,6)); Rustboro City lamp at (15,17) moved to (14,16) where that lamp
+  now is; the Rustboro City lamps at (8,17) and (9,19) were left out
+  because those lamps are no longer on the map.
+- The Route 102 light at (-3,6) is the Petalburg City Poké Mart sign seen
+  from Route 102 (outside the map's own area: Petalburg City is joined
+  to the west with offset 10). Upstream it was at (-3,2), the old Mart
+  position; moved with the Mart.
+- Lit windows need no objects: they come from the tileset palettes.
+- Lavaridge Town: the metatiles under the two hot spring old women are
+  now normal hot spring water and the first old woman faces down and
+  left (upstream adjustment for object shadows).
+
 ## Secret Bases (all Hoenn)
 
 - **Modified** — Secret Bases can no longer be created:

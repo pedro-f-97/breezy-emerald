@@ -208,6 +208,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **Night lighting effects** (play between 19:00 and 06:00 by the game clock) — in-game testing pending.
+  - [ ] At night, building windows glow yellow in Petalburg, Rustboro, Mauville, Slateport, Lilycove, Mossdeep, Sootopolis, Fortree, Fallarbor, Lavaridge, Pacifidlog and Ever Grande; by day they look as before.
+  - [ ] The Rustboro City street lamps glow and flicker at night (15 lamps, including the one at the new place near (14,16)); none floats where there is no lamp.
+  - [ ] The Pokémon Center and Poké Mart signs light up at night in the towns listed in `world.md`; the Petalburg Mart sign light is on the moved Mart, also when seen from Route 102.
+  - [ ] Colours change smoothly at dusk and dawn; no wrong colours on other tiles of these tilesets (for example roofs, water, grass).
+  - [ ] The project's tiles still look right: Rock Climb walls (general tileset) and the Deep Petalburg Woods forest entrances (Rustboro tileset).
+  - [ ] Lavaridge Town hot springs: the two old women and their shadows look right.
+  - [ ] Fading in and out of buildings and battles at night shows no colour glitches.
 - [ ] **Single Fishing Rod** — in-game testing pending.
   - [ ] The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
   - [ ] At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).

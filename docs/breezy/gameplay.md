@@ -13,7 +13,7 @@ Status values follow the definitions in `roadmap.md`.
 | Day/Night Cycle | Tint the overworld by time of day | Implemented – Validated |
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
 | Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Untested |
-| Night Lighting Effects | Lit windows, lamps and signs at night | Deferred |
+| Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Untested |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available | Planned |
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
@@ -454,11 +454,49 @@ is actually being developed or modified.
     A game-only clock (`OW_USE_FAKE_RTC`) was considered and not adopted
     (decision: use only the RTC/emulator clock), so night tables are
     only seen when playing between 19:00 and 06:00 by that clock.
-- **Night lighting effects**: not implemented. No map uses
-  `OBJ_EVENT_GFX_LIGHT_SPRITE`, no tileset has light-blended (`.pla`) or
-  night palettes. Deferred until after the map redesign, since it
-  requires tileset, palette and map changes
-  (see `docs/tutorials/dns.md`).
+- **Night lighting effects** (Implemented – Untested): uses the
+  day/night lighting system of pokeemerald-expansion
+  (`docs/tutorials/dns.md`). Only visible at night by the game clock
+  (19:00–06:00), like the night wild encounter tables. Three parts:
+  - **Glowing windows (light-blended colours)**: a `.pla` file next to a
+    tileset palette lists colour indices that blend towards yellow at
+    night instead of darkening (`TimeMixPalettes()`, `src/palette.c`;
+    the build sets the colour's high bit, `tools/gbagfx/jasc_pal.c`).
+    19 `.pla` files added: general 04; Ever Grande 08; Fallarbor 07;
+    Fortree 08; Lavaridge 06; Lilycove 06; Mauville 07, 10, 11; Mossdeep
+    08; Pacifidlog 09; Petalburg 06, 07, 09; Rustboro 06; Slateport 06,
+    12; Sootopolis 06, 10. A `.pla` change alone does not rebuild the
+    palette: touch the `.pal` file or run a clean build.
+  - **Night palettes**: `swapPalettes` in `src/data/tilesets/headers.h`
+    blends a palette with its night version (stored in slot
+    `(slot + 9) % 16`): General 4, Petalburg 9, Slateport 6, Fallarbor 7,
+    Lilycove 6, Mossdeep 8, Ever Grande 8, Pacifidlog 9, Sootopolis 6.
+  - **Lights (object events)**: `OBJ_EVENT_GFX_LIGHT_SPRITE` objects, type
+    in the Sight Radius/Berry Tree ID field (`LIGHT_TYPE_BALL` lamps,
+    which flicker; `LIGHT_TYPE_PKMN_CENTER_SIGN`;
+    `LIGHT_TYPE_POKE_MART_SIGN`), invisible by day. 30 placed, listed in
+    `world.md` ("Night lights").
+  - Source: the tileset, palette and map adjustments of the upstream
+    commit `a5b079d8` ("REVERT ME TO RESTORE HOENN MAP ADJUSTMENTS"),
+    applied by hand to the current files, not by reverting the commit:
+    - The general tileset (6 tiles, 8 metatiles and attributes, palettes
+      04 and 13) and the Rustboro tileset (23 tiles, 15 metatiles,
+      palettes 06 and 10) were merged with the project's own changes
+      (Rock Climb metatiles 54, 55, 417, 425 and tiles 46, 47, 62, 63 in
+      general; Deep Petalburg Woods metatiles 350–354 and tiles 108–111
+      in Rustboro), which were kept unchanged. The upstream commit also
+      added one Rustboro metatile (local 350) with no attributes and no
+      use in any map; it was left out, so the project's metatiles keep
+      their numbers.
+    - The other tilesets (Dewford, Fallarbor, Fortree, Lavaridge,
+      Lilycove, Mauville, Mossdeep, Pacifidlog, Petalburg, Slateport,
+      Sootopolis, Ever Grande palettes) were taken as in the upstream
+      adjustment; they had no project changes.
+    - Metatile numbers are unchanged, so map layouts are not affected,
+      except Lavaridge Town (`data/layouts/LavaridgeTown/map.bin`): the
+      metatiles under the two hot spring old women are normal hot spring
+      water (upstream fix for shadows), and the first old woman faces
+      down and left.
 - **Hidden Abilities**: already obtainable through the DexNav (see the
   DexNav entry below). Other sources are not yet defined.
 
