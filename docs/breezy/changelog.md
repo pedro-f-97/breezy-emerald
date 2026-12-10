@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (Bike)
+
+- Rydel gives one BIKE with a Mach mode and an Acro mode instead of a
+  choice between the Mach Bike and the Acro Bike. L switches modes while
+  riding (also with BUTTON MODE L=A), with a sound and the same sprite;
+  the last mode is remembered. If the player says they did not come from
+  far away, Rydel sees through it and gives the BIKE anyway.
+
 ### Gameplay — Modified (Pokémon Center nurse)
 
 - Talking to a Pokémon Center nurse heals at once: no "Would you like to

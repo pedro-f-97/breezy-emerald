@@ -119,6 +119,10 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
                 input->pressedSelectButton = TRUE;
             if (newKeys & A_BUTTON)
                 input->pressedAButton = TRUE;
+            // Breezy Emerald: with L=A, L switches the Bike mode while riding instead of acting as A
+            if (input->pressedAButton && (newKeys & L_BUTTON) && !(gMain.newKeysRaw & A_BUTTON)
+             && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
+                input->pressedAButton = FALSE;
             if (newKeys & B_BUTTON)
                 input->pressedBButton = TRUE;
             if (newKeys & R_BUTTON)

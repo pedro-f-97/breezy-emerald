@@ -208,6 +208,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **Single Bike with two modes** — in-game testing pending.
+  - [ ] Rydel: answering YES gives the BIKE after his "ridiculously far" lines; answering NO, he jokes that the filthy shoes give it away and gives the BIKE anyway; then he explains both modes and L. Talking to him again gives the reminder line. The texts fit the box.
+  - [ ] The BIKE is in Key Items with the new description; it can be registered to SELECT and used from there.
+  - [ ] The first ride is in Mach mode (fast, can cross cracked floors and climb sandy slopes); L switches to Acro mode with the bell sound (wheelies with B, bunny hops, rails and bumpy slopes work) and back.
+  - [ ] Getting off and on again, and after saving and reloading, the BIKE keeps the last mode.
+  - [ ] L does nothing during a wheelie or bunny hop, on a rail, a bumpy slope, a muddy slope or a cracked floor.
+  - [ ] With BUTTON MODE L=A: on the BIKE, L switches the mode and does not talk to NPCs; A still does; on foot, L works as A.
+  - [ ] The sprite is the same in both modes and looks right when moving fast, turning, doing wheelies and with a following Pokémon hidden/restored.
+  - [ ] The Cycling Road (Route 110) time challenge starts when entering in Mach mode and not in Acro mode.
 - [ ] **Quick Pokémon Center healing** — in-game testing pending.
   - [ ] Talking to a nurse (e.g. Oldale Town) heals at once, with no question: the healing machine animation and jingle play, the nurse bows and says "Your POKéMON are fully healed. We hope to see you again!", and the party is fully healed.
   - [ ] The following Pokémon hides during the healing and comes back after it.

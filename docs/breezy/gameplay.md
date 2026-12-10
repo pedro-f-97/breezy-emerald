@@ -29,6 +29,7 @@ Status values follow the definitions in `roadmap.md`.
 | Faster Battle Pauses | Pauses after battle messages halved (`B_WAIT_TIME_MULTIPLIER` 16 → 8); weather indicator appears instantly | Implemented – Untested |
 | No Extra Save Confirmation | Saving over your own game no longer asks a second time; the warning before overwriting a different game file stays | Implemented – Untested |
 | Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Untested |
+| Single Bike with Two Modes | Rydel gives one BIKE with a Mach mode and an Acro mode; L switches modes while riding (also with L=A); the last mode is remembered | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
@@ -243,6 +244,42 @@ is actually being developed or modified.
     "You want the usual, am I right?", which asked YES/NO). After healing
     she says "Thank you for waiting." and "We hope to see you again!", as
     before for the Gold Card.
+
+- **Single Bike with two modes** (Implemented – Untested): Rydel gives
+  one BIKE (`ITEM_BICYCLE`, Key Items) instead of a choice between the
+  Mach Bike and the Acro Bike (see `world.md`, Mauville City Bike Shop).
+  - Riding: using the BIKE mounts it in the last mode used
+    (`ItemUseOnFieldCB_Bike()`, `src/item_use.c`). The mode is stored in
+    `FLAG_BIKE_ACRO_MODE` (flag `0x3A`, was `FLAG_UNUSED_0x03A`): clear =
+    Mach mode, set = Acro mode. A new game starts in Mach mode. Each mode
+    behaves exactly like the original bike (Mach: speed, cracked floors,
+    sandy slopes; Acro: wheelies, bunny hops, rails, bumpy slopes).
+  - Switching: pressing L while riding switches between the two modes
+    (`TrySwitchBikeMode()`, called at the start of `MovePlayerOnBike()`
+    in `src/bike.c`) and plays the bike bell sound (`SE_BIKE_BELL`). The
+    speed is reset to standing. It only works when the player is between
+    steps, the BIKE is in the Bag and the Acro state is normal (not during
+    a wheelie, a bunny hop, a jump or on a slope), and not while standing
+    on a bumpy slope, a muddy slope, a cracked floor or a rail.
+  - L=A button mode: while riding, L switches the mode and no longer acts
+    as A (`FieldGetPlayerInput()`, `src/field_control_avatar.c`); a real A
+    press still works. On foot, L stays A.
+  - Sprite: both modes use the Acro Bike sprite. The player's Mach Bike
+    graphics (`gObjectEventGraphicsInfo_BrendanMachBike` and
+    `gObjectEventGraphicsInfo_MayMachBike` in
+    `src/data/object_events/object_event_graphics_info.h`) now use the Acro
+    Bike images and animation table; their graphics IDs stay separate, so
+    the game still knows which mode the player is in. The rival's Mach
+    Bike sprites are unchanged.
+  - Item description: "A folding bicycle with Mach and Acro modes. L
+    switches." (`src/data/items.h`; was "A folding bicycle that is faster
+    than the Running Shoes.").
+  - Not changed: the Mach Bike and Acro Bike items still exist (debug menu
+    only) and keep their own behavior; bike checks read the current mode
+    (`GetPlayerAvatarBike`), so the Cycling Road time challenge starts
+    only when entering in Mach mode, as with the Mach Bike before; NPC lines that mention the MACH
+    BIKE or ACRO BIKE (Route 110, Jagged Pass, a Match Call text) are
+    unchanged.
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

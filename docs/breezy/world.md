@@ -1237,6 +1237,27 @@ Drawn in Porymap on top of the first version.
   free for a future use (for example a shop or an in-game trade); not yet
   defined.
 
+## Mauville City
+
+### Bike Shop (`MauvilleCity_BikeShop`) — Rydel gives one Bike (Implemented – Untested)
+
+- Rydel (`MauvilleCity_BikeShop_EventScript_Rydel`) keeps his greeting
+  and the question "Did you come from far away?".
+  - YES: his original "That's ridiculously far!" lines, then he gives
+    the BIKE (`ITEM_BICYCLE`).
+  - NO: he jokes that shoes don't get that filthy from a stroll around
+    the block, says the player must have come from Littleroot, and gives
+    the BIKE anyway (was: "Then, I guess you have no need for any of my
+    BIKES." and no bike until talked to again). `FLAG_DECLINED_BIKE` is
+    still set on this path.
+  - After the gift he explains the two modes (MACH and ACRO) and that L
+    switches them while riding; `FLAG_RECEIVED_BIKE` is set once the
+    BIKE is given. Talking to him again gives a short reminder about L.
+- Removed: the choice between the Mach Bike and the Acro Bike, the bike
+  exchange, and the `SwapRegisteredBike` call. The Mach Bike and Acro
+  Bike handbooks at the back of the shop are unchanged.
+- How the BIKE works: see `gameplay.md` (Single Bike with two modes).
+
 ## Route 110
 
 - **Modified** — rival battle (`data/maps/Route110/scripts.inc`): after

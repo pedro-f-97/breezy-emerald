@@ -30,8 +30,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanMachBike = 
     .compressionMode = OBJECT_EVENT_COMPRESSION_NONE,
     .oam = &gObjectEventBaseOam_32x32,
     .subspriteTables = sOamTables_32x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_BrendanMachBike,
+    .anims = sAnimTable_AcroBike, // Breezy Emerald: one Bike, both modes use the Acro Bike sprite
+    .images = sPicTable_BrendanAcroBike,
 };
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanAcroBike = {
@@ -1614,8 +1614,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayMachBike = {
     .compressionMode = OBJECT_EVENT_COMPRESSION_NONE,
     .oam = &gObjectEventBaseOam_32x32,
     .subspriteTables = sOamTables_32x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_MayMachBike,
+    .anims = sAnimTable_AcroBike, // Breezy Emerald: one Bike, both modes use the Acro Bike sprite
+    .images = sPicTable_MayAcroBike,
 };
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MayAcroBike = {

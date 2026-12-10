@@ -1,9 +1,11 @@
 #include "global.h"
 #include "bike.h"
+#include "event_data.h"
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
 #include "fieldmap.h"
 #include "field_specials.h"
+#include "item.h"
 #include "metatile_behavior.h"
 #include "oras_dowse.h"
 #include "overworld.h"
@@ -158,8 +160,52 @@ static const struct BikeHistoryInputInfo sAcroBikeTricksList[] =
 };
 
 // code
+// Breezy Emerald: the single Bike has a Mach mode and an Acro mode, switched with L.
+// The switch is only allowed while stopped or riding normally, never in the middle
+// of an Acro trick or on tiles that need a specific mode.
+static bool32 TrySwitchBikeMode(u16 newKeys)
+{
+    s16 x, y;
+    u8 behavior;
+
+    if (IS_FRLG || !(newKeys & L_BUTTON))
+        return FALSE;
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
+        return FALSE;
+    if (!CheckBagHasItem(ITEM_BICYCLE, 1))
+        return FALSE;
+    if (gPlayerAvatar.acroBikeState != ACRO_STATE_NORMAL)
+        return FALSE;
+
+    PlayerGetDestCoords(&x, &y);
+    behavior = MapGridGetMetatileBehaviorAt(x, y);
+    if (MetatileBehavior_IsBumpySlope(behavior)
+     || MetatileBehavior_IsMuddySlope(behavior)
+     || MetatileBehavior_IsCrackedFloor(behavior)
+     || MetatileBehavior_IsIsolatedVerticalRail(behavior)
+     || MetatileBehavior_IsIsolatedHorizontalRail(behavior)
+     || MetatileBehavior_IsVerticalRail(behavior)
+     || MetatileBehavior_IsHorizontalRail(behavior))
+        return FALSE;
+
+    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
+    {
+        FlagSet(FLAG_BIKE_ACRO_MODE);
+        SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_ACRO_BIKE);
+    }
+    else
+    {
+        FlagClear(FLAG_BIKE_ACRO_MODE);
+        SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_MACH_BIKE);
+    }
+    PlaySE(SE_BIKE_BELL);
+    return TRUE;
+}
+
 void MovePlayerOnBike(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
+    if (TrySwitchBikeMode(newKeys))
+        return;
     if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
         MovePlayerOnStandardBike(direction, newKeys, heldKeys);
     else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
