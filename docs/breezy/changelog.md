@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (Medicine pocket)
+
+- New MEDICINE Bag pocket between Items and Poké Balls with 39 items
+  (potions, status healers, Revives, PP items, vitamins, Rare Candy).
+  Items pocket 150 → 110, Medicine 40, so the save size is unchanged;
+  saves from earlier builds are not supported. Details in `gameplay.md`.
+
 ### Gameplay — Added (auto-run option)
 
 - New AUTO-RUN option in the Options menu, replacing SOUND: when on, the

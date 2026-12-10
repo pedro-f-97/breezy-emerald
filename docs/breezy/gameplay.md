@@ -22,9 +22,10 @@ Status values follow the definitions in `roadmap.md`.
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
+| Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
-| Auto-Sorted Bag Pockets | Items pocket always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
+| Auto-Sorted Bag Pockets | Items and Medicine pockets always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
 | Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3%, see `pokemon.md`) | Implemented – Untested |
@@ -430,6 +431,38 @@ is actually being developed or modified.
   can no longer be reordered with SELECT (`CanSwapItems()`), as with TMs
   and Berries. The START sort menu is unchanged; a manual sort of these
   two pockets lasts until the list is next rebuilt.
+- **Medicine pocket** (Implemented – Untested): a sixth Bag pocket,
+  MEDICINE, between ITEMS and POKé BALLS (`POCKET_MEDICINE` in
+  `enum Pocket`, `include/constants/item.h`). Pocket order with ←/→:
+  Items, Medicine, Poké Balls, TMs & HMs, Berries, Key Items.
+  - Capacity: `BAG_MEDICINE_COUNT` = 40 slots, taken from the Items
+    pocket (`BAG_ITEMS_COUNT` 150 → 110; `include/constants/global.h`),
+    so `struct Bag` (`include/global.h`, new `medicine` array after
+    `items`) and the save keep the same size. The Items pocket was not
+    cut to 100 because about 101 different Items-pocket items have a
+    source in the game (world viewer data); 39 items use the Medicine
+    pocket, so they all fit. The bag layout changes, so saves from
+    earlier builds are not supported.
+  - Items moved from Items to Medicine (`.pocket` in `src/data/items.h`,
+    39 items, chosen by their sort type): health recovery (Potion, Super
+    Potion, Hyper Potion, Max Potion, Full Restore, Revive, Max Revive,
+    Fresh Water, Soda Pop, Lemonade, Moomoo Milk, Energy Powder, Energy
+    Root, Revival Herb, Berry Juice, Sacred Ash, Sweet Heart), status
+    recovery (Heal Powder, Antidote, Paralyze Heal, Burn Heal, Ice Heal,
+    Awakening, Full Heal, Lava Cookie, Honey), PP recovery (Ether, Max
+    Ether, Elixir, Max Elixir), vitamins and PP boosters (HP Up, Protein,
+    Iron, Calcium, Zinc, Carbos, PP Up, PP Max) and Rare Candy. X items,
+    flutes and Berries are unchanged.
+  - Behaves like the Items pocket: same actions (Use, Give, Toss),
+    always sorted by type, items cannot be swapped with SELECT
+    (`src/item_menu.c`). The Bag picture reuses the Items pocket picture
+    (`src/item_menu_icons.c`); the pocket name is "MEDICINE"
+    (`gPocketNamesStringsTable`, `src/strings.c`), also used in the
+    "put away in the … POCKET" message. The debug "give all items" option
+    also fills the Medicine pocket (`src/debug.c`).
+  - Not changed: the external-tool fields in `src/rom_header_gf.c` (no
+    field for the new pocket; `bagCountItems` now reads 110), the PC
+    item storage (50) and the Battle Pyramid bag.
 - **Removed items**: removed items lose their constant
   (`include/constants/items.h`), their entry in `src/data/items.h`, their
   icon and palette (`src/data/graphics/items.h`, `include/graphics.h` and

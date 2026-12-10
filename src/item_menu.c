@@ -60,8 +60,9 @@
 #define MAX_POCKET_ITEMS  ((max(BAG_TMHM_COUNT,              \
                             max(BAG_BERRIES_COUNT,           \
                             max(BAG_ITEMS_COUNT,             \
+                            max(BAG_MEDICINE_COUNT,          \
                             max(BAG_KEYITEMS_COUNT,          \
-                                BAG_POKEBALLS_COUNT))))) + 1)
+                                BAG_POKEBALLS_COUNT)))))) + 1)
 
 // Up to 8 item slots can be visible at a time
 #define MAX_ITEMS_SHOWN 8
@@ -1139,6 +1140,7 @@ void UpdatePocketItemList(enum Pocket pocketId)
         SortItemsInBag(pocket, SORT_BY_INDEX);
         break;
     case POCKET_ITEMS: // Breezy Emerald: Items are always sorted by type.
+    case POCKET_MEDICINE: // Breezy Emerald: so is the Medicine pocket.
         SortItemsInBag(pocket, SORT_BY_TYPE);
         break;
     default:
@@ -1489,6 +1491,7 @@ static bool8 CanSwapItems(void)
         if (gBagPosition.pocket != POCKET_TM_HM
          && gBagPosition.pocket != POCKET_BERRIES
          && gBagPosition.pocket != POCKET_ITEMS
+         && gBagPosition.pocket != POCKET_MEDICINE
          && gBagPosition.pocket != POCKET_POKE_BALLS)
             return TRUE;
     }
@@ -1675,6 +1678,7 @@ static void OpenContextMenu(u8 taskId)
             switch (gBagPosition.pocket)
             {
             case POCKET_ITEMS:
+            case POCKET_MEDICINE: // Breezy Emerald: same actions as the Items pocket
                 gBagMenu->contextMenuItemsPtr = gBagMenu->contextMenuItemsBuffer;
                 gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_ItemsPocket);
                 memcpy(&gBagMenu->contextMenuItemsBuffer, &sContextMenuItems_ItemsPocket, sizeof(sContextMenuItems_ItemsPocket));

@@ -167,6 +167,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Medicine pocket** (new game required) — in-game testing pending.
+  - [ ] The Bag shows the MEDICINE pocket between ITEMS and POKé BALLS, with the Items pocket picture; ←/→ go through all six pockets in order.
+  - [ ] Potions, status healers, Revives, Ethers, vitamins and Rare Candy go to MEDICINE when picked up or bought, and the message says "MEDICINE POCKET"; Repels, X items and held items stay in ITEMS.
+  - [ ] MEDICINE is sorted by type and offers Use, Give and Toss; using a Potion on a Pokémon from the field works.
+  - [ ] In battle, items from MEDICINE can be used (e.g. a Potion, Full Heal).
+  - [ ] Selling from MEDICINE in a Poké Mart and depositing into the PC work.
 - [ ] **Auto-run option and running indoors** — in-game testing pending.
   - [ ] The Options menu shows AUTO-RUN (OFF/ON) instead of SOUND; the choice is kept after closing the menu and after saving and reloading.
   - [ ] With a new game, AUTO-RUN starts on OFF; an existing save also shows OFF.
