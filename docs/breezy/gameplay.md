@@ -30,6 +30,7 @@ Status values follow the definitions in `roadmap.md`.
 | No Extra Save Confirmation | Saving over your own game no longer asks a second time; the warning before overwriting a different game file stays | Implemented – Untested |
 | Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Untested |
 | Single Bike with Two Modes | Rydel gives one BIKE with a Mach mode and an Acro mode; L switches modes while riding (also with L=A); the last mode is remembered | Implemented – Untested |
+| Continue Screen | With a saved game, the main menu shows a new screen: player mugshot, name, Pokédex and badge counts, saved location, play time and party icons, with CONTINUE, NEW GAME and OPTION buttons (no Mystery Gift / Mystery Events). Graphics by Mudskip | Implemented – Untested |
 | Registered Item List | Up to 10 key items can be registered; SELECT uses the only one or opens a list of them, SELECT + L and SELECT + R use the two items given a shortcut in that list | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
@@ -342,6 +343,39 @@ is actually being developed or modified.
     been tested; a new game is recommended.
   - The `SwapRegisteredBike` special now swaps the Mach and Acro Bikes in
     the list and the shortcuts (not used by any script).
+
+- **Continue screen** (Implemented – Untested): new main menu screen
+  for a saved game (`src/continue_menu.c`, `include/continue_menu.h`,
+  graphics in `graphics/continue_menu/`). Original implementation for
+  this project, based on Mudskip's main menu design; **graphics from
+  Mudskip's main menu** (Team Aqua's Hideout; see "Credits" in
+  `docs/breezy/README.md`) (panels, buttons, scrolling pattern, party slot shadows and
+  the Brendan and May mugshots), used with credit. The Mystery Gift and
+  Mystery Events buttons were removed from the panel tilemaps
+  (`main_tiles.bin`, `main_tiles_fem.bin`, tile rows 16–19 blanked).
+  - Layout: a large CONTINUE panel with the player's mugshot (Brendan or
+    May by the saved gender, and blue or red panels), the player name,
+    the Pokédex count (caught, National or Hoenn as in the classic menu;
+    only once the Pokédex is obtained) and the badge count; the header
+    bar shows the saved location and the play time; the right side
+    shows the party icons over slot shadows (fainted Pokémon do not
+    move). NEW GAME and OPTION buttons below. A diagonal pattern scrolls
+    in the background.
+  - Controls: the D-Pad moves between CONTINUE, NEW GAME and OPTION; the
+    selected button is lit and the rest of the screen is darkened (GPU
+    window 0 with the darken blend effect). A confirms; B returns to the
+    title screen. NEW GAME goes straight to Professor Birch's speech
+    (`CB2_NewGameBirchSpeechFromContinueMenu()`, `src/main_menu.c`);
+    OPTION opens the Options menu and returns to the continue screen
+    with OPTION selected.
+  - When it is used (`InitMainMenu()`, `src/main_menu.c`): when the save
+    file is valid and the clock works, the classic menu is skipped. When
+    the save is corrupted (older save loaded) or the internal battery is
+    dry, the classic menu shows its message first and then opens the
+    continue screen. With no saved game the classic NEW GAME / OPTION
+    menu is kept. Mystery Gift and Mystery Events are not reachable from
+    this screen even if they are enabled in the save (they are not used
+    by the project).
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

@@ -1,6 +1,7 @@
 #include "global.h"
 #include "trainer_pokemon_sprites.h"
 #include "bg.h"
+#include "continue_menu.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "constants/trainers.h"
@@ -173,6 +174,7 @@
 
 static EWRAM_DATA bool8 sStartedPokeBallTask = 0;
 static EWRAM_DATA u16 sCurrItemAndOptionMenuCheck = 0;
+static EWRAM_DATA bool8 sStartBirchSpeech = FALSE;
 
 static u8 sBirchSpeechMainTaskId;
 
@@ -574,8 +576,38 @@ void CB2_ReinitMainMenu(void)
     InitMainMenu(TRUE);
 }
 
+// New Game chosen on the continue screen: set up the main menu state and go
+// straight to Birch's speech.
+void CB2_NewGameBirchSpeechFromContinueMenu(void)
+{
+    sStartBirchSpeech = TRUE;
+    InitMainMenu(FALSE);
+}
+
+// A valid save with a working clock skips the classic menu and shows the
+// continue screen instead. Save or clock errors still go through the classic
+// menu, which hands over once the error messages have been read.
+static bool32 ShouldShowContinueMenu(void)
+{
+    if (IS_FRLG)
+        return FALSE;
+    if (gSaveFileStatus != SAVE_STATUS_OK)
+        return FALSE;
+    return !(RtcGetErrorStatus() & RTC_ERR_FLAG_MASK);
+}
+
 static u32 InitMainMenu(bool8 returningFromOptionsMenu)
 {
+    bool32 startBirchSpeech = sStartBirchSpeech;
+
+    sStartBirchSpeech = FALSE;
+    if (!startBirchSpeech && ShouldShowContinueMenu())
+    {
+        sCurrItemAndOptionMenuCheck = 0;
+        StartContinueMenu(returningFromOptionsMenu);
+        return 0;
+    }
+
     SetVBlankCallback(NULL);
 
     SetGpuReg(REG_OFFSET_DISPCNT, 0);
@@ -600,7 +632,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
     ResetTasks();
     ResetSpriteData();
     FreeAllSpritePalettes();
-    if (returningFromOptionsMenu)
+    if (returningFromOptionsMenu || startBirchSpeech)
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0x10, 0, RGB_BLACK); // fade to black
     else
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0x10, 0, RGB_WHITEALPHA); // fade to white
@@ -628,7 +660,17 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
     ShowBg(0);
     HideBg(1);
-    CreateTask(Task_MainMenuCheckSaveFile, 0);
+    if (startBirchSpeech)
+    {
+        FreeAllWindowBuffers();
+        gPlttBufferUnfaded[0] = RGB_BLACK;
+        gPlttBufferFaded[0] = RGB_BLACK;
+        CreateTask(Task_NewGameBirchSpeech_Init, 0);
+    }
+    else
+    {
+        CreateTask(Task_MainMenuCheckSaveFile, 0);
+    }
 
     return 0;
 }
@@ -764,6 +806,14 @@ static void Task_DisplayMainMenu(u8 taskId)
 
     if (!gPaletteFade.active)
     {
+        if (!IS_FRLG && tMenuType != HAS_NO_SAVED_GAME)
+        {
+            sCurrItemAndOptionMenuCheck = 0;
+            FreeAllWindowBuffers();
+            DestroyTask(taskId);
+            StartContinueMenu(FALSE);
+            return;
+        }
         SetGpuReg(REG_OFFSET_WIN0H, 0);
         SetGpuReg(REG_OFFSET_WIN0V, 0);
         SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_OBJ);

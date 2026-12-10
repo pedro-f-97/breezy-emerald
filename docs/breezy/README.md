@@ -17,6 +17,20 @@ docs/breezy/
 └── gameplay.md      # Gameplay mechanics, systems, configuration changes
 ```
 
+## Credits
+
+Third-party resources used by Breezy Emerald, besides pokeemerald-expansion
+(see the repository `README.md` and `CREDITS.md`):
+
+- **Mudskip's main menu** (Team Aqua's Hideout, `TeamAquasHideout/pokeemerald`,
+  branch `main_menu`) — continue screen graphics (`graphics/continue_menu/`):
+  panels and buttons, scrolling background, party slot shadows and the
+  Brendan and May mugshots. In that repository the graphics were added by
+  TeamAquasHideout, and the female variants (`main_tiles_fem`,
+  `icon_shadow_fem`) by mudskipper13. The individual artist of each image
+  is not recorded there. The code is an original implementation. See
+  "Continue screen" in `gameplay.md`.
+
 ## Standards
 
 - All documentation in English.

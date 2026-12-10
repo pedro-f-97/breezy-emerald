@@ -223,6 +223,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.
   - [ ] Without the rod from Petalburg, the Route 118 (or Mossdeep) fisherman gives the FISHING ROD first, then the bait; the Petalburg fisherman afterwards only asks how the fishing is.
   - [ ] The texts fit the boxes; the FISHING ROD works from SELECT and the registered item list.
+- [ ] **Continue screen** — in-game testing pending.
+  - [ ] With a saved game, the title screen opens the continue screen (fade from white); the classic menu does not flash first.
+  - [ ] Brendan save: Brendan mugshot and blue panels; May save: May mugshot and red panels.
+  - [ ] Name, badge count, Pokédex count (hidden before the Pokédex is obtained), location and play time are correct and fit their places; long location names (e.g. a Safari Zone or Battle Frontier area) are not cut.
+  - [ ] Party icons match the party in order (1 to 6), eggs show the egg icon, fainted Pokémon do not move; empty slots show no shadow.
+  - [ ] The D-Pad moves between CONTINUE, NEW GAME and OPTION with a sound; the selected button is lit and everything else darkened; the background pattern scrolls smoothly.
+  - [ ] CONTINUE loads the game; NEW GAME starts Professor Birch's speech normally (music, Birch, Lotad, gender and name menus) and the new game starts correctly; OPTION opens the Options menu and returns to the continue screen with OPTION selected; B returns to the title screen.
+  - [ ] With no save file, the classic NEW GAME / OPTION menu still works.
+  - [ ] Corrupted save or dry battery message (if it can be tested): the classic message appears, then the continue screen.
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).

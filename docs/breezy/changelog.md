@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (Continue screen)
+
+- With a saved game, the main menu shows a new continue screen with the
+  player's mugshot, name, Pokédex and badge counts, saved location, play
+  time and party icons, and CONTINUE, NEW GAME and OPTION buttons. The
+  Mystery Gift and Mystery Events buttons are not included. Graphics from
+  Mudskip's main menu (Team Aqua's Hideout), used with credit; original code for this project.
+
 ### World — Added (Night lighting)
 
 - At night, city windows glow, Rustboro City street lamps glow and
