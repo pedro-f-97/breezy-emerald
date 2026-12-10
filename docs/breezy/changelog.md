@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-10
 
+### World — Fixed (Rustboro City police colours)
+
+- The three Rustboro City police officers were drawn all black: their FRLG
+  palette (`OBJ_EVENT_PAL_TAG_NPC_BLUE`) was only built for FRLG. It is now
+  also built and loaded in Emerald. See "Rustboro City" in `world.md`.
+
 ### World — Fixed (Route 104 beach collisions)
 
 - Fixed the wrong collisions on the redesigned Route 104 beach found in

@@ -1688,8 +1688,13 @@ robbery of the Devon Corporation before the Rustboro Gym opens.
   `#if IS_FRLG` blocks (`src/data/object_events/object_event_graphics.h`,
   `object_event_pic_tables.h`, `object_event_graphics_info.h`,
   `object_event_graphics_info_pointers.h`), so the sprite is built in
-  both games; it uses the Emerald NPC blue palette
-  (`OBJ_EVENT_PAL_TAG_NPC_BLUE`). Rustboro City is the only non-FRLG map
+  both games. It uses the FRLG NPC blue palette
+  (`OBJ_EVENT_PAL_TAG_NPC_BLUE`, `graphics/object_events/palettes/npc_blue.pal`,
+  the same colours as the sprite's own palette). **Fixed** (2026-12-10):
+  the officers were then drawn all black, because that palette was also
+  only built and listed for FRLG; `gObjectEventPal_NpcBlue` and its entry
+  in `sObjectEventSpritePalettes` (`src/event_object_movement.c`) were
+  moved out of the `#if IS_FRLG` blocks too. Rustboro City is the only non-FRLG map
   that uses an FRLG-only sprite. Officers:
   - at the Gym door (x 27, y 20, facing south): he **blocks the door**
     (the only tile that leads to it). He says the police are on alert
