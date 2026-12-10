@@ -49,10 +49,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ A seen species shows its EV yield (e.g. Zigzagoon "1 Spe", Machop "1 Atk"); an unseen one shows "--------".
   - ✅ A three-stat yield (e.g. Kingdra or Infernape, if seen) fits the box (narrower font).
 
-- [ ] **Route 116 and Rusturf Tunnel trainers** — in-game testing pending.
-  - [ ] Route 116: Joey (Machop 10, Pidgey 11), Jose (Combee 10, Beautifly 11), Jerry (Ralts 10, Oddish 11), Karen (Whismur 10, Swablu 11), Janice (Jigglypuff 10, Snubbull 11), Clark (Roggenrola 10, Onix 11), Devan (Drilbur 10, Dwebble 11), Johnson (Taillow 10, Noibat 11), Dawson (Skitty 10, Eevee 11 @ Nugget), Sarah (Spritzee 10, Swirlix 11 @ Nugget).
-  - [ ] The three Grunts use the new moves and the Team Aqua species (`trainers.md`): Route 116 Grunt Remoraid 11 and Wingull 12; Peeko Grunt Chinchou 13, Wingull 13, Carvanha 14; tunnel entrance Grunt Seel 12, Tentacool 12, Qwilfish 13.
-  - [ ] Note the player's levels on reaching Roxanne (Lv. 12–15) to decide whether her Gym needs higher levels (see "Roxanne's Level Check" in `roadmap.md`).
+- [ ] **Route 116 and Rusturf Tunnel trainers** — Route 116 tested in-game (2026-12-10); the Rusturf Tunnel Grunts and the rematches are pending.
+  - ✅ Route 116: Joey (Machop 10, Pidgey 11), Jose (Combee 10, Beautifly 11), Jerry (Ralts 10, Oddish 11), Karen (Whismur 10, Swablu 11), Janice (Jigglypuff 10, Snubbull 11), Clark (Roggenrola 10, Onix 11), Devan (Drilbur 10, Dwebble 11), Johnson (Taillow 10, Noibat 11), Dawson (Skitty 10, Eevee 11 @ Nugget), Sarah (Spritzee 10, Swirlix 11 @ Nugget).
+  - ✅ The Route 116 Grunt uses the new moves and the Team Aqua species (`trainers.md`): Remoraid 13 and Wingull 14.
+  - [ ] The two Rusturf Tunnel Grunts use the new moves and the Team Aqua species (`trainers.md`): Peeko Grunt Chinchou 13, Wingull 13, Carvanha 14; tunnel entrance Grunt Seel 12, Tentacool 12, Qwilfish 13.
+  - ✅ Note the player's levels on reaching Roxanne (Lv. 12–15) to decide whether her Gym needs higher levels (see "Roxanne's Level Check" in `roadmap.md`).
   - [ ] Later (five badges): Jerry's and Karen's rematches show the new teams.
 
 - [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.
@@ -61,10 +62,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Moves, abilities and natures match `trainers.md`.
   - [ ] Later (five badges): James's, Haley's and Winston's rematches show the new teams.
 
-- [ ] **Route 102 and Route 104 trainers** — in-game testing pending.
-  - [ ] Route 102: Calvin (Lillipup 5, Poochyena 6), Rick (Spinarak 5, Venipede 6), Tiana (Hoppip 5, Marill 6), Allen (Taillow 5, Meowth 6).
-  - [ ] Route 104: Cindy (Ducklett 7, Zigzagoon 8 @ Nugget), Billy (Surskit 7, Sewaddle 8), Darian (Krabby 7, Skrelp 8).
-  - [ ] Moves, abilities and natures match `trainers.md`; difficulty feels right before Wally (Lv. 7) and Petalburg Woods.
+- [ ] **Route 102 and Route 104 trainers** — tested in-game (2026-12-10) except the rematches, which need five badges.
+  - ✅ Route 102: Calvin (Lillipup 5, Poochyena 6), Rick (Spinarak 5, Venipede 6), Tiana (Hoppip 5, Marill 6), Allen (Taillow 5, Meowth 6).
+  - ✅ Route 104: Cindy (Ducklett 7, Zigzagoon 8 @ Nugget), Billy (Surskit 7, Sewaddle 8), Darian (Krabby 7, Skrelp 8).
+  - ✅ Moves, abilities and natures match `trainers.md`; difficulty feels right before Wally (Lv. 7) and Petalburg Woods.
   - [ ] Later (five badges): Calvin's and Cindy's rematches show the new teams.
 
 - [ ] **Norman's Gym as the second Gym** — in-game testing pending.
@@ -173,23 +174,23 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Level 2 and up: opponents avoid moves the player's Pokémon is immune to by type, and use Protect or status moves sensibly against an unseen moveset.
   - [ ] Gym Leaders and rivals switch out of bad matchups, keep their ace for last and do not keep using a move into a Pokémon switched in that is immune to it.
   - [ ] Battles against level 1–4 trainers (e.g. Calvin, a Petalburg Woods trainer, Roxanne, an Elite Four member via debug) show no errors or freezes, and the AI does not take noticeably long to choose.
-- [ ] **Medicine pocket** (new game required) — in-game testing pending.
-  - [ ] The Bag shows the MEDICINE pocket between ITEMS and POKé BALLS, with the Items pocket picture; ←/→ go through all six pockets in order.
-  - [ ] Potions, status healers, Revives, Ethers, vitamins and Rare Candy go to MEDICINE when picked up or bought, and the message says "MEDICINE POCKET"; Repels, X items and held items stay in ITEMS.
-  - [ ] MEDICINE is sorted by type and offers Use, Give and Toss; using a Potion on a Pokémon from the field works.
-  - [ ] An NPC giving a Medicine item (`giveitem`) shows the fanfare and the "put the … in the MEDICINE POCKET" message, and the rest of the NPC's script continues.
-  - [ ] An item ball with a Medicine item (e.g. a Potion) is picked up and disappears; a hidden Medicine item is picked up and does not come back.
-  - [ ] The Lilycove Department Store rooftop vending machines say the drink went to the MEDICINE POCKET.
-  - [ ] In battle, items from MEDICINE can be used (e.g. a Potion, Full Heal).
-  - [ ] Selling from MEDICINE in a Poké Mart and depositing into the PC work.
-- [ ] **Auto-run option and running indoors** — in-game testing pending.
-  - [ ] The Options menu shows AUTO-RUN (OFF/ON) instead of SOUND; the choice is kept after closing the menu and after saving and reloading.
-  - [ ] With a new game, AUTO-RUN starts on OFF; an existing save also shows OFF.
-  - [ ] With AUTO-RUN on and the Running Shoes, the player runs without pressing B and walks while holding B; with it off, B runs as before.
-  - [ ] Before getting the Running Shoes, the player always walks, with AUTO-RUN on or off.
-  - [ ] With AUTO-RUN on, surfing, biking, diving and the DexNav (holding A creeps) work as before.
-  - [ ] Running works inside houses, Pokémon Centers, Poké Marts and caves.
-  - [ ] With headphones, music and cries play in stereo (instruments panned left/right), on a new game and on a save that was on MONO.
+- ✅ **Medicine pocket** (new game required) — tested in-game (2026-12-10).
+  - ✅ The Bag shows the MEDICINE pocket between ITEMS and POKé BALLS, with the Items pocket picture; ←/→ go through all six pockets in order.
+  - ✅ Potions, status healers, Revives, Ethers, vitamins and Rare Candy go to MEDICINE when picked up or bought, and the message says "MEDICINE POCKET"; Repels, X items and held items stay in ITEMS.
+  - ✅ MEDICINE is sorted by type and offers Use, Give and Toss; using a Potion on a Pokémon from the field works.
+  - ✅ An NPC giving a Medicine item (`giveitem`) shows the fanfare and the "put the … in the MEDICINE POCKET" message, and the rest of the NPC's script continues.
+  - ✅ An item ball with a Medicine item (e.g. a Potion) is picked up and disappears; a hidden Medicine item is picked up and does not come back.
+  - ✅ The Lilycove Department Store rooftop vending machines say the drink went to the MEDICINE POCKET.
+  - ✅ In battle, items from MEDICINE can be used (e.g. a Potion, Full Heal).
+  - ✅ Selling from MEDICINE in a Poké Mart and depositing into the PC work.
+- ✅ **Auto-run option and running indoors** — tested in-game (2026-12-10).
+  - ✅ The Options menu shows AUTO-RUN (OFF/ON) instead of SOUND; the choice is kept after closing the menu and after saving and reloading.
+  - ✅ With a new game, AUTO-RUN starts on OFF; an existing save also shows OFF.
+  - ✅ With AUTO-RUN on and the Running Shoes, the player runs without pressing B and walks while holding B; with it off, B runs as before.
+  - ✅ Before getting the Running Shoes, the player always walks, with AUTO-RUN on or off.
+  - ✅ With AUTO-RUN on, surfing, biking, diving and the DexNav (holding A creeps) work as before.
+  - ✅ Running works inside houses, Pokémon Centers, Poké Marts and caves.
+  - ✅ With headphones, music and cries play in stereo (instruments panned left/right), on a new game and on a save that was on MONO.
 - [ ] **Item icon and description when obtaining items** (new game required) — in-game testing pending.
   - [ ] The first time an item is picked up from the ground (e.g. a Potion on Route 102), a box at the top shows its icon and description during the "put away" message, and it closes afterwards.
   - [ ] Getting the same item again shows only its icon at the right of the message box, with no top box.
@@ -197,56 +198,56 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Buying a Lava Cookie (Mt. Chimney) or a Soda Pop (Route 109 Seashore House): the money box closes before the item box appears, with no overlap.
   - [ ] In a dark cave that needs Flash, the icon is still visible.
   - [ ] Seen items are remembered after saving and reloading.
-- [ ] **Following Pokémon** — in-game testing pending.
-  - [ ] The first non-fainted party Pokémon follows the player, comes out of its own Poké Ball and changes when the party order changes or the lead faints.
-  - [ ] Talking to it shows a reaction message and an emote; the text fits in the box.
-  - [ ] It is hidden while surfing, diving and cycling, and comes back afterwards; indoors, a large Pokémon (e.g. Wailord, Steelix) does not follow.
-  - [ ] Doors, warps, stairs, ledges, Strength boulders, Rock Climb and Waterfall work with a follower.
-  - [ ] Story scenes changed by the project work with a follower: Birch's rescue on Route 101 and the lab scene, Mom's beginner pack at the Littleroot exit, the rival on Route 103, the Route 103 Psyducks, Wally in Petalburg City, Norman's Gym doors, Petalburg Woods and Deep Petalburg Woods (Team Aqua, Norman, Shelly), the Rustboro robbery, Route 116 and Rusturf Tunnel, Scott's challenges in Rustboro City.
-  - [ ] Sprites look right for a few Generation IV–VI species and forms (e.g. Vivillon, Furfrou, Floette).
+- ✅ **Following Pokémon** — tested in-game (2026-12-10).
+  - ✅ The first non-fainted party Pokémon follows the player, comes out of its own Poké Ball and changes when the party order changes or the lead faints.
+  - ✅ Talking to it shows a reaction message and an emote; the text fits in the box.
+  - ✅ It is hidden while surfing, diving and cycling, and comes back afterwards; indoors, a large Pokémon (e.g. Wailord, Steelix) does not follow.
+  - ✅ Doors, warps, stairs, ledges, Strength boulders, Rock Climb and Waterfall work with a follower.
+  - ✅ Story scenes changed by the project work with a follower: Birch's rescue on Route 101 and the lab scene, Mom's beginner pack at the Littleroot exit, the rival on Route 103, the Route 103 Psyducks, Wally in Petalburg City, Norman's Gym doors, Petalburg Woods and Deep Petalburg Woods (Team Aqua, Norman, Shelly), the Rustboro robbery, Route 116 and Rusturf Tunnel, Scott's challenges in Rustboro City.
+  - ✅ Sprites look right for a few Generation IV–VI species and forms (e.g. Vivillon, Furfrou, Floette).
 - [ ] **Starting Poké Balls from Birch** (new game required) — in-game testing pending.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
-- [ ] **Night lighting effects** (play between 19:00 and 06:00 by the game clock) — in-game testing pending.
-  - [ ] At night, building windows glow yellow in Petalburg, Rustboro, Mauville, Slateport, Lilycove, Mossdeep, Sootopolis, Fortree, Fallarbor, Lavaridge, Pacifidlog and Ever Grande; by day they look as before.
-  - [ ] The Rustboro City street lamps glow and flicker at night (15 lamps, including the one at the new place near (14,16)); none floats where there is no lamp.
-  - [ ] The Pokémon Center and Poké Mart signs light up at night in the towns listed in `world.md`; the Petalburg Mart sign light is on the moved Mart, also when seen from Route 102.
-  - [ ] Colours change smoothly at dusk and dawn; no wrong colours on other tiles of these tilesets (for example roofs, water, grass).
-  - [ ] The project's tiles still look right: Rock Climb walls (general tileset) and the Deep Petalburg Woods forest entrances (Rustboro tileset).
-  - [ ] Lavaridge Town hot springs: the two old women and their shadows look right.
-  - [ ] Fading in and out of buildings and battles at night shows no colour glitches.
-- [ ] **Type icons in battle** — in-game testing pending.
+- ✅ **Night lighting effects** (play between 19:00 and 06:00 by the game clock) — tested in-game (2026-12-10).
+  - ✅ At night, building windows glow yellow in Petalburg, Rustboro, Mauville, Slateport, Lilycove, Mossdeep, Sootopolis, Fortree, Fallarbor, Lavaridge, Pacifidlog and Ever Grande; by day they look as before.
+  - ✅ The Rustboro City street lamps glow and flicker at night (15 lamps, including the one at the new place near (14,16)); none floats where there is no lamp.
+  - ✅ The Pokémon Center and Poké Mart signs light up at night in the towns listed in `world.md`; the Petalburg Mart sign light is on the moved Mart, also when seen from Route 102.
+  - ✅ Colours change smoothly at dusk and dawn; no wrong colours on other tiles of these tilesets (for example roofs, water, grass).
+  - ✅ The project's tiles still look right: Rock Climb walls (general tileset) and the Deep Petalburg Woods forest entrances (Rustboro tileset).
+  - ✅ Lavaridge Town hot springs: the two old women and their shadows look right.
+  - ✅ Fading in and out of buildings and battles at night shows no colour glitches.
+- [ ] **Type icons in battle** — "?" for unseen species tested in-game (2026-12-10); the other checks are pending.
   - [ ] While choosing a move, type icons appear next to the HP bars of the player's and the opponent's Pokémon (single and double battles) and hide again after choosing.
-  - [ ] Against a species never seen before, the opponent's icons show "?"; after that battle, the next battle against the same species shows its real types.
+  - ✅ Against a species never seen before, the opponent's icons show "?"; after that battle, the next battle against the same species shows its real types.
   - [ ] Dual-type Pokémon show two icons, single-type Pokémon one; a type change in battle (e.g. Soak, Roost) shows on the icons.
   - [ ] The icons do not overlap other parts of the battle interface.
-- [ ] **BW-style summary screen** — in-game testing pending.
-  - [ ] From the party menu: the four pages (Info, Skills, Battle Moves, Contest Moves) open and switch with Left/Right; Up/Down change Pokémon (Eggs skipped outside the Info page) and wrap around; the background scrolls; the Pokémon has a shadow and plays its animation again from time to time.
-  - [ ] Info page: species, Pokédex number, OT, ID, item, Nature memo, ability name and description fit their boxes; the friendship heart fills with friendship (try a new catch and a Pokémon with high friendship); a Pokémon cured of Pokérus shows the cured icon; shiny Pokémon show the shiny icon; the caught Poké Ball is the right one (e.g. Great Ball, Premier Ball).
-  - [ ] Skills page: A cycles stats → IVs → EVs → stats with exact numbers; stats raised/lowered by the Nature are red/blue; HP bar and EXP bar are correct.
-  - [ ] Battle Moves page: type icons have the right colours; the damage category icon is right for a physical, a special and a status move; power, accuracy, PP and descriptions fit; moves can be reordered with A.
-  - [ ] Contest Moves page: contest categories and appeal/jam hearts show.
-  - [ ] Eggs: only the Info page; the Egg sprite is right (including species with their own Egg sprite, if any can be obtained); no friendship heart.
-  - [ ] Rename: on the Info page, A opens the naming screen for a Pokémon you caught, from the party and from the PC; the new name is kept; not offered for traded Pokémon, Eggs or in battle.
-  - [ ] From the PC (party and boxes, and while moving a Pokémon): the screen opens and returns to the PC correctly.
-  - [ ] Learning a move with a full moveset (level up in battle, evolution, TM/HM, Move Tutor, Move Reminder): the select-move screen opens, the chosen move is replaced; cancelling keeps the old moves; an HM move can be replaced; underwater, Dive cannot be forgotten by the last Pokémon that knows it.
-  - [ ] Move Tutor / Move Reminder: after choosing (or cancelling) the move to forget, the NPC reacts correctly (uses the result of the choice).
-  - [ ] Move Deleter: choosing the move to delete works.
-  - [ ] In battle (Bag disabled in trainer battles, so open the party): the summary opens with moves locked and returns to the battle; the Battle Factory and trades open it with moves locked.
-  - [ ] No summary-screen Move Reminder prompt appears on the moves pages.
-- [ ] **Day/night tint in battles** (play in the morning, evening and at night by the game clock) — in-game testing pending.
-  - [ ] Wild battle on a route at night: the background, both Pokémon and the healthbox shadow are darker, matching the overworld; by day the battle looks as before.
-  - [ ] Trainer battle at night in a town or on a route: the opposing trainer (intro and mid-battle trainer slides) and the player's back sprite are tinted; the Poké Balls thrown at the start and when switching are tinted.
-  - [ ] Battles in buildings, caves and Gyms at night are not tinted at all (background, sprites and healthbox shadow).
-  - [ ] Opening the Bag, the party or the summary screen and returning to the battle keeps the same tint (not darker each time).
-  - [ ] Catching a Pokémon at night: the thrown ball and the capture animation look right; the ball on the summary screen is not tinted.
-  - [ ] Transform, form changes (e.g. Castform) and moves that show an extra Pokémon sprite keep the tint; Transform's pink tint still shows.
-  - [ ] In the morning and evening, and while the tint changes between periods, the sprites are tinted with a sensible strength (no too-light or too-dark sprites compared with the background).
-  - [ ] Double battles at night: all four Pokémon and both healthboxes look right.
-- [ ] **Single Fishing Rod** — in-game testing pending.
-  - [ ] The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
-  - [ ] At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).
+- ✅ **BW-style summary screen** — tested in-game (2026-12-10).
+  - ✅ From the party menu: the four pages (Info, Skills, Battle Moves, Contest Moves) open and switch with Left/Right; Up/Down change Pokémon (Eggs skipped outside the Info page) and wrap around; the background scrolls; the Pokémon has a shadow and plays its animation again from time to time.
+  - ✅ Info page: species, Pokédex number, OT, ID, item, Nature memo, ability name and description fit their boxes; the friendship heart fills with friendship (try a new catch and a Pokémon with high friendship); a Pokémon cured of Pokérus shows the cured icon; shiny Pokémon show the shiny icon; the caught Poké Ball is the right one (e.g. Great Ball, Premier Ball).
+  - ✅ Skills page: A cycles stats → IVs → EVs → stats with exact numbers; stats raised/lowered by the Nature are red/blue; HP bar and EXP bar are correct.
+  - ✅ Battle Moves page: type icons have the right colours; the damage category icon is right for a physical, a special and a status move; power, accuracy, PP and descriptions fit; moves can be reordered with A.
+  - ✅ Contest Moves page: contest categories and appeal/jam hearts show.
+  - ✅ Eggs: only the Info page; the Egg sprite is right (including species with their own Egg sprite, if any can be obtained); no friendship heart.
+  - ✅ Rename: on the Info page, A opens the naming screen for a Pokémon you caught, from the party and from the PC; the new name is kept; not offered for traded Pokémon, Eggs or in battle.
+  - ✅ From the PC (party and boxes, and while moving a Pokémon): the screen opens and returns to the PC correctly.
+  - ✅ Learning a move with a full moveset (level up in battle, evolution, TM/HM, Move Tutor, Move Reminder): the select-move screen opens, the chosen move is replaced; cancelling keeps the old moves; an HM move can be replaced; underwater, Dive cannot be forgotten by the last Pokémon that knows it.
+  - ✅ Move Tutor / Move Reminder: after choosing (or cancelling) the move to forget, the NPC reacts correctly (uses the result of the choice).
+  - ✅ Move Deleter: choosing the move to delete works.
+  - ✅ In battle (Bag disabled in trainer battles, so open the party): the summary opens with moves locked and returns to the battle; the Battle Factory and trades open it with moves locked.
+  - ✅ No summary-screen Move Reminder prompt appears on the moves pages.
+- ✅ **Day/night tint in battles** (play in the morning, evening and at night by the game clock) — tested in-game (2026-12-10).
+  - ✅ Wild battle on a route at night: the background, both Pokémon and the healthbox shadow are darker, matching the overworld; by day the battle looks as before.
+  - ✅ Trainer battle at night in a town or on a route: the opposing trainer (intro and mid-battle trainer slides) and the player's back sprite are tinted; the Poké Balls thrown at the start and when switching are tinted.
+  - ✅ Battles in buildings, caves and Gyms at night are not tinted at all (background, sprites and healthbox shadow).
+  - ✅ Opening the Bag, the party or the summary screen and returning to the battle keeps the same tint (not darker each time).
+  - ✅ Catching a Pokémon at night: the thrown ball and the capture animation look right; the ball on the summary screen is not tinted.
+  - ✅ Transform, form changes (e.g. Castform) and moves that show an extra Pokémon sprite keep the tint; Transform's pink tint still shows.
+  - ✅ In the morning and evening, and while the tint changes between periods, the sprites are tinted with a sensible strength (no too-light or too-dark sprites compared with the background).
+  - ✅ Double battles at night: all four Pokémon and both healthboxes look right.
+- [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
+  - ✅ The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
+  - ✅ At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).
   - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".
   - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.
   - [ ] Without the rod from Petalburg, the Route 118 (or Mossdeep) fisherman gives the FISHING ROD first, then the bait; the Petalburg fisherman afterwards only asks how the fishing is.
@@ -255,15 +256,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] At night, the tall grass gives Spinarak, Phantump, Venipede, Pumpkaboo and Carnivine (Lv. 13–16), never Beedrill; Phantump, Pumpkaboo and Carnivine never appear by day.
   - [ ] By day the table is unchanged (Venipede, Spinarak, Beedrill); fishing in the pond is the same by day and at night.
   - [ ] The DexNav and the Pokédex area screen show the new species in Deep Petalburg Woods at night.
-- [ ] **Continue screen** — in-game testing pending.
-  - [ ] With a saved game, the title screen opens the continue screen (fade from white); the classic menu does not flash first.
-  - [ ] Brendan save: Brendan mugshot and blue panels; May save: May mugshot and red panels.
-  - [ ] Name, badge count, Pokédex count (hidden before the Pokédex is obtained), location and play time are correct and fit their places; long location names (e.g. a Safari Zone or Battle Frontier area) are not cut.
-  - [ ] Party icons match the party in order (1 to 6), eggs show the egg icon, fainted Pokémon do not move; empty slots show no shadow.
-  - [ ] The D-Pad moves between CONTINUE, NEW GAME and OPTION with a sound; the selected button is lit and everything else darkened; the background pattern scrolls smoothly.
-  - [ ] CONTINUE loads the game; NEW GAME starts Professor Birch's speech normally (music, Birch, Lotad, gender and name menus) and the new game starts correctly; OPTION opens the Options menu and returns to the continue screen with OPTION selected; B returns to the title screen.
-  - [ ] With no save file, the classic NEW GAME / OPTION menu still works.
-  - [ ] Corrupted save or dry battery message (if it can be tested): the classic message appears, then the continue screen.
+- ✅ **Continue screen** — tested in-game (2026-12-10).
+  - ✅ With a saved game, the title screen opens the continue screen (fade from white); the classic menu does not flash first.
+  - ✅ Brendan save: Brendan mugshot and blue panels; May save: May mugshot and red panels.
+  - ✅ Name, badge count, Pokédex count (hidden before the Pokédex is obtained), location and play time are correct and fit their places; long location names (e.g. a Safari Zone or Battle Frontier area) are not cut.
+  - ✅ Party icons match the party in order (1 to 6), eggs show the egg icon, fainted Pokémon do not move; empty slots show no shadow.
+  - ✅ The D-Pad moves between CONTINUE, NEW GAME and OPTION with a sound; the selected button is lit and everything else darkened; the background pattern scrolls smoothly.
+  - ✅ CONTINUE loads the game; NEW GAME starts Professor Birch's speech normally (music, Birch, Lotad, gender and name menus) and the new game starts correctly; OPTION opens the Options menu and returns to the continue screen with OPTION selected; B returns to the title screen.
+  - ✅ With no save file, the classic NEW GAME / OPTION menu still works.
+  - ✅ Corrupted save or dry battery message (if it can be tested): the classic message appears, then the continue screen.
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).
@@ -284,11 +285,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With BUTTON MODE L=A: on the BIKE, L switches the mode and does not talk to NPCs; A still does; on foot, L works as A.
   - [ ] The sprite is the same in both modes and looks right when moving fast, turning, doing wheelies and with a following Pokémon hidden/restored.
   - [ ] The Cycling Road (Route 110) time challenge starts when entering in Mach mode and not in Acro mode.
-- [ ] **Quick Pokémon Center healing** — in-game testing pending.
-  - [ ] Talking to a nurse (e.g. Oldale Town) heals at once, with no question: the healing machine animation and jingle play, the nurse bows and says "Your POKéMON are fully healed. We hope to see you again!", and the party is fully healed.
-  - [ ] The following Pokémon hides during the healing and comes back after it.
-  - [ ] With a Pokémon with Pokérus, the first Pokérus explanation still appears after healing.
-  - [ ] With a Gold Card (4 Trainer Card stars): the first time, the nurse cuts her welcome short, shows "!", gives the GOLD CARD speech and heals without asking; later times she says "Oh, {PLAYER}! Welcome back! The usual? Coming right up!" and heals; the texts fit the box.
+- ✅ **Quick Pokémon Center healing** — tested in-game (2026-12-10).
+  - ✅ Talking to a nurse (e.g. Oldale Town) heals at once, with no question: the healing machine animation and jingle play, the nurse bows and says "Your POKéMON are fully healed. We hope to see you again!", and the party is fully healed.
+  - ✅ The following Pokémon hides during the healing and comes back after it.
+  - ✅ With a Pokémon with Pokérus, the first Pokérus explanation still appears after healing.
+  - ✅ With a Gold Card (4 Trainer Card stars): the first time, the nurse cuts her welcome short, shows "!", gives the GOLD CARD speech and heals without asking; later times she says "Oh, {PLAYER}! Welcome back! The usual? Coming right up!" and heals; the texts fit the box.
 - [ ] **No extra save confirmation** — in-game testing pending.
   - [ ] Saving over your own game: after "Would you like to save the game?" → YES, it saves at once, with no "already a saved file" question.
   - [ ] The first save on an empty save file works.
@@ -314,11 +315,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The move animation starts right after "X used Y!", with the text still shown.
   - [ ] In rain, sun, sandstorm or snow, the weather indicator appears at once when choosing a move and does not overlap other battle elements.
   - [ ] Double battles, trainer intros, Exp. gain and catching a Pokémon play without anything being cut off.
-- [ ] **Instant text speed by default, FAST or INSTANT only** — in-game testing pending.
-  - [ ] With no save (fresh ROM/emulator save), the Options menu shows INSTANT selected and Birch's intro prints each text box at once.
-  - [ ] The TEXT SPEED row shows only FAST and INSTANT, fits the window, and ←/→ switch between them; the choice is kept after closing the menu and after saving and reloading.
-  - [ ] With INSTANT, overworld, battle and menu texts still wait for A/B, and battle messages that advance on their own are still readable.
-  - [ ] An existing save keeps its own text speed option, also when starting a new game over it.
+- ✅ **Instant text speed by default, FAST or INSTANT only** — tested in-game (2026-12-10).
+  - ✅ With no save (fresh ROM/emulator save), the Options menu shows INSTANT selected and Birch's intro prints each text box at once.
+  - ✅ The TEXT SPEED row shows only FAST and INSTANT, fits the window, and ←/→ switch between them; the choice is kept after closing the menu and after saving and reloading.
+  - ✅ With INSTANT, overworld, battle and menu texts still wait for A/B, and battle messages that advance on their own are still readable.
+  - ✅ An existing save keeps its own text speed option, also when starting a new game over it.
 - [ ] **Route 103 Psyduck surf blocker** — in-game testing pending.
   - [ ] Nine Psyducks show on the west beach (positions in `world.md`) with correct sprites.
   - [ ] With Surf usable, the sea cannot be entered from the west beach, and surfing from the east side cannot land on it.
@@ -327,14 +328,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With the Soothing Tea, answering yes removes the item and all nine Psyducks; they stay gone after leaving and coming back.
   - [ ] Wild Psyduck (Lv. 4) can appear, rarely, in the Route 103 grass.
   - [ ] The Soothing Tea shows in the Key Items pocket with the Tea icon and its description.
-- [ ] **Route 116 trainer levels** — in-game testing pending.
-  - [ ] The ten Route 116 trainers have Lv. 12–13 Pokémon with the moves listed in `trainers.md`; the Grunt at the Rusturf Tunnel door has Remoraid 13 (with Psybeam) and Wingull 14.
-  - [ ] The difficulty fits between the Route 116 wild Pokémon (Lv. 8–11) and the Rustboro Gym (Lv. 13–15).
-- [ ] **Route 116 redraw, Rock Climb test wall and Revive** — in-game testing pending.
-  - [ ] The redrawn west part has no walls, grass or ledges in the wrong place.
-  - [ ] Every moved trainer battles when spotting the player (positions in `world.md`); Jose & Clark and Karen & Johnson battle as double battles with two usable Pokémon.
+- ✅ **Route 116 trainer levels** — tested in-game (2026-12-10).
+  - ✅ The ten Route 116 trainers have Lv. 12–13 Pokémon with the moves listed in `trainers.md`; the Grunt at the Rusturf Tunnel door has Remoraid 13 (with Psybeam) and Wingull 14.
+  - ✅ The difficulty fits between the Route 116 wild Pokémon (Lv. 8–11) and the Rustboro Gym (Lv. 13–15).
+- ✅ **Route 116 redraw, Rock Climb test wall and Revive** — tested in-game (2026-12-10).
+  - ✅ The redrawn west part has no walls, grass or ledges in the wrong place.
+  - ✅ Every moved trainer battles when spotting the player (positions in `world.md`); Jose & Clark and Karen & Johnson battle as double battles with two usable Pokémon.
   - ✅ With the Dewford Gym badge and a Pokémon that knows Rock Climb, facing the wall at (54, 8) from (54, 9) offers Rock Climb; the player climbs to (54, 7) and can climb back down (tested 2026-12-10).
-  - [ ] The Revive at (56, 7) can be picked up once.
+  - ✅ The Revive at (56, 7) can be picked up once.
   - ✅ Without the badge, the wall cannot be climbed (tested 2026-12-10).
 - [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
   - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
@@ -356,8 +357,8 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The boy (11, 41) and the little boy and girl (23, 49), (24, 49) can be talked to.
   - [ ] The robbery, rival and Scott scenes still play correctly; stepping on the rival trigger at (12, 53) or (13, 53), the rival walks along row 52 (not through the flat) and faces the player.
   - [ ] The DexNav and the Pokédex area screen show the new species in Rustboro City.
-- [ ] **Route 116 and Route 113 grass tables (fourth pass)** — in-game testing pending.
-  - [ ] Route 116 grass gives Shinx, Buneary, Electrike and Bunnelby (Lv. 8–11), Eevee rarely; no Taillow or Abra, day and night.
+- [ ] **Route 116 and Route 113 grass tables (fourth pass)** — Route 116 tested in-game (2026-12-10); Route 113 and the DexNav check are pending.
+  - ✅ Route 116 grass gives Shinx, Buneary, Electrike and Bunnelby (Lv. 8–11), Eevee rarely; no Taillow or Abra, day and night.
   - [ ] Route 113 grass gives Abra (Lv. 14) along with Spinda, Meditite and Skarmory.
   - [ ] The DexNav and the Pokédex area screen show the new species on both routes.
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
@@ -437,13 +438,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Entering from Littleroot Town on either column (x 10 or x 11), the player walks up to y 16 and never stands on a tree.
   - ✅ Birch and the Zigzagoon run three laps around x 4–7, y 12–13 without walking through trees, and the whole run is visible on screen.
   - ✅ They end facing each other (Birch at (4, 13), Zigzagoon at (5, 13)); the "don't leave" tiles still stop the player; opening the bag, the starter battle and Birch's lines work as before.
-- [ ] **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — wrong collisions found in testing, fixed in Porymap (2026-12-10); retest pending.
-  - [ ] Retest after the collision fix: the cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees (x 22–31, y 41–44), rocks and the cliff cannot be walked through; the player cannot climb from the sand onto the cliff top (y 40) or the grassy area; surfing onto and off the beach sand still works.
-  - [ ] Full Heal at (22, 41) can be picked up once (from (23, 41) on the grass; not from the sand at (22, 40)); the Heart Scale (16, 30) and Antidote (16, 38) still work.
-  - [ ] Billy (30, 34) faces left and spots the player at (29, 34) or (28, 34).
-  - [ ] The grassy area south of the cliff can be reached through the corridor at x 32–33 and gives wild encounters.
-  - [ ] The Rock Smash rocks at (14, 28), (14, 31), (18, 39) and (20, 40) show correctly and can be smashed later.
-  - [ ] The girl at (16, 36) faces left and can be talked to.
+- ✅ **Route 104 beach redesign and Full Heal** (new save recommended: new item flag) — wrong collisions found in testing, fixed in Porymap and retested in-game (2026-12-10).
+  - ✅ Retest after the collision fix: the cape, the water inlet, the lower beach with its cliff, the new grassy area and the sea rocks look right; trees (x 22–31, y 41–44), rocks and the cliff cannot be walked through; the player cannot climb from the sand onto the cliff top (y 40) or the grassy area; surfing onto and off the beach sand still works.
+  - ✅ Full Heal at (22, 41) can be picked up once (from (23, 41) on the grass; not from the sand at (22, 40)); the Heart Scale (16, 30) and Antidote (16, 38) still work.
+  - ✅ Billy (30, 34) faces left and spots the player at (29, 34) or (28, 34).
+  - ✅ The grassy area south of the cliff can be reached through the corridor at x 32–33 and gives wild encounters.
+  - ✅ The Rock Smash rocks at (14, 28), (14, 31), (18, 39) and (20, 40) show correctly and can be smashed later.
+  - ✅ The girl at (16, 36) faces left and can be talked to.
 - ✅ **Petalburg City map changes** — tested in-game (2026-12-10).
   - ✅ The Poké Mart stands to the right of the Pokémon Center; entering at (25, 16) leads into the Mart and leaving the Mart comes back out at (25, 16); both Mart signs (26, 16) and (27, 16) can be read.
   - ✅ The old Mart site, the strip east of the pond and the new hedges look right (no wrong tiles); hedges cannot be walked through.
@@ -788,9 +789,9 @@ check is ❌, keep the feature in this list until it is fixed and retested.
 - [ ] **Terastallization disabled** (`B_TERA_ENABLED = FALSE`) — in-game testing pending.
   - [ ] No Tera trigger appears in the player's move menu.
   - [ ] Trainers never Terastallize (rival battles, Gym Leaders, Team Aqua and Team Magma Admins).
-- [ ] **Old Rod fisherman in Petalburg City** — in-game testing pending.
-  - [ ] The fisherman stands by the west pond of Petalburg City (x 7, y 20), facing the water, from the start of the game.
-  - [ ] Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).
+- [ ] **Old Rod fisherman in Petalburg City** — tested in-game (2026-12-10) except the Dewford Town check.
+  - ✅ The fisherman stands by the west pond of Petalburg City (x 7, y 20), facing the water, from the start of the game.
+  - ✅ Talking to him: "This pond is a great fishing spot…"; "Yes" gives the Old Rod and the advice; "No" gives the "too bad" line; afterwards he asks how the fishing is (both answers work).
   - [ ] He no longer appears in Dewford Town, and the other Dewford Town characters and events work as before.
 - [ ] **Deep Petalburg Woods diving spot and Dome Fossil** (needs Surf and Dive) — in-game testing pending.
   - [ ] The pond can be surfed from its shore; the dark cross in its middle and the intermediate-shade ring around it (x 29–33, y 21–25) offer Dive, and the rest of the pond does not; diving anywhere on them lands on open floor.
@@ -808,18 +809,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The opening then leads to Deep Petalburg Woods.
   - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
 - [ ] **Miracle Seed girl text** (Petalburg Woods) — talking to her before beating Roxanne: she praises the player's Pokémon instead of mentioning the Rustboro Gym Badge, then gives the Miracle Seed once.
-- [ ] **Deep Petalburg Woods event** (new game required) — in-game testing pending.
-  - [ ] Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 31, y 14) cannot be walked past without a battle; after each battle the path is free.
-  - [ ] Grunt 4 (x 13, y 18) and Grunt 5 (x 27, y 24) spot the player; the Silver Powder (x 17, y 25) and the Super Potion (x 24, y 26) can be picked up once.
-  - [ ] Teams, levels, abilities, natures and held items match `trainers.md` (Shelly's Wingull uses Rain Dance; Damp Rock makes the rain last 8 turns; Shelly's third Pokémon is Mantyke with Swift Swim, Oran Berry).
-  - [ ] Deep Petalburg Woods Grunts: 1 Qwilfish 17 and Staryu 17; 2 Wingull 17 and Carvanha 18; 3 Tentacool 18, Chinchou 18 and Remoraid 18; 4 Slowpoke 19 and Corphish 19; 5 Seel 19 and Mantyke 19. No Zubat or Poochyena.
-  - [ ] The pond can only be reached from the north-west and walked around one way to the north-east corner; the trees added to the sketch block the old paths.
-  - [ ] Stepping on x 35 or 36, y 23 walks the player to x 34, y 21 facing Shelly; Matt and Shelly talk, show "!" and face the player; Norman speaks off-screen, walks in from the south without crossing the player and stops at x 35, y 21.
-  - [ ] Norman challenges Matt; Norman (facing west) and Matt (facing south) stay on screen, and the battle against Shelly starts right away, with no question.
-  - [ ] Losing whites out; coming back, Norman, Matt and Shelly are still there with the same facing; talking to Shelly starts the battle again; Norman and Matt only talk.
-  - [ ] After beating Shelly, Shelly and Matt talk and leave after a fade; Norman talks and leaves; none of them comes back.
-  - [ ] Afterwards, the Combee swarm and the opening Grunt are gone from Petalburg Woods, and the Gym boy no longer blocks the Petalburg Gym door (the Gym interior is still vanilla: not part of this test).
-  - [ ] Before leaving, Norman gives TM102 Echoed Voice (once) and explains it.
-  - [ ] All five Grunts, beaten or not, are gone after the fade and never come back.
-  - [ ] The Bug Catchers are not there before or right after the event; after leaving and entering the map again, Liam (x 33, y 20, facing east) and Rory (x 37, y 24, facing west) stand by the pond, spot the player and battle once; teams match `trainers.md`.
-  - [ ] Doing the whole event before Mr. Stone's request (after getting Cut): Mr. Stone no longer brings out the swarm or the opening Grunt.
+- ✅ **Deep Petalburg Woods event** (new game required) — tested in-game (2026-12-10).
+  - ✅ Grunt 1 (x 10, y 13), Grunt 2 (x 20, y 16) and Grunt 3 (x 31, y 14) cannot be walked past without a battle; after each battle the path is free.
+  - ✅ Grunt 4 (x 13, y 18) and Grunt 5 (x 27, y 24) spot the player; the Silver Powder (x 17, y 25) and the Super Potion (x 24, y 26) can be picked up once.
+  - ✅ Teams, levels, abilities, natures and held items match `trainers.md` (Shelly's Wingull uses Rain Dance; Damp Rock makes the rain last 8 turns; Shelly's third Pokémon is Mantyke with Swift Swim, Oran Berry).
+  - ✅ Deep Petalburg Woods Grunts: 1 Qwilfish 17 and Staryu 17; 2 Wingull 17 and Carvanha 18; 3 Tentacool 18, Chinchou 18 and Remoraid 18; 4 Slowpoke 19 and Corphish 19; 5 Seel 19 and Mantyke 19. No Zubat or Poochyena.
+  - ✅ The pond can only be reached from the north-west and walked around one way to the north-east corner; the trees added to the sketch block the old paths.
+  - ✅ Stepping on x 35 or 36, y 23 walks the player to x 34, y 21 facing Shelly; Matt and Shelly talk, show "!" and face the player; Norman speaks off-screen, walks in from the south without crossing the player and stops at x 35, y 21.
+  - ✅ Norman challenges Matt; Norman (facing west) and Matt (facing south) stay on screen, and the battle against Shelly starts right away, with no question.
+  - ✅ Losing whites out; coming back, Norman, Matt and Shelly are still there with the same facing; talking to Shelly starts the battle again; Norman and Matt only talk.
+  - ✅ After beating Shelly, Shelly and Matt talk and leave after a fade; Norman talks and leaves; none of them comes back.
+  - ✅ Afterwards, the Combee swarm and the opening Grunt are gone from Petalburg Woods, and the Gym boy no longer blocks the Petalburg Gym door (the Gym interior is still vanilla: not part of this test).
+  - ✅ Before leaving, Norman gives TM102 Echoed Voice (once) and explains it.
+  - ✅ All five Grunts, beaten or not, are gone after the fade and never come back.
+  - ✅ The Bug Catchers are not there before or right after the event; after leaving and entering the map again, Liam (x 33, y 20, facing east) and Rory (x 37, y 24, facing west) stand by the pond, spot the player and battle once; teams match `trainers.md`.
+  - ✅ Doing the whole event before Mr. Stone's request (after getting Cut): Mr. Stone no longer brings out the swarm or the opening Grunt.

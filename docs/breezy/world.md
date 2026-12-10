@@ -189,7 +189,7 @@ sale. How it works: see "Poké Mart items by badge count" in
   Rustboro (Petalburg Woods) and Fortree (the jungle of Routes 119 and
   120). Honey trees are still planned (see `roadmap.md`).
 
-## Night Lights (Implemented – Untested)
+## Night Lights (Implemented – Validated)
 
 - **Added** — light object events (`OBJ_EVENT_GFX_LIGHT_SPRITE`), visible
   only at night (see "Night lighting effects" in `gameplay.md`). Taken
@@ -1089,7 +1089,7 @@ the coordinates match those of the pond).
   unreachable, no object stands on them, and the scripted scenes and
   trainer lines of sight are not affected.
 
-### Deep Petalburg Woods event (Implemented – Untested)
+### Deep Petalburg Woods event (Implemented – Validated)
 
 Trainers and teams in `trainers.md` ("Deep Petalburg Woods").
 
@@ -1518,7 +1518,7 @@ Drawn in Porymap on top of the first version.
   table, see `pokemon.md`). Rock Smash (HM06, Mauville City) works in
   the field only with the Dynamo Badge, so they are for a later visit.
 
-### Beach redesign and Full Heal (Implemented – Untested)
+### Beach redesign and Full Heal (Implemented – Validated)
 
 > **Collision fix (2026-12-10, retest pending):** in-game testing found wrong
 > collisions on the redesigned beach; they were fixed in Porymap (only

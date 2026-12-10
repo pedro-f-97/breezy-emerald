@@ -13,10 +13,10 @@ Status values follow the definitions in `roadmap.md`.
 | Day/Night Cycle | Tint the overworld by time of day | Implemented – Validated |
 | Time-Based Evolutions and Moves | Keep time-dependent evolutions and move effects | Implemented – Validated |
 | Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Validated |
-| Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Untested |
-| BW-Style Summary Screen | The Pokémon summary screen is replaced by RavePossum's Generation V (Black/White) style summary screen; exact IVs/EVs, friendship heart, contest moves page kept, no Tera type | Implemented – Untested |
+| Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Validated |
+| BW-Style Summary Screen | The Pokémon summary screen is replaced by RavePossum's Generation V (Black/White) style summary screen; exact IVs/EVs, friendship heart, contest moves page kept, no Tera type | Implemented – Validated |
 | Type Icons in Battle | While choosing a move, the types of the Pokémon in battle are shown next to their HP bars; species not yet seen show "?" | Implemented – Untested |
-| Day/Night Tint in Battles | On maps tinted by the day/night cycle, the battle background, the Pokémon, trainer and Poké Ball sprites and the healthbox shadow are tinted too. Ported from Kasen's `battle-dns` branch | Implemented – Untested |
+| Day/Night Tint in Battles | On maps tinted by the day/night cycle, the battle background, the Pokémon, trainer and Poké Ball sprites and the healthbox shadow are tinted too. Ported from Kasen's `battle-dns` branch | Implemented – Validated |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available: obtainable through the DexNav (8%, caught species only); no other source | Implemented – Validated |
 | IVs, EVs and Natures | Retain these systems | Implemented – Validated |
@@ -27,16 +27,16 @@ Status values follow the definitions in `roadmap.md`.
 | Automatic Field Moves | Walking into a tree, rock, boulder, water, waterfall or climbable wall uses its field move without the question (animation only); FIELD MOVES option AUTO/ASK (default AUTO) replaces BATTLE STYLE | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Validated |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
-| Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
-| Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Untested |
+| Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Validated |
+| Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Validated |
 | Faster Battle Pauses | Pauses after battle messages halved (`B_WAIT_TIME_MULTIPLIER` 16 → 8); weather indicator appears instantly | Implemented – Untested |
 | No Extra Save Confirmation | Saving over your own game no longer asks a second time; the warning before overwriting a different game file stays | Implemented – Untested |
-| Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Untested |
+| Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Validated |
 | Single Bike with Two Modes | Rydel gives one BIKE with a Mach mode and an Acro mode; L switches modes while riding (also with L=A); the last mode is remembered | Implemented – Untested |
-| Continue Screen | With a saved game, the main menu shows a new screen: player mugshot, name, Pokédex and badge counts, saved location, play time and party icons, with CONTINUE, NEW GAME and OPTION buttons (no Mystery Gift / Mystery Events). Graphics by Mudskip | Implemented – Untested |
+| Continue Screen | With a saved game, the main menu shows a new screen: player mugshot, name, Pokédex and badge counts, saved location, play time and party icons, with CONTINUE, NEW GAME and OPTION buttons (no Mystery Gift / Mystery Events). Graphics by Mudskip | Implemented – Validated |
 | Registered Item List | Up to 10 key items can be registered; SELECT uses the only one or opens a list of them, SELECT + L and SELECT + R use the two items given a shortcut in that list | Implemented – Untested |
-| Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
-| Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
+| Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Validated |
+| Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Validated |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
 | Auto-Sorted Bag Pockets | Items and Medicine pockets always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles in the General tileset; only one test wall placed so far (Route 116), where climbing up and down and the badge check were tested in-game | In Progress |
@@ -81,7 +81,7 @@ state" was verified in the code when the decision was recorded.
 | Consumable Escape Rope | Implemented – Untested | `I_KEY_ESCAPE_ROPE = GEN_7` (`include/config/item.h`; was `GEN_LATEST`). The Escape Rope is a regular item again: Items pocket, used up on use, ¥550 as in Emerald (fixed in `src/data/items.h`; `I_PRICE = GEN_LATEST` would make it ¥1000). With the Gen 8+ setting it was a reusable Key Item that cost ¥0 in Poké Marts and showed SOLD OUT once owned. Existing sources (5 Poké Marts and 4 item balls) unchanged; one more item ball added in Deep Petalburg Woods (x 12, y 4, see `world.md`) |
 | PC only in vanilla locations | Implemented – Validated | No portable PC added |
 | Vanilla Fly and Teleport | Implemented – Validated | No changes |
-| Following Pokémon | Implemented – Untested | `OW_FOLLOWERS_ENABLED = TRUE` (`include/config/overworld.h`; was `FALSE`): the first non-fainted party Pokémon follows the player, HGSS style. `B_FLAG_FOLLOWERS_DISABLED = FLAG_FOLLOWERS_DISABLED` (0x39, was `FLAG_UNUSED_0x039`) hides it while set; not used by any script yet. No option to turn it off in the Options menu. Scripted scenes must be tested with a follower. See "Following Pokémon" below |
+| Following Pokémon | Implemented – Validated | `OW_FOLLOWERS_ENABLED = TRUE` (`include/config/overworld.h`; was `FALSE`): the first non-fainted party Pokémon follows the player, HGSS style. `B_FLAG_FOLLOWERS_DISABLED = FLAG_FOLLOWERS_DISABLED` (0x39, was `FLAG_UNUSED_0x039`) hides it while set; not used by any script yet. No option to turn it off in the Options menu. Scripted scenes must be tested with a follower. See "Following Pokémon" below |
 
 ## Implementation Notes
 
@@ -131,7 +131,7 @@ is actually being developed or modified.
   flag it is cleared on every warp even if a script fails to clear it.
   Used by Scott's Battle Palace challenge (see `world.md`).
 
-- **Running indoors** (Implemented – Untested): `OW_RUNNING_INDOORS =
+- **Running indoors** (Implemented – Validated): `OW_RUNNING_INDOORS =
   GEN_LATEST` (`include/config/overworld.h`, the pokeemerald-expansion
   default, unchanged by the project): with the Running Shoes, the player
   can run on every map, also those whose header has `"allow_running":
@@ -140,7 +140,7 @@ is actually being developed or modified.
   (`MetatileBehavior_IsRunningDisallowed()`: `MB_NO_RUNNING`, long grass,
   hot springs, Pacifidlog logs) and underwater.
 
-- **Auto-run option** (Implemented – Untested): the Options menu has a new
+- **Auto-run option** (Implemented – Validated): the Options menu has a new
   AUTO-RUN option (OFF/ON) in place of SOUND (`src/option_menu.c`; the
   menu has no room for an eighth row). With AUTO-RUN on, the player runs
   without holding B and walks while holding B
@@ -185,8 +185,8 @@ is actually being developed or modified.
     item, 109 bytes) in `struct SaveBlock3` (`include/global.h`), cleared
     on a new game. This changes the save layout: old saves are not
     supported, a new game is required.
-- **Instant text speed by default, FAST or INSTANT only** (Implemented –
-  Untested): `SetDefaultOptions()` (`src/new_game.c`) sets the text speed
+- **Instant text speed by default, FAST or INSTANT only** (Implemented – Validated):
+  `SetDefaultOptions()` (`src/new_game.c`) sets the text speed
   option to INSTANT (`OPTIONS_TEXT_SPEED_INSTANT`, an expansion speed
   that prints the whole text box at once; vanilla default MID, 4 frames
   per character). Text still waits for A/B to continue as before. The
@@ -230,7 +230,7 @@ is actually being developed or modified.
   with NO selected by default; the expansion option alone would have
   skipped it too.
 
-- **Quick Pokémon Center healing** (Implemented – Untested): talking to
+- **Quick Pokémon Center healing** (Implemented – Validated): talking to
   a Pokémon Center nurse heals the party at once
   (`Common_EventScript_PkmnCenterNurse` in
   `data/scripts/pkmn_center_nurse.inc`, used by every Hoenn Pokémon
@@ -347,7 +347,7 @@ is actually being developed or modified.
   - The `SwapRegisteredBike` special now swaps the Mach and Acro Bikes in
     the list and the shortcuts (not used by any script).
 
-- **Continue screen** (Implemented – Untested): new main menu screen
+- **Continue screen** (Implemented – Validated): new main menu screen
   for a saved game (`src/continue_menu.c`, `include/continue_menu.h`,
   graphics in `graphics/continue_menu/`). Original implementation for
   this project, based on Mudskip's main menu design; **graphics from
@@ -491,7 +491,7 @@ is actually being developed or modified.
     A game-only clock (`OW_USE_FAKE_RTC`) was considered and not adopted
     (decision: use only the RTC/emulator clock), so night tables are
     only seen when playing between 19:00 and 06:00 by that clock.
-- **Night lighting effects** (Implemented – Untested): uses the
+- **Night lighting effects** (Implemented – Validated): uses the
   day/night lighting system of pokeemerald-expansion
   (`docs/tutorials/dns.md`). Only visible at night by the game clock
   (19:00–06:00), like the night wild encounter tables. Three parts:
@@ -543,7 +543,7 @@ is actually being developed or modified.
   the first battle against a new species (the expansion's own system,
   unchanged). The icons show the current types (type changes, Illusion and
   Terastallization handled by the expansion).
-- **Day/night tint in battles** (Implemented – Untested): battles take
+- **Day/night tint in battles** (Implemented – Validated): battles take
   the time-of-day tint of the overworld. Only on maps with natural light
   (`MapHasNaturalLight()`: towns, cities, routes and ocean routes, with
   `OW_ENABLE_DNS = TRUE`); battles in buildings, caves and other maps are
@@ -603,7 +603,7 @@ is actually being developed or modified.
   used in any Breezy Emerald map). That team sheet continues to hide
   IVs/EVs through the `BXPY_OPEN_TEAM_SHEET_SHOW_ENEMY_STAT_*` configs,
   which were left unchanged.
-- **BW-style summary screen** (Implemented – Untested): the summary screen
+- **BW-style summary screen** (Implemented – Validated): the summary screen
   (party, PC, battle, trades, evolution and move learning, Move Reminder,
   Move Deleter, Battle Factory) is RavePossum's Generation V style summary
   screen, `src/bw_summary_screen.c`, with its graphics in
@@ -879,7 +879,7 @@ is actually being developed or modified.
   can no longer be reordered with SELECT (`CanSwapItems()`), as with TMs
   and Berries. The START sort menu is unchanged; a manual sort of these
   two pockets lasts until the list is next rebuilt.
-- **Medicine pocket** (Implemented – Untested): a sixth Bag pocket,
+- **Medicine pocket** (Implemented – Validated): a sixth Bag pocket,
   MEDICINE, between ITEMS and POKé BALLS (`POCKET_MEDICINE` in
   `enum Pocket`, `include/constants/item.h`). Pocket order with ←/→:
   Items, Medicine, Poké Balls, TMs & HMs, Berries, Key Items.
@@ -1291,7 +1291,7 @@ is actually being developed or modified.
   poisoning. The poison faded away!" is shown (`src/strings.c`). Pokémon
   never faint from overworld poison and lose no friendship. No damage is
   dealt inside Secret Bases. In-battle poison is unaffected.
-- **Following Pokémon** (Implemented – Untested): `OW_FOLLOWERS_ENABLED`
+- **Following Pokémon** (Implemented – Validated): `OW_FOLLOWERS_ENABLED`
   set to `TRUE` in `include/config/overworld.h` (was `FALSE`), using the
   pokeemerald-expansion implementation (`UpdateFollowingPokemon` in
   `src/event_object_movement.c`, `src/follower_helper.c`,
