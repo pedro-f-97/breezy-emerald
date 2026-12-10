@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (Fishing Rod)
+
+- One FISHING ROD (the Old Rod, renamed) replaces the three rods. The
+  Route 118 and Mossdeep City fishermen give a GOOD BAIT and a SUPER
+  BAIT (rod levels 2 and 3) instead of the Good Rod and the Super Rod.
+  Each cast mixes the unlocked slot groups of the map's fishing table
+  (level 2: Old 40% / Good 60%; level 3: Old 20% / Good 30% / Super
+  50%). The world viewer shows the fishing table of each rod level.
+
 ### Gameplay — Added (Registered item list)
 
 - Up to 10 key items can be registered. SELECT uses the only registered

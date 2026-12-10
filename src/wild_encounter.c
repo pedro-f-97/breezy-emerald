@@ -323,12 +323,39 @@ u32 ChooseWildMonIndex_Rocks(void)
 }
 
 // NUM_FISHING_MONS_ENCOUNTER_SLOTS
+// Breezy Emerald: there is a single Fishing Rod whose level (OLD_ROD, GOOD_ROD
+// or SUPER_ROD) goes up with the baits given by the fishermen. Each cast first
+// picks one of the unlocked slot groups of the map's fishing table (Old Rod
+// slots 0-1, Good Rod slots 2-4, Super Rod slots 5-9) with these chances (%),
+// then a slot inside that group with the usual rates.
+static const u8 sFishingRodGroupChances[][SUPER_ROD + 1] =
+{
+    [OLD_ROD]   = {100,  0,  0},
+    [GOOD_ROD]  = { 40, 60,  0},
+    [SUPER_ROD] = { 20, 30, 50},
+};
+
+static u32 ChooseFishingRodGroup(u32 rodLevel)
+{
+    u32 group, rand = Random() % 100;
+
+    for (group = OLD_ROD; group < SUPER_ROD; group++)
+    {
+        if (rand < sFishingRodGroupChances[rodLevel][group])
+            break;
+        rand -= sFishingRodGroupChances[rodLevel][group];
+    }
+    return group;
+}
+
 static u32 ChooseWildMonIndex_Fishing(u8 rod)
 {
     u8 wildMonIndex = 0;
     bool8 swap = FALSE;
     u8 rand = Random() % max(max(ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_TOTAL, ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_TOTAL),
                              ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_TOTAL);
+
+    rod = ChooseFishingRodGroup(rod);
 
     if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
         swap = TRUE;

@@ -29,10 +29,20 @@ Route118_EventScript_GoodRodFisherman::
 	goto_if_eq VAR_RESULT, NO, Route118_EventScript_DeclineGoodRod
 	end
 
+@ Breezy Emerald: gives a better bait for the single Fishing Rod (rod level 2)
+@ instead of the Good Rod, and the Fishing Rod itself if the player has none
 Route118_EventScript_ReceiveGoodRod::
 	msgbox Route118_Text_IdenticalMindsTakeThis, MSGBOX_DEFAULT
-	giveitem ITEM_GOOD_ROD
+	goto_if_set FLAG_RECEIVED_OLD_ROD, Route118_EventScript_GiveGoodBait
+	msgbox Route118_Text_NoRodTakeThisOne, MSGBOX_DEFAULT
+	giveitem ITEM_OLD_ROD
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_OLD_ROD
+Route118_EventScript_GiveGoodBait::
+	playfanfare MUS_OBTAIN_ITEM
+	message Route118_Text_RodGotGoodBait
+	waitmessage
+	waitfanfare
 	setflag FLAG_RECEIVED_GOOD_ROD
 	msgbox Route118_Text_TryYourLuckFishing, MSGBOX_DEFAULT
 	release
@@ -263,16 +273,27 @@ Route118_Text_StevenQuestions:
 
 Route118_Text_YouAgreeGoodRodIsGood:
 	.string "Hmm!\n"
-	.string "A GOOD ROD is really good!\p"
+	.string "A GOOD BAIT is really good!\p"
 	.string "Wouldn't you agree?$"
 
 Route118_Text_IdenticalMindsTakeThis:
 	.string "Hmm!\n"
 	.string "We're of identical minds!\p"
 	.string "Hmm!\n"
-	.string "Take this GOOD ROD!$"
+	.string "Let me fix a GOOD BAIT on your ROD!$"
+
+Route118_Text_NoRodTakeThisOne:
+	.string "Hmm?\n"
+	.string "You don't even have a ROD?\p"
+	.string "Hmm!\n"
+	.string "Then take this one first!$"
+
+Route118_Text_RodGotGoodBait:
+	.string "{PLAYER}'s FISHING ROD got\n"
+	.string "a GOOD BAIT!$"
 
 Route118_Text_TryYourLuckFishing:
+	.string "Other POKéMON will bite now, too.\p"
 	.string "Wherever there's water, try your luck\n"
 	.string "at fishing.$"
 
@@ -281,7 +302,7 @@ Route118_Text_DontYouLikeToFish:
 
 Route118_Text_TryCatchingMonWithGoodRod:
 	.string "Try catching all sorts of POKéMON\n"
-	.string "with your GOOD ROD.$"
+	.string "with your GOOD BAIT.$"
 
 Route118_Text_CanCrossRiversWithSurf:
 	.string "Even if there isn't a boat, you can\n"

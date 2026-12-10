@@ -412,6 +412,9 @@ Not found in the wild before.
   from 20% to 3%, until the fishing redesign. With a Lure active, the
   game sometimes swaps the first and third Good Rod slots; Lures have no
   source in Hoenn.
+- With the single Fishing Rod, the Good Rod slots are picked in 60% of
+  casts at rod level 2 and 30% at level 3, so Feebas is 1.8% / 0.9% of
+  casts in Meteor Falls (see `gameplay.md`).
 
 ### Chingling
 
@@ -592,6 +595,12 @@ for these locations come from other generations (all Generation I–VI).
   on these maps.
 
 ### Old Rod (first fishing pass) (Implemented – Untested)
+
+Since the single Fishing Rod (see `gameplay.md`), "Old Rod", "Good Rod"
+and "Super Rod" in this file name the slot groups of each fishing table:
+level 1 of the rod uses only the Old Rod slots, level 2 mixes Old 40% /
+Good 60%, level 3 Old 20% / Good 30% / Super 50%. The tables themselves
+are unchanged.
 
 Only the two Old Rod slots (70% and 30%) of `fishing_mons` were changed;
 levels stay Lv. 5–10 as before. Good Rod and Super Rod slots are

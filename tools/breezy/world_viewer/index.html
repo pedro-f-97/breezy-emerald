@@ -160,7 +160,7 @@ footer details{margin-top:6px}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const howLabel = how => { const m = how.match(/^(.*?) \((.*)\)$/); if (!m) return HOW[how] || how; return (HOW[m[1]] || m[1]) + ' · ' + m[2].split(', ').join(' · '); };
-const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'old rod':'Old Rod', 'good rod':'Good Rod', 'super rod':'Super Rod',
+const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'fishing rod':'Fishing Rod',
   gift:'Gift', static:'Static encounter', trade:'In-game trade', egg:'Egg', roaming:'Roaming', ground:'On the ground', hidden:'Hidden',
   found:'Found', shop:'Shop', 'berry tree':'Berry tree', pickup:'Pickup', frontier:'Frontier exchange', 'wild held':'Held by wild Pokémon'};
 const TYPE = {Normal:'#a8a77a',Fire:'#ee8130',Water:'#6390f0',Electric:'#f7d02c',Grass:'#7ac74c',Ice:'#96d9d6',Fighting:'#c22e28',Poison:'#a33ea1',Ground:'#e2bf65',Flying:'#a98ff3',Psychic:'#f95587',Bug:'#a6b91a',Rock:'#b6a136',Ghost:'#735797',Dragon:'#6f35fc',Dark:'#705746',Steel:'#b7b7ce',Fairy:'#d685ad'};

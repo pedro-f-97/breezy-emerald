@@ -208,6 +208,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **Single Fishing Rod** — in-game testing pending.
+  - [ ] The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
+  - [ ] At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).
+  - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".
+  - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.
+  - [ ] Without the rod from Petalburg, the Route 118 (or Mossdeep) fisherman gives the FISHING ROD first, then the bait; the Petalburg fisherman afterwards only asks how the fishing is.
+  - [ ] The texts fit the boxes; the FISHING ROD works from SELECT and the registered item list.
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).

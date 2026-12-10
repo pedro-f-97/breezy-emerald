@@ -729,6 +729,28 @@ Part of the story rework (point 4 in `roadmap.md`).
   unchanged), except his first line: "This pond is a great fishing
   spot." instead of "This is a renowned fishing spot." He is there from
   the start of the game. He no longer appears in Dewford Town.
+- Since the single Fishing Rod, the item he gives is named FISHING
+  ROD (`ITEM_OLD_ROD`, renamed); his texts already said "ROD".
+
+### Fishing Rod baits (Route 118, Mossdeep City) (Implemented – Untested)
+
+- **Modified** — the Good Rod fisherman (Route 118,
+  `Route118_EventScript_GoodRodFisherman`) and the Super Rod fisherman
+  (Mossdeep City house, `MossdeepCity_House3_EventScript_SuperRodFisherman`)
+  no longer give the Good Rod and the Super Rod. They fix a GOOD BAIT /
+  SUPER BAIT on the player's FISHING ROD ("{PLAYER}'s FISHING ROD got a
+  GOOD BAIT!" / "...a SUPER BAIT!", with the item jingle), which raises
+  the rod to level 2 / level 3 (see "Single Fishing Rod" in
+  `gameplay.md`). Same flags as before (`FLAG_RECEIVED_GOOD_ROD`,
+  `FLAG_RECEIVED_SUPER_ROD`) and same YES/NO question.
+- If the player never got the rod from the Petalburg City fisherman, they
+  first give the FISHING ROD ("You don't even have a ROD? Then take this
+  one first!" / "You don't have a ROD? Then take this one, too!") and set
+  `FLAG_RECEIVED_OLD_ROD`.
+- Texts changed: "GOOD ROD" → "GOOD BAIT" and "SUPER ROD" → "SUPER BAIT"
+  in their lines; Route 118: "Let me fix a GOOD BAIT on your ROD!" and
+  "Other POKéMON will bite now, too."; Mossdeep: "this baby can lure
+  POKéMON off the seafloor!" and "A SUPER BAIT is really super!".
 
 ### Petalburg Gym (`PetalburgCity_Gym`) — Norman as the second Gym (Implemented – Untested)
 

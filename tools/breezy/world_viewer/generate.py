@@ -422,6 +422,16 @@ def mart_badge_requirements():
     return {it: int(n) for it, n in re.findall(r'\{\s*(ITEM_\w+),\s*(\d+)\s*\}', block.group(1))} if block else {}
 
 
+def fishing_rod_group_chances():
+    """Chance (%) of each slot group (old, good, super) for each Fishing Rod level
+    (sFishingRodGroupChances in src/wild_encounter.c)."""
+    text = read('src', 'wild_encounter.c')
+    block = re.search(r'sFishingRodGroupChances\[\]\[[^\]]*\]\s*=\s*\{(.*?)\n\};', text, re.S)
+    rows = re.findall(r'\[(\w+)_ROD\]\s*=\s*\{\s*(\d+),\s*(\d+),\s*(\d+)\s*\}', block.group(1))
+    order = {'OLD': 1, 'GOOD': 2, 'SUPER': 3}
+    return {order[r[0]]: dict(zip(('old_rod', 'good_rod', 'super_rod'), map(int, r[1:]))) for r in rows}
+
+
 def mart_lists(texts):
     macros = mart_macros()
     lists = {}
@@ -714,6 +724,7 @@ def main():
     wild = json.loads(read('src', 'data', 'wild_encounters.json'))
     group = next(g for g in wild['wild_encounter_groups'] if g['label'] == 'gWildMonHeaders')
     rates = {f['type']: f for f in group['fields']}
+    rod_chances = fishing_rod_group_chances()
     for enc in group['encounters']:
         mid = enc['map']
         if mid not in maps:
@@ -747,6 +758,25 @@ def main():
                 if notes:
                     method += f' ({notes})'
                 map_sources[mid]['wild'][method] = sorted(table.values(), key=lambda t: -t['rate'])
+            if kind == 'fishing_mons':
+                # Breezy Emerald: one Fishing Rod; each level mixes the unlocked slot groups
+                group_tables = {g: map_sources[mid]['wild'].pop(
+                    {'old_rod': 'old rod', 'good_rod': 'good rod', 'super_rod': 'super rod'}[g] + (f' ({notes})' if notes else ''), [])
+                    for g in groups}
+                for level, chances in sorted(rod_chances.items()):
+                    table = {}
+                    for g, pct in chances.items():
+                        for t in group_tables.get(g, []) if pct else []:
+                            c = table.setdefault(t['species'], {'species': t['species'], 'min': t['min'], 'max': t['max'], 'rate': 0})
+                            c['min'] = min(c['min'], t['min'])
+                            c['max'] = max(c['max'], t['max'])
+                            c['rate'] += t['rate'] * pct / 100
+                    for c in table.values():
+                        c['rate'] = round(c['rate'], 1)
+                        if c['rate'] == int(c['rate']):
+                            c['rate'] = int(c['rate'])
+                    method = f'fishing rod (level {level}' + (f', {notes})' if notes else ')')
+                    map_sources[mid]['wild'][method] = sorted(table.values(), key=lambda t: -t['rate'])
 
     # ------------------------------------------------------- global sources
     globals_ = {'items': [], 'mons': []}

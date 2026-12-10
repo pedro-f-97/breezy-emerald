@@ -37,7 +37,8 @@ Status values follow the definitions in `roadmap.md`.
 | Auto-Sorted Bag Pockets | Items and Medicine pockets always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
-| Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3%, see `pokemon.md`) | Implemented – Untested |
+| Feebas Fishing Spots | Removed: the six random Route 119 fishing spots no longer give Feebas (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`); Feebas is fished with the Good Rod in Meteor Falls (3% of the Good Rod slots, i.e. 1.8% of casts at Fishing Rod level 2 and 0.9% at level 3; see `pokemon.md`) | Implemented – Untested |
+| Single Fishing Rod | One FISHING ROD (was the Old Rod) with three levels: the Route 118 and Mossdeep City fishermen give better baits instead of the Good and Super Rods. Each cast mixes the unlocked slot groups: level 1 Old 100%; level 2 Old 40% / Good 60%; level 3 Old 20% / Good 30% / Super 50% | Implemented – Untested |
 | Good Rod Slot Rates | 60/37/3 instead of 60/20/20 for every map, so the third slot is a rare slot (`fishing_mons` field in `src/data/wild_encounters.json`) | Implemented – Untested |
 | Easier Fishing | No reaction minigame when a Pokémon bites; higher bite chances | Implemented – Untested |
 | Exp. Share | Held item, as in Emerald (no party-wide Exp. Share) | Implemented – Validated |
@@ -1139,6 +1140,35 @@ is actually being developed or modified.
   (previously 25%/50%/75% with `I_FISHING_BITE_ODDS = GEN_LATEST`).
   A lead Pokémon with Suction Cups or Sticky Hold still doubles the
   chance, capped at 100%. The other fishing boosts remain disabled.
+  Since the single Fishing Rod (below), these chances belong to rod
+  levels 1, 2 and 3.
+- **Single Fishing Rod** (Implemented – Untested): the Old Rod item
+  (`ITEM_OLD_ROD`) is renamed FISHING ROD (`src/data/items.h`; same
+  description, Good Rod icon) and is the only rod given in the game.
+  - Level: 1 at first; 2 after the Route 118 fisherman's GOOD BAIT
+    (`FLAG_RECEIVED_GOOD_ROD`); 3 after the Mossdeep City fisherman's
+    SUPER BAIT (`FLAG_RECEIVED_SUPER_ROD`). Read in `GetFishingRodLevel()`
+    (`src/item_use.c`) when the rod is used. The baits are not items:
+    only these flags are set (see "Fishing Rod baits" in `world.md`).
+  - Encounters: each map keeps its fishing table with the Old Rod slots
+    (0–1), Good Rod slots (2–4) and Super Rod slots (5–9). Each cast
+    first picks one of the unlocked groups, then a slot inside it with
+    the usual rates (`sFishingRodGroupChances` and
+    `ChooseFishingRodGroup()` in `src/wild_encounter.c`):
+
+    | Rod level | Old Rod slots | Good Rod slots | Super Rod slots |
+    |---|---|---|---|
+    | 1 | 100% | – | – |
+    | 2 | 40% | 60% | – |
+    | 3 | 20% | 30% | 50% |
+
+    So the overall chance of a species is the group chance × its slot
+    rate (e.g. a 70% Old Rod slot gives 28% at level 2 and 14% at level
+    3). Lures still swap slots inside the chosen group.
+  - Bite chance: that of the rod level (50% / 75% / 100%).
+  - Not changed: the Good Rod and Super Rod items still exist (debug menu
+    only, no source in the game) and fish at their own level with the
+    same group mix.
 - **Exp. Share**: intentionally kept as in Emerald. `I_EXP_SHARE_ITEM =
   GEN_5` and `I_EXP_SHARE_FLAG = 0` in `include/config/item.h`: the
   Exp. Share is a held item, and only the Pokémon holding it gains

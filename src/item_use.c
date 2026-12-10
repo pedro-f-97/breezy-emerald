@@ -340,9 +340,22 @@ void ItemUseOutOfBattle_Rod(u8 taskId)
     }
 }
 
+// Breezy Emerald: the Fishing Rod (ITEM_OLD_ROD) has no fixed level: it goes up
+// with the better baits given by the Route 118 and Mossdeep City fishermen.
+static u8 GetFishingRodLevel(enum Item itemId)
+{
+    if (itemId != ITEM_OLD_ROD)
+        return GetItemSecondaryId(itemId);
+    if (FlagGet(FLAG_RECEIVED_SUPER_ROD))
+        return SUPER_ROD;
+    if (FlagGet(FLAG_RECEIVED_GOOD_ROD))
+        return GOOD_ROD;
+    return OLD_ROD;
+}
+
 static void ItemUseOnFieldCB_Rod(u8 taskId)
 {
-    StartFishing(GetItemSecondaryId(gSpecialVar_ItemId));
+    StartFishing(GetFishingRodLevel(gSpecialVar_ItemId));
     DestroyTask(taskId);
 }
 
