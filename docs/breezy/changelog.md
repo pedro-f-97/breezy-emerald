@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (type icons in battle)
+
+- `B_SHOW_TYPES` set to `SHOW_TYPES_SEEN`: while choosing a move, type
+  icons are shown next to the HP bars; species never seen before show "?"
+  until the end of the first battle against them. See `gameplay.md`.
+
 ### Trainers — Modified (Route 116 trainers and grass)
 
 - Route 116: Youngster Joey moved from (3, 11) to (22, 3), facing left

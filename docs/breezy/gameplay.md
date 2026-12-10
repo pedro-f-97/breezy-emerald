@@ -15,6 +15,7 @@ Status values follow the definitions in `roadmap.md`.
 | Time-of-Day Wild Encounters | Two encounter periods: day (06:00–19:00) and night (19:00–06:00); a map without a night table uses its day table | Implemented – Validated |
 | Night Lighting Effects | At night, windows of the city buildings glow, lamps glow and flicker, and Pokémon Center and Poké Mart signs light up; some city tilesets use night palettes. Upstream pokeemerald-expansion Hoenn adjustments applied to the current maps | Implemented – Untested |
 | BW-Style Summary Screen | The Pokémon summary screen is replaced by RavePossum's Generation V (Black/White) style summary screen; exact IVs/EVs, friendship heart, contest moves page kept, no Tera type | Implemented – Untested |
+| Type Icons in Battle | While choosing a move, the types of the Pokémon in battle are shown next to their HP bars; species not yet seen show "?" | Implemented – Untested |
 | Day/Night Tint in Battles | On maps tinted by the day/night cycle, the battle background, the Pokémon, trainer and Poké Ball sprites and the healthbox shadow are tinted too. Ported from Kasen's `battle-dns` branch | Implemented – Untested |
 | Pokédex Scope | Limit available Pokémon to Generations I–VI; regional forms removed; later-generation evolutions of Gen I–VI species kept (see `pokemon.md`) | Implemented – Untested |
 | Hidden Abilities | Make Hidden Abilities available: obtainable through the DexNav (8%, caught species only); no other source | Implemented – Validated |
@@ -533,6 +534,15 @@ is actually being developed or modified.
       metatiles under the two hot spring old women are normal hot spring
       water (upstream fix for shadows), and the first old woman faces
       down and left.
+- **Type icons in battle** (Implemented – Untested): `B_SHOW_TYPES` in
+  `include/config/battle.h` is `SHOW_TYPES_SEEN` (was `SHOW_TYPES_NEVER`).
+  While the player chooses a move, small type icons appear next to each
+  Pokémon's HP bar (`src/type_icons.c`). A species the player has not seen
+  yet shows "?" icons instead of its types; a species is marked as seen at
+  the end of the battle in which it was sent out, so the "?" only shows in
+  the first battle against a new species (the expansion's own system,
+  unchanged). The icons show the current types (type changes, Illusion and
+  Terastallization handled by the expansion).
 - **Day/night tint in battles** (Implemented – Untested): battles take
   the time-of-day tint of the overworld. Only on maps with natural light
   (`MapHasNaturalLight()`: towns, cities, routes and ocean routes, with

@@ -216,6 +216,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] The project's tiles still look right: Rock Climb walls (general tileset) and the Deep Petalburg Woods forest entrances (Rustboro tileset).
   - [ ] Lavaridge Town hot springs: the two old women and their shadows look right.
   - [ ] Fading in and out of buildings and battles at night shows no colour glitches.
+- [ ] **Type icons in battle** — in-game testing pending.
+  - [ ] While choosing a move, type icons appear next to the HP bars of the player's and the opponent's Pokémon (single and double battles) and hide again after choosing.
+  - [ ] Against a species never seen before, the opponent's icons show "?"; after that battle, the next battle against the same species shows its real types.
+  - [ ] Dual-type Pokémon show two icons, single-type Pokémon one; a type change in battle (e.g. Soak, Roost) shows on the icons.
+  - [ ] The icons do not overlap other parts of the battle interface.
 - [ ] **BW-style summary screen** — in-game testing pending.
   - [ ] From the party menu: the four pages (Info, Skills, Battle Moves, Contest Moves) open and switch with Left/Right; Up/Down change Pokémon (Eggs skipped outside the Info page) and wrap around; the background scrolls; the Pokémon has a shadow and plays its animation again from time to time.
   - [ ] Info page: species, Pokédex number, OT, ID, item, Nature memo, ability name and description fit their boxes; the friendship heart fills with friendship (try a new catch and a Pokémon with high friendship); a Pokémon cured of Pokérus shows the cured icon; shiny Pokémon show the shiny icon; the caught Poké Ball is the right one (e.g. Great Ball, Premier Ball).
