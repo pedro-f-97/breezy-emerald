@@ -208,8 +208,10 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
-- [ ] **Fast text speed by default** — in-game testing pending.
-  - [ ] With no save (fresh ROM/emulator save), the Options menu shows FAST selected and Birch's intro prints at FAST speed.
+- [ ] **Instant text speed by default, FAST or INSTANT only** — in-game testing pending.
+  - [ ] With no save (fresh ROM/emulator save), the Options menu shows INSTANT selected and Birch's intro prints each text box at once.
+  - [ ] The TEXT SPEED row shows only FAST and INSTANT, fits the window, and ←/→ switch between them; the choice is kept after closing the menu and after saving and reloading.
+  - [ ] With INSTANT, overworld, battle and menu texts still wait for A/B, and battle messages that advance on their own are still readable.
   - [ ] An existing save keeps its own text speed option, also when starting a new game over it.
 - [ ] **Route 103 Psyduck surf blocker** — in-game testing pending.
   - [ ] Nine Psyducks show on the west beach (positions in `world.md`) with correct sprites.

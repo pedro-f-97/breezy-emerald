@@ -23,6 +23,7 @@ Status values follow the definitions in `roadmap.md`.
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
+| Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
@@ -170,16 +171,24 @@ is actually being developed or modified.
     item, 109 bytes) in `struct SaveBlock3` (`include/global.h`), cleared
     on a new game. This changes the save layout: old saves are not
     supported, a new game is required.
-- **Fast text speed by default** (Implemented – Untested):
-  `SetDefaultOptions()` (`src/new_game.c`) now sets the text speed
-  option to FAST (1 frame per character) instead of MID (4 frames per
-  character). The defaults are applied at boot only when there is no
-  save (empty or corrupt; `CB2_InitCopyrightScreenAfterBootup()` in
-  `src/intro.c`), so the Options menu and Birch's intro start on FAST.
-  A save that already exists keeps its option, also when a new game is
-  started over it. SLOW, MID and FAST can still be chosen in the
-  Options menu. The per-speed modifiers in `include/config/text.h` are
-  unchanged (FAST still prints one character per frame).
+- **Instant text speed by default, FAST or INSTANT only** (Implemented –
+  Untested): `SetDefaultOptions()` (`src/new_game.c`) sets the text speed
+  option to INSTANT (`OPTIONS_TEXT_SPEED_INSTANT`, an expansion speed
+  that prints the whole text box at once; vanilla default MID, 4 frames
+  per character). Text still waits for A/B to continue as before. The
+  defaults are applied at boot only when there is no save (empty or
+  corrupt; `CB2_InitCopyrightScreenAfterBootup()` in `src/intro.c`), so
+  the Options menu and Birch's intro start on INSTANT. A save that
+  already exists keeps its option, also when a new game is started over
+  it.
+  - The Options menu TEXT SPEED row offers only FAST (1 frame per
+    character) and INSTANT (`src/option_menu.c`); SLOW and MID were
+    removed. A save still on SLOW or MID shows FAST in the menu and is
+    saved as FAST when the menu is closed.
+  - Not changed: the per-speed modifiers in `include/config/text.h`
+    (`TEXT_SPEED_INSTANT` stays FALSE, so the option is not forced), and
+    the scenes where the game forces MID speed (`forceMidTextSpeed` in
+    `src/text.c`).
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

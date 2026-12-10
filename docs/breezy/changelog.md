@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (text speed)
+
+- With no save, the text speed option now starts on INSTANT (was FAST).
+  The Options menu TEXT SPEED row only offers FAST and INSTANT (SLOW and
+  MID removed; a save on SLOW or MID is shown and saved as FAST).
+
 ### Gameplay — Added (item icon and description)
 
 - Getting an item shows its icon; the first time, a box at the top of the
