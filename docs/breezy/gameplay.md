@@ -21,6 +21,7 @@ Status values follow the definitions in `roadmap.md`.
 | Reusable TMs | TMs should be reusable | Implemented – Validated |
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | "Can Learn" Field Moves | An HM field move can be used by a party Pokémon that can learn it (not only one that knows it) if the HM is in the Bag; badges still required | Implemented – Untested |
+| Automatic Field Moves | Walking into a tree, rock, boulder, water, waterfall or climbable wall uses its field move without the question (animation only); FIELD MOVES option AUTO/ASK (default AUTO) replaces BATTLE STYLE | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
 | Medicine Pocket | New Bag pocket for healing items, vitamins and Rare Candy, between Items and Poké Balls (as in Generation IV+) | Implemented – Untested |
@@ -384,6 +385,44 @@ is actually being developed or modified.
     badge message. It is not added when the Pokémon already lists four
     field moves (menu space). The other HM moves are not added to the
     party menu: they are used by interacting with the obstacle.
+- **Automatic field moves** (Implemented – Untested): with the FIELD
+  MOVES option on AUTO (default), holding a direction into an obstacle
+  the player is already facing uses its field move at once, without the
+  "Would you like to…?" question and without text; only the field move
+  animation plays (`TryStartAutoFieldMoveScript()` in
+  `src/field_control_avatar.c`, checked right after walking into a
+  signpost). Idea taken from the PokemonSanFran "QoL Field Moves"
+  feature; implemented on the expansion's field move system.
+  - Obstacles: Cut tree, Rock Smash rock, Strength boulder (activates
+    Strength; the boulder is pushed on the next step while the direction
+    is held), surfable water (not fast currents), a waterfall while
+    surfing north, and a climbable wall (Rock Climb). Dive is not
+    automatic (still A on deep water / B underwater), nor are Fly, Flash
+    and the other field moves.
+  - It only happens if the move can be used: the badge
+    (`IsFieldMoveUnlocked()`) and a party Pokémon that knows the move or
+    can learn it with the HM in the Bag (`GetFieldMoveUserPartySlot()`).
+    Otherwise the player just bumps into the obstacle, with no message;
+    pressing A still shows the usual messages.
+  - Only tree, rock and boulder objects that use the standard scripts
+    (`EventScript_CutTree`, `EventScript_RockSmash`,
+    `EventScript_StrengthBoulder`) are affected. Not active while
+    searching with the DexNav or during forced movement.
+  - Scripts: `EventScript_CutTreeAuto`, `EventScript_RockSmashAuto`,
+    `EventScript_StrengthBoulderAuto`, `EventScript_UseWaterfallAuto`,
+    `EventScript_UseRockClimbAuto` (`data/scripts/field_move_scripts.inc`)
+    and `EventScript_UseSurfAuto` (`data/scripts/surf.inc`). They skip
+    the question and the text and reuse the common part of each field
+    move (animation, follower, Rock Smash encounters and items).
+  - FIELD MOVES option: AUTO / ASK in the Options menu, in place of
+    BATTLE STYLE (`src/option_menu.c`). ASK keeps the old behaviour
+    (press A, answer the question). Stored in `optionsFieldMovesAsk`
+    (0 = AUTO), a spare bit after `optionsAutoRun` in `struct SaveBlock2`
+    (`include/global.h`), so the save layout is unchanged and existing
+    saves read AUTO; `SetDefaultOptions()` (`src/new_game.c`) sets AUTO.
+  - **Removed** — the BATTLE STYLE option. Battles were already always
+    SET (`B_FORCE_SET_STYLE = TRUE` in `include/config/battle.h`, which
+    also locked the option), and this is unchanged.
 - **Generation IV TM list**: `FOREACH_TM` in
   `include/constants/tms_hms.h` now lists 92 TMs in the official
   Generation IV order (TM51 Roost … TM92 Trick Room); TM01–TM50 are

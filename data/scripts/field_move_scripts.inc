@@ -24,6 +24,14 @@ EventScript_CutTreeDown:: @ fallthrough
 	releaseall
 	end
 
+@ Breezy Emerald: walk into a cuttable tree with FIELD MOVES set to AUTO (no question, no text)
+EventScript_CutTreeAuto::
+	lockall
+	checkfieldmove FIELD_MOVE_CUT, TRUE
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CancelCut
+	setfieldeffectargument 0, VAR_RESULT
+	goto EventScript_CutTreeCommon
+
 @ Use cut from party menu
 EventScript_UseCut::
 	lockall
@@ -58,6 +66,15 @@ Text_CantCut:
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
 	lockall
+	goto EventScript_RockSmashCommon
+
+@ Breezy Emerald: walk into a smashable rock with FIELD MOVES set to AUTO (no question, no text)
+EventScript_RockSmashAuto::
+	lockall
+	checkfieldmove FIELD_MOVE_ROCK_SMASH, TRUE
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CancelSmash
+	setfieldeffectargument 0, VAR_RESULT
+	copyvar VAR_0x8006, VAR_RESULT
 	goto EventScript_RockSmashCommon
 
 @ Interact with smashable rock
@@ -250,6 +267,19 @@ EventScript_StrengthBoulder::
 	goto EventScript_ActivateStrength
 	end
 
+@ Breezy Emerald: walk into a Strength boulder with FIELD MOVES set to AUTO (no question, no text);
+@ the boulder is pushed on the next step while the direction is still held
+EventScript_StrengthBoulderAuto::
+	lockall
+	checkfieldmove FIELD_MOVE_STRENGTH, TRUE
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CancelStrength
+	setfieldeffectargument 0, VAR_RESULT
+	dofieldeffect FLDEFF_USE_STRENGTH
+	waitstate
+	setflag FLAG_SYS_USE_STRENGTH
+	releaseall
+	end
+
 EventScript_UseStrength::
 	lockall
 	dofieldeffect FLDEFF_USE_STRENGTH
@@ -305,6 +335,17 @@ EventScript_UseWaterfall::
 	msgbox Text_WantToWaterfall, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_EndWaterfall
 	msgbox Text_MonUsedWaterfall, MSGBOX_DEFAULT
+	hidefollowernpc
+	dofieldeffect FLDEFF_USE_WATERFALL
+	callnative FollowerNPC_WarpSetEnd
+	goto EventScript_EndWaterfall
+
+@ Breezy Emerald: surf north into a waterfall with FIELD MOVES set to AUTO (no question, no text)
+EventScript_UseWaterfallAuto::
+	lockall
+	checkfieldmove FIELD_MOVE_WATERFALL
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_EndWaterfall
+	setfieldeffectargument 0, VAR_RESULT
 	hidefollowernpc
 	dofieldeffect FLDEFF_USE_WATERFALL
 	callnative FollowerNPC_WarpSetEnd
@@ -471,6 +512,16 @@ EventScript_UseRockClimb::
 	waitstate
 	goto EventScript_EndRockClimb
 	end
+
+@ Breezy Emerald: walk into a climbable wall with FIELD MOVES set to AUTO (no question, no text)
+EventScript_UseRockClimbAuto::
+	lockall
+	checkfieldmove FIELD_MOVE_ROCK_CLIMB
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_EndRockClimb
+	setfieldeffectargument 0, VAR_RESULT
+	dofieldeffect FLDEFF_USE_ROCK_CLIMB
+	waitstate
+	goto EventScript_EndRockClimb
 
 EventScript_CantRockClimb::
 	msgbox Text_CantRockClimb, MSGBOX_DEFAULT

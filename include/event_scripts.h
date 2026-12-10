@@ -596,6 +596,16 @@ extern const u8 EventScript_CannotUseWaterfall[];
 extern const u8 EventScript_UseDive[];
 extern const u8 EventScript_UseDiveUnderwater[];
 extern const u8 EventScript_UseRockClimb[];
+// Breezy Emerald: automatic field moves (FIELD MOVES option set to AUTO)
+extern const u8 EventScript_CutTree[];
+extern const u8 EventScript_RockSmash[];
+extern const u8 EventScript_StrengthBoulder[];
+extern const u8 EventScript_CutTreeAuto[];
+extern const u8 EventScript_RockSmashAuto[];
+extern const u8 EventScript_StrengthBoulderAuto[];
+extern const u8 EventScript_UseSurfAuto[];
+extern const u8 EventScript_UseWaterfallAuto[];
+extern const u8 EventScript_UseRockClimbAuto[];
 extern const u8 EventScript_FallDownHole[];
 extern const u8 EventScript_FieldPoison[];
 extern const u8 EventScript_EggHatch[];

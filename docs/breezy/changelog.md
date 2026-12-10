@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (automatic field moves)
+
+- Walking into a Cut tree, Rock Smash rock, Strength boulder, surfable
+  water, a waterfall (surfing north) or a climbable wall uses its field
+  move without the question and without text, when the move can be used.
+  New FIELD MOVES option (AUTO/ASK, default AUTO) in place of BATTLE
+  STYLE, which was already locked to SET.
+
 ### Gameplay — Added ("Can Learn" field moves)
 
 - HM field moves (Cut, Fly, Surf, Strength, Rock Climb, Rock Smash,

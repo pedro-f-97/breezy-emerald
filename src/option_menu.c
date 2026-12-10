@@ -19,7 +19,7 @@
 #define tMenuSelection data[0]
 #define tTextSpeed data[1]
 #define tBattleSceneOff data[2]
-#define tBattleStyle data[3]
+#define tFieldMovesAsk data[3] // Breezy Emerald: replaces tBattleStyle
 #define tAutoRun data[4]
 #define tButtonMode data[5]
 #define tWindowFrameType data[6]
@@ -28,7 +28,7 @@ enum
 {
     MENUITEM_TEXTSPEED,
     MENUITEM_BATTLESCENE,
-    MENUITEM_BATTLESTYLE,
+    MENUITEM_FIELDMOVES, // Breezy Emerald: replaces BATTLE STYLE (locked to SET by B_FORCE_SET_STYLE)
     MENUITEM_AUTORUN, // Breezy Emerald: replaces SOUND
     MENUITEM_BUTTONMODE,
     MENUITEM_FRAMETYPE,
@@ -44,7 +44,7 @@ enum
 
 #define YPOS_TEXTSPEED    (MENUITEM_TEXTSPEED * 16)
 #define YPOS_BATTLESCENE  (MENUITEM_BATTLESCENE * 16)
-#define YPOS_BATTLESTYLE  (MENUITEM_BATTLESTYLE * 16)
+#define YPOS_FIELDMOVES   (MENUITEM_FIELDMOVES * 16)
 #define YPOS_AUTORUN      (MENUITEM_AUTORUN * 16)
 #define YPOS_BUTTONMODE   (MENUITEM_BUTTONMODE * 16)
 #define YPOS_FRAMETYPE    (MENUITEM_FRAMETYPE * 16)
@@ -58,8 +58,8 @@ static u8 TextSpeed_ProcessInput(u8 selection);
 static void TextSpeed_DrawChoices(u8 selection);
 static u8 BattleScene_ProcessInput(u8 selection);
 static void BattleScene_DrawChoices(u8 selection);
-static u8 BattleStyle_ProcessInput(u8 selection);
-static void BattleStyle_DrawChoices(u8 selection);
+static u8 FieldMoves_ProcessInput(u8 selection);
+static void FieldMoves_DrawChoices(u8 selection);
 static u8 AutoRun_ProcessInput(u8 selection);
 static void AutoRun_DrawChoices(u8 selection);
 static u8 FrameType_ProcessInput(u8 selection);
@@ -78,8 +78,8 @@ static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN
 static const u8 gText_TextSpeedInstant[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}INSTANT");
 static const u8 gText_BattleSceneOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ON");
 static const u8 gText_BattleSceneOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}OFF");
-static const u8 gText_BattleStyleShift[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}SHIFT");
-static const u8 gText_BattleStyleSet[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}SET");
+static const u8 gText_FieldMovesAuto[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}AUTO");
+static const u8 gText_FieldMovesAsk[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ASK");
 static const u8 gText_AutoRunOff[]         = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}OFF");
 static const u8 gText_AutoRunOn[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ON");
 static const u8 gText_FrameType[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}TYPE");
@@ -96,7 +96,7 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
     [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("TEXT SPEED"),
     [MENUITEM_BATTLESCENE] = COMPOUND_STRING("BATTLE SCENE"),
-    [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("BATTLE STYLE"),
+    [MENUITEM_FIELDMOVES]  = COMPOUND_STRING("FIELD MOVES"),
     [MENUITEM_AUTORUN]     = COMPOUND_STRING("AUTO-RUN"),
     [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("BUTTON MODE"),
     [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("FRAME"),
@@ -249,14 +249,14 @@ void CB2_InitOptionMenu(void)
         if (gTasks[taskId].tTextSpeed != OPTIONS_TEXT_SPEED_INSTANT) // Breezy Emerald: SLOW and MID are shown and saved as FAST
             gTasks[taskId].tTextSpeed = OPTIONS_TEXT_SPEED_FAST;
         gTasks[taskId].tBattleSceneOff = gSaveBlock2Ptr->optionsBattleSceneOff;
-        gTasks[taskId].tBattleStyle = B_FORCE_SET_STYLE ? OPTIONS_BATTLE_STYLE_SET : gSaveBlock2Ptr->optionsBattleStyle;
+        gTasks[taskId].tFieldMovesAsk = gSaveBlock2Ptr->optionsFieldMovesAsk;
         gTasks[taskId].tAutoRun = gSaveBlock2Ptr->optionsAutoRun;
         gTasks[taskId].tButtonMode = gSaveBlock2Ptr->optionsButtonMode;
         gTasks[taskId].tWindowFrameType = gSaveBlock2Ptr->optionsWindowFrameType;
 
         TextSpeed_DrawChoices(gTasks[taskId].tTextSpeed);
         BattleScene_DrawChoices(gTasks[taskId].tBattleSceneOff);
-        BattleStyle_DrawChoices(gTasks[taskId].tBattleStyle);
+        FieldMoves_DrawChoices(gTasks[taskId].tFieldMovesAsk);
         AutoRun_DrawChoices(gTasks[taskId].tAutoRun);
         ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
         FrameType_DrawChoices(gTasks[taskId].tWindowFrameType);
@@ -327,12 +327,12 @@ static void Task_OptionMenuProcessInput(u8 taskId)
             if (previousOption != gTasks[taskId].tBattleSceneOff)
                 BattleScene_DrawChoices(gTasks[taskId].tBattleSceneOff);
             break;
-        case MENUITEM_BATTLESTYLE:
-            previousOption = gTasks[taskId].tBattleStyle;
-            gTasks[taskId].tBattleStyle = BattleStyle_ProcessInput(gTasks[taskId].tBattleStyle);
+        case MENUITEM_FIELDMOVES:
+            previousOption = gTasks[taskId].tFieldMovesAsk;
+            gTasks[taskId].tFieldMovesAsk = FieldMoves_ProcessInput(gTasks[taskId].tFieldMovesAsk);
 
-            if (previousOption != gTasks[taskId].tBattleStyle)
-                BattleStyle_DrawChoices(gTasks[taskId].tBattleStyle);
+            if (previousOption != gTasks[taskId].tFieldMovesAsk)
+                FieldMoves_DrawChoices(gTasks[taskId].tFieldMovesAsk);
             break;
         case MENUITEM_AUTORUN:
             previousOption = gTasks[taskId].tAutoRun;
@@ -371,7 +371,7 @@ static void Task_OptionMenuSave(u8 taskId)
 {
     gSaveBlock2Ptr->optionsTextSpeed = gTasks[taskId].tTextSpeed;
     gSaveBlock2Ptr->optionsBattleSceneOff = gTasks[taskId].tBattleSceneOff;
-    gSaveBlock2Ptr->optionsBattleStyle = gTasks[taskId].tBattleStyle;
+    gSaveBlock2Ptr->optionsFieldMovesAsk = gTasks[taskId].tFieldMovesAsk;
     gSaveBlock2Ptr->optionsAutoRun = gTasks[taskId].tAutoRun;
     gSaveBlock2Ptr->optionsButtonMode = gTasks[taskId].tButtonMode;
     gSaveBlock2Ptr->optionsWindowFrameType = gTasks[taskId].tWindowFrameType;
@@ -461,11 +461,9 @@ static void BattleScene_DrawChoices(u8 selection)
     DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(FONT_NORMAL, gText_BattleSceneOff, 198), YPOS_BATTLESCENE, styles[1]);
 }
 
-static u8 BattleStyle_ProcessInput(u8 selection)
+// Breezy Emerald: FIELD MOVES option (AUTO/ASK) in place of BATTLE STYLE
+static u8 FieldMoves_ProcessInput(u8 selection)
 {
-    if (B_FORCE_SET_STYLE)
-        return OPTIONS_BATTLE_STYLE_SET;
-
     if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
     {
         selection ^= 1;
@@ -475,16 +473,10 @@ static u8 BattleStyle_ProcessInput(u8 selection)
     return selection;
 }
 
-static void BattleStyle_DrawChoices(u8 selection)
+static void FieldMoves_DrawChoices(u8 selection)
 {
-    u8 styles[2];
-
-    styles[0] = 0;
-    styles[1] = 0;
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(gText_BattleStyleShift, 104, YPOS_BATTLESTYLE, styles[0]);
-    DrawOptionMenuChoice(gText_BattleStyleSet, GetStringRightAlignXOffset(FONT_NORMAL, gText_BattleStyleSet, 198), YPOS_BATTLESTYLE, styles[1]);
+    DrawOptionMenuChoice(gText_FieldMovesAuto, 104, YPOS_FIELDMOVES, selection == FALSE);
+    DrawOptionMenuChoice(gText_FieldMovesAsk, GetStringRightAlignXOffset(FONT_NORMAL, gText_FieldMovesAsk, 198), YPOS_FIELDMOVES, selection == TRUE);
 }
 
 static u8 AutoRun_ProcessInput(u8 selection)

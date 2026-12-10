@@ -208,6 +208,15 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] In the starter scene, after the Pokédex, Birch gives 5 Poké Balls with his new line; the text fits in the boxes.
   - [ ] Wild Pokémon on Route 101 and Route 103 can be caught before the rival battle.
   - [ ] After the Route 103 battle, the rival's lines no longer mention giving anything and no Poké Balls are given.
+- [ ] **Automatic field moves** — in-game testing pending.
+  - [ ] The Options menu shows FIELD MOVES (AUTO/ASK) instead of BATTLE STYLE, AUTO on a new game; the choice is kept after closing the menu and after saving and reloading; battles are still SET.
+  - [ ] With AUTO, walking into a Cut tree or a Rock Smash rock (badge and a Pokémon that knows or can learn the move) cuts/smashes it with the animation and no text; Rock Smash encounters and items still happen.
+  - [ ] With AUTO, walking into a Strength boulder activates Strength with no text and the boulder is pushed while the direction is held.
+  - [ ] With AUTO, walking into surfable water starts surfing (also from the bike); fast currents do not; surfing north into a waterfall climbs it; walking into a climbable wall climbs it.
+  - [ ] Without the badge or a suitable Pokémon, the player only bumps into the obstacle, with no message; pressing A shows the usual message.
+  - [ ] With ASK, nothing is automatic and pressing A asks as before.
+  - [ ] Walking along a shore or past trees without pushing into them never triggers a field move; the following Pokémon behaves correctly during Cut/Rock Smash.
+  - [ ] Dive is not automatic; DexNav searching (creeping) never triggers a field move.
 - [ ] **"Can Learn" field moves** — in-game testing pending.
   - [ ] With HM01 in the Bag, the Stone Badge and a party Pokémon that can learn Cut but does not know it, interacting with a Cut tree asks to use CUT, names that Pokémon and cuts the tree.
   - [ ] Without the badge, or with no Pokémon that knows or can learn the move, the tree shows the usual message and is not cut.

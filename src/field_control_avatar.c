@@ -59,6 +59,7 @@ static const u8 *GetInteractedBackgroundEventScript(struct MapPosition *, u8, en
 static const u8 *GetInteractedMetatileScript(struct MapPosition *, u8, enum Direction);
 static const u8 *GetInteractedWaterScript(struct MapPosition *, u8, enum Direction);
 static bool32 TrySetupDiveDownScript(void);
+static bool32 TryStartAutoFieldMoveScript(struct MapPosition *, u16, enum Direction);
 static bool32 TrySetupDiveEmergeScript(void);
 static bool8 CheckStandardWildEncounter(u16);
 static bool8 TryArrowWarp(struct MapPosition *, u16, enum Direction);
@@ -211,6 +212,10 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     metatileBehavior = MapGridGetMetatileBehaviorAt(position.x, position.y);
 
     if (input->heldDirection && (input->dpadDirection == playerDirection) && (TrySetUpWalkIntoSignpostScript(&position, metatileBehavior, playerDirection) == TRUE))
+        return TRUE;
+
+    // Breezy Emerald: walking into an obstacle uses its field move (FIELD MOVES option set to AUTO).
+    if (input->heldDirection && input->dpadDirection == playerDirection && TryStartAutoFieldMoveScript(&position, metatileBehavior, playerDirection) == TRUE)
         return TRUE;
 
     if (input->pressedAButton && TryStartInteractionScript(&position, metatileBehavior, playerDirection) == TRUE)
@@ -655,6 +660,72 @@ static const u8 *GetInteractedWaterScript(struct MapPosition *unused1, u8 metati
             return EventScript_CannotUseWaterfall;
     }
     return NULL;
+}
+
+// Breezy Emerald: automatic field moves. With the FIELD MOVES option set to AUTO,
+// holding a direction into an obstacle the player is facing starts its field move
+// without the question and without text, but only if the move can be used (badge
+// and a party Pokémon that knows or can learn it, see GetFieldMoveUserPartySlot).
+// Otherwise nothing happens and the player just bumps into it, as before.
+// Only objects using the standard Cut/Rock Smash/Strength scripts are affected.
+static bool32 CanUseFieldMoveNow(enum FieldMove fieldMove)
+{
+    return IsFieldMoveUnlocked(fieldMove) && GetFieldMoveUserPartySlot(fieldMove) < PARTY_SIZE;
+}
+
+static bool32 TryStartAutoFieldMoveScript(struct MapPosition *position, u16 metatileBehavior, enum Direction direction)
+{
+    const u8 *script = NULL;
+    u8 objectEventId;
+
+    if (gSaveBlock2Ptr->optionsFieldMovesAsk
+     || FlagGet(DN_FLAG_SEARCHING)
+     || (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE))
+        return FALSE;
+
+    objectEventId = GetObjectEventIdByPosition(position->x, position->y, position->elevation);
+    if (objectEventId != OBJECT_EVENTS_COUNT && gObjectEvents[objectEventId].localId != LOCALID_PLAYER)
+    {
+        const u8 *objectScript = GetObjectEventScriptPointerByObjectEventId(objectEventId);
+
+        if (objectScript == EventScript_CutTree && CanUseFieldMoveNow(FIELD_MOVE_CUT))
+            script = EventScript_CutTreeAuto;
+        else if (objectScript == EventScript_RockSmash && CanUseFieldMoveNow(FIELD_MOVE_ROCK_SMASH))
+            script = EventScript_RockSmashAuto;
+        else if (objectScript == EventScript_StrengthBoulder && !FlagGet(FLAG_SYS_USE_STRENGTH) && CanUseFieldMoveNow(FIELD_MOVE_STRENGTH))
+            script = EventScript_StrengthBoulderAuto;
+
+        if (script == NULL)
+            return FALSE;
+
+        gSelectedObjectEvent = objectEventId;
+        gSpecialVar_LastTalked = gObjectEvents[objectEventId].localId;
+        gSpecialVar_Facing = direction;
+    }
+    else if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+    {
+        if (MetatileBehavior_IsWaterfall(metatileBehavior) && IsPlayerSurfingNorth()
+         && CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_WATERFALL)
+         && CanUseFieldMoveNow(FIELD_MOVE_WATERFALL))
+            script = EventScript_UseWaterfallAuto;
+    }
+    else if (!MetatileBehavior_IsFastWater(metatileBehavior)
+          && IsFieldMoveUnlocked(FIELD_MOVE_SURF) && PartyHasMonWithSurf() && IsPlayerFacingSurfableFishableWater()
+          && CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_SURF))
+    {
+        script = EventScript_UseSurfAuto;
+    }
+    else if (MetatileBehavior_IsRockClimbable(metatileBehavior) && !IsRockClimbActive()
+          && CanUseFieldMoveNow(FIELD_MOVE_ROCK_CLIMB))
+    {
+        script = EventScript_UseRockClimbAuto;
+    }
+
+    if (script == NULL)
+        return FALSE;
+
+    ScriptContext_SetupScript(script);
+    return TRUE;
 }
 
 static bool32 TrySetupDiveDownScript(void)

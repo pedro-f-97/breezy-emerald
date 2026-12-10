@@ -106,6 +106,7 @@ static void SetDefaultOptions(void)
     gSaveBlock2Ptr->optionsBattleSceneOff = FALSE;
     gSaveBlock2Ptr->regionMapZoom = FALSE;
     gSaveBlock2Ptr->optionsAutoRun = FALSE; // Breezy Emerald
+    gSaveBlock2Ptr->optionsFieldMovesAsk = FALSE; // Breezy Emerald: field moves are used automatically
 }
 
 static void ClearPokedexFlags(void)
