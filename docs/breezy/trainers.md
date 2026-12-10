@@ -13,31 +13,69 @@ Records trainer changes: identity, location, team composition, levels, and notab
 - **Battle style**: Set style is mandatory (`B_FORCE_SET_STYLE = TRUE`):
   the player is not offered a switch when an opposing Pokémon faints.
 
-- **AI levels** (Implemented – Untested):
-  - **Gym Leaders and notable trainers** use "Basic Trainer / Smart
-    Switching / Ace Pokemon": Basic Trainer (avoids moves that fail,
-    goes for KOs, rates moves), plus smarter switching (switches out of
-    bad matchups and picks better replacements) and an ace (the last
-    Pokémon in the party is kept for last). They do not know the
-    player's moves, abilities or items in advance (no Omniscient).
-    Applied to every entry of the classes Leader (all Gym Leaders and
-    their rematches), Rival (May, Brendan and Wally in every battle,
-    Steven, and the unused Red and Leaf entries), Aqua Admin, Magma
-    Admin, Aqua Leader, Magma Leader, Elite Four and Champion, and to
-    Tucker in Scott's challenge (`TRAINER_TUCKER_RUSTBORO_1`–`_3`), 99
-    entries in all. Extra flags these entries already had were kept:
-    Risky (Winona) and Force Setup First Turn (Sidney and some rival
-    battles). Before, they used "Basic Trainer" or less (some rival and
-    Tabitha battles used only "Check Bad Move"; Red and Leaf had none).
-  - **Other trainers**: unchanged (mostly "Check Bad Move").
+- **AI levels** (Implemented – Untested): every trainer in
+  `src/data/trainers.party` (866 entries, all but `TRAINER_NONE`) uses
+  one of four levels, by story position and role. None of them uses
+  Omniscient: the AI only knows the player's moves, abilities and items
+  it has seen, plus the guesses below.
+
+  | Level | Trainers | AI line |
+  |---|---|---|
+  | 1 | Route 102 and Route 104 trainers met before Petalburg Woods (Calvin, Rick, Tiana, Allen, Cindy, Billy, Darian; 7 entries) | Basic Trainer / HP Aware |
+  | 2 | Every other trainer: all later route, cave and city trainers, Team Aqua and Team Magma Grunts, rematches, the Route 103 east trainers (reached with Surf) and the Battle Tent/Trainer Hill style entries in the file (753 entries) | Basic Trainer / Assumptions / HP Aware |
+  | 3 | Gym Leaders (and rematches), rivals (May, Brendan, Wally, Steven), Aqua and Magma Admins and Leaders, Tucker in Scott's challenge (`TRAINER_TUCKER_RUSTBORO_1`–`_3`) (94 entries) | Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin |
+  | 4 | Elite Four, Champion and the Frontier Brain entries (Anabel, Tucker, Spenser, Greta, Noland, Lucy, Brandon, including `TRAINER_SPENSER_RUSTBORO`) (12 entries) | Level 3 + Know Opponent Party |
+
+  Extra flags that entries already had were kept: Risky (Winona) and
+  Force Setup First Turn (Sidney, some rival battles and 11 vanilla
+  trainers). Before, 578 vanilla trainers used only "Check Bad Move" and
+  12 had no AI line (Dianne, Jani, Lao 1–5, Lung, Mariela, Alvaro,
+  Everett), which now get level 2.
+
+  What each part does (`include/constants/battle_ai.h`):
+  - **Basic Trainer**: avoids moves that fail, goes for KOs and rates
+    every move (Check Bad Move, Try To Faint, Check Viability).
+  - **HP Aware** (`AI_HPAware` in `src/battle_ai_main.c`, −2 to a move's
+    score in each case): above 70% HP the AI avoids healing moves
+    (Recover, Rest, Roost, Synthesis…), Endure, Destiny Bond, Flail,
+    Memento, Grudge and explosions; at 30–70% it avoids stat-raising and
+    stat-lowering moves, Reflect, Light Screen, Safeguard, Focus Energy,
+    Belly Drum and explosions, and below 30% also Lock-On, Psych Up,
+    Counter-type moves and weather moves; against a target at 30–70% HP
+    it avoids stat-changing moves, Pain Split, Perish Song, Safeguard and
+    poisoning; a move that can KO the target gets a bonus.
+  - **Assumptions** (`AI_FLAG_ASSUMPTIONS`): Assume STAB (the AI assumes
+    the player's Pokémon has moves of its own types), Assume Status Moves
+    (it may expect typical status moves of the species: 90% for very
+    likely ones such as Spore, 70% for moves like Protect, 40% for niche
+    ones, plus Fake Out and Super Fang; `include/config/ai.h`) and Weigh
+    Ability Prediction (it guesses the most likely ability instead of
+    knowing it).
+  - **Smart Switching**: switches out of bad matchups and picks better
+    replacements. **Ace Pokemon**: the last Pokémon is kept for last.
+  - **PP Stall Prevention**: notices when the player keeps switching in a
+    Pokémon immune to the chosen move and stops falling for it.
+  - **Randomize Switchin**: picks randomly among the good replacements
+    instead of always the same one.
+  - **Know Opponent Party**: knows the species in the player's party (like
+    a team preview), but not their moves, items or abilities until seen.
+
+  Not changed: battles inside the Battle Frontier facilities, the
+  Trainer Hill, e-Reader trainers and Secret Bases use fixed flags in
+  `GetAiFlags()` (`src/battle_ai_main.c`: Check Bad Move, Check
+  Viability, Try To Faint), not the `trainers.party` AI line, so the
+  Frontier Brain levels above only apply where those entries are battled
+  as normal trainers (e.g. Scott's challenges). Not used: Omniscient and
+  the prediction flags (Predict Switch/Move), which the engine recommends
+  only together with Omniscient. The AI lines quoted in the sections
+  below are those set when each section was written; the levels above
+  replace them.
   - **Stat-lowering moves** (Implemented – Untested; see "AI use of
     stat-lowering moves" in `gameplay.md`): AIs with "Basic Trainer"
     (the rate-moves part, Check Viability) now use a move like Leer,
     Growl or Tail Whip at most once per stat on the same target, and not
     at all when they can already KO the target in one or two hits. Before,
     they used it up to three times before attacking.
-  - **Planned**: a stronger level for late-game battles (e.g. the last
-    Gyms, the Elite Four and the Champion), not yet decided.
 
 ### Trainer slots (`MAX_TRAINERS_COUNT_EMERALD`) — Modified (Implemented – Untested)
 

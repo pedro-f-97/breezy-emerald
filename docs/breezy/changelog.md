@@ -14,6 +14,16 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Trainers — Modified (AI levels)
+
+- Every trainer now uses one of four AI levels (none omniscient):
+  level 1 (Route 102 and 104 trainers) Basic Trainer + HP Aware; level 2
+  (every other trainer, Grunts included) adds Assumptions; level 3 (Gym
+  Leaders, rivals, Admins, team leaders, Tucker) adds Smart Switching,
+  Ace Pokemon, PP Stall Prevention and Randomize Switchin; level 4 (Elite
+  Four, Champion, Frontier Brain entries) adds Know Opponent Party. Before,
+  578 vanilla trainers used only Check Bad Move. Details in `trainers.md`.
+
 ### Gameplay — Added (Medicine pocket)
 
 - New MEDICINE Bag pocket between Items and Poké Balls with 39 items

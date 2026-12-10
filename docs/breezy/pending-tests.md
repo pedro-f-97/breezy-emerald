@@ -167,6 +167,12 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **AI levels** — in-game testing pending.
+  - [ ] An opponent at full HP that knows a healing move (Recover, Roost, Synthesis…) attacks instead of healing.
+  - [ ] An opponent at half HP or less stops using stat moves (Growl, Leer, Swords Dance…) and attacks.
+  - [ ] Level 2 and up: opponents avoid moves the player's Pokémon is immune to by type, and use Protect or status moves sensibly against an unseen moveset.
+  - [ ] Gym Leaders and rivals switch out of bad matchups, keep their ace for last and do not keep using a move into a Pokémon switched in that is immune to it.
+  - [ ] Battles against level 1–4 trainers (e.g. Calvin, a Petalburg Woods trainer, Roxanne, an Elite Four member via debug) show no errors or freezes, and the AI does not take noticeably long to choose.
 - [ ] **Medicine pocket** (new game required) — in-game testing pending.
   - [ ] The Bag shows the MEDICINE pocket between ITEMS and POKé BALLS, with the Items pocket picture; ←/→ go through all six pockets in order.
   - [ ] Potions, status healers, Revives, Ethers, vitamins and Rare Candy go to MEDICINE when picked up or bought, and the message says "MEDICINE POCKET"; Repels, X items and held items stay in ITEMS.

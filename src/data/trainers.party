@@ -90,7 +90,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 21
@@ -103,7 +103,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 32
@@ -116,7 +116,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 31
@@ -133,7 +133,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 32
@@ -146,7 +146,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 32
@@ -159,7 +159,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 36
@@ -172,7 +172,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 36
@@ -185,7 +185,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 36
@@ -198,7 +198,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 26
@@ -231,7 +231,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 8
@@ -261,7 +261,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 29
@@ -278,7 +278,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 30
@@ -295,7 +295,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
 Level: 30
@@ -312,7 +312,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 36
@@ -325,7 +325,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 34
@@ -338,7 +338,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Chinchou
 Level: 13
@@ -377,7 +377,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 27
@@ -394,7 +394,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 27
@@ -411,7 +411,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 26
@@ -432,7 +432,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 15
@@ -445,7 +445,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 14
@@ -462,7 +462,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 32
@@ -475,7 +475,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 32
@@ -488,7 +488,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 32
@@ -501,7 +501,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 30
@@ -518,7 +518,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 28
@@ -531,7 +531,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 32
@@ -544,7 +544,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 32
@@ -557,7 +557,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Makuhita
 Level: 30
@@ -575,7 +575,7 @@ Gender: Male
 Music: Aqua
 Items: Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mightyena
 Level: 34
@@ -592,7 +592,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 31
@@ -605,7 +605,7 @@ Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Carvanha
 Level: 28
@@ -622,7 +622,7 @@ Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Sharpedo
 Level: 37
@@ -640,7 +640,7 @@ Gender: Male
 Music: Aqua
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mightyena
 Level: 41
@@ -661,7 +661,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spoink
 Level: 31
@@ -674,7 +674,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 14
@@ -691,7 +691,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 14
@@ -713,7 +713,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 43
@@ -733,7 +733,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 26
@@ -750,7 +750,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 26
@@ -767,7 +767,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 28
@@ -788,7 +788,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 31
@@ -809,7 +809,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 34
@@ -830,7 +830,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 23
@@ -847,7 +847,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 27
@@ -880,7 +880,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 25
@@ -905,7 +905,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 27
@@ -922,7 +922,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 30
@@ -939,7 +939,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 33
@@ -956,7 +956,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 36
@@ -973,7 +973,7 @@ Pic: Interviewer
 Gender: Male
 Music: Interviewer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 17
@@ -990,7 +990,7 @@ Pic: Interviewer
 Gender: Male
 Music: Interviewer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 27
@@ -1007,7 +1007,7 @@ Pic: Interviewer
 Gender: Male
 Music: Interviewer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 30
@@ -1024,7 +1024,7 @@ Pic: Interviewer
 Gender: Male
 Music: Interviewer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 33
@@ -1041,7 +1041,7 @@ Pic: Interviewer
 Gender: Male
 Music: Interviewer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 36
@@ -1058,7 +1058,7 @@ Pic: Interviewer
 Gender: Male
 Music: Interviewer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 39
@@ -1083,7 +1083,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azurill
 Level: 12
@@ -1100,7 +1100,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 26
@@ -1113,7 +1113,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 26
@@ -1126,7 +1126,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 26
@@ -1143,7 +1143,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 29
@@ -1160,7 +1160,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 32
@@ -1177,7 +1177,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azumarill
 Level: 35
@@ -1194,7 +1194,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 13
@@ -1211,7 +1211,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azurill
 Level: 12
@@ -1228,7 +1228,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 26
@@ -1241,7 +1241,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 27
@@ -1258,7 +1258,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 30
@@ -1275,7 +1275,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 33
@@ -1292,7 +1292,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 36
@@ -1310,7 +1310,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 20
@@ -1336,7 +1336,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 20
@@ -1363,7 +1363,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slakoth @ Sitrus Berry
 Level: 20
@@ -1390,7 +1390,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
 Level: 21
@@ -1417,7 +1417,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 28
@@ -1467,7 +1467,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 44
@@ -1489,7 +1489,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mawile
 Level: 46
@@ -1507,7 +1507,7 @@ Gender: Male
 Music: Cool
 Items: Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 17
@@ -1529,7 +1529,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Cacturne
 Level: 43
@@ -1547,7 +1547,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 43
@@ -1565,7 +1565,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 42
@@ -1587,7 +1587,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dodrio
 Level: 42
@@ -1613,7 +1613,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 42
@@ -1635,7 +1635,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 26
@@ -1657,7 +1657,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 29
@@ -1679,7 +1679,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 32
@@ -1701,7 +1701,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 35
@@ -1723,7 +1723,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Graveler
 Level: 33
@@ -1741,7 +1741,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pidgeotto
 Level: 20
@@ -1769,7 +1769,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lickitung
 Level: 20
@@ -1796,7 +1796,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Herdier
 Level: 20
@@ -1824,7 +1824,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Mawile
 Level: 29
@@ -1858,7 +1858,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Lairon
 Level: 45
@@ -1876,7 +1876,7 @@ Gender: Female
 Music: Cool
 Items: Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 17
@@ -1898,7 +1898,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 30
@@ -1912,7 +1912,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 45
@@ -1926,7 +1926,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Claydol
 Level: 45
@@ -1940,7 +1940,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Torkoal
 Level: 42
@@ -1962,7 +1962,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skarmory
 Level: 43
@@ -1980,7 +1980,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 42
@@ -2002,7 +2002,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 26
@@ -2024,7 +2024,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 29
@@ -2046,7 +2046,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 32
@@ -2068,7 +2068,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 34
@@ -2089,7 +2089,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Banette
 Level: 41
@@ -2106,7 +2106,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Duskull
 Level: 30
@@ -2123,7 +2123,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Duskull
 Level: 29
@@ -2140,7 +2140,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 32
@@ -2153,7 +2153,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shuppet
 Level: 32
@@ -2166,7 +2166,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 31
@@ -2183,7 +2183,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spoink
 Level: 35
@@ -2200,7 +2200,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spoink
 Level: 40
@@ -2217,7 +2217,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Duskull
 Level: 42
@@ -2239,7 +2239,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Ducklett
 Level: 7
@@ -2267,7 +2267,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc @ Nugget
 Level: 39
@@ -2292,7 +2292,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mightyena
 Level: 26
@@ -2313,7 +2313,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Bonsly
 Level: 14
@@ -2341,7 +2341,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seaking @ Nugget
 Level: 40
@@ -2355,7 +2355,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia @ Nugget
 Level: 45
@@ -2369,7 +2369,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swanna
 Level: 26
@@ -2399,7 +2399,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swanna
 Level: 29
@@ -2439,7 +2439,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swanna
 Level: 32
@@ -2479,7 +2479,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swanna
 Level: 35
@@ -2518,7 +2518,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 21
@@ -2531,7 +2531,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 21
@@ -2544,7 +2544,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 21
@@ -2557,7 +2557,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 29
@@ -2582,7 +2582,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 40
@@ -2595,7 +2595,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azumarill
 Level: 40
@@ -2608,7 +2608,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Clamperl
 Level: 35
@@ -2640,7 +2640,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 39
@@ -2657,7 +2657,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 35
@@ -2682,7 +2682,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 38
@@ -2707,7 +2707,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 41
@@ -2732,7 +2732,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 44
@@ -2758,7 +2758,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meowth
 Level: 9
@@ -2787,7 +2787,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Whiscash
 Level: 33
@@ -2805,7 +2805,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azumarill @ Nugget
 Level: 45
@@ -2819,7 +2819,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Persian
 Level: 26
@@ -2849,7 +2849,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Persian
 Level: 29
@@ -2889,7 +2889,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Persian
 Level: 32
@@ -2929,7 +2929,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Persian
 Level: 35
@@ -2968,7 +2968,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Aron
 Level: 19
@@ -2981,7 +2981,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 25
@@ -2998,7 +2998,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Rhyhorn
 Level: 31
@@ -3011,7 +3011,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 20
@@ -3024,7 +3024,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lairon
 Level: 27
@@ -3037,7 +3037,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lairon
 Level: 29
@@ -3054,7 +3054,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lairon
 Level: 32
@@ -3071,7 +3071,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Aggron
 Level: 35
@@ -3088,7 +3088,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 26
@@ -3101,7 +3101,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 26
@@ -3114,7 +3114,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 24
@@ -3131,7 +3131,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 24
@@ -3152,7 +3152,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 26
@@ -3165,7 +3165,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacruel
 Level: 26
@@ -3178,7 +3178,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 26
@@ -3191,7 +3191,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 25
@@ -3208,7 +3208,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 33
@@ -3225,7 +3225,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 34
@@ -3238,7 +3238,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacruel
 Level: 34
@@ -3251,7 +3251,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Horsea
 Level: 34
@@ -3264,7 +3264,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 34
@@ -3277,7 +3277,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 31
@@ -3298,7 +3298,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 34
@@ -3311,7 +3311,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 34
@@ -3324,7 +3324,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 33
@@ -3341,7 +3341,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacruel
 Level: 33
@@ -3358,7 +3358,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sharpedo
 Level: 34
@@ -3371,7 +3371,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sealeo
 Level: 34
@@ -3384,7 +3384,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spheal
 Level: 34
@@ -3397,7 +3397,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 34
@@ -3410,7 +3410,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dwebble
 Level: 7
@@ -3438,7 +3438,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 33
@@ -3455,7 +3455,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sharpedo
 Level: 30
@@ -3468,7 +3468,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sharpedo
 Level: 33
@@ -3481,7 +3481,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 34
@@ -3498,7 +3498,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Starmie
 Level: 37
@@ -3515,7 +3515,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 13
@@ -3528,7 +3528,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 32
@@ -3545,7 +3545,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 34
@@ -3558,7 +3558,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 24
@@ -3575,7 +3575,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 19
@@ -3588,7 +3588,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machoke
 Level: 27
@@ -3601,7 +3601,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 29
@@ -3618,7 +3618,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 31
@@ -3639,7 +3639,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 33
@@ -3664,7 +3664,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Makuhita
 Level: 26
@@ -3681,7 +3681,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 19
@@ -3694,7 +3694,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 32
@@ -3707,7 +3707,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 17
@@ -3731,7 +3731,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 31
@@ -3748,7 +3748,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 32
@@ -3761,7 +3761,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Voltorb
 Level: 17
@@ -3778,7 +3778,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 30
@@ -3795,7 +3795,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 15
@@ -3812,7 +3812,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 25
@@ -3833,7 +3833,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 28
@@ -3854,7 +3854,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 31
@@ -3875,7 +3875,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 34
@@ -3896,7 +3896,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 23
@@ -3909,7 +3909,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 22
@@ -3926,7 +3926,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 23
@@ -3939,7 +3939,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 23
@@ -3952,7 +3952,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 23
@@ -3965,7 +3965,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 18
@@ -3982,7 +3982,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 26
@@ -3999,7 +3999,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 29
@@ -4016,7 +4016,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 32
@@ -4033,7 +4033,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magcargo
 Level: 35
@@ -4050,7 +4050,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 23
@@ -4067,7 +4067,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 21
@@ -4100,7 +4100,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nuzleaf
 Level: 18
@@ -4113,7 +4113,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 18
@@ -4130,7 +4130,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 24
@@ -4143,7 +4143,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 20
@@ -4160,7 +4160,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 21
@@ -4173,7 +4173,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 18
@@ -4186,7 +4186,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 26
@@ -4203,7 +4203,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 29
@@ -4220,7 +4220,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 31
@@ -4241,7 +4241,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 34
@@ -4262,7 +4262,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Surskit
 Level: 26
@@ -4275,7 +4275,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wurmple
 Level: 24
@@ -4296,7 +4296,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wurmple
 Level: 27
@@ -4317,7 +4317,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Surskit
 Level: 27
@@ -4338,7 +4338,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dustox
 Level: 16
@@ -4355,7 +4355,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Surskit
 Level: 31
@@ -4376,7 +4376,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Surskit
 Level: 34
@@ -4397,7 +4397,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Surskit
 Level: 36
@@ -4422,7 +4422,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Surskit
 Level: 38
@@ -4451,7 +4451,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Abra
 Level: 15
@@ -4465,7 +4465,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kirlia
 Level: 36
@@ -4478,7 +4478,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ralts
 Level: 36
@@ -4491,7 +4491,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Girafarig
 Level: 36
@@ -4504,7 +4504,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ralts
 Level: 26
@@ -4525,7 +4525,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 41
@@ -4542,7 +4542,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Solrock
 Level: 31
@@ -4555,7 +4555,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 33
@@ -4572,7 +4572,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 38
@@ -4589,7 +4589,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 41
@@ -4606,7 +4606,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Solrock
 Level: 45
@@ -4623,7 +4623,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Abra
 Level: 16
@@ -4637,7 +4637,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kirlia
 Level: 36
@@ -4650,7 +4650,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Xatu
 Level: 36
@@ -4663,7 +4663,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 36
@@ -4676,7 +4676,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wobbuffet
 Level: 26
@@ -4697,7 +4697,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kirlia
 Level: 41
@@ -4714,7 +4714,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 30
@@ -4731,7 +4731,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 34
@@ -4748,7 +4748,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 37
@@ -4765,7 +4765,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 40
@@ -4782,7 +4782,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lunatone
 Level: 43
@@ -4799,7 +4799,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 29
@@ -4812,7 +4812,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 44
@@ -4829,7 +4829,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
 Level: 45
@@ -4842,7 +4842,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 34
@@ -4855,7 +4855,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 36
@@ -4880,7 +4880,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 39
@@ -4904,7 +4904,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 41
@@ -4938,7 +4938,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party / Force Setup First Turn
 Mugshot: Purple
 
 Mightyena
@@ -4989,7 +4989,7 @@ Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 Mugshot: Green
 
 Dusclops
@@ -5040,7 +5040,7 @@ Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 Mugshot: Pink
 
 Sealeo
@@ -5091,7 +5091,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 Mugshot: Blue
 
 Shelgon
@@ -5142,7 +5142,7 @@ Gender: Female
 Music: Female
 Items: Potion / Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Geodude
 Level: 15
@@ -5188,7 +5188,7 @@ Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Machop
 Level: 16
@@ -5222,7 +5222,7 @@ Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Voltorb
 Level: 20
@@ -5264,7 +5264,7 @@ Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Numel
 Level: 24
@@ -5306,7 +5306,7 @@ Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tauros
 Level: 22
@@ -5366,7 +5366,7 @@ Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
 Swablu
 Level: 29
@@ -5416,7 +5416,7 @@ Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Claydol
 Level: 41
@@ -5458,7 +5458,7 @@ Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Luvdisc
 Level: 41
@@ -5507,7 +5507,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ralts
 Level: 12
@@ -5536,7 +5536,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ralts
 Level: 17
@@ -5549,7 +5549,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 15
@@ -5570,7 +5570,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kirlia
 Level: 26
@@ -5599,7 +5599,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 28
@@ -5638,7 +5638,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 31
@@ -5677,7 +5677,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 34
@@ -5716,7 +5716,7 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Whismur
 Level: 12
@@ -5745,7 +5745,7 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 16
@@ -5762,7 +5762,7 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 26
@@ -5791,7 +5791,7 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Floette
 Level: 28
@@ -5830,7 +5830,7 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Floette
 Level: 31
@@ -5869,7 +5869,7 @@ Pic: School Kid F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Floette
 Level: 34
@@ -5908,7 +5908,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 30
@@ -5933,7 +5933,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 15
@@ -5957,7 +5957,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 28
@@ -5981,7 +5981,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 31
@@ -6005,7 +6005,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 34
@@ -6029,7 +6029,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 36
@@ -6053,7 +6053,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow @ Oran Berry
 Level: 16
@@ -6070,7 +6070,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty @ Oran Berry
 Level: 15
@@ -6083,7 +6083,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty @ Oran Berry
 Level: 22
@@ -6140,7 +6140,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty @ Oran Berry
 Level: 29
@@ -6153,7 +6153,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty @ Oran Berry
 Level: 32
@@ -6166,7 +6166,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Delcatty @ Oran Berry
 Level: 35
@@ -6179,7 +6179,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Delcatty @ Sitrus Berry
 Level: 38
@@ -6192,7 +6192,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia @ Oran Berry
 Level: 17
@@ -6205,7 +6205,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pikachu @ Oran Berry
 Level: 30
@@ -6218,7 +6218,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azurill @ Oran Berry
 Level: 35
@@ -6239,7 +6239,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle @ Oran Berry
 Level: 14
@@ -6256,7 +6256,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle @ Oran Berry
 Level: 26
@@ -6273,7 +6273,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle @ Oran Berry
 Level: 29
@@ -6290,7 +6290,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle @ Oran Berry
 Level: 32
@@ -6307,7 +6307,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle @ Sitrus Berry
 Level: 35
@@ -6324,7 +6324,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 27
@@ -6337,7 +6337,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 33
@@ -6354,7 +6354,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 36
@@ -6371,7 +6371,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 39
@@ -6388,7 +6388,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 42
@@ -6405,7 +6405,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 18
@@ -6422,7 +6422,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 21
@@ -6439,7 +6439,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 30
@@ -6456,7 +6456,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 33
@@ -6473,7 +6473,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 36
@@ -6490,7 +6490,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 39
@@ -6507,7 +6507,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Lillipup
 Level: 5
@@ -6533,7 +6533,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Surskit
 Level: 7
@@ -6559,7 +6559,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roggenrola
 Level: 13
@@ -6586,7 +6586,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Binacle
 Level: 13
@@ -6613,7 +6613,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 12
@@ -6642,7 +6642,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 17
@@ -6668,7 +6668,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slaking
 Level: 43
@@ -6694,7 +6694,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gardevoir
 Level: 43
@@ -6719,7 +6719,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Trapinch
 Level: 19
@@ -6732,7 +6732,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Aron
 Level: 19
@@ -6745,7 +6745,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Herdier
 Level: 26
@@ -6774,7 +6774,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 28
@@ -6813,7 +6813,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 31
@@ -6852,7 +6852,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 34
@@ -6891,7 +6891,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 14
@@ -6908,7 +6908,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Taillow
 Level: 5
@@ -6935,7 +6935,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Aron
 Level: 15
@@ -6953,7 +6953,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 Mugshot: Yellow
 
 Wailord
@@ -7011,7 +7011,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magikarp
 Level: 5
@@ -7032,7 +7032,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poliwag
 Level: 9
@@ -7058,7 +7058,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magikarp
 Level: 16
@@ -7079,7 +7079,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magikarp
 Level: 10
@@ -7100,7 +7100,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 11
@@ -7113,7 +7113,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 11
@@ -7138,7 +7138,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Barboach
 Level: 19
@@ -7151,7 +7151,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 25
@@ -7168,7 +7168,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 16
@@ -7181,7 +7181,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 25
@@ -7198,7 +7198,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 24
@@ -7219,7 +7219,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 29
@@ -7244,7 +7244,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 31
@@ -7269,7 +7269,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gyarados
 Level: 33
@@ -7294,7 +7294,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magikarp
 Level: 19
@@ -7327,7 +7327,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Voltorb
 Level: 6
@@ -7348,7 +7348,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 14
@@ -7365,7 +7365,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 16
@@ -7378,7 +7378,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 30
@@ -7391,7 +7391,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 33
@@ -7404,7 +7404,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 36
@@ -7417,7 +7417,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 39
@@ -7430,7 +7430,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 16
@@ -7443,7 +7443,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 14
@@ -7464,7 +7464,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 28
@@ -7477,7 +7477,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 31
@@ -7490,7 +7490,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 34
@@ -7503,7 +7503,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
 Level: 37
@@ -7516,7 +7516,7 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 17
@@ -7529,7 +7529,7 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 28
@@ -7542,7 +7542,7 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 31
@@ -7555,7 +7555,7 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dodrio
 Level: 34
@@ -7568,7 +7568,7 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dodrio
 Level: 37
@@ -7581,7 +7581,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 17
@@ -7594,7 +7594,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 28
@@ -7607,7 +7607,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 31
@@ -7620,7 +7620,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dodrio
 Level: 34
@@ -7633,7 +7633,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dodrio
 Level: 37
@@ -7646,7 +7646,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 33
@@ -7663,7 +7663,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 25
@@ -7680,7 +7680,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 35
@@ -7693,7 +7693,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 33
@@ -7710,7 +7710,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 26
@@ -7727,7 +7727,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 39
@@ -7740,7 +7740,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 42
@@ -7753,7 +7753,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Starmie
 Level: 45
@@ -7766,7 +7766,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Starmie
 Level: 48
@@ -7779,7 +7779,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 34
@@ -7792,7 +7792,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 26
@@ -7809,7 +7809,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 34
@@ -7822,7 +7822,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 35
@@ -7835,7 +7835,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 27
@@ -7852,7 +7852,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 39
@@ -7865,7 +7865,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 42
@@ -7878,7 +7878,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Starmie
 Level: 45
@@ -7891,7 +7891,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Starmie
 Level: 48
@@ -7904,7 +7904,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Altaria
 Level: 37
@@ -7921,7 +7921,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Altaria
 Level: 41
@@ -7938,7 +7938,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Altaria
 Level: 44
@@ -7955,7 +7955,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Bagon
 Level: 46
@@ -7976,7 +7976,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Altaria
 Level: 49
@@ -7997,7 +7997,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Bagon
 Level: 34
@@ -8014,7 +8014,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 26
@@ -8027,7 +8027,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 25
@@ -8044,7 +8044,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 26
@@ -8057,7 +8057,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 27
@@ -8078,7 +8078,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skarmory
 Level: 30
@@ -8091,7 +8091,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tropius
 Level: 33
@@ -8108,7 +8108,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 29
@@ -8125,7 +8125,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 28
@@ -8142,7 +8142,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swablu
 Level: 29
@@ -8155,7 +8155,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 36
@@ -8176,7 +8176,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow
 Level: 25
@@ -8193,7 +8193,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Natu
 Level: 32
@@ -8210,7 +8210,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Natu
 Level: 35
@@ -8227,7 +8227,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Natu
 Level: 38
@@ -8244,7 +8244,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Altaria
 Level: 41
@@ -8261,7 +8261,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Natu
 Level: 33
@@ -8278,7 +8278,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tropius
 Level: 34
@@ -8291,7 +8291,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
 Level: 26
@@ -8304,7 +8304,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
 Level: 25
@@ -8322,6 +8322,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Claydol
 Level: 43
@@ -8342,6 +8343,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 26
@@ -8354,6 +8356,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 17
@@ -8386,6 +8389,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 18
@@ -8402,6 +8406,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 24
@@ -8439,6 +8444,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 27
@@ -8476,6 +8482,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 30
@@ -8511,6 +8518,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 33
@@ -8548,7 +8556,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 13
@@ -8561,7 +8569,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 13
@@ -8574,7 +8582,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 18
@@ -8591,7 +8599,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 27
@@ -8604,7 +8612,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 27
@@ -8617,7 +8625,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 26
@@ -8634,7 +8642,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 29
@@ -8651,7 +8659,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 32
@@ -8668,7 +8676,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 35
@@ -8685,7 +8693,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 19
@@ -8702,7 +8710,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 28
@@ -8719,7 +8727,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Castform
 Level: 30
@@ -8736,7 +8744,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 29
@@ -8753,7 +8761,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 32
@@ -8770,7 +8778,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 34
@@ -8795,7 +8803,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 37
@@ -8820,7 +8828,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 25
@@ -8837,7 +8845,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 26
@@ -8850,7 +8858,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 26
@@ -8863,7 +8871,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 25
@@ -8880,7 +8888,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 26
@@ -8893,7 +8901,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Horsea
 Level: 25
@@ -8910,7 +8918,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 26
@@ -8923,7 +8931,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 24
@@ -8944,7 +8952,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 34
@@ -8957,7 +8965,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 34
@@ -8970,7 +8978,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 34
@@ -8983,7 +8991,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seaking
 Level: 34
@@ -8996,7 +9004,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 33
@@ -9013,7 +9021,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 34
@@ -9026,7 +9034,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 33
@@ -9043,7 +9051,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 34
@@ -9056,7 +9064,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seaking
 Level: 34
@@ -9069,7 +9077,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azumarill
 Level: 34
@@ -9082,7 +9090,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 33
@@ -9099,7 +9107,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seaking
 Level: 34
@@ -9112,7 +9120,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Horsea
 Level: 33
@@ -9129,7 +9137,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Clauncher
 Level: 15
@@ -9158,7 +9166,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 33
@@ -9175,7 +9183,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seaking
 Level: 35
@@ -9188,7 +9196,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 38
@@ -9201,7 +9209,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 41
@@ -9214,7 +9222,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 43
@@ -9231,7 +9239,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 45
@@ -9252,7 +9260,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 22
@@ -9277,7 +9285,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 22
@@ -9302,7 +9310,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow
 Level: 17
@@ -9319,7 +9327,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 18
@@ -9336,7 +9344,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 23
@@ -9353,7 +9361,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 19
@@ -9374,7 +9382,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wobbuffet
 Level: 32
@@ -9391,7 +9399,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 17
@@ -9408,7 +9416,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 25
@@ -9429,7 +9437,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 28
@@ -9450,7 +9458,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 31
@@ -9471,7 +9479,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 40
@@ -9492,7 +9500,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
 Level: 15
@@ -9509,7 +9517,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
 Level: 27
@@ -9526,7 +9534,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lotad
 Level: 9
@@ -9554,7 +9562,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Beautifly
 Level: 26
@@ -9571,7 +9579,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Barboach
 Level: 9
@@ -9598,7 +9606,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hoppip
 Level: 10
@@ -9625,7 +9633,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
 Level: 30
@@ -9642,7 +9650,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
 Level: 33
@@ -9667,7 +9675,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
 Level: 36
@@ -9692,7 +9700,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 12
@@ -9709,7 +9717,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 13
@@ -9722,7 +9730,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 33
@@ -9739,7 +9747,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 11
@@ -9760,7 +9768,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacruel
 Level: 44
@@ -9777,7 +9785,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 43
@@ -9798,7 +9806,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spheal
 Level: 25
@@ -9815,7 +9823,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 36
@@ -9836,7 +9844,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 39
@@ -9857,7 +9865,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 42
@@ -9878,7 +9886,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 45
@@ -9899,7 +9907,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 23
@@ -9912,7 +9920,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Feebas @ Oran Berry
 Level: 39
@@ -9938,7 +9946,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Absol
 Level: 27
@@ -9951,7 +9959,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 31
@@ -9968,7 +9976,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Castform
 Level: 31
@@ -9985,7 +9993,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 33
@@ -10002,7 +10010,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machoke
 Level: 33
@@ -10020,7 +10028,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 34
@@ -10037,7 +10045,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 33
@@ -10054,7 +10062,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 34
@@ -10067,7 +10075,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Chinchou
 Level: 33
@@ -10084,7 +10092,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
 Level: 14
@@ -10101,7 +10109,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
 Level: 18
@@ -10118,7 +10126,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 Multi Party: Half
 
 Camerupt
@@ -10140,7 +10148,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
 Level: 26
@@ -10157,7 +10165,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
 Level: 29
@@ -10174,7 +10182,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
 Level: 32
@@ -10191,7 +10199,7 @@ Pic: Collector
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ludicolo
 Level: 35
@@ -10209,7 +10217,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Altaria
 Level: 44
@@ -10258,7 +10266,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Treecko
 Level: 5
@@ -10271,7 +10279,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slugma
 Level: 18
@@ -10292,7 +10300,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slugma
 Level: 29
@@ -10313,7 +10321,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Force Setup First Turn
 
 Torchic
 Level: 5
@@ -10326,7 +10334,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 18
@@ -10347,7 +10355,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pelipper
 Level: 29
@@ -10368,7 +10376,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mudkip
 Level: 5
@@ -10381,7 +10389,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Lombre
 Level: 18
@@ -10402,7 +10410,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Lombre
 Level: 29
@@ -10423,7 +10431,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Treecko
 Level: 5
@@ -10436,7 +10444,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 18
@@ -10457,7 +10465,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slugma
 Level: 29
@@ -10478,7 +10486,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Torchic
 Level: 5
@@ -10491,7 +10499,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 18
@@ -10512,7 +10520,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pelipper
 Level: 29
@@ -10533,7 +10541,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mudkip
 Level: 5
@@ -10546,7 +10554,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Lombre
 Level: 18
@@ -10567,7 +10575,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Lombre
 Level: 29
@@ -10588,7 +10596,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Whismur
 Level: 11
@@ -10621,7 +10629,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pinsir
 Level: 27
@@ -10634,7 +10642,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lunatone
 Level: 43
@@ -10659,7 +10667,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 22
@@ -10692,7 +10700,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 25
@@ -10725,7 +10733,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 28
@@ -10758,7 +10766,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 31
@@ -10791,7 +10799,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 11
@@ -10825,7 +10833,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sableye
 Level: 43
@@ -10842,7 +10850,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
 Level: 26
@@ -10855,7 +10863,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 22
@@ -10888,7 +10896,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 25
@@ -10921,7 +10929,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 28
@@ -10954,7 +10962,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 31
@@ -10988,7 +10996,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 27
@@ -11002,7 +11010,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seedot
 Level: 28
@@ -11024,7 +11032,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Cacturne
 Level: 39
@@ -11038,7 +11046,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Breloom
 Level: 31
@@ -11052,7 +11060,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 34
@@ -11066,7 +11074,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Breloom
 Level: 37
@@ -11080,7 +11088,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 39
@@ -11098,7 +11106,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Gloom
 Level: 26
@@ -11116,7 +11124,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Lotad
 Level: 28
@@ -11138,7 +11146,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swablu
 Level: 38
@@ -11156,7 +11164,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Gloom
 Level: 30
@@ -11174,7 +11182,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gloom
 Level: 33
@@ -11192,7 +11200,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Gloom
 Level: 36
@@ -11210,7 +11218,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Bellossom
 Level: 39
@@ -11227,7 +11235,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 21
@@ -11240,7 +11248,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mightyena
 Level: 35
@@ -11257,7 +11265,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Corphish
 Level: 18
@@ -11286,7 +11294,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 30
@@ -11303,7 +11311,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 22
@@ -11320,7 +11328,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Onix
 Level: 14
@@ -11347,7 +11355,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 13
@@ -11360,7 +11368,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 13
@@ -11373,7 +11381,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Makuhita
 Level: 13
@@ -11386,7 +11394,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 36
@@ -11399,7 +11407,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 34
@@ -11413,7 +11421,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 32
@@ -11435,7 +11443,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacruel
 Level: 35
@@ -11448,7 +11456,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 20
@@ -11461,7 +11469,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sharpedo
 Level: 34
@@ -11474,7 +11482,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tynamo
 Level: 16
@@ -11503,7 +11511,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spoink
 Level: 36
@@ -11516,7 +11524,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 36
@@ -11529,7 +11537,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Girafarig
 Level: 36
@@ -11542,7 +11550,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wobbuffet
 Level: 36
@@ -11555,7 +11563,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 31
@@ -11572,7 +11580,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 32
@@ -11585,7 +11593,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 32
@@ -11598,7 +11606,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mightyena
 Level: 32
@@ -11611,7 +11619,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 32
@@ -11624,7 +11632,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Natu
 Level: 36
@@ -11637,7 +11645,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 16
@@ -11670,7 +11678,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 16
@@ -11703,7 +11711,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 33
@@ -11720,7 +11728,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 34
@@ -11733,7 +11741,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 27
@@ -11750,7 +11758,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Numel
 Level: 18
@@ -11776,7 +11784,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Kecleon
 Level: 33
@@ -11793,7 +11801,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 16
@@ -11826,7 +11834,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Force Setup First Turn
 
 Wingull
 Level: 16
@@ -11860,7 +11868,7 @@ Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mightyena
 Level: 37
@@ -11882,7 +11890,7 @@ Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mightyena
 Level: 24
@@ -11903,7 +11911,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Hoppip
 Level: 5
@@ -11930,7 +11938,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lotad
 Level: 9
@@ -11959,7 +11967,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Jigglypuff
 Level: 12
@@ -11988,7 +11996,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 15
@@ -12009,7 +12017,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
 Level: 26
@@ -12038,7 +12046,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 28
@@ -12077,7 +12085,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 31
@@ -12116,7 +12124,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 34
@@ -12155,7 +12163,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Oddish
 Level: 16
@@ -12168,7 +12176,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 14
@@ -12189,7 +12197,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 40
@@ -12202,7 +12210,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 39
@@ -12219,7 +12227,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Spinarak
 Level: 5
@@ -12246,7 +12254,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Caterpie
 Level: 7
@@ -12280,7 +12288,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Combee
 Level: 12
@@ -12309,7 +12317,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nincada
 Level: 28
@@ -12326,7 +12334,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
 Level: 25
@@ -12343,7 +12351,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
 Level: 25
@@ -12356,7 +12364,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nincada
 Level: 8
@@ -12383,7 +12391,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dustox
 Level: 26
@@ -12412,7 +12420,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Masquerain
 Level: 28
@@ -12451,7 +12459,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Masquerain
 Level: 31
@@ -12490,7 +12498,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Masquerain
 Level: 33
@@ -12539,7 +12547,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 17
@@ -12556,7 +12564,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 16
@@ -12577,7 +12585,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 18
@@ -12594,7 +12602,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 18
@@ -12611,7 +12619,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 22
@@ -12632,7 +12640,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roggenrola
 Level: 12
@@ -12661,7 +12669,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 20
@@ -12678,7 +12686,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Rhyhorn
 Level: 15
@@ -12705,7 +12713,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Seviper
 Level: 17
@@ -12734,7 +12742,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 16
@@ -12755,7 +12763,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 24
@@ -12780,7 +12788,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 27
@@ -12805,7 +12813,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 30
@@ -12830,7 +12838,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Graveler
 Level: 33
@@ -12855,7 +12863,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Delcatty
 Level: 31
@@ -12872,7 +12880,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 45
@@ -12889,7 +12897,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
 Level: 25
@@ -12906,7 +12914,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
 Level: 30
@@ -12923,7 +12931,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
 Level: 33
@@ -12940,7 +12948,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
 Level: 36
@@ -12957,7 +12965,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
 Level: 39
@@ -12974,7 +12982,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 13
@@ -12988,7 +12996,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
 Level: 23
@@ -13005,7 +13013,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 17
@@ -13030,7 +13038,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 23
@@ -13047,7 +13055,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 25
@@ -13072,7 +13080,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Koffing
 Level: 28
@@ -13097,7 +13105,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nincada
 Level: 28
@@ -13122,7 +13130,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 29
@@ -13139,7 +13147,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swablu
 Level: 27
@@ -13160,7 +13168,7 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Ralts
 Level: 16
@@ -13174,7 +13182,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Altaria
 Level: 47
@@ -13224,7 +13232,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Altaria
 Level: 50
@@ -13274,7 +13282,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Altaria
 Level: 53
@@ -13324,7 +13332,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Altaria
 Level: 56
@@ -13373,7 +13381,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tropius
 Level: 31
@@ -13398,7 +13406,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tropius
 Level: 31
@@ -13423,7 +13431,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tropius
 Level: 31
@@ -13448,7 +13456,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tropius
 Level: 31
@@ -13473,7 +13481,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tropius
 Level: 31
@@ -13498,7 +13506,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tropius
 Level: 31
@@ -13523,7 +13531,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 30
@@ -13544,7 +13552,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Carvanha
 Level: 31
@@ -13561,7 +13569,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magikarp
 Level: 15
@@ -13583,7 +13591,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Gloom
 Level: 34
@@ -13601,7 +13609,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shiftry
 Level: 34
@@ -13618,7 +13626,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machoke
 Level: 34
@@ -13631,7 +13639,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 31
@@ -13652,7 +13660,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swellow
 Level: 32
@@ -13669,7 +13677,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spheal
 Level: 33
@@ -13686,7 +13694,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Chinchou
 Level: 34
@@ -13699,7 +13707,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 19
@@ -13716,7 +13724,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Swablu
 Level: 32
@@ -13741,7 +13749,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 18
@@ -13766,7 +13774,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dustox
 Level: 27
@@ -13791,7 +13799,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 39
@@ -13816,7 +13824,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 43
@@ -13841,7 +13849,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 46
@@ -13866,7 +13874,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Medicham
 Level: 49
@@ -13891,7 +13899,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Medicham
 Level: 52
@@ -13916,7 +13924,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Azumarill
 Level: 35
@@ -13933,7 +13941,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Chinchou
 Level: 34
@@ -13950,7 +13958,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Chinchou
 Level: 42
@@ -13967,7 +13975,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lanturn
 Level: 45
@@ -13984,7 +13992,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lanturn
 Level: 48
@@ -14001,7 +14009,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lanturn
 Level: 51
@@ -14018,7 +14026,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 27
@@ -14035,7 +14043,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magikarp
 Level: 29
@@ -14060,7 +14068,7 @@ Pic: Rich Boy
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 12
@@ -14090,7 +14098,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spritzee
 Level: 12
@@ -14119,7 +14127,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / HP Aware
 
 Krabby
 Level: 7
@@ -14146,7 +14154,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 13
@@ -14159,7 +14167,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 12
@@ -14176,7 +14184,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Minun @ Oran Berry
 Level: 14
@@ -14193,7 +14201,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 14
@@ -14210,7 +14218,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Magnemite
 Level: 15
@@ -14223,7 +14231,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Voltorb
 Level: 15
@@ -14236,7 +14244,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Makuhita
 Level: 15
@@ -14249,7 +14257,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 19
@@ -14262,7 +14270,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 18
@@ -14275,7 +14283,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 18
@@ -14288,7 +14296,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 18
@@ -14301,7 +14309,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 17
@@ -14318,7 +14326,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skarmory
 Level: 17
@@ -14335,7 +14343,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 18
@@ -14352,7 +14360,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Aron
 Level: 18
@@ -14369,7 +14377,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
 Level: 18
@@ -14386,7 +14394,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Barboach
 Level: 19
@@ -14399,7 +14407,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nuzleaf
 Level: 19
@@ -14412,7 +14420,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zigzagoon
 Level: 14
@@ -14433,7 +14441,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 29
@@ -14446,7 +14454,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 29
@@ -14459,7 +14467,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 29
@@ -14472,7 +14480,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 28
@@ -14489,7 +14497,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 28
@@ -14506,7 +14514,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mightyena
 Level: 29
@@ -14519,7 +14527,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 29
@@ -14532,7 +14540,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 29
@@ -14545,7 +14553,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 29
@@ -14558,7 +14566,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mightyena
 Level: 29
@@ -14571,7 +14579,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 29
@@ -14584,7 +14592,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 29
@@ -14597,7 +14605,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Zubat
 Level: 29
@@ -14610,7 +14618,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Mightyena
 Level: 29
@@ -14623,7 +14631,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 29
@@ -14636,7 +14644,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
 Level: 29
@@ -14649,7 +14657,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Numel
 Level: 26
@@ -14675,7 +14683,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 33
@@ -14692,7 +14700,7 @@ Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 Multi Party: Half
 
 Mightyena
@@ -14714,7 +14722,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 15
@@ -14727,7 +14735,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 15
@@ -14740,7 +14748,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 25
@@ -14757,7 +14765,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow
 Level: 25
@@ -14774,7 +14782,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 26
@@ -14787,7 +14795,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 24
@@ -14809,7 +14817,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 24
@@ -14830,7 +14838,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skarmory
 Level: 25
@@ -14847,7 +14855,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Marill
 Level: 22
@@ -14864,7 +14872,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 22
@@ -14881,7 +14889,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow
 Level: 22
@@ -14898,7 +14906,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Numel
 Level: 18
@@ -14915,7 +14923,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Shroomish
 Level: 18
@@ -14932,7 +14940,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 26
@@ -14949,7 +14957,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
 Level: 26
@@ -14966,7 +14974,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Kadabra
 Level: 26
@@ -14983,7 +14991,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 26
@@ -15000,7 +15008,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 18
@@ -15017,7 +15025,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Drilbur
 Level: 12
@@ -15046,7 +15054,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow
 Level: 12
@@ -15075,7 +15083,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Doduo
 Level: 17
@@ -15088,7 +15096,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Ralts
 Level: 17
@@ -15101,7 +15109,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 17
@@ -15115,7 +15123,7 @@ Gender: Female
 Music: Intense
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Roselia
 Level: 33
@@ -15132,7 +15140,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 26
@@ -15145,7 +15153,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slugma
 Level: 25
@@ -15162,7 +15170,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Goldeen
 Level: 26
@@ -15176,7 +15184,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 30
@@ -15192,7 +15200,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 28
@@ -15209,7 +15217,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dustox
 Level: 29
@@ -15227,7 +15235,7 @@ Gender: Male
 Music: Male
 Double Battle: No
 Multi Party: Half
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Makuhita
 Level: 25
@@ -15261,7 +15269,7 @@ Gender: Female
 Music: Female
 Double Battle: No
 Multi Party: Half
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Poochyena
 Level: 25
@@ -15295,7 +15303,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 29
@@ -15312,7 +15320,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 16
@@ -15345,7 +15353,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 16
@@ -15379,7 +15387,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Golem
 Level: 32
@@ -15421,7 +15429,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Omanyte
 Level: 37
@@ -15471,7 +15479,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Omastar
 Level: 42
@@ -15521,7 +15529,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Aerodactyl
 Level: 47
@@ -15579,7 +15587,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Machamp @ Sitrus Berry
 Level: 33
@@ -15621,7 +15629,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Machamp @ Sitrus Berry
 Level: 38
@@ -15663,7 +15671,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Hitmonchan
 Level: 40
@@ -15713,7 +15721,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Hitmonlee
 Level: 46
@@ -15771,7 +15779,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Mareep
 Level: 36
@@ -15813,7 +15821,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pikachu
 Level: 39
@@ -15863,7 +15871,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Raichu
 Level: 44
@@ -15913,7 +15921,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Electabuzz
 Level: 50
@@ -15971,7 +15979,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Magcargo @ White Herb
 Level: 38
@@ -16013,7 +16021,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Growlithe
 Level: 41
@@ -16063,7 +16071,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Houndour
 Level: 46
@@ -16121,7 +16129,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Arcanine
 Level: 51
@@ -16179,7 +16187,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Chansey
 Level: 42
@@ -16221,7 +16229,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slaking @ Sitrus Berry
 Level: 47
@@ -16271,7 +16279,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slaking @ Sitrus Berry
 Level: 52
@@ -16321,7 +16329,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slaking @ Sitrus Berry
 Level: 57
@@ -16379,7 +16387,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
 Dratini @ Sitrus Berry
 Level: 40
@@ -16429,7 +16437,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
 Hoothoot
 Level: 43
@@ -16487,7 +16495,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
 Noctowl
 Level: 48
@@ -16545,7 +16553,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Risky
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
 Noctowl
 Level: 53
@@ -16603,7 +16611,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Slowpoke
 Level: 48
@@ -16653,7 +16661,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Drowzee
 Level: 53
@@ -16711,7 +16719,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Hypno
 Level: 58
@@ -16769,7 +16777,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Hypno
 Level: 63
@@ -16827,7 +16835,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Poliwag
 Level: 46
@@ -16877,7 +16885,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Poliwhirl
 Level: 50
@@ -16927,7 +16935,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Lapras
 Level: 56
@@ -16985,7 +16993,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Lapras
 Level: 61
@@ -17042,7 +17050,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Illumise
 Level: 17
@@ -17065,7 +17073,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tropius
 Level: 30
@@ -17079,7 +17087,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Skarmory
 Level: 77
@@ -17136,7 +17144,7 @@ Pic: Salon Maiden Anabel
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17149,7 +17157,7 @@ Pic: Dome Ace Tucker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17162,7 +17170,7 @@ Pic: Palace Maven Spenser
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17175,7 +17183,7 @@ Pic: Arena Tycoon Greta
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17188,7 +17196,7 @@ Pic: Factory Head Noland
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17201,7 +17209,7 @@ Pic: Pike Queen Lucy
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17214,7 +17222,7 @@ Pic: Pyramid King Brandon
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Know Opponent Party
 
 Beldum
 Level: 5
@@ -17227,7 +17235,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Sandshrew
 Level: 31
@@ -17244,7 +17252,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nosepass
 Level: 33
@@ -17265,7 +17273,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nosepass
 Level: 35
@@ -17286,7 +17294,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Nosepass
 Level: 37
@@ -17307,7 +17315,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 30
@@ -17328,7 +17336,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 32
@@ -17349,7 +17357,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 34
@@ -17370,7 +17378,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 36
@@ -17391,7 +17399,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Staryu
 Level: 37
@@ -17408,7 +17416,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 39
@@ -17429,7 +17437,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 41
@@ -17450,7 +17458,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
 Level: 43
@@ -17471,7 +17479,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machoke
 Level: 37
@@ -17488,7 +17496,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Makuhita
 Level: 39
@@ -17509,7 +17517,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 41
@@ -17530,7 +17538,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
 Level: 43
@@ -17552,7 +17560,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
 Level: 35
@@ -17570,7 +17578,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 37
@@ -17592,7 +17600,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 39
@@ -17614,7 +17622,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 41
@@ -17635,7 +17643,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 35
@@ -17656,7 +17664,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 37
@@ -17677,7 +17685,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 39
@@ -17698,7 +17706,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Manectric
 Level: 41
@@ -17719,7 +17727,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Geodude
 Level: 26
@@ -17736,7 +17744,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 28
@@ -17757,7 +17765,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 30
@@ -17778,7 +17786,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Machoke
 Level: 33
@@ -17799,7 +17807,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 31
@@ -17832,7 +17840,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 33
@@ -17865,7 +17873,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Delcatty
 Level: 35
@@ -17898,7 +17906,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Delcatty
 Level: 37
@@ -17931,7 +17939,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wailmer
 Level: 34
@@ -17948,7 +17956,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 36
@@ -17969,7 +17977,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 38
@@ -17990,7 +17998,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Luvdisc
 Level: 40
@@ -18011,6 +18019,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Chimecho
 Level: 41
@@ -18023,6 +18032,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Banette
 Level: 41
@@ -18039,6 +18049,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wobbuffet
 Level: 41
@@ -18051,7 +18062,7 @@ Pic: Red
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Charmander
 Level: 5
@@ -18064,7 +18075,7 @@ Pic: Leaf
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Bulbasaur
 Level: 5
@@ -18077,7 +18088,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Oddish
 Level: 17
@@ -18104,7 +18115,7 @@ Pic: Twins
 Gender: Female
 Music: Twins
 Double Battle: Yes
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
 Level: 8
@@ -18149,7 +18160,7 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Ralts
 Level: 7
@@ -18177,7 +18188,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Qwilfish
 Level: 17
@@ -18206,7 +18217,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 17
@@ -18231,7 +18242,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 18
@@ -18270,7 +18281,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Slowpoke
 Level: 19
@@ -18299,7 +18310,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seel
 Level: 19
@@ -18328,7 +18339,7 @@ Pic: Aqua Admin F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull @ Damp Rock
 Level: 22
@@ -18367,7 +18378,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Dustox
 Level: 18
@@ -18388,7 +18399,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Assumptions / HP Aware
 
 Beautifly
 Level: 19
@@ -18409,7 +18420,7 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Remoraid
 Level: 13
@@ -18438,7 +18449,7 @@ Pic: Aqua Grunt F
 Gender: Female
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Seel
 Level: 12
@@ -18477,7 +18488,7 @@ Pic: Palace Maven Spenser
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Assumptions / HP Aware
 
 Golbat
 Level: 22
