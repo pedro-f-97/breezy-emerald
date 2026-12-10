@@ -844,6 +844,18 @@ static void PlayerNotOnBikeTurningInPlace(enum Direction direction, u16 heldKeys
     PlayerTurnInPlace(direction);
 }
 
+// Breezy Emerald: with the AUTO-RUN option on, the player runs without
+// holding B, and holding B walks. Holding A while searching with the DexNav
+// still creeps instead of running.
+static bool32 PlayerWantsToRun(u16 heldKeys)
+{
+    if (!gSaveBlock2Ptr->optionsAutoRun)
+        return (heldKeys & B_BUTTON) != 0;
+    if (FlagGet(DN_FLAG_SEARCHING) && (heldKeys & A_BUTTON))
+        return FALSE;
+    return (heldKeys & B_BUTTON) == 0;
+}
+
 static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
 {
     enum Collision collision = CheckForPlayerAvatarCollision(direction);
@@ -909,7 +921,7 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
     }
 
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_UNDERWATER)
-     && (heldKeys & B_BUTTON)
+     && PlayerWantsToRun(heldKeys)
      && FlagGet(FLAG_SYS_B_DASH)
      && IsRunningDisallowed(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior) == 0
      && !FollowerNPCComingThroughDoor()

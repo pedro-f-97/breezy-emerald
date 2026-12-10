@@ -28,6 +28,8 @@ void ReloadSave(void)
     LoadGameSave(SAVE_NORMAL);
     if (gSaveFileStatus == SAVE_STATUS_EMPTY || gSaveFileStatus == SAVE_STATUS_CORRUPT)
         Sav2_ClearSetDefault();
+    // Breezy Emerald: no SOUND option; the sound output is always stereo.
+    gSaveBlock2Ptr->optionsSound = OPTIONS_SOUND_STEREO;
     SetPokemonCryStereo(gSaveBlock2Ptr->optionsSound);
     InitHeap(gHeap, HEAP_SIZE);
     SetMainCallback2(CB2_ContinueSavedGame);

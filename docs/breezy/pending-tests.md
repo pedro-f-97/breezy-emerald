@@ -167,6 +167,14 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] With only one Pokémon, Ivy & Owen refuse to battle; after winning, both give their post-battle lines and no longer battle.
 - [ ] **Deep Petalburg Woods small fixes** — in-game testing pending.
   - [ ] The boulder at x 24, y 15 blocks the player and x 23, y 15 can be walked on; the new tree edges around the pond look right and can be walked under.
+- [ ] **Auto-run option and running indoors** — in-game testing pending.
+  - [ ] The Options menu shows AUTO-RUN (OFF/ON) instead of SOUND; the choice is kept after closing the menu and after saving and reloading.
+  - [ ] With a new game, AUTO-RUN starts on OFF; an existing save also shows OFF.
+  - [ ] With AUTO-RUN on and the Running Shoes, the player runs without pressing B and walks while holding B; with it off, B runs as before.
+  - [ ] Before getting the Running Shoes, the player always walks, with AUTO-RUN on or off.
+  - [ ] With AUTO-RUN on, surfing, biking, diving and the DexNav (holding A creeps) work as before.
+  - [ ] Running works inside houses, Pokémon Centers, Poké Marts and caves.
+  - [ ] With headphones, music and cries play in stereo (instruments panned left/right), on a new game and on a save that was on MONO.
 - [ ] **Following Pokémon** — in-game testing pending.
   - [ ] The first non-fainted party Pokémon follows the player, comes out of its own Poké Ball and changes when the party order changes or the lead faints.
   - [ ] Talking to it shows a reaction message and an emote; the text fits in the box.

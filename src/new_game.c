@@ -101,10 +101,11 @@ static void SetDefaultOptions(void)
 {
     gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST; // Breezy Emerald: was OPTIONS_TEXT_SPEED_MID
     gSaveBlock2Ptr->optionsWindowFrameType = 0;
-    gSaveBlock2Ptr->optionsSound = OPTIONS_SOUND_MONO;
+    gSaveBlock2Ptr->optionsSound = OPTIONS_SOUND_STEREO; // Breezy Emerald: was OPTIONS_SOUND_MONO (no SOUND option)
     gSaveBlock2Ptr->optionsBattleStyle = B_FORCE_SET_STYLE ? OPTIONS_BATTLE_STYLE_SET : OPTIONS_BATTLE_STYLE_SHIFT;
     gSaveBlock2Ptr->optionsBattleSceneOff = FALSE;
     gSaveBlock2Ptr->regionMapZoom = FALSE;
+    gSaveBlock2Ptr->optionsAutoRun = FALSE; // Breezy Emerald
 }
 
 static void ClearPokedexFlags(void)

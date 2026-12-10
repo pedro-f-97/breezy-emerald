@@ -22,6 +22,8 @@ Status values follow the definitions in `roadmap.md`.
 | Reduced HM Restrictions | HMs can be replaced when a Pokémon learns a new move; overworld badge requirements unchanged, except Flash (now TM70, no badge) | Implemented – Untested |
 | Generation IV TM List | TM01–TM92 with official Generation IV numbering; Flash becomes TM70, Rock Climb becomes HM05 (see `moves.md`) | Implemented – Untested |
 | Larger Bag Pockets | More slots per Bag pocket so items rarely need to be stored in the PC | Implemented – Untested |
+| Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
+| Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Auto-Sorted Bag Pockets | Items pocket always grouped by type; Poké Balls pocket always in index order | Implemented – Untested |
 | Rock Climb in the Overworld | HM05, usable with the Knuckle Badge; climbable-wall metatiles exist in the General tileset but are not placed in any map yet | In Progress |
 | Overworld Poison | Generation IV behaviour: poison damages outside battle but never causes fainting | Implemented – Untested |
@@ -111,6 +113,38 @@ is actually being developed or modified.
   switch. The flag only works in trainer battles, and being a temporary
   flag it is cleared on every warp even if a script fails to clear it.
   Used by Scott's Battle Palace challenge (see `world.md`).
+
+- **Running indoors** (Implemented – Untested): `OW_RUNNING_INDOORS =
+  GEN_LATEST` (`include/config/overworld.h`, the pokeemerald-expansion
+  default, unchanged by the project): with the Running Shoes, the player
+  can run on every map, also those whose header has `"allow_running":
+  false` (houses, Pokémon Centers, caves, etc.; the header is only read
+  with `GEN_3`). Running is still blocked on metatiles that forbid it
+  (`MetatileBehavior_IsRunningDisallowed()`: `MB_NO_RUNNING`, long grass,
+  hot springs, Pacifidlog logs) and underwater.
+
+- **Auto-run option** (Implemented – Untested): the Options menu has a new
+  AUTO-RUN option (OFF/ON) in place of SOUND (`src/option_menu.c`; the
+  menu has no room for an eighth row). With AUTO-RUN on, the player runs
+  without holding B and walks while holding B
+  (`PlayerWantsToRun()` in `src/field_player_avatar.c`); holding A while
+  searching with the DexNav still creeps. Running still needs the Running
+  Shoes and follows the same rules as before (not underwater, not on
+  metatiles that block running), so with AUTO-RUN on a DexNav Pokémon
+  flees unless the player walks (B) or creeps (A). The setting is stored
+  in `optionsAutoRun`, one of the spare bits after `regionMapZoom` in
+  `struct SaveBlock2` (`include/global.h`), so save layout and size are
+  unchanged; it defaults to OFF in `SetDefaultOptions()`
+  (`src/new_game.c`), and existing saves read OFF (the bit was unused
+  padding).
+  - **Removed** — the SOUND option (MONO/STEREO). Despite its name,
+    `SetPokemonCryStereo()` (`src/m4a.c`) sets the output mode of all
+    game sound (music, sound effects and cries), not only cries. The sound
+    is now always STEREO: `SetDefaultOptions()` sets `optionsSound` to
+    `OPTIONS_SOUND_STEREO` (was MONO), and at boot and on soft reset
+    (`src/intro.c`, `src/reload_save.c`) it is set to STEREO before being
+    applied, so existing saves that were on MONO also switch to STEREO.
+    The `optionsSound` field stays in the save.
 
 - **Fast text speed by default** (Implemented – Untested):
   `SetDefaultOptions()` (`src/new_game.c`) now sets the text speed

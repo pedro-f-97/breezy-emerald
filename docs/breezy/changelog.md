@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Added (auto-run option)
+
+- New AUTO-RUN option in the Options menu, replacing SOUND: when on, the
+  player runs without holding B and walks while holding B. The sound is
+  now always stereo (the game's default was mono). Running
+  indoors (already allowed by `OW_RUNNING_INDOORS = GEN_LATEST`) is now
+  documented. Details in `gameplay.md`.
+
 ### Gameplay — Added (following Pokémon)
 
 - The first Pokémon in the party now follows the player
