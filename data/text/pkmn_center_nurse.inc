@@ -14,6 +14,11 @@ gText_RestoredPkmnToFullHealth::
 	.string "We've restored your POKéMON\n"
 	.string "to full health.$"
 
+@ Breezy Emerald: single message after healing
+gText_PkmnHealedSeeYouAgain::
+	.string "Your POKéMON are fully healed.\n"
+	.string "We hope to see you again!$"
+
 gText_WeHopeToSeeYouAgain::
 	.string "We hope to see you again!$"
 

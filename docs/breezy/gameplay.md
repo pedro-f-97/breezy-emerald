@@ -28,6 +28,7 @@ Status values follow the definitions in `roadmap.md`.
 | Text Speed | INSTANT by default; the Options menu offers only FAST and INSTANT | Implemented – Untested |
 | Faster Battle Pauses | Pauses after battle messages halved (`B_WAIT_TIME_MULTIPLIER` 16 → 8); weather indicator appears instantly | Implemented – Untested |
 | No Extra Save Confirmation | Saving over your own game no longer asks a second time; the warning before overwriting a different game file stays | Implemented – Untested |
+| Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Untested |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Untested |
 | Item Icon When Obtaining Items | Obtained items show their icon; the first time, also a box with the item's description (`OW_SHOW_ITEM_DESCRIPTIONS = OW_ITEM_DESCRIPTIONS_FIRST_TIME`) | Implemented – Untested |
@@ -219,6 +220,21 @@ is actually being developed or modified.
   game file (a new game started over an existing save) is still shown,
   with NO selected by default; the expansion option alone would have
   skipped it too.
+
+- **Quick Pokémon Center healing** (Implemented – Untested): talking to
+  a Pokémon Center nurse heals the party at once
+  (`Common_EventScript_PkmnCenterNurse` in
+  `data/scripts/pkmn_center_nurse.inc`, used by every Hoenn Pokémon
+  Center). Removed: the "Would you like to rest your POKéMON?" question,
+  the "Okay, I'll take your POKéMON for a few seconds." message, and the
+  Gold Card dialogue (4 Trainer Card stars: "You want the usual,
+  right?"). Kept: the healing machine animation and jingle, and the bow.
+  The nurse then says one message, "Your POKéMON are fully healed. We
+  hope to see you again!" (new `gText_PkmnHealedSeeYouAgain`,
+  `data/text/pkmn_center_nurse.inc`; replaces "Thank you for waiting.
+  We've restored your POKéMON to full health." and "We hope to see you
+  again!"). Unchanged: the first Pokérus explanation and the Union Room
+  reminder, which still follow the healing when they apply.
 
 - **Obedience by badge count** (Implemented – Untested):
   `GetAttackerObedienceForAction()` (`src/battle_util.c`) now sets the

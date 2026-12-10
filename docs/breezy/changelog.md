@@ -14,6 +14,12 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (Pokémon Center nurse)
+
+- Talking to a Pokémon Center nurse heals at once: no "Would you like to
+  rest your POKéMON?" question and no Gold Card dialogue; the healing
+  animation and jingle stay, followed by one short message.
+
 ### Gameplay — Modified (save confirmation)
 
 - Saving over your own game file no longer asks a second confirmation
