@@ -1301,6 +1301,41 @@
 	end
 	.endm
 
+	@ Breezy Emerald: common Poke Mart stock shared by every city Poke Mart.
+	@ Each item is shown only once the player has enough badges
+	@ (ShopCriteria_BadgeCount and sMartBadgeRequirements in src/shop_criteria.c).
+	@ Put the city's own Poke Balls after breezy_mart_balls and its other
+	@ special items after breezy_mart_items.
+	.macro breezy_mart_balls
+	.2byte ITEM_POKE_BALL
+	.2byte ITEM_GREAT_BALL
+	.2byte ITEM_ULTRA_BALL
+	.endm
+
+	.macro breezy_mart_items
+	.2byte ITEM_POTION
+	.2byte ITEM_SUPER_POTION
+	.2byte ITEM_HYPER_POTION
+	.2byte ITEM_MAX_POTION
+	.2byte ITEM_FULL_RESTORE
+	.2byte ITEM_REVIVE
+	.2byte ITEM_ANTIDOTE
+	.2byte ITEM_PARALYZE_HEAL
+	.2byte ITEM_AWAKENING
+	.2byte ITEM_BURN_HEAL
+	.2byte ITEM_ICE_HEAL
+	.2byte ITEM_FULL_HEAL
+	.2byte ITEM_ETHER
+	.2byte ITEM_ELIXIR
+	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_REPEL
+	.2byte ITEM_SUPER_REPEL
+	.2byte ITEM_MAX_REPEL
+	.2byte ITEM_LURE
+	.2byte ITEM_SUPER_LURE
+	.2byte ITEM_MAX_LURE
+	.endm
+
 	@ Opens the Pokemart system and treats the list of items as decorations.
 	@ Products should be a list of .2byte decoration values preceded by an .align 2
 	.macro pokemartdecoration products:req

@@ -13,15 +13,10 @@ FortreeCity_Mart_EventScript_Clerk::
 
 	.align 2
 FortreeCity_Mart_Pokemart:
-	.2byte ITEM_GREAT_BALL
-	.2byte ITEM_ULTRA_BALL
-	.2byte ITEM_SUPER_POTION
-	.2byte ITEM_HYPER_POTION
-	.2byte ITEM_ANTIDOTE
-	.2byte ITEM_PARALYZE_HEAL
-	.2byte ITEM_AWAKENING
-	.2byte ITEM_REVIVE
-	.2byte ITEM_SUPER_REPEL
+	breezy_mart_balls
+	.2byte ITEM_NEST_BALL
+	breezy_mart_items
+	.2byte ITEM_HONEY
 	pokemartlistend
 
 FortreeCity_Mart_EventScript_Woman::

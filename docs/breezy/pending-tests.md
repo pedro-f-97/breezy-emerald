@@ -475,6 +475,13 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] A planted Berry grows through its stages and can be picked as before.
 - [ ] **Removed items: Apricorns** — in-game testing pending.
   - [ ] The game builds.
+- [ ] **Poké Mart stock by badge count** — in-game testing pending.
+  - [ ] Oldale Mart before the adventure starts: Potion, Antidote, Paralyze Heal, Awakening, Burn Heal, Ice Heal and no Poké Balls; afterwards, Poké Ball added.
+  - [ ] With 0 badges, a Mart (e.g. Petalburg) shows only the 0-badge items plus its specials (Poké Doll, Honey); after the first badge, Great Ball, Super Potion, Repel, Escape Rope and Lure appear; check a later tier too (e.g. 3 badges: Revive, Super Repel, Super Lure, Ether).
+  - [ ] Each Mart shows its special items (table in `world.md`), e.g. Rustboro Timer/Repeat Ball and Honey, Verdanturf Nest Ball and Fluffy Tail, Mossdeep Dive Ball.
+  - [ ] Lavaridge sells Revive even with fewer than 3 badges.
+  - [ ] Buying works normally (prices, quantity, bonus Premier Ball for 10 Poké Balls) and the list scrolls correctly with many items.
+  - [ ] Lilycove Department Store 2F hides items the player does not have the badges for.
 - [ ] **X items removed** — in-game testing pending.
   - [ ] The new ground items are found at the positions listed in `world.md` (Route 103 Super Potion, Petalburg Woods Honey, Rustboro Pond Ether, Rustboro City Super Potion, Route 116 Great Ball, Mauville City Revive, Route 110 second Elixir) and stay picked up after leaving the map. On a save where the old item was already picked up, the ball does not come back.
   - [ ] No Poké Mart sells X items, Dire Hit or Guard Spec.; Trainer Hill sells only healing items.

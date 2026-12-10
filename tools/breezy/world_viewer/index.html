@@ -230,7 +230,7 @@ function locPanel(l) {
     if (m.items.length) {
       const tms = new Set(D.tms.map(t => t.id));
       h += '<h4>Items</h4>' + m.items.map(e => { const t = tms.has(e.item) ? D.tms.find(x => x.id === e.item) : null;
-        return `<div class="row lk" data-${t ? 'tm' : 'item'}="${esc(e.item)}">${t ? tmIco(t) : itemIco(e.item)}<span>${esc(t ? t.label + ' ' + t.move : itemName(e.item))}</span><span class="r"><span class="tag">${esc(HOW[e.how] || e.how)}</span></span></div>`; }).join('');
+        return `<div class="row lk" data-${t ? 'tm' : 'item'}="${esc(e.item)}">${t ? tmIco(t) : itemIco(e.item)}<span>${esc(t ? t.label + ' ' + t.move : itemName(e.item))}</span><span class="r">${e.note ? esc(e.note) + ' ' : ''}<span class="tag">${esc(HOW[e.how] || e.how)}</span></span></div>`; }).join('');
     }
   }
   return h;

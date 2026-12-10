@@ -64,6 +64,7 @@ state" was verified in the code when the decision was recorded.
 | Overworld fog has no effect in battle | Implemented – Untested | `B_OVERWORLD_FOG = GEN_3` (`include/config/battle.h`; was `GEN_LATEST`). As in Emerald, the fog of a map (`WEATHER_FOG_HORIZONTAL` / `WEATHER_FOG_DIAGONAL`) is only visual. With `GEN_LATEST` it set Misty Terrain at the start of every battle on those maps (pink battle background through `B_TERRAIN_BG_CHANGE`; grounded Pokémon protected from status and confusion, Dragon moves against them halved): Rusturf Tunnel, Lavaridge Gym 1F and B1F, Mt. Pyre Summit, Seafloor Cavern Room 9, Cave of Origin B1F, Marine Cave and Terra Cave (end rooms). The Generation IV fog weather (`GEN_4`: accuracy of every move × 0.6, cleared by Defog) was not adopted for overworld fog; it is kept as an idea for specific situations (see `roadmap.md`) |
 | Trainer AI level, trainer IVs/EVs | Not yet defined | To be decided with the trainer redesign |
 | No Ability Capsule, Ability Patch, Mints or Bottle Caps | Implemented – Validated | No Hoenn map script or mart gives them. Correction: the Bottle Cap could be found with Pickup (level 71+) until it was removed. All of these items have now been removed from the game (see "Remove items out of scope" below) |
+| Poké Mart Items by Badge Count | City Poké Marts share a common stock unlocked by the number of badges, plus special items per city (see "Poké Mart Stock by Badge Count" in `world.md`) | Implemented – Untested |
 | No X items in the world | Implemented – Untested | X Attack, X Defense, X Speed, X Sp. Atk, X Sp. Def, X Accuracy, Dire Hit and Guard Spec. stay in the game but have no source: removed from shops, ground items and Battle Pyramid floor items, because the Bag only works in wild battles (see "X Items Removed" in `world.md`) |
 | Remove items out of scope | Implemented – Untested | Items that do not fit the project are removed from the game (constants, item data, icons, code and tests), one category per commit; item IDs were then renumbered with no gaps. Done: Max Mushrooms, Balm Mushroom, Bottle Cap, Gold Bottle Cap, EV feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and the Mail system). Second review done: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items, Gems, Linking Cord, regional specialties from other regions, Oval/Catching/Exp. Charms, Poké Radar done; items for Pokémon outside the Pokédex, non-legendary Mega Stones and modern competitive held items kept (see "Items kept although out of scope"); item IDs renumbered again with no gaps (items 1–869). See "Removed items" below |
 | Keep EV-reducing Berries and EV items (Iron, Protein, etc.) | Implemented – Validated | Vanilla Emerald sources kept |
@@ -245,6 +246,21 @@ is actually being developed or modified.
     "You want the usual, am I right?", which asked YES/NO). After healing
     she says "Thank you for waiting." and "We hope to see you again!", as
     before for the Gold Card.
+
+- **Poké Mart items by badge count** (Implemented – Untested): uses the
+  expansion's shop criteria (`shopCriteriaFunc` in the item data,
+  checked by `TryBuildDynamicShopItemList()` in `src/shop_criteria.c`
+  when a normal shop opens). New `ShopCriteria_BadgeCount()` hides an
+  item until the player owns the number of badges given for it in
+  `sMartBadgeRequirements` (same file); the 17 items of that table have
+  `.shopCriteriaFunc = ShopCriteria_BadgeCount` in `src/data/items.h`.
+  Exception: Revive is always sold in the Lavaridge Town Mart (checked
+  by map). The common stock is written once as the assembler macros
+  `breezy_mart_balls` and `breezy_mart_items` (`asm/macros/event.inc`),
+  used in each city Mart's list together with its special items. The
+  tiers, the special items and the shops affected are listed in
+  `world.md`. The world viewer shows the badges needed next to each
+  shop item.
 
 - **Single Bike with two modes** (Implemented – Untested): Rydel gives
   one BIKE (`ITEM_BICYCLE`, Key Items) instead of a choice between the

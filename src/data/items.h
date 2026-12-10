@@ -66,6 +66,7 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = BALL_GREAT,
         .iconPic = gItemIcon_GreatBall,
         .iconPalette = gItemIconPalette_GreatBall,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_ULTRA_BALL] =
@@ -82,6 +83,7 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = BALL_ULTRA,
         .iconPic = gItemIcon_UltraBall,
         .iconPalette = gItemIconPalette_UltraBall,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MASTER_BALL] =
@@ -276,6 +278,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Potion,
         .iconPalette = gItemIconPalette_SuperPotion,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_HYPER_POTION] =
@@ -300,6 +303,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Potion,
         .iconPalette = gItemIconPalette_HyperPotion,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MAX_POTION] =
@@ -319,6 +323,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_LargePotion,
         .iconPalette = gItemIconPalette_MaxPotion,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_FULL_RESTORE] =
@@ -339,6 +344,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_LargePotion,
         .iconPalette = gItemIconPalette_FullRestore,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_REVIVE] =
@@ -358,6 +364,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Revive,
         .iconPalette = gItemIconPalette_Revive,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MAX_REVIVE] =
@@ -685,6 +692,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_FullHeal,
         .iconPalette = gItemIconPalette_FullHeal,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_ETHER] =
@@ -705,6 +713,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Ether,
         .iconPalette = gItemIconPalette_Ether,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MAX_ETHER] =
@@ -744,6 +753,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Ether,
         .iconPalette = gItemIconPalette_Elixir,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MAX_ELIXIR] =
@@ -1140,6 +1150,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Repel,
         .iconPalette = gItemIconPalette_Repel,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_SUPER_REPEL] =
@@ -1158,6 +1169,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Repel,
         .iconPalette = gItemIconPalette_SuperRepel,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MAX_REPEL] =
@@ -1176,6 +1188,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Repel,
         .iconPalette = gItemIconPalette_MaxRepel,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_LURE] =
@@ -1195,6 +1208,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Lure,
         .iconPalette = gItemIconPalette_Lure,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_SUPER_LURE] =
@@ -1214,6 +1228,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Lure,
         .iconPalette = gItemIconPalette_SuperLure,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_MAX_LURE] =
@@ -1233,6 +1248,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_Lure,
         .iconPalette = gItemIconPalette_MaxLure,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
     [ITEM_ESCAPE_ROPE] =
@@ -1256,6 +1272,7 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 30,
         .iconPic = gItemIcon_EscapeRope,
         .iconPalette = gItemIconPalette_EscapeRope,
+        .shopCriteriaFunc = ShopCriteria_BadgeCount, // Breezy Emerald
     },
 
 // X items

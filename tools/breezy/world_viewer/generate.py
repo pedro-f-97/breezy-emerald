@@ -406,11 +406,35 @@ def default_moves(learnset, level):
     return moves
 
 
+def mart_macros():
+    """Item list macros used in Poke Mart lists (Breezy Emerald common stock)."""
+    macros = {}
+    text = read('asm', 'macros', 'event.inc')
+    for m in re.finditer(r'^\s*\.macro\s+(breezy_mart_\w+)\s*\n(.*?)^\s*\.endm', text, re.M | re.S):
+        macros[m.group(1)] = re.findall(r'\.2byte\s+(\w+)', m.group(2))
+    return macros
+
+
+def mart_badge_requirements():
+    """Badges needed to buy an item in a Poke Mart (sMartBadgeRequirements in src/shop_criteria.c)."""
+    text = read('src', 'shop_criteria.c')
+    block = re.search(r'sMartBadgeRequirements\[\]\s*=\s*\{(.*?)\n\};', text, re.S)
+    return {it: int(n) for it, n in re.findall(r'\{\s*(ITEM_\w+),\s*(\d+)\s*\}', block.group(1))} if block else {}
+
+
 def mart_lists(texts):
+    macros = mart_macros()
     lists = {}
     for text in texts:
-        for m in re.finditer(r'^([A-Za-z0-9_]+):+\s*\n((?:\s*\.2byte\s+\w+\s*\n)+)\s*pokemartlistend', text, re.M):
-            lists[m.group(1)] = re.findall(r'\.2byte\s+(\w+)', m.group(2))
+        for m in re.finditer(r'^([A-Za-z0-9_]+):+\s*\n((?:\s*(?:\.2byte\s+\w+|breezy_mart_\w+)\s*\n)+)\s*pokemartlistend', text, re.M):
+            items = []
+            for line in m.group(2).split('\n'):
+                line = line.strip()
+                if line.startswith('.2byte'):
+                    items.append(line.split()[1])
+                elif line in macros:
+                    items.extend(macros[line])
+            lists[m.group(1)] = items
     return lists
 
 
@@ -530,6 +554,7 @@ def main():
                     if not re.search(r'(_frlg|debug|cable_club|gift_)\w*\.inc$', p)]
     shared_texts = {p: open(p, encoding='utf-8').read() for p in shared_files}
     marts = mart_lists(list(script_texts.values()) + list(shared_texts.values()))
+    mart_badges = mart_badge_requirements()
     trades = {}
     trade_h = read('src', 'data', 'trade.h')
     for key, body in re.findall(r'\[(INGAME_TRADE_\w+)\]\s*=\s*\{(.*?)\n\s*\},', trade_h, re.S):
@@ -546,7 +571,10 @@ def main():
         elif cmd == 'pokemart':
             for it in marts.get(a0, []):
                 if it.startswith('ITEM_'):
-                    add_item(mid, it, 'shop')
+                    n = mart_badges.get(it, 0)
+                    if it == 'ITEM_REVIVE' and mid == 'MAP_LAVARIDGE_TOWN_MART':
+                        n = 0  # Lavaridge Town's special (ShopCriteria_BadgeCount)
+                    add_item(mid, it, 'shop', f"{n} badge{'s' if n > 1 else ''}" if n else '')
         elif cmd == 'givemon' and a0.startswith('SPECIES_'):
             add_mon(mid, a0, 'gift', f'Lv. {args[1]}' if len(args) > 1 and args[1].isdigit() else '')
         elif cmd == 'giveegg' and a0.startswith('SPECIES_'):

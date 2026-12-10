@@ -136,6 +136,59 @@ themselves stay in the game (data unchanged).
   Lady in Lilycove still accepts X items as gifts (not a source); FRLG
   maps assembled in the build are unchanged.
 
+## Poké Mart Stock by Badge Count (all Hoenn)
+
+Implemented – Untested. The city Poké Marts share one common stock whose
+items appear as the player earns badges (any badges, counted with
+`NUM_BADGES` badge flags), plus the city's own special items, always on
+sale. How it works: see "Poké Mart items by badge count" in
+`gameplay.md`. Prices are unchanged.
+
+- **Common stock** (`breezy_mart_balls` and `breezy_mart_items` in
+  `asm/macros/event.inc`; badges in `sMartBadgeRequirements`,
+  `src/shop_criteria.c`):
+
+  | Badges | Items added |
+  |---|---|
+  | 0 | Poké Ball, Potion, Antidote, Paralyze Heal, Awakening, Burn Heal, Ice Heal |
+  | 1 | Great Ball, Super Potion, Repel, Escape Rope, Lure |
+  | 3 | Revive, Super Repel, Super Lure, Ether |
+  | 4 | Hyper Potion |
+  | 5 | Ultra Ball, Full Heal, Max Repel, Max Lure |
+  | 6 | Elixir |
+  | 7 | Max Potion |
+  | 8 | Full Restore |
+
+- **Special items** per Mart (always on sale there):
+
+  | Poké Mart | Special items |
+  |---|---|
+  | Oldale Town (`OldaleTown_Mart`) | none; before the adventure starts (`FLAG_ADVENTURE_STARTED`) the common stock is sold without Poké Balls, as before |
+  | Petalburg City (`PetalburgCity_Mart`) | Poké Doll, Honey |
+  | Rustboro City (`RustboroCity_Mart`) | Timer Ball, Repeat Ball, Honey |
+  | Slateport City (`SlateportCity_Mart`) | Net Ball |
+  | Mauville City (`MauvilleCity_Mart`) | Luxury Ball, Poké Doll |
+  | Verdanturf Town (`VerdanturfTown_Mart`) | Nest Ball, Fluffy Tail |
+  | Fallarbor Town (`FallarborTown_Mart`) | none |
+  | Lavaridge Town (`LavaridgeTown_Mart`) | Revive with any number of badges |
+  | Fortree City (`FortreeCity_Mart`) | Nest Ball, Honey |
+  | Mossdeep City (`MossdeepCity_Mart`) | Dive Ball |
+  | Sootopolis City (`SootopolisCity_Mart`) | Dive Ball, Max Ether |
+  | Pokémon League (`EverGrandeCity_PokemonLeague_1F`) | Max Ether, Max Elixir |
+
+- **Removed** — the story conditions of the Petalburg City Mart
+  (`FLAG_PETALBURG_MART_EXPANDED_ITEMS`, still set by the Gym script but
+  no longer read) and the Rustboro City Mart (`FLAG_MET_DEVON_EMPLOYEE`
+  for Timer and Repeat Balls); the old fixed lists of every Mart above.
+- **Other shops** — the badge requirements belong to the items, so they
+  also apply where the same items are sold in other normal shops:
+  Lilycove Department Store 2F, Battle Frontier Mart and Trainer Hill
+  (for example, Max Potion needs 7 badges there too). Their lists are
+  unchanged. Decoration shops are not affected.
+- **Honey** is sold where there are forests nearby: Petalburg and
+  Rustboro (Petalburg Woods) and Fortree (the jungle of Routes 119 and
+  120). Honey trees are still planned (see `roadmap.md`).
+
 ## Secret Bases (all Hoenn)
 
 - **Modified** — Secret Bases can no longer be created:
@@ -685,7 +738,8 @@ Part of the story rework (point 4 in `roadmap.md`).
   `PetalburgCity_EventScript_ReadyGymAfterNormanReturned` (Petalburg
   City `OnTransition`) sets `VAR_PETALBURG_GYM_STATE` to 6 (battle ready)
   and runs `Common_EventScript_ReadyPetalburgGymForBattle` (Gym guide
-  shown, Petalburg Mart expanded items) the first time the city is
+  shown, `FLAG_PETALBURG_MART_EXPANDED_ITEMS`, which the Mart no longer
+  reads: see "Poké Mart Stock by Badge Count") the first time the city is
   entered with the flag set, if the state is below 6. This also fixes
   saves where the event was already done.
 - The other Gyms no longer add 1 to `VAR_PETALBURG_GYM_STATE` (Dewford,

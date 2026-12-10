@@ -13,12 +13,10 @@ SootopolisCity_Mart_EventScript_Clerk::
 
 	.align 2
 SootopolisCity_Mart_Pokemart:
-	.2byte ITEM_ULTRA_BALL
-	.2byte ITEM_HYPER_POTION
-	.2byte ITEM_MAX_POTION
-	.2byte ITEM_FULL_HEAL
-	.2byte ITEM_REVIVE
-	.2byte ITEM_MAX_REPEL
+	breezy_mart_balls
+	.2byte ITEM_DIVE_BALL
+	breezy_mart_items
+	.2byte ITEM_MAX_ETHER
 	pokemartlistend
 
 SootopolisCity_Mart_EventScript_FatMan::

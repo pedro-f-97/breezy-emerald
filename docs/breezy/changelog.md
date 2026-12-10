@@ -14,6 +14,14 @@ Each entry includes:
 
 ## 2026-12-10
 
+### World — Modified (Poké Marts)
+
+- City Poké Marts sell a common stock unlocked by the number of badges
+  (now including Lures, Ether and Elixir) plus special items per city
+  (Honey near forests); the old fixed lists and the Petalburg/Rustboro
+  story conditions were replaced. The world viewer shows the badges
+  needed for each shop item.
+
 ### World — Removed (X items)
 
 - X items, Dire Hit and Guard Spec. no longer have any source: removed

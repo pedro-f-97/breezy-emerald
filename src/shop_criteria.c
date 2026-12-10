@@ -4,11 +4,13 @@
 #include "event_data.h"
 #include "malloc.h"
 #include "shop_criteria.h"
+#include "constants/items.h"
+#include "constants/map_groups.h"
 
 static EWRAM_DATA const u16 *sDynamicShopItemListRef = NULL;
 
 // Remove the UNUSED if you'll use the functions!
-static UNUSED bool32 ShopCriteriaByBadgeCount(u32 count);
+static bool32 ShopCriteriaByBadgeCount(u32 count);
 static UNUSED bool32 ShopCriteriaByFlag(u32 flagId);
 static UNUSED bool32 ShopCriteriaByVar(u32 varId, u32 varValue);
 
@@ -46,7 +48,7 @@ void TryFreeDynamicShopItemList(const u16 **ogItemList)
 
 // Add new Criterias below!
 
-static UNUSED bool32 ShopCriteriaByBadgeCount(u32 count)
+static bool32 ShopCriteriaByBadgeCount(u32 count)
 {
     u32 badgeCount = 0;
 
@@ -80,4 +82,49 @@ static UNUSED bool32 ShopCriteriaByVar(u32 varId, u32 varValue)
         return TRUE;
 
     return FALSE;
+}
+
+// Breezy Emerald: Poke Mart items unlocked by the number of badges owned.
+// Items not listed here (and items without ShopCriteria_BadgeCount) are always sold.
+// The common stock of the city Poke Marts is the breezy_mart_balls and
+// breezy_mart_items macros (asm/macros/event.inc).
+static const struct
+{
+    u16 itemId;
+    u8 badges;
+} sMartBadgeRequirements[] =
+{
+    { ITEM_GREAT_BALL,   1 },
+    { ITEM_SUPER_POTION, 1 },
+    { ITEM_REPEL,        1 },
+    { ITEM_ESCAPE_ROPE,  1 },
+    { ITEM_LURE,         1 },
+    { ITEM_REVIVE,       3 },
+    { ITEM_SUPER_REPEL,  3 },
+    { ITEM_SUPER_LURE,   3 },
+    { ITEM_ETHER,        3 },
+    { ITEM_HYPER_POTION, 4 },
+    { ITEM_ULTRA_BALL,   5 },
+    { ITEM_FULL_HEAL,    5 },
+    { ITEM_MAX_REPEL,    5 },
+    { ITEM_MAX_LURE,     5 },
+    { ITEM_ELIXIR,       6 },
+    { ITEM_MAX_POTION,   7 },
+    { ITEM_FULL_RESTORE, 8 },
+};
+
+bool32 ShopCriteria_BadgeCount(enum Item itemId)
+{
+    // Lavaridge Town's special: Revive is sold there whatever the badge count
+    if (itemId == ITEM_REVIVE
+     && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LAVARIDGE_TOWN_MART)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LAVARIDGE_TOWN_MART))
+        return TRUE;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sMartBadgeRequirements); i++)
+    {
+        if (sMartBadgeRequirements[i].itemId == itemId)
+            return ShopCriteriaByBadgeCount(sMartBadgeRequirements[i].badges);
+    }
+    return TRUE;
 }
