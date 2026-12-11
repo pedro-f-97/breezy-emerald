@@ -140,7 +140,7 @@ fixed and retested.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night).
 
 - [ ] **Route 115: Secret Base spots, Cut trees and trainers** — in-game testing pending.
-  - [ ] The replaced Secret Base spots (positions in `world.md`, including (32, 6) on the mountain top) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
+  - [ ] The replaced Secret Base spots ((23, 8), (26, 15), (21, 18), (25, 24), (32, 39), (32, 46), (32, 6) on the mountain top, (8, 30), (20, 53) and (7–8, 19–20)) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
   - [ ] The Cut trees at (13, 10), (17, 18) and (13, 27) block their corridors, can be cut (also with the automatic field moves) and come back after leaving the map; every area is still reachable without cutting.
   - [ ] North forest trainers (Alix, Helene, Jaiden, Kyra, Koichi, Timothy): teams match the world viewer (Trainers mode).
   - [ ] Difficulty feels right after Norman and before Flannery.
@@ -211,7 +211,7 @@ fixed and retested.
   - [ ] Double battles, trainer intros, Exp. gain and catching a Pokémon play without anything being cut off.
 
 - [ ] **Route 103 Psyduck surf blocker** — in-game testing pending.
-  - [ ] Nine Psyducks show on the west beach (positions in `world.md`) with correct sprites.
+  - [ ] Nine Psyducks show on the west beach (positions in `data/maps/Route103/map.json`) with correct sprites.
   - [ ] With Surf usable, the sea cannot be entered from the west beach, and surfing from the east side cannot land on it.
   - [ ] Talking to a Psyduck plays its cry and shows the headache message; without the Soothing Tea nothing else happens.
   - [ ] The old woman at (44, 7) on the east side gives the Soothing Tea once, then reminds the player; after the Psyducks are cured she thanks the player.
@@ -361,13 +361,13 @@ fixed and retested.
 - [ ] **Poké Mart stock by badge count** — in-game testing pending.
   - [ ] Oldale Mart before the adventure starts: Potion, Antidote, Paralyze Heal, Awakening, Burn Heal, Ice Heal and no Poké Balls; afterwards, Poké Ball added.
   - [ ] With 0 badges, a Mart (e.g. Petalburg) shows only the 0-badge items plus its specials (Poké Doll, Honey); after the first badge, Great Ball, Super Potion, Repel, Escape Rope and Lure appear; check a later tier too (e.g. 3 badges: Revive, Super Repel, Super Lure, Ether).
-  - [ ] Each Mart shows its special items (table in `world.md`), e.g. Rustboro Timer/Repeat Ball and Honey, Verdanturf Nest Ball and Fluffy Tail, Mossdeep Dive Ball.
+  - [ ] Each Mart shows its special items (world viewer), e.g. Rustboro Timer/Repeat Ball and Honey, Verdanturf Nest Ball and Fluffy Tail, Mossdeep Dive Ball.
   - [ ] Lavaridge sells Revive even with fewer than 3 badges.
   - [ ] Buying works normally (prices, quantity, bonus Premier Ball for 10 Poké Balls) and the list scrolls correctly with many items.
   - [ ] Lilycove Department Store 2F hides items the player does not have the badges for.
 
 - [ ] **X items removed** — in-game testing pending.
-  - [ ] The new ground items are found at the positions listed in `world.md` (Route 103 Super Potion, Petalburg Woods Honey, Rustboro Pond Ether, Rustboro City Super Potion, Route 116 Great Ball, Mauville City Revive, Route 110 second Elixir) and stay picked up after leaving the map. On a save where the old item was already picked up, the ball does not come back.
+  - [ ] The new ground items are found (world viewer: Route 103 Super Potion, Petalburg Woods Honey, Rustboro Pond Ether, Rustboro City Super Potion, Route 116 Great Ball, Mauville City Revive, Route 110 second Elixir) and stay picked up after leaving the map. On a save where the old item was already picked up, the ball does not come back.
   - [ ] No Poké Mart sells X items, Dire Hit or Guard Spec.; Trainer Hill sells only healing items.
   - [ ] The right clerk on Lilycove Department Store 3F says the counter is being restocked; the left clerk still sells vitamins.
   - [ ] The rewritten lines (Lavaridge, Mauville and Verdanturf Marts) fit the text box.
@@ -459,7 +459,7 @@ fixed and retested.
   - [ ] Arriving from Route 102, Wally stands at the west entrance; no Gym boy scene and no catching tutorial.
   - [ ] Walking west on each of the four rows (y 10–13 at x 8), Wally notices the player, walks up correctly and the battle starts after his lines.
   - [ ] His intro says he is a beginner Trainer who caught his first Pokémon recently; the text fits in the boxes.
-  - [ ] After winning, the screen fades, Wally is gone and the west exit to Route 104 is open; Scott's scene still happens further west. Retest: after the fade the colours must be normal for the time of day. First test: the screen stayed much darker after the fade until the player changed maps; fixed by using `fadescreenswapbuffers` (see `world.md`).
+  - [ ] After winning, the screen fades, Wally is gone and the west exit to Route 104 is open; Scott's scene still happens further west. Retest: after the fade the colours must be normal for the time of day. First test: the screen stayed much darker after the fade until the player changed maps; fixed by using `fadescreenswapbuffers` (see "In-place fades" in `gameplay.md`).
   - [ ] Losing sends the player to the Pokémon Center, and the scene starts again when walking west.
   - [ ] Wally's mother is no longer in the city; Wally's parents' lines talk about the battle.
   - [ ] Prof. Birch still moves between his lab, Route 101 and Route 103 on later days.

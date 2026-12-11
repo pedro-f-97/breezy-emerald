@@ -90,7 +90,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Cheaper Move Reminder and Tutors | Implemented – Untested | Reminder ¥500 per move (NPC only), Tutors ¥250 and reusable (`gameplay.md`, `world.md`) |
 | Poké Mart Stock by Badge Count | Implemented – Untested | Common stock by badges plus special items per city (`gameplay.md`, `world.md`) |
 | No X Items in the World | Implemented – Untested | `world.md` |
-| Lilycove Department Store 3F Right Counter | Planned | Empty since the X items were removed; new stock not yet defined (`world.md`) |
+| Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Slateport market decoration stall, Fortree decoration shop (`world.md`) |
 | Evolution Item Availability | Planned | See Plans |
 | Hidden Items Made Visible | Implemented – Validated | 111 hidden items made visible; item ball sprite for all ground items (`world.md`) |
 | Easier Access to Essential Items | In Progress | Beginner pack from Mom and Mr. Stone's TMs: Implemented – Validated (`world.md`). See Plans |
@@ -123,7 +123,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`) |
+| Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). Deferred to the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | First redesign tested; second redesign, new trainers and the map split itself untested (`world.md`) |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
@@ -340,7 +340,10 @@ Briney's Cottage).
    Verdanturf arc stays; Brendan/May stays as the main rival; Mr. Briney's
    boat trips are removed; in Rustboro City the Devon robbery and Mr. Stone's
    request come before the Gym.
-5. **Not yet defined**: Wally's other appearances, Scott's trainer list and
+5. **Not yet defined**: the dozen remaining lines that treat the player as
+   Norman's child (e.g. Wally's house, Oldale Town); whether the Trick House
+   puzzle that needs the Balance Badge (now the second badge) should change;
+   Wally's other appearances, Scott's trainer list and
    Gyms, how the weather effects work, which legendaries join as guests and
    how the guest is implemented.
 

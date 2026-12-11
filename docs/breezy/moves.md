@@ -29,8 +29,8 @@ by hand.
 | HM05 | Flash (Granite Cave 1F Hiker) | Rock Climb | Scott, Dewford Town, after Brawly is defeated | Knuckle Badge (Dewford Gym) |
 
 Flash is now TM70 and can be used in the field without any badge. Rock
-Climb has no overworld use yet: no Hoenn map has climbable walls (see
-`world.md` and `gameplay.md`). The other HMs (HM01–HM04, HM06–HM08) are
+Climb has almost no overworld use yet: the only climbable wall is a test
+wall on Route 116 (see `world.md` and `gameplay.md`). The other HMs (HM01–HM04, HM06–HM08) are
 unchanged.
 
 ### New TMs (TM51–TM92)

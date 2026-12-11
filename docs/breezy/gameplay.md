@@ -100,7 +100,7 @@ Systems written or changed for the project, with their main code.
 - **Poké Mart items by badge count**: `ShopCriteria_BadgeCount()` and
   `sMartBadgeRequirements` (`src/shop_criteria.c`); common stock in the
   `breezy_mart_balls` and `breezy_mart_items` macros
-  (`asm/macros/event.inc`). Tiers in `world.md`.
+  (`asm/macros/event.inc`). Tiers and special items in the world viewer.
 - **"Can Learn" and automatic field moves**: `MonCanLearnFieldMove()`,
   `GetFieldMoveUserPartySlot()` (`src/field_move.c`),
   `TryStartAutoFieldMoveScript()` (`src/field_control_avatar.c`) and the
@@ -131,7 +131,12 @@ Systems written or changed for the project, with their main code.
 - **Night lighting effects**: expansion system (`docs/tutorials/dns.md`):
   `.pla` files for glowing windows, `swapPalettes` in
   `src/data/tilesets/headers.h`, and `OBJ_EVENT_GFX_LIGHT_SPRITE` objects
-  (listed in `world.md`).
+  in each map.
+- **Deep Petalburg Woods shade and fog**: on that map only, colours are
+  scaled after the shade and the time-of-day tint (`IsDeepShadeActive`,
+  `DEEP_SHADE_BRIGHTNESS`, `src/field_weather.c`), and `WEATHER_SHADE`
+  also shows the horizontal fog sprites (`Shade_*` in
+  `src/field_weather_effect.c`).
 - **Removed items**: Max Mushrooms, Balm Mushroom, Bottle Caps, EV
   feathers, Ability Capsule and Patch, Mints, Exp. Candies, Dynamax Candy,
   Relics, Pretty Feather, Mulch and the Mulch system, Apricorns, Gems,
@@ -149,6 +154,18 @@ Systems written or changed for the project, with their main code.
   and the tile after each end must be walkable and free of objects: the
   player jumps one tile past the wall and the code does not check it.
   `0x1B1` is free for another variant.
+- **In-place fades**: a script that fades out and back in on the same map
+  uses `fadescreenswapbuffers`; `fadescreen` applies the time-of-day tint
+  twice.
+- **FRLG police sprite**: `OBJ_EVENT_GFX_POLICEMAN` and the NPC blue
+  palette are built outside the `#if IS_FRLG` blocks (object event
+  graphics files and `sObjectEventSpritePalettes`), for Rustboro City.
+- **Side forest entrances** (Rustboro tileset): `0x35E`/`0x35F` side
+  entrance (east/west arrow warp), `0x360` dark floor beyond it,
+  `0x361`/`0x362` light exit (west/east arrow warp).
+- **Secret Base entrance metatiles**: in `sSecretBaseEntranceMetatiles`
+  the tree and the red and yellow caves open into their own closed
+  metatile, because their open metatiles are now Rock Climb walls.
 - **Night palettes**: a `.pla` change alone does not rebuild the palette:
   touch the `.pal` file or do a clean build.
 - **Unobtainable on purpose**: never give a source to the Mega Stones of
