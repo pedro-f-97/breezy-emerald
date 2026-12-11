@@ -51,7 +51,9 @@ contents are listed in `docs/breezy/README.md`.
   `roadmap.md` when a status changes. Never claim something is
   implemented or tested when it is not, and never invent missing
   information: mark unknown details as unverified.
-- Add an entry to `changelog.md` for significant changes, and a checklist to
+- Keep `changelog.md` as short, player-facing release notes of the
+  current game, grouped by area: add or edit a bullet for significant
+  changes, and remove bullets that no longer apply. Add a checklist to
   `pending-tests.md` for anything that needs in-game testing.
 - If the change affects wild encounters, items, TMs, gifts, trades, shops,
   other Pokémon or item sources, or trainers, regenerate the world viewer

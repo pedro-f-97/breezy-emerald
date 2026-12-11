@@ -7,7 +7,7 @@ This directory contains all project documentation for Breezy Emerald. The parent
 ```
 docs/breezy/
 ├── README.md        # This file
-├── changelog.md     # Chronological record of significant changes
+├── changelog.md     # Release notes of the changes, by area
 ├── roadmap.md       # Approved objectives and current status
 ├── pending-tests.md # Implemented features awaiting in-game testing
 ├── pokemon.md       # Pokémon species, locations, encounters, evolution methods
