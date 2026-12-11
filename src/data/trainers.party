@@ -6683,20 +6683,22 @@ AI: Basic Trainer / HP Aware
 
 Lillipup
 Level: 5
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+IVs: 5 HP / 3 Atk / 4 Def / 2 SpA / 6 SpD / 2 Spe
 Ability: Vital Spirit
-Adamant Nature
+Docile Nature
 - Tackle
 - Leer
 - Work Up
 
-Poochyena
+Zigzagoon
 Level: 6
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Ability: Quick Feet
-Jolly Nature
+IVs: 2 HP / 5 Atk / 3 Def / 4 SpA / 3 SpD / 6 Spe
+Ability: Pickup
+Quirky Nature
 - Tackle
-- Howl
+- Growl
+- Sand Attack
+- Tail Whip
 
 === TRAINER_BILLY ===
 Name: BILLY
@@ -7084,18 +7086,18 @@ AI: Basic Trainer / HP Aware
 
 Taillow
 Level: 5
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+IVs: 4 HP / 6 Atk / 2 Def / 3 SpA / 5 SpD / 3 Spe
 Ability: Guts
-Jolly Nature
+Hardy Nature
 - Peck
 - Growl
 - Focus Energy
 
 Meowth
 Level: 6
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
-Ability: Technician
-Jolly Nature
+IVs: 3 HP / 2 Atk / 5 Def / 6 SpA / 2 SpD / 4 Spe
+Ability: Pickup
+Modest Nature
 - Fake Out
 - Feint
 - Growl
@@ -10585,7 +10587,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Torchic
 Level: 5
@@ -12179,7 +12181,7 @@ AI: Basic Trainer / HP Aware
 
 Hoppip
 Level: 5
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+IVs: 6 HP / 2 Atk / 3 Def / 5 SpA / 4 SpD / 3 Spe
 Ability: Chlorophyll
 Timid Nature
 - Tackle
@@ -12187,7 +12189,7 @@ Timid Nature
 
 Marill
 Level: 6
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+IVs: 3 HP / 4 Atk / 6 Def / 2 SpA / 5 SpD / 2 Spe
 Ability: Thick Fat
 Bold Nature
 - Water Gun
@@ -12495,7 +12497,7 @@ AI: Basic Trainer / HP Aware
 
 Spinarak
 Level: 5
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+IVs: 7 HP / 6 Atk / 8 Def / 9 SpA / 6 SpD / 7 Spe
 Ability: Swarm
 Modest Nature
 - Poison Sting
@@ -12504,7 +12506,7 @@ Modest Nature
 
 Venipede
 Level: 6
-IVs: 5 HP / 5 Atk / 5 Def / 5 SpA / 5 SpD / 5 Spe
+IVs: 8 HP / 9 Atk / 7 Def / 6 SpA / 6 SpD / 8 Spe
 Ability: Poison Point
 Impish Nature
 - Poison Sting

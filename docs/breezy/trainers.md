@@ -159,6 +159,11 @@ In story order:
 
 ## Notes by Area
 
+### Route 103
+
+- The first rival battle keeps IVs 8 and default natures and moves, below
+  the boss rule, because it is the first battle of the game.
+
 ### Petalburg City
 
 - Wally is a required battle at the west entrance on the first visit.

@@ -59,6 +59,7 @@ fixed and retested.
   - [ ] Later (five badges): James's, Haley's and Winston's rematches show the new teams.
 
 - [ ] **Route 102 and Route 104 trainers** — tested in-game (2026-12-10) except the rematches, which need five badges.
+  - [ ] Route 102 after the rule review: Calvin has Lillipup 5 and Zigzagoon 6 (no Poochyena); Allen's Meowth has Pickup; natures and IVs match the world viewer.
   - [ ] Later (five badges): Calvin's and Cindy's rematches show the new teams.
 
 - [ ] **Norman's Gym as the second Gym** — in-game testing pending.
