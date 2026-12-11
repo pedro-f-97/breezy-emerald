@@ -142,8 +142,8 @@ Set in `include/config/species_enabled.h`:
   Frontier set uses a removed species or form. The expansion test build
   forces all species on (`include/config/test.h`).
 - **National Pokédex**: 1019 entries, with official numbers (e.g.
-  Kingambit #983); unseen entries after #721 are hidden (see "National
-  Pokédex without later-generation gaps" in `gameplay.md`). A Hoenn
+  Kingambit #983); unseen entries after #721 are hidden
+  (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`). A Hoenn
   Regional Pokédex with consecutive numbers is planned (`roadmap.md`).
 
 ## Evolution Changes
