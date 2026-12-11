@@ -48,13 +48,13 @@ fixed and retested.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
 - [ ] **Route 116 and Rusturf Tunnel trainers** — Route 116 tested in-game (2026-12-10); the Rusturf Tunnel Grunts and the rematches are pending.
-  - [ ] The two Rusturf Tunnel Grunts use the new moves and the Team Aqua species (`trainers.md`): Peeko Grunt Chinchou 13, Wingull 13, Carvanha 14; tunnel entrance Grunt Seel 12, Tentacool 12, Qwilfish 13.
+  - [ ] The two Rusturf Tunnel Grunts have the teams shown in the world viewer (Trainers mode).
   - [ ] Later (five badges): Jerry's and Karen's rematches show the new teams.
 
 - [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.
   - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Wurmple 8), Devon scene Grunt (Tentacool 8, Carvanha 9), Eldon (Dwebble 7, Geodude 8), Tia & Nia (Plusle 7, Minun 7, Volbeat 8, Illumise 7; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
   - [ ] Rustboro Pond: Haley (Lotad 9, Shroomish 10), Winston (Meowth 9, Ponyta 10 @ Nugget), Gina & Mia (Lotad 9, Surskit 9), Ivan (Poliwag 9, Finneon 10).
-  - [ ] Moves, abilities and natures match `trainers.md`.
+  - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode).
   - [ ] Later (five badges): James's, Haley's and Winston's rematches show the new teams.
 
 - [ ] **Route 102 and Route 104 trainers** — tested in-game (2026-12-10) except the rematches, which need five badges.
@@ -142,10 +142,10 @@ fixed and retested.
 - [ ] **Route 115: Secret Base spots, Cut trees and trainers** — in-game testing pending.
   - [ ] The replaced Secret Base spots (positions in `world.md`, including (32, 6) on the mountain top) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
   - [ ] The Cut trees at (13, 10), (17, 18) and (13, 27) block their corridors, can be cut (also with the automatic field moves) and come back after leaving the map; every area is still reachable without cutting.
-  - [ ] Alix: Elgyem 22, Kadabra 23. Helene: Meditite 22, Buneary 23. Jaiden: Ninjask 22, Misdreavus 23. Kyra: Electrike 22, Tranquill 22. Koichi: Machop 22, Hitmonlee 23. Timothy: Lunatone 23, Solrock 24. Moves, abilities and natures match `trainers.md`.
+  - [ ] North forest trainers (Alix, Helene, Jaiden, Kyra, Koichi, Timothy): teams match the world viewer (Trainers mode).
   - [ ] Difficulty feels right after Norman and before Flannery.
   - [ ] Later (five badges): Timothy's rematches show the new teams.
-  - [ ] South trainers: Cyndy Meditite 20, Makuhita 21; Nob Machop 20, Hitmonchan 21; Hector Zangoose 20, Seviper 21; Marlene Spoink 20, Elgyem 21. Moves, abilities and natures match `trainers.md`.
+  - [ ] South trainers (Cyndy, Nob, Hector, Marlene): teams match the world viewer (Trainers mode).
   - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (no Medicham, Machamp or Machoke below level 28).
 
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
@@ -498,12 +498,12 @@ fixed and retested.
   - [ ] Rusturf Tunnel wild Pokémon: Whismur and Noibat appear (about 3 in 10 Noibat), Lv. 9–12.
 
 - [ ] **Roxanne's new team** (Rustboro Gym) — in-game testing pending.
-  - [ ] Roxanne uses Geodude Lv. 12, Dwebble Lv. 13, Cranidos Lv. 13 and Nosepass Lv. 15 with the moves, abilities and items in `trainers.md`.
+  - [ ] Roxanne's team (Geodude, Dwebble, Cranidos, Nosepass) matches the world viewer (Trainers mode).
   - [ ] After the battle she still gives the Stone Badge and TM39 Rock Tomb; no robbery scene starts afterwards (it now comes before the Gym).
 
 - [ ] **Rustboro Gym trainers** — in-game testing pending.
-  - [ ] Josh, Tommy and Marc have the new teams in `trainers.md`.
-  - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 2, y 8) appear with the right sprites, spot the player, battle with the teams in `trainers.md` and say their post-battle lines; the texts fit in the boxes.
+  - [ ] Josh, Tommy and Marc have the teams shown in the world viewer (Trainers mode).
+  - [ ] Picnicker Jade (x 8, y 14) and Ruin Maniac Slate (x 2, y 8) appear with the right sprites, spot the player, battle with the teams shown in the world viewer and say their post-battle lines; the texts fit in the boxes.
 
 - [ ] **Petalburg Woods: Rock Smash rocks and Dwebble** — in-game testing pending.
   - [ ] The five rocks (x 6, y 8; x 18, y 25; x 31, y 17; x 35, y 31; x 37, y 4) are shown at the right height and block no path (the woods can still be crossed north–south and every item reached without Rock Smash).
@@ -514,7 +514,7 @@ fixed and retested.
   - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; the Honey ball (x 37, y 22; was X Attack) and the girl NPC (x 32, y 15) are in their new places.
 
 - [ ] **Petalburg Woods: Picnicker Hazel and Twins Tia & Nia** — in-game testing pending.
-  - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun Lv. 7, then Volbeat Lv. 8 and Illumise Lv. 7, as in `trainers.md`) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
+  - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun Lv. 7, then Volbeat Lv. 8 and Illumise Lv. 7) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
   - [ ] Picnicker Hazel (x 32, y 29) spots the player on x 33–35, y 29 and battles with Oddish Lv. 8 and Skitty Lv. 9; her post-battle line is shown afterwards.
   - [ ] The twins' battle is no longer too hard for a team at the usual level here (rebalanced on 2026-12-11: less paralysis, no Thunder Wave or Double Team).
   - [ ] Both trainer pics, names ("TIA & NIA", "HAZEL") and classes (Twins, Picnicker) look right in battle; no leftover Brendan/May placeholder data.
@@ -526,14 +526,14 @@ fixed and retested.
   - [ ] The Devon researcher asks about COMBEE instead of SHROOMISH (both before and after the Team Aqua scene).
 
 - [ ] **Rustboro City: mandatory rival battle and Scott's Battle Dome challenge** (new game required) — in-game testing pending.
-  - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 15–16, see `trainers.md`).
+  - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 16–18, as in the world viewer).
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
   - [ ] After winning, the Mr. Briney hint is shown, the rival no longer stops the player, and Scott and Tucker are at the south exit (x 15–16, y 58).
   - [ ] Walking onto row 57 (any column, x 12–19): Scott notices the player and explains the challenge (first time only); "No" makes the player step back north; walking south again asks again.
   - [ ] From any column of row 57, the player first walks to stand right in front of Scott (from x 12–14) or Tucker (from x 17–19) and faces them; at x 15–16 the player does not move.
   - [ ] Talking to Scott or Tucker runs the same script.
   - [ ] Before each battle Scott heals the party, Tucker names his two Pokémon with a picture of each (the box closes after each line), and the party menu lets the player choose one or two Pokémon; cancelling goes back to the "ready?" question with the full party.
-  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match `trainers.md` (retest after the early rival flags fix: before, he sent out a Lv. 2 Zigzagoon that could Dynamax).
+  - [ ] Only the chosen Pokémon battle; Frontier Brain battle music; Tucker's teams match the world viewer (retest after the early rival flags fix: before, he sent out a Lv. 2 Zigzagoon that could Dynamax).
   - [ ] After each battle the full party is back in the same order; experience, level-ups and evolutions of the chosen Pokémon are kept.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
   - [ ] After a loss, retrying the same battle (both at once and after answering "No" and talking to Scott or Tucker again) starts the battle instead of showing the loss text again (retest after the trainer flag fix).
@@ -546,7 +546,7 @@ fixed and retested.
   - [ ] First time: Scott's "!" and greeting, Spenser's introduction and Scott's rules; the texts fit in the boxes. Later: only the "ready?" question. Talking to Scott or Spenser runs the same script. "No" steps the player back south.
   - [ ] Scott heals the party; the party menu asks for three Pokémon; cancelling goes back to the "ready?" question with the full party.
   - [ ] In the battle, choosing FIGHT does not open the move list: the Pokémon picks its own move, with Battle Palace messages; switching Pokémon still works. Spenser's Pokémon also pick by Nature. Experience is gained.
-  - [ ] Spenser's team matches `trainers.md` (Golbat 22, Delibird 23, Durant 25).
+  - [ ] Spenser's team matches the world viewer (Golbat 22, Delibird 23, Durant 25).
   - [ ] After the battle the full party is back in the same order; experience, level-ups and evolutions are kept.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry; retrying (at once or later) starts the battle again.
   - [ ] A normal trainer battle afterwards (e.g. on Route 115) uses the normal move menu again.

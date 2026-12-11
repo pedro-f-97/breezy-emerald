@@ -44,8 +44,10 @@ contents are listed in `docs/breezy/README.md`.
 - Document only what differs from base Emerald and pokeemerald-expansion.
 - Record exact locations, conditions and exceptions: for encounters the
   species, map, method and conditions; for evolutions the old and new
-  method; for trainers the map, identity, team, levels and battle settings;
-  for moves the properties, availability and learnset changes.
+  method; for trainers the global rules, the level curve and short
+  facts by area such as required battles, access and exceptions (teams
+  stay in `trainers.party` and the world viewer, and design reasoning is
+  not recorded); for moves the properties, availability and learnset changes.
 - Mark status clearly (Planned, In Progress, Implemented – Untested,
   Implemented – Validated, Deferred; see `roadmap.md`) and update
   `roadmap.md` when a status changes. Never claim something is
