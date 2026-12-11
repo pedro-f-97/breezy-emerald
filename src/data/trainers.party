@@ -3561,12 +3561,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
-Level: 24
+Level: 22
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Guts
+Adamant Nature
+- Low Sweep
+- Knock Off
+- Revenge
+- Scary Face
 
-Machoke
-Level: 28
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Hitmonlee
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Limber
+Adamant Nature
+- Brick Break
+- Double Kick
+- Sucker Punch
+- Fake Out
 
 === TRAINER_NOB_1 ===
 Name: NOB
@@ -3578,8 +3590,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
-Level: 19
+Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Guts
+Adamant Nature
+- Low Sweep
+- Knock Off
+- Revenge
+- Focus Energy
+
+Hitmonchan
+Level: 21
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Iron Fist
+Adamant Nature
+- Drain Punch
+- Mach Punch
+- Bullet Punch
+- Detect
 
 === TRAINER_NOB_2 ===
 Name: NOB
@@ -3590,9 +3618,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machoke
+Machop
 Level: 27
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Low Sweep
+- Scary Face
+
+Hitmonchan
+Level: 27
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Iron Fist
+Adamant Nature
+- Drain Punch
+- Mach Punch
+- Bullet Punch
+- Thunder Punch
 
 === TRAINER_NOB_3 ===
 Name: NOB
@@ -3603,13 +3647,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
-
 Machoke
 Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Low Sweep
+- Scary Face
+
+Hitmonchan
+Level: 29
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Iron Fist
+Adamant Nature
+- Drain Punch
+- Fire Punch
+- Ice Punch
+- Thunder Punch
 
 === TRAINER_NOB_4 ===
 Name: NOB
@@ -3620,17 +3676,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 31
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-
 Machoke
 Level: 31
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Low Sweep
+- Scary Face
 
-Machoke
+Hitmonchan
 Level: 31
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Iron Fist
+Adamant Nature
+- Drain Punch
+- Fire Punch
+- Ice Punch
+- Thunder Punch
+
+Hariyama
+Level: 31
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
+- Bulk Up
+- Fake Out
 
 === TRAINER_NOB_5 ===
 Name: NOB
@@ -3641,21 +3715,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
+Machoke @ Black Belt
 Level: 33
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Low Sweep
+- Strength
 
-Machoke
+Hitmonchan
 Level: 33
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Iron Fist
+Adamant Nature
+- Drain Punch
+- Fire Punch
+- Ice Punch
+- Thunder Punch
 
-Machoke
+Hariyama
 Level: 33
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
-
-Machamp @ Black Belt
-Level: 33
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
+- Belly Drum
+- Fake Out
 
 === TRAINER_YUJI ===
 Name: YUJI
@@ -6326,9 +6414,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Hariyama
-Level: 27
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lunatone
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Levitate
+Modest Nature
+- Psyshock
+- Rock Slide
+- Hypnosis
+- Moonlight
+
+Solrock
+Level: 24
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Levitate
+Adamant Nature
+- Zen Headbutt
+- Rock Slide
+- Rock Polish
+- Morning Sun
 
 === TRAINER_TIMOTHY_2 ===
 Name: TIMOTHY
@@ -6339,13 +6443,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Hariyama
+Lunatone
 Level: 33
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Arm Thrust
-- Knock Off
-- Sand Attack
-- Dig
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Levitate
+Modest Nature
+- Psychic
+- Rock Slide
+- Hypnosis
+- Cosmic Power
+
+Solrock
+Level: 33
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Levitate
+Adamant Nature
+- Zen Headbutt
+- Rock Slide
+- Cosmic Power
+- Morning Sun
 
 === TRAINER_TIMOTHY_3 ===
 Name: TIMOTHY
@@ -6356,13 +6472,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Hariyama
+Lunatone
 Level: 36
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Arm Thrust
-- Knock Off
-- Sand Attack
-- Dig
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Levitate
+Modest Nature
+- Psychic
+- Moonblast
+- Stone Edge
+- Hypnosis
+
+Solrock
+Level: 36
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Levitate
+Adamant Nature
+- Zen Headbutt
+- Flare Blitz
+- Stone Edge
+- Morning Sun
 
 === TRAINER_TIMOTHY_4 ===
 Name: TIMOTHY
@@ -6373,13 +6501,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
+Lunatone
+Level: 39
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Levitate
+Modest Nature
+- Psychic
+- Moonblast
+- Stone Edge
+- Hypnosis
+
+Solrock
+Level: 39
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Levitate
+Adamant Nature
+- Zen Headbutt
+- Flare Blitz
+- Stone Edge
+- Morning Sun
+
 Hariyama
 Level: 39
-IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
-- Arm Thrust
-- Belly Drum
-- Sand Attack
-- Dig
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
+- Bulk Up
+- Fake Out
 
 === TRAINER_TIMOTHY_5 ===
 Name: TIMOTHY
@@ -6390,13 +6540,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
+Lunatone
+Level: 42
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Levitate
+Modest Nature
+- Psychic
+- Moonblast
+- Stone Edge
+- Hypnosis
+
+Solrock
+Level: 42
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Levitate
+Adamant Nature
+- Zen Headbutt
+- Flare Blitz
+- Stone Edge
+- Morning Sun
+
 Hariyama
 Level: 42
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
-- Arm Thrust
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
 - Belly Drum
-- Sand Attack
-- Dig
+- Fake Out
 
 === TRAINER_VICKY ===
 Name: VICKY
@@ -8585,12 +8757,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
-Level: 18
+Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Telepathy
+Naive Nature
+- Force Palm
+- Psybeam
+- Feint
+- Detect
 
 Makuhita
-Level: 18
+Level: 21
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Thick Fat
+Adamant Nature
+- Arm Thrust
+- Knock Off
+- Fake Out
+- Force Palm
 
 === TRAINER_CORA ===
 Name: CORA
@@ -8629,11 +8813,23 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Telepathy
+Naive Nature
+- Force Palm
+- Zen Headbutt
+- Psybeam
+- Detect
 
 Makuhita
 Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Thick Fat
+Adamant Nature
+- Arm Thrust
+- Knock Off
+- Bulk Up
+- Fake Out
 
 === TRAINER_CYNDY_3 ===
 Name: CYNDY
@@ -8646,11 +8842,23 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Telepathy
+Naive Nature
+- High Jump Kick
+- Zen Headbutt
+- Calm Mind
+- Detect
 
-Makuhita
+Hariyama
 Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
+- Bulk Up
+- Fake Out
 
 === TRAINER_CYNDY_4 ===
 Name: CYNDY
@@ -8661,13 +8869,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Medicham
+Meditite
 Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Telepathy
+Naive Nature
+- High Jump Kick
+- Zen Headbutt
+- Calm Mind
+- Detect
 
 Hariyama
 Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
+- Bulk Up
+- Fake Out
+
+Lopunny
+Level: 32
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Cute Charm
+Jolly Nature
+- Headbutt
+- Double Kick
+- Quick Attack
+- Charm
 
 === TRAINER_CYNDY_5 ===
 Name: CYNDY
@@ -8678,13 +8908,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Medicham
+Meditite
 Level: 35
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Telepathy
+Naive Nature
+- High Jump Kick
+- Zen Headbutt
+- Calm Mind
+- Detect
 
 Hariyama
 Level: 35
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Thick Fat
+Adamant Nature
+- Force Palm
+- Knock Off
+- Belly Drum
+- Fake Out
+
+Lopunny
+Level: 35
+IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
+Ability: Cute Charm
+Jolly Nature
+- Headbutt
+- Double Kick
+- Quick Attack
+- Charm
 
 === TRAINER_MADELINE_1 ===
 Name: MADELINE
@@ -10112,12 +10364,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 20
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Immunity
+Jolly Nature
+- Slash
+- Metal Claw
+- Quick Attack
+- Hone Claws
 
 Seviper
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 21
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Shed Skin
+Naughty Nature
+- Poison Fang
+- Bite
+- Glare
+- Poison Tail
 
 === TRAINER_TABITHA_MOSSDEEP ===
 Name: TABITHA
@@ -14942,13 +15206,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Electrike
+Level: 22
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Static
+Timid Nature
+- Shock Wave
+- Bite
+- Quick Attack
+- Thunder Wave
 
-Dodrio
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tranquill
+Level: 22
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Super Luck
+Jolly Nature
+- Air Cutter
+- Quick Attack
+- Taunt
+- Swagger
 
 === TRAINER_JAIDEN ===
 Name: JAIDEN
@@ -14960,12 +15236,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 22
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Infiltrator
+Jolly Nature
+- Fury Cutter
+- Aerial Ace
+- Double Team
+- Screech
 
-Gulpin
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Misdreavus
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Levitate
+Timid Nature
+- Hex
+- Astonish
+- Confuse Ray
+- Mean Look
 
 === TRAINER_ALIX ===
 Name: ALIX
@@ -14976,13 +15264,24 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Kadabra
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Elgyem
+Level: 22
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Analytic
+Modest Nature
+- Psybeam
+- Confusion
+- Growl
 
-Kirlia
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kadabra
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Synchronize
+Timid Nature
+- Psybeam
+- Disable
+- Reflect
+- Kinesis
 
 === TRAINER_HELENE ===
 Name: HELENE
@@ -14994,12 +15293,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 22
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Telepathy
+Naive Nature
+- Force Palm
+- Psybeam
+- Feint
+- Detect
 
-Makuhita
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Buneary
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Limber
+Jolly Nature
+- Double Kick
+- Quick Attack
+- Pound
+- Baby-Doll Eyes
 
 === TRAINER_MARLENE ===
 Name: MARLENE
@@ -15010,13 +15321,24 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 Spoink
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 20
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Thick Fat
+Modest Nature
+- Psybeam
+- Confusion
+- Psych Up
+- Growl
+
+Elgyem
+Level: 21
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ability: Analytic
+Modest Nature
+- Psybeam
+- Confusion
+- Growl
 
 === TRAINER_DEVAN ===
 Name: DEVAN

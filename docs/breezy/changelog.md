@@ -14,6 +14,21 @@ Each entry includes:
 
 ## 2026-12-11
 
+### Trainers, World — Modified (Route 115)
+
+- Route 115: the remaining former Secret Base spots replaced (Porymap,
+  plus (32, 6) by hand); three Cut trees in the north forest at
+  (13, 10), (17, 18) and (13, 27).
+- North forest trainers reworked: Alix, Helene, Jaiden, Kyra, Koichi and
+  Timothy (Lv. 22–24, IVs 12, local species, Hitmonlee for Koichi);
+  Timothy's rematches use Lunatone and Solrock, with Hariyama from the
+  third rematch. Route 115 wild levels lowered to Lv. 17–20. See
+  `trainers.md`, `world.md` and `pokemon.md`.
+- South trainers reworked: Cyndy, Nob (now two Pokémon, with
+  Hitmonchan), Hector and Marlene at Lv. 20–21, IVs 12; Cyndy's and
+  Nob's rematches widened, without Medicham, Machamp or an early
+  Machoke.
+
 ### Pokémon — Modified (Route 115 day and night tables)
 
 - Route 115 grass: Clefairy, Cleffa (rare) and Elgyem added; new night

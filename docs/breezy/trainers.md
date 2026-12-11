@@ -816,3 +816,104 @@ changed from Poochyena Lv. 11 (IVs 0) to three Pokémon, IVs 8:
 
 Chinchou replaced Poochyena 13 (Quick Feet, Adamant) when the Team Aqua
 species lines were applied.
+
+## Route 115
+
+### Route 115 north trainers (`TRAINER_ALIX`, `TRAINER_HELENE`, `TRAINER_JAIDEN`, `TRAINER_KYRA`, `TRAINER_KOICHI`, `TRAINER_TIMOTHY_1`–`_5`) — Modified (Implemented – Untested)
+
+The six trainers of the forest in the north part of Route 115 (x 5–19,
+y 7–15). In the new order Route 115 comes after Norman's Gym (Lv. 22–25)
+and Scott's Battle Palace challenge (Spenser, Lv. 22–25), before
+Flannery (vanilla, Lv. 24–29). Levels lowered from the vanilla 24–28 to
+Lv. 22–24, IVs 12 in every stat (as Spenser). AI unchanged ("Basic
+Trainer / Assumptions / HP Aware"); class, sprite, music and positions
+unchanged. No held items. Every move is a level-up move at or below the
+Pokémon's level (level 1 and evolution moves included); no TM moves.
+Species come from Route 115 (Elgyem, Misdreavus), Meteor Falls
+(Lunatone, Solrock), Route 113 (Abra line, Meditite), Route 116
+(Buneary, Electrike), Rustboro City (Pidove line) and Jagged Pass
+(Machop); Ninjask (Ninja Boy) and Hitmonlee (Black Belt) are class
+choices (approved) and are not found in the wild. Speed Boost (Ninjask)
+and Pure Power (Meditite) were avoided.
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Psychic Alix (10, 7) | Elgyem | 22 | Analytic | Modest | Psybeam, Confusion, Growl |
+| | Kadabra | 23 | Synchronize | Timid | Psybeam, Disable, Reflect, Kinesis |
+| Battle Girl Helene (15, 7) | Meditite | 22 | Telepathy | Naive | Force Palm, Psybeam, Feint, Detect |
+| | Buneary | 23 | Limber | Jolly | Double Kick, Quick Attack, Pound, Baby-Doll Eyes |
+| Ninja Boy Jaiden (11, 12) | Ninjask | 22 | Infiltrator | Jolly | Fury Cutter, Aerial Ace, Double Team, Screech |
+| | Misdreavus | 23 | Levitate | Timid | Hex, Astonish, Confuse Ray, Mean Look |
+| Triathlete Kyra (10, 15) | Electrike | 22 | Static | Timid | Shock Wave, Bite, Quick Attack, Thunder Wave |
+| | Tranquill | 22 | Super Luck | Jolly | Air Cutter, Quick Attack, Taunt, Swagger |
+| Black Belt Koichi (19, 15) | Machop | 22 | Guts | Adamant | Low Sweep, Knock Off, Revenge, Scary Face |
+| | Hitmonlee | 23 | Limber | Adamant | Brick Break, Double Kick, Sucker Punch, Fake Out |
+| Expert Timothy (5, 15) | Lunatone | 23 | Levitate | Modest | Psyshock, Rock Slide, Hypnosis, Moonlight |
+| | Solrock | 24 | Levitate | Adamant | Zen Headbutt, Rock Slide, Rock Polish, Morning Sun |
+
+- Lunatone's Moonblast and Solrock's Flare Blitz (level 1 moves) are
+  kept for the rematches. Hitmonlee's Brick Break is its evolution move.
+- Vanilla teams (default moves, no IVs set except where noted): Alix
+  Kadabra 26, Kirlia 26; Helene Meditite 26, Makuhita 26; Jaiden
+  Ninjask 26, Gulpin 26; Kyra Doduo 26, Dodrio 26; Koichi Machop 24
+  (IVs 12), Machoke 28 (IVs 18); Timothy Hariyama 27 (IVs 24).
+
+**Timothy's rematches** (`TRAINER_TIMOTHY_2`–`_5`, Route 115, after
+five badges): vanilla levels kept, the first battle's lines continued,
+Hariyama (his vanilla Pokémon) added from the third rematch.
+
+| Entry | IVs | Team |
+|---|---|---|
+| `_2` | 12 | Lunatone 33 (Modest: Psychic, Rock Slide, Hypnosis, Cosmic Power), Solrock 33 (Adamant: Zen Headbutt, Rock Slide, Cosmic Power, Morning Sun) |
+| `_3` | 15 | Lunatone 36 (Psychic, Moonblast, Stone Edge, Hypnosis), Solrock 36 (Zen Headbutt, Flare Blitz, Stone Edge, Morning Sun) |
+| `_4` | 18 | Lunatone 39, Solrock 39 (moves as `_3`), Hariyama 39 (Thick Fat, Adamant: Force Palm, Knock Off, Bulk Up, Fake Out) |
+| `_5` | 21 | Lunatone 42, Solrock 42 (moves as `_3`), Hariyama 42 (Thick Fat, Adamant: Force Palm, Knock Off, Belly Drum, Fake Out) |
+
+All Lunatone and Solrock have Levitate (their only ability).
+Vanilla rematches: Hariyama 33, 36, 39, 42 (IVs 25–29).
+
+### Route 115 south trainers (`TRAINER_CYNDY_1`–`_5`, `TRAINER_NOB_1`–`_5`, `TRAINER_HECTOR`, `TRAINER_MARLENE`) — Modified (Implemented – Untested)
+
+The four trainers between Rustboro City and the beach, met before the
+north forest. Levels raised from the vanilla 18–19 to Lv. 20–21 (below
+the north trainers, Lv. 22–24), IVs 12 in every stat. AI, class,
+sprite, music and positions unchanged; no held items. Every move is a
+level-up move at or below the level (evolution moves included); no TM
+moves. Repeats with the north trainers are allowed (approved). Natures
+are plausible, not optimized (approved: ordinary trainers should not be
+min-maxed). Hitmonchan (Black Belt) is a class choice and is not found
+in the wild; Spoink comes from Jagged Pass, Zangoose and Seviper from
+Route 114, Elgyem from Route 115.
+
+| Trainer | Pokémon | Level | Ability | Nature | Moves |
+|---|---|---|---|---|---|
+| Battle Girl Cyndy (15, 50) | Meditite | 20 | Telepathy | Naive | Force Palm, Psybeam, Feint, Detect |
+| | Makuhita | 21 | Thick Fat | Adamant | Arm Thrust, Knock Off, Fake Out, Force Palm |
+| Black Belt Nob (27, 53) | Machop | 20 | Guts | Adamant | Low Sweep, Knock Off, Revenge, Focus Energy |
+| | Hitmonchan | 21 | Iron Fist | Adamant | Drain Punch, Mach Punch, Bullet Punch, Detect |
+| Collector Hector (24, 62) | Zangoose | 20 | Immunity | Jolly | Slash, Metal Claw, Quick Attack, Hone Claws |
+| | Seviper | 21 | Shed Skin | Naughty | Poison Fang, Bite, Glare, Poison Tail |
+| Psychic Marlene (28, 62) | Spoink | 20 | Thick Fat | Modest | Psybeam, Confusion, Psych Up, Growl |
+| | Elgyem | 21 | Analytic | Modest | Psybeam, Confusion, Growl |
+
+- Vanilla teams (default moves): Cyndy Meditite 18, Makuhita 18 (IVs
+  12); Nob Machop 19 (IVs 12, one Pokémon); Hector Zangoose 18,
+  Seviper 18; Marlene Meditite 18, Spoink 18.
+
+**Rematches** (after five badges): vanilla levels kept, the first
+battle's lines continued. Vanilla forms that broke the evolution levels
+were replaced: Medicham (evolves at 37) in Cyndy's `_4`/`_5`, Machoke
+(28) in Nob's `_2`, Machamp (trade evolution, level 36 here) in Nob's
+`_5`.
+
+| Entry | IVs | Cyndy | Nob |
+|---|---|---|---|
+| `_2` | 12 | Meditite 26 (Naive: Force Palm, Zen Headbutt, Psybeam, Detect), Makuhita 26 (Adamant: Arm Thrust, Knock Off, Bulk Up, Fake Out) | Machop 27 (Adamant: Vital Throw, Knock Off, Low Sweep, Scary Face), Hitmonchan 27 (Adamant: Drain Punch, Mach Punch, Bullet Punch, Thunder Punch) |
+| `_3` | 15 | Meditite 29 (Naive: High Jump Kick, Zen Headbutt, Calm Mind, Detect), Hariyama 29 (Thick Fat, Adamant: Force Palm, Knock Off, Bulk Up, Fake Out) | Machoke 29 (Guts, Adamant: Vital Throw, Knock Off, Low Sweep, Scary Face), Hitmonchan 29 (Iron Fist, Adamant: Drain Punch, Fire Punch, Ice Punch, Thunder Punch) |
+| `_4` | 18 | Meditite 32, Hariyama 32 (as `_3`), Lopunny 32 (Cute Charm, Jolly: Headbutt, Double Kick, Quick Attack, Charm) | Machoke 31, Hitmonchan 31 (as `_3`), Hariyama 31 (Thick Fat, Adamant: Force Palm, Knock Off, Bulk Up, Fake Out) |
+| `_5` | 21 | Meditite 35 (as `_3`), Hariyama 35 (Belly Drum instead of Bulk Up), Lopunny 35 (as `_4`) | Machoke 33 @ Black Belt (Strength instead of Scary Face), Hitmonchan 33 (as `_3`), Hariyama 33 (Belly Drum instead of Bulk Up) |
+
+Vanilla rematches: Cyndy Meditite and Makuhita 26, 29, then Medicham
+and Hariyama 32, 35 (IVs 13–17); Nob Machoke 27; Machop and Machoke 29;
+Machop and two Machoke 31; Machop, two Machoke and Machamp @ Black Belt
+33 (IVs 13–17).

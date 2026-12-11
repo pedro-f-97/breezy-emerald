@@ -318,7 +318,7 @@ replaced with the surrounding normal wall, tree or shrub metatile:
 | Route 111 | (24, 36), (34, 50), (33, 34), (35, 1), (35, 31), (27, 27), (14, 19), (13, 19) |
 | Route 113 | (49, 8) |
 | Route 114 | (9, 47), (30, 51), (11, 62), (19, 70), (11, 27), (12, 27), (32, 57) |
-| Route 115 | (32, 6), (21, 18), (8, 30), (32, 39), (26, 15), (23, 8), (32, 46), (7, 20), (8, 20), (25, 24), (20, 53) |
+| Route 115 | (32, 6), (21, 18), (8, 30), (32, 39), (26, 15), (23, 8), (32, 46), (7, 20), (8, 20), (25, 24), (20, 53) — replaced (see "Route 115") |
 | Route 116 | (71, 4), (79, 11), (56, 6), (55, 15) — replaced in the Porymap redraw (see "Route 116") |
 | Route 118 | (47, 14), (67, 6), (29, 5), (47, 5), (46, 5) |
 | Route 119 | (5, 2), (4, 89), (5, 15), (7, 101), (34, 24), (31, 73), (16, 81), (16, 28), (26, 81), (19, 76), (18, 76), (4, 15), (6, 2) |
@@ -1945,6 +1945,33 @@ trainers and teams are still untested.
   state 6 code in `OnTransition`, the scene script with its movements
   and its four texts. `FLAG_HIDE_RUSTBORO_CITY_SCIENTIST` is still set
   at new game but no longer used.
+
+## Route 115
+
+### Secret Base entrances replaced and Cut trees (Implemented – Untested)
+
+- **Former Secret Base entrances** replaced in Porymap by the user
+  (2026-12-11; `data/layouts/Route115/map.bin`): the seven brown cave
+  spots (23, 8), (26, 15), (21, 18), (25, 24), (32, 39), (32, 46) and
+  (32, 6) became rock-cliff metatiles `0x265`/`0x264` (`(32, 6)`, missed
+  in Porymap, was set to `0x265` by hand); the yellow and red cave spots
+  (8, 30) and (20, 53) became cliff metatile `0x07C`; the tree spot at
+  (7–8, 19–20) became trees and grass, leaving (7, 19) and (7, 20) as
+  walkable grass next to (7, 21). Collision and elevation follow the
+  surrounding tiles. No Secret Base spot is left on Route 115.
+- **Cut trees** (`OBJ_EVENT_GFX_CUTTABLE_TREE`, `EventScript_CutTree`,
+  come back after leaving the map), in the north forest, each on a
+  one-tile corridor with another way around:
+
+| Position | Flag | Effect |
+|---|---|---|
+| (13, 10) | `FLAG_TEMP_12` | Shortcut north to the Berry trees, Alix and Helene; without Cut, through the tall grass to the west |
+| (17, 18) | `FLAG_TEMP_13` | East corridor to Koichi and the stairs up the mountain; without Cut, through the middle corridor |
+| (13, 27) | `FLAG_TEMP_14` | East corridor at the south entrance of the forest; without Cut, through the west corridor |
+
+- Trainers of the north forest reworked (see "Route 115" in
+  `trainers.md`); wild levels lowered to Lv. 17–20 (see "Route 115 day
+  and night tables" in `pokemon.md`).
 
 ## Route 116
 

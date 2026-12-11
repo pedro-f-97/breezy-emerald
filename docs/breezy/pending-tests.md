@@ -256,10 +256,18 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Pokémon Storage System and the player's PC menus, the decoration menus, the Bring X Pick Y menu and the Storyteller menu: smaller font, cursor aligned.
   - [ ] Message boxes and dialogue still use the normal font.
 - [ ] **Route 115 day and night tables** — in-game testing pending.
-  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Clefairy, Elgyem and, rarely, Cleffa (Lv. 19–23); never Swellow or Misdreavus.
-  - [ ] At night (19:00–06:00), it gives Clefairy, Misdreavus, Elgyem, Jigglypuff and, rarely, Cleffa (Lv. 19–23); never Wingull or Swellow.
+  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Clefairy, Elgyem and, rarely, Cleffa (Lv. 17–20); never Swellow or Misdreavus.
+  - [ ] At night (19:00–06:00), it gives Clefairy, Misdreavus, Elgyem, Jigglypuff and, rarely, Cleffa (Lv. 17–20); never Wingull or Swellow.
   - [ ] Surfing and fishing on Route 115 are the same by day and at night.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night).
+- [ ] **Route 115: Secret Base spots, Cut trees and trainers** — in-game testing pending.
+  - [ ] The replaced Secret Base spots (positions in `world.md`, including (32, 6) on the mountain top) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
+  - [ ] The Cut trees at (13, 10), (17, 18) and (13, 27) block their corridors, can be cut (also with the automatic field moves) and come back after leaving the map; every area is still reachable without cutting.
+  - [ ] Alix: Elgyem 22, Kadabra 23. Helene: Meditite 22, Buneary 23. Jaiden: Ninjask 22, Misdreavus 23. Kyra: Electrike 22, Tranquill 22. Koichi: Machop 22, Hitmonlee 23. Timothy: Lunatone 23, Solrock 24. Moves, abilities and natures match `trainers.md`.
+  - [ ] Difficulty feels right after Norman and before Flannery.
+  - [ ] Later (five badges): Timothy's rematches show the new teams.
+  - [ ] South trainers: Cyndy Meditite 20, Makuhita 21; Nob Machop 20, Hitmonchan 21; Hector Zangoose 20, Seviper 21; Marlene Spoink 20, Elgyem 21. Moves, abilities and natures match `trainers.md`.
+  - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (no Medicham, Machamp or Machoke below level 28).
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - ✅ The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
   - ✅ At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).

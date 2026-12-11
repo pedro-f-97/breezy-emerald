@@ -772,9 +772,11 @@ The Clefairy, Elgyem and Misdreavus lines were added to the Route 115
 grass (approved), with a new night table `gRoute115_Night` (`land_mons`,
 encounter rate 20, used from 19:00 to 06:00). Swellow was removed from
 Route 115 and Wingull appears there only by day. Levels lowered from
-Lv. 23–26 to Lv. 19–23 (approved; slots at Lv. 19–21, 20–22 and 21–23).
-Norman's Gym, which comes before Route 115 in the new order, is
-Lv. 22–25. Surfing and fishing are unchanged and have
+Lv. 23–26 to Lv. 19–23 and then to Lv. 17–20 (approved; slots at
+Lv. 17–19, 18–20 and 19–20), below the reworked north trainers
+(Lv. 22–24) and close to Route 114 (Lv. 15–18) and Meteor Falls 1F
+(Lv. 14–20). Norman's Gym, which comes before Route 115 in the new
+order, is Lv. 22–25. Surfing and fishing are unchanged and have
 no night table.
 
 | Species | Day (`gRoute115`) | Night (`gRoute115_Night`) |
@@ -826,8 +828,8 @@ no night table.
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
 | Route 118 | All day | Wobbuffet 100% (Lv. 24–27) | Temporary; only one species |
 | Route 114 | All day | Lotad 51%, Lombre 30%, Zangoose 10%, Seviper 9% (Lv. 15–18) | Temporary |
-| Route 115 | Day | Jigglypuff 30%, Wingull 30%, Clefairy 19%, Elgyem 19%, Cleffa 2% (Lv. 19–23) | |
-| Route 115 | Night (new) | Clefairy 25%, Misdreavus 25%, Elgyem 24%, Jigglypuff 21%, Cleffa 5% (Lv. 19–23) | `gRoute115_Night` |
+| Route 115 | Day | Jigglypuff 30%, Wingull 30%, Clefairy 19%, Elgyem 19%, Cleffa 2% (Lv. 17–20) | |
+| Route 115 | Night (new) | Clefairy 25%, Misdreavus 25%, Elgyem 24%, Jigglypuff 21%, Cleffa 5% (Lv. 17–20) | `gRoute115_Night` |
 | Route 119 | All day | Gulpin 60%, Kecleon 10%, Swalot 10%, Vigoroth 10%, Tropius 10% (Lv. 24–27) | |
 | Route 120 | All day | Ninjask 70%, Kecleon 30% (Lv. 25–27) | Temporary; only two species |
 | Route 121 | Day | Nuzleaf 60%, Mightyena 40% (Lv. 25–28) | |
