@@ -114,7 +114,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115 (`trainers.md`) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115 (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
 | Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers already follow them (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |

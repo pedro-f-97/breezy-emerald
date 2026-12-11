@@ -14,24 +14,81 @@ mode shows them (`tools/breezy/world_viewer/README.md`). Status is in
 - **Player Bag disabled** in trainer battles
   (`B_NO_BAG_AGAINST_TRAINERS = TRUE`); **Set style** is mandatory
   (`B_FORCE_SET_STYLE = TRUE`).
+- **Team Aqua and Team Magma** use the species lines in "Team Aqua and
+  Team Magma Rosters" (`roadmap.md`).
+- **Rematches**: TBD.
+
+### Trainer groups
+
+Classes of the Battle Frontier facilities are not included: they use
+fixed rules.
+
+| Group | Classes |
+|---|---|
+| Novice | Youngster, Lass, School Kid, Tuber M/F, Twins, Camper, Picnicker, Sis and Bro |
+| Themed | Bug Catcher, Bug Maniac, Bird Keeper, Fisherman, Swimmer M/F, Sailor, Triathlete, Hiker, Black Belt, Battle Girl, Kindler, Psychic, Hex Maniac, Ruin Maniac, Aroma Lady, Parasol Lady, Beauty, Lady, Gentleman, Rich Boy, Ninja Boy, Guitarist, Pokéfan, Pokémaniac, Collector, Pkmn Breeder, Interviewer, Young Couple, Old Couple, Sr and Jr, Team Aqua and Team Magma Grunts |
+| Experienced | Cooltrainer, Expert, Dragon Tamer, Pkmn Ranger, Winstrate |
+| Boss | Gym Leaders, rivals, Aqua and Magma Admins and Leaders, Elite Four, Champion |
+
+### Building teams
+
+- **Variety**: trainers are irregular, not all alike. Novices are never
+  optimized; themed trainers are casual, but on each route one or two
+  themed or experienced trainers can be more optimized; experienced
+  trainers and bosses are always optimized.
+- **Builds**: optimized trainers have coherent builds. The others have
+  plausible but imperfect ones: neutral or mismatched natures,
+  unconventional abilities or moves that fit the class and personality.
+  Movesets, abilities and natures are chosen by hand.
+- **Species**: chosen by the class's theme, not by difficulty. Novices use
+  species from the zone and the nearby zones; experienced trainers use
+  more varied species from farther away.
+- **Team size** grows with the story and the class's experience; novices
+  have the smallest teams.
 - **Moves**: level-up moves at or below the Pokémon's level (level 1 and
-  evolution moves included), plus TM moves where a section says so.
-  Movesets are chosen by hand, with abilities and natures; ordinary
-  trainers have plausible natures, not optimized ones.
-- **Evolution levels**: no Pokémon below its normal evolution level, in
-  first battles and rematches.
-- **Teams**: usually two Pokémon for route trainers, more for Gym Leaders,
-  rivals and Admins. Species come from the surrounding areas, or fit the
-  trainer class (e.g. Hitmonlee for a Black Belt).
-- **IVs by stage**: 5 (Route 102), 8 (Route 104 to Petalburg Woods and the
-  Team Aqua Grunts), 10 (Rustboro Pond, Route 116), 12 (Scott's
-  challenges, Route 115). Gym Leaders and Admins higher.
-- **Rematches** start after five badges (`OW_REMATCH_BADGE_COUNT`), each
-  stage unlocking the next. Reworked rematches keep the vanilla levels (to
-  be reviewed with the Gym levels), use IVs 12, 15, 18 and 21, and add
-  evolved forms and a third Pokémon over the stages.
-- **Team Aqua** uses the species lines in "Team Aqua and Team Magma
-  Rosters" (`roadmap.md`).
+  evolution moves included).
+  - Egg moves: never for novices; at most one for themed trainers, from
+    the third badge; allowed for experienced trainers and bosses.
+  - TM and tutor moves: only experienced trainers and bosses, and only
+    those the player can already obtain at that point of the story. A Gym
+    Leader can also use the Gym's own TM.
+- **Held items**: novices have none or a simple Berry; themed trainers
+  Berries and simple items (e.g. type-boosting items); experienced
+  trainers and bosses competitive items from the fifth badge, and before
+  that only on a boss's ace.
+- **Hidden abilities**: never for novices; rare for themed trainers, from
+  the third badge; allowed for experienced trainers and bosses.
+- **Evolutions**: no Pokémon below the level at which it can evolve.
+  - Level: the normal evolution level.
+  - Trade: level 36 (`P_TRADE_EVO_LEVEL`).
+  - Stone or other item: only once the player can obtain the item, and
+    never below level 30.
+  - Friendship: a baby into its basic form at any level; into a final
+    form, never below level 30.
+  - Other methods (e.g. a move known): from the level at which the
+    condition can be met.
+
+### IVs and EVs
+
+Guide values, not fixed numbers:
+
+| Stage | IVs (normal range) | EVs (maximum total) |
+|---|---|---|
+| Before the first badge | 0–10 | 0 |
+| 1–2 badges | 6–14 | bosses only, up to 100 |
+| 3–4 badges | 10–18 | up to 200 |
+| 5–6 badges | 14–22 | up to 350 |
+| 7–8 badges, Victory Road | 18–25 | up to 510 |
+| Elite Four and Champion | 22–28 | up to 510 |
+
+- Novices sit at the bottom of the range and experienced trainers at the
+  top; bosses are 3–5 above the range.
+- IVs never go above 28 in a stat, except on a boss's ace, which can have
+  some stats at 31, never all of them.
+- IVs do not have to be the same in every stat: spreads can be uneven,
+  like Pokémon caught in the wild.
+- EVs: at most 252 in a stat; the total can reach 510 but is spread
+  unevenly, not in the classic 252/252/4 form. Novices have no EVs.
 
 ### AI levels
 
@@ -74,8 +131,7 @@ Omniscient.
 - `MAX_TRAINERS_COUNT_EMERALD` is 896 (vanilla 864), so the system flags
   start at 0x880: saves from before this change are not compatible.
 - New trainers first reuse vanilla entries that nothing references
-  (renamed); new IDs are used only when none is left. 29 slots are free
-  (`TRAINERS_COUNT_EMERALD` 867).
+  (renamed); new IDs are used only when none is left.
 
 ## Level Curve
 
@@ -83,7 +139,7 @@ In story order:
 
 | Stage | Trainers | Levels |
 |---|---|---|
-| Route 103 | Rival (IVs 8) | 5 |
+| Route 103 | Rival | 5 |
 | Route 102 | Four route trainers | 5–6 |
 | Petalburg City | Wally, required | 7 |
 | Route 104 | Three route trainers | 7–8 |
@@ -101,9 +157,6 @@ In story order:
 | Scott's Battle Palace | Spenser | 22–25 |
 | Route 115 | South trainers, then the north forest | 20–21, 22–24 |
 
-Open: more trainer battles before the Deep Petalburg Woods event, so
-that these levels need no grinding (number and places not decided).
-
 ## Notes by Area
 
 ### Petalburg City
@@ -111,7 +164,6 @@ that these levels need no grinding (number and places not decided).
 - Wally is a required battle at the west entrance on the first visit.
 - Petalburg Gym: seven Normal-type trainers, one per room, required in
   order (Randall, Mary, Parker, Alexia, George, Jody, Berke), then Norman.
-  Norman's rematches are vanilla.
 
 ### Petalburg Woods
 
@@ -137,8 +189,7 @@ that these levels need no grinding (number and places not decided).
 ### Rustboro City
 
 - Rustboro Gym: five trainers, all required. With two usable Pokémon,
-  Josh and Jade, and Slate and Tommy, are double battles. Roxanne's
-  rematches are vanilla.
+  Josh and Jade, and Slate and Tommy, are double battles.
 - The rival is a required battle at the south exit; May and Brendan use
   the same teams, by the player's starter.
 - Scott's challenges: Tucker (Battle Dome, three battles in a row, south
