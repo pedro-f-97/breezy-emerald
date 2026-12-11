@@ -20,34 +20,10 @@ Status is in `roadmap.md`; history is in git.
 - **In-game trades and fossils** will provide Pokémon from other
   generations (see "In-Game Trades and Fossils" in `roadmap.md`).
 
-## Wild Encounter Guidelines
-
-Every change to `src/data/wild_encounters.json` follows these
-guidelines; exceptions are decided case by case.
-
-1. **Repetition**: a species appears in at most 3 locations per method
-   (grass, surfing, each rod, Rock Smash). A cave with several floors or
-   rooms counts as one location. Very common water species may appear in
-   up to about 5 locations.
-2. **Table sizes**, per time period: grass and caves 4–6 species;
-   surfing 2–4; each rod 1–3; Rock Smash 1–3.
-3. **Habitat**: each location has a coherent habitat theme (forest,
-   coast, mountain, marsh, cave…), and its species fit it.
-4. **Evolved forms** appear only where the levels are near or above their
-   evolution level, at low rates. A base form and its evolution do not
-   share a table, except late in the game.
-5. **Coverage**: every Generation I–VI species is obtainable in some
-   way: wild, gift, in-game trade, egg, static encounter, or evolution or
-   breeding from an obtainable species.
-6. **Rare species and pseudo-legendaries** use 1–5% slots or appear only
-   at night. DexNav-only hidden tables are also an option.
-7. **Time of day**: night tables (19:00–06:00) only where they add
-   variety; a map without one uses its day table all day (see
-   "Time-of-Day Wild Encounters" in `gameplay.md`).
-8. **Separate decisions**: legendary and mythical Pokémon, starters from
-   other generations and fossils.
-
 ## Wild Encounters
+
+The rules for choosing species, levels and zones are in
+`wild-encounters.md`.
 
 ### Method rules
 

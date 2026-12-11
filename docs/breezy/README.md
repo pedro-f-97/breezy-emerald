@@ -11,6 +11,7 @@ docs/breezy/
 ├── roadmap.md       # Approved objectives and current status
 ├── pending-tests.md # Implemented features awaiting in-game testing
 ├── pokemon.md       # Pokémon species, locations, encounters, evolution methods
+├── wild-encounters.md # Rules for wild encounter tables
 ├── trainers.md      # Added or modified trainers, teams, levels
 ├── moves.md         # Added or modified moves, availability, learnset changes
 ├── world.md         # Maps, routes, progression, events, world changes
