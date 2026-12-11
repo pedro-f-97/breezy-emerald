@@ -1,6 +1,9 @@
 # Breezy Emerald — Roadmap
 
-Approved objectives and current implementation status.
+The single place for the status of every feature. Details of what is
+implemented are in the topic documents (linked in each row); designs and
+open decisions of features not finished yet are under "Plans" below.
+Design principles are in the repository's `AGENTS.md`.
 
 ## Status Definitions
 
@@ -10,97 +13,342 @@ Approved objectives and current implementation status.
 - **Implemented – Validated** — Code complete and verified working in-game, or provided by pokeemerald-expansion and trusted without project testing
 - **Deferred** — Not planned for now; may be reconsidered later
 
----
+## Battle and Pokémon Mechanics
 
-## Core Gameplay Mechanics
+| Feature | Status | Summary |
+|---|---|---|
+| Physical/Special Split, Fairy Type, Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (`GEN_LATEST`), trusted without project testing (`gameplay.md`) |
+| IVs, EVs and Natures | Implemented – Validated | Exact IVs/EVs shown by the BW-style summary screen (`gameplay.md`) |
+| Hidden Abilities | Implemented – Validated | Only through the DexNav (8%, caught species); no other source, by decision (`gameplay.md`) |
+| Modern Experience Rules | Implemented – Validated | Split, scaled and catch experience at `GEN_LATEST` (`gameplay.md`) |
+| Exp. Share (Emerald behaviour) | Implemented – Validated | Held item; no party-wide Exp. Share (`gameplay.md`) |
+| No Level Cap | Implemented – Validated | `LEVEL_CAP_NONE`, `EXP_CAP_NONE` (`gameplay.md`) |
+| Obedience by Badge Count | Implemented – Untested | `gameplay.md` |
+| Modern Breeding | Implemented – Validated | Everstone and Destiny Knot inheritance at `GEN_LATEST` (`gameplay.md`) |
+| Vanilla Shiny Odds, No Shiny Charm | Implemented – Validated | 1/8192 (`gameplay.md`) |
+| Mandatory Set Battle Style | Implemented – Validated | `B_FORCE_SET_STYLE = TRUE` (`gameplay.md`) |
+| No Item Use in Trainer Battles | Implemented – Validated | No Bag for the player, no bag items for trainers; held items unaffected (`gameplay.md`) |
+| Overworld Fog Without Battle Effect | Implemented – Validated | `B_OVERWORLD_FOG = GEN_3`: map fog only visual (`gameplay.md`) |
+| Accuracy-Lowering Fog for Specific Situations | Planned | See Plans |
+| Dynamax and Terastallization Disabled | Implemented – Untested | `gameplay.md` |
+| Mega Evolution and Primal Reversion | Planned | Legendary, sub-legendary and mythical Pokémon only; unavailable until implemented (see Plans) |
+| Faster Battle Pauses | Implemented – Untested | `B_WAIT_TIME_MULTIPLIER` 16 → 8 (`gameplay.md`) |
+| Type Icons in Battle | Implemented – Untested | `B_SHOW_TYPES = SHOW_TYPES_SEEN` (`gameplay.md`) |
+| Day/Night Tint in Battles | Implemented – Validated | Ported from Kasen's `battle-dns` (`gameplay.md`) |
+| Battle Palace Style Battles | Implemented – Untested | Scripted battles where Pokémon pick moves by Nature (`gameplay.md`) |
+| AI Use of Stat-Lowering Moves | Implemented – Untested | No bonus once the stat is already lowered (`gameplay.md`) |
+| Trainer AI Levels | Implemented – Untested | Four AI levels by trainer role (`trainers.md`, "Global Trainer Rules") |
 
-| Feature | Status | Notes |
-|---------|--------|-------|
-| Physical/Special Split | Implemented – Validated | Provided by pokeemerald-expansion (`B_PHYSICAL_SPECIAL_SPLIT = GEN_LATEST`); no project changes; trusted without project testing |
-| Fairy Type | Implemented – Validated | Provided by pokeemerald-expansion; no project changes; trusted without project testing |
-| Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (up to Generation IX); intentionally kept, including updated learnsets, stats and abilities (`GEN_LATEST`); trusted without project testing |
-| Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`OW_ENABLE_DNS = TRUE`); overworld tint by time of day; trusted without project testing |
-| RTC Clock Only (no wall clock setting) | Implemented – Validated | The player no longer sets the wall clock; the game uses the RTC/emulator clock with no offset. Entering the player's room completes the intro's clock step. A game-only clock (`OW_USE_FAKE_RTC`) was not adopted (see `gameplay.md`, `world.md`) |
-| Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion; trusted without project testing |
-| BW-Style Summary Screen | Implemented – Validated | RavePossum's Generation V style summary screen replaces the original one (exact IVs/EVs, friendship heart, contest moves page, no Tera type); ported by hand from expansion 1.14 to 1.18 with fixes. The original screen is still used for the Bring X Pick Y enemy team sheet (see `gameplay.md`) |
-| Type Icons in Battle | Implemented – Untested | `B_SHOW_TYPES = SHOW_TYPES_SEEN`: type icons next to the HP bars while choosing a move; "?" for species not yet seen (see `gameplay.md`) |
-| Day/Night Tint in Battles | Implemented – Validated | Battle background, Pokémon, trainer and Poké Ball sprites and healthbox shadow tinted by time of day on maps with natural light; settings in `include/config/battle.h` (`B_APPLY_DNS_TO_*`). Ported from Kasen's `battle-dns` branch (see `gameplay.md`) |
-| Night Lighting Effects | Implemented – Validated | Glowing windows (`.pla` palettes), night palettes and 30 lamp/sign lights in 11 cities and Route 102, from the upstream Hoenn adjustments merged with the project's tileset and map changes (see `gameplay.md`, `world.md`) |
-| Pokédex Limited to Generations I–VI | Implemented – Untested | Only the available Pokémon are limited; moves, abilities and other mechanics stay up to date. Regional forms excluded; later-generation evolutions of Gen I–VI species kept, evolution methods simplified (see `pokemon.md`). Unseen National Pokédex entries after #721 hidden (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`) |
-| Trade Evolutions by Level | Implemented – Untested | Trade-only evolutions also evolve at level 36 (`P_TRADE_EVO_LEVEL`); held-item trade evolutions evolve by using the item from the Bag (`I_USE_EVO_HELD_ITEMS_FROM_BAG`, see `pokemon.md`) |
-| Later-Generation Evolution Methods | Implemented – Untested | Ursaluna and Wyrdeer at level 36; Kingambit with the Leader's Crest used like a stone; Annihilape by leveling up knowing Rage Fist; Kleavor, Farigiraf and Dudunsparce unchanged (see `pokemon.md`) |
-| Mandatory Set Battle Style | Implemented – Validated | `B_FORCE_SET_STYLE = TRUE`; Options menu locked to SET |
-| Cheaper Move Reminder and Tutors | Implemented – Untested | Move Reminder: ¥500 per move, NPC only (summary-screen relearner disabled). Move Tutors: ¥250 per move, reusable |
-| No Item Use in Trainer Battles | Implemented – Validated | Player: Bag disabled in trainer battles (`B_NO_BAG_AGAINST_TRAINERS = TRUE`); Bag still available in wild battles. Trainers: bag items disabled (`B_NO_TRAINER_ITEMS = TRUE`); held items unaffected |
-| Overworld Fog Without Battle Effect | Implemented – Validated | `B_OVERWORLD_FOG = GEN_3`: map fog is only visual, as in Emerald (no Misty Terrain in battle, no pink battle background; see `gameplay.md`) |
-| Accuracy-Lowering Fog for Specific Situations | Planned | The Generation IV fog weather (accuracy × 0.6) is not used for map fog; it may be used later for specific battles or events (where and how not yet defined) |
-| Following Pokémon | Implemented – Validated | Enabled (`OW_FOLLOWERS_ENABLED = TRUE`) with `FLAG_FOLLOWERS_DISABLED` to hide the follower in scenes that need it; no Options menu toggle (see `gameplay.md`) |
-| Item Icon When Obtaining Items | Implemented – Untested | Icon shown whenever an item is obtained; description box the first time (expansion `OW_SHOW_ITEM_DESCRIPTIONS`, `FIRST_TIME`; new game required; see `gameplay.md`) |
-| NPC Pokémon Outside Their Balls | Planned | Idea only, nothing implemented. Place a Pokémon object (`OBJ_EVENT_GFX_SPECIES`) next to a few trainers and NPCs, so that other trainers also keep their Pokémon out, like the player's follower. Ideas discussed: the Pokémon is one of the trainer's battle team (ideally the first); only 1–2 per route or city; stationary trainers only (NPC Pokémon cannot follow a walking NPC); must not block paths or a trainer's line of sight; small sprites indoors; talking to it plays its cry and a short line; it stays after the battle. Possible pilot candidates (positions not checked): Tiana (Marill) and Allen (Meowth) on Route 102, Cindy (Zigzagoon) on Route 104, Winston (Ponyta) on Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route 116. Not yet decided whether to do it, or where |
-| Gym Leader Rematches per Badge | Planned | Idea only, nothing implemented yet. Every Gym Leader the player has already beaten can be fought again, with a team at a level that fits the player's progress. **Trigger (decided)**: each time the player earns a new badge, every Gym Leader already beaten calls the player on Match Call to ask for a rematch (e.g. after beating Norman, Roxanne calls; after beating Flannery, Roxanne and Norman call; and so on). **Story (decided)**: the Gym Leaders battle each other; when one learns that the player has beaten another Leader, they say they recently had a close battle with that Leader and now want to test themselves against the player. Existing base to reuse (verified in the source): each Gym Leader has rematch entries `_2`–`_5` in `src/data/trainers.party` and a row in `gRematchTable` (`src/battle_setup.c`, e.g. `REMATCH_ROXANNE`). Not verified yet: how vanilla unlocks Gym Leader rematches and whether its Match Call rematch system can be reused. **Call timing (decided)**: the calls are automatic, but spaced out (an interval between calls, e.g. a number of steps), so that after several Gyms the player does not get 4 or 5 calls in a row. **Place (decided)**: each rematch takes place in that Leader's own Gym. Not yet defined: the exact interval between calls, how many rematch stages are needed (up to 7 for Roxanne with the new Gym order, while each Leader has 4 rematch entries), the level and IVs of each stage, the call texts, rewards, and whether a missed rematch carries over to the next badge |
-| Hidden Abilities | Implemented – Validated | Obtainable through the DexNav (8%, caught species only), tested in-game; no other source planned (decision: keep it this way) |
-| IVs, EVs, Natures | Implemented – Validated | IVs/EVs display enabled on summary (now through the BW-style summary screen, exact values); Nature display already in base game; tested in-game |
-| DexNav | Implemented – Validated | No search levels; fixed chances: egg move 25%, Hidden Ability 8%, IV potential 1★/2★/3★ = 12%/8%/3%. Search HUD shows generated bonuses without search levels; dynamic search-level value hidden (GUI row `--------`, line removed from hidden-search window); `SEARCH LEVEL`/`SEARCH 0` header labels remain as GUI art; `MOVE:` shows the first move (egg move when generated). Granted with the Pokédex at Birch's lab; detector mode not granted; save layout unchanged. Search rules relaxed: 60-second timeout, creeping (holding A) not required, Pokémon do not move in caves or on water; running/biking within 4 tiles still makes it flee. Rare level bonus reduced from +10 to +5 (4% chance; `DEXNAV_RARE_LEVEL_BONUS`). The info panel shows the species' EV yield in the former "SEARCH LEVEL" box, now "EV YIELD" (see `gameplay.md`) |
-| Reusable TMs | Implemented – Validated | Tested in-game |
-| Reduced HM Restrictions | Implemented – Validated | `P_CAN_FORGET_HIDDEN_MOVE` enabled; HMs can be replaced when learning moves. Overworld badge requirements intentionally unchanged, except Flash (now TM70, no badge needed) |
-| "Can Learn" Field Moves | Implemented – Untested | Cut, Fly, Surf, Strength, Rock Climb, Rock Smash, Waterfall and Dive can be used by a party Pokémon that can learn the move, as long as the HM is in the Bag and the badge is owned; FLY also listed in the party menu for such Pokémon (see `gameplay.md`) |
-| Automatic Field Moves | Implemented – Untested | Walking into a tree, rock, boulder, water, waterfall (surfing north) or climbable wall uses the field move without the question (animation only, no text), if the badge and a Pokémon that knows or can learn the move are available; Dive stays on A. FIELD MOVES option (AUTO/ASK, default AUTO) replaces BATTLE STYLE, which was locked to SET by `B_FORCE_SET_STYLE` (see `gameplay.md`) |
-| Continue Screen | Implemented – Validated | New main menu screen for a saved game: mugshot, name, Pokédex and badges, location, play time and party; CONTINUE / NEW GAME / OPTION, no Mystery Gift or Mystery Events. Graphics by Mudskip (see `gameplay.md`) |
-| Smaller Menu Font | Implemented – Untested | Small option menus use `FONT_SHORT` (14 pixels; was `FONT_NORMAL`, 16) for consistency; the START menu also uses 14-pixel rows, since with every option unlocked its bottom was off screen (see `gameplay.md`) |
-| Registered Item List | Implemented – Untested | Up to 10 registered key items; SELECT uses the only one or opens a list; in the list, L/R assign the SELECT + L / SELECT + R shortcuts and START reorders; stored in SaveBlock3 (see `gameplay.md`) |
-| Single Bike with Two Modes | Implemented – Untested | Rydel gives one BIKE with Mach and Acro modes instead of a choice; L switches modes while riding (not during Acro tricks or on mode-specific tiles), sound only, same sprite (Acro) for both; last mode remembered in `FLAG_BIKE_ACRO_MODE` (see `gameplay.md`, `world.md`) |
-| Generation IV TM List | Implemented – Validated | TM01–TM92 with official Generation IV numbering; Flash is TM70, Rock Climb is HM05 (given by Scott in Dewford Town). TM/HM pocket enlarged to 100 slots (breaks old saves). TM51–TM91 (except TM54, TM66, TM70 and TM75) have no source yet; TM75 Swords Dance is Scott's Battle Palace challenge reward; TM92 Trick Room is the Trick House final reward (see `moves.md`) |
-| Rock Climb in the Overworld | In Progress | Field move enabled and unlocked by the Knuckle Badge. Four climbable-wall metatiles (General rock cliffs, with rounded handholds) added; one test wall on Route 116 (`0x1A1`), where climbing up and down, the badge check and the look were tested in-game on 2026-12-10 (see `gameplay.md`). Planned: place them in the maps with Porymap; side walls and secondary-tileset cliffs |
-| Honey Trees | Planned | To start after the former Secret Base entrance tiles are replaced in Porymap (this frees the General metatiles `0x026`/`0x027`). Generation IV style trees, without the waiting time: the player puts Honey on the tree ("You wait a few moments…") and a wild battle starts at once, so no tree state is kept in the save data. pokeemerald-expansion has no honey trees: only the Honey item exists (used in the field it works like Sweet Scent; sources today are the Honey Gather ability and wild held items). Proposed: trees drawn from the Secret Base tree metatiles, with a honey mark as a top-layer overlay (the six primary palettes are all in use, so a full recolor is not practical); a new metatile behavior (e.g. `MB_HONEY_TREE`) checked in `src/field_control_avatar.c`, so one script serves every tree; the battle started with `setwildbattle`/`dowildbattle`. Not yet decided: species, levels and rarities (one table for all trees, per area or per tree), a Honey source in the world (shop, NPC or items), whether an attempt can fail, and how the species show in the DexNav and the world viewer |
-| TM List up to Generation IX | Implemented – Untested | TM93–TM300: every move from the Generation V–IX TM lists and the Sword/Shield TRs not already a TM/HM, numbered by generation; Tera Blast excluded. Descriptions use the move's description. TM/HM pocket enlarged to 308 slots (breaks old saves). Only TM100 Low Sweep has a source so far (Scott's challenge in Rustboro City); the rest have none yet (see `moves.md`) |
-| Bag Space and Organization | Implemented – Untested | Larger pockets (Items 110, Medicine 40, Key Items 50, Poké Balls 30, Berries 70; TMs & HMs 308; breaks old saves). New Medicine pocket for healing items, vitamins and Rare Candy (Items was 150 before it). Items and Medicine pockets always sorted by type and Poké Balls pocket always sorted by index (see `gameplay.md`) |
-| Remove Items Out of Scope | Implemented – Validated | Removing items that do not fit the project, one category per commit, then renumbering item IDs. Done: Max Mushrooms, Balm Mushroom, Bottle Caps, EV feathers, Ability Capsule/Patch, Mints, Exp./Dynamax Candies, Relics, Pretty Feather, Mulch, Apricorns, non-Emerald Poké Balls, Mail (items and system); item IDs renumbered with no gaps. Second review done: Z-Move, Terastal and Dynamax items, Mochi, Legends: Arceus items and other items, Gems, Linking Cord, regional specialties from other regions, Oval/Catching/Exp. Charms, Poké Radar removed; modern competitive held items kept; items for Pokémon outside the Pokédex kept, unobtainable; non-legendary Mega Stones kept; item IDs renumbered again with no gaps (items 1–869; breaks old saves) (see `gameplay.md`) |
-| New Bag Pockets (Medicine, Battle Items) | Planned | Not supported by pokeemerald-expansion out of the box: needs save, bag UI, battle bag and item data changes, plus new bag sprite frames for both player genders |
-| Overworld Poison (Generation IV) | Implemented – Validated | `OW_POISON_DAMAGE = GEN_4`: 1 HP lost every 4 steps; cured at 1 HP, never faints |
-| Easier Fishing | Implemented – Validated | `I_FISHING_MINIGAME = GEN_2`: no reaction minigame; custom bite chances Old/Good/Super Rod = 50%/75%/100% (previously 25%/50%/75%) |
-| Exp. Share (Emerald behaviour) | Implemented – Validated | Held item (`I_EXP_SHARE_ITEM = GEN_5`, `I_EXP_SHARE_FLAG = 0`); no party-wide Exp. Share; trusted without project testing |
-| Modern Experience Rules | Implemented – Validated | `B_SPLIT_EXP`, `B_SCALED_EXP`, `B_EXP_CATCH`, `B_TRAINER_EXP_MULTIPLIER` at `GEN_LATEST`; intentionally kept; trusted without project testing |
-| Mega Evolution (legendaries, sub-legendaries and mythicals only) | Planned | Approved: legendaries, sub-legendaries and mythicals only (revised; mythicals were previously excluded); the other Mega Stones stay in the code, unobtainable; Primal Reversion included; legendaries without a default held item come with their Mega Stone/Orb; trainers may use it only with legendaries, sub-legendaries and mythicals. Mega Ring source not yet defined. Currently unavailable (no Mega Ring obtainable) |
+## Overworld and Interface
 
-## Content Redesign
+| Feature | Status | Summary |
+|---|---|---|
+| Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`gameplay.md`) |
+| RTC Clock Only | Implemented – Validated | No wall clock setting; the game uses the RTC/emulator clock (`gameplay.md`, `world.md`) |
+| Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion |
+| Night Lighting Effects | Implemented – Validated | Glowing windows, night palettes, lamp and sign lights (`gameplay.md`, `world.md`) |
+| Following Pokémon | Implemented – Validated | HGSS style; `FLAG_FOLLOWERS_DISABLED` hides it; no Options toggle (`gameplay.md`) |
+| Wandering Overworld Pokémon | Implemented – Untested | `gameplay.md` |
+| NPC Pokémon Outside Their Balls | Planned | See Plans |
+| Running Indoors | Implemented – Validated | `OW_RUNNING_INDOORS = GEN_LATEST` (`gameplay.md`) |
+| Auto-Run Option | Implemented – Validated | Replaces SOUND in the Options menu (`gameplay.md`) |
+| Text Speed | Implemented – Validated | INSTANT by default; FAST or INSTANT only (`gameplay.md`) |
+| Overworld Poison (Generation IV) | Implemented – Validated | Never faints outside battle (`gameplay.md`) |
+| Reusable TMs | Implemented – Validated | `gameplay.md` |
+| Reduced HM Restrictions | Implemented – Validated | HMs can be forgotten; badge requirements unchanged except Flash (TM70, no badge) (`gameplay.md`) |
+| "Can Learn" Field Moves | Implemented – Untested | A party Pokémon that can learn the HM can use it, with the HM in the Bag (`gameplay.md`) |
+| Automatic Field Moves | Implemented – Untested | Walking into an obstacle uses its field move; FIELD MOVES option AUTO/ASK (`gameplay.md`) |
+| Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles; one test wall on Route 116, tested in-game (`gameplay.md`). See Plans |
+| Single Bike with Two Modes | Implemented – Untested | One BIKE, L switches Mach/Acro (`gameplay.md`, `world.md`) |
+| Single Fishing Rod | Implemented – Untested | One rod with levels 1–3 from three fishermen (`gameplay.md`, `world.md`) |
+| Easier Fishing | Implemented – Validated | No reaction minigame; higher bite chances (`gameplay.md`) |
+| Good Rod Slot Rates | Implemented – Untested | 60/37/3 instead of 60/20/20 (`pokemon.md`) |
+| DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules (`gameplay.md`). EV yield panel and level rule: Implemented – Untested |
+| Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
+| No Extra Save Confirmation | Implemented – Untested | `gameplay.md` |
+| Continue Screen | Implemented – Validated | Graphics by Mudskip (`gameplay.md`) |
+| BW-Style Summary Screen | Implemented – Validated | RavePossum's Generation V screen (`gameplay.md`) |
+| Smaller Menu Font | Implemented – Untested | `FONT_SHORT` in small menus (`gameplay.md`) |
+| Registered Item List | Implemented – Untested | Up to 10 registered key items (`gameplay.md`) |
+| Item Icon When Obtaining Items | Implemented – Untested | Description box the first time (`gameplay.md`) |
+| "Use Another Repel?" Prompt | Implemented – Validated | `I_REPEL_LURE_MENU = TRUE` (`gameplay.md`) |
+| Vanilla PC, Fly and Teleport | Implemented – Validated | No portable PC; Fly and Teleport unchanged (`gameplay.md`) |
 
-| Area | Status | Notes |
-|------|--------|-------|
-| Wild Encounters (all routes/areas) | In Progress | Grass, cave and Rock Smash tables reviewed species by species in Hoenn Pokédex order (first pass up to Beldum, then a second pass); many tables are still temporary or have few species; species from other generations placed so far on Routes 101–103, in Petalburg Woods and Deep Petalburg Woods (third pass). Old Rod tables done for the early water areas (Routes 102–107, 110, 115, Dewford Town, Rustboro Pond); surfing tables done from Route 103 to Slateport City; the other surfing tables, Good Rod, Super Rod and Dive, legendaries, fossils, other-generation starters and the Safari Zone are deferred (see `pokemon.md`) |
-| New Hoenn Regional Pokédex | Planned | Rebuild the Hoenn Pokédex with the Gen I–VI species available in Hoenn, numbered consecutively, as part of the wild encounter redesign. The National Pokédex keeps the official numbers |
-| In-Game Trades and Fossils | In Progress | Expanded to provide Pokémon from other generations. Done: Dome Fossil below the Deep Petalburg Woods pond (Dive), revived into Kabuto on Devon Corporation 2F (Implemented – Untested, see `pokemon.md`). Other fossils and trades not yet defined |
-| TM Availability (TM51–TM300) | Planned | Place the new TMs without a source (all except TM54, TM66, TM70, TM75, TM92 and TM100) in the world and in shops (locations not yet defined; to be decided while looking at the maps, spread out so they do not pile up) |
-| Poké Mart Stock by Badge Count | Implemented – Untested | Common stock unlocked by badges (0, 1, 3, 4, 5, 6, 7, 8) plus special items per city, including Lures, Ether/Elixir and Honey near forests (see `world.md`, `gameplay.md`) |
-| Lilycove Department Store 3F Right Counter | Planned | Empty since the X items were removed (the clerk says the counter is being restocked); what it will sell is not yet defined (see "X Items Removed" in `world.md`) |
-| Evolution Item Availability | Planned | 9 held-item evolution items, the Leader's Crest and the Black Augurite have no Hoenn source, and Metal Coat is wild-only (see `pokemon.md`). Plan: some placed in the world, the rest sold in a shop (locations not yet defined) |
-| Hidden Items Made Visible | Implemented – Validated | 111 hidden items converted to visible items (Trick House Nugget kept hidden); all ground items use the item ball sprite (the Birch's bag sprite for non-Poké Ball items was reverted); Dowsing Machine no longer given on Route 110 |
-| Secret Bases Removal | In Progress | Everything except the move Secret Power; decorations kept for the player's bedroom. Done: bases cannot be created (Secret Power hidden as a field move, 75 entrances removed); NPC dialogue adjusted; 3040 bytes of save data freed (`SECRET_BASES_COUNT` = 1, breaks old saves). Decoration sources without a use replaced or removed, except the Battle Frontier Exchange Service Corner poster (deferred, see `world.md`). Planned: replacing the former entrance tiles in Porymap |
-| Time-of-Day Wild Encounters | Implemented – Validated | `OW_TIME_OF_DAY_ENCOUNTERS = TRUE`, with two periods: day (06:00–19:00, morning tables) and night (19:00–06:00, night tables); maps without a night table use the day table. Night tables so far on Route 121, in Meteor Falls and in Deep Petalburg Woods (the Route 101 and 102 night tables were removed) (see `gameplay.md`, `pokemon.md`) |
-| Route 104 North as a separate map (Rustboro Pond) | Implemented – Validated | The north part of Route 104 (the Pretty Petal Flower Shop and its pond) is now its own map, Rustboro Pond, with its own region map section and name; first experimental redesign drawn in Porymap (more grass and pond, three objects moved), tested in-game; second redesign (more pond, objects moved) and two new trainers (Fisherman Barrett, Young Couple Ivy & Owen) untested; the map split itself is still untested (see `world.md`) |
-| Trainer Teams (all trainers) | Planned | Redesign teams, movesets, AI |
+## Items and Economy
+
+| Feature | Status | Summary |
+|---|---|---|
+| Generation IV TM List | Implemented – Validated | TM01–TM92; Flash is TM70, Rock Climb is HM05 (`moves.md`) |
+| TM List up to Generation IX | Implemented – Untested | TM93–TM300 (`moves.md`) |
+| TM Availability | Planned | See Plans |
+| Bag Space and Organization | Implemented – Untested | Larger pockets, auto-sorted Items, Medicine and Poké Balls pockets; breaks old saves (`gameplay.md`) |
+| Medicine Pocket | Implemented – Validated | `gameplay.md` |
+| Battle Items Pocket | Planned | See Plans |
+| Remove Items Out of Scope | Implemented – Validated | Items 1–869 renumbered with no gaps (`gameplay.md`) |
+| Keep EV Berries and Vitamins | Implemented – Validated | Vanilla sources kept (`gameplay.md`) |
+| Consumable Escape Rope | Implemented – Untested | `I_KEY_ESCAPE_ROPE = GEN_7`, ¥550 (`gameplay.md`) |
+| Cheaper Move Reminder and Tutors | Implemented – Untested | Reminder ¥500 per move (NPC only), Tutors ¥250 and reusable (`gameplay.md`, `world.md`) |
+| Poké Mart Stock by Badge Count | Implemented – Untested | Common stock by badges plus special items per city (`gameplay.md`, `world.md`) |
+| No X Items in the World | Implemented – Untested | `world.md` |
+| Lilycove Department Store 3F Right Counter | Planned | Empty since the X items were removed; new stock not yet defined (`world.md`) |
+| Evolution Item Availability | Planned | See Plans |
+| Hidden Items Made Visible | Implemented – Validated | 111 hidden items made visible; item ball sprite for all ground items (`world.md`) |
+| Easier Access to Essential Items | In Progress | Beginner pack from Mom and Mr. Stone's TMs: Implemented – Validated (`world.md`). See Plans |
+
+## Pokémon and Encounters
+
+| Feature | Status | Summary |
+|---|---|---|
+| Pokédex Limited to Generations I–VI | Implemented – Untested | Regional forms excluded; later evolutions of Gen I–VI species kept (`pokemon.md`, `gameplay.md`) |
+| Trade Evolutions by Level | Implemented – Untested | Level 36; held-item trade evolutions by using the item (`pokemon.md`) |
+| Later-Generation Evolution Methods | Implemented – Untested | `pokemon.md` |
+| Wild Encounters (all routes/areas) | In Progress | See Plans |
+| Time-of-Day Wild Encounters | Implemented – Validated | Day 06:00–19:00, night 19:00–06:00 (`gameplay.md`, `pokemon.md`) |
+| Urban Wild Encounters | In Progress | Rustboro City done (Implemented – Untested, `pokemon.md`); Mauville City planned (see Plans) |
+| Feebas in Meteor Falls | Implemented – Untested | Random Route 119 spots removed; Good Rod 3% in Meteor Falls (`pokemon.md`) |
+| In-Game Trades and Fossils | In Progress | Dome Fossil in Deep Petalburg Woods (Implemented – Untested, `pokemon.md`); see Plans |
+| New Hoenn Regional Pokédex | Planned | See Plans |
+| Honey Trees | Planned | See Plans |
+
+## Trainers
+
+| Feature | Status | Summary |
+|---|---|---|
+| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115 (`trainers.md`) |
+| Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
+| Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers already follow them (`trainers.md`) |
+| Gym Leader Rematches per Badge | Planned | See Plans |
+
+## World, Progression and Story
+
+| Feature | Status | Summary |
+|---|---|---|
+| Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`) |
+| Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | First redesign tested; second redesign, new trainers and the map split itself untested (`world.md`) |
+| Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
+| Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
+| Petalburg Gym Sequential Rooms | Implemented – Untested | `world.md` |
+| Early Surf Blockers (Routes 103 and 104) | Implemented – Untested | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 and when the blockade is removed |
+| Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
+| Route Rework After Norman | In Progress | See Plans |
 | World/Progression Changes | Planned | Route layouts, connections, gates |
-| Story and Characters Rework | Planned | Direction agreed (details not yet defined): same era as Emerald, improving the original story rather than replacing it, with a bigger role for Scott. (1) Scott's challenge: Scott follows the player through Hoenn and watches a list of strong trainers (candidates: the Frontier Brains, stronger versions of existing named trainers, visitors from Kanto); these battles are required, not optional — e.g. Scott stands at the door of the next Gym and only lets the player in after his challenge is completed; at the end he invites the player to the Battle Frontier. First challenge implemented (see "Scott's Battle Dome challenge" in `world.md`): in Rustboro City, after the now mandatory rival battle, Scott blocks the south exit until the player beats Tucker (Dome Ace, scouting with weaker Pokémon) three times under simulated Battle Dome rules (see his two Pokémon, choose two), no whiteout on a loss, reward TM100 Low Sweep. Second challenge implemented (see "Scott's Battle Palace challenge" in `world.md`, Implemented – Untested): after Norman's Gym, Scott and Spenser (Palace Maven) block the Rustboro City north exit to Route 115 until the player beats Spenser once, choosing three Pokémon, in a Battle Palace style battle where every Pokémon picks its own moves by Nature; no whiteout on a loss; reward TM75 Swords Dance. (2) Team Aqua and Team Magma become more threatening: fewer repeated encounters, more escalation and consequences; Groudon and Kyogre awaken earlier in the story, so more of the game takes place under chaotic weather (heavy rain and droughts); Archie and Maxie may use Primal Reversion (see Mega Evolution above). (3) Two separate arcs: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys arc caused by the main one (Rayquaza's intervention draws Deoxys' attention to Hoenn), inspired by the official Delta Episode (Zinnia has no sprite in the project). Legendaries in the story (guest model): at some points of the story a legendary joins the party temporarily as a guest and fights alongside the player; later the story requires it to be set free, and it leaves the party on its own, to keep the natural balance and prevent further disasters (e.g. Kyogre, Groudon and Rayquaza). It stays registered as caught in the Pokédex, and it cannot be caught again afterwards (it stays free). As many legendaries as make sense, spread through the story rather than all at once; which ones not yet decided. Earlier idea, to be revisited: catching legendaries only after becoming Champion (e.g. `FLAG_SYS_GAME_CLEAR`); not yet defined whether it still applies to legendaries outside the guest model. (4) Opening and early game (decided; partly implemented, see `world.md` "Littleroot Town" and "Petalburg City": Mom, Prof. Birch, the TV news, the beginner pack, Wally's first battle and the closed Petalburg Gym; the rest is planned): the player is not Norman's child; at the start, the TV news reports the recent Team Magma and Team Aqua attacks (replacing the Petalburg Gym report); the Petalburg Gym is still temporarily closed, and when the player tries to enter, someone explains that Norman left to investigate what has been happening; Wally no longer has the catching tutorial and becomes a second rival who appears more often, with the first battle against him in Petalburg City, where the catching tutorial used to start (`StartWallyTutorialBattle` in `data/maps/PetalburgCity/scripts.inc`; Wally has at least 2 Pokémon; he simply caught his Ralts, with no scene explaining it). The player's father is never mentioned, implying he is no longer involved. Brendan/May stays as the main rival; Wally is added, not a replacement. Norman returns later in the story, and the Petalburg Gym reopens then: decided, after the Stone Badge, at the end of the Deep Petalburg Woods event (Combee swarm, Team Aqua, Matt and Shelly, with Norman arriving to battle Matt (simulated) while the player battles Shelly; see "Petalburg Woods and Deep Petalburg Woods" in `world.md`; map sketch, Combee swarm, Cut hint, Team Aqua Grunts, Norman's arrival and the battle against Shelly implemented; grass encounters implemented (Implemented – Untested), the pond's surfing table still planned; Norman's Gym (second Gym, new teams, texts) Implemented – Untested, see `world.md` "Petalburg Gym"; the way back up the Cut route was drawn in Porymap, Implemented – Untested); from then on Norman is the second Gym, with a weaker team, so the Balance Badge and Surf come much earlier (progression of the water routes, levels and the other Gyms to be reviewed). The player moves to Littleroot Town because Mom wanted to leave the big city. Wally's illness arc in Verdanturf Town stays. Mr. Briney's boat trips are removed (Implemented – Untested: Team Aqua stole his boat; he gives a Macho Brace instead, see "Mr. Briney's Cottage" in `world.md`), so the player has to complete the Deep Petalburg Woods event (Surf after Norman). Wally's first team: Ralts Lv. 7 and Swablu Lv. 7 (see `trainers.md`). In Rustboro City the order is reversed: the Team Aqua robbery of Devon (with Grunts on Route 116 and in Rusturf Tunnel) comes before the Gym, which police officers keep closed until the Devon Goods are returned; Mr. Stone's request also comes before the Gym, while the rival battle and Scott's challenge come after the Stone Badge (Implemented – Untested; see "Team Aqua robbery before the Gym" in `world.md`). Not yet defined: Wally's other appearances, which trainers are on Scott's list and at which Gyms, how the weather effects are implemented, which legendaries join as guests and at which points, and how the guest is implemented (e.g. given with `givemon` and removed by script, held item returned to the Bag). The earlier idea of a story set some years later was dropped |
-| Easier Access to Essential Items | In Progress | Beginner trainer pack and Mr. Stone's TMs (Implemented – Validated): Mom gives the Running Shoes, the PokéNav (region map and Match Call) and the Exp. Share (held item) in Littleroot Town, when the player first leaves after receiving the starter and the Pokédex; Mr. Stone gives TM54 False Swipe and TM66 Payback instead of the PokéNav and the Exp. Share (see "Littleroot Town" and "Rustboro City" in `world.md`). Before: Running Shoes from Mom when leaving Birch's lab with the Pokédex (after the Route 103 rival battle); PokéNav and Exp. Share from Mr. Stone. Not yet defined: the Macho Brace source (still the Winstrate family, Route 111) |
-| Team Aqua and Team Magma Rosters | Planned | Species lines agreed for both teams (design only; nothing implemented in the trainer data yet; per-trainer teams, levels and movesets not yet defined). **Team Aqua**: Water-type Pokémon, mostly mixed with another type (Water/Dark, Water/Poison, Water/Flying, Water/Psychic, etc.); pure Water allowed; Water/Ground avoided to keep Ground for Team Magma. **Team Magma**: Ground-type Pokémon, mostly mixed with another type (Ground/Dark, Ground/Flying, Ground/Steel, Ground/Dragon, Ground/Ghost, Ground/Psychic, Ground/Poison); pure Ground allowed; the Numel line (Fire/Ground) and Torkoal (Drought carrier, reserved) are the only Fire exceptions; Fire is otherwise avoided because Water makes it a disadvantage against Team Aqua, and the two teams are meant to have close battles. **No overlap**: the Zubat and Poochyena lines are removed from both teams (Dark goes to Aqua's Water/Dark and Magma's Ground/Dark). **Access rules**: access is by whole evolution line, not by evolution stage (a Grunt that can have Staryu can also have Starmie; the level decides the form). The strongest lines are reserved for the Admins and the Leader; every other line is common to Grunts, Admins and the Leader. Difficulty for Grunts comes from level, moveset, ability and held item. **Team Aqua lines (agreed)**: *common* — Carvanha → Sharpedo, Corphish → Crawdaunt, Tentacool → Tentacruel, Qwilfish, Wingull → Pelipper, Mantyke → Mantine, Staryu → Starmie, Slowpoke → Slowbro/Slowking, Seel → Dewgong, Chinchou → Lanturn, Remoraid → Octillery, Wailmer → Wailord; *reserved for Admins and Archie* — Magikarp → Gyarados, Horsea → Seadra → Kingdra, Lapras, Frillish → Jellicent, Shellder → Cloyster. Excluded: Toxapex (Generation VII), Skrelp line (Dragalge is Poison/Dragon, not Water), Water/Ground lines (kept for Team Magma). **Team Magma lines (agreed)**: *common* — Numel → Camerupt (Fire/Ground), Sandile → Krokorok → Krookodile, Golett → Golurk, Baltoy → Claydol, Nidoran♀ → Nidoqueen, Nidoran♂ → Nidoking, Geodude → Graveler → Golem, Rhyhorn → Rhydon, Onix → Steelix, Diglett → Dugtrio, Sandshrew → Sandslash, Phanpy → Donphan, Cubone → Marowak, Hippopotas → Hippowdon (never with Sand Stream, since sandstorm is not used); *reserved for Admins and Maxie* — Trapinch → Vibrava → Flygon, Drilbur → Excadrill (Mold Breaker or Sand Force, not Sand Rush, since there is no sandstorm), Gligar → Gliscor, Swinub → Piloswine → Mamoswine, Torkoal (Fire; the only Drought carrier, a second Fire exception, Drought is its regular second ability in the source). Excluded: Gible line (pseudo-legendaries, no Aqua equivalent), Turtwig line (other-generation starter, deferred), Water/Ground lines, Stunfisk (removed by decision), Ninetales (Drought is only its Hidden Ability; would be a third Fire exception). Suggested reserved pairings with Aqua: Flygon–Kingdra, Excadrill–Gyarados, Gliscor–Cloyster, Mamoswine–Lapras, Torkoal–Jellicent (to be revisited when designing the Leaders). **Weather (used sparingly, only a few Admins/Leaders, never Grunts)**: Aqua uses rain (Drizzle, e.g. Pelipper with Swift Swim; controlled by the ability, not the species: Drizzle only on Admins and Archie, never on Grunts); Magma uses sun (Drought, via Torkoal only, Admins and Maxie only; verified in the source: Torkoal's Drought is its regular second ability, Ninetales' is Hidden and Ninetales is excluded). Sandstorm is not used as a team weather. The Aqua trainers already reworked by the project (Petalburg Woods, Deep Petalburg Woods, Route 116, Rusturf Tunnel, Shelly) follow these lists (Implemented – Untested, see `trainers.md`); the later vanilla Team Aqua trainers, Matt, Archie and all Team Magma trainers are still vanilla and must be revised in story order. |
-| Fishing Rods Relocation | In Progress | Move the Old, Good and Super Rods to other locations, e.g. because water areas such as the Deep Petalburg Woods pond are reached before the current sources. Done: Old Rod fisherman moved from Dewford Town to Petalburg City (Implemented – Untested, see `world.md`); since the single Fishing Rod, the Route 118 and Mossdeep City fishermen give rod baits (levels 2 and 3). Whether those two fishermen move is not yet decided |
-| Single Fishing Rod | Implemented – Untested | One FISHING ROD (was the Old Rod) with levels 1–3 from the Petalburg, Route 118 and Mossdeep fishermen; each cast mixes the unlocked Old/Good/Super slot groups (level 2: 40/60; level 3: 20/30/50); world viewer shows each level (see `gameplay.md`, `world.md`) |
-| Urban Wild Encounters (Rustboro City, Mauville City) | In Progress | Tall grass and a grass table (`land_mons`) with urban species (Gen I–VI, no regional forms) for each city. **Rustboro City done** (Implemented – Untested): grass drawn in Porymap, `gRustboroCity` Rattata, Pidove, Trubbish, Meowth (Lv. 7–9), see `pokemon.md`. **Mauville City** still planned: grass not drawn yet; remaining candidates Patrat, Purrloin, Grimer, Glameow; levels and optional night table not yet defined. Wild encounters do not depend on the map type, so cities work like routes (Petalburg City already has surfing and fishing tables) |
-| Petalburg Gym Sequential Rooms | Implemented – Untested | All seven Gym trainers are mandatory, one room after another; rooms with two doors have one decoy door back to the room entrance; door signs no longer name the next room (see "Petalburg Gym" in `world.md`) |
-| Roxanne's Level Check | Implemented – Untested | Route 116 (ten trainers, two Pokémon each, now Lv. 12–13) and the three Team Aqua Grunts (Lv. 12–14) come before the Rustboro Gym, so the player reached Roxanne overleveled (checked in game). The whole Gym was raised by 3 levels: Roxanne Lv. 15–18 (was 12–15), Gym trainers Lv. 13–15 (was 10–12); see `trainers.md` |
-| Rustboro Gym Layout Redesign | Implemented – Validated | Layout redrawn in Porymap (`RustboroCity_Gym`): a single corridor to Roxanne, all five trainers required, new trainer positions; two pairs of trainers spot the player at the same time, giving two double battles when the player has at least two usable Pokémon (kept on purpose). See "Gym (`RustboroCity_Gym`)" in `world.md` |
-| Route 101 Map Changes | Implemented – Validated | Layout edited in Porymap (five small trees, west part of the northern ledge replaced with trees); Birch rescue scene movements adapted so nobody walks through the new trees. See "Route 101" in `world.md` |
-| Petalburg City Map Changes | Implemented – Validated | Layout edited in Porymap: Poké Mart moved next to the Pokémon Center, old Mart site opened, new hedges. See "Petalburg City" in `world.md` |
-| Route 104 Beach Redesign | Implemented – Validated | Beach south of Mr. Briney's Cottage redrawn in Porymap (cape, inlet, cliff, grassy area, sea rocks), Billy, a girl and the Rock Smash rocks moved, Full Heal added (22, 41); Team Aqua's boat blockade moved here from Route 105, in the narrowed channel. See "Route 104" in `world.md`. Wrong collisions found in the first test, fixed in Porymap and retested in-game (2026-12-10) |
-| Route 102 Map Changes | Implemented – Validated | Layout edited in Porymap (new pond, open ground, tall grass, ledges, trees), trainers and the Little Boy moved, two new items (Poké Ball, Potion). See "Route 102" in `world.md` |
-| Route 103 Map Changes (West Part) | Implemented – Validated | Layout edited in Porymap in x 4–23 (tall grass, ledge, small trees, rocks, wider south exit lined up with Oldale Town); rival scene unchanged. See "Route 103" in `world.md` |
-| Route Rework After Norman | In Progress | Planned order (approved direction, details not yet decided): the way to Route 105 blocked by Team Aqua (at the south of Route 104), so after Norman the player goes north (Route 115, Meteor Falls with Steven, Routes 114 and 113, Fallarbor, Mt. Chimney) to Flannery as the third Gym; Wattson fourth (Mauville Gym closed until an event) and Brawly fifth (Dewford Gym closed until an event), with higher levels for both; more Team Aqua and Team Magma events along the way. Done: Team Aqua blockade with Mr. Briney's boat, now in the narrow channel at the south of Route 104 (Implemented – Untested, see `world.md`). Not yet decided: when the blockade is removed, the Gym closures, Steven at Meteor Falls, events, levels |
-| Early Surf Blockers (Routes 103 and 104) | Implemented – Untested | With Surf now obtained earlier (after Norman, the second Gym), some water could let the player skip part of the intended progression. Route 103 (surfing east to Route 110 and Slateport City): Psyducks with headaches on the west beach, cured with the new Soothing Tea key item, given by an old woman on the east side of the route (reached from Route 110; see "Route 103" in `world.md`). Route 104 (surfing south to Route 105 and beyond): the Team Aqua blockade with Mr. Briney's boat in the narrow channel at the south of Route 104 (see "Route Rework After Norman"). Route 115 is no longer going to be blocked (decision changed: Route 104 is blocked instead). Not yet decided: when the player reaches Route 110, when the Route 104 blockade is removed |
-| Access to Event-Only Areas | Planned | Make the areas that are normally reached only through events or rare conditions accessible in normal play, e.g. Mirage Island (on Route 130, shown only on days when a daily random value matches a party Pokémon; `IsMirageIslandPresent()` in `src/overworld.c`) and the islands reached by ship from Lilycove Harbor with event tickets (Southern Island, Birth Island, Faraway Island, Navel Rock). Access method decided: each area is reached through a normal route, with a path built to each place (no tickets, events or random conditions). Final list of areas and where each path starts not yet defined |
+| Story and Characters Rework | In Progress | See Plans |
+| Access to Event-Only Areas | Planned | See Plans |
 
-## Design Constraints (Approved)
+## Plans
 
-- No Z-Moves, Dynamax, or Terastallization
-- No fakemon or invented types
-- No arbitrary Pokémon base stat changes
-- Pokédex scope: Generations I–VI only
-- Preserve Hoenn identity, geography, cities, and atmosphere
+Approved designs and open decisions of features not finished yet.
+
+### Accuracy-Lowering Fog for Specific Situations
+
+The Generation IV fog weather (accuracy × 0.6) is not used for map fog; it
+may be used later for specific battles or events (where and how not yet
+defined).
+
+### Mega Evolution and Primal Reversion
+
+Legendary, sub-legendary and mythical Pokémon only; the other Mega Stones
+stay in the code, unobtainable. Legendaries without a default held item
+come with their Mega Stone or Orb. Trainers may use it only with those
+Pokémon. Mega Ring source not yet defined. Details in `gameplay.md`.
+
+### NPC Pokémon Outside Their Balls
+
+Idea only. A Pokémon object (`OBJ_EVENT_GFX_SPECIES`) next to a few
+stationary trainers and NPCs: one of the trainer's battle team (ideally the
+first), only 1–2 per route or city, never blocking paths or sight lines,
+small sprites indoors, cry and a short line when talked to, stays after the
+battle. Possible pilots (positions not checked): Tiana (Marill) and Allen
+(Meowth) on Route 102, Cindy (Zigzagoon) on Route 104, Winston (Ponyta) on
+Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
+116. Not yet decided whether to do it, or where.
+
+### Rock Climb in the Overworld
+
+Place the walls in the maps with Porymap; add side walls and climbable
+versions of secondary-tileset cliffs (General metatile `0x1B1` is free).
+
+### TM Availability
+
+Place every TM without a source (all except TM54, TM66, TM70, TM75, TM92 and
+TM100) in the world and in shops, spread out; locations decided while
+looking at the maps.
+
+### Battle Items Pocket
+
+Not supported by pokeemerald-expansion out of the box: needs save, Bag UI,
+battle Bag and item data changes, plus new Bag sprite frames for both
+player genders.
+
+### Evolution Item Availability
+
+Nine held-item evolution items, the Leader's Crest and the Black Augurite
+have no Hoenn source, and Metal Coat is wild-only (`pokemon.md`). Some will
+be placed in the world, the rest sold in a shop (locations not yet defined).
+
+### Easier Access to Essential Items
+
+Not yet defined: the Macho Brace source (still the Winstrate family on Route
+111).
+
+### Wild Encounters
+
+Grass, cave and Rock Smash tables reviewed in Hoenn Pokédex order (two
+passes); many tables are still temporary or have few species. Species from
+other generations placed so far on Routes 101–103 and in Petalburg Woods and
+Deep Petalburg Woods. Old Rod tables done for the early water areas (Routes
+102–107, 110, 115, Dewford Town, Rustboro Pond); surfing tables done from
+Route 103 to Slateport City. Deferred: the other surfing tables, Good Rod,
+Super Rod and Dive, legendaries, fossils, other-generation starters and the
+Safari Zone.
+
+### Urban Wild Encounters (Mauville City)
+
+Tall grass not drawn yet; candidates Patrat, Purrloin, Grimer, Glameow;
+levels and an optional night table not yet defined.
+
+### In-Game Trades and Fossils
+
+Expanded to provide Pokémon from other generations; the other fossils and
+the trades are not yet defined.
+
+### New Hoenn Regional Pokédex
+
+Rebuild the Hoenn Pokédex with the Gen I–VI species available in Hoenn,
+numbered consecutively, as part of the wild encounter redesign. The National
+Pokédex keeps the official numbers.
+
+### Honey Trees
+
+To start after the former Secret Base entrance tiles are replaced in
+Porymap (this frees the General metatiles `0x026`/`0x027`).
+pokeemerald-expansion has no honey trees, only the Honey item (in the field
+it works like Sweet Scent; today it comes from Honey Gather and wild held
+items).
+
+- Generation IV style trees without the waiting time: the player puts Honey
+  on the tree ("You wait a few moments…") and a wild battle starts at once,
+  so no tree state is kept in the save data.
+- Trees drawn from the Secret Base tree metatiles with a honey mark as a
+  top-layer overlay (the six primary palettes are all in use, so a full
+  recolor is not practical).
+- A new metatile behavior (e.g. `MB_HONEY_TREE`) checked in
+  `src/field_control_avatar.c`, so one script serves every tree; the battle
+  started with `setwildbattle`/`dowildbattle`.
+- Not yet decided: species, levels and rarities (one table for all trees,
+  per area or per tree), a Honey source in the world, whether an attempt can
+  fail, and how the species show in the DexNav and the world viewer.
+
+### Team Aqua and Team Magma Rosters
+
+Design only; per-trainer teams, levels and movesets not yet defined. The
+later vanilla Team Aqua trainers, Matt, Archie and all Team Magma trainers
+must be revised in story order.
+
+- **Team Aqua**: Water types, mostly dual-typed (Water/Dark, Water/Poison,
+  Water/Flying, Water/Psychic…); pure Water allowed; no Water/Ground (kept
+  for Magma).
+- **Team Magma**: Ground types, mostly dual-typed (Ground/Dark,
+  Ground/Flying, Ground/Steel, Ground/Dragon, Ground/Ghost, Ground/Psychic,
+  Ground/Poison); pure Ground allowed. The only Fire exceptions are the
+  Numel line and Torkoal, so the two teams have close battles.
+- **No overlap**: the Zubat and Poochyena lines are used by neither team.
+- **Access by whole evolution line** (the level decides the form). The
+  strongest lines are reserved for the Admins and the Leader; Grunts get
+  difficulty from level, moveset, ability and held item.
+- **Aqua lines** — common: Carvanha, Corphish, Tentacool, Qwilfish, Wingull,
+  Mantyke, Staryu, Slowpoke (Slowbro/Slowking), Seel, Chinchou, Remoraid,
+  Wailmer; reserved: Magikarp, Horsea, Lapras, Frillish, Shellder.
+  Excluded: Toxapex (Gen VII), Skrelp line, Water/Ground lines.
+- **Magma lines** — common: Numel, Sandile, Golett, Baltoy, Nidoran♀,
+  Nidoran♂, Geodude, Rhyhorn, Onix, Diglett, Sandshrew, Phanpy, Cubone,
+  Hippopotas (never with Sand Stream); reserved: Trapinch, Drilbur (Mold
+  Breaker or Sand Force), Gligar, Swinub, Torkoal. Excluded: Gible line,
+  Turtwig line, Water/Ground lines, Stunfisk, Ninetales.
+- **Suggested reserved pairings**: Flygon–Kingdra, Excadrill–Gyarados,
+  Gliscor–Cloyster, Mamoswine–Lapras, Torkoal–Jellicent (to revisit with
+  the Leaders).
+- **Weather, sparingly and never for Grunts**: Aqua uses rain (Drizzle only
+  on Admins and Archie); Magma uses sun (Drought only through Torkoal, Admins
+  and Maxie). No sandstorm team weather.
+
+### Gym Leader Rematches per Badge
+
+Idea only. Every Gym Leader already beaten can be fought again at a level
+that fits the player's progress.
+
+- **Trigger (decided)**: each new badge makes every Leader already beaten
+  call on Match Call for a rematch, spaced out (an interval, e.g. steps) so
+  the calls do not come in a row.
+- **Story (decided)**: the Leaders battle each other; one who hears the
+  player beat another Leader wants to test themselves too.
+- **Place (decided)**: the Leader's own Gym.
+- **Existing base**: rematch entries `_2`–`_5` in `src/data/trainers.party`
+  and `gRematchTable` (`src/battle_setup.c`). Not verified: how vanilla
+  unlocks Leader rematches and whether its Match Call system can be reused.
+- **Not yet defined**: the interval, the number of stages (up to 7 for
+  Roxanne, while each Leader has 4 entries), levels and IVs, texts, rewards,
+  and whether a missed rematch carries over.
+
+### Fishing Rods Relocation
+
+Whether the Route 118 and Mossdeep City fishermen (rod levels 2 and 3) move
+is not yet decided.
+
+### Route Rework After Norman
+
+Approved direction, details not decided: with the way south blocked by Team
+Aqua at the south of Route 104 (Implemented – Untested), the player goes
+north after Norman (Route 115, Meteor Falls with Steven, Routes 114 and 113,
+Fallarbor, Mt. Chimney) to Flannery as the third Gym; Wattson fourth
+(Mauville Gym closed until an event) and Brawly fifth (Dewford Gym closed
+until an event), with higher levels for both; more Team Aqua and Team Magma
+events along the way. Not yet decided: when the blockade is removed, the Gym
+closures, Steven at Meteor Falls, events, levels.
+
+### Story and Characters Rework
+
+Same era as Emerald, improving the original story rather than replacing it,
+with a bigger role for Scott. Implemented parts are described in `world.md`
+(Littleroot Town, Petalburg City, Petalburg Woods, Rustboro City, Mr.
+Briney's Cottage).
+
+1. **Scott's challenge**: Scott follows the player and requires battles
+   against strong trainers (candidates: Frontier Brains, stronger versions
+   of named trainers, visitors from Kanto), e.g. blocking the next Gym until
+   the challenge is done; at the end he invites the player to the Battle
+   Frontier. Done: Tucker's Battle Dome challenge in Rustboro City and
+   Spenser's Battle Palace challenge after Norman's Gym.
+2. **Teams Aqua and Magma** become more threatening: fewer repeated
+   encounters, more escalation; Groudon and Kyogre awaken earlier, so more
+   of the game is under heavy rain and droughts; Archie and Maxie may use
+   Primal Reversion.
+3. **Two arcs**: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys
+   arc caused by it, inspired by the Delta Episode (Zinnia has no sprite in
+   the project). **Guest legendaries**: at some points a legendary joins the
+   party temporarily and later leaves on its own; it stays registered as
+   caught and cannot be caught again. Which ones and when, not yet decided.
+   Earlier idea to revisit: catching legendaries only after becoming
+   Champion.
+4. **Opening and early game (decided)**: the player is not Norman's child
+   and the father is never mentioned; the player moves to Littleroot because
+   Mom wanted to leave the big city; the TV news reports the Aqua and Magma
+   attacks; the Petalburg Gym is closed while Norman investigates and
+   reopens after the Deep Petalburg Woods event, making Norman the second
+   Gym (Balance Badge and Surf much earlier); Wally becomes a second rival
+   (first battle in Petalburg City, no catching tutorial) and his
+   Verdanturf arc stays; Brendan/May stays as the main rival; Mr. Briney's
+   boat trips are removed; in Rustboro City the Devon robbery and Mr. Stone's
+   request come before the Gym.
+5. **Not yet defined**: Wally's other appearances, Scott's trainer list and
+   Gyms, how the weather effects work, which legendaries join as guests and
+   how the guest is implemented.
+
+### Access to Event-Only Areas
+
+Areas normally reached only through events or rare conditions (e.g. Mirage
+Island, shown only on some days by `IsMirageIslandPresent()` in
+`src/overworld.c`; Southern Island, Birth Island, Faraway Island and Navel
+Rock, reached with event tickets) become reachable in normal play, each
+through a normal route with a path built to it (no tickets, events or random
+conditions). Final list and where each path starts not yet defined.
