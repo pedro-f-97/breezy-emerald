@@ -123,6 +123,9 @@ Systems written or changed for the project, with their main code.
   No Match Call starts during a search (`IsDexNavSearchActive()` in
   `TryStartMatchCall()`), and Repel and Lure steps pause
   (`UpdateRepelCounter()`), so neither can interrupt it.
+- **Ledge landing check**: the player does not jump a ledge when an
+  object stands on the landing tile (`CheckForObjectEventCollision()`,
+  `src/field_player_avatar.c`); the player bumps instead.
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
 - **Time-of-Day Wild Encounters**: two periods (`GetEncounterPeriod`,

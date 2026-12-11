@@ -984,6 +984,12 @@ enum Collision CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16
 
     if (ShouldJumpLedge(x, y, direction))
     {
+        // Breezy Emerald: do not jump when an object stands on the landing tile
+        s16 landX = x, landY = y;
+        MoveCoords(direction, &landX, &landY);
+        if (GetObjectObjectCollidesWith(objectEvent, landX, landY, FALSE) < OBJECT_EVENTS_COUNT)
+            return COLLISION_OBJECT_EVENT;
+
         IncrementGameStat(GAME_STAT_JUMPED_DOWN_LEDGES);
         return COLLISION_LEDGE_JUMP;
     }

@@ -171,6 +171,11 @@ fixed and retested.
   - [ ] Calls still come normally when no search is running, and after a search ends.
   - [ ] With a Repel about to wear off, a DexNav search is never interrupted by the "wore off" message; the message comes after the search ends, and the Repel still blocks weaker wild Pokémon until then.
 
+- [ ] **Ledge landing check** — in-game testing pending.
+  - [ ] With an NPC standing just past a ledge, walking into the ledge does not jump; the player bumps and stays on the tile before the ledge.
+  - [ ] With the landing tile free, ledges jump as before, on foot and on the Bike; the following Pokémon does not block the jump.
+  - [ ] A decorative Pokémon object on the landing tile blocks the jump like an NPC.
+
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).
