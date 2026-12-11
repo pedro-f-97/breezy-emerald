@@ -18487,23 +18487,23 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Ralts
-Level: 7
-Ability: Synchronize
-Modest Nature
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-- Confusion
-- Disarming Voice
-- Double Team
-- Growl
-
 Swablu
 Level: 7
 Ability: Natural Cure
 Hasty Nature
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 14 HP / 13 Atk / 15 Def / 13 SpA / 14 SpD / 15 Spe
 - Peck
 - Disarming Voice
+- Growl
+
+Ralts
+Level: 7
+Ability: Synchronize
+Modest Nature
+IVs: 15 HP / 14 Atk / 14 Def / 16 SpA / 15 SpD / 16 Spe
+- Confusion
+- Disarming Voice
+- Double Team
 - Growl
 
 === TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1 ===
