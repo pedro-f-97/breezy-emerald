@@ -43,7 +43,8 @@ contents are listed in `docs/breezy/README.md`.
 
 - Document only what differs from base Emerald and pokeemerald-expansion.
 - Record exact locations, conditions and exceptions: for encounters the
-  species, map, method and conditions; for evolutions the old and new
+  rules, special conditions and exceptions (tables stay in
+  `wild_encounters.json` and the world viewer); for evolutions the old and new
   method; for trainers the global rules, the level curve and short
   facts by area such as required battles, access and exceptions (teams
   stay in `trainers.party` and the world viewer, and design reasoning is

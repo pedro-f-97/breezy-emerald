@@ -254,7 +254,7 @@ fixed and retested.
   - [ ] Fishing with the Good Rod in Meteor Falls sometimes gives Feebas (Lv. 20–25, about 3% of bites).
   - [ ] The Good Rod still works elsewhere (for example Route 118: Magikarp, Tentacool, rarely Carvanha).
 
-- [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in "Current tables of the changed locations" in `pokemon.md`; water tables are not part of this change. The tables are data: the in-game checks below cover only a sample and the cases that depend on special rules; every other table is checked against the world viewer (`tools/breezy/world_viewer/`) instead of route by route in-game. Feebas is covered by "Feebas fishing spots removed" and Rock Smash at night by "Time-of-day wild encounters" below.
+- [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in `src/data/wild_encounters.json` and the world viewer; water tables are not part of this change. The tables are data: the in-game checks below cover only a sample and the cases that depend on special rules; every other table is checked against the world viewer (`tools/breezy/world_viewer/`) instead of route by route in-game. Feebas is covered by "Feebas fishing spots removed" and Rock Smash at night by "Time-of-day wild encounters" below.
   - [ ] Meteor Falls (every room, grass): Solrock from 06:00 to 19:00, Lunatone from 19:00 to 06:00.
 
 - [ ] **Summary-screen Move Reminder disabled** (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE`) — the moves page of the summary screen no longer shows the option to relearn moves; the Fallarbor Move Reminder still works.

@@ -963,7 +963,7 @@ region map section and name popup shared with Petalburg Woods
   (the pond is surfable from its shore) and Dive.
 - **Wild encounters** (Implemented – Untested): tall grass table
   `gDeepPetalburgWoods`, Venipede 45%, Spinarak 45%, Beedrill 10%
-  (Lv. 13–16); see "Third pass" in `pokemon.md`. At night (19:00–06:00,
+  (Lv. 13–16). At night (19:00–06:00,
   Implemented – Untested) the grass uses `gDeepPetalburgWoods_Night`:
   Spinarak 30%, Phantump 20%, Venipede 20%, Pumpkaboo 19%, Carnivine
   11% (Lv. 13–16; no Beedrill); see "Deep Petalburg Woods night table"
@@ -1650,8 +1650,7 @@ x 3–35, y 16–54).
   - west strip next to the flats: x 4–5, y 43–51;
   - south, above the exit: x 21–29, y 51–52.
 
-  Wild encounters in `gRustboroCity` (see `pokemon.md`, "Rustboro City
-  (urban encounters)").
+  Wild encounters in `gRustboroCity`.
 - **Buildings and doors moved** (warp indexes unchanged, so the
   interiors' exits still lead to the right door): Cutter's house door
   from (9, 38) to (10, 38), its sign from (12, 38) to (13, 38); the flat
@@ -1970,8 +1969,7 @@ trainers and teams are still untested.
 | (13, 27) | `FLAG_TEMP_14` | East corridor at the south entrance of the forest; without Cut, through the west corridor |
 
 - Trainers of the north forest reworked (see "Route 115" in
-  `trainers.md`); wild levels lowered to Lv. 17–20 (see "Route 115 day
-  and night tables" in `pokemon.md`).
+  `trainers.md`); wild levels lowered to Lv. 17–20.
 
 ## Route 116
 
