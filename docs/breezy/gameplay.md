@@ -516,7 +516,7 @@ is actually being developed or modified.
     entries whose `base_label` ends in `_Night`.
   - Where a map has no night table for an encounter method, the day
     table is used at night (`OW_TIME_OF_DAY_DISABLE_FALLBACK = FALSE`).
-    Night tables exist so far for grass on Route 121 and in Deep
+    Night tables exist so far for grass on Routes 115 and 121 and in Deep
     Petalburg Woods and for grass and surfing in Meteor Falls (the Route 101 and 102 night tables were
     removed) (see "Wild Encounter Changes" in
     `pokemon.md`).

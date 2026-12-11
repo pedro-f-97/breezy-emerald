@@ -131,6 +131,9 @@ redesigned.
   there went to Swablu and Jigglypuff.
 - Changed again: Taillow removed from Route 116; only on Route 104
   south now (see "Route 116 and Abra (fourth pass)").
+- Changed again: Swellow removed from Route 115 (approved), so it is no
+  longer found in the wild; it is obtained by evolving Taillow (see
+  "Route 115 day and night tables").
 
 ### Wingull and Pelipper
 
@@ -156,6 +159,9 @@ sea, and no longer appears while surfing.
   Skrelp takes its place), and Pelipper was removed from Route 104 surfing
   because those levels (Lv. 15–21) are below its evolution level (25).
   See "Surfing (first pass)".
+- **Changed again** (Route 115): Wingull is 30% of the Route 115 grass by
+  day and does not appear there at night (see "Route 115 day and night
+  tables").
 
 ### Slakoth and Vigoroth
 
@@ -760,6 +766,38 @@ level range of the day table.
   size) at level 36, or by trade (see "Trade evolutions → level 36");
   Carnivine does not evolve.
 
+### Route 115 day and night tables (Implemented – Untested)
+
+The Clefairy, Elgyem and Misdreavus lines were added to the Route 115
+grass (approved), with a new night table `gRoute115_Night` (`land_mons`,
+encounter rate 20, used from 19:00 to 06:00). Swellow was removed from
+Route 115 and Wingull appears there only by day. Levels lowered from
+Lv. 23–26 to Lv. 19–23 (approved; slots at Lv. 19–21, 20–22 and 21–23).
+Norman's Gym, which comes before Route 115 in the new order, is
+Lv. 22–25. Surfing and fishing are unchanged and have
+no night table.
+
+| Species | Day (`gRoute115`) | Night (`gRoute115_Night`) |
+|---|---|---|
+| Jigglypuff | 30% (20% + 10%) | 21% (10% + 10% + 1%) |
+| Wingull | 30% (20% + 10%) | — |
+| Clefairy | 19% (10% + 5% + 4%) | 25% (20% + 5%) |
+| Elgyem | 19% (10% + 5% + 4%) | 24% (10% + 10% + 4%) |
+| Cleffa | 2% (1% + 1%) | 5% (4% + 1%) |
+| Misdreavus | — | 25% (20% + 5%) |
+| Swellow (removed) | — (was 10%) | — |
+
+- Previous table (all day): Jigglypuff 60%, Wingull 30%, Swellow 10% (Lv. 23–26).
+- **Clefairy**, **Cleffa**, **Elgyem** and **Misdreavus** were not found
+  in the Hoenn wild before; Route 115 is their only location. Misdreavus
+  appears only at night. Cleffa is rare (2% by day, 5% at night).
+- Evolutions (expansion methods, unchanged): Cleffa → Clefairy by
+  friendship; Clefairy → Clefable with a Moon Stone; Elgyem → Beheeyem at
+  level 42; Misdreavus → Mismagius with a Dusk Stone. Where the Moon Stone
+  and the Dusk Stone can be found was not checked for this change.
+- Swellow is no longer found in the wild anywhere (Taillow is only on
+  Route 104 south).
+
 ### Current tables of the changed locations
 
 | Location | Period | Table (levels) | Note |
@@ -788,7 +826,8 @@ level range of the day table.
 | Route 117 | All day | Budew 25%, Illumise 24%, Volbeat 24%, Marill 22%, Roselia 5% (Lv. 13–14) | |
 | Route 118 | All day | Wobbuffet 100% (Lv. 24–27) | Temporary; only one species |
 | Route 114 | All day | Lotad 51%, Lombre 30%, Zangoose 10%, Seviper 9% (Lv. 15–18) | Temporary |
-| Route 115 | All day | Jigglypuff 60%, Wingull 30%, Swellow 10% (Lv. 23–26) | Temporary |
+| Route 115 | Day | Jigglypuff 30%, Wingull 30%, Clefairy 19%, Elgyem 19%, Cleffa 2% (Lv. 19–23) | |
+| Route 115 | Night (new) | Clefairy 25%, Misdreavus 25%, Elgyem 24%, Jigglypuff 21%, Cleffa 5% (Lv. 19–23) | `gRoute115_Night` |
 | Route 119 | All day | Gulpin 60%, Kecleon 10%, Swalot 10%, Vigoroth 10%, Tropius 10% (Lv. 24–27) | |
 | Route 120 | All day | Ninjask 70%, Kecleon 30% (Lv. 25–27) | Temporary; only two species |
 | Route 121 | Day | Nuzleaf 60%, Mightyena 40% (Lv. 25–28) | |

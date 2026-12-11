@@ -255,6 +255,11 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - [ ] Registered item list (SELECT): smaller font, 16-pixel rows, L/R markers aligned, scrolling and reordering still work.
   - [ ] Pokémon Storage System and the player's PC menus, the decoration menus, the Bring X Pick Y menu and the Storyteller menu: smaller font, cursor aligned.
   - [ ] Message boxes and dialogue still use the normal font.
+- [ ] **Route 115 day and night tables** — in-game testing pending.
+  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Clefairy, Elgyem and, rarely, Cleffa (Lv. 19–23); never Swellow or Misdreavus.
+  - [ ] At night (19:00–06:00), it gives Clefairy, Misdreavus, Elgyem, Jigglypuff and, rarely, Cleffa (Lv. 19–23); never Wingull or Swellow.
+  - [ ] Surfing and fishing on Route 115 are the same by day and at night.
+  - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night).
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - ✅ The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
   - ✅ At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).

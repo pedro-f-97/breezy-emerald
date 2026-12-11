@@ -12,6 +12,16 @@ Each entry includes:
 
 ---
 
+## 2026-12-11
+
+### Pokémon — Modified (Route 115 day and night tables)
+
+- Route 115 grass: Clefairy, Cleffa (rare) and Elgyem added; new night
+  table `gRoute115_Night` with Misdreavus (night only); Swellow removed
+  (no longer found in the wild); Wingull only by day. Levels lowered
+  from Lv. 23–26 to Lv. 19–23.
+  See "Route 115 day and night tables" in `pokemon.md`.
+
 ## 2026-12-10
 
 ### Gameplay — Modified (smaller menu font)
