@@ -11,6 +11,7 @@ enum InGameTradeID
     INGAME_TRADE_PLUSLE,
     INGAME_TRADE_HORSEA,
     INGAME_TRADE_MEOWTH,
+    INGAME_TRADE_MILTANK, // Breezy Emerald: Petalburg City, Tauros for Miltank
     // FRLG
     INGAME_TRADE_MR_MIME,
     INGAME_TRADE_JYNX,

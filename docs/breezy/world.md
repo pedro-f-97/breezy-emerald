@@ -131,6 +131,10 @@ Psyducks.
 - **Fishing Rod**: the fisherman who gives it stands by the west pond
   from the start (no longer in Dewford Town).
 - **Poké Mart** moved next to the Pokémon Center.
+- **Miltank trade**: a man in front of the southern house (x 21, y 25)
+  trades a Miltank (holding Moomoo Milk) for a Tauros, once
+  (`INGAME_TRADE_MILTANK`, `FLAG_PETALBURG_NPC_TRADE_COMPLETED`). As in
+  every in-game trade, Miltank comes at the level of the Tauros given.
 
 ## Route 104
 

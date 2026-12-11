@@ -1027,6 +1027,22 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_SKITTY
     },
+    // Breezy Emerald: Petalburg City trade, Miltank for a Tauros
+    [INGAME_TRADE_MILTANK] =
+    {
+        .nickname = _("MOOMOO"),
+        .species = SPECIES_MILTANK,
+        .ivs = {5, 4, 5, 4, 4, 5},
+        .abilityNum = 0,
+        .otId = 52817,
+        .conditions = {5, 5, 5, 5, 30},
+        .personality = 0x96,
+        .heldItem = ITEM_MOOMOO_MILK,
+        .otName = _("DALE"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_TAUROS
+    },
     [INGAME_TRADE_MR_MIME] = 
     {
         .nickname = _("MIMIEN"),

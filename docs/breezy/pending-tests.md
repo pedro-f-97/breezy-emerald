@@ -160,6 +160,12 @@ fixed and retested.
   - [ ] By day the table is Venipede, Spinarak, Beedrill and Tangela; fishing in the pond is the same by day and at night.
   - [ ] The DexNav and the Pokédex area screen show the new species in Deep Petalburg Woods at night.
 
+- [ ] **Petalburg City Miltank trade** — in-game testing pending.
+  - [ ] A man stands at x 21, y 25, beside the door of the southern house, without blocking it.
+  - [ ] He asks for a Tauros; refusing or offering another Pokémon gives the right text and no trade.
+  - [ ] Giving a Tauros plays the trade scene; Miltank (MOOMOO, OT DALE) comes at the Tauros's level, holding Moomoo Milk.
+  - [ ] Afterwards he only thanks the player, and the trade cannot be repeated.
+
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).

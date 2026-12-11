@@ -29,6 +29,7 @@ a new one. Details live in the other documents; history lives in git.
 - Feebas is fished in Meteor Falls instead of the Route 119 tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.
+- A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
 - Later-generation evolution methods simplified.

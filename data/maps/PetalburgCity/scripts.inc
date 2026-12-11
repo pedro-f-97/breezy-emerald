@@ -81,6 +81,32 @@ PetalburgCity_EventScript_Boy::
 	release
 	end
 
+@ Breezy Emerald: rancher who trades a Miltank for a Tauros
+PetalburgCity_EventScript_Rancher::
+	lock
+	faceplayer
+	goto_if_set FLAG_PETALBURG_NPC_TRADE_COMPLETED, PetalburgCity_EventScript_RancherTradeCompleted
+	ingame_trade INGAME_TRADE_MILTANK, PetalburgCity_Text_RancherWantsTauros, PetalburgCity_EventScript_RancherDeclineTrade, PetalburgCity_EventScript_RancherNotRequestedMon, PetalburgCity_Text_RancherTakeCareOfMiltank
+	setflag FLAG_PETALBURG_NPC_TRADE_COMPLETED
+	release
+	end
+
+PetalburgCity_EventScript_RancherDeclineTrade::
+	msgbox PetalburgCity_Text_RancherDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgCity_EventScript_RancherNotRequestedMon::
+	bufferspeciesname STR_VAR_1, VAR_0x8009
+	msgbox PetalburgCity_Text_RancherNotTauros, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgCity_EventScript_RancherTradeCompleted::
+	msgbox PetalburgCity_Text_RancherHerdIsHappy, MSGBOX_DEFAULT
+	release
+	end
+
 PetalburgCity_EventScript_WallysMom::
 	msgbox PetalburgCity_Text_WhereIsWally, MSGBOX_NPC
 	end
@@ -640,3 +666,29 @@ PetalburgCity_Text_FishingAdvice:
 	.string "immediately, but with bigger catches,\l"
 	.string "you need to time the pulls on your ROD\l"
 	.string "to haul them in.$"
+
+PetalburgCity_Text_RancherWantsTauros:
+	.string "I raise MILTANK on my farm, but my\n"
+	.string "herd needs a {STR_VAR_1} to grow.\p"
+	.string "If you bring me one, I'll gladly\n"
+	.string "trade you one of my {STR_VAR_2}.\p"
+	.string "Will you trade me a {STR_VAR_1}?$"
+
+PetalburgCity_Text_RancherTakeCareOfMiltank:
+	.string "Thank you! My MILTANK will be so\n"
+	.string "happy.\p"
+	.string "Take good care of that one.\n"
+	.string "Her milk is the best around!$"
+
+PetalburgCity_Text_RancherNotTauros:
+	.string "Hm? That's not a {STR_VAR_1}.\n"
+	.string "My herd needs a {STR_VAR_1}.$"
+
+PetalburgCity_Text_RancherDeclined:
+	.string "That's all right.\n"
+	.string "If you find a {STR_VAR_1}, come back!$"
+
+PetalburgCity_Text_RancherHerdIsHappy:
+	.string "My herd is doing great since you\n"
+	.string "brought me that TAUROS.\p"
+	.string "Thanks again, kid!$"

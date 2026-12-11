@@ -83,7 +83,7 @@
 #define FLAG_RUSTBORO_SCOTT_PALACE_EXPLAINED    0x38 // Breezy Emerald: Scott has explained his Battle Palace challenge (was FLAG_UNUSED_0x038)
 #define FLAG_FOLLOWERS_DISABLED    0x39 // Breezy Emerald: hides the following Pokémon while set (B_FLAG_FOLLOWERS_DISABLED; was FLAG_UNUSED_0x039)
 #define FLAG_BIKE_ACRO_MODE    0x3A // Breezy Emerald: the Bike is in Acro mode (clear = Mach mode; was FLAG_UNUSED_0x03A)
-#define FLAG_UNUSED_0x03B    0x3B // Unused Flag
+#define FLAG_PETALBURG_NPC_TRADE_COMPLETED    0x3B // Breezy Emerald: Tauros for Miltank trade done in Petalburg City (was FLAG_UNUSED_0x03B)
 #define FLAG_UNUSED_0x03C    0x3C // Unused Flag
 #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
