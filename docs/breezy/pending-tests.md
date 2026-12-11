@@ -17,17 +17,18 @@ fixed and retested.
 
 ## Features
 
-- [ ] **Wild encounters, third pass** (Routes 101–103, Rustboro Pond, Petalburg Woods, Deep Petalburg Woods, Routes 121 and 123) — in-game testing pending.
-  - [ ] Route 101: Zigzagoon, Sentret, Lillipup, Plusle, Minun and Farfetch'd (Lv. 2–3), the same at night; no Poochyena.
-  - [ ] Route 102: Zigzagoon, Lillipup, Mareep, rare Tauros and rare Ponyta (Lv. 4–5), the same at night; no Poochyena and no Ralts.
-  - [ ] Route 103: Hoppip, Farfetch'd, Slowpoke and Buizel (Lv. 2–4); no Lotad.
-  - [ ] Rustboro Pond grass: Surskit, Oddish, Ducklett, Meowth and Skitty (Lv. 6–8); no Taillow.
-  - [ ] Petalburg Woods: Wurmple, Caterpie, Sewaddle, Combee, Silcoon and Cascoon (Lv. 5–7).
-  - [ ] Route 104 south grass: Taillow, Pidgey, Wingull and Shellos (West Sea form), Lv. 4–6; no Oddish.
+- [ ] **Wild encounters, third pass** (Routes 101–104, Rustboro Pond, Rustboro City, Petalburg Woods, Deep Petalburg Woods, Route 115, Routes 119, 121 and 123) — in-game testing pending.
+  - [ ] Route 101: Zigzagoon, Sentret, Lillipup, Plusle and Minun (Lv. 2–3), the same at night; no Poochyena.
+  - [ ] Route 102: Lillipup, Mareep, Skiddo, Ponyta and rare Tauros (Lv. 4–5), the same at night; no Zigzagoon.
+  - [ ] Route 103: Hoppip, Chatot, Slowpoke, Buizel and rare Psyduck (Lv. 2–4); no Lotad and no Farfetch'd.
+  - [ ] Rustboro Pond grass: Surskit, Oddish, Ducklett and Emolga (Lv. 6–8); no Meowth and no Skitty.
+  - [ ] Petalburg Woods: Caterpie, Cherubi, Sewaddle, Foongus, Combee and Burmy (Plant Cloak), Lv. 5–7; no Wurmple, Silcoon or Cascoon.
+  - [ ] Route 104 grass: Taillow, Pidgey, Wingull, Farfetch'd and Shellos (West Sea form), Lv. 4–6.
   - [ ] Route 116 grass is Lv. 7–9.
   - [ ] Route 104 beach: four breakable rocks (x 14 y 28, x 14 y 31, x 18 y 39, x 20 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
-  - [ ] Deep Petalburg Woods tall grass now has encounters: Venipede, Spinarak and rare Beedrill (Lv. 13–16).
+  - [ ] Deep Petalburg Woods tall grass by day: Venipede, Spinarak, rare Beedrill and rare Tangela (Lv. 13–16).
   - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
+  - [ ] Route 119 grass also gives Wurmple, Silcoon and Cascoon (Lv. 25–26).
   - [ ] Route 121: Nuzleaf and Mightyena (Lv. 25–28), Mightyena more common at night.
   - [ ] DexNav and the Pokédex area screen show the new species on these maps.
 
@@ -134,8 +135,8 @@ fixed and retested.
   - [ ] Message boxes and dialogue still use the normal font.
 
 - [ ] **Route 115 day and night tables** — in-game testing pending.
-  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Clefairy, Elgyem and, rarely, Cleffa (Lv. 17–20); never Swellow or Misdreavus.
-  - [ ] At night (19:00–06:00), it gives Clefairy, Misdreavus, Elgyem, Jigglypuff and, rarely, Cleffa (Lv. 17–20); never Wingull or Swellow.
+  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Clefairy and Elgyem (Lv. 17–20); never Cleffa, Swellow or Misdreavus.
+  - [ ] At night (19:00–06:00), it gives Clefairy, Misdreavus, Elgyem and Jigglypuff (Lv. 17–20); never Cleffa, Wingull or Swellow.
   - [ ] Surfing and fishing on Route 115 are the same by day and at night.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night).
 
@@ -156,7 +157,7 @@ fixed and retested.
 
 - [ ] **Deep Petalburg Woods night table** — in-game testing pending (play between 19:00 and 06:00 by the game clock).
   - [ ] At night, the tall grass gives Spinarak, Phantump, Venipede, Pumpkaboo and Carnivine (Lv. 13–16), never Beedrill; Phantump, Pumpkaboo and Carnivine never appear by day.
-  - [ ] By day the table is unchanged (Venipede, Spinarak, Beedrill); fishing in the pond is the same by day and at night.
+  - [ ] By day the table is Venipede, Spinarak, Beedrill and Tangela; fishing in the pond is the same by day and at night.
   - [ ] The DexNav and the Pokédex area screen show the new species in Deep Petalburg Woods at night.
 
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
@@ -239,7 +240,7 @@ fixed and retested.
   - [ ] The Rustboro rival (south exit, after Roxanne) has Wingull 16, Lotad or Slugma 16 and the evolved starter at 18.
 
 - [ ] **Rustboro City layout update and urban encounters** — in-game testing pending.
-  - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish and Meowth (Lv. 7–9), day and night.
+  - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish, Meowth and Skitty (Lv. 7–9), day and night.
   - [ ] Cutter's house (door at (10, 38)) and the south-west flat (door at (9, 51)) can be entered, and leaving them puts the player outside the right door.
   - [ ] The boy (11, 41) and the little boy and girl (23, 49), (24, 49) can be talked to.
   - [ ] The robbery, rival and Scott scenes still play correctly; stepping on the rival trigger at (12, 53) or (13, 53), the rival walks along row 52 (not through the flat) and faces the player.
@@ -578,6 +579,5 @@ fixed and retested.
   - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Corphish and Carvanha, Lv. 13).
   - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
   - [ ] The opening then leads to Deep Petalburg Woods.
-  - [ ] Combee appears in the Petalburg Woods grass (about 3 in 10 encounters, Lv. 5–6); Silcoon and Cascoon are rarer than before.
 
 - [ ] **Miracle Seed girl text** (Petalburg Woods) — talking to her before beating Roxanne: she praises the player's Pokémon instead of mentioning the Rustboro Gym Badge, then gives the Miracle Seed once.
