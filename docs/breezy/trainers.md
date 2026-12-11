@@ -356,22 +356,37 @@ Vanilla rematches: Linoone @ Nugget only, Lv. 27, 30, 33 and 36.
   exit. Twins sprite and music, double battle, AI "Basic Trainer" (was
   "Check Bad Move"), no held items. Four Pokémon (Volbeat and Illumise
   added, one more for each twin; another matching pair).
+- **Twins rebalanced (2026-12-11)**: the battle was too hard in testing
+  (paralysis from Nuzzle, Thunder Wave and two Sparks on the first turn,
+  Helping Hand boosting Spark, Volbeat's Double Team). Plusle and Minun
+  Lv. 8 → 7 with a neutral nature, Illumise Lv. 8 → 7, IVs 10 → 8 (the
+  Petalburg Woods value). Only Plusle has Spark and only Minun
+  paralyzes (Nuzzle); Thunder Wave and Double Team removed. Volbeat stays
+  Lv. 8 to keep Confuse Ray. Plus and Minus only boost special moves,
+  and none of their moves are special, so the abilities have no effect
+  here. AI unchanged.
 
 | Pokémon | Level | Ability | IVs | Nature | Moves |
 |---|---|---|---|---|---|
-| Plusle | 8 | Plus | 10 in every stat | — | Spark, Nuzzle, Helping Hand, Quick Attack |
-| Minun | 8 | Minus | 10 in every stat | — | Spark, Thunder Wave, Helping Hand, Quick Attack |
-| Volbeat | 8 | Swarm | 10 in every stat | Bold | Tackle, Double Team, Confuse Ray |
-| Illumise | 8 | Tinted Lens | 10 in every stat | Calm | Tackle, Play Nice, Sweet Scent |
+| Plusle | 7 | Plus | 8 in every stat | Hardy | Spark, Quick Attack, Growl, Helping Hand |
+| Minun | 7 | Minus | 8 in every stat | Hardy | Nuzzle, Quick Attack, Play Nice, Helping Hand |
+| Volbeat | 8 | Swarm | 8 in every stat | Bold | Tackle, Confuse Ray |
+| Illumise | 7 | Tinted Lens | 8 in every stat | Calm | Tackle, Play Nice, Sweet Scent |
+
+Previous team (until 2026-12-11): Plusle Lv. 8 (Spark, Nuzzle, Helping
+Hand, Quick Attack; no nature set), Minun Lv. 8 (Spark, Thunder Wave,
+Helping Hand, Quick Attack; no nature set), Volbeat Lv. 8 (Tackle,
+Double Team, Confuse Ray), Illumise Lv. 8 (Tackle, Play Nice, Sweet
+Scent), all with IVs 10.
 
 - Species come from the surrounding areas: Oddish (Route 104, Rustboro
   Pond), Skitty (Rustboro Pond), Plusle and Minun (Route 101); Volbeat
   and Illumise are not found in the wild nearby.
 - All moves are level-up moves at or below the Pokémon's level
   (Hazel's Oddish and Skitty: see above; Plusle and Minun: Nuzzle 1,
-  Quick Attack 1, Thunder Wave 1, Helping Hand 4, Spark 7; Volbeat:
-  Tackle 1, Double Team 5, Confuse Ray 8; Illumise: Tackle 1, Play
-  Nice 1, Sweet Scent 5).
+  Quick Attack 1, Play Nice 1, Growl 1, Helping Hand 4, Spark 7;
+  Volbeat: Tackle 1, Confuse Ray 8; Illumise: Tackle 1, Play Nice 1,
+  Sweet Scent 5).
 - Tia & Nia's levels sit between the other Petalburg Woods trainers
   (Lv. 7–9) and Roxanne (Lv. 12–13 when they were set; her team is now
   Lv. 15–18); Hazel comes after Roxanne (see above). Not registered for

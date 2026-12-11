@@ -18440,35 +18440,36 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Plusle
-Level: 8
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Plus
+Hardy Nature
 - Spark
-- Nuzzle
-- Helping Hand
 - Quick Attack
+- Growl
+- Helping Hand
 
 Minun
-Level: 8
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Minus
-- Spark
-- Thunder Wave
-- Helping Hand
+Hardy Nature
+- Nuzzle
 - Quick Attack
+- Play Nice
+- Helping Hand
 
 Volbeat
 Level: 8
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Swarm
 Bold Nature
 - Tackle
-- Double Team
 - Confuse Ray
 
 Illumise
-Level: 8
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Level: 7
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ability: Tinted Lens
 Calm Nature
 - Tackle

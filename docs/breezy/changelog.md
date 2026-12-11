@@ -14,6 +14,13 @@ Each entry includes:
 
 ## 2026-12-11
 
+### Trainers — Modified (Twins Tia & Nia, Petalburg Woods)
+
+- Rebalanced after testing found the battle too hard: Plusle and Minun
+  Lv. 8 → 7, Illumise Lv. 8 → 7, IVs 10 → 8; Minun loses Spark and
+  Thunder Wave, Plusle loses Nuzzle, Volbeat loses Double Team (see
+  `trainers.md`).
+
 ### Trainers, World — Modified (Route 115)
 
 - Route 115: the remaining former Secret Base spots replaced (Porymap,
