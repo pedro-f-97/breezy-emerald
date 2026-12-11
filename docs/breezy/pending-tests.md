@@ -60,6 +60,7 @@ fixed and retested.
 
 - [ ] **Route 102 and Route 104 trainers** — tested in-game (2026-12-10) except the rematches, which need five badges.
   - [ ] Route 102 after the rule review: Calvin has Lillipup 5 and Zigzagoon 6 (no Poochyena); Allen's Meowth has Pickup; natures and IVs match the world viewer.
+  - [ ] Route 104 after the rule review: Cindy's Ducklett holds Mystic Water (its Water Gun hits harder than expected) and her Zigzagoon still holds the Nugget; Billy's and Darian's natures and IVs match the world viewer.
   - [ ] Later (five badges): Calvin's and Cindy's rematches show the new teams.
 
 - [ ] **Norman's Gym as the second Gym** — in-game testing pending.

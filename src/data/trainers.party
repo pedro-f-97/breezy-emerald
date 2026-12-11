@@ -2237,13 +2237,12 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / HP Aware
 
-Ducklett
+Ducklett @ Mystic Water
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 8 HP / 7 Atk / 8 Def / 10 SpA / 7 SpD / 9 Spe
 Ability: Keen Eye
 Modest Nature
 - Water Gun
@@ -2251,7 +2250,7 @@ Modest Nature
 
 Zigzagoon @ Nugget
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 10 Atk / 7 Def / 7 SpA / 8 SpD / 10 Spe
 Ability: Pickup
 Jolly Nature
 - Tackle
@@ -6711,17 +6710,17 @@ AI: Basic Trainer / HP Aware
 
 Surskit
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 3 HP / 5 Atk / 2 Def / 6 SpA / 4 SpD / 3 Spe
 Ability: Swift Swim
-Timid Nature
+Bashful Nature
 - Water Gun
 - Quick Attack
 
 Sewaddle
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 2 Atk / 6 Def / 3 SpA / 4 SpD / 2 Spe
 Ability: Swarm
-Adamant Nature
+Quiet Nature
 - Tackle
 - String Shot
 - Bug Bite
@@ -14397,7 +14396,7 @@ AI: Basic Trainer / HP Aware
 
 Krabby
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 6 HP / 8 Atk / 5 Def / 4 SpA / 7 SpD / 4 Spe
 Ability: Hyper Cutter
 Adamant Nature
 - Water Gun
@@ -14406,7 +14405,7 @@ Adamant Nature
 
 Skrelp
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 4 Atk / 7 Def / 8 SpA / 6 SpD / 5 Spe
 Ability: Poison Point
 Modest Nature
 - Tackle
