@@ -78,6 +78,7 @@ bool32 TryFindHiddenPokemon(void);
 u32 CalculateDexNavShinyRolls(void);
 void IncrementDexNavChain(void);
 bool32 OnStep_DexNavSearch(void);
+bool32 IsDexNavSearchActive(void); // Breezy Emerald
 
 extern enum Species gDexNavSpecies;
 

@@ -970,6 +970,12 @@ bool32 TryStartDexNavSearch(void)
     return InitDexNavSearch(val & DEXNAV_MASK_SPECIES, val >> 14);
 }
 
+// Breezy Emerald: TRUE while a DexNav search is running (used to hold back Match Calls)
+bool32 IsDexNavSearchActive(void)
+{
+    return FlagGet(DN_FLAG_SEARCHING) && sDexNavSearchDataPtr != NULL;
+}
+
 void EndDexNavSearch(void)
 {
     if (!FlagGet(DN_FLAG_SEARCHING) || sDexNavSearchDataPtr == NULL)

@@ -95,7 +95,7 @@ a new one. Details live in the other documents; history lives in git.
 ## Overworld and Interface
 
 - DexNav without search levels, with relaxed search rules and the
-  species' EV yield.
+  species' EV yield; PokéNav calls and the end of a Repel no longer interrupt a search.
 - HM field moves usable by any party Pokémon that can learn them, and
   used automatically when walking into the obstacle.
 - Rock Climb walls.

@@ -166,6 +166,11 @@ fixed and retested.
   - [ ] Giving a Tauros plays the trade scene; Miltank (MOOMOO, OT DALE) comes at the Tauros's level, holding Moomoo Milk.
   - [ ] Afterwards he only thanks the player, and the trade cannot be repeated.
 
+- [ ] **No Match Call or Repel message during DexNav searches** — in-game testing pending (the Match Call check needs the PokéNav and registered trainers).
+  - [ ] Walking for a long time during DexNav searches never brings a Match Call while the search is running.
+  - [ ] Calls still come normally when no search is running, and after a search ends.
+  - [ ] With a Repel about to wear off, a DexNav search is never interrupted by the "wore off" message; the message comes after the search ends, and the Repel still blocks weaker wild Pokémon until then.
+
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).

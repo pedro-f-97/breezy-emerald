@@ -120,6 +120,9 @@ Systems written or changed for the project, with their main code.
   duplicate a known move (`GetRandomEggMove()`); the EV yield replaces the
   search level box (`src/dexnav.c`, label in
   `graphics/dexnav/gui_tiles.png`); R in the GUI unregisters a species.
+  No Match Call starts during a search (`IsDexNavSearchActive()` in
+  `TryStartMatchCall()`), and Repel and Lure steps pause
+  (`UpdateRepelCounter()`), so neither can interrupt it.
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
 - **Time-of-Day Wild Encounters**: two periods (`GetEncounterPeriod`,

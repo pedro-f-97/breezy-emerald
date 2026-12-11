@@ -5,6 +5,7 @@
 #include "bg.h"
 #include "birch_pc.h"
 #include "data.h"
+#include "dexnav.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
@@ -1157,6 +1158,10 @@ static u32 GetActiveMatchCallTrainerId(u32 activeMatchCallId)
 */
 bool32 TryStartMatchCall(void)
 {
+    // Breezy Emerald: no Match Call during a DexNav search, so it cannot interrupt it
+    if (IsDexNavSearchActive())
+        return FALSE;
+
     if (FlagGet(FLAG_HAS_MATCH_CALL)
         && UpdateMatchCallStepCounter()
         && UpdateMatchCallMinutesCounter()

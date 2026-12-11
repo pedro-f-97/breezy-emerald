@@ -2,6 +2,7 @@
 #include "battle_setup.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
+#include "dexnav.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "fieldmap.h"
@@ -1122,6 +1123,10 @@ bool8 UpdateRepelCounter(void)
     if (InBattlePike() || CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
         return FALSE;
     if (InUnionRoom() == TRUE)
+        return FALSE;
+    // Breezy Emerald: Repel and Lure steps pause during a DexNav search, so the
+    // "wore off" message cannot interrupt it
+    if (IsDexNavSearchActive())
         return FALSE;
 
     if (steps != 0)
