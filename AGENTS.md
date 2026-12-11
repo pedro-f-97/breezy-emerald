@@ -1,132 +1,79 @@
-
 # Breezy Emerald — Project Instructions
 
-## Project overview
-Breezy Emerald is a Pokémon Emerald ROM hack built on pokeemerald-expansion.
+Breezy Emerald is a Pokémon Emerald ROM hack built on pokeemerald-expansion:
+a modern, challenging and polished reimagining of the original Hoenn
+adventure. These instructions apply to anyone working on the repository,
+people and coding agents alike.
 
-The project aims to create a modern, challenging and polished reimagining of the original Hoenn adventure.
+## Design principles
 
-## Core design principles
+- Preserve Hoenn's identity, geography, cities and atmosphere; routes, wild
+  encounters, trainers, progression, story and characters may be redesigned.
+- Official Pokémon and forms only: no fakemon, invented types or arbitrary
+  stat changes.
+- Pokédex scope: Generations I–VI. Only the available Pokémon are limited;
+  moves, abilities and mechanics stay up to date.
+- Difficulty somewhat above the base game, created through teams, movesets,
+  abilities, held items and AI, not through high levels, grinding or
+  restrictive team requirements.
+- No Z-Moves, Dynamax or Terastallization. Mega Evolution and Primal
+  Reversion only for legendary, sub-legendary and mythical Pokémon.
+- The current direction, status and open decisions of every feature are in
+  `docs/breezy/roadmap.md`.
 
-- Preserve Hoenn's identity, geography, cities and overall atmosphere.
-- Substantially redesign routes, wild encounters, trainers and progression.
-- Use only official Pokémon and official forms.
-- No fakemon, invented types or arbitrary Pokémon stat changes.
-- Pokédex scope: Generations I–VI. Only the available Pokémon are limited; moves, abilities and mechanics stay up to date.
-- Difficulty should be somewhat higher than the base game.
-- Create difficulty through intelligent teams, movesets, abilities, held items and AI.
-- Avoid excessive levels, grinding and restrictive team requirements.
-- The story and characters may be rewritten (e.g. a story set some years after the original, new characters, removed teams), as long as Hoenn's identity is preserved.
+## Working on the project
 
-## Documentation requirements
+- Read the relevant code and documentation first; never assume a feature
+  exists without checking the source.
+- Before changing anything, explain the change briefly and its side effects.
+- Ask before any decision that affects game design or gameplay
+  configuration. Do not invent requirements or change the scope silently.
+- Reuse pokeemerald-expansion systems; do not duplicate what exists.
+- Small, focused changes, one logical change at a time; no unnecessary
+  refactoring; follow the existing conventions.
+- Do not edit generated files unless necessary.
+- Build (`make -j$(nproc)`) after meaningful changes and fix regressions
+  before continuing.
 
-Documentation is a core part of Breezy Emerald, not an optional task.
+## Documentation
 
-Every gameplay, content or world change must be documented in the same task as its implementation.
+Documentation is part of every change: update it in the same task as the
+implementation, and keep it consistent with the code. Files and their
+contents are listed in `docs/breezy/README.md`.
 
-### Documentation structure
+- Document only what differs from base Emerald and pokeemerald-expansion.
+- Record exact locations, conditions and exceptions: for encounters the
+  species, map, method and conditions; for evolutions the old and new
+  method; for trainers the map, identity, team, levels and battle settings;
+  for moves the properties, availability and learnset changes.
+- Mark status clearly (Planned, In Progress, Implemented – Untested,
+  Implemented – Validated, Deferred; see `roadmap.md`) and update
+  `roadmap.md` when a status changes. Never claim something is
+  implemented or tested when it is not, and never invent missing
+  information: mark unknown details as unverified.
+- Add an entry to `changelog.md` for significant changes, and a checklist to
+  `pending-tests.md` for anything that needs in-game testing.
+- If the change affects wild encounters, items, TMs, gifts, trades, shops,
+  other Pokémon or item sources, or trainers, regenerate the world viewer
+  (`python3 tools/breezy/world_viewer/generate.py`) and republish it, as
+  described in `tools/breezy/world_viewer/README.md`.
 
-Organize documentation under `docs/breezy/`:
+## Language
 
-- `docs/breezy/pokemon.md` — Pokémon locations, encounter conditions and evolution methods.
-- `docs/breezy/trainers.md` — Added or modified trainers, locations, teams, levels and strategies.
-- `docs/breezy/moves.md` — Added or modified moves, effects, learnsets and TM locations.
-- `docs/breezy/gameplay.md` — Gameplay mechanics, systems and configuration changes.
-- `docs/breezy/world.md` — Maps, routes, progression, events and world changes.
-- `docs/breezy/changelog.md` — Chronological record of significant project changes.
-- `docs/breezy/roadmap.md` — Planned, in-progress, completed and tested features.
-- `docs/breezy/pending-tests.md` — Implemented features awaiting in-game testing, with test checklists.
+All repository content is in English: code, comments, identifiers, file
+names, documentation and commit messages.
 
-### Documentation standards
+## Git
 
-- Record exact locations, conditions, requirements and relevant exceptions.
-- Document both additions and modifications to existing content.
-- When changing Pokémon encounters, record the species, location, encounter method and relevant conditions.
-- When changing evolutions, record the original and new evolution methods.
-- When adding or modifying trainers, record their map, identity, team, levels and relevant battle settings.
-- When adding or modifying moves, record their properties and any changes to availability or learnsets.
-- Distinguish clearly between implemented, tested and planned content.
-- Never invent missing information. Mark unknown or unverified details explicitly.
-- Keep documentation consistent with the actual game implementation.
-
-### Development workflow
-
-For every relevant change:
-
-1. Inspect the existing implementation and documentation.
-2. Implement the change.
-3. Update all affected documentation.
-4. Verify that the documentation matches the code.
-5. Update the changelog when appropriate.
-6. If the change affects wild encounters, items, TMs, gift Pokémon,
-   trades, shops or other sources of Pokémon and items in the world,
-   regenerate the world viewer (`python3 tools/breezy/world_viewer/generate.py`)
-   and republish it, as described in `tools/breezy/world_viewer/README.md`.
-
-Documentation must never claim that a feature or change is implemented unless it has actually been implemented.
-
-## Project language
-
-- All repository content must be written in English.
-- This includes documentation, code comments, identifiers, filenames, commit messages and internal project text.
-- All documentation under `docs/breezy/` must be written in English.
-
-## Gameplay mechanics
-
-Target features:
-
-- Physical/special split.
-- Fairy type.
-- Latest moves and abilities (provided by pokeemerald-expansion).
-- Hidden Abilities.
-- IVs, EVs and natures.
-- DexNav.
-- Reusable TMs.
-- Reduced HM restrictions.
-
-Mega Evolution and Primal Reversion are restricted to legendary Pokémon. Until they are implemented, they remain unavailable.
-
-Do not introduce Z-Moves, Dynamax or Terastallization.
-
-## Development rules
-
-- Understand the existing code before modifying it.
-- Prefer small, focused changes.
-- Avoid unnecessary refactoring.
-- Follow the existing project's coding conventions.
-- Reuse existing pokeemerald-expansion systems whenever possible.
-- Do not duplicate functionality that already exists.
-- Do not modify generated files unless explicitly necessary.
-- Do not change gameplay configuration without explicit approval.
-- Never assume a feature exists: verify it in the source code.
-
-## Agent workflow
-
-Before making changes:
-
-1. Inspect the relevant files and existing implementation.
-2. Explain the proposed changes briefly.
-3. Identify potential side effects.
-
-When implementing:
-
-1. Make one logical change at a time.
-2. Keep changes easy to review.
-3. Build the project after meaningful changes.
-4. Fix regressions before proceeding.
-
-## Git commits
-
-- Commit messages always in English.
-- Format `type: short description`, imperative (add, fix, update...), no trailing period.
-- Allowed types: feat, fix, docs, refactor, chore, style. Do not use `test` or invent other types.
-- Never use `git add -A` or `git add .`; add each file individually.
+- Main development branch: `breezy-emerald`.
+- Commit messages: `type: short description`, imperative mood (add, fix,
+  update…), no trailing period. Types: feat, fix, docs, refactor, chore,
+  style; do not use `test` or invent others.
+- Add files one by one; never `git add -A` or `git add .`.
 - One commit per logical change; do not mix unrelated changes.
-- Before committing, show `git diff --staged` and wait for confirmation.
-- Never commit or push changes without explicit approval.
-
-## Communication
-
-- Explain technical decisions clearly and concisely.
-- Ask before making decisions that affect game design.
-- Do not invent requirements or silently change project scope.
+- Show `git diff --staged` and wait for explicit approval before committing
+  or pushing.
+- Never force-push or rewrite history. If a push is rejected, fetch and
+  merge (`git fetch origin breezy-emerald && git merge --no-edit FETCH_HEAD`)
+  and ask before pushing again.
+- Do not open pull requests unless asked.

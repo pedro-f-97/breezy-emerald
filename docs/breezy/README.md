@@ -1,6 +1,6 @@
 # Breezy Emerald — Documentation
 
-This directory contains all project documentation for Breezy Emerald. The parent `docs/` directory belongs to pokeemerald-expansion and should not be modified.
+This directory contains all project documentation for Breezy Emerald. The parent `docs/` directory belongs to pokeemerald-expansion and should not be modified. Documentation rules are in the repository's `AGENTS.md`.
 
 ## Structure
 
@@ -45,14 +45,3 @@ Third-party resources used by Breezy Emerald, besides pokeemerald-expansion
   `Kasenn/pokeemerald-expansion-kasen`, branch `battle-dns`) — code for the
   day/night tint in battles, ported to expansion 1.18 with small fixes. See
   "Day/night tint in battles" in `gameplay.md`.
-
-## Standards
-
-- All documentation in English.
-- Document only actual changes relative to base Emerald.
-- Never invent information. Mark unknown or unverified details explicitly.
-- Distinguish implemented, tested, and planned content clearly.
-- Keep documentation consistent with the actual game implementation.
-- Update documentation in the same task as the implementation.
-- Update `changelog.md` for significant changes.
-- Update `roadmap.md` when feature status changes.
