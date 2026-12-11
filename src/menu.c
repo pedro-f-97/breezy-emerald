@@ -393,7 +393,7 @@ void DisplayYesNoMenuWithDefault(u8 initialCursorPos)
 u8 AddStartMenuWindow(u8 numActions)
 {
     if (sStartMenuWindowId == WINDOW_NONE)
-        sStartMenuWindowId = AddWindowParameterized(0, 22, 1, 7, (numActions * 2) + 2, 15, 0x139);
+        sStartMenuWindowId = AddWindowParameterized(0, 22, 1, 7, START_MENU_HEIGHT_TILES(numActions), 15, 0x139);
     return sStartMenuWindowId;
 }
 
@@ -1300,7 +1300,7 @@ u8 InitMenuInUpperLeftCorner(u8 windowId, u8 itemCount, u8 initialCursorPos, boo
     sMenu.minCursorPos = 0;
     sMenu.maxCursorPos = itemCount - 1;
     sMenu.windowId = windowId;
-    sMenu.fontId = FONT_NORMAL;
+    sMenu.fontId = MENU_FONT;
     sMenu.optionHeight = 16;
     sMenu.APressMuted = APressMuted;
 
@@ -1325,7 +1325,7 @@ void PrintMenuTable(u8 windowId, u8 itemCount, const struct MenuAction *menuActi
     u32 i;
 
     for (i = 0; i < itemCount; i++)
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, menuActions[i].text, 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
+        AddTextPrinterParameterized(windowId, MENU_FONT, menuActions[i].text, 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
 
     CopyWindowToVram(windowId, COPYWIN_GFX);
 }
@@ -1337,11 +1337,11 @@ void PrintMenuActionTextsInUpperLeftCorner(u8 windowId, u8 itemCount, const stru
 
     printer.type = WINDOW_TEXT_PRINTER;
     printer.windowId = windowId;
-    printer.fontId = FONT_NORMAL;
-    printer.color.foreground = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_FOREGROUND);
-    printer.color.background = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_BACKGROUND);
-    printer.color.shadow = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_SHADOW);
-    printer.color.accent = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_ACCENT);
+    printer.fontId = MENU_FONT;
+    printer.color.foreground = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_FOREGROUND);
+    printer.color.background = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_BACKGROUND);
+    printer.color.shadow = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_SHADOW);
+    printer.color.accent = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_ACCENT);
     printer.letterSpacing = 0;
     printer.lineSpacing = 0;
     printer.x = 8;
@@ -1368,17 +1368,18 @@ void CreateYesNoMenu(const struct WindowTemplate *window, u16 baseTileNum, u8 pa
     printer.currentChar = gText_YesNo;
     printer.type = WINDOW_TEXT_PRINTER;
     printer.windowId = sYesNoWindowId;
-    printer.fontId = FONT_NORMAL;
+    printer.fontId = MENU_FONT;
     printer.x = 8;
     printer.y = 1;
     printer.currentX = printer.x;
     printer.currentY = printer.y;
-    printer.color.foreground = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_FOREGROUND);
-    printer.color.background = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_BACKGROUND);
-    printer.color.shadow = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_SHADOW);
-    printer.color.accent = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_ACCENT);
+    printer.color.foreground = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_FOREGROUND);
+    printer.color.background = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_BACKGROUND);
+    printer.color.shadow = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_SHADOW);
+    printer.color.accent = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_ACCENT);
     printer.letterSpacing = 0;
-    printer.lineSpacing = 0;
+    // Keep NO on the second 16-pixel row with the shorter font.
+    printer.lineSpacing = 16 - GetFontAttribute(MENU_FONT, FONTATTR_MAX_LETTER_HEIGHT);
 
     AddTextPrinter(&printer, TEXT_SKIP_DRAW, NULL);
     InitMenuInUpperLeftCornerNormal(sYesNoWindowId, 2, initialCursorPos);
@@ -1391,7 +1392,7 @@ void PrintMenuGridTable(u8 windowId, u8 optionWidth, u8 columns, u8 rows, const 
     for (i = 0; i < rows; i++)
     {
         for (j = 0; j < columns; j++)
-            AddTextPrinterParameterized(windowId, FONT_NORMAL, menuActions[(i * columns) + j].text, (optionWidth * j) + 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
+            AddTextPrinterParameterized(windowId, MENU_FONT, menuActions[(i * columns) + j].text, (optionWidth * j) + 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
     }
     CopyWindowToVram(windowId, COPYWIN_GFX);
 }
@@ -1437,7 +1438,7 @@ u8 InitMenuActionGrid(u8 windowId, u8 optionWidth, u8 columns, u8 rows, u8 initi
     sMenu.minCursorPos = 0;
     sMenu.maxCursorPos = (columns * rows) - 1;
     sMenu.windowId = windowId;
-    sMenu.fontId = FONT_NORMAL;
+    sMenu.fontId = MENU_FONT;
     sMenu.optionWidth = optionWidth;
     sMenu.optionHeight = 16;
     sMenu.columns = columns;

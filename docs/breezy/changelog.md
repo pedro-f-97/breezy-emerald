@@ -14,6 +14,15 @@ Each entry includes:
 
 ## 2026-12-10
 
+### Gameplay — Modified (smaller menu font)
+
+- Small option menus (START menu, YES/NO, script multichoices, party and
+  Bag action menus, PC, shop and other option menus) use `FONT_SHORT`
+  instead of `FONT_NORMAL` (the Bag action menus `FONT_SHORT_NARROW`
+  instead of `FONT_NARROW`). The START menu also uses 14-pixel rows, so
+  with every option unlocked it no longer goes off the bottom of the
+  screen. See "Smaller menu font" in `gameplay.md`.
+
 ### Gameplay — Modified (type icons in battle)
 
 - `B_SHOW_TYPES` set to `SHOW_TYPES_SEEN`: while choosing a move, type

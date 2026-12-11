@@ -34,6 +34,7 @@ Status values follow the definitions in `roadmap.md`.
 | Quick Pokémon Center Healing | Talking to the nurse heals at once: no question, healing animation kept, one short message | Implemented – Validated |
 | Single Bike with Two Modes | Rydel gives one BIKE with a Mach mode and an Acro mode; L switches modes while riding (also with L=A); the last mode is remembered | Implemented – Untested |
 | Continue Screen | With a saved game, the main menu shows a new screen: player mugshot, name, Pokédex and badge counts, saved location, play time and party icons, with CONTINUE, NEW GAME and OPTION buttons (no Mystery Gift / Mystery Events). Graphics by Mudskip | Implemented – Validated |
+| Smaller Menu Font | Small option menus (START menu, YES/NO, script multichoices, party and Bag action menus, PC, shop and other option menus) use a slightly shorter font; the START menu also has closer rows, so the whole menu fits on screen | Implemented – Untested |
 | Registered Item List | Up to 10 key items can be registered; SELECT uses the only one or opens a list of them, SELECT + L and SELECT + R use the two items given a shortcut in that list | Implemented – Untested |
 | Running Indoors | Running is allowed on every map, indoors included (`OW_RUNNING_INDOORS = GEN_LATEST`, expansion default) | Implemented – Validated |
 | Auto-Run Option | AUTO-RUN option in the Options menu (replaces SOUND, sound always stereo): run without holding B, hold B to walk | Implemented – Validated |
@@ -347,6 +348,44 @@ is actually being developed or modified.
   - The `SwapRegisteredBike` special now swaps the Mach and Acro Bikes in
     the list and the shortcuts (not used by any script).
 
+- **Smaller menu font** (Implemented – Untested): small option menus use
+  `MENU_FONT` (`FONT_SHORT`, 14 pixels tall; was `FONT_NORMAL`, 16) and the
+  Bag action menus use `MENU_FONT_NARROW` (`FONT_SHORT_NARROW`; was
+  `FONT_NARROW`). Both constants are in `include/menu.h`. Letter widths are
+  the same, so window widths do not change.
+  - **START menu**: with the Pokédex, DexNav, Pokémon, PokéNav and the five
+    fixed options (nine rows, ten in a debug build), the 16-pixel rows made
+    the window 20 tiles tall below its top at tile row 1, so its bottom edge
+    was off screen. Its rows are now 14 pixels (`START_MENU_ROW_HEIGHT`);
+    the window is `(rows × 14 + 4) / 8` tiles tall, rounded up, with the
+    text centred vertically: nine rows fit in 17 tiles, ten in 18 (the
+    frame ends on the last screen row). `AddStartMenuWindow()`
+    (`src/menu.c`), `PrintStartMenuActions()` and `InitStartMenuStep()`
+    (`src/start_menu.c`). The PLAYER option is printed like the others (it
+    used `PrintPlayerNameOnWindow()`, which always uses `FONT_NORMAL`).
+  - **Other menus keep their 16-pixel rows** and window sizes; only the
+    font changes. Shared helpers in `src/menu.c`: `CreateYesNoMenu()` (YES/NO
+    boxes; a line spacing of 2 keeps NO on the second row),
+    `PrintMenuTable()`, `PrintMenuActionTextsInUpperLeftCorner()`,
+    `PrintMenuGridTable()`, and the cursor of `InitMenuInUpperLeftCorner()`
+    and `InitMenuActionGrid()`. These cover the script multichoices, the
+    Poké Mart menu, the player's PC, the Pokémon Storage System menus, the
+    Pokéblock case, the decoration menu, the trade menu, the Secret Base
+    registry and the gender menu.
+  - Menus that print their options themselves were changed too: script
+    multichoices with scrolling (`sScriptableListMenuTemplate`, 2 pixels of
+    padding to keep 16-pixel rows), the PC choice, the S.S. Tidal
+    destinations, the forced START menu and the Seagallop destinations
+    (`src/script_menu.c`); the party menu action list and move list
+    (`src/party_menu.c`); the Bag and Battle Pyramid Bag action menus; the
+    registered item list (`src/registered_items.c`, 2 pixels of padding);
+    the decoration category menu; the Trader, Storyteller and Apprentice
+    menus; the Union Room chat YES/NO; and the Bring X Pick Y menu
+    (`src/bxpy_interface.c`, line spacing 2).
+  - Not changed: message boxes and dialogue, big list screens (Bag item
+    lists, PC item lists, Move Reminder), the Options menu, the Safari Zone,
+    Battle Pyramid and save info windows next to the START menu, and the
+    FRLG-only intro menus (`src/oak_speech.c`).
 - **Continue screen** (Implemented – Validated): new main menu screen
   for a saved game (`src/continue_menu.c`, `include/continue_menu.h`,
   graphics in `graphics/continue_menu/`). Original implementation for

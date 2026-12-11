@@ -245,6 +245,16 @@ check is ❌, keep the feature in this list until it is fixed and retested.
   - ✅ Transform, form changes (e.g. Castform) and moves that show an extra Pokémon sprite keep the tint; Transform's pink tint still shows.
   - ✅ In the morning and evening, and while the tint changes between periods, the sprites are tinted with a sensible strength (no too-light or too-dark sprites compared with the background).
   - ✅ Double battles at night: all four Pokémon and both healthboxes look right.
+- [ ] **Smaller menu font** — in-game testing pending.
+  - [ ] START menu: with every option unlocked (Pokédex, DexNav, Pokémon, Bag, PokéNav, Player, Save, Option, Exit), the whole menu and its frame are on screen; in a debug build the DEBUG option fits too; the text is centred in the window and the player's name shows on the PLAYER option.
+  - [ ] START menu: early in the game (fewer options) the menu is shorter and looks right; returning to it after Save, the Bag or the Options menu redraws it correctly; the Safari Zone and Battle Pyramid menus look right.
+  - [ ] YES/NO boxes (e.g. when saving, or an NPC question): both options use the smaller font, NO is on the second row and the cursor points at each option.
+  - [ ] Script multichoices (e.g. the Poké Mart BUY/SELL/QUIT, a PC's choice of PC, the PC menu) and a scrolling multichoice: smaller font, cursor aligned, no leftovers when moving the cursor.
+  - [ ] Party menu: the action list (SUMMARY, SWITCH, ITEM, field moves in their colour) and the move list (e.g. using an Ether) use the smaller font and fit.
+  - [ ] Bag: the action menu (USE, GIVE, TOSS, REGISTER…) in the one-column and the grid layout uses the smaller narrow font and fits.
+  - [ ] Registered item list (SELECT): smaller font, 16-pixel rows, L/R markers aligned, scrolling and reordering still work.
+  - [ ] Pokémon Storage System and the player's PC menus, the decoration menus, the Bring X Pick Y menu and the Storyteller menu: smaller font, cursor aligned.
+  - [ ] Message boxes and dialogue still use the normal font.
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - ✅ The Petalburg City fisherman gives the FISHING ROD; the name and description look right in the Bag.
   - ✅ At level 1, fishing gives only the Old Rod species (e.g. Route 102: Magikarp, Poliwag).

@@ -103,6 +103,17 @@ void ListMenuLoadStdPalAt(u8 palOffset, u8 palId);
 u8 Menu_MoveCursor(s8 cursorDelta);
 u8 Menu_MoveCursorNoWrapAround(s8 cursorDelta);
 void DrawStdWindowFrame(u8 windowId, bool8 copyToVram);
+// Breezy: small option menus (START menu, YES/NO, multichoices, party and
+// Bag action menus, PC and shop menus...) use a slightly shorter font.
+// MENU_FONT_NARROW replaces FONT_NARROW in the Bag action menus.
+#define MENU_FONT              FONT_SHORT
+#define MENU_FONT_NARROW       FONT_SHORT_NARROW
+// The START menu also uses 14-pixel rows, so a full menu (up to 10 options
+// with the debug menu) fits on screen; other menus keep 16-pixel rows.
+#define START_MENU_ROW_HEIGHT  14
+#define START_MENU_HEIGHT_TILES(numActions) (((numActions) * START_MENU_ROW_HEIGHT + 4 + 7) / 8)
+#define START_MENU_TEXT_TOP(numActions) ((START_MENU_HEIGHT_TILES(numActions) * 8 - (numActions) * START_MENU_ROW_HEIGHT) / 2)
+
 u8 AddStartMenuWindow(u8 numActions);
 u8 InitMenuNormal(u8 windowId, u8 fontId, u8 left, u8 top, u8 cursorHeight, u8 numChoices, u8 initialCursorPos);
 void LoadMessageBoxAndFrameGfx(u8 windowId, bool8 copyToVram);

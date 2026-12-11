@@ -1963,17 +1963,18 @@ static void BXPY_CreateMonMenu(void)
 
     printer.type = WINDOW_TEXT_PRINTER;
     printer.windowId = windowId;
-    printer.fontId = FONT_NORMAL;
+    printer.fontId = MENU_FONT;
     printer.x = 8;
     printer.y = 1;
     printer.currentX = printer.x;
     printer.currentY = printer.y;
-    printer.color.foreground = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_FOREGROUND);
-    printer.color.background = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_BACKGROUND);
-    printer.color.shadow = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_SHADOW);
-    printer.color.accent = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_ACCENT);
+    printer.color.foreground = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_FOREGROUND);
+    printer.color.background = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_BACKGROUND);
+    printer.color.shadow = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_SHADOW);
+    printer.color.accent = GetFontAttribute(MENU_FONT, FONTATTR_COLOR_ACCENT);
     printer.letterSpacing = 0;
-    printer.lineSpacing = 0;
+    // Keep 16-pixel rows with the shorter font (the options are one string).
+    printer.lineSpacing = 16 - GetFontAttribute(MENU_FONT, FONTATTR_MAX_LETTER_HEIGHT);
 
     u32 menuCount = (BXPY_HasSelectedEnough()) ? BXPY_MENU_COUNT - 1 : BXPY_MENU_COUNT;
     AddTextPrinter(&printer, TEXT_SKIP_DRAW, NULL);

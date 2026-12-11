@@ -243,7 +243,7 @@ static void PrintShortcutMarker(u8 windowId, u32 id, u8 y)
     else if (itemId == GetRegisteredItemShortcut(REGISTERED_ITEM_SHORTCUT_R))
         marker = sText_ShortcutR;
     if (marker != NULL)
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, marker, sMenu->windowWidth * 8 - 14, y, TEXT_SKIP_DRAW, NULL);
+        AddTextPrinterParameterized(windowId, MENU_FONT, marker, sMenu->windowWidth * 8 - 14, y, TEXT_SKIP_DRAW, NULL);
 }
 
 static void CreateMenuListTask(u16 scrollOffset, u16 selectedRow)
@@ -262,7 +262,9 @@ static void CreateMenuListTask(u16 scrollOffset, u16 selectedRow)
         .cursorShadowPal = 3,
         .lettersSpacing = 1,
         .scrollMultiple = LIST_NO_MULTIPLE_SCROLL,
-        .fontId = FONT_NORMAL,
+        .fontId = MENU_FONT,
+        // Keep 16-pixel rows with the shorter font.
+        .itemVerticalPadding = 2,
     };
     sMenu->listTaskId = ListMenuInit(&gMultiuseListMenuTemplate, scrollOffset, selectedRow);
 }
