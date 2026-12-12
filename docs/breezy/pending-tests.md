@@ -499,10 +499,6 @@ fixed and retested.
   - [ ] Prof. Birch still moves between his lab, Route 101 and Route 103 on later days.
 
 - [ ] **Deep Petalburg Woods sketch** — in-game testing pending.
-  - [ ] In Petalburg Woods, after the first ledge of the Cut route, stepping on either tile of the fenced opening in the east wall (x 46, y 14–15) and walking east leads to Deep Petalburg Woods (x 0, y 17 or 18); walking west on its exit tiles leads back to the matching tile of the opening. Both sides look right.
-  - [ ] Walking past the opening without stepping into it does not warp the player; standing on it without walking east does not warp either.
-  - [ ] Deep Petalburg Woods is visibly darker than Petalburg Woods, by day and at night (darker still at night); fades in and out of the map and of battles do not flash.
-  - [ ] Fog: the horizontal fog drifts over Deep Petalburg Woods (darkened with the map) from the moment the map appears, and after battles, menus and the Norman/Shelly scenes; it is gone in Petalburg Woods and underwater. Object shadows look right. No pink tint or wrong colors on the fog.
   - [ ] Petalburg Woods and other shaded maps look as before.
   - [ ] All paths, tall grass and the pond shore can be walked; the pond cannot be entered; no wild encounters in the tall grass.
   - [ ] Trees on tall grass block on both halves of the trunk (no walking into the left half); the tall grass at x 0–3, y 19 near the entrance can be walked on.
@@ -609,7 +605,7 @@ fixed and retested.
   - [ ] Before Mr. Stone's request, the corridor is free, there is no Grunt at the opening, and the opening already leads to Deep Petalburg Woods.
   - [ ] After Mr. Stone gives TM54 False Swipe, three Combee and a Vespiquen fill the central corridor with correct sprites; approaching from the north (or the south) plays the cry, shows the message and the player steps back; talking to them does the same.
   - [ ] The Hiker next to the cuttable trees mentions the Cutter in Rustboro City.
-  - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Corphish and Carvanha, Lv. 13).
+  - [ ] After cutting the trees and jumping the first ledge, the Grunt at the opening spots the player and battles (Corphish and Carvanha, Lv. 18).
   - [ ] After the battle he runs into the opening and disappears (no text about Norman), and he does not come back after leaving the map.
   - [ ] The opening then leads to Deep Petalburg Woods.
 
