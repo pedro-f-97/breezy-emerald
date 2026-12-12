@@ -116,9 +116,8 @@ Systems written or changed for the project, with their main code.
   (`InitMainMenu()`, `src/main_menu.c`).
 - **Quick Pokémon Center healing**: `Common_EventScript_PkmnCenterNurse`
   (`data/scripts/pkmn_center_nurse.inc`).
-- **DexNav**: given with the Pokédex (`DN_FLAG_DEXNAV_GET`); egg moves never
-  duplicate a known move (`GetRandomEggMove()`); the EV yield replaces the
-  search level box (`src/dexnav.c`, label in
+- **DexNav**: given with the Pokédex (`DN_FLAG_DEXNAV_GET`); the EV yield
+  replaces the search level box (`src/dexnav.c`, label in
   `graphics/dexnav/gui_tiles.png`); R in the GUI unregisters a species.
   No Match Call starts during a search (`IsDexNavSearchActive()` in
   `TryStartMatchCall()`), and Repel and Lure steps pause
@@ -126,11 +125,6 @@ Systems written or changed for the project, with their main code.
 - **Ledge landing check**: the player does not jump a ledge when an
   object stands on the landing tile (`CheckForObjectEventCollision()`,
   `src/field_player_avatar.c`); the player bumps instead.
-- **KO animation counter reset**: `ReshowBattleScreenAfterMenu()`
-  (`src/reshow_battle_screen.c`) sets `battlerKOAnimsRunning` to 0, as
-  the menu reset all tasks; an opponent's KO animation cut short by the
-  party menu otherwise blocked the next `waitanimation` forever
-  (pokeemerald-expansion bug).
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
 - **Time-of-Day Wild Encounters**: two periods (`GetEncounterPeriod`,
@@ -156,6 +150,24 @@ Systems written or changed for the project, with their main code.
   Glimmering Charm, Max Honey, non-Emerald Poké Balls (ball types kept
   with `ITEM_NONE`), Mail and the Mail system, Z, Tera and Dynamax items.
   Item IDs have no gaps (1–869); the held item field is 11 bits.
+
+## Fixed pokeemerald-expansion Bugs
+
+Bugs of pokeemerald-expansion itself, fixed here and not reported to the
+project; both were still in its `master` and `upcoming` branches after
+version 1.18.1.
+
+- **DexNav duplicate egg move**: the egg move given to a DexNav Pokémon
+  could be a move it already knew, so it had the same move twice. Fix:
+  `GetRandomEggMove()` (`src/dexnav.c`) picks only among egg moves the
+  Pokémon does not know, and gives none if there is no such move.
+- **Battle freeze after replacing a fainted Pokémon**: with
+  `B_ANIMATE_MON_AFTER_KO`, the opponent's KO animation raises
+  `battlerKOAnimsRunning`; if the party menu opens before it ends, the menu
+  resets all tasks, the counter never returns to 0 and the next
+  `waitanimation` (the first move of the next turn) waits forever. Fix:
+  `ReshowBattleScreenAfterMenu()` (`src/reshow_battle_screen.c`) sets the
+  counter to 0.
 
 ## Maintenance Rules
 
