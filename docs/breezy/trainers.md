@@ -173,8 +173,10 @@ In story order:
 ### Petalburg Woods
 
 - Hiker Eldon, by the cuttable trees, gives the Cutter hint after the
-  battle.
+  battle. His Dwebble knows Cut, an exception to the TM and HM rule.
 - Twins Tia & Nia are a double battle on every path to the north exit.
+  They are the most optimized team of the area, an exception to the
+  novice rule.
 - Picnicker Hazel and the Grunt at the Deep Petalburg Woods opening are
   in the south-east area, reached only with Cut.
 

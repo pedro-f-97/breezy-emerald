@@ -53,7 +53,7 @@ fixed and retested.
   - [ ] Later (five badges): Jerry's and Karen's rematches show the new teams.
 
 - [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.
-  - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Wurmple 8), Devon scene Grunt (Tentacool 8, Carvanha 9), Eldon (Dwebble 7, Geodude 8), Tia & Nia (Plusle 7, Minun 7, Volbeat 8, Illumise 7; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
+  - [ ] Petalburg Woods: Lyle (Caterpie 7, Weedle 7, Wurmple 8), James (Nincada 8, Combee 8), Devon scene Grunt (Tentacool 8, Carvanha 9), Eldon (Dwebble 7 with Cut, Geodude 8 with an Oran Berry), Tia & Nia (Plusle 7 and Minun 7 with Oran Berries, Volbeat 8, Illumise 7; the double battle sends the next two after the first pair faints), Deep Woods opening Grunt (new moves).
   - [ ] Rustboro Pond: Haley (Lotad 9, Shroomish 10), Winston (Meowth 9, Ponyta 10 @ Nugget), Gina & Mia (Lotad 9, Surskit 9), Ivan (Poliwag 9, Finneon 10).
   - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode).
   - [ ] Later (five badges): James's, Haley's and Winston's rematches show the new teams.

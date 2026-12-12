@@ -235,7 +235,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 8 HP / 6 Atk / 9 Def / 7 SpA / 6 SpD / 8 Spe
 Ability: Clear Body
 Modest Nature
 - Poison Sting
@@ -245,7 +245,7 @@ Modest Nature
 
 Carvanha
 Level: 9
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 7 HP / 9 Atk / 6 Def / 6 SpA / 8 SpD / 9 Spe
 Ability: Rough Skin
 Adamant Nature
 - Aqua Jet
@@ -3413,22 +3413,22 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Dwebble
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 10 Atk / 8 Def / 8 SpA / 9 SpD / 10 Spe
 Ability: Sturdy
-Impish Nature
+Adamant Nature
+- Cut
 - Fury Cutter
 - Sand Attack
 - Withdraw
 
-Geodude
+Geodude @ Oran Berry
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 10 HP / 9 Atk / 10 Def / 8 SpA / 9 SpD / 8 Spe
 Ability: Sturdy
 Adamant Nature
 - Tackle
 - Defense Curl
 - Rock Polish
-- Mud-Slap
 
 === TRAINER_CHAD ===
 Name: CHAD
@@ -11534,7 +11534,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Corphish
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 12 HP / 14 Atk / 11 Def / 10 SpA / 13 SpD / 11 Spe
 Ability: Hyper Cutter
 Adamant Nature
 - Knock Off
@@ -11544,7 +11544,7 @@ Adamant Nature
 
 Carvanha
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 11 HP / 13 Atk / 10 Def / 12 SpA / 10 SpD / 14 Spe
 Ability: Rough Skin
 Adamant Nature
 - Bite
@@ -12523,23 +12523,23 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Caterpie
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 7 Atk / 4 Def / 6 SpA / 8 SpD / 5 Spe
 Ability: Shield Dust
-Adamant Nature
+Naive Nature
 - Tackle
 - String Shot
 
 Weedle
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 6 HP / 4 Atk / 7 Def / 5 SpA / 4 SpD / 8 Spe
 Ability: Shield Dust
-Adamant Nature
+Lonely Nature
 - Poison Sting
 - String Shot
 
 Wurmple
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 8 HP / 6 Atk / 5 Def / 4 SpA / 7 SpD / 6 Spe
 Ability: Shield Dust
 Adamant Nature
 - Tackle
@@ -12633,21 +12633,22 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Nincada
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 7 HP / 9 Atk / 5 Def / 6 SpA / 8 SpD / 6 Spe
 Ability: Compound Eyes
 Adamant Nature
 - Scratch
 - Sand Attack
 - Harden
 
-Wurmple
+Combee
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Shield Dust
-Adamant Nature
-- Tackle
-- Poison Sting
-- String Shot
+IVs: 6 HP / 5 Atk / 8 Def / 9 SpA / 5 SpD / 7 Spe
+Ability: Honey Gather
+Hasty Nature
+- Gust
+- Bug Bite
+- Struggle Bug
+- Sweet Scent
 
 === TRAINER_JAMES_2 ===
 Name: JAMES
@@ -18415,7 +18416,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Oddish
 Level: 17
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 6 Atk / 7 Def / 9 SpA / 6 SpD / 8 Spe
 Ability: Chlorophyll
 - Mega Drain
 - Acid
@@ -18424,7 +18425,7 @@ Ability: Chlorophyll
 
 Skitty
 Level: 18
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 7 HP / 9 Atk / 6 Def / 6 SpA / 8 SpD / 7 Spe
 Ability: Cute Charm
 - Fake Out
 - Disarming Voice
@@ -18440,37 +18441,38 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Plusle
+Plusle @ Oran Berry
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 10 Atk / 8 Def / 7 SpA / 9 SpD / 10 Spe
 Ability: Plus
-Hardy Nature
+Jolly Nature
 - Spark
-- Quick Attack
-- Growl
-- Helping Hand
-
-Minun
-Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
-Ability: Minus
-Hardy Nature
 - Nuzzle
 - Quick Attack
-- Play Nice
+- Helping Hand
+
+Minun @ Oran Berry
+Level: 7
+IVs: 10 HP / 9 Atk / 9 Def / 8 SpA / 7 SpD / 10 Spe
+Ability: Minus
+Adamant Nature
+- Spark
+- Thunder Wave
+- Quick Attack
 - Helping Hand
 
 Volbeat
 Level: 8
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 10 HP / 8 Atk / 9 Def / 7 SpA / 10 SpD / 9 Spe
 Ability: Swarm
 Bold Nature
 - Tackle
+- Double Team
 - Confuse Ray
 
 Illumise
 Level: 7
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 8 HP / 7 Atk / 10 Def / 9 SpA / 10 SpD / 8 Spe
 Ability: Tinted Lens
 Calm Nature
 - Tackle
