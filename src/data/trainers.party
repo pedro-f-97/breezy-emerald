@@ -3575,7 +3575,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 2 HP / 13 Atk / 5 Def / 7 SpA / 1 SpD / 12 Spe
 Ability: Guts
 Adamant Nature
 - Low Sweep
@@ -3585,7 +3585,7 @@ Adamant Nature
 
 Hitmonlee
 Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 0 HP / 12 Atk / 1 Def / 3 SpA / 7 SpD / 11 Spe
 Ability: Limber
 Adamant Nature
 - Brick Break
@@ -3604,9 +3604,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 11 HP / 6 Atk / 6 Def / 6 SpA / 1 SpD / 3 Spe
 Ability: Guts
-Adamant Nature
+Serious Nature
 - Low Sweep
 - Knock Off
 - Revenge
@@ -3614,9 +3614,9 @@ Adamant Nature
 
 Hitmonchan
 Level: 21
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 1 HP / 10 Atk / 4 Def / 1 SpA / 6 SpD / 6 Spe
 Ability: Iron Fist
-Adamant Nature
+Quirky Nature
 - Drain Punch
 - Mach Punch
 - Bullet Punch
@@ -6436,7 +6436,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Lunatone
 Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 1 HP / 4 Atk / 2 Def / 14 SpA / 1 SpD / 12 Spe
 Ability: Levitate
 Modest Nature
 - Psyshock
@@ -6446,7 +6446,7 @@ Modest Nature
 
 Solrock
 Level: 24
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 5 HP / 12 Atk / 6 Def / 1 SpA / 3 SpD / 12 Spe
 Ability: Levitate
 Adamant Nature
 - Zen Headbutt
@@ -8784,9 +8784,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 6 HP / 6 Atk / 5 Def / 3 SpA / 0 SpD / 10 Spe
 Ability: Telepathy
-Naive Nature
+Relaxed Nature
 - Force Palm
 - Psybeam
 - Feint
@@ -8794,9 +8794,9 @@ Naive Nature
 
 Makuhita
 Level: 21
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 6 HP / 11 Atk / 4 Def / 1 SpA / 11 SpD / 6 Spe
 Ability: Thick Fat
-Adamant Nature
+Hasty Nature
 - Arm Thrust
 - Knock Off
 - Fake Out
@@ -10397,9 +10397,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
 Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 9 HP / 11 Atk / 6 Def / 6 SpA / 6 SpD / 4 Spe
 Ability: Immunity
-Jolly Nature
+Mild Nature
 - Slash
 - Metal Claw
 - Quick Attack
@@ -10407,9 +10407,9 @@ Jolly Nature
 
 Seviper
 Level: 21
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 5 HP / 2 Atk / 12 Def / 0 SpA / 4 SpD / 10 Spe
 Ability: Shed Skin
-Naughty Nature
+Gentle Nature
 - Poison Fang
 - Bite
 - Glare
@@ -15284,9 +15284,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
 Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 2 HP / 4 Atk / 2 Def / 4 SpA / 10 SpD / 0 Spe
 Ability: Static
-Timid Nature
+Brave Nature
 - Shock Wave
 - Bite
 - Quick Attack
@@ -15294,9 +15294,9 @@ Timid Nature
 
 Tranquill
 Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 4 HP / 2 Atk / 0 Def / 9 SpA / 1 SpD / 0 Spe
 Ability: Super Luck
-Jolly Nature
+Docile Nature
 - Air Cutter
 - Quick Attack
 - Taunt
@@ -15313,7 +15313,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
 Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 2 HP / 11 Atk / 6 Def / 7 SpA / 3 SpD / 12 Spe
 Ability: Infiltrator
 Jolly Nature
 - Fury Cutter
@@ -15323,7 +15323,7 @@ Jolly Nature
 
 Misdreavus
 Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 0 HP / 6 Atk / 1 Def / 14 SpA / 1 SpD / 12 Spe
 Ability: Levitate
 Timid Nature
 - Hex
@@ -15342,18 +15342,18 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Elgyem
 Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 2 HP / 6 Atk / 2 Def / 11 SpA / 3 SpD / 10 Spe
 Ability: Analytic
-Modest Nature
+Lax Nature
 - Psybeam
 - Confusion
 - Growl
 
 Kadabra
 Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 1 HP / 0 Atk / 4 Def / 0 SpA / 11 SpD / 5 Spe
 Ability: Synchronize
-Timid Nature
+Sassy Nature
 - Psybeam
 - Disable
 - Reflect
@@ -15370,9 +15370,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
 Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 6 HP / 4 Atk / 11 Def / 4 SpA / 6 SpD / 4 Spe
 Ability: Telepathy
-Naive Nature
+Bashful Nature
 - Force Palm
 - Psybeam
 - Feint
@@ -15380,9 +15380,9 @@ Naive Nature
 
 Buneary
 Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 3 HP / 4 Atk / 12 Def / 5 SpA / 5 SpD / 6 Spe
 Ability: Limber
-Jolly Nature
+Lonely Nature
 - Double Kick
 - Quick Attack
 - Pound
@@ -15399,9 +15399,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Spoink
 Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 6 HP / 1 Atk / 12 Def / 5 SpA / 11 SpD / 1 Spe
 Ability: Thick Fat
-Modest Nature
+Impish Nature
 - Psybeam
 - Confusion
 - Psych Up
@@ -15409,9 +15409,9 @@ Modest Nature
 
 Elgyem
 Level: 21
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 5 HP / 5 Atk / 5 Def / 3 SpA / 11 SpD / 10 Spe
 Ability: Analytic
-Modest Nature
+Naive Nature
 - Psybeam
 - Confusion
 - Growl
