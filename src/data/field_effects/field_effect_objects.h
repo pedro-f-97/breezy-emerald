@@ -703,7 +703,8 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_JumpLongGrass = {
 };
 
 static const struct SpriteFrameImage sPicTable_UnusedGrass[] = {
-    overworld_frame(gFieldEffectObjectPic_JumpLongGrass, 2, 2, 6),
+    // Breezy Emerald: copy of JumpLongGrass frame 6 with a transparent background
+    overworld_frame(gFieldEffectObjectPic_ShakingGrassStart, 2, 2, 0),
     overworld_frame(gFieldEffectObjectPic_Unknown17, 2, 2, 0),
     overworld_frame(gFieldEffectObjectPic_Unknown17, 2, 2, 1),
     overworld_frame(gFieldEffectObjectPic_Unknown17, 2, 2, 2),

@@ -311,6 +311,7 @@ const u32 gFieldEffectObjectPic_JumpTallGrass[] = INCGFX_U32("graphics/field_eff
 const u32 gUnusedGrass3[] = INCGFX_U32("graphics/field_effects/pics/unused_grass_3.png", ".4bpp", "-mwidth 2 -mheight 2");
 const u32 gFieldEffectObjectPic_JumpLongGrass[] = INCGFX_U32("graphics/field_effects/pics/jump_long_grass.png", ".4bpp", "-mwidth 2 -mheight 2");
 const u32 gFieldEffectObjectPic_Unknown17[] = INCGFX_U32("graphics/field_effects/pics/unknown_17.png", ".4bpp", "-mwidth 2 -mheight 2");
+const u32 gFieldEffectObjectPic_ShakingGrassStart[] = INCGFX_U32("graphics/field_effects/pics/shaking_grass_start.png", ".4bpp", "-mwidth 2 -mheight 2");
 const u32 gFieldEffectObjectPic_UnusedGrass2[] = INCGFX_U32("graphics/field_effects/pics/unused_grass_2.png", ".4bpp", "-mwidth 2 -mheight 2");
 const u32 gFieldEffectObjectPic_LongGrass[] = INCGFX_U32("graphics/field_effects/pics/long_grass.png", ".4bpp", "-mwidth 2 -mheight 2");
 const u32 gFieldEffectObjectPic_TallGrass[] = INCGFX_U32("graphics/field_effects/pics/tall_grass.png", ".4bpp", "-mwidth 2 -mheight 2");

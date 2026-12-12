@@ -98,6 +98,9 @@ a new one. Details live in the other documents; history lives in git.
 
 - DexNav without search levels, with relaxed search rules and the
   species' EV yield; PokéNav calls and the end of a Repel no longer interrupt a search.
+- The DexNav's shaking grass shows only the grass blades, not a square
+  of ground, so it no longer stands out from the fog in Deep Petalburg
+  Woods.
 - HM field moves usable by any party Pokémon that can learn them, and
   used automatically when walking into the obstacle.
 - Rock Climb walls.
