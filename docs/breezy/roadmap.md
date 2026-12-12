@@ -35,7 +35,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Faster Battle Pauses | Implemented – Untested | `B_WAIT_TIME_MULTIPLIER` 16 → 8 (`gameplay.md`) |
 | Type Icons in Battle | Implemented – Untested | `B_SHOW_TYPES = SHOW_TYPES_SEEN` (`gameplay.md`) |
 | Day/Night Tint in Battles | Implemented – Validated | Ported from Kasen's `battle-dns` (`gameplay.md`) |
-| Battle Palace Style Battles | Implemented – Untested | Scripted battles where Pokémon pick moves by Nature (`gameplay.md`) |
+| Battle Palace Style Battles | Implemented – Validated | Scripted battles where Pokémon pick moves by Nature (`gameplay.md`) |
 | AI Use of Stat-Lowering Moves | Implemented – Untested | No bonus once the stat is already lowered (`gameplay.md`) |
 | Trainer AI Levels | Implemented – Untested | Four AI levels by trainer role (`trainers.md`, "Global Trainer Rules") |
 

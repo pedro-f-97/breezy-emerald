@@ -75,7 +75,6 @@ fixed and retested.
   - [ ] Balance Badge, TM42 Facade, then Wally's father takes the player home and gives HM03 Surf; Surf works in the field. His new texts before and after the gift (Team Aqua, Wally getting stronger, "a lot of sea to explore") fit in the text box and read correctly.
   - [ ] No line in the reachable Gym texts calls the player Norman's child.
   - [ ] Wally's father comes into the Leader's room through its right door (the only one) and leaves through it with the player, whether the player stands below, left or right of Norman (validated in the emulator with the battle skipped).
-  - [ ] Mr. Briney is still in his cottage after the Balance Badge.
   - [ ] Wattson is still in the Mauville Gym until beaten; afterwards he is in Mauville City.
   - [ ] Later badges (Dewford, Mauville, Lavaridge) do not start Norman's rematch.
   - [ ] An old save that finished the Deep Woods event before this change: the Gym opens on entering Petalburg City.
@@ -90,7 +89,6 @@ fixed and retested.
   - [ ] Mr. Briney's boat is visible at x 17, y 44, looks right in the channel and can be talked to ("It's MR. BRINEY's boat!"); no Grunt is shown.
   - [ ] Route 105 no longer has the boat, the Grunt or the warning on its first row.
   - [ ] The warning text fits in the boxes.
-  - [ ] Mr. Briney's boat is no longer docked by his cottage on Route 104 (also after a whiteout).
   - [ ] The surf blob follows the player when pushed back.
 
 - [ ] **Rustboro Pond redesign, second version, and new trainers** — in-game testing pending.
@@ -554,13 +552,12 @@ fixed and retested.
   - [ ] When the goods are returned, the Devon employee says he will tell the police so they can stand down, then asks the player to come with him (also with a full Bag).
   - [ ] Walking north across x 18–23, y 25 on the first visit plays the robbery scene (Grunt runs off, Devon employee chases him), and the Grunt is on screen when he starts running; the officers' lines change after it.
   - [ ] Going around by the west (x 7–8 street or the west edge) and then walking across x 23, y 20–24 still plays the scene once; it never plays twice.
-  - [ ] Route 116: the Grunt at x 47, y 9 spots the player from x 47, y 10–12, battles (Remoraid Lv. 11, Wingull Lv. 12), then walks into the tunnel and does not come back; Mr. Briney's scene plays afterwards on x 47, y 9.
+  - [ ] Route 116: the Grunt at x 47, y 9 spots the player from x 47, y 10–12, battles (Remoraid Lv. 11, Wingull Lv. 12), then walks into the tunnel and does not come back.
   - [ ] Rusturf Tunnel: the Grunt at x 5, y 7 spots the player on x 4, y 7 (on the way north) and battles (Seel, Tentacool, Qwilfish, Lv. 12–13); she does not block the path.
   - [ ] The Grunt holding Peeko has three Pokémon (Chinchou, Wingull Lv. 13, Carvanha Lv. 14); after his scene, both tunnel Grunts are gone.
   - [ ] Returning the goods: the officers are gone, the Gym can be entered, and Mr. Stone's request still works.
   - [ ] Before Roxanne, the rival and Scott are not at the south exit and the exit is open; after beating Roxanne, the rival waits at the south exit, the battle and then Scott's challenge work as before.
   - [ ] Beating Roxanne no longer starts the robbery scene again.
-  - [ ] Mr. Briney's cottage (after Mr. Stone): Mr. Briney thanks the player, gives the Macho Brace once, says Team Aqua stole his boat, and never offers to sail; visiting the cottage does not hide the rival in Rustboro City.
   - [ ] Rusturf Tunnel wild Pokémon: Whismur and Noibat appear (about 3 in 10 Noibat), Lv. 9–12.
 
 - [ ] **Roxanne's new team** (Rustboro Gym) — in-game testing pending.
@@ -594,7 +591,7 @@ fixed and retested.
 - [ ] **Rustboro City: mandatory rival battle and Scott's Battle Dome challenge** (new game required) — in-game testing pending.
   - [ ] After Mr. Stone's request, walking south past row 53 makes the rival come over; the battle starts with no Yes/No question, for each starter (three Pokémon, Lv. 16–18, as in the world viewer).
   - [ ] Losing to the rival whites out; back in Rustboro City the rival is waiting again and still stops the player; talking to the rival starts the battle with the rematch line.
-  - [ ] After winning, the Mr. Briney hint is shown, the rival no longer stops the player, and Scott and Tucker are at the south exit (x 15–16, y 58).
+  - [ ] After winning, the rival no longer stops the player, and Scott and Tucker are at the south exit (x 15–16, y 58).
   - [ ] Walking onto row 57 (any column, x 12–19): Scott notices the player and explains the challenge (first time only); "No" makes the player step back north; walking south again asks again.
   - [ ] From any column of row 57, the player first walks to stand right in front of Scott (from x 12–14) or Tucker (from x 17–19) and faces them; at x 15–16 the player does not move.
   - [ ] Talking to Scott or Tucker runs the same script.
@@ -604,19 +601,6 @@ fixed and retested.
   - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry of the same battle; "No" steps back and the battles already won are kept.
   - [ ] After a loss, retrying the same battle (both at once and after answering "No" and talking to Scott or Tucker again) starts the battle instead of showing the loss text again (retest after the trainer flag fix).
   - [ ] After the third win Scott gives TM100 Low Sweep and both leave; they do not come back, and the south exit is free.
-
-- [ ] **Scott's Battle Palace challenge** (Rustboro City, north exit; new game or a save from before Norman's Gym) — in-game testing pending.
-  - [ ] Before Norman's Gym, Scott and Spenser are not at the north exit and the road to Route 115 is free.
-  - [ ] After beating Norman, Scott (x 21, y 2) and Spenser (x 22, y 2) stand on the north road facing south, with correct sprites.
-  - [ ] Walking onto any tile of row 3 (x 19–23) stops the player, who walks to stand in front of Scott (from x 19–20) or Spenser (from x 23) and faces north; Route 115 cannot be reached on foot before the challenge is done.
-  - [ ] First time: Scott's "!" and greeting, Spenser's introduction and Scott's rules; the texts fit in the boxes. Later: only the "ready?" question. Talking to Scott or Spenser runs the same script. "No" steps the player back south.
-  - [ ] Scott heals the party; the party menu asks for three Pokémon; cancelling goes back to the "ready?" question with the full party.
-  - [ ] In the battle, choosing FIGHT does not open the move list: the Pokémon picks its own move, with Battle Palace messages; switching Pokémon still works. Spenser's Pokémon also pick by Nature. Experience is gained.
-  - [ ] Spenser's team matches the world viewer (Golbat 22, Delibird 23, Durant 25).
-  - [ ] After the battle the full party is back in the same order; experience, level-ups and evolutions are kept.
-  - [ ] Losing: no whiteout, the party is healed, Scott encourages the player and offers a retry; retrying (at once or later) starts the battle again.
-  - [ ] A normal trainer battle afterwards (e.g. on Route 115) uses the normal move menu again.
-  - [ ] After the win Spenser's and Scott's lines play, Scott gives TM75 Swords Dance and both leave; they do not come back, and the road north is free.
 
 - [ ] **Dynamax disabled** (`B_DYNAMAX_ENABLED = FALSE`) — in-game testing pending.
   - [ ] No Dynamax trigger appears in the player's move menu.
