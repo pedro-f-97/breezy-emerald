@@ -86,8 +86,10 @@ Guide values, not fixed numbers:
   are 3–5 above the range.
 - IVs never go above 28 in a stat, except on a boss's ace, which can have
   some stats at 31, never all of them.
-- IVs do not have to be the same in every stat: spreads can be uneven,
-  like Pokémon caught in the wild.
+- IVs are uneven, like Pokémon caught in the wild: each Pokémon has one
+  or two stats in the range for its trainer, and the rest clearly lower,
+  at about half the range's top or less. Optimized trainers have the
+  useful stats in the range; the others have them at random.
 - EVs: at most 252 in a stat; the total can reach 510 but is spread
   unevenly, not in the classic 252/252/4 form. Novices have no EVs.
 
