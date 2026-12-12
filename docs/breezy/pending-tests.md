@@ -255,7 +255,7 @@ fixed and retested.
 - [ ] **Rustboro Gym levels raised by 3** — in-game testing pending.
   - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon, with the natures shown in the world viewer; Jade has Aron and Binacle, Slate has Lunatone and Roggenrola with Rock Tomb; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18 (Oran Berry, Stealth Rock and Thunder Wave) and uses no Potions.
   - [ ] The difficulty feels right for a player arriving after Route 116, Rusturf Tunnel and the Team Aqua Grunts.
-  - [ ] The Rustboro rival (south exit, after Roxanne) has Wingull 16, Lotad or Slugma 16 and the evolved starter at 18.
+  - [ ] The Rustboro rival (south exit, after Roxanne) has Wingull 16, Lotad or Slugma 16 and the evolved starter at 18, with the natures, abilities and EVs shown in the world viewer; May no longer sets up on the first turn.
 
 - [ ] **Rustboro City layout update and urban encounters** — in-game testing pending.
   - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish, Meowth and Skitty (Lv. 7–9), day and night.

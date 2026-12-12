@@ -11928,7 +11928,10 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Wingull
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
+EVs: 28 Atk / 20 Spe
+Ability: Keen Eye
+Jolly Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -11936,7 +11939,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Lotad
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 17 HP / 2 Atk / 6 Def / 19 SpA / 4 SpD / 7 Spe
+EVs: 32 SpA / 16 HP
+Ability: Swift Swim
+Modest Nature
 - Mega Drain
 - Water Gun
 - Astonish
@@ -11944,7 +11950,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Combusken
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 13 Atk / 6 Def / 27 SpA / 4 SpD / 24 Spe
+EVs: 60 SpA / 40 Spe
+Ability: Blaze
+Hasty Nature
 - Double Kick
 - Flamethrower
 - Quick Attack
@@ -11961,7 +11970,10 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Wingull
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
+EVs: 28 Atk / 20 Spe
+Ability: Keen Eye
+Jolly Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -11969,7 +11981,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Slugma
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
+EVs: 36 SpA / 20 HP
+Ability: Flame Body
+Modest Nature
 - Ember
 - Rock Throw
 - Yawn
@@ -11977,7 +11992,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Grovyle
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 11 HP / 8 Atk / 5 Def / 25 SpA / 3 SpD / 27 Spe
+EVs: 56 Spe / 44 SpA
+Ability: Overgrow
+Naive Nature
 - Energy Ball
 - Fury Cutter
 - Quick Attack
@@ -12084,7 +12102,10 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Wingull
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
+EVs: 28 Atk / 20 Spe
+Ability: Keen Eye
+Jolly Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -12092,7 +12113,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Slugma
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
+EVs: 36 SpA / 20 HP
+Ability: Flame Body
+Modest Nature
 - Ember
 - Rock Throw
 - Yawn
@@ -12100,7 +12124,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Marshtomp
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 25 HP / 10 Atk / 7 Def / 26 SpA / 12 SpD / 4 Spe
+EVs: 64 SpA / 36 HP
+Ability: Torrent
+Modest Nature
 - Mud Shot
 - Water Gun
 - Rock Throw
@@ -12113,11 +12140,14 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Force Setup First Turn
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Wingull
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
+EVs: 28 Atk / 20 Spe
+Ability: Keen Eye
+Jolly Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -12125,7 +12155,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Slugma
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
+EVs: 36 SpA / 20 HP
+Ability: Flame Body
+Modest Nature
 - Ember
 - Rock Throw
 - Yawn
@@ -12133,7 +12166,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Grovyle
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 11 HP / 8 Atk / 5 Def / 25 SpA / 3 SpD / 27 Spe
+EVs: 56 Spe / 44 SpA
+Ability: Overgrow
+Naive Nature
 - Energy Ball
 - Fury Cutter
 - Quick Attack
@@ -15663,7 +15699,10 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Wingull
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
+EVs: 28 Atk / 20 Spe
+Ability: Keen Eye
+Jolly Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -15671,7 +15710,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Lotad
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 17 HP / 2 Atk / 6 Def / 19 SpA / 4 SpD / 7 Spe
+EVs: 32 SpA / 16 HP
+Ability: Swift Swim
+Modest Nature
 - Mega Drain
 - Water Gun
 - Astonish
@@ -15679,7 +15721,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Combusken
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 13 Atk / 6 Def / 27 SpA / 4 SpD / 24 Spe
+EVs: 60 SpA / 40 Spe
+Ability: Blaze
+Hasty Nature
 - Double Kick
 - Flamethrower
 - Quick Attack
@@ -15696,7 +15741,10 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Wingull
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
+EVs: 28 Atk / 20 Spe
+Ability: Keen Eye
+Jolly Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -15704,7 +15752,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Slugma
 Level: 16
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
+EVs: 36 SpA / 20 HP
+Ability: Flame Body
+Modest Nature
 - Ember
 - Rock Throw
 - Yawn
@@ -15712,7 +15763,10 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Marshtomp
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 25 HP / 10 Atk / 7 Def / 26 SpA / 12 SpD / 4 Spe
+EVs: 64 SpA / 36 HP
+Ability: Torrent
+Modest Nature
 - Mud Shot
 - Water Gun
 - Rock Throw
