@@ -9402,7 +9402,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Clauncher
 Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 7 HP / 18 Atk / 5 Def / 3 SpA / 8 SpD / 17 Spe
+EVs: 32 Atk / 20 HP
 Ability: Mega Launcher
 Adamant Nature
 - Vise Grip
@@ -9412,7 +9413,8 @@ Adamant Nature
 
 Quilava
 Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 4 HP / 6 Atk / 2 Def / 19 SpA / 7 SpD / 17 Spe
+EVs: 36 SpA / 20 Spe
 Ability: Blaze
 Modest Nature
 - Ember
@@ -11765,7 +11767,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Tynamo
 Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 17 HP / 3 Atk / 8 Def / 18 SpA / 5 SpD / 2 Spe
+EVs: 28 SpA / 24 HP
 Ability: Levitate
 Modest Nature
 - Spark
@@ -11775,7 +11778,8 @@ Modest Nature
 
 Diglett
 Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 5 HP / 17 Atk / 1 Def / 4 SpA / 6 SpD / 19 Spe
+EVs: 40 Spe / 16 Atk
 Ability: Arena Trap
 Jolly Nature
 - Bulldoze
@@ -13035,7 +13039,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Seviper
 Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 18 HP / 19 Atk / 6 Def / 2 SpA / 4 SpD / 9 Spe
+EVs: 44 Atk / 16 HP
 Ability: Shed Skin
 Adamant Nature
 - Poison Tail
@@ -13045,12 +13050,13 @@ Adamant Nature
 
 Tyrogue
 Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 17 HP / 18 Atk / 7 Def / 1 SpA / 9 SpD / 3 Spe
+EVs: 36 Atk / 24 HP
 Ability: Guts
 Adamant Nature
 - Fake Out
 - Low Sweep
-- Bulk Up
+- Focus Energy
 - Tackle
 
 === TRAINER_MIKE_2 ===

@@ -205,6 +205,8 @@ In story order:
 - Scott's challenges: Tucker (Battle Dome, three battles in a row, south
   exit) and Spenser (Battle Palace, after Norman, north exit). A loss does
   not white out and can be retried.
+- Tucker's Tyrogue knows Low Sweep, the TM given for beating him, an
+  exception to the TM rule.
 
 ### Route 116 and Rusturf Tunnel
 

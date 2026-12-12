@@ -249,6 +249,7 @@ fixed and retested.
 
 - [ ] **AI use of stat-lowering moves** — in-game testing pending.
   - [ ] Tucker's Quilava (Scott's challenge, Rustboro City) uses Leer or Smokescreen at most once each, then attacks.
+  - [ ] Tucker's three teams have the IVs and EVs shown in the world viewer; Tyrogue has Fake Out, Low Sweep, Focus Energy and Tackle (no Bulk Up).
   - [ ] A trainer that can KO the player's Pokémon in two hits attacks instead of using Leer, Growl or Tail Whip.
   - [ ] Gym Leaders and rivals still use a stat-lowering move once when it helps (e.g. early in the battle).
 
