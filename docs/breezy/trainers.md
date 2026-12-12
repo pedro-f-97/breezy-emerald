@@ -176,10 +176,8 @@ In story order:
 ### Petalburg Woods
 
 - Hiker Eldon, by the cuttable trees, gives the Cutter hint after the
-  battle. His Dwebble knows Cut, an exception to the TM and HM rule.
+  battle.
 - Twins Tia & Nia are a double battle on every path to the north exit.
-  They are the most optimized team of the area, an exception to the
-  novice rule.
 - Picnicker Hazel and the Grunt at the Deep Petalburg Woods opening are
   in the south-east area, reached only with Cut.
 
@@ -205,8 +203,6 @@ In story order:
 - Scott's challenges: Tucker (Battle Dome, three battles in a row, south
   exit) and Spenser (Battle Palace, after Norman, north exit). A loss does
   not white out and can be retried.
-- Tucker's Tyrogue knows Low Sweep, the TM given for beating him, an
-  exception to the TM rule.
 
 ### Route 116 and Rusturf Tunnel
 
