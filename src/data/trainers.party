@@ -5408,13 +5408,13 @@ Class: Leader
 Pic: Leader Norman
 Gender: Male
 Music: Male
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Tauros
 Level: 22
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+IVs: 8 HP / 18 Atk / 5 Def / 3 SpA / 7 SpD / 19 Spe
+EVs: 36 Atk / 24 Spe
 Ability: Intimidate
 Jolly Nature
 - Horn Attack
@@ -5422,45 +5422,49 @@ Jolly Nature
 - Rock Tomb
 - Work Up
 
-Cinccino
+Miltank
 Level: 23
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-Ability: Skill Link
-Jolly Nature
-- Tail Slap
-- Rock Blast
-- Bullet Seed
-- Encore
+IVs: 18 HP / 17 Atk / 9 Def / 2 SpA / 6 SpD / 4 Spe
+EVs: 32 Atk / 28 HP
+Ability: Scrappy
+Adamant Nature
+- Stomp
+- Rollout
+- Defense Curl
+- Rock Tomb
 
 Linoone @ Sitrus Berry
 Level: 23
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+IVs: 6 HP / 19 Atk / 4 Def / 3 SpA / 8 SpD / 17 Spe
+EVs: 40 Atk / 20 Spe
 Ability: Gluttony
 Adamant Nature
 - Slash
 - Headbutt
 - Hone Claws
-- Seed Bomb
+- Pin Missile
 
-Munchlax @ Eviolite
+Munchlax @ Sitrus Berry
 Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+IVs: 19 HP / 7 Atk / 5 Def / 1 SpA / 18 SpD / 3 Spe
+EVs: 32 HP / 28 SpD
 Ability: Thick Fat
 Careful Nature
-- Body Slam
+- Facade
 - Bite
 - Stockpile
 - Swallow
 
 Vigoroth @ Silk Scarf
 Level: 25
-IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+IVs: 13 HP / 27 Atk / 9 Def / 4 SpA / 11 SpD / 25 Spe
+EVs: 60 Atk / 40 Spe
 Ability: Vital Spirit
 Adamant Nature
 - Slash
 - Facade
-- Shadow Claw
-- Bulk Up
+- Rock Tomb
+- Encore
 
 === TRAINER_WINONA_1 ===
 Name: WINONA

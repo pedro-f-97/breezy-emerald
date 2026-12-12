@@ -71,7 +71,7 @@ fixed and retested.
   - [ ] Walking back out of each room returns to the real door of the previous room.
   - [ ] Every door only asks "Do you want to go through?"; the Gym guide's new advice shows.
   - [ ] Leaving and re-entering the Gym midway keeps the beaten trainers' doors and the next room's entrance open; after Norman, all doors are open.
-  - [ ] Norman's battle: Tauros, Cinccino, Linoone, Munchlax and Vigoroth (Lv. 22–25), with the new texts (no "DAD").
+  - [ ] Norman's battle: Tauros, Miltank, Linoone, Munchlax and Vigoroth (Lv. 22–25), with the new texts (no "DAD"); he uses no Hyper Potions, and the IVs, EVs, moves and held items match the world viewer.
   - [ ] Balance Badge, TM42 Facade, then Wally's father takes the player home and gives HM03 Surf; Surf works in the field. His new texts before and after the gift (Team Aqua, Wally getting stronger, "a lot of sea to explore") fit in the text box and read correctly.
   - [ ] No line in the reachable Gym texts calls the player Norman's child.
   - [ ] Mr. Briney is still in his cottage after the Balance Badge.
