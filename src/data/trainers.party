@@ -2755,13 +2755,12 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Meowth
 Level: 9
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 9 HP / 10 Atk / 7 Def / 8 SpA / 8 SpD / 10 Spe
 Ability: Technician
 Jolly Nature
 - Fake Out
@@ -2771,7 +2770,7 @@ Jolly Nature
 
 Ponyta @ Nugget
 Level: 10
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 10 Atk / 9 Def / 7 SpA / 9 SpD / 10 Spe
 Ability: Flash Fire
 Jolly Nature
 - Ember
@@ -7209,7 +7208,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Poliwag
 Level: 9
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 7 HP / 5 Atk / 8 Def / 9 SpA / 6 SpD / 6 Spe
 Ability: Water Absorb
 Modest Nature
 - Water Gun
@@ -7218,7 +7217,7 @@ Modest Nature
 
 Finneon
 Level: 10
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 6 HP / 8 Atk / 5 Def / 7 SpA / 9 SpD / 8 Spe
 Ability: Swift Swim
 Timid Nature
 - Water Gun
@@ -9791,9 +9790,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Lotad
 Level: 9
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 2 HP / 4 Atk / 3 Def / 6 SpA / 5 SpD / 2 Spe
 Ability: Own Tempo
-Modest Nature
+Naive Nature
 - Water Gun
 - Absorb
 - Mist
@@ -9801,9 +9800,9 @@ Modest Nature
 
 Surskit
 Level: 9
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 5 HP / 3 Atk / 4 Def / 2 SpA / 3 SpD / 6 Spe
 Ability: Swift Swim
-Timid Nature
+Relaxed Nature
 - Water Gun
 - Quick Attack
 - Sweet Scent
@@ -9836,8 +9835,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Barboach
 Level: 9
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 6 Atk / 9 Def / 5 SpA / 7 SpD / 6 Spe
 Ability: Oblivious
+Sassy Nature
 - Water Gun
 - Mud-Slap
 - Rest
@@ -9845,8 +9845,9 @@ Ability: Oblivious
 
 Goldeen
 Level: 10
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 6 HP / 9 Atk / 5 Def / 7 SpA / 8 SpD / 7 Spe
 Ability: Swift Swim
+Rash Nature
 - Water Pulse
 - Supersonic
 - Peck
@@ -9863,8 +9864,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Hoppip
 Level: 10
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 6 Atk / 7 Def / 9 SpA / 6 SpD / 8 Spe
 Ability: Chlorophyll
+Gentle Nature
 - Fairy Wind
 - Absorb
 - Stun Spore
@@ -9872,8 +9874,9 @@ Ability: Chlorophyll
 
 Exeggcute
 Level: 10
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 9 HP / 7 Atk / 8 Def / 6 SpA / 8 SpD / 7 Spe
 Ability: Chlorophyll
+Quiet Nature
 - Hypnosis
 - Leech Seed
 - Reflect
@@ -12207,9 +12210,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Lotad
 Level: 9
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 4 HP / 2 Atk / 6 Def / 5 SpA / 3 SpD / 4 Spe
 Ability: Swift Swim
-Modest Nature
+Hasty Nature
 - Water Gun
 - Absorb
 - Astonish
@@ -12217,9 +12220,9 @@ Modest Nature
 
 Shroomish
 Level: 10
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 3 HP / 5 Atk / 2 Def / 4 SpA / 6 SpD / 3 Spe
 Ability: Effect Spore
-Careful Nature
+Lax Nature
 - Tackle
 - Absorb
 - Stun Spore
