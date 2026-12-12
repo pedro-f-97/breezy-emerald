@@ -65,7 +65,7 @@ fixed and retested.
 
 - [ ] **Norman's Gym as the second Gym** — in-game testing pending.
   - [ ] After the Deep Petalburg Woods event, entering Petalburg City opens the Gym; inside, Norman waits in the Leader's room at the back and the Gym guide is at the entrance.
-  - [ ] Room doors open as each trainer is beaten; each trainer has the new two-Pokémon team (Lv. 20–21).
+  - [ ] Room doors open as each trainer is beaten; each trainer has the new two-Pokémon team (Lv. 20–21) with the natures and abilities shown in the world viewer; none uses a Hyper Potion; Mary's Pidgeotto and Furret use Facade.
   - [ ] Sequential rooms: Lobby → Randall → Mary → Parker → Alexia → George → Jody → Berke → Norman; no room can be skipped.
   - [ ] Decoy doors (Lobby right, Randall's left, Mary's right, Alexia's left) open with the real one and warp back to the Gym entrance / room entrance.
   - [ ] Walking back out of each room returns to the real door of the previous room.

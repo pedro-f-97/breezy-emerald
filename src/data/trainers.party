@@ -1308,13 +1308,14 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Linoone
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 15 HP / 14 Atk / 5 Def / 2 SpA / 7 SpD / 8 Spe
+Ability: Pickup
+Adamant Nature
 - Slash
 - Headbutt
 - Fury Swipes
@@ -1322,7 +1323,9 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 
 Aipom
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 6 HP / 14 Atk / 3 Def / 4 SpA / 8 SpD / 15 Spe
+Ability: Skill Link
+Jolly Nature
 - Fury Swipes
 - Astonish
 - Baton Pass
@@ -1334,14 +1337,14 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 16 HP / 3 Atk / 7 Def / 15 SpA / 4 SpD / 8 Spe
 Ability: Own Tempo
+Modest Nature
 - Psybeam
 - Hypnosis
 - Copycat
@@ -1349,7 +1352,9 @@ Ability: Own Tempo
 
 Girafarig
 Level: 21
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 5 HP / 2 Atk / 6 Def / 16 SpA / 8 SpD / 15 Spe
+Ability: Inner Focus
+Modest Nature
 - Psybeam
 - Stomp
 - Assurance
@@ -1361,13 +1366,14 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Slakoth @ Sitrus Berry
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 17 HP / 8 Atk / 5 Def / 2 SpA / 16 SpD / 4 Spe
+Ability: Truant
+Careful Nature
 - Slack Off
 - Headbutt
 - Yawn
@@ -1375,8 +1381,9 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 
 Audino
 Level: 21
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 16 HP / 1 Atk / 17 Def / 7 SpA / 6 SpD / 3 Spe
 Ability: Regenerator
+Bold Nature
 - Disarming Voice
 - Zen Headbutt
 - Play Nice
@@ -1388,13 +1395,14 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
 Level: 21
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 7 HP / 16 Atk / 3 Def / 5 SpA / 8 SpD / 17 Spe
+Ability: Immunity
+Jolly Nature
 - Slash
 - Night Slash
 - Hone Claws
@@ -1402,8 +1410,9 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 
 Stantler
 Level: 21
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 17 HP / 16 Atk / 6 Def / 2 SpA / 4 SpD / 8 Spe
 Ability: Intimidate
+Adamant Nature
 - Take Down
 - Stomp
 - Hypnosis
@@ -1739,24 +1748,25 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Pidgeotto
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
-Ability: Keen Eye
-- Aerial Ace
+IVs: 7 HP / 15 Atk / 4 Def / 6 SpA / 2 SpD / 14 Spe
+Ability: Big Pecks
+Jolly Nature
+- Facade
 - Quick Attack
 - Gust
 - Sand Attack
 
 Furret
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
-Ability: Keen Eye
-- Swift
+IVs: 14 HP / 15 Atk / 8 Def / 3 SpA / 5 SpD / 6 Spe
+Ability: Frisk
+Adamant Nature
+- Facade
 - Fury Swipes
 - Quick Attack
 - Agility
@@ -1767,13 +1777,14 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Lickitung
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 16 HP / 7 Atk / 15 Def / 3 SpA / 8 SpD / 1 Spe
+Ability: Oblivious
+Relaxed Nature
 - Rollout
 - Defense Curl
 - Supersonic
@@ -1781,8 +1792,9 @@ IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
 
 Dunsparce
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 15 HP / 4 Atk / 8 Def / 6 SpA / 16 SpD / 2 Spe
 Ability: Serene Grace
+Calm Nature
 - Ancient Power
 - Glare
 - Rollout
@@ -1794,23 +1806,24 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Herdier
 Level: 20
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 8 HP / 17 Atk / 6 Def / 2 SpA / 5 SpD / 16 Spe
 Ability: Intimidate
+Adamant Nature
 - Retaliate
 - Bite
 - Work Up
-- Rock Tomb
+- Baby-Doll Eyes
 
 Diggersby
 Level: 21
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 16 HP / 17 Atk / 4 Def / 3 SpA / 7 SpD / 8 Spe
 Ability: Cheek Pouch
+Adamant Nature
 - Mud Shot
 - Double Kick
 - Quick Attack
