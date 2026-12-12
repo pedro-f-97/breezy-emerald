@@ -74,7 +74,10 @@ Systems written or changed for the project, with their main code.
   (`src/palette.c`); tagged palettes are tinted only when freshly loaded.
 - **BW-style summary screen**: `src/bw_summary_screen.c`, opened by
   `ShowPokemonSummaryScreen()`. The original screen is kept only for the
-  Bring X Pick Y enemy team sheet (`SUMMARY_MODE_BXPY`).
+  Bring X Pick Y enemy team sheet (`SUMMARY_MODE_BXPY`). In the EV view of
+  the skills page, `ShowEvTotal()` replaces the EXP rows with the EV total
+  out of `MAX_TOTAL_EVS` (510), the "EVS" labels (tiles 0x109–0x10F and 0x119 of
+  `graphics/summary_screen/bw/tiles.png`) and an orange EV bar (BG palette 9).
 - **Party screen**: background and slot art in `graphics/party_menu/bg.png`
   and the `slot_*.bin` tilemaps (box state colours in its palettes 3–10).
   Cancel and Confirm are no longer cursor positions: the cursor wraps

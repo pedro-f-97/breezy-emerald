@@ -189,6 +189,11 @@ fixed and retested.
   - [ ] The R icon is in place, and the "captured all" Poké Ball symbols show next to the WATER and LAND labels.
   - [ ] Searching a species and catching it still works; a found item matches the chances shown.
 
+- [ ] **EV total on the summary screen** — in-game testing pending.
+  - [ ] Skills page, EV view (A twice): the EXP row shows the EV total / 510, both labels read "EVS" and the bar is orange, filled in proportion to the total.
+  - [ ] A Pokémon with 0 EVs shows 0 / 510 and an empty bar; one with 510 shows a full bar.
+  - [ ] Pressing A again, switching Pokémon (UP/DOWN) or changing page restores the EXP values, both "EXP" labels and the teal bar.
+
 - [ ] **Party screen redesign** — in-game testing pending.
   - [ ] The party screen has the dark grid background and light boxes; the cursor box is blue, fainted Pokémon pink, a Pokémon being switched green, empty slots dark.
   - [ ] Up and Down wrap around the party and never stop on a Cancel or Confirm position, in the field and in single and double battles.

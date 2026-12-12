@@ -18,7 +18,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Physical/Special Split, Fairy Type, Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (`GEN_LATEST`), trusted without project testing (`gameplay.md`) |
-| IVs, EVs and Natures | Implemented – Validated | Exact IVs/EVs shown by the BW-style summary screen (`gameplay.md`) |
+| IVs, EVs and Natures | Implemented – Validated | Exact IVs/EVs shown by the BW-style summary screen, plus the EV total (`gameplay.md`) |
 | Hidden Abilities | Implemented – Validated | Only through the DexNav (8%, caught species); no other source, by decision (`gameplay.md`) |
 | Modern Experience Rules | Implemented – Validated | Split, scaled and catch experience at `GEN_LATEST` (`gameplay.md`) |
 | Exp. Share (Emerald behaviour) | Implemented – Validated | Held item; no party-wide Exp. Share (`gameplay.md`) |

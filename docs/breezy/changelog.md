@@ -37,7 +37,8 @@ a new one. Details live in the other documents; history lives in git.
 - Later-generation evolution methods simplified.
 - HMs can be replaced by new moves; Dive cannot be forgotten underwater
   by the only Pokémon that knows it.
-- IVs and EVs shown on the summary screen.
+- IVs and EVs shown on the summary screen; the EV view also shows the EV
+  total out of 510 with an orange progress bar.
 
 ## Trainers
 

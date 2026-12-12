@@ -253,6 +253,7 @@ static void ChangePage(u8, s8);
 static void PssScroll(u8);
 static void PssScrollEnd(u8);
 static void TryDrawExperienceProgressBar(void);
+static void ShowEvTotal(bool32 show);
 static void TryDrawHPBar(void);
 static void SwitchToMoveSelection(u8);
 static void Task_HandleInput_MoveSelect(u8);
@@ -271,6 +272,8 @@ static void ShowCantForgetHMsWindow(u8);
 static void Task_HandleInputCantForgetHMsMoves(u8);
 static void HandleAppealJamTilemap(u16);
 static void DrawExperienceProgressBar(struct Pokemon *);
+static void DrawSkillsProgressBar(s64, u32);
+static void LoadEvBarPalette(void);
 static void DrawHPBar(struct Pokemon *);
 static void OverrideHPBarPalette(void);
 static void LimitEggSummaryPageDisplay(void);
@@ -2070,6 +2073,7 @@ static bool8 DecompressGraphics(void)
     case 8:
         LoadPalette(sSummaryScreen_Pal_BW, BG_PLTT_ID(0), 8 * PLTT_SIZE_4BPP);
         LoadPalette(&sSummaryScreen_PPTextPalette_BW, BG_PLTT_ID(8) + 1, PLTT_SIZEOF(16 - 1));
+        LoadEvBarPalette();
         sMonSummaryScreen->switchCounter++;
         break;
     case 9:
@@ -2407,6 +2411,14 @@ static void DrawNextSkillsButtonPrompt(u8 mode)
     ScheduleBgCopyTilemapToVram(0);
 }
 
+// Breezy: leaving the EV view puts the EXP row back before the page or Pokémon changes
+static void ResetSkillsState(s16 *data, u8 defaultSkillsState)
+{
+    if (tSkillsState == SKILL_STATE_EVS && BW_SUMMARY_IV_EV_DISPLAY == BW_IV_EV_PRECISE)
+        ShowEvTotal(FALSE);
+    tSkillsState = defaultSkillsState;
+}
+
 static void Task_HandleInput(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
@@ -2416,22 +2428,22 @@ static void Task_HandleInput(u8 taskId)
     {
         if (JOY_NEW(DPAD_UP))
         {
-            tSkillsState = defaultSkillsState;
+            ResetSkillsState(data, defaultSkillsState);
             ChangeSummaryPokemon(taskId, -1);
         }
         else if (JOY_NEW(DPAD_DOWN))
         {
-            tSkillsState = defaultSkillsState;
+            ResetSkillsState(data, defaultSkillsState);
             ChangeSummaryPokemon(taskId, 1);
         }
         else if ((JOY_NEW(DPAD_LEFT)) || GetLRKeysPressed() == MENU_L_PRESSED)
         {
-            tSkillsState = defaultSkillsState;
+            ResetSkillsState(data, defaultSkillsState);
             ChangePage(taskId, -1);
         }
         else if ((JOY_NEW(DPAD_RIGHT)) || GetLRKeysPressed() == MENU_R_PRESSED)
         {
-            tSkillsState = defaultSkillsState;
+            ResetSkillsState(data, defaultSkillsState);
             ChangePage(taskId, 1);
         }
         else if (JOY_NEW(A_BUTTON))
@@ -3532,8 +3544,6 @@ static void DrawExperienceProgressBar(struct Pokemon *unused)
 {
     s64 numExpProgressBarTicks;
     struct PokeSummary *summary = &sMonSummaryScreen->summary;
-    u16 *dst;
-    u8 i;
 
     if (summary->level < MAX_LEVEL)
     {
@@ -3552,20 +3562,30 @@ static void DrawExperienceProgressBar(struct Pokemon *unused)
         numExpProgressBarTicks = 0;
     }
 
-    dst = &sMonSummaryScreen->bg2TilemapBuffers[PSS_PAGE_SKILLS][EXP_BAR_TILEMAP_START];
+    DrawSkillsProgressBar(numExpProgressBarTicks, EXP_BAR_TILE_EMPTY >> 12);
+}
+
+// Draws the EXP bar's 8 tiles with the given number of 1-pixel ticks, in the given palette
+static void DrawSkillsProgressBar(s64 numTicks, u32 palette)
+{
+    u16 *dst = &sMonSummaryScreen->bg2TilemapBuffers[PSS_PAGE_SKILLS][EXP_BAR_TILEMAP_START];
+    u32 i;
+
     for (i = 0; i < 8; i++)
     {
-        if (numExpProgressBarTicks > 7)
+        if (numTicks > 7)
             dst[i] = EXP_BAR_TILE_FULL;
         else
-            dst[i] = EXP_BAR_TILE_EMPTY + (numExpProgressBarTicks % 8);
-        numExpProgressBarTicks -= 8;
-        if (numExpProgressBarTicks < 0)
-            numExpProgressBarTicks = 0;
+            dst[i] = EXP_BAR_TILE_EMPTY + (numTicks % 8);
+        dst[i] = (dst[i] & 0x0FFF) | (palette << 12);
+        numTicks -= 8;
+        if (numTicks < 0)
+            numTicks = 0;
     }
 
     ScheduleBgCopyTilemapToVram(2);
 }
+
 
 static void ResetWindows(void)
 {
@@ -4423,6 +4443,8 @@ static void BufferAndPrintStats_HandleState(u8 mode)
 
     Free(currentHPString); 
     Free(maxHPString); 
+
+    ShowEvTotal(mode == SKILL_STATE_EVS);
 }
 
 static void BufferHPStats(void)
@@ -4491,6 +4513,68 @@ static void PrintExpPointsNextLevel(void)
     ConvertIntToDecimalStringN(gStringVar1, expToNextLevel, STR_CONV_MODE_RIGHT_ALIGN, 6);
 
     PrintTextOnWindow(windowIdNextLvl, gStringVar1, 1, 4, 0, 0);
+}
+
+// Breezy: in the EV view, the EXP row shows the EV total out of the maximum, the EXP label
+// reads EVS and the EXP bar shows the EV total in its own colour
+#define EV_BAR_TILE_PAL          9
+#define EXP_LABEL_TILEMAP_ROW_1  (12 * 32 + 3)
+#define EXP_LABEL_TILEMAP_ROW_2  (13 * 32 + 3)
+#define EXP_BAR_LABEL_TILEMAP    (15 * 32 + 18)
+
+static const u16 sEvBarColors[] = {RGB(31, 22, 8), RGB(24, 14, 4)}; // bar colour slots 5 (light) and 9 (dark)
+static const u16 sExpLabelTiles[2][3] = {{0x085, 0x086, 0x087}, {0x08B, 0x08C, 0x08D}};
+static const u16 sEvsLabelTiles[2][3] = {{0x109, 0x10A, 0x10B}, {0x10C, 0x10D, 0x10E}};
+static const u16 sExpBarLabelTiles[2] = {0x094, 0x095};
+static const u16 sEvsBarLabelTiles[2] = {0x10F, 0x119};
+
+static void LoadEvBarPalette(void)
+{
+    LoadPalette(&sSummaryScreen_Pal_BW[16 * (EXP_BAR_TILE_EMPTY >> 12)], BG_PLTT_ID(EV_BAR_TILE_PAL), PLTT_SIZE_4BPP);
+    LoadPalette(&sEvBarColors[0], BG_PLTT_ID(EV_BAR_TILE_PAL) + 5, PLTT_SIZEOF(1));
+    LoadPalette(&sEvBarColors[1], BG_PLTT_ID(EV_BAR_TILE_PAL) + 9, PLTT_SIZEOF(1));
+}
+
+static void ShowEvTotal(bool32 show)
+{
+    struct PokeSummary *sum = &sMonSummaryScreen->summary;
+    u16 *tilemap = sMonSummaryScreen->bg2TilemapBuffers[PSS_PAGE_SKILLS];
+    u8 windowIdExp = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_EXP);
+    u8 windowIdNextLvl = AddWindowFromTemplateList(sPageSkillsTemplate, PSS_DATA_WINDOW_EXP_NEXT_LEVEL);
+    u32 i, total;
+    s64 numTicks;
+
+    for (i = 0; i < 3; i++)
+    {
+        tilemap[EXP_LABEL_TILEMAP_ROW_1 + i] = show ? sEvsLabelTiles[0][i] : sExpLabelTiles[0][i];
+        tilemap[EXP_LABEL_TILEMAP_ROW_2 + i] = show ? sEvsLabelTiles[1][i] : sExpLabelTiles[1][i];
+    }
+    for (i = 0; i < 2; i++)
+        tilemap[EXP_BAR_LABEL_TILEMAP + i] = show ? sEvsBarLabelTiles[i] : sExpBarLabelTiles[i];
+
+    FillWindowPixelBuffer(windowIdExp, PIXEL_FILL(0));
+    FillWindowPixelBuffer(windowIdNextLvl, PIXEL_FILL(0));
+    FillWindowPixelBuffer(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, PIXEL_FILL(0));
+
+    if (!show)
+    {
+        PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, sText_NextLv, 0, 4, 0, 0);
+        PrintExpPointsNextLevel();
+        DrawExperienceProgressBar(&sMonSummaryScreen->currentMon);
+        return;
+    }
+
+    total = sum->evHp + sum->evAtk + sum->evDef + sum->evSpatk + sum->evSpdef + sum->evSpeed;
+    ConvertIntToDecimalStringN(gStringVar1, total, STR_CONV_MODE_RIGHT_ALIGN, 7);
+    PrintTextOnWindow(windowIdExp, gStringVar1, 45, 4, 0, 0);
+    ConvertIntToDecimalStringN(gStringVar1, MAX_TOTAL_EVS, STR_CONV_MODE_LEFT_ALIGN, 3);
+    PrintTextOnWindow(PSS_LABEL_WINDOW_POKEMON_SKILLS_EXP, gStringVar1, 0, 4, 0, 0);
+    CopyWindowToVram(windowIdNextLvl, COPYWIN_GFX);
+
+    numTicks = total * 64 / MAX_TOTAL_EVS;
+    if (numTicks == 0 && total != 0)
+        numTicks = 1;
+    DrawSkillsProgressBar(numTicks, EV_BAR_TILE_PAL);
 }
 
 static void PrintBattleMoves(void)
