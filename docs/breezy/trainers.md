@@ -28,6 +28,7 @@ fixed rules.
 | Novice | Youngster, Lass, School Kid, Tuber M/F, Twins, Camper, Picnicker, Sis and Bro |
 | Themed | Bug Catcher, Bug Maniac, Bird Keeper, Fisherman, Swimmer M/F, Sailor, Triathlete, Hiker, Black Belt, Battle Girl, Kindler, Psychic, Hex Maniac, Ruin Maniac, Aroma Lady, Parasol Lady, Beauty, Lady, Gentleman, Rich Boy, Ninja Boy, Guitarist, Pokéfan, Pokémaniac, Collector, Pkmn Breeder, Interviewer, Young Couple, Old Couple, Sr and Jr, Team Aqua and Team Magma Grunts |
 | Experienced | Cooltrainer, Expert, Dragon Tamer, Pkmn Ranger, Winstrate |
+| Gym trainer | Every trainer inside a Gym, whatever their class |
 | Boss | Gym Leaders, rivals, Aqua and Magma Admins and Leaders, Elite Four, Champion |
 
 ### Building teams
@@ -35,25 +36,26 @@ fixed rules.
 - **Variety**: trainers are irregular, not all alike. Novices are never
   optimized; themed trainers are casual, but on each route one or two
   themed or experienced trainers can be more optimized; experienced
-  trainers and bosses are always optimized.
+  trainers, Gym trainers and bosses are always optimized.
 - **Builds**: optimized trainers have coherent builds. The others have
   plausible but imperfect ones: neutral or mismatched natures,
   unconventional abilities or moves that fit the class and personality.
   Movesets, abilities and natures are chosen by hand.
 - **Species**: chosen by the class's theme, not by difficulty. Novices use
   species from the zone and the nearby zones; experienced trainers use
-  more varied species from farther away.
+  more varied species from farther away. Gym trainers use the Gym's type,
+  with no species repeated in the same battle.
 - **Team size** grows with the story and the class's experience; novices
   have the smallest teams.
 - **Moves**: level-up moves at or below the Pokémon's level (level 1 and
   evolution moves included).
-  - Egg moves: never for novices; at most one for themed trainers, from
-    the third badge; allowed for experienced trainers and bosses.
+  - Egg moves: never for novices; at most one for themed and Gym
+    trainers, from the third badge; allowed for experienced trainers and bosses.
   - TM and tutor moves: only experienced trainers and bosses, and only
     those the player can already obtain at that point of the story. A Gym
-    Leader can also use the Gym's own TM.
-- **Held items**: novices have none or a simple Berry; themed trainers
-  Berries and simple items (e.g. type-boosting items); experienced
+    Leader and the Gym's trainers can also use the Gym's own TM.
+- **Held items**: novices have none or a simple Berry; themed and Gym
+  trainers Berries and simple items (e.g. type-boosting items); experienced
   trainers and bosses competitive items from the fifth badge, and before
   that only on a boss's ace.
 - **Evolutions**: no Pokémon below the level at which it can evolve.
@@ -80,7 +82,8 @@ Guide values, not fixed numbers:
 | Elite Four and Champion | 22–28 | up to 510 |
 
 - Novices sit at the bottom of the range and experienced trainers at the
-  top; bosses are 3–5 above the range.
+  top; Gym trainers go from the top of the range up to 3 above it; bosses
+  are 3–5 above the range.
 - IVs never go above 28 in a stat, except on a boss's ace, which can have
   some stats at 31, never all of them.
 - IVs do not have to be the same in every stat: spreads can be uneven,
