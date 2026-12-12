@@ -238,6 +238,10 @@ fixed and retested.
   - [ ] Wild Psyduck (Lv. 4) can appear, rarely, in the Route 103 grass.
   - [ ] The Soothing Tea shows in the Key Items pocket with the Tea icon and its description.
 
+- [ ] **Deep Petalburg Woods trainers** — in-game testing pending.
+  - [ ] Shelly leads with Frillish holding a Damp Rock and sets up rain with Rain Dance; Carvanha and Mantyke (her ace, last) follow; the IVs and EVs match the world viewer.
+  - [ ] The five Grunts, Liam and Rory have the natures and IVs shown in the world viewer.
+
 - [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
   - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
 

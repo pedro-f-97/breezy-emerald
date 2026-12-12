@@ -18593,7 +18593,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Qwilfish
 Level: 17
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 3 HP / 1 Atk / 10 Def / 2 SpA / 12 SpD / 2 Spe
 Ability: Poison Point
 Adamant Nature
 - Fell Stinger
@@ -18603,7 +18603,7 @@ Adamant Nature
 
 Staryu
 Level: 17
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 12 HP / 4 Atk / 2 Def / 3 SpA / 6 SpD / 6 Spe
 Ability: Natural Cure
 Modest Nature
 - Water Gun
@@ -18622,7 +18622,8 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Wingull
 Level: 17
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 3 HP / 0 Atk / 2 Def / 2 SpA / 0 SpD / 12 Spe
+Quirky Nature
 - Wing Attack
 - Water Gun
 - Quick Attack
@@ -18630,7 +18631,8 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 Carvanha
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 0 HP / 0 Atk / 4 Def / 0 SpA / 12 SpD / 4 Spe
+Lax Nature
 - Bite
 - Poison Fang
 - Aqua Jet
@@ -18647,7 +18649,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 2 Atk / 4 Def / 11 SpA / 5 SpD / 14 Spe
 Ability: Clear Body
 Modest Nature
 - Water Pulse
@@ -18657,7 +18659,7 @@ Modest Nature
 
 Chinchou
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 0 HP / 3 Atk / 2 Def / 14 SpA / 4 SpD / 12 Spe
 Ability: Volt Absorb
 Modest Nature
 - Bubble Beam
@@ -18667,7 +18669,7 @@ Modest Nature
 
 Remoraid
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 0 Atk / 5 Def / 11 SpA / 3 SpD / 13 Spe
 Ability: Hustle
 Modest Nature
 - Water Pulse
@@ -18686,7 +18688,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Slowpoke
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 7 HP / 0 Atk / 14 Def / 0 SpA / 2 SpD / 11 Spe
 Ability: Oblivious
 Bold Nature
 - Water Pulse
@@ -18696,7 +18698,7 @@ Bold Nature
 
 Corphish
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 0 HP / 12 Atk / 4 Def / 1 SpA / 5 SpD / 14 Spe
 Ability: Hyper Cutter
 Adamant Nature
 - Knock Off
@@ -18715,7 +18717,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Seel
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 4 HP / 9 Atk / 0 Def / 12 SpA / 3 SpD / 4 Spe
 Ability: Thick Fat
 Calm Nature
 - Icy Wind
@@ -18725,7 +18727,7 @@ Calm Nature
 
 Mantyke
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 5 HP / 11 Atk / 0 Def / 5 SpA / 3 SpD / 6 Spe
 Ability: Water Absorb
 Modest Nature
 - Water Pulse
@@ -18742,19 +18744,21 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull @ Damp Rock
+Frillish @ Damp Rock
 Level: 22
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-Ability: Hydration
-Modest Nature
+IVs: 18 HP / 4 Atk / 9 Def / 6 SpA / 17 SpD / 3 Spe
+EVs: 40 HP / 20 SpD
+Ability: Cursed Body
+Calm Nature
 - Rain Dance
 - Water Pulse
-- Wing Attack
-- Supersonic
+- Hex
+- Night Shade
 
 Carvanha
 Level: 22
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 6 HP / 19 Atk / 8 Def / 2 SpA / 5 SpD / 17 Spe
+EVs: 36 Atk / 24 Spe
 Ability: Speed Boost
 Adamant Nature
 - Bite
@@ -18764,7 +18768,8 @@ Adamant Nature
 
 Mantyke @ Oran Berry
 Level: 22
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 12 HP / 7 Atk / 9 Def / 27 SpA / 14 SpD / 25 Spe
+EVs: 60 SpA / 40 Spe
 Ability: Swift Swim
 Modest Nature
 - Water Pulse
@@ -18783,15 +18788,15 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Dustox
 Level: 18
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 1 HP / 4 Atk / 9 Def / 12 SpA / 3 SpD / 6 Spe
 
 Nincada
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 6 HP / 6 Atk / 6 Def / 9 SpA / 1 SpD / 4 Spe
 
 Volbeat
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 4 Atk / 12 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_RORY ===
 Name: RORY
@@ -18804,15 +18809,15 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Beautifly
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 11 Atk / 5 Def / 0 SpA / 0 SpD / 5 Spe
 
 Surskit
 Level: 19
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 4 HP / 3 Atk / 10 Def / 0 SpA / 2 SpD / 6 Spe
 
 Paras
 Level: 20
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 11 HP / 5 Atk / 6 Def / 0 SpA / 4 SpD / 12 Spe
 
 === TRAINER_GRUNT_ROUTE_116 ===
 Name: GRUNT
