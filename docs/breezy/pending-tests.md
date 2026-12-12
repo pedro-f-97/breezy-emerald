@@ -48,8 +48,8 @@ fixed and retested.
   - [ ] Routes 107 and 108: Tentacool, Frillish and Skrelp (Lv. 18–21); no Wingull.
   - [ ] Route 109 and Slateport City: Tentacool, Wingull and Mantyke (Lv. 18–21).
 
-- [ ] **Route 116 and Rusturf Tunnel trainers** — Route 116 tested in-game (2026-12-10); the Rusturf Tunnel Grunts and the rematches are pending.
-  - [ ] The two Rusturf Tunnel Grunts have the teams shown in the world viewer (Trainers mode).
+- [ ] **Route 116 and Rusturf Tunnel trainers** — in-game testing pending.
+  - [ ] The Route 116 trainers and the three Grunts have the teams, natures and held items shown in the world viewer (Trainers mode); Sarah no longer uses a Full Restore.
   - [ ] Later (five badges): Jerry's and Karen's rematches show the new teams.
 
 - [ ] **Petalburg Woods and Rustboro Pond trainers** — in-game testing pending.

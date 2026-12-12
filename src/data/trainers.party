@@ -342,7 +342,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Chinchou
 Level: 13
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 8 Atk / 10 Def / 10 SpA / 9 SpD / 9 Spe
 Ability: Volt Absorb
 Modest Nature
 - Bubble Beam
@@ -352,7 +352,7 @@ Modest Nature
 
 Wingull
 Level: 13
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 8 HP / 9 Atk / 9 Def / 10 SpA / 8 SpD / 10 Spe
 Ability: Keen Eye
 Modest Nature
 - Water Gun
@@ -362,7 +362,7 @@ Modest Nature
 
 Carvanha
 Level: 14
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 10 HP / 10 Atk / 8 Def / 9 SpA / 9 SpD / 10 Spe
 Ability: Rough Skin
 Adamant Nature
 - Aqua Jet
@@ -5597,9 +5597,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Ralts
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 3 HP / 4 Atk / 2 Def / 6 SpA / 5 SpD / 3 Spe
 Ability: Synchronize
-Modest Nature
+Lax Nature
 - Confusion
 - Disarming Voice
 - Hypnosis
@@ -5607,9 +5607,9 @@ Modest Nature
 
 Oddish
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 5 HP / 2 Atk / 4 Def / 5 SpA / 3 SpD / 6 Spe
 Ability: Chlorophyll
-Modest Nature
+Hardy Nature
 - Mega Drain
 - Acid
 - Sweet Scent
@@ -5806,9 +5806,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Whismur
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 4 HP / 3 Atk / 6 Def / 5 SpA / 2 SpD / 4 Spe
 Ability: Soundproof
-Modest Nature
+Rash Nature
 - Echoed Voice
 - Pound
 - Astonish
@@ -5816,9 +5816,9 @@ Modest Nature
 
 Swablu
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 6 HP / 4 Atk / 3 Def / 2 SpA / 5 SpD / 4 Spe
 Ability: Natural Cure
-Modest Nature
+Docile Nature
 - Disarming Voice
 - Peck
 - Fury Attack
@@ -6789,9 +6789,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 4 HP / 6 Atk / 3 Def / 2 SpA / 5 SpD / 4 Spe
 Ability: Guts
-Adamant Nature
+Bashful Nature
 - Low Kick
 - Revenge
 - Low Sweep
@@ -6799,9 +6799,9 @@ Adamant Nature
 
 Pidgey
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 3 HP / 4 Atk / 5 Def / 6 SpA / 2 SpD / 5 Spe
 Ability: Keen Eye
-Jolly Nature
+Quiet Nature
 - Gust
 - Quick Attack
 - Tackle
@@ -12239,9 +12239,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Jigglypuff
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 6 HP / 2 Atk / 5 Def / 4 SpA / 3 SpD / 4 Spe
 Ability: Cute Charm
-Modest Nature
+Hasty Nature
 - Sing
 - Echoed Voice
 - Disarming Voice
@@ -12249,9 +12249,9 @@ Modest Nature
 
 Snubbull
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 4 HP / 5 Atk / 2 Def / 3 SpA / 6 SpD / 3 Spe
 Ability: Intimidate
-Adamant Nature
+Mild Nature
 - Bite
 - Fire Fang
 - Charm
@@ -12560,9 +12560,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Combee
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 7 HP / 9 Atk / 5 Def / 6 SpA / 8 SpD / 6 Spe
 Ability: Hustle
-Adamant Nature
+Lonely Nature
 - Bug Bite
 - Gust
 - Struggle Bug
@@ -12570,9 +12570,9 @@ Adamant Nature
 
 Beautifly
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 6 HP / 5 Atk / 8 Def / 9 SpA / 7 SpD / 5 Spe
 Ability: Swarm
-Modest Nature
+Mild Nature
 - Gust
 - Bug Bite
 - Poison Sting
@@ -12913,7 +12913,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Roggenrola
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 10 HP / 9 Atk / 10 Def / 8 SpA / 9 SpD / 8 Spe
 Ability: Sturdy
 Impish Nature
 - Tackle
@@ -12923,7 +12923,7 @@ Impish Nature
 
 Onix
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 9 HP / 10 Atk / 10 Def / 8 SpA / 9 SpD / 9 Spe
 Ability: Sturdy
 Impish Nature
 - Rock Throw
@@ -14341,9 +14341,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Skitty
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 6 HP / 8 Atk / 5 Def / 7 SpA / 9 SpD / 6 Spe
 Ability: Cute Charm
-Jolly Nature
+Naive Nature
 - Fake Out
 - Tackle
 - Sing
@@ -14351,9 +14351,9 @@ Jolly Nature
 
 Eevee @ Nugget
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 7 HP / 6 Atk / 9 Def / 5 SpA / 6 SpD / 8 Spe
 Ability: Adaptability
-Jolly Nature
+Lax Nature
 - Quick Attack
 - Tackle
 - Sand Attack
@@ -14365,13 +14365,12 @@ Class: Lady
 Pic: Lady
 Gender: Female
 Music: Female
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Spritzee
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 5 Atk / 7 Def / 9 SpA / 6 SpD / 7 Spe
 Ability: Healer
 Calm Nature
 - Fairy Wind
@@ -14381,7 +14380,7 @@ Calm Nature
 
 Swirlix @ Nugget
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 9 HP / 6 Atk / 8 Def / 7 SpA / 8 SpD / 5 Spe
 Ability: Sweet Veil
 Bold Nature
 - Fairy Wind
@@ -15356,9 +15355,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Drilbur
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 8 HP / 9 Atk / 6 Def / 5 SpA / 7 SpD / 6 Spe
 Ability: Sand Rush
-Adamant Nature
+Hasty Nature
 - Mud-Slap
 - Fury Swipes
 - Rapid Spin
@@ -15366,7 +15365,7 @@ Adamant Nature
 
 Dwebble
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 9 HP / 7 Atk / 8 Def / 6 SpA / 5 SpD / 7 Spe
 Ability: Sturdy
 Impish Nature
 - Smack Down
@@ -15385,9 +15384,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Taillow
 Level: 12
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 5 HP / 3 Atk / 4 Def / 6 SpA / 2 SpD / 3 Spe
 Ability: Guts
-Jolly Nature
+Naive Nature
 - Peck
 - Quick Attack
 - Growl
@@ -15395,9 +15394,9 @@ Jolly Nature
 
 Noibat
 Level: 13
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 2 HP / 5 Atk / 6 Def / 3 SpA / 4 SpD / 5 Spe
 Ability: Infiltrator
-Timid Nature
+Relaxed Nature
 - Gust
 - Absorb
 - Supersonic
@@ -18753,7 +18752,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Remoraid
 Level: 13
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 7 HP / 5 Atk / 8 Def / 9 SpA / 6 SpD / 7 Spe
 Ability: Hustle
 Modest Nature
 - Water Gun
@@ -18763,7 +18762,7 @@ Modest Nature
 
 Wingull
 Level: 14
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 6 HP / 8 Atk / 5 Def / 7 SpA / 9 SpD / 8 Spe
 Ability: Keen Eye
 Modest Nature
 - Water Gun
@@ -18782,7 +18781,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Seel
 Level: 12
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 8 HP / 6 Atk / 9 Def / 5 SpA / 7 SpD / 6 Spe
 Ability: Thick Fat
 Calm Nature
 - Icy Wind
@@ -18792,7 +18791,7 @@ Calm Nature
 
 Tentacool
 Level: 12
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 6 HP / 7 Atk / 5 Def / 9 SpA / 8 SpD / 7 Spe
 Ability: Clear Body
 Modest Nature
 - Acid
@@ -18802,7 +18801,7 @@ Modest Nature
 
 Qwilfish
 Level: 13
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 9 HP / 8 Atk / 6 Def / 5 SpA / 7 SpD / 8 Spe
 Ability: Poison Point
 Adamant Nature
 - Fell Stinger
