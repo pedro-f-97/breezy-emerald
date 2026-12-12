@@ -253,7 +253,7 @@ fixed and retested.
   - [ ] Gym Leaders and rivals still use a stat-lowering move once when it helps (e.g. early in the battle).
 
 - [ ] **Rustboro Gym levels raised by 3** — in-game testing pending.
-  - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18.
+  - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon, with the natures shown in the world viewer; Jade has Aron and Binacle, Slate has Lunatone and Roggenrola with Rock Tomb; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18.
   - [ ] The difficulty feels right for a player arriving after Route 116, Rusturf Tunnel and the Team Aqua Grunts.
   - [ ] The Rustboro rival (south exit, after Roxanne) has Wingull 16, Lotad or Slugma 16 and the evolved starter at 18.
 

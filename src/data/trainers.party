@@ -2314,19 +2314,21 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Bonsly
+Aron
 Level: 14
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 10 HP / 12 Atk / 11 Def / 9 SpA / 10 SpD / 9 Spe
 Ability: Sturdy
-- Rock Throw
-- Flail
-- Fake Tears
-- Copycat
+Adamant Nature
+- Rock Tomb
+- Metal Claw
+- Harden
+- Tackle
 
 Binacle
 Level: 14
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 9 HP / 11 Atk / 10 Def / 9 SpA / 12 SpD / 10 Spe
 Ability: Tough Claws
+Adamant Nature
 - Water Gun
 - Mud-Slap
 - Scratch
@@ -6735,8 +6737,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Roggenrola
 Level: 13
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 9 HP / 8 Atk / 11 Def / 8 SpA / 10 SpD / 8 Spe
 Ability: Sturdy
+Impish Nature
 - Tackle
 - Stealth Rock
 - Harden
@@ -6744,8 +6747,9 @@ Ability: Sturdy
 
 Bonsly
 Level: 13
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+IVs: 10 HP / 11 Atk / 9 Def / 8 SpA / 9 SpD / 8 Spe
 Ability: Sturdy
+Adamant Nature
 - Rock Throw
 - Flail
 - Fake Tears
@@ -6762,8 +6766,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Binacle
 Level: 13
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 8 HP / 11 Atk / 9 Def / 10 SpA / 8 SpD / 9 Spe
 Ability: Tough Claws
+Adamant Nature
 - Water Gun
 - Mud-Slap
 - Scratch
@@ -6771,8 +6776,9 @@ Ability: Tough Claws
 
 Geodude
 Level: 14
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 11 HP / 9 Atk / 10 Def / 8 SpA / 9 SpD / 8 Spe
 Ability: Sturdy
+Impish Nature
 - Rollout
 - Defense Curl
 - Rock Polish
@@ -11600,8 +11606,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Onix
 Level: 14
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 11 HP / 10 Atk / 12 Def / 9 SpA / 10 SpD / 11 Spe
 Ability: Sturdy
+Adamant Nature
 - Smack Down
 - Rock Throw
 - Bind
@@ -11609,8 +11616,9 @@ Ability: Sturdy
 
 Rhyhorn
 Level: 14
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 12 HP / 11 Atk / 9 Def / 10 SpA / 9 SpD / 10 Spe
 Ability: Rock Head
+Adamant Nature
 - Smack Down
 - Bulldoze
 - Tail Whip
@@ -12957,23 +12965,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Rhyhorn
+Lunatone
 Level: 15
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
-Ability: Rock Head
-- Smack Down
-- Bulldoze
-- Tail Whip
-- Tackle
+IVs: 12 HP / 10 Atk / 11 Def / 13 SpA / 11 SpD / 12 Spe
+Ability: Levitate
+Modest Nature
+- Confusion
+- Rock Throw
+- Hypnosis
+- Rock Polish
 
 Roggenrola
 Level: 15
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 13 HP / 12 Atk / 11 Def / 10 SpA / 12 SpD / 11 Spe
 Ability: Sturdy
-- Tackle
+Adamant Nature
+- Rock Tomb
 - Mud-Slap
 - Stealth Rock
-- Harden
+- Tackle
 
 === TRAINER_TUCKER_RUSTBORO_3 ===
 Name: TUCKER
