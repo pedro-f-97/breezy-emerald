@@ -74,6 +74,7 @@ fixed and retested.
   - [ ] Norman's battle: Tauros, Miltank, Linoone, Munchlax and Vigoroth (Lv. 22–25), with the new texts (no "DAD"); he uses no Hyper Potions, and the IVs, EVs, moves and held items match the world viewer.
   - [ ] Balance Badge, TM42 Facade, then Wally's father takes the player home and gives HM03 Surf; Surf works in the field. His new texts before and after the gift (Team Aqua, Wally getting stronger, "a lot of sea to explore") fit in the text box and read correctly.
   - [ ] No line in the reachable Gym texts calls the player Norman's child.
+  - [ ] Wally's father comes into the Leader's room through its right door (the only one) and leaves through it with the player, whether the player stands below, left or right of Norman (validated in the emulator with the battle skipped).
   - [ ] Mr. Briney is still in his cottage after the Balance Badge.
   - [ ] Wattson is still in the Mauville Gym until beaten; afterwards he is in Mauville City.
   - [ ] Later badges (Dewford, Mauville, Lavaridge) do not start Norman's rematch.

@@ -239,6 +239,8 @@ Psyducks.
   signs no longer name the room.
 - **Texts**: Norman and his Gym no longer treat the player as his child.
 - **After the battle**: TM42 Facade, then Wally's father gives HM03 Surf.
+  He comes in and leaves through the Leader's room's right door, its
+  only entrance.
   Wattson's flags move to his own Gym victory.
 
 ## Route 115

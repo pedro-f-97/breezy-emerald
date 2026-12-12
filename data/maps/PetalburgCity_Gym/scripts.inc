@@ -473,8 +473,8 @@ PetalburgCity_Gym_EventScript_WallysDadFaceNormanWest::
 PetalburgCity_Gym_EventScript_WallysDadApproachPlayerNorth::
 	applymovement LOCALID_PETALBURG_GYM_WALLYS_DAD, PetalburgCity_Gym_Movement_WallysDadApproachPlayerNorth
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_PETALBURG_GYM_NORMAN, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	return
 
@@ -513,24 +513,13 @@ PetalburgCity_Gym_EventScript_ExitGymWithWallysDadWest::
 	waitmovement 0
 	return
 
+@ Breezy Emerald: mirrored, Wally's father uses the right door, the only entrance
+@ to the Leader's room since the rooms became sequential
 PetalburgCity_Gym_Movement_WallysDadExitNorth:
 	walk_down
 	walk_down
-	walk_left
-	walk_left
-	walk_down
-	walk_down
-	walk_in_place_faster_up
-	delay_8
-	walk_in_place_down
-	set_invisible
-	step_end
-
-PetalburgCity_Gym_Movement_WallysDadExitEast:
-	walk_down
-	walk_down
-	walk_left
-	walk_left
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	walk_in_place_faster_up
@@ -542,10 +531,23 @@ PetalburgCity_Gym_Movement_WallysDadExitEast:
 PetalburgCity_Gym_Movement_WallysDadExitWest:
 	walk_down
 	walk_down
-	walk_left
-	walk_left
-	walk_left
-	walk_left
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_in_place_faster_up
+	delay_8
+	walk_in_place_down
+	set_invisible
+	step_end
+
+PetalburgCity_Gym_Movement_WallysDadExitEast:
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	walk_in_place_faster_up
@@ -558,18 +560,8 @@ PetalburgCity_Gym_Movement_PlayerExitWithWallysDadNorth:
 	delay_16
 	walk_down
 	walk_down
-	walk_left
-	walk_left
-	walk_down
-	walk_down
-	step_end
-
-PetalburgCity_Gym_Movement_PlayerExitWithWallysDadEast:
-	delay_16
-	walk_down
-	walk_down
-	walk_left
-	walk_down
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	step_end
@@ -578,10 +570,20 @@ PetalburgCity_Gym_Movement_PlayerExitWithWallysDadWest:
 	delay_16
 	walk_down
 	walk_down
+	walk_right
 	walk_down
-	walk_left
-	walk_left
-	walk_left
+	walk_down
+	walk_down
+	step_end
+
+PetalburgCity_Gym_Movement_PlayerExitWithWallysDadEast:
+	delay_16
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
 	walk_down
 	walk_down
 	step_end
@@ -589,37 +591,37 @@ PetalburgCity_Gym_Movement_PlayerExitWithWallysDadWest:
 PetalburgCity_Gym_Movement_WallysDadEnterGym:
 	walk_up
 	delay_8
-	walk_in_place_faster_right
-	delay_8
 	walk_in_place_faster_left
+	delay_8
+	walk_in_place_faster_right
 	delay_16
 	walk_in_place_faster_up
 	step_end
 
 PetalburgCity_Gym_Movement_WallysDadApproachPlayerNorth:
-	walk_right
-	walk_right
+	walk_left
+	walk_left
 	walk_up
 	walk_up
 	walk_up
-	walk_in_place_faster_right
-	step_end
-
-PetalburgCity_Gym_Movement_WallysDadApproachPlayerEast:
-	walk_right
-	walk_right
-	walk_up
-	walk_up
-	walk_up
+	walk_in_place_faster_left
 	step_end
 
 PetalburgCity_Gym_Movement_WallysDadApproachPlayerWest:
-	walk_right
-	walk_right
+	walk_left
+	walk_left
 	walk_up
 	walk_up
-	walk_right
-	walk_right
+	walk_up
+	step_end
+
+PetalburgCity_Gym_Movement_WallysDadApproachPlayerEast:
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_left
+	walk_left
 	walk_up
 	step_end
 
