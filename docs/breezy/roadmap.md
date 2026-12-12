@@ -68,6 +68,7 @@ Design principles are in the repository's `AGENTS.md`.
 | No Extra Save Confirmation | Implemented – Untested | `gameplay.md` |
 | Continue Screen | Implemented – Validated | Graphics by Mudskip (`gameplay.md`) |
 | BW-Style Summary Screen | Implemented – Validated | RavePossum's Generation V screen (`gameplay.md`) |
+| Party Screen Redesign | Implemented – Untested | Summary screen look; Cancel/Confirm off the cursor, B and START hints (`gameplay.md`) |
 | Smaller Menu Font | Implemented – Untested | `FONT_SHORT` in small menus (`gameplay.md`) |
 | Registered Item List | Implemented – Untested | Up to 10 registered key items (`gameplay.md`) |
 | Item Icon When Obtaining Items | Implemented – Untested | Description box the first time (`gameplay.md`) |

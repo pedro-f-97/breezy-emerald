@@ -125,6 +125,7 @@ extern const u8 gMenuText_Give[];
 extern const u8 gMenuText_Give2[];
 extern const u8 gMenuText_Register[];
 extern const u8 gMenuText_Confirm[];
+extern const u8 gText_Start[];
 extern const u8 gMenuText_Give2[];
 
 extern const u8 gText_EggNickname[];

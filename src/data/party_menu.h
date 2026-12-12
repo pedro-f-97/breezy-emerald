@@ -142,8 +142,11 @@ static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
 };
 
 // Used only when both Cancel and Confirm are present
-static const u32 sConfirmButton_Tilemap[] = INCBIN_U32("graphics/party_menu/confirm_button.bin");
-static const u32 sCancelButton_Tilemap[] = INCBIN_U32("graphics/party_menu/cancel_button.bin");
+static const u8 sBButton_Gfx[] = INCGFX_U8("graphics/summary_screen/bw/b_button.png", ".4bpp");
+// Breezy: window frame and text colours in the style of the party boxes
+static const u32 sWindowFrame_Gfx[] = INCGFX_U32("graphics/party_menu/window_frame.png", ".4bpp");
+static const u16 sWindowFrame_Pal[] = INCGFX_U16("graphics/party_menu/window_frame.png", ".gbapal");
+static const u16 sWindowTextColors[] = {RGB(28, 28, 28), RGB(8, 8, 9), RGB(23, 23, 24)}; // background, text, shadow
 
 // Text colors for BG, FG, and Shadow in that order
 static const u8 sFontColorTable[][3] =
@@ -479,45 +482,26 @@ static const struct WindowTemplate sShowcaseMultiFullPartyMenuWindowTemplate[] =
     DUMMY_WIN_TEMPLATE
 };
 
-static const struct WindowTemplate sCancelButtonWindowTemplate =
+// Breezy: B CANCEL and START CONFIRM hints, in place of the Cancel and Confirm buttons
+static const struct WindowTemplate sButtonHintWindowTemplate =
 {
     .bg = 0,
-    .tilemapLeft = 24,
-    .tilemapTop = 17,
-    .width = 6,
-    .height = 2,
-    .paletteNum = 3,
-    .baseBlock = 0x1C7,
-};
-
-static const struct WindowTemplate sMultiCancelButtonWindowTemplate =
-{
-    .bg = 0,
-    .tilemapLeft = 24,
-    .tilemapTop = 18,
-    .width = 6,
-    .height = 2,
-    .paletteNum = 3,
-    .baseBlock = 0x1C7,
-};
-
-static const struct WindowTemplate sConfirmButtonWindowTemplate =
-{
-    .bg = 0,
-    .tilemapLeft = 24,
+    .tilemapLeft = 22,
     .tilemapTop = 16,
-    .width = 6,
-    .height = 2,
-    .paletteNum = 3,
-    .baseBlock = 0x1D3,
+    .width = 8,
+    .height = 4,
+    .paletteNum = 0,
+    .baseBlock = 0x3D3,
 };
+
+#define BUTTON_HINT_KEY_WIDTH 24 // START pill
 
 static const struct WindowTemplate sDefaultPartyMsgWindowTemplate =
 {
     .bg = 2,
     .tilemapLeft = 1,
     .tilemapTop = 17,
-    .width = 21,
+    .width = 20, // Breezy: 21 in vanilla, narrowed for the button hints
     .height = 2,
     .paletteNum = 15,
     .baseBlock = 0x24F,
@@ -528,7 +512,7 @@ static const struct WindowTemplate sDoWhatWithMonMsgWindowTemplate =
     .bg = 2,
     .tilemapLeft = 1,
     .tilemapTop = 17,
-    .width = 16,
+    .width = 20, // Breezy: 16 in vanilla, widened up to the action menu
     .height = 2,
     .paletteNum = 15,
     .baseBlock = 0x279,

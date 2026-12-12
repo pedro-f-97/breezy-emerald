@@ -189,6 +189,15 @@ fixed and retested.
   - [ ] The R icon is in place, and the "captured all" Poké Ball symbols show next to the WATER and LAND labels.
   - [ ] Searching a species and catching it still works; a found item matches the chances shown.
 
+- [ ] **Party screen redesign** — in-game testing pending.
+  - [ ] The party screen has the dark grid background and light boxes; the cursor box is blue, fainted Pokémon pink, a Pokémon being switched green, empty slots dark.
+  - [ ] Up and Down wrap around the party and never stop on a Cancel or Confirm position, in the field and in single and double battles.
+  - [ ] The bottom right corner shows B CANCEL, and B cancels; after a faint in battle the hint is not shown.
+  - [ ] In Scott's challenges and the Battle Frontier, the corner also shows START CONFIRM; START with too few Pokémon shows the error message, with the right number it confirms. The cursor stays on the last Pokémon chosen.
+  - [ ] Item use, Give, Softboiled, move tutors and the multi battle partner screen still look and work correctly.
+  - [ ] Message boxes, action menus and Yes/No boxes in the party screen have the light grey frame of the hint box, whatever frame is chosen in the options; outside the party screen the chosen frame is unchanged.
+  - [ ] Long messages in the narrower message box (e.g. "Send which POKéMON to the PC?") fit on one line.
+
 - [ ] **Ledge landing check** — in-game testing pending.
   - [ ] With an NPC standing just past a ledge, walking into the ledge does not jump; the player bumps and stays on the tile before the ledge.
   - [ ] With the landing tile free, ledges jump as before, on foot and on the Bike; the following Pokémon does not block the jump.

@@ -103,6 +103,9 @@ a new one. Details live in the other documents; history lives in git.
   shows the species' EV yield, its Hidden Ability (even before it is
   caught) and the held items it can have, with their chances. The unused
   Hidden row is gone.
+- The party screen matches the look of the summary screen. The cursor
+  moves only between Pokémon; B cancels and, when choosing Pokémon for a
+  challenge, START confirms, as shown in the bottom right corner.
 - The DexNav's shaking grass shows only the grass blades, not a square
   of ground, so it no longer stands out from the fog in Deep Petalburg
   Woods.

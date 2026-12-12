@@ -75,6 +75,22 @@ Systems written or changed for the project, with their main code.
 - **BW-style summary screen**: `src/bw_summary_screen.c`, opened by
   `ShowPokemonSummaryScreen()`. The original screen is kept only for the
   Bring X Pick Y enemy team sheet (`SUMMARY_MODE_BXPY`).
+- **Party screen**: background and slot art in `graphics/party_menu/bg.png`
+  and the `slot_*.bin` tilemaps (box state colours in its palettes 3–10).
+  Cancel and Confirm are no longer cursor positions: the cursor wraps
+  around the party, B cancels and, in `PARTY_MENU_TYPE_CHOOSE_NUMBER`,
+  START runs the confirm check (`Task_HandleChooseMonInput()`,
+  `src/party_menu.c`). `CreateButtonHintWindow()` draws the B CANCEL and
+  START CONFIRM hints; none where B cannot cancel (send-out after a
+  faint, showcase). The default message box is 20 tiles wide instead of
+  21 to make room (`sDefaultPartyMsgWindowTemplate`), and the "Do what
+  with this Pokémon?" box 20 instead of 16, up to the action menu. Party menu windows
+  use their own frame (`graphics/party_menu/window_frame.png`,
+  `LoadPartyMenuWindowFrame()`) and grey text colours, not the frame
+  chosen in the options; the short prompts (`DisplayPartyMenuStdMessage()`)
+  and the action menus (`DisplaySelectionWindow()`) use
+  `FONT_SMALL_NARROWER`, like the hints; the action menu is as narrow as
+  its longest option, but never narrower than the hints panel.
 - **TM list**: TM01–TM300 (`FOREACH_TM`, `include/constants/tms_hms.h`;
   list in `moves.md`); HM05 is Rock Climb, Flash is TM70 with no badge.
   TM93–TM300 have no item description: `GetItemDescription()`
