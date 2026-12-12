@@ -18940,3 +18940,71 @@ Jolly Nature
 - Bug Bite
 - Bite
 - Agility
+
+=== TRAINER_MILES ===
+Name: MILES
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Basculin-Red-Striped @ Oran Berry
+Level: 19
+IVs: 3 HP / 12 Atk / 5 Def / 1 SpA / 4 SpD / 9 Spe
+Ability: Reckless
+Impish Nature
+- Aqua Jet
+- Bite
+- Flail
+- Tail Whip
+
+Basculin-Blue-Striped @ Oran Berry
+Level: 20
+IVs: 6 HP / 2 Atk / 11 Def / 0 SpA / 3 SpD / 13 Spe
+Ability: Rock Head
+Naive Nature
+- Aqua Jet
+- Bite
+- Scary Face
+- Water Gun
+
+=== TRAINER_SELENE ===
+Name: SELENE
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Phantump
+Level: 18
+IVs: 2 HP / 11 Atk / 4 Def / 0 SpA / 6 SpD / 3 Spe
+Ability: Natural Cure
+Careful Nature
+- Branch Poke
+- Leech Seed
+- Confuse Ray
+- Will-O-Wisp
+
+Pumpkaboo @ Oran Berry
+Level: 19
+IVs: 8 HP / 1 Atk / 10 Def / 3 SpA / 4 SpD / 0 Spe
+Ability: Insomnia
+Calm Nature
+- Shadow Sneak
+- Confuse Ray
+- Razor Leaf
+- Leech Seed
+
+Carnivine
+Level: 19
+IVs: 12 HP / 6 Atk / 2 Def / 0 SpA / 3 SpD / 5 Spe
+Ability: Levitate
+Relaxed Nature
+- Bite
+- Vine Whip
+- Bind
+- Sweet Scent

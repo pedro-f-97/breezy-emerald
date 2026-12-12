@@ -47,8 +47,9 @@ a new one. Details live in the other documents; history lives in git.
   required trainers.
 - Roxanne and the Rustboro Gym have new teams and higher levels.
 - Team Aqua uses its own species lines.
-- New trainers in Petalburg Woods, Deep Petalburg Woods, Rustboro Pond,
-  Route 116 and Rusturf Tunnel.
+- New trainers in Petalburg Woods, Deep Petalburg Woods (including a
+  Hex Maniac who hints at its night Pokémon), Rustboro Pond, Route 116 and
+  Rusturf Tunnel.
 - Required battles against Wally in Petalburg City and against the rival
   in Rustboro City.
 - Scott's challenges in Rustboro City: a Battle Dome series against

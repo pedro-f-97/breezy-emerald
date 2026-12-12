@@ -156,6 +156,7 @@ In story order:
 | Petalburg Woods (Cut area) | Picnicker Hazel, the Deep Woods opening Grunt | 17–18 |
 | Deep Petalburg Woods | Five Grunts, then Shelly | 17–19, 22 |
 | Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory | 18–20 |
+| Deep Petalburg Woods (optional) | Fisherman Miles, Hex Maniac Selene | 18–20 |
 | Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |
 | Scott's Battle Palace | Spenser | 22–25 |
 | Route 115 | South trainers, then the north forest | 20–21, 22–24 |
@@ -187,6 +188,10 @@ In story order:
   right after the scene, with no heal. Matt is not fought.
 - Bug Catchers Liam and Rory appear by the pond from the next visit after
   the event, with default level-up moves.
+- Fisherman Miles (west shore of the pond, a Basculin of each form in the
+  game's scope) and Hex Maniac Selene (by the entrance) are optional and
+  always there. Selene's team comes from the night table, and her
+  after-battle text hints that those Pokémon appear only at night.
 
 ### Rustboro Pond
 

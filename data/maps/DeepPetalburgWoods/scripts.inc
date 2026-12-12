@@ -34,6 +34,16 @@ DeepPetalburgWoods_EventScript_BugCatcher2::
 	msgbox DeepPetalburgWoods_Text_RoryPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+DeepPetalburgWoods_EventScript_Miles::
+	trainerbattle_single TRAINER_MILES, DeepPetalburgWoods_Text_MilesIntro, DeepPetalburgWoods_Text_MilesDefeat
+	msgbox DeepPetalburgWoods_Text_MilesPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+DeepPetalburgWoods_EventScript_Selene::
+	trainerbattle_single TRAINER_SELENE, DeepPetalburgWoods_Text_SeleneIntro, DeepPetalburgWoods_Text_SeleneDefeat
+	msgbox DeepPetalburgWoods_Text_SelenePostBattle, MSGBOX_AUTOCLOSE
+	end
+
 DeepPetalburgWoods_EventScript_Grunt1::
 	trainerbattle_single TRAINER_GRUNT_DEEP_PETALBURG_WOODS_1, DeepPetalburgWoods_Text_Grunt1Intro, DeepPetalburgWoods_Text_Grunt1Defeat
 	msgbox DeepPetalburgWoods_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE
@@ -357,3 +367,25 @@ DeepPetalburgWoods_Text_RoryDefeat:
 DeepPetalburgWoods_Text_RoryPostBattle:
 	.string "With the swarm calm again, this\n"
 	.string "is the best bug spot in HOENN!$"
+
+DeepPetalburgWoods_Text_MilesIntro:
+	.string "Red-striped, blue-striped...\n"
+	.string "I caught one of each right here!$"
+
+DeepPetalburgWoods_Text_MilesDefeat:
+	.string "My catch got away from me!$"
+
+DeepPetalburgWoods_Text_MilesPostBattle:
+	.string "The pond is full of fish.\n"
+	.string "I'll be here all day.$"
+
+DeepPetalburgWoods_Text_SeleneIntro:
+	.string "These woods are quiet by day.\n"
+	.string "After dark, it's another story!$"
+
+DeepPetalburgWoods_Text_SeleneDefeat:
+	.string "Ooh! You saw right through me!$"
+
+DeepPetalburgWoods_Text_SelenePostBattle:
+	.string "Ghosts only wander these woods\n"
+	.string "at night.$"

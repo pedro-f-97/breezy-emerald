@@ -250,6 +250,9 @@ fixed and retested.
 - [ ] **Deep Petalburg Woods trainers** — in-game testing pending.
   - [ ] Shelly leads with Frillish holding a Damp Rock and sets up rain with Rain Dance; Carvanha and Mantyke (her ace, last) follow; the IVs and EVs match the world viewer.
   - [ ] The five Grunts, Liam and Rory have the natures and IVs shown in the world viewer.
+  - [ ] Fisherman Miles (west shore of the pond, x 27, y 22) spots the player coming from the west and fights with Basculin Red-Striped and Blue-Striped; his texts and team match the world viewer.
+  - [ ] Hex Maniac Selene (near the entrance, x 7, y 17) spots the player coming from the west and fights with Phantump, Pumpkaboo and Carnivine; her after-battle text says ghosts only wander the woods at night.
+  - [ ] Neither trainer blocks the path, and the Grunt at x 27, y 24 can still spot the player.
 
 - [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
   - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
