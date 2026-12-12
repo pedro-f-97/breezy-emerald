@@ -253,6 +253,7 @@ fixed and retested.
 
 - [ ] **Escape Rope in Deep Petalburg Woods** — in-game testing pending.
   - [ ] The item ball at x 12, y 4 (north-west nook) gives an Escape Rope once and does not come back.
+  - [ ] The Escape Rope can be used in Deep Petalburg Woods and takes the player to the last Pokémon Center.
 
 - [ ] **Petalburg Woods entrance Grunt levels** — in-game testing pending.
   - [ ] The Grunt at the Deep Petalburg Woods opening (x 45, y 14) has Corphish 18 (Knock Off, Bubble Beam, Taunt, Harden) and Carvanha 18 (Bite, Aqua Jet, Poison Fang, Scary Face).

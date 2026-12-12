@@ -216,7 +216,8 @@ Psyducks.
 ## Deep Petalburg Woods
 
 - **New map**, entered only from Petalburg Woods. Darker than Petalburg
-  Woods, with fog; a pond with a diving spot (Surf and Dive).
+  Woods, with fog; a pond with a diving spot (Surf and Dive). Escape Rope
+  works here.
 - **Event**: five Team Aqua Grunts (two required) guard the way to the
   pond, where Matt and Shelly search for the Blue Orb. Norman arrives and
   faces Matt; the player battles Shelly (a loss can be retried). Then
