@@ -56,8 +56,6 @@ fixed rules.
   Berries and simple items (e.g. type-boosting items); experienced
   trainers and bosses competitive items from the fifth badge, and before
   that only on a boss's ace.
-- **Hidden abilities**: never for novices; rare for themed trainers, from
-  the third badge; allowed for experienced trainers and bosses.
 - **Evolutions**: no Pokémon below the level at which it can evolve.
   - Level: the normal evolution level.
   - Trade: level 36 (`P_TRADE_EVO_LEVEL`).
