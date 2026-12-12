@@ -139,7 +139,10 @@ Psyducks.
 ## Route 104
 
 - **Beach**: redrawn, with a sandy cape, a cliff and a grassy area with
-  tall grass; a Full Heal on the grassy point.
+  tall grass; a Full Heal on the grassy point. The sand is elevation 3, so
+  Surf starts and ends on it; the grassy area south of the cliff and its
+  corridor (x 32–33) are elevation 4, entered at (32–33, 33) (elevation 0),
+  so the cliff cannot be climbed from the sand.
 - **Rock Smash rocks**: four on the beach (Binacle).
 - **Team Aqua blockade**: Mr. Briney's stolen boat blocks the only
   channel south to Route 105; trigger tiles turn the player back. Nothing

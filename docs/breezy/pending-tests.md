@@ -81,6 +81,10 @@ fixed and retested.
   - [ ] An old save that finished the Deep Woods event before this change: the Gym opens on entering Petalburg City.
   - [ ] Obedience after the Stone and Balance Badges is level 30: a traded Pokémon (or one met above level 30) may disobey, one at or below level 30 obeys.
 
+- [ ] **Route 104 beach elevation fix** — validated in the emulator (2026-12-12): Surf starts from the west beach sand and ends back on it; from the sand at (27, 39) the cliff cannot be climbed; the corridor at x 32–33 leads into the grassy area and its tall grass gives encounters.
+  - [ ] Surfing from and onto the lower beach (south of Billy) also works.
+  - [ ] The Full Heal at (22, 41) is still picked up from (23, 41), not from the sand at (22, 40).
+
 - [ ] **Team Aqua boat blockade** (moved from Route 105 to the south of Route 104) — in-game testing pending.
   - [ ] Surfing south on Route 104 towards the channel at x 15–20: on row y 42 (x 11–20) the warning shouted from the boat shows and the player is moved back north, on every tile of the row.
   - [ ] Mr. Briney's boat is visible at x 17, y 44, looks right in the channel and can be talked to ("It's MR. BRINEY's boat!"); no Grunt is shown.
