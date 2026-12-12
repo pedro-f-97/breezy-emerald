@@ -107,7 +107,8 @@ Psyducks.
   Town.
 - **Psyducks**: nine Psyducks on the west beach block surfing from
   Oldale's side to the east part and Route 110. They leave when given the
-  Soothing Tea (`FLAG_HIDE_ROUTE_103_PSYDUCKS`).
+  Soothing Tea (`FLAG_HIDE_ROUTE_103_PSYDUCKS`). The boy among them, at
+  (20, 10), stands still instead of wandering onto their tiles.
 - **Soothing Tea** (new key item): given by an old woman at the tip of the
   east sand spit, reachable on foot only from Route 110
   (`FLAG_RECEIVED_SOOTHING_TEA`).

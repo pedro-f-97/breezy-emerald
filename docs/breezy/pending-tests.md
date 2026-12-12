@@ -277,6 +277,7 @@ fixed and retested.
   - [ ] With the Soothing Tea, answering yes removes the item and all nine Psyducks; they stay gone after leaving and coming back.
   - [ ] Wild Psyduck (Lv. 4) can appear, rarely, in the Route 103 grass.
   - [ ] The Soothing Tea shows in the Key Items pocket with the Tea icon and its description.
+  - [ ] The boy at (20, 10) stays on his tile and looks around; he never shares a tile with a Psyduck.
 
 - [ ] **Deep Petalburg Woods trainers** — in-game testing pending.
   - [ ] Shelly leads with Frillish holding a Damp Rock and sets up rain with Rain Dance; Carvanha and Mantyke (her ace, last) follow; the IVs and EVs match the world viewer.
