@@ -40,6 +40,10 @@ void ReshowBattleScreenAfterMenu(void)
     SetGpuReg(REG_OFFSET_MOSAIC, 0);
     gBattleScripting.reshowMainState = 0;
     gBattleScripting.reshowHelperState = 0;
+    // Breezy Emerald: the menu reset all tasks, so a KO animation that was still
+    // running (B_ANIMATE_MON_AFTER_KO) never lowered this counter, and the next
+    // waitanimation would wait for it forever.
+    gBattleStruct->battlerKOAnimsRunning = 0;
     SetMainCallback2(CB2_ReshowBattleScreenAfterMenu);
 }
 

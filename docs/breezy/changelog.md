@@ -20,6 +20,8 @@ a new one. Details live in the other documents; history lives in git.
   indicator.
 - Battles take the day/night tint of the map outside.
 - Overworld fog does not change battles.
+- Fixed a freeze on the first move after choosing a new Pokémon when
+  one of yours fainted.
 
 ## Pokémon
 

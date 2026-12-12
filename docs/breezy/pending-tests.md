@@ -178,6 +178,10 @@ fixed and retested.
   - [ ] With the landing tile free, ledges jump as before, on foot and on the Bike; the following Pokémon does not block the jump.
   - [ ] A decorative Pokémon object on the landing tile blocks the jump like an NPC.
 
+- [ ] **No freeze after choosing a Pokémon to replace a fainted one** — in-game testing pending.
+  - [ ] In a trainer battle, when one of your Pokémon faints, choosing the next one quickly (pressing A right away) and attacking: the first move of the turn, yours or the opponent's, plays and the battle goes on (e.g. the Grunt at the Deep Petalburg Woods opening, or Roxanne).
+  - [ ] The opponent's KO animation still plays when your Pokémon faints.
+
 - [ ] **Registered item list** (new game recommended) — in-game testing pending.
   - [ ] REGISTER on several key items: each shows the SELECT icon in the Bag; DESELECT removes the icon; the 11th item shows the "No more items can be registered" message and the Bag keeps working.
   - [ ] SELECT with no item registered shows the usual message; with one item it uses it at once (e.g. the BIKE).

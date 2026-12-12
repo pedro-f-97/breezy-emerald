@@ -126,6 +126,11 @@ Systems written or changed for the project, with their main code.
 - **Ledge landing check**: the player does not jump a ledge when an
   object stands on the landing tile (`CheckForObjectEventCollision()`,
   `src/field_player_avatar.c`); the player bumps instead.
+- **KO animation counter reset**: `ReshowBattleScreenAfterMenu()`
+  (`src/reshow_battle_screen.c`) sets `battlerKOAnimsRunning` to 0, as
+  the menu reset all tasks; an opponent's KO animation cut short by the
+  party menu otherwise blocked the next `waitanimation` forever
+  (pokeemerald-expansion bug).
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
 - **Time-of-Day Wild Encounters**: two periods (`GetEncounterPeriod`,
