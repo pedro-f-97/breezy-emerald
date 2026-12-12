@@ -97,8 +97,12 @@ a new one. Details live in the other documents; history lives in git.
 
 ## Overworld and Interface
 
-- DexNav without search levels, with relaxed search rules and the
-  species' EV yield; PokéNav calls and the end of a Repel no longer interrupt a search.
+- DexNav without search levels, with relaxed search rules; PokéNav calls
+  and the end of a Repel no longer interrupt a search.
+- The DexNav screen matches the look of the summary screen. Its panel
+  shows the species' EV yield, its Hidden Ability (even before it is
+  caught) and the held items it can have, with their chances. The unused
+  Hidden row is gone.
 - The DexNav's shaking grass shows only the grass blades, not a square
   of ground, so it no longer stands out from the fog in Deep Petalburg
   Woods.

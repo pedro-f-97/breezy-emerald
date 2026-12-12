@@ -72,6 +72,7 @@ enum WindowIds
 {
     WINDOW_INFO,
     WINDOW_REGISTERED,
+    WINDOW_DETAILS,
     WINDOW_COUNT,
 };
 
@@ -146,6 +147,7 @@ static void PrintCurrentSpeciesInfo(void);
 static bool8 TryStartHiddenMonFieldEffect(enum EncounterType environment, u8 xSize, u8 ySize, bool8 smallScan);
 static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst);
 static enum Item DexNavGenerateHeldItem(enum Species species, u8 searchLevel);
+static enum Item DexNavPickHeldItem(enum Species species, u8 searchLevel, u32 randVal);
 static u8 DexNavGetAbilityNum(enum Species species, u8 searchLevel);
 static u8 DexNavGeneratePotential(u8 searchLevel);
 static u8 DexNavTryGenerateMonLevel(enum Species species, enum EncounterType environment);
@@ -181,7 +183,6 @@ static const u32 sHiddenMonIconGfx[] = INCGFX_U32("graphics/dexnav/hidden.png", 
 
 // strings
 static const u8 sText_DexNav_NoInfo[] = _("--------");
-static const u8 sText_DexNav_CaptureToSee[] = _("Capture first!");
 static const u8 sText_DexNav_PressRToRegister[] = _("R TO REGISTER!");
 static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
 static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
@@ -204,10 +205,10 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
     [WINDOW_INFO] =
     {
         .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 5,
-        .width = 9,
-        .height = 15,
+        .tilemapLeft = 20,
+        .tilemapTop = 2,
+        .width = 10,
+        .height = 13,
         .paletteNum = 15,
         .baseBlock = 1,
     },
@@ -220,6 +221,16 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
         .height = 2,
         .paletteNum = 15,
         .baseBlock = 200,
+    },
+    [WINDOW_DETAILS] =
+    {
+        .bg = 0,
+        .tilemapLeft = 0,
+        .tilemapTop = 15,
+        .width = 30,
+        .height = 5,
+        .paletteNum = 15,
+        .baseBlock = 300,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -1329,7 +1340,12 @@ static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encou
 
 static enum Item DexNavGenerateHeldItem(enum Species species, u8 searchLevel)
 {
-    u16 randVal = Random() % 100;
+    return DexNavPickHeldItem(species, searchLevel, Random() % 100);
+}
+
+// Breezy Emerald: split from DexNavGenerateHeldItem so the GUI can count the chance of each item
+static enum Item DexNavPickHeldItem(enum Species species, u8 searchLevel, u32 randVal)
+{
     u8 searchLevelInfluence = searchLevel >> 1;
     enum Item item1 = gSpeciesInfo[species].itemCommon;
     enum Item item2 = gSpeciesInfo[species].itemRare;
@@ -1698,11 +1714,6 @@ static void UpdateCursorPosition(void)
         y = ROW_LAND_BOT_ICON_Y;
         sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
         break;
-    case ROW_HIDDEN:
-        x = ROW_HIDDEN_ICON_X + (24 * sDexNavUiDataPtr->cursorCol);
-        y = ROW_HIDDEN_ICON_Y;
-        sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_HIDDEN;
-        break;
     default:
         return;
     }
@@ -1801,37 +1812,6 @@ static bool8 CapturedAllWaterMons(u32 headerId)
     return TRUE;    //technically, no mon data means you caught them all
 }
 
-static bool8 CapturedAllHiddenMons(u32 headerId)
-{
-    u32 i;
-    enum Species species;
-    u8 count = 0;
-    enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HIDDEN);
-
-        const struct WildPokemonInfo *hiddenMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo;
-
-    if (hiddenMonsInfo != NULL)
-    {
-        for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; ++i)
-        {
-            species = hiddenMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE)
-            {
-                count++;
-                if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
-                    break;
-            }
-        }
-
-        if (i >= NUM_HIDDEN_MONS_ENCOUNTER_SLOTS && count > 0)
-            return TRUE;
-        else
-            return FALSE;
-    }
-
-    return TRUE;    //technically, no mon data means you caught them all
-}
-
 static void DexNavLoadCapturedAllSymbols(void)
 {
     u32 headerId = GetCurrentMapWildMonHeaderId();
@@ -1840,14 +1820,12 @@ static void DexNavLoadCapturedAllSymbols(void)
 
     LoadCompressedSpriteSheetUsingHeap(&sCapturedAllPokemonSpriteSheet);
 
+    // Breezy: next to the WATER and LAND labels of the redesigned GUI
     if (CapturedAllLandMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 152, 58, 0);
+        CreateSprite(&sCaptureAllMonsSpriteTemplate, 57, 61, 0);
 
     if (CapturedAllWaterMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 139, 17, 0);
-
-    if (CapturedAllHiddenMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 114, 123, 0);
+        CreateSprite(&sCaptureAllMonsSpriteTemplate, 65, 21, 0);
 }
 
 //#define WIN_DETAILS_TILE        0x3a3
@@ -2033,19 +2011,6 @@ static void DrawSpeciesIcons(void)
         y = ROW_WATER_ICON_Y;
         TryDrawIconInSlot(species, x, y);
     }
-
-    for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; i++)
-    {
-        species = sDexNavUiDataPtr->hiddenSpecies[i];
-        x = ROW_HIDDEN_ICON_X + 24 * i;
-        y = ROW_HIDDEN_ICON_Y;
-        if (FlagGet(DN_FLAG_DETECTOR_MODE))
-            TryDrawIconInSlot(species, x, y);
-       else if (species == SPECIES_NONE || species > NUM_SPECIES)
-            CreateNoDataIcon(x, y);
-        else
-            CreateMonIcon(SPECIES_NONE, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF); //question mark if detector mode inactive
-    }
 }
 
 static enum Species DexNavGetSpecies(void)
@@ -2062,12 +2027,6 @@ static enum Species DexNavGetSpecies(void)
         break;
     case ROW_LAND_BOT:
         species = sDexNavUiDataPtr->landSpecies[sDexNavUiDataPtr->cursorCol + COL_LAND_COUNT];
-        break;
-    case ROW_HIDDEN:
-        if (!FlagGet(DN_FLAG_DETECTOR_MODE))
-            species = SPECIES_NONE;
-        else
-            species = sDexNavUiDataPtr->hiddenSpecies[sDexNavUiDataPtr->cursorCol];
         break;
     default:
         return SPECIES_NONE;
@@ -2159,6 +2118,74 @@ static void GetSpeciesEvYieldString(enum Species species, u8 *dst)
 }
 #endif
 
+static const u8 sText_DexNav_ItemChance[] = _("{STR_VAR_1} {STR_VAR_2}%");
+static const u8 sText_DexNav_LabelSpecies[] = _("SPECIES");
+static const u8 sText_DexNav_LabelType[] = _("TYPE");
+static const u8 sText_DexNav_LabelEvYield[] = _("EV YIELD");
+static const u8 sText_DexNav_LabelHiddenAbility[] = _("HIDDEN ABILITY");
+static const u8 sText_DexNav_LabelHeldItem[] = _("HELD ITEM");
+
+// Breezy Emerald: the info panel has pill labels (baked into the background) with the text printed over them
+static void PrintInfoLabel(u8 windowId, const u8 *label, u32 x, u32 y, u32 width)
+{
+    AddTextPrinterParameterized3(windowId, GetFontIdToFit(label, FONT_SMALL, 0, width), x, y, sFontColor_White, 0, label);
+}
+
+static void PrintSpeciesHeldItems(enum Species species)
+{
+    enum Item items[2] = {ITEM_NONE, ITEM_NONE};
+    u32 chances[2] = {0, 0};
+    u32 randVal, i, count = 0;
+
+    PrintInfoLabel(WINDOW_DETAILS, sText_DexNav_LabelHeldItem, DETAILS_ITEM_X + 8, DETAILS_LABEL_Y, DETAILS_ITEM_WIDTH);
+    if (species == SPECIES_NONE)
+    {
+        AddTextPrinterParameterized3(WINDOW_DETAILS, FONT_SMALL, DETAILS_ITEM_X + 4, DETAILS_VALUE_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        return;
+    }
+
+    // Count how often each item comes out of the same roll the search uses
+    for (randVal = 0; randVal < 100; randVal++)
+    {
+        enum Item item = DexNavPickHeldItem(species, GetSearchLevel(species), randVal);
+
+        if (item == ITEM_NONE)
+            continue;
+        for (i = 0; i < count && items[i] != item; i++);
+        if (i == count)
+            items[count++] = item;
+        chances[i]++;
+    }
+
+    if (count == 0)
+    {
+        AddTextPrinterParameterized3(WINDOW_DETAILS, FONT_SMALL, DETAILS_ITEM_X + 4, DETAILS_VALUE_Y, sFontColor_Black, 0, gText_None);
+        return;
+    }
+
+    // The most likely item goes first
+    if (count == 2 && chances[1] > chances[0])
+    {
+        enum Item itemTmp = items[0];
+        u32 chanceTmp = chances[0];
+
+        items[0] = items[1];
+        chances[0] = chances[1];
+        items[1] = itemTmp;
+        chances[1] = chanceTmp;
+    }
+
+    for (i = 0; i < count; i++)
+    {
+        CopyItemName(items[i], gStringVar3);
+        StringCopyUppercase(gStringVar1, gStringVar3);
+        ConvertIntToDecimalStringN(gStringVar2, chances[i], STR_CONV_MODE_LEFT_ALIGN, 3);
+        StringExpandPlaceholders(gStringVar4, sText_DexNav_ItemChance);
+        AddTextPrinterParameterized3(WINDOW_DETAILS, GetFontIdToFit(gStringVar4, FONT_SMALL, 0, DETAILS_ITEM_WIDTH - 8), DETAILS_ITEM_X + 4,
+                                     DETAILS_VALUE_Y + i * DETAILS_LINE_H, sFontColor_Black, 0, gStringVar4);
+    }
+}
+
 static void PrintCurrentSpeciesInfo(void)
 {
     enum Species species = DexNavGetSpecies();
@@ -2170,12 +2197,19 @@ static void PrintCurrentSpeciesInfo(void)
 
     // clear windows
     FillWindowPixelBuffer(WINDOW_INFO, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    FillWindowPixelBuffer(WINDOW_DETAILS, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+
+    // labels
+    PrintInfoLabel(WINDOW_INFO, sText_DexNav_LabelSpecies, INFO_LABEL_X, INFO_SLOT_Y(0) + INFO_LABEL_Y, INFO_LABEL_WIDTH);
+    PrintInfoLabel(WINDOW_INFO, sText_DexNav_LabelType, INFO_LABEL_X, INFO_SLOT_Y(1) + INFO_LABEL_Y, INFO_LABEL_WIDTH);
+    PrintInfoLabel(WINDOW_INFO, sText_DexNav_LabelEvYield, INFO_LABEL_X, INFO_SLOT_Y(2) + INFO_LABEL_Y, INFO_LABEL_WIDTH);
+    PrintInfoLabel(WINDOW_DETAILS, sText_DexNav_LabelHiddenAbility, DETAILS_ABILITY_X + 8, DETAILS_LABEL_Y, DETAILS_ABILITY_WIDTH);
 
     //species name
     if (species == SPECIES_NONE)
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SPECIES_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_VALUE_X, INFO_SLOT_Y(0) + INFO_VALUE_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     else
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SPECIES_INFO_Y, sFontColor_Black, 0, GetSpeciesName(species));
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_VALUE_X, INFO_SLOT_Y(0) + INFO_VALUE_Y, sFontColor_Black, 0, GetSpeciesName(species));
 
     //type icon(s)
     type1 = GetSpeciesType(species, 0);
@@ -2185,72 +2219,72 @@ static void PrintCurrentSpeciesInfo(void)
 
     if (type1 == type2)
     {
-        SetTypeIconPosAndPal(type1, 186, 69, 0);
+        SetTypeIconPosAndPal(type1, 184, TYPE_ICONS_Y, 0);
         SetSpriteInvisibility(1, TRUE);
     }
     else
     {
-        SetTypeIconPosAndPal(type1, 168, 69, 0);
-        SetTypeIconPosAndPal(type2, 168 + 33, 69, 1);
+        SetTypeIconPosAndPal(type1, 167, TYPE_ICONS_Y, 0);
+        SetTypeIconPosAndPal(type2, 167 + 33, TYPE_ICONS_Y, 1);
     }
 
     //search level
 #if USE_DEXNAV_SEARCH_LEVELS == TRUE
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_VALUE_X, INFO_SLOT_Y(2) + INFO_VALUE_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     }
     else
     {
         ConvertIntToDecimalStringN(gStringVar4, GetSearchLevel(species), 0, 4);
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_VALUE_X, INFO_SLOT_Y(2) + INFO_VALUE_Y, sFontColor_Black, 0, gStringVar4);
     }
 #else
     // Breezy: search levels are disabled, so this slot shows the species' EV yield
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, INFO_VALUE_X, INFO_SLOT_Y(2) + INFO_VALUE_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     }
     else
     {
         GetSpeciesEvYieldString(species, gStringVar4);
         // Three-stat yields do not fit the window in FONT_SMALL
-        AddTextPrinterParameterized3(WINDOW_INFO, GetFontIdToFit(gStringVar4, FONT_SMALL, 0, sDexNavGuiWindowTemplates[WINDOW_INFO].width * 8),
-                                     0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
+        AddTextPrinterParameterized3(WINDOW_INFO, GetFontIdToFit(gStringVar4, FONT_SMALL, 0, INFO_VALUE_WIDTH),
+                                     INFO_VALUE_X, INFO_SLOT_Y(2) + INFO_VALUE_Y, sFontColor_Black, 0, gStringVar4);
     }
 #endif
 
     //hidden ability
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
-    }
-    else if (GetSetPokedexFlag(dexNum, FLAG_GET_CAUGHT))
-    {
-        if (GetSpeciesAbility(species, 2) != ABILITY_NONE)
-            AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, gAbilitiesInfo[GetSpeciesAbility(species, 2)].name);
-        else
-            AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, gText_None);
+        AddTextPrinterParameterized3(WINDOW_DETAILS, FONT_SMALL, DETAILS_ABILITY_X + 4, DETAILS_VALUE_Y, sFontColor_Black, 0, sText_DexNav_NoInfo);
     }
     else
     {
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, HA_INFO_Y, sFontColor_Black, 0, sText_DexNav_CaptureToSee);
+        // Breezy: shown even before the species is caught
+        if (GetSpeciesAbility(species, 2) != ABILITY_NONE)
+            AddTextPrinterParameterized3(WINDOW_DETAILS, GetFontIdToFit(gAbilitiesInfo[GetSpeciesAbility(species, 2)].name, FONT_SMALL, 0, DETAILS_ABILITY_WIDTH - 8),
+                                         DETAILS_ABILITY_X + 4, DETAILS_VALUE_Y, sFontColor_Black, 0, gAbilitiesInfo[GetSpeciesAbility(species, 2)].name);
+        else
+            AddTextPrinterParameterized3(WINDOW_DETAILS, FONT_SMALL, DETAILS_ABILITY_X + 4, DETAILS_VALUE_Y, sFontColor_Black, 0, gText_None);
     }
 
-    //current chain
-    ConvertIntToDecimalStringN(gStringVar1, gSaveBlock3Ptr->dexNavChain, STR_CONV_MODE_LEFT_ALIGN, 3);
-    AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, CHAIN_BONUS_Y, sFontColor_Black, 0, gStringVar1);
+    // Breezy: the held items the species can have, with their chances
+    PrintSpeciesHeldItems(species);
 
     CopyWindowToVram(WINDOW_INFO, 3);
     PutWindowTilemap(WINDOW_INFO);
+    CopyWindowToVram(WINDOW_DETAILS, 3);
+    PutWindowTilemap(WINDOW_DETAILS);
 }
 
-static void PrintMapName(void)
+// Breezy Emerald: the A button prompt replaces the map name, in the style of the summary screen's
+// "A VIEW IV"; the A button icon is part of the background (gui_tiles.png, x 186)
+static const u8 sText_DexNav_SearchPrompt[] = _("SEARCH");
+
+static void PrintSearchPrompt(void)
 {
-    GetMapName(gStringVar3, GetCurrentRegionMapSectionId(), 0);
-    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 108 +
-                                 GetStringRightAlignXOffset(1, gStringVar3, MAP_NAME_LENGTH * GetFontAttribute(1, FONTATTR_MAX_LETTER_WIDTH)),
-                                 0, sFontColor_White, 0, gStringVar3);
+    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 202 - 32, 0, sFontColor_White, 0, sText_DexNav_SearchPrompt);
     CopyWindowToVram(WINDOW_REGISTERED, 3);
 }
 
@@ -2269,7 +2303,7 @@ static void PrintSearchableSpecies(enum Species species)
         AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
     }
 
-    PrintMapName();
+    PrintSearchPrompt();
 }
 
 static void CreateTypeIconSprites(void)
@@ -2438,9 +2472,8 @@ static void Task_DexNavMain(u8 taskId)
     {
         if (sDexNavUiDataPtr->cursorRow == ROW_WATER)
         {
-            sDexNavUiDataPtr->cursorRow = ROW_HIDDEN;
-            if (sDexNavUiDataPtr->cursorCol >= COL_HIDDEN_COUNT)
-                sDexNavUiDataPtr->cursorCol = COL_HIDDEN_MAX;
+            // Breezy: without the Hidden row, up from the water row wraps to the last land row
+            sDexNavUiDataPtr->cursorRow = ROW_LAND_BOT;
         }
         else
         {
@@ -2455,16 +2488,12 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
-        if (sDexNavUiDataPtr->cursorRow == ROW_HIDDEN)
+        if (sDexNavUiDataPtr->cursorRow == ROW_LAND_BOT)
         {
-            sDexNavUiDataPtr->cursorRow = ROW_WATER;
-        }
-        else if (sDexNavUiDataPtr->cursorRow == ROW_LAND_BOT)
-        {
-            if (sDexNavUiDataPtr->cursorCol >= COL_HIDDEN_COUNT)
-                sDexNavUiDataPtr->cursorCol = COL_HIDDEN_MAX;
+            if (sDexNavUiDataPtr->cursorCol > COL_WATER_MAX)
+                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
 
-            sDexNavUiDataPtr->cursorRow++;
+            sDexNavUiDataPtr->cursorRow = ROW_WATER;
         }
         else
         {
@@ -2482,9 +2511,6 @@ static void Task_DexNavMain(u8 taskId)
             {
             case ROW_WATER:
                 sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
-                break;
-            case ROW_HIDDEN:
-                sDexNavUiDataPtr->cursorCol = COL_HIDDEN_MAX;
                 break;
             default:
                 sDexNavUiDataPtr->cursorCol = COL_LAND_MAX;
@@ -2505,12 +2531,6 @@ static void Task_DexNavMain(u8 taskId)
         {
         case ROW_WATER:
             if (sDexNavUiDataPtr->cursorCol == COL_WATER_MAX)
-                sDexNavUiDataPtr->cursorCol = 0;
-            else
-                sDexNavUiDataPtr->cursorCol++;
-            break;
-        case ROW_HIDDEN:
-            if (sDexNavUiDataPtr->cursorCol == COL_HIDDEN_MAX)
                 sDexNavUiDataPtr->cursorCol = 0;
             else
                 sDexNavUiDataPtr->cursorCol++;
@@ -2569,7 +2589,7 @@ static void Task_DexNavMain(u8 taskId)
         {
             gSpecialVar_0x8000 = species;
             gSpecialVar_0x8001 = sDexNavUiDataPtr->environment;
-            gSpecialVar_0x8002 = (sDexNavUiDataPtr->cursorRow == ROW_HIDDEN) ? TRUE : FALSE;
+            gSpecialVar_0x8002 = FALSE; // Breezy: the Hidden row was removed
             PlaySE(SE_DEX_SEARCH);
             BeginNormalPaletteFade(0xFFFFFFFF, 0, 0, 16, RGB_BLACK);
             task->func = Task_DexNavExitAndSearch;

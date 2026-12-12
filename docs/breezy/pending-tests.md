@@ -178,6 +178,17 @@ fixed and retested.
   - [ ] On a map without fog, the shaking grass looks as before.
   - [ ] Jumping a ledge into long grass shows the same effect as before.
 
+- [ ] **DexNav info panel** — in-game testing pending.
+  - [ ] The screen has the summary screen's look (dark grid background, grey labels, light boxes), and the type icons fit inside the TYPE box.
+  - [ ] The right column shows species, type and EV yield, and the bottom strip the Hidden Ability and the held items, all inside their boxes with no text cut off.
+  - [ ] A species with two items (e.g. Foongus) shows both on two lines, the most likely first, with the chances; one item shows a single line; none shows "None".
+  - [ ] The Hidden Ability shows for species not yet caught; unseen species show dashes.
+  - [ ] There is no Hidden box; Up from the water row goes to the last land row and Down from it goes back to the water row, with the cursor on a valid slot.
+  - [ ] The top bar shows the registered species on the left and the A button with SEARCH on the right (no map name); A still starts the search.
+  - [ ] Item names are in capital letters.
+  - [ ] The R icon is in place, and the "captured all" Poké Ball symbols show next to the WATER and LAND labels.
+  - [ ] Searching a species and catching it still works; a found item matches the chances shown.
+
 - [ ] **Ledge landing check** — in-game testing pending.
   - [ ] With an NPC standing just past a ledge, walking into the ledge does not jump; the player bumps and stays on the tile before the ledge.
   - [ ] With the landing tile free, ledges jump as before, on foot and on the Bike; the following Pokémon does not block the jump.

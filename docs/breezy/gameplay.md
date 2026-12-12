@@ -116,9 +116,13 @@ Systems written or changed for the project, with their main code.
   (`InitMainMenu()`, `src/main_menu.c`).
 - **Quick Pokémon Center healing**: `Common_EventScript_PkmnCenterNurse`
   (`data/scripts/pkmn_center_nurse.inc`).
-- **DexNav**: given with the Pokédex (`DN_FLAG_DEXNAV_GET`); the EV yield
-  replaces the search level box (`src/dexnav.c`, label in
-  `graphics/dexnav/gui_tiles.png`); R in the GUI unregisters a species.
+- **DexNav**: given with the Pokédex (`DN_FLAG_DEXNAV_GET`); R in the GUI
+  unregisters a species. The info panel (`src/dexnav.c`, background in
+  `graphics/dexnav/gui_tiles.png`) shows species, type and EV yield (it
+  replaces the search level), then the Hidden Ability, always, and the
+  held items with their chances, counted from the same roll the search
+  uses (`DexNavPickHeldItem()`). The Hidden row and the SEARCH button
+  were removed; an "A SEARCH" prompt in the top bar replaces the map name.
   No Match Call starts during a search (`IsDexNavSearchActive()` in
   `TryStartMatchCall()`), and Repel and Lure steps pause
   (`UpdateRepelCounter()`), so neither can interrupt it.

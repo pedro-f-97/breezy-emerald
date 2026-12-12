@@ -9,19 +9,15 @@ enum RowGUIInfo
     ROW_WATER,
     ROW_LAND_TOP,
     ROW_LAND_BOT,
-    ROW_HIDDEN,
     ROWS_COUNT
 };
 
-#define ROW_WATER_ICON_X        30
-#define ROW_WATER_ICON_Y        35
+#define ROW_WATER_ICON_X        25
+#define ROW_WATER_ICON_Y        37
 
-#define ROW_LAND_ICON_X         20
-#define ROW_LAND_TOP_ICON_Y     72
+#define ROW_LAND_ICON_X         23
+#define ROW_LAND_TOP_ICON_Y     74
 #define ROW_LAND_BOT_ICON_Y     (ROW_LAND_TOP_ICON_Y + 28)
-
-#define ROW_HIDDEN_ICON_X       52
-#define ROW_HIDDEN_ICON_Y       138
 
 enum EncounterType
 {
@@ -32,11 +28,9 @@ enum EncounterType
 
 #define COL_WATER_COUNT         5
 #define COL_LAND_COUNT          6
-#define COL_HIDDEN_COUNT        3
 
 #define COL_WATER_MAX           (COL_WATER_COUNT - 1)
 #define COL_LAND_MAX            (COL_LAND_COUNT - 1)
-#define COL_HIDDEN_MAX          (COL_HIDDEN_COUNT - 1)
 
 // SEARCH INFO
 #define SCANSTART_X             0
@@ -44,11 +38,24 @@ enum EncounterType
 #define SCANSIZE_X              12
 #define SCANSIZE_Y              12
 
-#define SPECIES_INFO_Y          5
-#define TYPE_ICONS_Y            (SPECIES_INFO_Y + 24)
-#define SEARCH_LEVEL_Y          (TYPE_ICONS_Y + 24)
-#define HA_INFO_Y               (SEARCH_LEVEL_Y + 24)
-#define CHAIN_BONUS_Y           (HA_INFO_Y + 24)
+// Breezy Emerald: info panel layout. WINDOW_INFO (right column) starts at x 160, y 16 and
+// WINDOW_DETAILS (bottom strip) at x 0, y 120; the pill labels and boxes are in gui_tiles.png
+#define INFO_SLOT_Y(n)          ((n) == 0 ? 1 : (n) == 1 ? 36 : 75)   // top of the n-th label pill in WINDOW_INFO
+#define INFO_LABEL_X            12
+#define INFO_LABEL_Y            -1
+#define INFO_LABEL_WIDTH        58
+#define INFO_VALUE_X            6
+#define INFO_VALUE_Y            11
+#define INFO_VALUE_WIDTH        68
+#define TYPE_ICONS_Y            64
+
+#define DETAILS_LABEL_Y         0
+#define DETAILS_VALUE_Y         13
+#define DETAILS_LINE_H          12
+#define DETAILS_ABILITY_X       4
+#define DETAILS_ABILITY_WIDTH   100
+#define DETAILS_ITEM_X          110
+#define DETAILS_ITEM_WIDTH      126
 
 #define MON_LEVEL_NONEXISTENT   255 // If mon not in area GetEncounterLevel returns this to exit the search
 
