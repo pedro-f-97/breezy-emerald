@@ -479,7 +479,7 @@ fixed and retested.
   - [ ] Walking west on each of the four rows (y 10–13 at x 8), Wally notices the player, walks up correctly and the battle starts after his lines.
   - [ ] His intro says he is a beginner Trainer who caught his first Pokémon recently; the text fits in the boxes.
   - [ ] After winning, the screen fades, Wally is gone and the west exit to Route 104 is open; Scott's scene still happens further west. Retest: after the fade the colours must be normal for the time of day. First test: the screen stayed much darker after the fade until the player changed maps; fixed by using `fadescreenswapbuffers` (see "In-place fades" in `gameplay.md`).
-  - [ ] Wally sends Swablu first and keeps Ralts (his ace) for last; with IVs 13–16 the battle is harder than before but fair for a player who fought the Route 102 trainers.
+  - [ ] Wally sends Swablu first and keeps Ralts (his ace) for last; the battle is harder than before but fair for a player who fought the Route 102 trainers.
   - [ ] Losing sends the player to the Pokémon Center, and the scene starts again when walking west.
   - [ ] Wally's mother is no longer in the city; Wally's parents' lines talk about the battle.
   - [ ] Prof. Birch still moves between his lab, Route 101 and Route 103 on later days.
