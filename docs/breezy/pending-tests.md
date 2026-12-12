@@ -212,6 +212,7 @@ fixed and retested.
   - [ ] With an NPC standing just past a ledge, walking into the ledge does not jump; the player bumps and stays on the tile before the ledge.
   - [ ] With the landing tile free, ledges jump as before, on foot and on the Bike; the following Pokémon does not block the jump.
   - [ ] A decorative Pokémon object on the landing tile blocks the jump like an NPC.
+  - ✅ Surfing on the west Route 102 pond into its right bank (x 34, y 4–7) does not jump the ledge; the player stays on the water (emulator, 2026-12-12).
 
 - [ ] **No freeze after choosing a Pokémon to replace a fainted one** — in-game testing pending.
   - [ ] In a trainer battle, when one of your Pokémon faints, choosing the next one quickly (pressing A right away) and attacking: the first move of the turn, yours or the opponent's, plays and the battle goes on (e.g. the Grunt at the Deep Petalburg Woods opening, or Roxanne).

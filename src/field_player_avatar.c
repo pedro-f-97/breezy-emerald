@@ -982,7 +982,9 @@ enum Collision CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16
     if (collision == COLLISION_ELEVATION_MISMATCH && CanStopSurfing(x, y, direction))
         return COLLISION_STOP_SURFING;
 
-    if (ShouldJumpLedge(x, y, direction))
+    // Breezy Emerald: no ledge jumps while surfing (a ledge next to water would
+    // drop the player onto land still surfing); the ledge tile blocks instead
+    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_SURFING) && ShouldJumpLedge(x, y, direction))
     {
         // Breezy Emerald: do not jump when an object stands on the landing tile
         s16 landX = x, landY = y;

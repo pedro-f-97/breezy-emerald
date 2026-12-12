@@ -114,7 +114,7 @@ a new one. Details live in the other documents; history lives in git.
   used automatically when walking into the obstacle.
 - Rock Climb walls.
 - Jumping a ledge can no longer land the player on top of a person or
-  Pokémon.
+  Pokémon, and ledges cannot be jumped while surfing.
 - The first party Pokémon follows the player.
 - AUTO-RUN option; running indoors.
 - Easier fishing with higher bite chances.

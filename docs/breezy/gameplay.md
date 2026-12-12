@@ -147,7 +147,9 @@ Systems written or changed for the project, with their main code.
   (`UpdateRepelCounter()`), so neither can interrupt it.
 - **Ledge landing check**: the player does not jump a ledge when an
   object stands on the landing tile (`CheckForObjectEventCollision()`,
-  `src/field_player_avatar.c`); the player bumps instead.
+  `src/field_player_avatar.c`); the player bumps instead. While surfing,
+  ledges are never jumped and block like a wall (a ledge next to water,
+  as on the Route 102 pond, dropped the player on land still surfing).
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
 - **Time-of-Day Wild Encounters**: two periods (`GetEncounterPeriod`,
