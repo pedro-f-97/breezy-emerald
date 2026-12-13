@@ -50,7 +50,7 @@ Route 101 (2–3), Route 103 (2–4), Route 102 (4–5), Route 104 south (4–6)
 Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
-Desert Underpass (21–25, entered from Fallarbor Town).
+Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -73,13 +73,17 @@ Early surfing: Lv. 15–21.
 - **Desert Underpass**: Woobat (35%, Lv. 21–25), Ditto (35%, Lv. 21–25),
   Zubat (20%, Lv. 21–22) and Golbat (10%, Lv. 23–25), day and night.
   Swoobat and Crobat are not wild (friendship evolutions).
+- **Route 113**: Spinda (30%), Meditite (25%), Kadabra (14%), Drowzee
+  (10%, Lv. 23–25), Hypno (5%, Lv. 26), Larvesta by day or Gligar at
+  night (11%) and Skarmory (5%), Lv. 23–27.
 - **Route 114 surfing**: Poliwag (60%) and Tympole (30%), Lv. 20–24;
   rarely Poliwhirl (6%) and Palpitoad (4%), Lv. 25–27.
 - **Obtained only by breeding** from a wild evolved form: Poochyena
   (Mightyena, Route 121), Seedot (Nuzleaf, Routes 114 and 121), Lotad
   (Lombre, Route 114), Shroomish (Breloom,
   Route 123), Ralts (Kirlia, Route 123), Nincada (Ninjask, Route 120),
-  Weedle and Kakuna (Beedrill, Deep Petalburg Woods).
+  Weedle and Kakuna (Beedrill, Deep Petalburg Woods), Abra (Kadabra,
+  Route 113).
 - **Not found in the Hoenn wild** (obtained by evolution or breeding):
   Linoone, Loudred, Lairon, Manectric, Gloom, Swellow, Slakoth.
 - **Beldum** stays the gift in Steven's house.
@@ -89,7 +93,7 @@ Early surfing: Lv. 15–21.
 ### Temporary tables
 
 These tables are placeholders until their area is redesigned: Routes
-110, 112, 113, 118, 120 and 123, Route 114 fishing, Fiery Path,
+110, 112, 118, 120 and 123, Route 114 fishing, Fiery Path,
 Granite Cave 1F and Steven's room, Meteor Falls, Victory Road, Sky
 Pillar, the Safari Zone, Seafloor Cavern, Cave of Origin and Shoal Cave.
 In particular:

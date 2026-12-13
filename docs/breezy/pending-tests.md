@@ -213,6 +213,10 @@ fixed and retested.
   - [ ] The moved trainers spot the player and can be fought: Madeline (x 54, y 5), Wyatt (x 83, y 11, facing up); the Ninja Boy (x 77, y 9) wanders without getting stuck.
   - [ ] The Super Repel (x 79, y 3) and the Nugget (x 63, y 12) can be picked up.
 
+- [ ] **Route 113 wild encounters** — in-game testing pending.
+  - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
+  - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
+
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
   - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.
@@ -389,9 +393,8 @@ fixed and retested.
   - [ ] The robbery, rival and Scott scenes still play correctly; stepping on the rival trigger at (12, 53) or (13, 53), the rival walks along row 52 (not through the flat) and faces the player.
   - [ ] The DexNav and the Pokédex area screen show the new species in Rustboro City.
 
-- [ ] **Route 116 and Route 113 grass tables (fourth pass)** — Route 116 tested in-game (2026-12-10); Route 113 and the DexNav check are pending.
-  - [ ] Route 113 grass gives Abra (Lv. 14) along with Spinda, Meditite and Skarmory.
-  - [ ] The DexNav and the Pokédex area screen show the new species on both routes.
+- [ ] **Route 116 grass table (fourth pass)** — Route 116 tested in-game (2026-12-10); the DexNav check is pending.
+  - [ ] The DexNav and the Pokédex area screen show the new species on Route 116.
 
 - [ ] **Feebas fishing spots removed** — in-game testing pending.
   - [ ] Fishing many times along Route 119 never gives Feebas; the normal Route 119 fishing table is used.
