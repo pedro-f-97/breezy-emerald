@@ -543,7 +543,11 @@ def main():
     for mid, mp in maps.items():
         m = mp['json']
         for o in m.get('object_events', []):
-            if o.get('script') == 'Common_EventScript_FindItem':
+            # Item balls and fossils, also those with their own script
+            # (e.g. one that can only be taken after an event)
+            is_item_obj = (o.get('graphics_id') in ('OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_FOSSIL')
+                           and str(o.get('trainer_sight_or_berry_tree_id', '')).startswith('ITEM_'))
+            if o.get('script') == 'Common_EventScript_FindItem' or is_item_obj:
                 hidden = 'HIDDEN' in (o.get('flag') or '')
                 add_item(part(mid, o.get('y')), o.get('trainer_sight_or_berry_tree_id', ''), 'hidden' if hidden else 'ground')
             elif o.get('script') == 'BerryTreeScript':
