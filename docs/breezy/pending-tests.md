@@ -158,6 +158,10 @@ fixed and retested.
   - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (Cyndy uses Hariyama from the first battle on; no Medicham, Machamp or Machoke below level 28).
   - [ ] Levels: south trainers 23–24, north forest trainers 24–26 (Timothy's Solrock 26).
 
+- [ ] **Routes 104 and 115 Good Rod slots** — in-game testing pending.
+  - [ ] With the GOOD BAIT (rod level 2), fishing on Route 104 gives Clauncher (Lv. 10–30), Remoraid (Lv. 10–24) and Krabby (Lv. 10–27), besides the Old Rod species; no Magikarp from the Good Rod slots.
+  - [ ] On Route 115 it gives Clauncher, Krabby and Remoraid, besides the Old Rod species; no Magikarp or Wailmer from the Good Rod slots.
+
 - [ ] **Meteor Falls Team Magma Grunts and meteorite scene** — in-game testing pending.
   - [ ] Entering from Route 115, the three Grunts (south passage, the turn to the west, the step up to Cozmo's room) spot the player and cannot be walked past without a battle.
   - [ ] Teams match the world viewer (Trainers mode); the battles use the Team Magma music and texts.

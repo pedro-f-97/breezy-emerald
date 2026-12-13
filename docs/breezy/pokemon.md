@@ -90,7 +90,11 @@ In particular:
 - Most surf tables outside the early sea routes are Tentacool only
   (Routes 110 and 115 with Pelipper 5%, Route 129 with Wailord 1%).
 - Good Rod and Super Rod tables, and Old Rod tables outside the early
-  routes, are vanilla apart from the slot rates.
+  routes, are vanilla apart from the slot rates. Exception: the Good Rod
+  slots of Routes 104 and 115 are Clauncher (60%), Krabby and Remoraid
+  (37% for the species not on the route's Old Rod, 3% for the other, so
+  that with the GOOD BAIT the species are close in frequency), below
+  Kingler's and Octillery's evolution levels.
 
 Open: Mauville City urban encounters (Patrat, Purrloin, Grimer, Glameow
 as candidates; see "Urban Wild Encounters" in `roadmap.md`).
