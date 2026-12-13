@@ -232,7 +232,6 @@ In story order:
   way from the Route 115 entrance to Prof. Cozmo.
 - Grunts 1 and 2 are casual; Grunt 3, the last before Cozmo, is the
   optimized one.
-- No Numel line, kept for Flannery, the next Gym.
 - Tabitha is fought in the meteorite scene (`TRAINER_TABITHA_METEOR_FALLS`),
   with Marowak as the ace holding a Sitrus Berry; his later battles are
   separate entries.
@@ -248,8 +247,6 @@ In story order:
   Route 114), as it is the same Pokémon.
 - Route trainers come after Wally: south trainers at 26–27, centre and
   north trainers at 26–28.
-- No Numel or Slugma line and no Torkoal, kept for Flannery: Kindler
-  Bernie uses Growlithe and Fletchinder.
 - Sr. and Jr. Tyra & Ivy (double battle) no longer use Roselia, which is
   Wally's.
 - The rematches of Lucas, Steve and Bernie are still vanilla.
