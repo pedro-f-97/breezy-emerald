@@ -6959,9 +6959,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Trapinch
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Woobat
+Level: 27
+IVs: 5 HP / 2 Atk / 1 Def / 6 SpA / 4 SpD / 8 Spe
+Ability: Simple
+Naive Nature
+- Air Cutter
+- Confusion
+- Assurance
+- Attract
+
+Cacnea
+Level: 28
+IVs: 7 HP / 3 Atk / 2 Def / 4 SpA / 1 SpD / 2 Spe
+Ability: Sand Veil
+Rash Nature
+- Bullet Seed
+- Payback
+- Leech Seed
+- Sand Attack
 
 === TRAINER_DILLON ===
 Name: DILLON
@@ -6972,9 +6988,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Aron
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Meditite
+Level: 27
+IVs: 3 HP / 8 Atk / 4 Def / 2 SpA / 5 SpD / 7 Spe
+Ability: Telepathy
+Brave Nature
+- Force Palm
+- Zen Headbutt
+- Feint
+- Detect
+
+Kadabra
+Level: 28
+IVs: 4 HP / 1 Atk / 3 Def / 9 SpA / 2 SpD / 5 Spe
+Ability: Synchronize
+Modest Nature
+- Psybeam
+- Psycho Cut
+- Disable
+- Reflect
 
 === TRAINER_CALVIN_2 ===
 Name: CALVIN
@@ -8630,29 +8662,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Koffing
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Gas
-- Tackle
-- Smog
-- Self Destruct
+Sneasel
+Level: 27
+IVs: 5 HP / 12 Atk / 3 Def / 6 SpA / 4 SpD / 13 Spe
+Ability: Inner Focus
+Jolly Nature
+- Icy Wind
+- Metal Claw
+- Quick Attack
+- Taunt
 
-Koffing
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Gas
-- Tackle
-- Smog
-- Self Destruct
-
-Koffing
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Gas
-- Tackle
-- Sludge
-- Self Destruct
+Scyther
+Level: 28
+IVs: 7 HP / 13 Atk / 6 Def / 2 SpA / 5 SpD / 11 Spe
+Ability: Technician
+Adamant Nature
+- Fury Cutter
+- Wing Attack
+- Double Hit
+- Quick Attack
 
 === TRAINER_LUNG ===
 Name: LUNG
@@ -8663,13 +8691,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Koffing
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golbat
+Level: 27
+IVs: 10 HP / 4 Atk / 2 Def / 7 SpA / 3 SpD / 6 Spe
+Ability: Inner Focus
+Naughty Nature
+- Air Cutter
+- Poison Fang
+- Mean Look
+- Supersonic
 
 Ninjask
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 28
+IVs: 3 HP / 9 Atk / 5 Def / 1 SpA / 4 SpD / 11 Spe
+Ability: Infiltrator
+Hasty Nature
+- Aerial Ace
+- Metal Claw
+- Fury Cutter
+- Double Team
 
 === TRAINER_LAO_2 ===
 Name: LAO
@@ -9047,13 +9087,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Ember
-- Tackle
-- Magnitude
+Cherrim
+Level: 28
+IVs: 6 HP / 2 Atk / 5 Def / 13 SpA / 11 SpD / 3 Spe
+Ability: Flower Gift
+Modest Nature
 - Sunny Day
+- Magical Leaf
+- Leech Seed
+- Morning Sun
+
+Larvesta
+Level: 29
+IVs: 12 HP / 14 Atk / 4 Def / 6 SpA / 2 SpD / 5 Spe
+Ability: Flame Body
+Adamant Nature
+- Flame Wheel
+- Flame Charge
+- Struggle Bug
+- String Shot
 
 === TRAINER_CLARISSA ===
 Name: CLARISSA
@@ -14161,12 +14213,21 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Spinda
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 27
+IVs: 2 HP / 6 Atk / 3 Def / 1 SpA / 7 SpD / 4 Spe
+Ability: Own Tempo
+Quirky Nature
+- Teeter Dance
+- Body Slam
+- Psybeam
+- Copycat
 
-Spinda
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ditto
+Level: 27
+IVs: 8 HP / 2 Atk / 5 Def / 3 SpA / 1 SpD / 6 Spe
+Ability: Limber
+Relaxed Nature
+- Transform
 
 === TRAINER_KIM_AND_IRIS ===
 Name: KIM & IRIS
@@ -14765,13 +14826,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Drowzee
+Level: 27
+IVs: 9 HP / 1 Atk / 4 Def / 3 SpA / 7 SpD / 2 Spe
+Ability: Insomnia
+Calm Nature
+- Hypnosis
+- Psybeam
+- Headbutt
+- Poison Gas
 
-Lombre
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jumpluff
+Level: 28
+IVs: 3 HP / 2 Atk / 5 Def / 6 SpA / 1 SpD / 9 Spe
+Ability: Chlorophyll
+Timid Nature
+- Mega Drain
+- Bullet Seed
+- Sleep Powder
+- Fairy Wind
 
 === TRAINER_COBY ===
 Name: COBY
@@ -14783,12 +14856,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Skarmory
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 28
+IVs: 5 HP / 3 Atk / 11 Def / 2 SpA / 6 SpD / 4 Spe
+Ability: Keen Eye
+Impish Nature
+- Steel Wing
+- Wing Attack
+- Slash
+- Sand Attack
 
 Swellow
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 29
+IVs: 3 HP / 6 Atk / 2 Def / 5 SpA / 1 SpD / 12 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Pluck
+- Quick Attack
+- Double Team
 
 === TRAINER_LAWRENCE ===
 Name: LAWRENCE
@@ -14800,12 +14885,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 27
+IVs: 4 HP / 3 Atk / 8 Def / 2 SpA / 6 SpD / 1 Spe
+Ability: Levitate
+Sassy Nature
+- Extrasensory
+- Rock Tomb
+- Rapid Spin
+- Cosmic Power
 
-Sandshrew
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Trapinch
+Level: 28
+IVs: 6 HP / 9 Atk / 2 Def / 5 SpA / 3 SpD / 4 Spe
+Ability: Hyper Cutter
+Adamant Nature
+- Crunch
+- Bulldoze
+- Sand Tomb
+- Sand Attack
 
 === TRAINER_WYATT ===
 Name: WYATT
@@ -14816,13 +14913,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Aron
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mawile
+Level: 28
+IVs: 4 HP / 10 Atk / 6 Def / 1 SpA / 3 SpD / 2 Spe
+Ability: Intimidate
+Brave Nature
+- Crunch
+- Sucker Punch
+- Fairy Wind
+- Iron Defense
 
-Aron
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kangaskhan
+Level: 29
+IVs: 11 HP / 5 Atk / 3 Def / 2 SpA / 7 SpD / 4 Spe
+Ability: Early Bird
+Adamant Nature
+- Fake Out
+- Headbutt
+- Stomp
+- Bite
 
 === TRAINER_ANGELINA ===
 Name: ANGELINA

@@ -235,6 +235,11 @@ fixed and retested.
   - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode); Tyra & Ivy is still a double battle (Gloom 27, Sudowoodo 28).
   - [ ] Later (five badges): the rematches of Lucas, Steve and Bernie (still vanilla) start correctly.
 
+- [ ] **Route 113 trainers** — in-game testing pending.
+  - [ ] Dillon, Jaylen, Sophie, Lawrence, Lao, Lung, Madeline, Wyatt and Coby have two Pokémon at 27–29, and Tori & Tia is still a double battle (Spinda 27, Ditto 27); teams, moves, abilities and natures match the world viewer (Trainers mode).
+  - [ ] Lao and Lung (buried) still jump out of the ash when the player walks next to them.
+  - [ ] Later (five badges): the rematches of Lao and Madeline (still vanilla) start correctly.
+
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".
   - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.

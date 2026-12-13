@@ -163,6 +163,7 @@ In story order:
 | Meteor Falls | Three Team Magma Grunts, then Tabitha | 25–27, 28–30 |
 | Route 114 | Wally, required, four Pokémon | 28–29 |
 | Route 114 | South trainers, then the centre and north | 26–27, 26–28 |
+| Route 113 | Ten route trainers | 27–29 |
 
 ## Notes by Area
 
@@ -250,3 +251,12 @@ In story order:
 - Sr. and Jr. Tyra & Ivy (double battle) no longer use Roselia, which is
   Wally's.
 - The rematches of Lucas, Steve and Bernie are still vanilla.
+
+### Route 113
+
+- Ten route trainers at 27–29, after Route 114 and Fallarbor Town; none
+  is required.
+- Ninja Boy Lao uses fast Pokémon (Sneasel and Scyther) instead of
+  Koffing; Parasol Lady Madeline uses a sun team (Cherrim and Larvesta)
+  instead of Numel.
+- The rematches of Lao and Madeline are still vanilla.
