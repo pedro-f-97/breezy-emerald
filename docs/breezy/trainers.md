@@ -162,6 +162,7 @@ In story order:
 | Route 115 | South trainers, then the north forest | 23–24, 24–26 |
 | Meteor Falls | Three Team Magma Grunts, then Tabitha | 25–27, 28–30 |
 | Route 114 | Wally, required, four Pokémon | 28–29 |
+| Route 114 | South trainers, then the centre and north | 26–27, 26–28 |
 
 ## Notes by Area
 
@@ -245,3 +246,10 @@ In story order:
   Kirlia, his ace (level 29, below Gardevoir's evolution level).
 - Wally's Ralts line has Trace in every battle (Petalburg City and
   Route 114), as it is the same Pokémon.
+- Route trainers come after Wally: south trainers at 26–27, centre and
+  north trainers at 26–28.
+- No Numel or Slugma line and no Torkoal, kept for Flannery: Kindler
+  Bernie uses Growlithe and Fletchinder.
+- Sr. and Jr. Tyra & Ivy (double battle) no longer use Roselia, which is
+  Wally's.
+- The rematches of Lucas, Steve and Bernie are still vanilla.

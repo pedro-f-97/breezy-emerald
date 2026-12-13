@@ -2983,9 +2983,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Aron
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lairon
+Level: 27
+IVs: 2 HP / 0 Atk / 11 Def / 0 SpA / 7 SpD / 0 Spe
+Ability: Sturdy
+Hardy Nature
+- Rock Slide
+- Metal Claw
+- Headbutt
+- Protect
+
+Hawlucha
+Level: 27
+IVs: 4 HP / 0 Atk / 6 Def / 11 SpA / 4 SpD / 4 Spe
+Ability: Limber
+Jolly Nature
+- Brick Break
+- Aerial Ace
+- Hone Claws
+- Detect
 
 === TRAINER_THALIA_1 ===
 Name: THALIA
@@ -4068,13 +4084,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Growlithe
+Level: 26
+IVs: 1 HP / 2 Atk / 4 Def / 12 SpA / 1 SpD / 7 Spe
+Ability: Intimidate
+Naughty Nature
+- Fire Fang
+- Bite
+- Howl
+- Agility
 
-Wingull
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Fletchinder
+Level: 27
+IVs: 6 HP / 3 Atk / 7 Def / 2 SpA / 2 SpD / 6 Spe
+Ability: Flame Body
+Hasty Nature
+- Flame Charge
+- Acrobatics
+- Quick Attack
+- Feint
 
 === TRAINER_BERNIE_2 ===
 Name: BERNIE
@@ -4216,13 +4244,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 Nuzleaf
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 26
+IVs: 5 HP / 7 Atk / 7 Def / 6 SpA / 1 SpD / 6 Spe
+Ability: Early Bird
+Lax Nature
+- Razor Leaf
+- Payback
+- Fake Out
+- Growth
+
+Pancham
+Level: 27
+IVs: 10 HP / 2 Atk / 0 Def / 6 SpA / 5 SpD / 3 Spe
+Ability: Iron Fist
+Adamant Nature
+- Circle Throw
+- Low Sweep
+- Slash
+- Taunt
 
 === TRAINER_JUSTIN ===
 Name: JUSTIN
@@ -7258,17 +7298,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magikarp
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 Goldeen
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 26
+IVs: 0 HP / 1 Atk / 4 Def / 3 SpA / 12 SpD / 7 Spe
+Ability: Swift Swim
+Adamant Nature
+- Horn Attack
+- Water Pulse
+- Supersonic
+- Agility
 
 Barboach
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 27
+IVs: 0 HP / 2 Atk / 8 Def / 6 SpA / 6 SpD / 8 Spe
+Ability: Oblivious
+Relaxed Nature
+- Aqua Tail
+- Water Pulse
+- Mud-Slap
+- Amnesia
+
+Tympole
+Level: 27
+IVs: 13 HP / 0 Atk / 6 Def / 6 SpA / 2 SpD / 5 Spe
+Ability: Hydration
+Modest Nature
+- Bubble Beam
+- Mud Shot
+- Round
+- Supersonic
 
 === TRAINER_ELLIOT_1 ===
 Name: ELLIOT
@@ -7339,8 +7397,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Barboach
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 27
+IVs: 7 HP / 13 Atk / 4 Def / 3 SpA / 12 SpD / 7 Spe
+Ability: Anticipation
+Impish Nature
+- Aqua Tail
+- Water Pulse
+- Rest
+- Snore
+
+Palpitoad
+Level: 28
+IVs: 7 HP / 7 Atk / 0 Def / 10 SpA / 0 SpD / 2 Spe
+Ability: Water Absorb
+Mild Nature
+- Bubble Beam
+- Mud Shot
+- Supersonic
+- Round
 
 === TRAINER_BARNY ===
 Name: BARNY
@@ -9609,13 +9683,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Poliwhirl
+Level: 27
+IVs: 8 HP / 5 Atk / 3 Def / 6 SpA / 3 SpD / 0 Spe
+Ability: Water Absorb
+Bold Nature
+- Bubble Beam
+- Mud Shot
+- Hypnosis
+- Pound
 
-Lombre
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Murkrow
+Level: 28
+IVs: 5 HP / 13 Atk / 4 Def / 4 SpA / 1 SpD / 7 Spe
+Ability: Super Luck
+Naive Nature
+- Wing Attack
+- Assurance
+- Night Shade
+- Haze
 
 === TRAINER_MARTHA ===
 Name: MARTHA
@@ -12924,13 +13010,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Boldore
+Level: 26
+IVs: 11 HP / 1 Atk / 5 Def / 3 SpA / 14 SpD / 2 Spe
+Ability: Sturdy
+Impish Nature
+- Smack Down
+- Headbutt
+- Mud-Slap
+- Iron Defense
 
-Machop
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machoke
+Level: 27
+IVs: 5 HP / 1 Atk / 12 Def / 7 SpA / 13 SpD / 1 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Revenge
+- Scary Face
 
 === TRAINER_LUCAS_1 ===
 Name: LUCAS
@@ -12941,13 +13039,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Onix
+Level: 26
+IVs: 3 HP / 10 Atk / 3 Def / 5 SpA / 4 SpD / 1 Spe
+Ability: Rock Head
+Careful Nature
+- Rock Slide
+- Dragon Breath
+- Curse
+- Screech
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sandslash
+Level: 27
+IVs: 10 HP / 2 Atk / 3 Def / 7 SpA / 5 SpD / 1 Spe
+Ability: Sand Veil
+Brave Nature
+- Bulldoze
+- Crush Claw
+- Rapid Spin
+- Rollout
 
 === TRAINER_ALAN ===
 Name: ALAN
@@ -14092,21 +14202,25 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growth
-- Stun Spore
-- Mega Drain
-- Leech Seed
+Gloom
+Level: 27
+IVs: 0 HP / 9 Atk / 5 Def / 7 SpA / 5 SpD / 4 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Acid
+- Sleep Powder
+- Poison Powder
 
-Graveler
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Defense Curl
-- Rollout
-- Mud Sport
-- Rock Throw
+Sudowoodo
+Level: 28
+IVs: 6 HP / 2 Atk / 7 Def / 12 SpA / 1 SpD / 10 Spe
+Ability: Rock Head
+Brave Nature
+- Rock Tomb
+- Sucker Punch
+- Slam
+- Fake Tears
 
 === TRAINER_MEL_AND_PAUL ===
 Name: MEL & PAUL
@@ -14720,12 +14834,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Lombre
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 26
+IVs: 9 HP / 9 Atk / 3 Def / 6 SpA / 1 SpD / 4 Spe
+Ability: Own Tempo
+Mild Nature
+- Bubble Beam
+- Mega Drain
+- Fake Out
+- Teeter Dance
 
-Marill
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azumarill
+Level: 27
+IVs: 12 HP / 1 Atk / 7 Def / 7 SpA / 6 SpD / 5 Spe
+Ability: Thick Fat
+Careful Nature
+- Aqua Tail
+- Play Rough
+- Bounce
+- Charm
 
 === TRAINER_KAI ===
 Name: KAI
@@ -14736,9 +14862,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Barboach
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Poliwhirl
+Level: 27
+IVs: 1 HP / 3 Atk / 6 Def / 7 SpA / 1 SpD / 1 Spe
+Ability: Swift Swim
+Naive Nature
+- Bubble Beam
+- Mud Shot
+- Hypnosis
+- Rain Dance
+
+Gyarados
+Level: 28
+IVs: 14 HP / 7 Atk / 5 Def / 5 SpA / 4 SpD / 12 Spe
+Ability: Intimidate
+Adamant Nature
+- Waterfall
+- Crunch
+- Ice Fang
+- Scary Face
 
 === TRAINER_CHARLOTTE ===
 Name: CHARLOTTE
@@ -14749,9 +14891,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Nuzleaf
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Yanma
+Level: 27
+IVs: 10 HP / 7 Atk / 6 Def / 7 SpA / 3 SpD / 7 Spe
+Ability: Speed Boost
+Timid Nature
+- Air Cutter
+- Uproar
+- Quick Attack
+- Detect
+
+Clefairy
+Level: 28
+IVs: 0 HP / 6 Atk / 7 Def / 7 SpA / 7 SpD / 14 Spe
+Ability: Cute Charm
+Calm Nature
+- Disarming Voice
+- Sing
+- Encore
+- Moonlight
 
 === TRAINER_DEANDRE ===
 Name: DEANDRE

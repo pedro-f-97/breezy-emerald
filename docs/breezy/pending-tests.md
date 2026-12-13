@@ -187,6 +187,11 @@ fixed and retested.
   - [ ] Losing to Wally: on return he is back at the stairs and the battle starts again; after winning he leaves and the way north is open.
   - [ ] Wally's Ralts in Petalburg City has Trace.
 
+- [ ] **Route 114 trainers** — in-game testing pending.
+  - [ ] South trainers (Lenny, Lucas, Angelina) at 26–27; centre (Steve, Bernie, Shane, Tyra & Ivy) and north (Nancy, Charlotte, Claude, Kai, Nolan) at 26–28.
+  - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode); Tyra & Ivy is still a double battle (Gloom 27, Sudowoodo 28).
+  - [ ] Later (five badges): the rematches of Lucas, Steve and Bernie (still vanilla) start correctly.
+
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".
   - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.
