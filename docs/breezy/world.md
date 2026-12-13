@@ -351,8 +351,8 @@ Psyducks.
   Lavaridge Town after Flannery.
 - **Route 111**: the north part no longer needs the Mach Bike (the muddy
   slopes were replaced by paths and steps). The former desert area is
-  open ground with tall grass and a pond; the tall grass has no wild
-  table yet (planned).
+  open ground with tall grass and a pond, with new grass, surfing and
+  fishing tables.
 - **Route 113**: the Glass Workshop makes only the flutes.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen
   fix a GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and

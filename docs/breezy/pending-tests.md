@@ -223,7 +223,7 @@ fixed and retested.
   - [ ] Hiker Grant (x 31, y 3, facing down), Kindler Rafael (x 36, y 16, facing left) and Battle Girl Noelle (x 20, y 28, facing down) spot the player, battle with a Lv. 5 Zigzagoon, and their texts fit the boxes; after the battle they block no path.
 
 - [ ] **Desert split from Route 111** (new save recommended) — in-game testing pending.
-  - [ ] Route 111's former desert area is open ground with tall grass and a pond, with no invisible walls; its tall grass gives no wild Pokémon (no table yet); fishing and surfing on the pond use Route 111's tables.
+  - [ ] Route 111's former desert area is open ground with tall grass and a pond, with no invisible walls; the grass and the pond use Route 111's tables (see "Route 111 wild encounters").
   - [ ] Walking through either opening on Route 111's east edge (x 39, y 39–41 and y 57–58) enters the Desert seamlessly: sandstorm and desert music start, the map name popup shows DESERT; walking back restores Route 111's weather and music.
   - [ ] Without the Go-Goggles, stepping on an opening shows the sandstorm message and pushes the player back; with them the player passes.
   - [ ] The south opening is blocked by the Rock Smash rocks at (39, 57) and (38, 58) (a third at (38, 60)); each breaks and comes back after leaving the route.
@@ -239,6 +239,12 @@ fixed and retested.
   - [ ] After a win the rival gives the Go-Goggles, walks back to the right into the Desert and disappears; the scene never repeats and the Desert can be entered.
   - [ ] After a loss the player wakes up at the Pokémon Center; walking down the path again repeats the scene.
   - [ ] Route 110 has no rival battle (the Birch Match Call scene still works) and Lavaridge Town shows no rival after Flannery.
+
+- [ ] **Route 111 wild encounters** — in-game testing pending.
+  - [ ] By day the tall grass gives Nidoran♀ and Nidoran♂ (Lv. 24–25), Phanpy, Blitzle, Doduo, Zangoose and Girafarig (Lv. 24–26), rarely Nidorina and Nidorino (Lv. 26–27) and very rarely Donphan (Lv. 27); at night Seviper instead of Zangoose.
+  - [ ] Surfing on the pond gives Wooper and Psyduck (Lv. 24–27), rarely Quagsire (Lv. 27–29); no Marill.
+  - [ ] Fishing: Magikarp and Goldeen at rod level 1; Goldeen and Barboach at level 2; Barboach, Goldeen, Whiscash and Seaking at level 3; no Barboach above Lv. 29.
+  - [ ] The DexNav and the Pokédex area screen show the new species on Route 111, by day and at night; the sand species are shown on the Desert, not on Route 111.
 
 - [ ] **Route 113 wild encounters** — in-game testing pending.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.

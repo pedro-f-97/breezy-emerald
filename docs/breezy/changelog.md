@@ -31,6 +31,9 @@ a new one. Details live in the other documents; history lives in git.
 - Desert Underpass: Woobat, Ditto, Zubat and Golbat around level 21–25.
 - Route 113: Spinda, Meditite, Kadabra, Drowzee, Hypno and Skarmory
   around level 23–27, with Larvesta by day and Gligar at night.
+- Route 111: Nidoran, Phanpy, Blitzle, Doduo and Girafarig in the grass,
+  with Zangoose by day and Seviper at night; Wooper, Psyduck and Quagsire
+  on the pond, and Barboach, Goldeen and their evolutions when fishing.
 - Feebas is fished in Meteor Falls instead of the Route 119 tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.

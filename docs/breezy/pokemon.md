@@ -87,8 +87,8 @@ Early surfing: Lv. 15–21.
 - **Not found in the Hoenn wild** (obtained by evolution or breeding):
   Linoone, Loudred, Lairon, Manectric, Gloom, Swellow, Slakoth.
 - **Beldum** stays the gift in Steven's house.
-- **No source yet**: Zangoose and Seviper, removed from Route 114; still
-  to be placed elsewhere (not decided where).
+- **Zangoose and Seviper** (removed from Route 114) share the same slots
+  in the Route 111 grass: Zangoose by day, Seviper at night.
 
 ### Temporary tables
 
