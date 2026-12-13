@@ -38,9 +38,10 @@ The rules for choosing species, levels and zones are in
   (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`).
 - **Surfing**: slot rates 60/30/5/4/1. Surf comes after Norman's Gym, so
   the early sea levels rise along the path to Slateport City.
-- **Rock Smash** tables on the Route 104 and Route 115 beaches (Binacle)
-  and in Petalburg Woods (Dwebble) are for a later visit: Rock Smash works in the field only
-  with the Dynamo Badge.
+- **Rock Smash** tables on the Route 104 and Route 115 beaches (Binacle),
+  in Petalburg Woods (Dwebble), on Route 114 and in the Meteor Falls
+  Fossil Tunnel (Roggenrola Lv. 20–24, rarely Boldore Lv. 25–26) are for
+  a later visit: Rock Smash works in the field only with the Dynamo Badge.
 
 ### Level curve (grass)
 
