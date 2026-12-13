@@ -3574,22 +3574,22 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
-Level: 22
+Level: 24
 IVs: 2 HP / 13 Atk / 5 Def / 7 SpA / 1 SpD / 12 Spe
 Ability: Guts
 Adamant Nature
 - Low Sweep
 - Knock Off
 - Revenge
-- Scary Face
+- Vital Throw
 
 Hitmonlee
-Level: 23
+Level: 25
 IVs: 0 HP / 12 Atk / 1 Def / 3 SpA / 7 SpD / 11 Spe
 Ability: Limber
 Adamant Nature
 - Brick Break
-- Double Kick
+- Blaze Kick
 - Sucker Punch
 - Fake Out
 
@@ -3603,7 +3603,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Machop
-Level: 20
+Level: 23
 IVs: 11 HP / 6 Atk / 6 Def / 6 SpA / 1 SpD / 3 Spe
 Ability: Guts
 Serious Nature
@@ -3613,14 +3613,14 @@ Serious Nature
 - Focus Energy
 
 Hitmonchan
-Level: 21
+Level: 24
 IVs: 1 HP / 10 Atk / 4 Def / 1 SpA / 6 SpD / 6 Spe
 Ability: Iron Fist
 Quirky Nature
 - Drain Punch
 - Mach Punch
-- Bullet Punch
-- Detect
+- Ice Punch
+- Thunder Punch
 
 === TRAINER_NOB_2 ===
 Name: NOB
@@ -6435,7 +6435,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Lunatone
-Level: 23
+Level: 25
 IVs: 1 HP / 4 Atk / 2 Def / 14 SpA / 1 SpD / 12 Spe
 Ability: Levitate
 Modest Nature
@@ -6445,7 +6445,7 @@ Modest Nature
 - Moonlight
 
 Solrock
-Level: 24
+Level: 26
 IVs: 5 HP / 12 Atk / 6 Def / 1 SpA / 3 SpD / 12 Spe
 Ability: Levitate
 Adamant Nature
@@ -8783,7 +8783,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
-Level: 20
+Level: 23
 IVs: 6 HP / 6 Atk / 5 Def / 3 SpA / 0 SpD / 10 Spe
 Ability: Telepathy
 Relaxed Nature
@@ -8792,8 +8792,8 @@ Relaxed Nature
 - Feint
 - Detect
 
-Makuhita
-Level: 21
+Hariyama
+Level: 24
 IVs: 6 HP / 11 Atk / 4 Def / 1 SpA / 11 SpD / 6 Spe
 Ability: Thick Fat
 Hasty Nature
@@ -8847,7 +8847,7 @@ Naive Nature
 - Psybeam
 - Detect
 
-Makuhita
+Hariyama
 Level: 26
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Ability: Thick Fat
@@ -10396,24 +10396,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
-Level: 20
+Level: 23
 IVs: 9 HP / 11 Atk / 6 Def / 6 SpA / 6 SpD / 4 Spe
 Ability: Immunity
 Mild Nature
 - Slash
-- Metal Claw
+- Power Trip
 - Quick Attack
 - Hone Claws
 
 Seviper
-Level: 21
+Level: 24
 IVs: 5 HP / 2 Atk / 12 Def / 0 SpA / 4 SpD / 10 Spe
 Ability: Shed Skin
 Gentle Nature
 - Poison Fang
 - Bite
 - Glare
-- Poison Tail
+- Venoshock
 
 === TRAINER_TABITHA_MOSSDEEP ===
 Name: TABITHA
@@ -15283,17 +15283,17 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Electrike
-Level: 22
+Level: 24
 IVs: 2 HP / 4 Atk / 2 Def / 4 SpA / 10 SpD / 0 Spe
 Ability: Static
 Brave Nature
 - Shock Wave
 - Bite
-- Quick Attack
+- Thunder Fang
 - Thunder Wave
 
 Tranquill
-Level: 22
+Level: 25
 IVs: 4 HP / 2 Atk / 0 Def / 9 SpA / 1 SpD / 0 Spe
 Ability: Super Luck
 Docile Nature
@@ -15312,7 +15312,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
-Level: 22
+Level: 24
 IVs: 2 HP / 11 Atk / 6 Def / 7 SpA / 3 SpD / 12 Spe
 Ability: Infiltrator
 Jolly Nature
@@ -15322,7 +15322,7 @@ Jolly Nature
 - Screech
 
 Misdreavus
-Level: 23
+Level: 25
 IVs: 0 HP / 6 Atk / 1 Def / 14 SpA / 1 SpD / 12 Spe
 Ability: Levitate
 Timid Nature
@@ -15341,7 +15341,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Elgyem
-Level: 22
+Level: 24
 IVs: 2 HP / 6 Atk / 2 Def / 11 SpA / 3 SpD / 10 Spe
 Ability: Analytic
 Lax Nature
@@ -15350,14 +15350,14 @@ Lax Nature
 - Growl
 
 Kadabra
-Level: 23
+Level: 25
 IVs: 1 HP / 0 Atk / 4 Def / 0 SpA / 11 SpD / 5 Spe
 Ability: Synchronize
 Sassy Nature
 - Psybeam
 - Disable
 - Reflect
-- Kinesis
+- Recover
 
 === TRAINER_HELENE ===
 Name: HELENE
@@ -15369,7 +15369,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Meditite
-Level: 22
+Level: 24
 IVs: 6 HP / 4 Atk / 11 Def / 4 SpA / 6 SpD / 4 Spe
 Ability: Telepathy
 Bashful Nature
@@ -15379,7 +15379,7 @@ Bashful Nature
 - Detect
 
 Buneary
-Level: 23
+Level: 25
 IVs: 3 HP / 4 Atk / 12 Def / 5 SpA / 5 SpD / 6 Spe
 Ability: Limber
 Lonely Nature
@@ -15398,17 +15398,17 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Spoink
-Level: 20
+Level: 23
 IVs: 6 HP / 1 Atk / 12 Def / 5 SpA / 11 SpD / 1 Spe
 Ability: Thick Fat
 Impish Nature
 - Psybeam
 - Confusion
 - Psych Up
-- Growl
+- Confuse Ray
 
 Elgyem
-Level: 21
+Level: 24
 IVs: 5 HP / 5 Atk / 5 Def / 3 SpA / 11 SpD / 10 Spe
 Ability: Analytic
 Naive Nature

@@ -159,7 +159,7 @@ In story order:
 | Deep Petalburg Woods (optional) | Fisherman Miles, Hex Maniac Selene | 18–20 |
 | Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |
 | Scott's Battle Palace | Spenser | 22–25 |
-| Route 115 | South trainers, then the north forest | 20–21, 22–24 |
+| Route 115 | South trainers, then the north forest | 23–24, 24–26 |
 
 ## Notes by Area
 
@@ -219,3 +219,6 @@ In story order:
 ### Route 115
 
 - South trainers come before the north forest trainers.
+- Levels sit around Norman's, since the route comes after his Gym and
+  Scott's Battle Palace.
+- Cyndy uses Hariyama, as Makuhita evolves at level 24.

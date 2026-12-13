@@ -152,7 +152,8 @@ fixed and retested.
   - [ ] Difficulty feels right after Norman and before Flannery.
   - [ ] Later (five badges): Timothy's rematches show the new teams.
   - [ ] South trainers (Cyndy, Nob, Hector, Marlene): teams match the world viewer (Trainers mode).
-  - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (no Medicham, Machamp or Machoke below level 28).
+  - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (Cyndy uses Hariyama from the first battle on; no Medicham, Machamp or Machoke below level 28).
+  - [ ] Levels: south trainers 23–24, north forest trainers 24–26 (Timothy's Solrock 26).
 
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".
