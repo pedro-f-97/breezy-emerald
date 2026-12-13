@@ -34,7 +34,8 @@ The rules for choosing species, levels and zones are in
 - **Good Rod slot rates** are 60/37/3 on every map (vanilla 60/20/20), to
   allow a rare slot (`fishing_mons` in `wild_encounters.json`).
 - **Feebas** is fished in Meteor Falls with the Good Rod (3%, Lv. 20–25,
-  every room with fishing). The Route 119 Feebas tiles are disabled
+  every room with fishing). Meteor Falls fishing has no Goldeen: Barboach
+  takes its Old Rod and Good Rod slots, next to Magikarp. The Route 119 Feebas tiles are disabled
   (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`).
 - **Surfing**: slot rates 60/30/5/4/1. Surf comes after Norman's Gym, so
   the early sea levels rise along the path to Slateport City.

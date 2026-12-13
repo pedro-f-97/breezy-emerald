@@ -154,6 +154,7 @@ fixed and retested.
   - [ ] Surfing and fishing on Route 115 are the same by day and at night.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night, Helioptile and Heliolisk only by day).
   - [ ] Meteor Falls entrance room (1F_1R) grass, Lv. 18–21: Solrock, Elgyem and Clefairy by day; Lunatone, Clefairy and Elgyem at night; rarely Carbink (Lv. 19–21) at any time. Surfing there: mostly Tympole (Lv. 18–22), sometimes Solrock by day or Lunatone at night (Lv. 19–23).
+  - [ ] Fishing in Meteor Falls (any room) gives Magikarp and Barboach with the Fishing Rod, rarely Feebas with the GOOD BAIT; never Goldeen.
 
 - [ ] **Route 115: Secret Base spots, Cut trees and trainers** — in-game testing pending.
   - [ ] The replaced Secret Base spots ((23, 8), (26, 15), (21, 18), (25, 24), (32, 39), (32, 46), (32, 6) on the mountain top, (8, 30), (20, 53) and (7–8, 19–20)) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
