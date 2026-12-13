@@ -301,8 +301,8 @@ Psyducks.
   After Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's
   badge line names Rock Climb.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer in
-  Granite Cave (Steven's room is empty); the Hiker's line about him
-  passing by is unchanged.
+  Granite Cave (Steven's room is empty), and the Hiker no longer mentions
+  him.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
   answer to his question. The woman in House 2 gives the Coin Case without
   asking for Mail.
