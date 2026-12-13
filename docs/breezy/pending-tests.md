@@ -213,6 +213,7 @@ fixed and retested.
   - [ ] The Pokémon Center, Mart, Cozmo's house and Move Reminder's house still lead in and back out to their own doors.
   - [ ] Escape Rope in the Desert Underpass returns to Fallarbor; the region map shows Fallarbor Town there.
   - [ ] The Fossil Maniac's tunnel ends in a rock wall (no opening, before or after the Hall of Fame) and the Fossil Maniac no longer mentions the cave-in.
+  - [ ] Desert Underpass wild Pokémon, Lv. 21–25: Woobat and Ditto most often, Zubat sometimes, Golbat rarely (Lv. 23–25); never Swoobat or Crobat; the DexNav and the Pokédex area screen show them there.
 
 - [ ] **Route 114 trainers** — in-game testing pending.
   - [ ] South trainers (Lenny, Lucas, Angelina) at 26–27; centre (Steve, Bernie, Shane, Tyra & Ivy) and north (Nancy, Charlotte, Claude, Kai, Nolan) at 26–28.

@@ -28,6 +28,7 @@ a new one. Details live in the other documents; history lives in git.
 - Wild encounters reworked across Hoenn: each evolution line in fewer
   places, new species from Generations I–VI, and day and night tables.
 - Rustboro City has tall grass with its own wild Pokémon.
+- Desert Underpass: Woobat, Ditto, Zubat and Golbat around level 21–25.
 - Feebas is fished in Meteor Falls instead of the Route 119 tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.

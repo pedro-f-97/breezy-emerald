@@ -49,7 +49,8 @@ The rules for choosing species, levels and zones are in
 Route 101 (2–3), Route 103 (2–4), Route 102 (4–5), Route 104 south (4–6),
 Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
-Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24).
+Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
+Desert Underpass (21–25, entered from Fallarbor Town).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -69,6 +70,9 @@ Early surfing: Lv. 15–21.
   Clefairy at night. Carbink is rare there (5%, Lv. 19–21, day and night).
   Surfing there gives Tympole (90%, Lv. 18–22; Palpitoad only from
   level 25) and Solrock by day or Lunatone at night (10%, Lv. 19–23).
+- **Desert Underpass**: Woobat (35%, Lv. 21–25), Ditto (35%, Lv. 21–25),
+  Zubat (20%, Lv. 21–22) and Golbat (10%, Lv. 23–25), day and night.
+  Swoobat and Crobat are not wild (friendship evolutions).
 - **Route 114 surfing**: Poliwag (60%) and Tympole (30%), Lv. 20–24;
   rarely Poliwhirl (6%) and Palpitoad (4%), Lv. 25–27.
 - **Obtained only by breeding** from a wild evolved form: Poochyena
@@ -85,12 +89,12 @@ Early surfing: Lv. 15–21.
 ### Temporary tables
 
 These tables are placeholders until their area is redesigned: Routes
-110, 112, 113, 118, 120 and 123, Route 114 fishing, Desert Underpass, Fiery Path,
+110, 112, 113, 118, 120 and 123, Route 114 fishing, Fiery Path,
 Granite Cave 1F and Steven's room, Meteor Falls, Victory Road, Sky
 Pillar, the Safari Zone, Seafloor Cavern, Cave of Origin and Shoal Cave.
 In particular:
-- Route 118 grass is Wobbuffet only, Route 112 Numel only and Desert
-  Underpass Ditto only; Route 120 has two species.
+- Route 118 grass is Wobbuffet only and Route 112 Numel only; Route 120
+  has two species.
 - The other Meteor Falls rooms are Solrock by day and Lunatone at night
   only, on grass and surfing.
 - No grass encounters in Seafloor Cavern and at the Cave of Origin
