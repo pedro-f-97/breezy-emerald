@@ -256,6 +256,14 @@ Psyducks.
 
 - Former Secret Base entrances replaced.
 - Three Cut trees in the north forest, each with another way around.
+- **South part redrawn**: a raised meadow (elevation 4) between Rustboro
+  City and the beach at y 60, entered by the step at y 77 from Rustboro
+  and by the stairs at x 10–11, y 70 from the west beach. Sea at y 56–59
+  separates it from the rest of the route: going north from Rustboro to
+  the trainers and Meteor Falls needs Surf (the player has it from
+  Norman's Gym on).
+- **Meteor Falls entrance** moved north to x 24, y 8, with its sign at
+  x 22, y 9.
 
 ## Meteor Falls
 

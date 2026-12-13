@@ -26,7 +26,7 @@ fixed and retested.
   - [ ] Route 104 grass: Taillow, Pidgey, Wingull, Farfetch'd and Shellos (West Sea form), Lv. 4–6.
   - [ ] Route 116 grass is Lv. 7–9.
   - [ ] Route 104 beach: four breakable rocks (x 14 y 28, x 14 y 31, x 18 y 39, x 20 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
-  - [ ] Route 115 beaches: four breakable rocks (x 14 y 48, x 17 y 52, x 7 y 62, x 6 y 67) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22, day and night), come back after leaving the map, and block no path or trainer.
+  - [ ] Route 115 beaches: four breakable rocks (x 14 y 48, x 17 y 52, x 10 y 63, x 8 y 69) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22, day and night), come back after leaving the map, and block no path or trainer.
   - [ ] Deep Petalburg Woods tall grass by day: Venipede, Spinarak, rare Beedrill and rare Tangela (Lv. 13–16).
   - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
   - [ ] Route 119 grass also gives Wurmple, Silcoon and Cascoon (Lv. 25–26).
@@ -157,7 +157,7 @@ fixed and retested.
   - [ ] Fishing in Meteor Falls (any room) gives Magikarp and Barboach with the Fishing Rod, rarely Feebas with the GOOD BAIT; never Goldeen.
 
 - [ ] **Route 115: Secret Base spots, Cut trees and trainers** — in-game testing pending.
-  - [ ] The replaced Secret Base spots ((23, 8), (26, 15), (21, 18), (25, 24), (32, 39), (32, 46), (32, 6) on the mountain top, (8, 30), (20, 53) and (7–8, 19–20)) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
+  - [ ] The replaced Secret Base spots ((26, 15), (21, 18), (25, 24), (32, 39), (32, 6) on the mountain top, (8, 30), (20, 53) and (7–8, 19–20)) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on.
   - [ ] The Cut trees at (13, 10), (17, 18) and (13, 27) block their corridors, can be cut (also with the automatic field moves) and come back after leaving the map; every area is still reachable without cutting.
   - [ ] North forest trainers (Alix, Helene, Jaiden, Kyra, Koichi, Timothy): teams match the world viewer (Trainers mode).
   - [ ] Difficulty feels right after Norman and before Flannery.
@@ -165,6 +165,14 @@ fixed and retested.
   - [ ] South trainers (Cyndy, Nob, Hector, Marlene): teams match the world viewer (Trainers mode).
   - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (Cyndy uses Hariyama from the first battle on; no Medicham, Machamp or Machoke below level 28).
   - [ ] Levels: south trainers 23–24, north forest trainers 24–26 (Timothy's Solrock 26).
+
+- [ ] **Route 115: redrawn south part and Meteor Falls entrance** — in-game testing pending.
+  - [ ] Walking north from Rustboro City (x 17–23) leads onto the meadow through the step at y 77, and walking back south into Rustboro works.
+  - [ ] The stairs at x 10–11, y 70 link the meadow and the west beach both ways; no invisible walls on the meadow or on the north beaches (flowers and grass by the trees can be walked on).
+  - [ ] Without Surf the player cannot leave the south part; with Surf the north beaches, the trainers and Meteor Falls are reached.
+  - [ ] The Woman, the Rustboro sign (x 16, y 64), the Super Potion (x 24, y 60) and the PP Up (x 30, y 61) can be reached and used.
+  - [ ] The Meteor Falls entrance at x 24, y 8 leads into Meteor Falls 1F, and leaving Meteor Falls that way puts the player back in front of it; the sign at x 22, y 9 reads.
+  - [ ] Nob (x 19, y 46), Hector (x 16, y 31) and Marlene (x 29, y 46) spot the player and block no path after their battles; the Great Ball (x 32, y 55) can be picked up.
 
 - [ ] **Routes 104 and 115 Good Rod slots** — in-game testing pending.
   - [ ] With the GOOD BAIT (rod level 2), fishing on Route 104 gives Clauncher (Lv. 10–30), Remoraid (Lv. 10–24) and Krabby (Lv. 10–27), besides the Old Rod species; no Magikarp from the Good Rod slots.
