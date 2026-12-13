@@ -1233,9 +1233,9 @@
 #define FLAG_ITEM_ROUTE_116_REVIVE                                  0x496 // Breezy Emerald
 #define FLAG_HIDE_ROUTE_103_PSYDUCKS                                0x497 // Breezy Emerald
 #define FLAG_RECEIVED_SOOTHING_TEA                                  0x498 // Breezy Emerald
-#define FLAG_UNUSED_0x499                                           0x499 // Unused Flag
-#define FLAG_UNUSED_0x49A                                           0x49A // Unused Flag
-#define FLAG_UNUSED_0x49B                                           0x49B // Unused Flag
+#define FLAG_ITEM_METEOR_FALLS_1F_1R_SUPER_POTION_1                 0x499 // Breezy Emerald
+#define FLAG_ITEM_METEOR_FALLS_1F_1R_SUPER_POTION_2                 0x49A // Breezy Emerald
+#define FLAG_ITEM_METEOR_FALLS_1F_1R_REVIVE                         0x49B // Breezy Emerald
 #define FLAG_UNUSED_0x49C                                           0x49C // Unused Flag
 #define FLAG_UNUSED_0x49D                                           0x49D // Unused Flag
 #define FLAG_UNUSED_0x49E                                           0x49E // Unused Flag
