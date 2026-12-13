@@ -80,7 +80,7 @@ a new one. Details live in the other documents; history lives in git.
 - Rustboro Gym redrawn as a single corridor.
 - Psyducks block surfing on Route 103 until cured with the Soothing Tea.
 - Rustboro Pond is its own map, north of Route 104.
-- Routes 101–104, 115 and 116, Petalburg City, Rustboro City and
+- Routes 101–104, 113, 115 and 116, Petalburg City, Rustboro City and
   Petalburg Woods redrawn, with new items. The north of Route 115 and
   Meteor Falls are reached from Rustboro by Surf.
 - Terra Cave never appears on Routes 114 and 115.

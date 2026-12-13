@@ -207,6 +207,12 @@ fixed and retested.
   - [ ] Later (post-game): the abnormal weather event never picks Route 114; Route 114 shows no cave entrance or harsh sunlight, and Terra Cave appears only on Routes 116 and 118.
   - [ ] Lenny (x 25, y 65, facing left), Shane (x 17, y 49) and Tyra & Ivy (x 23–24, y 42) spot the player and block no path after their battles; the Lanette's House sign (x 25, y 37) reads.
 
+- [ ] **Route 113: redrawn middle and east** — in-game testing pending.
+  - [ ] Route 113 can be crossed both ways between Fallarbor Town and Route 111, with no invisible walls on the new ash grass and paths; the ledges (x 27, y 6; x 29, y 9; x 51, y 9–12; x 60–67, y 10) jump the right way and nowhere traps the player.
+  - [ ] The former Secret Base spot (x 49, y 8) looks like the surrounding rock wall.
+  - [ ] The moved trainers spot the player and can be fought: Madeline (x 54, y 5), Wyatt (x 83, y 11, facing up); the Ninja Boy (x 77, y 9) wanders without getting stuck.
+  - [ ] The Super Repel (x 79, y 3) and the Nugget (x 63, y 12) can be picked up.
+
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
   - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.
