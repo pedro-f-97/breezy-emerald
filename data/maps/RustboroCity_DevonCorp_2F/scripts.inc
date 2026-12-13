@@ -63,9 +63,9 @@ RustboroCity_DevonCorp_2F_EventScript_FossilScientist::
 	@ Breezy Emerald: the Dome Fossil (Underwater Deep Petalburg Woods) can also be revived
 	checkitem ITEM_DOME_FOSSIL
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_2F_EventScript_NoticeDomeFossil
-	@ Breezy Emerald: the Jaw Fossil (Meteor Falls, from Steven) can also be revived
-	checkitem ITEM_JAW_FOSSIL
-	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_2F_EventScript_NoticeJawFossil
+	@ Breezy Emerald: the Skull Fossil (Meteor Falls, from Steven) can also be revived
+	checkitem ITEM_SKULL_FOSSIL
+	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_2F_EventScript_NoticeSkullFossil
 	checkitem ITEM_ROOT_FOSSIL
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_2F_EventScript_NoticeRootFossil
 	checkitem ITEM_CLAW_FOSSIL
@@ -134,7 +134,7 @@ RustboroCity_DevonCorp_2F_EventScript_FossilMonReady::
 	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 1, RustboroCity_DevonCorp_2F_EventScript_LileepReady
 	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 2, RustboroCity_DevonCorp_2F_EventScript_AnorithReady
 	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 3, RustboroCity_DevonCorp_2F_EventScript_KabutoReady
-	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 4, RustboroCity_DevonCorp_2F_EventScript_TyruntReady
+	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 4, RustboroCity_DevonCorp_2F_EventScript_CranidosReady
 	end
 
 @ Breezy Emerald: Dome Fossil -> Kabuto (VAR_WHICH_FOSSIL_REVIVED 3)
@@ -202,8 +202,8 @@ RustboroCity_DevonCorp_2F_EventScript_FinishReceivingKabuto::
 	release
 	end
 
-@ Breezy Emerald: Jaw Fossil -> Tyrunt (VAR_WHICH_FOSSIL_REVIVED 4)
-RustboroCity_DevonCorp_2F_EventScript_NoticeJawFossil::
+@ Breezy Emerald: Skull Fossil -> Cranidos (VAR_WHICH_FOSSIL_REVIVED 4)
+RustboroCity_DevonCorp_2F_EventScript_NoticeSkullFossil::
 	closemessage
 	playse SE_PIN
 	applymovement LOCALID_FOSSIL_SCIENTIST, Common_Movement_ExclamationMark
@@ -212,56 +212,56 @@ RustboroCity_DevonCorp_2F_EventScript_NoticeJawFossil::
 	waitmovement 0
 	msgbox RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_DeclineGiveFossil
-	bufferitemname STR_VAR_1, ITEM_JAW_FOSSIL
+	bufferitemname STR_VAR_1, ITEM_SKULL_FOSSIL
 	msgbox RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher, MSGBOX_DEFAULT
-	removeitem ITEM_JAW_FOSSIL
+	removeitem ITEM_SKULL_FOSSIL
 	setvar VAR_FOSSIL_RESURRECTION_STATE, 1
 	setvar VAR_WHICH_FOSSIL_REVIVED, 4
 	release
 	end
 
-RustboroCity_DevonCorp_2F_EventScript_TyruntReady::
-	bufferspeciesname STR_VAR_2, SPECIES_TYRUNT
+RustboroCity_DevonCorp_2F_EventScript_CranidosReady::
+	bufferspeciesname STR_VAR_2, SPECIES_CRANIDOS
 	msgbox RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife, MSGBOX_DEFAULT
-	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TYRUNT
-	givemon SPECIES_TYRUNT, 20
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, RustboroCity_DevonCorp_2F_EventScript_ReceiveTyruntParty
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, RustboroCity_DevonCorp_2F_EventScript_ReceiveTyruntPC
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CRANIDOS
+	givemon SPECIES_CRANIDOS, 20
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, RustboroCity_DevonCorp_2F_EventScript_ReceiveCranidosParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, RustboroCity_DevonCorp_2F_EventScript_ReceiveCranidosPC
 	goto Common_EventScript_NoMoreRoomForPokemon
 	end
 
-RustboroCity_DevonCorp_2F_EventScript_ReceiveTyruntParty::
-	call RustboroCity_DevonCorp_2F_EventScript_ReceivedTyruntFanfare
+RustboroCity_DevonCorp_2F_EventScript_ReceiveCranidosParty::
+	call RustboroCity_DevonCorp_2F_EventScript_ReceivedCranidosFanfare
 	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_FinishReceivingTyrunt
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_FinishReceivingCranidos
 	call Common_EventScript_GetGiftMonPartySlot
 	call Common_EventScript_NameReceivedPartyMon
-	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingTyrunt
+	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingCranidos
 	end
 
-RustboroCity_DevonCorp_2F_EventScript_ReceiveTyruntPC::
-	call RustboroCity_DevonCorp_2F_EventScript_ReceivedTyruntFanfare
+RustboroCity_DevonCorp_2F_EventScript_ReceiveCranidosPC::
+	call RustboroCity_DevonCorp_2F_EventScript_ReceivedCranidosFanfare
 	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_TransferTyruntToPC
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_TransferCranidosToPC
 	call Common_EventScript_NameReceivedBoxMon
-	goto RustboroCity_DevonCorp_2F_EventScript_TransferTyruntToPC
+	goto RustboroCity_DevonCorp_2F_EventScript_TransferCranidosToPC
 	end
 
-RustboroCity_DevonCorp_2F_EventScript_TransferTyruntToPC::
+RustboroCity_DevonCorp_2F_EventScript_TransferCranidosToPC::
 	call Common_EventScript_TransferredToPC
-	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingTyrunt
+	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingCranidos
 	end
 
-RustboroCity_DevonCorp_2F_EventScript_ReceivedTyruntFanfare::
-	bufferspeciesname STR_VAR_2, SPECIES_TYRUNT
+RustboroCity_DevonCorp_2F_EventScript_ReceivedCranidosFanfare::
+	bufferspeciesname STR_VAR_2, SPECIES_CRANIDOS
 	playfanfare MUS_OBTAIN_ITEM
 	message RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher
 	waitmessage
 	waitfanfare
-	bufferspeciesname STR_VAR_1, SPECIES_TYRUNT
+	bufferspeciesname STR_VAR_1, SPECIES_CRANIDOS
 	return
 
-RustboroCity_DevonCorp_2F_EventScript_FinishReceivingTyrunt::
+RustboroCity_DevonCorp_2F_EventScript_FinishReceivingCranidos::
 	setvar VAR_FOSSIL_RESURRECTION_STATE, 0
 	setflag FLAG_RECEIVED_REVIVED_FOSSIL_MON
 	release

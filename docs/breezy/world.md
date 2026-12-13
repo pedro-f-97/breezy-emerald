@@ -289,7 +289,7 @@ Psyducks.
   Rock Smash rocks and fixed rocks, always passable without breaking any.
 - **Steven** digs at the crater at the end: he leaves the second fossil to
   the player, receives the LETTER and gives TM47 Steel Wing and his Match
-  Call number, then leaves (`FLAG_DELIVERED_STEVEN_LETTER`). The Jaw
+  Call number, then leaves (`FLAG_DELIVERED_STEVEN_LETTER`). The Skull
   Fossil on the ground can be taken only after talking to him.
 
 ## Route 114

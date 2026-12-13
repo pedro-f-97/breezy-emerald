@@ -2,7 +2,7 @@ MeteorFalls_FossilTunnel_MapScripts::
 	.byte 0
 
 @ Steven digs at the crater at the end of the tunnel. He leaves the second
-@ fossil (a Jaw Fossil) to the player, receives Mr. Stone's LETTER and gives
+@ fossil (a Skull Fossil) to the player, receives Mr. Stone's LETTER and gives
 @ the usual reward. FLAG_DELIVERED_STEVEN_LETTER hides him afterwards.
 MeteorFalls_FossilTunnel_EventScript_Steven::
 	lock
@@ -41,8 +41,8 @@ MeteorFalls_FossilTunnel_EventScript_BagFull::
 	msgbox MeteorFalls_FossilTunnel_Text_StevenBagIsFull, MSGBOX_DEFAULT
 	return
 
-@ The Jaw Fossil can only be taken once Steven has said so
-MeteorFalls_FossilTunnel_EventScript_JawFossil::
+@ The Skull Fossil can only be taken once Steven has said so
+MeteorFalls_FossilTunnel_EventScript_SkullFossil::
 	goto_if_set FLAG_DELIVERED_STEVEN_LETTER, Common_EventScript_FindItem
 	msgbox MeteorFalls_FossilTunnel_Text_FossilHalfBuried, MSGBOX_SIGN
 	end
