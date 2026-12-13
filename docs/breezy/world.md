@@ -333,7 +333,16 @@ Psyducks.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen
   fix a GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and
   3), giving the rod first if the player has none.
-- **Fallarbor Town**: the Move Reminder charges ¥500 per move.
+- **Fallarbor Town**: the Move Reminder charges ¥500 per move. No Battle
+  Tent: its building, door and sign were removed (the tent maps remain,
+  unreachable). In its place, a cave entrance at (7, 3) leads to the
+  Desert Underpass, open from the start (warp 1, so the other warp
+  numbers are unchanged). The Desert Underpass is shown as part of
+  Fallarbor Town on the region map and is no longer a Route 114
+  landmark.
+- **Route 114 Fossil Maniac's tunnel**: no longer leads to the Desert
+  Underpass. The dug end is a rock wall from the start, and the Fossil
+  Maniac's cave-in line and post-game move are removed.
 - **Slateport City**: the market decoration stall sells nothing.
 - **Fortree City**: the decoration shop sells nothing.
 - **Lilycove City**: Department Store 3F right counter is empty (X items);

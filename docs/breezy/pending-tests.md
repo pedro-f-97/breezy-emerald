@@ -207,6 +207,13 @@ fixed and retested.
   - [ ] Later (post-game): the abnormal weather event never picks Route 114; Route 114 shows no cave entrance or harsh sunlight, and Terra Cave appears only on Routes 116 and 118.
   - [ ] Lenny (x 25, y 65, facing left), Shane (x 17, y 49) and Tyra & Ivy (x 23–24, y 42) spot the player and block no path after their battles; the Lanette's House sign (x 25, y 37) reads.
 
+- [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
+  - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
+  - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.
+  - [ ] The Pokémon Center, Mart, Cozmo's house and Move Reminder's house still lead in and back out to their own doors.
+  - [ ] Escape Rope in the Desert Underpass returns to Fallarbor; the region map shows Fallarbor Town there.
+  - [ ] The Fossil Maniac's tunnel ends in a rock wall (no opening, before or after the Hall of Fame) and the Fossil Maniac no longer mentions the cave-in.
+
 - [ ] **Route 114 trainers** — in-game testing pending.
   - [ ] South trainers (Lenny, Lucas, Angelina) at 26–27; centre (Steve, Bernie, Shane, Tyra & Ivy) and north (Nancy, Charlotte, Claude, Kai, Nolan) at 26–28.
   - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode); Tyra & Ivy is still a double battle (Gloom 27, Sudowoodo 28).

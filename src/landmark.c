@@ -179,7 +179,6 @@ static const struct Landmark *const Landmarks_Route113_1[]  =
 
 static const struct Landmark *const Landmarks_Route114_1[]  =
 {
-    &Landmark_DesertUnderpass,
     &Landmark_FossilManiacsHouse,
     NULL,
 };
