@@ -80,6 +80,7 @@ a new one. Details live in the other documents; history lives in git.
 - Routes 101–104, 115 and 116, Petalburg City, Rustboro City and
   Petalburg Woods redrawn, with new items. The north of Route 115 and
   Meteor Falls are reached from Rustboro by Surf.
+- Terra Cave never appears on Route 115.
 - Night lighting: glowing windows, street lamps and signs.
 - Match Call available from the start.
 - Hidden items are visible.

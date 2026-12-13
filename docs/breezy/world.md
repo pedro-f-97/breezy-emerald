@@ -264,6 +264,10 @@ Psyducks.
   Norman's Gym on).
 - **Meteor Falls entrance** moved north to x 24, y 8, with its sign at
   x 22, y 9.
+- **No Terra Cave**: both Terra Cave entrances were removed, and the
+  abnormal weather event never picks Route 115 (Groudon appears only on
+  Routes 114, 116 and 118). The two location constants keep their values,
+  as other tables are indexed by them.
 
 ## Meteor Falls
 

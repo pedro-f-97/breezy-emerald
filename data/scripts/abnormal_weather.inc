@@ -8,16 +8,6 @@ AbnormalWeather_EventScript_PlaceTilesRoute114South::
 	setmetatile 6, 46, METATILE_Fallarbor_BrownCaveEntrance_Bottom, FALSE
 	return
 
-AbnormalWeather_EventScript_PlaceTilesRoute115West::
-	setmetatile 21, 5, METATILE_Fallarbor_BrownCaveEntrance_Top, TRUE
-	setmetatile 21, 6, METATILE_Fallarbor_BrownCaveEntrance_Bottom, FALSE
-	return
-
-AbnormalWeather_EventScript_PlaceTilesRoute115East::
-	setmetatile 36, 9, METATILE_Fallarbor_BrownCaveEntrance_Top, TRUE
-	setmetatile 36, 10, METATILE_Fallarbor_BrownCaveEntrance_Bottom, FALSE
-	return
-
 AbnormalWeather_EventScript_PlaceTilesRoute116North::
 	setmetatile 59, 12, METATILE_General_CaveEntrance_Top, TRUE
 	setmetatile 59, 13, METATILE_General_CaveEntrance_Bottom, FALSE
@@ -204,8 +194,6 @@ AbnormalWeather_EventScript_CleanupMapTiles::
 	switch VAR_ABNORMAL_WEATHER_LOCATION
 	case ABNORMAL_WEATHER_ROUTE_114_NORTH, AbnormalWeather_EventScript_CleanupRoute114North
 	case ABNORMAL_WEATHER_ROUTE_114_SOUTH, AbnormalWeather_EventScript_CleanupRoute114South
-	case ABNORMAL_WEATHER_ROUTE_115_WEST, AbnormalWeather_EventScript_CleanupRoute115West
-	case ABNORMAL_WEATHER_ROUTE_115_EAST, AbnormalWeather_EventScript_CleanupRoute115East
 	case ABNORMAL_WEATHER_ROUTE_116_NORTH, AbnormalWeather_EventScript_CleanupRoute116North
 	case ABNORMAL_WEATHER_ROUTE_116_SOUTH, AbnormalWeather_EventScript_CleanupRoute116South
 	case ABNORMAL_WEATHER_ROUTE_118_EAST, AbnormalWeather_EventScript_CleanupRoute118East
@@ -228,16 +216,6 @@ AbnormalWeather_EventScript_CleanupRoute114North::
 AbnormalWeather_EventScript_CleanupRoute114South::
 	setmetatile 6, 45, METATILE_Fallarbor_BrownRockWall, TRUE
 	setmetatile 6, 46, METATILE_Fallarbor_BrownRockWall, TRUE
-	return
-
-AbnormalWeather_EventScript_CleanupRoute115West::
-	setmetatile 21, 5, METATILE_Fallarbor_BrownRockWall, TRUE
-	setmetatile 21, 6, METATILE_Fallarbor_BrownRockWall, TRUE
-	return
-
-AbnormalWeather_EventScript_CleanupRoute115East::
-	setmetatile 36, 9, METATILE_Fallarbor_BrownRockWall, TRUE
-	setmetatile 36, 10, METATILE_Fallarbor_BrownRockWall, TRUE
 	return
 
 AbnormalWeather_EventScript_CleanupRoute116North::

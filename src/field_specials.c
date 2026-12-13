@@ -3501,6 +3501,19 @@ bool8 IsDestinationBoxFull(void)
     return FALSE;
 }
 
+// Route 115 has no Terra Cave entrances in Breezy Emerald, so its two
+// locations are never chosen. Their constants keep their values so that the
+// tables indexed by them stay valid.
+static const u8 sTerraCaveLocations[] =
+{
+    ABNORMAL_WEATHER_ROUTE_114_NORTH,
+    ABNORMAL_WEATHER_ROUTE_114_SOUTH,
+    ABNORMAL_WEATHER_ROUTE_116_NORTH,
+    ABNORMAL_WEATHER_ROUTE_116_SOUTH,
+    ABNORMAL_WEATHER_ROUTE_118_EAST,
+    ABNORMAL_WEATHER_ROUTE_118_WEST,
+};
+
 void CreateAbnormalWeatherEvent(void)
 {
     u16 randomValue = Random();
@@ -3508,7 +3521,7 @@ void CreateAbnormalWeatherEvent(void)
 
     if (FlagGet(FLAG_DEFEATED_KYOGRE) == TRUE)
     {
-        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, (randomValue % TERRA_CAVE_LOCATIONS) + TERRA_CAVE_LOCATIONS_START);
+        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, sTerraCaveLocations[randomValue % ARRAY_COUNT(sTerraCaveLocations)]);
     }
     else if (FlagGet(FLAG_DEFEATED_GROUDON) == TRUE)
     {
@@ -3517,7 +3530,7 @@ void CreateAbnormalWeatherEvent(void)
     else if ((randomValue & 1) == 0)
     {
         randomValue = Random();
-        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, (randomValue % TERRA_CAVE_LOCATIONS) + TERRA_CAVE_LOCATIONS_START);
+        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, sTerraCaveLocations[randomValue % ARRAY_COUNT(sTerraCaveLocations)]);
     }
     else
     {

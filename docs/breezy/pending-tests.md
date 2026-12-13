@@ -173,6 +173,7 @@ fixed and retested.
   - [ ] The Woman, the Rustboro sign (x 16, y 64), the Super Potion (x 24, y 60) and the PP Up (x 30, y 61) can be reached and used.
   - [ ] The Meteor Falls entrance at x 24, y 8 leads into Meteor Falls 1F, and leaving Meteor Falls that way puts the player back in front of it; the sign at x 22, y 9 reads.
   - [ ] Nob (x 19, y 46), Hector (x 16, y 31) and Marlene (x 29, y 46) spot the player and block no path after their battles; the Great Ball (x 32, y 55) can be picked up.
+  - [ ] Later (post-game): the abnormal weather event never picks Route 115, and Route 115 shows no cave entrance or harsh sunlight.
 
 - [ ] **Routes 104 and 115 Good Rod slots** — in-game testing pending.
   - [ ] With the GOOD BAIT (rod level 2), fishing on Route 104 gives Clauncher (Lv. 10–30), Remoraid (Lv. 10–24) and Krabby (Lv. 10–27), besides the Old Rod species; no Magikarp from the Good Rod slots.
