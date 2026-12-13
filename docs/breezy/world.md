@@ -264,9 +264,7 @@ Psyducks.
 - **Meteor Falls entrance** moved north to x 24, y 8, with its sign at
   x 22, y 9.
 - **No Terra Cave**: both Terra Cave entrances were removed, and the
-  abnormal weather event never picks Route 115 (Groudon appears only on
-  Routes 114, 116 and 118). The two location constants keep their values,
-  as other tables are indexed by them.
+  abnormal weather event never picks Route 115 (see Route 114).
 
 ## Meteor Falls
 
@@ -306,6 +304,11 @@ Psyducks.
   the start of the game and cleared by Tabitha's battle;
   `VAR_METEOR_FALLS_STATE` 3).
 - Former Secret Base entrances replaced.
+- **No Terra Cave**: both Terra Cave entrances were removed. The abnormal
+  weather event never picks Routes 114 or 115, so Groudon's Terra Cave
+  appears only on Routes 116 and 118 (four locations). The location
+  constants of Routes 114 and 115 keep their values, as other tables are
+  indexed by them.
 - **West path** from the Meteor Falls exit area: a Rock Smash rock at
   (11, 64) opens a path north along the west cliffs, with two more rocks
   at (12, 60) and (7, 54) and a stair at (8, 49) down to the meadow west

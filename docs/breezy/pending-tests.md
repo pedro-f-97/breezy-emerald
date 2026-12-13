@@ -204,6 +204,7 @@ fixed and retested.
   - [ ] The former Secret Base spots ((11, 27), (12, 27), (9, 47), (30, 51), (32, 57), (11, 62), (19, 70)) look like the surrounding cliffs and trees.
   - [ ] Coming out of Meteor Falls, the only way on is the stairs with Wally's battle; the rock at (11, 64) blocks the west path.
   - [ ] Later (Rock Smash): the rocks at (11, 64), (12, 60) and (7, 54) open the west path to the stair at (8, 49) and back, with no invisible walls.
+  - [ ] Later (post-game): the abnormal weather event never picks Route 114; Route 114 shows no cave entrance or harsh sunlight, and Terra Cave appears only on Routes 116 and 118.
   - [ ] Lenny (x 25, y 65, facing left), Shane (x 17, y 49) and Tyra & Ivy (x 23–24, y 42) spot the player and block no path after their battles; the Lanette's House sign (x 25, y 37) reads.
 
 - [ ] **Route 114 trainers** — in-game testing pending.
