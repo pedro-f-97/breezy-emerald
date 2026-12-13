@@ -126,6 +126,12 @@ as candidates; see "Urban Wild Encounters" in `roadmap.md`).
   offered after the Dome Fossil (`VAR_WHICH_FOSSIL_REVIVED` 4 = Cranidos).
   It replaced the Jaw Fossil (Tyrunt), too strong this early; Tyrunt has
   no source for now.
+- **Root Fossil and Claw Fossil**: no longer a choice. The Root Fossil is
+  the only fossil on Mirage Tower 4F (taking it still makes the tower
+  collapse, but no second fossil sinks into the sand); the Claw Fossil is
+  always in the Desert Underpass, from the start. Revived on Devon
+  Corporation 2F into **Lileep** and **Anorith**, Lv. 20, after the Dome
+  and Skull Fossils.
 
 ## Species Availability
 

@@ -33,6 +33,8 @@ a new one. Details live in the other documents; history lives in git.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.
 - Skull Fossil from Steven in Meteor Falls, revived into Cranidos.
+- No fossil choice in the Mirage Tower: the Root Fossil is there and the
+  Claw Fossil is in the Desert Underpass.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.

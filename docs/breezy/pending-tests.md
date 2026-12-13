@@ -215,6 +215,11 @@ fixed and retested.
   - [ ] The Fossil Maniac's tunnel ends in a rock wall (no opening, before or after the Hall of Fame) and the Fossil Maniac no longer mentions the cave-in.
   - [ ] Desert Underpass wild Pokémon, Lv. 21–25: Woobat and Ditto most often, Zubat sometimes, Golbat rarely (Lv. 23–25); never Swoobat or Crobat; the DexNav and the Pokédex area screen show them there.
 
+- [ ] **Root and Claw Fossils without a choice** (new game needed) — in-game testing pending.
+  - [ ] The fossil at the far east end of the Desert Underpass gives the Claw Fossil from the start, once, and does not come back after leaving.
+  - [ ] Mirage Tower 4F has only the Root Fossil; taking it makes the tower collapse, the player lands on Route 111 and no fossil falls or message about a lost fossil appears.
+  - [ ] Devon Corporation 2F revives the Root Fossil into Lileep and the Claw Fossil into Anorith (Lv. 20), one at a time.
+
 - [ ] **Route 114 trainers** — in-game testing pending.
   - [ ] South trainers (Lenny, Lucas, Angelina) at 26–27; centre (Steve, Bernie, Shane, Tyra & Ivy) and north (Nancy, Charlotte, Claude, Kai, Nolan) at 26–28.
   - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode); Tyra & Ivy is still a double battle (Gloom 27, Sudowoodo 28).
