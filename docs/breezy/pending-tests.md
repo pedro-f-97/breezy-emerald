@@ -187,8 +187,12 @@ fixed and retested.
   - [ ] Beaten, Tabitha says it is too late (Mt. Chimney) and leaves over the bridge; Cozmo's text no longer mentions Team Aqua; the way to Route 114 is open.
   - [ ] Losing to Tabitha: on return he is still by Cozmo, the Grunt is gone, and the step into the room (or talking to him) starts the battle again.
 
-- [ ] **Meteor Falls ground items** — validated in the emulator (2026-12-13): the Super Potions at (16, 36) and (1, 28) and the Revive at (17, 22) of the entrance room are found. Pending in a real playthrough:
-  - [ ] Each ball is reachable on the normal way through the cave (south by Grunt 1, west end of Grunt 3's room, the dead end beside Cozmo's platform) and stays picked up after leaving the map.
+- [ ] **Meteor Falls ground items** — the Super Potion at (16, 36) was validated in the emulator (2026-12-13); the other Super Potion and the Revive were then moved. Pending in a real playthrough:
+  - [ ] Each ball is reachable on the normal way through the cave and stays picked up after leaving the map: Super Potion at (16, 36) south by Grunt 1, Super Potion at (16, 28) and Revive at (1, 32), in the two dead ends off the east and west ends of the corridor at y 30.
+
+- [ ] **Meteor Falls entrance room, redrawn south-west** — in-game testing pending.
+  - [ ] The south-west rooms between the Route 115 entrance and Cozmo's room have no ledges: every part can be walked both ways, with no invisible walls.
+  - [ ] Grunt 1 (now at x 14, y 32), Grunt 2 and Grunt 3 still cannot be walked past without a battle.
 
 - [ ] **Wally's battle on Route 114** — partly validated in the emulator (2026-12-13): with `VAR_METEOR_FALLS_STATE` 2 he stands at the top of the stairs, both trigger tiles start the scene (approach, texts fit, battle with Swablu 28), and with the battle skipped he walks up the stairs, fades out and does not return. Pending in a real playthrough:
   - [ ] Wally is not on Route 114 before Tabitha's battle, and appears at the stairs after it, in sight of the Meteor Falls exit.
