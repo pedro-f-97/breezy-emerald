@@ -52,8 +52,8 @@ a new one. Details live in the other documents; history lives in git.
 ## Trainers
 
 - Early-game trainers reworked, from Route 102 to Route 116, Rusturf
-  Tunnel, Route 115, Route 114 and Route 113, with new teams, movesets
-  and abilities.
+  Tunnel, Route 115, Route 114, Route 113 and most of Route 111, with
+  new teams, movesets and abilities.
 - Norman's Gym is the second Gym, with a Normal-type team and seven
   required trainers.
 - Roxanne and the Rustboro Gym have new teams and higher levels.

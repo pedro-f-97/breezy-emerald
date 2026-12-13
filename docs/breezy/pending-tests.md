@@ -219,8 +219,11 @@ fixed and retested.
   - [ ] The cuttable tree (now at x 9, y 21) only closes a shortcut between the west path and the path below: nothing needs Cut.
   - [ ] The former Secret Base spots ((35, 1), (13, 19), (14, 19), (27, 27), (35, 31), (33, 34), (24, 36), (34, 50)) look like the surrounding wall; the passage at x 17, y 36–37 is closed.
 
-- [ ] **Route 111: new trainers in the north part** (placeholder teams) — in-game testing pending.
-  - [ ] Hiker Grant (x 31, y 3, facing down), Kindler Rafael (x 36, y 16, facing left) and Battle Girl Noelle (x 20, y 28, facing down) spot the player, battle with a Lv. 5 Zigzagoon, and their texts fit the boxes; after the battle they block no path.
+- [ ] **Route 111 trainers** — in-game testing pending.
+  - [ ] Hiker Grant (x 31, y 3, facing down), Kindler Rafael (x 36, y 16, facing left) and Battle Girl Noelle (x 19, y 36) spot the player and their texts fit the boxes; after the battle they block no path.
+  - [ ] North part: Grant, Rafael, Noelle and Daisuke have two Pokémon at 28–29; Cooltrainers Wilton and Brooke have three at 29–30. Grass south of the desert: Travis and Irene have two at 29–30. Teams, moves, abilities and natures match the world viewer (Trainers mode).
+  - [ ] Grant's Hippopotas starts a sandstorm when it comes out.
+  - [ ] Later (five badges): the rematches of Wilton and Brooke (still vanilla) start correctly.
 
 - [ ] **Desert split from Route 111** (new save recommended) — in-game testing pending.
   - [ ] Route 111's former desert area is open ground with tall grass and a pond, with no invisible walls; the grass and the pond use Route 111's tables (see "Route 111 wild encounters").

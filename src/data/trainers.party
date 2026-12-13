@@ -1518,17 +1518,35 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Electrike
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Manectric
+Level: 29
+IVs: 6 HP / 9 Atk / 5 Def / 7 SpA / 4 SpD / 10 Spe
+Ability: Static
+Naive Nature
+- Thunder Fang
+- Fire Fang
+- Bite
+- Thunder Wave
 
-Wailmer
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nidorino
+Level: 29
+IVs: 7 HP / 10 Atk / 6 Def / 3 SpA / 5 SpD / 8 Spe
+Ability: Poison Point
+Adamant Nature
+- Double Kick
+- Fury Attack
+- Poison Sting
+- Focus Energy
 
-Makuhita
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Donphan
+Level: 30
+IVs: 9 HP / 10 Atk / 8 Def / 2 SpA / 6 SpD / 4 Spe
+Ability: Sturdy
+Adamant Nature
+- Stomping Tantrum
+- Knock Off
+- Slam
+- Rapid Spin
 
 === TRAINER_EDGAR ===
 Name: EDGAR
@@ -1891,17 +1909,35 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Nidorina
+Level: 29
+IVs: 10 HP / 6 Atk / 9 Def / 4 SpA / 7 SpD / 5 Spe
+Ability: Poison Point
+Bold Nature
+- Double Kick
+- Fury Swipes
+- Toxic Spikes
+- Poison Sting
 
-Numel
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Girafarig
+Level: 29
+IVs: 6 HP / 5 Atk / 4 Def / 10 SpA / 7 SpD / 8 Spe
+Ability: Inner Focus
+Mild Nature
+- Psybeam
+- Double Hit
+- Stomp
+- Agility
 
-Roselia
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Zangoose
+Level: 30
+IVs: 7 HP / 10 Atk / 5 Def / 3 SpA / 6 SpD / 9 Spe
+Ability: Immunity
+Adamant Nature
+- Crush Claw
+- Night Slash
+- Quick Attack
+- Hone Claws
 
 === TRAINER_JENNIFER ===
 Name: JENNIFER
@@ -3800,9 +3836,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 19
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Machoke
+Level: 28
+IVs: 8 HP / 9 Atk / 6 Def / 3 SpA / 5 SpD / 4 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Revenge
+- Scary Face
+
+Sawk
+Level: 29
+IVs: 7 HP / 10 Atk / 5 Def / 2 SpA / 6 SpD / 7 Spe
+Ability: Inner Focus
+Brave Nature
+- Low Sweep
+- Double Kick
+- Bulk Up
+- Rock Smash
 
 === TRAINER_ATSUSHI ===
 Name: ATSUSHI
@@ -4316,9 +4368,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Blitzle
+Level: 29
+IVs: 5 HP / 9 Atk / 4 Def / 6 SpA / 3 SpD / 10 Spe
+Ability: Motor Drive
+Hasty Nature
+- Spark
+- Flame Charge
+- Stomp
+- Thunder Wave
+
+Sandslash
+Level: 30
+IVs: 7 HP / 10 Atk / 9 Def / 2 SpA / 5 SpD / 6 Spe
+Ability: Sand Veil
+Adamant Nature
+- Crush Claw
+- Bulldoze
+- Fury Cutter
+- Defense Curl
 
 === TRAINER_ETHAN_2 ===
 Name: ETHAN
@@ -9819,13 +9887,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wooper
+Level: 29
+IVs: 9 HP / 6 Atk / 8 Def / 5 SpA / 7 SpD / 3 Spe
+Ability: Water Absorb
+Relaxed Nature
+- Muddy Water
+- Aqua Tail
+- Mud Shot
+- Yawn
 
-Marill
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Phanpy
+Level: 30
+IVs: 10 HP / 8 Atk / 9 Def / 2 SpA / 5 SpD / 4 Spe
+Ability: Pickup
+Impish Nature
+- Take Down
+- Bulldoze
+- Rollout
+- Defense Curl
 
 === TRAINER_DIANA_2 ===
 Name: DIANA
@@ -19659,8 +19739,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 5
+Graveler
+Level: 28
+IVs: 6 HP / 9 Atk / 8 Def / 3 SpA / 5 SpD / 4 Spe
+Ability: Sturdy
+Adamant Nature
+- Smack Down
+- Bulldoze
+- Self-Destruct
+- Rock Polish
+
+Hippopotas
+Level: 29
+IVs: 8 HP / 7 Atk / 10 Def / 2 SpA / 6 SpD / 3 Spe
+Ability: Sand Stream
+Impish Nature
+- Dig
+- Crunch
+- Yawn
+- Take Down
 
 === TRAINER_RAFAEL ===
 Name: RAFAEL
@@ -19671,8 +19768,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 5
+Litleo
+Level: 28
+IVs: 5 HP / 8 Atk / 3 Def / 6 SpA / 4 SpD / 9 Spe
+Ability: Unnerve
+Hasty Nature
+- Fire Fang
+- Headbutt
+- Noble Roar
+- Work Up
+
+Darumaka
+Level: 29
+IVs: 7 HP / 10 Atk / 4 Def / 2 SpA / 5 SpD / 8 Spe
+Ability: Hustle
+Adamant Nature
+- Fire Punch
+- Headbutt
+- Bite
+- Taunt
 
 === TRAINER_NOELLE ===
 Name: NOELLE
@@ -19683,5 +19797,22 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 5
+Mienfoo
+Level: 28
+IVs: 4 HP / 9 Atk / 5 Def / 3 SpA / 6 SpD / 8 Spe
+Ability: Inner Focus
+Jolly Nature
+- Fake Out
+- Force Palm
+- Fury Swipes
+- Detect
+
+Primeape
+Level: 29
+IVs: 6 HP / 10 Atk / 4 Def / 2 SpA / 5 SpD / 9 Spe
+Ability: Vital Spirit
+Adamant Nature
+- Cross Chop
+- Assurance
+- Fury Swipes
+- Focus Energy

@@ -164,7 +164,8 @@ In story order:
 | Route 114 | Wally, required, four Pokémon | 28–29 |
 | Route 114 | South trainers, then the centre and north | 26–27, 26–28 |
 | Route 113 | Ten route trainers | 27–29 |
-| Route 111 (north) | Rival, required before the desert | 29–31 |
+| Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
+| Route 111 (grass south of the desert) | Two route trainers | 29–30 |
 
 ## Notes by Area
 
@@ -267,8 +268,13 @@ In story order:
 
 - Three new trainers in the north part, reached on foot since the muddy
   slopes were replaced: Hiker Grant (x 31, y 3), Kindler Rafael (x 36,
-  y 16) and Battle Girl Noelle (x 20, y 28). Their teams are placeholders
-  (one Zigzagoon, Lv. 5) until the route's trainers are reworked.
+  y 16) and Battle Girl Noelle (x 19, y 36).
+- Reworked: the north part (Grant, Rafael, Noelle, Daisuke, and
+  Cooltrainers Wilton and Brooke with three Pokémon) and the grass south
+  of the desert (Travis, Irene). The rematches of Wilton and Brooke are
+  still vanilla.
+- Still vanilla: the trainers of the south part by Mauville (Tyron,
+  Celina, Bianca, Hayden), the Winstrate family and Gabby & Ty.
 - The rival is a required battle before the desert
   (`TRAINER_MAY_ROUTE_111_*`, `TRAINER_BRENDAN_ROUTE_111_*`, the former
   Route 110 entries); May and Brendan use the same teams, by the player's
