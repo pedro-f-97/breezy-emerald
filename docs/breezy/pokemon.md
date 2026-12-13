@@ -63,6 +63,8 @@ Route 115 (17–20), Meteor Falls entrance room (18–21). Early surfing: Lv. 15
 - **Meteor Falls entrance room** (1F_1R): Clefairy and Elgyem with
   Solrock by day and Lunatone at night; Elgyem is more common by day and
   Clefairy at night. Carbink is rare there (5%, Lv. 19–21, day and night).
+  Surfing there gives Tympole (90%, Lv. 18–22; Palpitoad only from
+  level 25) and Solrock by day or Lunatone at night (10%, Lv. 19–23).
 - **Obtained only by breeding** from a wild evolved form: Poochyena
   (Mightyena, Route 121), Seedot (Nuzleaf, Route 121), Shroomish (Breloom,
   Route 123), Ralts (Kirlia, Route 123), Nincada (Ninjask, Route 120),
@@ -81,7 +83,7 @@ In particular:
 - Route 118 grass is Wobbuffet only, Route 112 Numel only and Desert
   Underpass Ditto only; Route 120 has two species.
 - The other Meteor Falls rooms are Solrock by day and Lunatone at night
-  only.
+  only, on grass and surfing.
 - No grass encounters in Seafloor Cavern and at the Cave of Origin
   entrance; Cave of Origin 1F is Sableye only; Shoal Cave is Spheal and
   Snorunt.
