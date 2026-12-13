@@ -197,3 +197,103 @@ Route114_Text_FossilManiacsHouseSign:
 Route114_Text_LanettesHouse:
 	.string "LANETTE'S HOUSE$"
 
+
+@ Wally waits at the top of the stairs by the Meteor Falls exit after the
+@ Tabitha battle. Stepping on either tile below the stairs starts the battle.
+Route114_EventScript_WallyBattleLeft::
+	lockall
+	setvar VAR_0x8008, 0
+	goto Route114_EventScript_WallyBattle
+	end
+
+Route114_EventScript_WallyBattleRight::
+	lockall
+	setvar VAR_0x8008, 1
+	goto Route114_EventScript_WallyBattle
+	end
+
+Route114_EventScript_WallyBattle::
+	playse SE_PIN
+	applymovement LOCALID_ROUTE114_WALLY, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROUTE114_WALLY, Common_Movement_Delay48
+	waitmovement 0
+	playbgm MUS_FOLLOW_ME, FALSE
+	call_if_eq VAR_0x8008, 0, Route114_EventScript_WallyApproachLeft
+	call_if_eq VAR_0x8008, 1, Route114_EventScript_WallyApproachRight
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	goto Route114_EventScript_BattleWally
+	end
+
+Route114_EventScript_WallyApproachLeft::
+	applymovement LOCALID_ROUTE114_WALLY, Route114_Movement_WallyApproachLeft
+	waitmovement 0
+	return
+
+Route114_EventScript_WallyApproachRight::
+	applymovement LOCALID_ROUTE114_WALLY, Route114_Movement_WallyApproachRight
+	waitmovement 0
+	return
+
+@ Talking to Wally also starts the battle
+Route114_EventScript_Wally::
+	lockall
+	faceplayer
+	playbgm MUS_FOLLOW_ME, FALSE
+	goto Route114_EventScript_BattleWally
+	end
+
+Route114_EventScript_BattleWally::
+	msgbox Route114_Text_WallyIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_WALLY_ROUTE_114, Route114_Text_WallyDefeated
+	msgbox Route114_Text_WallyPostBattle, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ROUTE114_WALLY, Route114_Movement_WallyExit
+	waitmovement 0
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_ROUTE114_WALLY
+	setflag FLAG_HIDE_ROUTE_114_WALLY
+	setvar VAR_METEOR_FALLS_STATE, 3
+	fadescreenswapbuffers FADE_FROM_BLACK
+	fadedefaultbgm
+	releaseall
+	end
+
+@ From (13, 68) down the stairs to (13, 69)
+Route114_Movement_WallyApproachLeft:
+	walk_down
+	step_end
+
+@ From (13, 68) to (14, 68), then down the stairs to (14, 69)
+Route114_Movement_WallyApproachRight:
+	walk_right
+	walk_down
+	step_end
+
+Route114_Movement_WallyExit:
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+Route114_Text_WallyIntro:
+	.string "WALLY: {PLAYER}!\n"
+	.string "I hoped I'd find you here!\p"
+	.string "I've been training hard in\n"
+	.string "VERDANTURF TOWN.\p"
+	.string "I even caught new POKéMON,\n"
+	.string "and we've all grown so much stronger!\p"
+	.string "This time I'm ready.\n"
+	.string "Let's battle, {PLAYER}!$"
+
+Route114_Text_WallyDefeated:
+	.string "I lost again…\n"
+	.string "But it was so close!$"
+
+Route114_Text_WallyPostBattle:
+	.string "WALLY: You're still so strong,\n"
+	.string "{PLAYER}…\p"
+	.string "But I can feel us getting closer.\n"
+	.string "I'll keep training with my POKéMON.\p"
+	.string "Next time, I'll be the one who wins!$"

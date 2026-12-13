@@ -72,6 +72,7 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
    Route 115.
 10. Meteor Falls: Team Magma takes the METEORITE; Tabitha's battle
     (required) opens the way to Route 114.
+11. Route 114: Wally's second battle (required) by the Meteor Falls exit.
 
 The way south by sea is closed by the Route 104 blockade and the Route 103
 Psyducks.
@@ -270,6 +271,18 @@ Psyducks.
   and leave together. The scene still sets `FLAG_MET_ARCHIE_METEOR_FALLS`,
   which only blocks Match Call on Mt. Chimney until Team Magma is beaten
   there.
+
+## Route 114
+
+- **Wally's second battle**: after Tabitha's battle in Meteor Falls,
+  Wally stands at the top of the stairs below the Meteor Falls exit
+  (13, 68), in sight of the exit, so the player can heal first. The
+  stairs are the only way out of the exit area: stepping on (13, 70) or
+  (14, 70) starts the battle (required); talking to him does too.
+- After a loss he stays at the stairs and the battle starts again. Beaten,
+  he walks up the stairs and leaves (`FLAG_HIDE_ROUTE_114_WALLY`, set at
+  the start of the game and cleared by Tabitha's battle;
+  `VAR_METEOR_FALLS_STATE` 3).
 
 ## Later Areas
 

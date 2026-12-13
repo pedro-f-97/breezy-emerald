@@ -18591,7 +18591,7 @@ IVs: 13 HP / 0 Atk / 3 Def / 6 SpA / 1 SpD / 15 Spe
 
 Ralts
 Level: 7
-Ability: Synchronize
+Ability: Trace
 Modest Nature
 IVs: 14 HP / 4 Atk / 3 Def / 16 SpA / 1 SpD / 8 Spe
 - Confusion
@@ -19137,3 +19137,56 @@ Adamant Nature
 - Iron Head
 - Rock Tomb
 - Headbutt
+
+=== TRAINER_WALLY_ROUTE_114 ===
+Name: WALLY
+Class: Rival
+Pic: Wally
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
+
+Swablu
+Level: 28
+Ability: Natural Cure
+Modest Nature
+IVs: 14 HP / 6 Atk / 12 Def / 17 SpA / 10 SpD / 15 Spe
+EVs: 40 SpA / 30 Spe
+- Dragon Breath
+- Disarming Voice
+- Sing
+- Round
+
+Roselia
+Level: 28
+Ability: Natural Cure
+Modest Nature
+IVs: 12 HP / 5 Atk / 11 Def / 18 SpA / 15 SpD / 14 Spe
+EVs: 40 SpA / 30 Spe
+- Magical Leaf
+- Mega Drain
+- Stun Spore
+- Toxic Spikes
+
+Buneary
+Level: 28
+Ability: Limber
+Jolly Nature
+IVs: 13 HP / 17 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 40 Atk / 30 Spe
+- Fake Out
+- Facade
+- Double Kick
+- Baby-Doll Eyes
+
+Kirlia @ Twisted Spoon
+Level: 29
+Ability: Trace
+Modest Nature
+IVs: 18 HP / 5 Atk / 12 Def / 20 SpA / 16 SpD / 15 Spe
+EVs: 50 SpA / 50 Spe
+- Psybeam
+- Draining Kiss
+- Hypnosis
+- Life Dew

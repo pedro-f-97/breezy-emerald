@@ -84,7 +84,7 @@
 #define FLAG_FOLLOWERS_DISABLED    0x39 // Breezy Emerald: hides the following Pokémon while set (B_FLAG_FOLLOWERS_DISABLED; was FLAG_UNUSED_0x039)
 #define FLAG_BIKE_ACRO_MODE    0x3A // Breezy Emerald: the Bike is in Acro mode (clear = Mach mode; was FLAG_UNUSED_0x03A)
 #define FLAG_PETALBURG_NPC_TRADE_COMPLETED    0x3B // Breezy Emerald: Tauros for Miltank trade done in Petalburg City (was FLAG_UNUSED_0x03B)
-#define FLAG_UNUSED_0x03C    0x3C // Unused Flag
+#define FLAG_HIDE_ROUTE_114_WALLY    0x3C // Breezy Emerald: Wally at the Route 114 exit of Meteor Falls (was FLAG_UNUSED_0x03C)
 #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag

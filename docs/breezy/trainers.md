@@ -161,6 +161,7 @@ In story order:
 | Scott's Battle Palace | Spenser | 22–25 |
 | Route 115 | South trainers, then the north forest | 23–24, 24–26 |
 | Meteor Falls | Three Team Magma Grunts, then Tabitha | 25–27, 28–30 |
+| Route 114 | Wally, required, four Pokémon | 28–29 |
 
 ## Notes by Area
 
@@ -236,3 +237,11 @@ In story order:
   separate entries.
 - Drilbur has no strong Ground move yet (Dig comes at level 32 and the
   Ground TMs are not obtainable): it keeps Mud-Slap.
+
+### Route 114
+
+- Wally (`TRAINER_WALLY_ROUTE_114`) is a required battle by the Meteor
+  Falls exit, after Tabitha. His new Roselia and Buneary join Swablu and
+  Kirlia, his ace (level 29, below Gardevoir's evolution level).
+- Wally's Ralts line has Trace in every battle (Petalburg City and
+  Route 114), as it is the same Pokémon.

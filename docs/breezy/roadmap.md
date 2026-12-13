@@ -115,7 +115,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115 and the Meteor Falls Grunts (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115, Meteor Falls and Wally's Route 114 battle (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
 | Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
@@ -346,7 +346,7 @@ Briney's Cottage).
 5. **Not yet defined**: the dozen remaining lines that treat the player as
    Norman's child (e.g. Wally's house, Oldale Town); whether the Trick House
    puzzle that needs the Balance Badge (now the second badge) should change;
-   Wally's other appearances, Scott's trainer list and
+   Wally's other appearances (beyond Petalburg City and Route 114), Scott's trainer list and
    Gyms, how the weather effects work, which legendaries join as guests and
    how the guest is implemented.
 

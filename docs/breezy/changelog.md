@@ -51,8 +51,8 @@ a new one. Details live in the other documents; history lives in git.
 - New trainers in Petalburg Woods, Deep Petalburg Woods (including a
   Hex Maniac who hints at its night Pokémon), Rustboro Pond, Route 116,
   Rusturf Tunnel and Meteor Falls (three Team Magma Grunts and Tabitha).
-- Required battles against Wally in Petalburg City and against the rival
-  in Rustboro City.
+- Required battles against Wally in Petalburg City and on Route 114 (by
+  the Meteor Falls exit), and against the rival in Rustboro City.
 - Scott's challenges in Rustboro City: a Battle Dome series against
   Tucker and a Battle Palace battle where the Pokémon choose their own
   moves.
