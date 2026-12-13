@@ -10706,7 +10706,7 @@ Treecko
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-=== TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
+=== TRAINER_BRENDAN_ROUTE_111_MUDKIP ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -10715,17 +10715,49 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
+Pelipper
+Level: 29
+IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Protect
+- Supersonic
+
 Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 29
+IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
+EVs: 24 SpA / 16 Def
+Ability: Flame Body
+Modest Nature
+- Incinerate
+- Rock Slide
+- Clear Smog
+- Yawn
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Tropius
+Level: 29
+IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
+EVs: 24 HP / 16 SpA
+Ability: Chlorophyll
+Mild Nature
+- Magical Leaf
+- Gust
+- Stomp
+- Growth
 
-Grovyle
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Grovyle @ Sitrus Berry
+Level: 31
+IVs: 9 HP / 16 Atk / 6 Def / 20 SpA / 5 SpD / 21 Spe
+EVs: 40 SpA / 40 Spe / 20 Atk
+Ability: Overgrow
+Naive Nature
+- Energy Ball
+- X-Scissor
+- Quick Attack
+- Detect
 
 === TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
 Name: BRENDAN
@@ -10761,7 +10793,7 @@ Torchic
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-=== TRAINER_BRENDAN_ROUTE_110_TREECKO ===
+=== TRAINER_BRENDAN_ROUTE_111_TREECKO ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -10770,17 +10802,49 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pelipper
+Level: 29
+IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Protect
+- Supersonic
 
 Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 29
+IVs: 15 HP / 9 Atk / 6 Def / 17 SpA / 5 SpD / 8 Spe
+EVs: 24 SpA / 16 HP
+Ability: Swift Swim
+Modest Nature
+- Bubble Beam
+- Mega Drain
+- Fake Out
+- Knock Off
 
-Combusken
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tropius
+Level: 29
+IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
+EVs: 24 HP / 16 SpA
+Ability: Chlorophyll
+Mild Nature
+- Magical Leaf
+- Gust
+- Stomp
+- Growth
+
+Combusken @ Sitrus Berry
+Level: 31
+IVs: 10 HP / 18 Atk / 7 Def / 21 SpA / 6 SpD / 20 Spe
+EVs: 40 SpA / 36 Atk / 24 Spe
+Ability: Blaze
+Hasty Nature
+- Flamethrower
+- Double Kick
+- Aerial Ace
+- Quick Attack
 
 === TRAINER_BRENDAN_ROUTE_119_TREECKO ===
 Name: BRENDAN
@@ -10816,7 +10880,7 @@ Mudkip
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-=== TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
+=== TRAINER_BRENDAN_ROUTE_111_TORCHIC ===
 Name: BRENDAN
 Class: Rival
 Pic: Brendan
@@ -10825,17 +10889,49 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pelipper
+Level: 29
+IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Protect
+- Supersonic
 
 Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 29
+IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
+EVs: 24 SpA / 16 Def
+Ability: Flame Body
+Modest Nature
+- Incinerate
+- Rock Slide
+- Clear Smog
+- Yawn
 
-Marshtomp
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tropius
+Level: 29
+IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
+EVs: 24 HP / 16 SpA
+Ability: Chlorophyll
+Mild Nature
+- Magical Leaf
+- Gust
+- Stomp
+- Growth
+
+Marshtomp @ Sitrus Berry
+Level: 31
+IVs: 20 HP / 9 Atk / 12 Def / 19 SpA / 7 SpD / 6 Spe
+EVs: 40 SpA / 36 HP / 24 Def
+Ability: Torrent
+Modest Nature
+- Mud Shot
+- Water Pulse
+- Rock Slide
+- Protect
 
 === TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
 Name: BRENDAN
@@ -10871,7 +10967,7 @@ Treecko
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-=== TRAINER_MAY_ROUTE_110_MUDKIP ===
+=== TRAINER_MAY_ROUTE_111_MUDKIP ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -10880,17 +10976,49 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pelipper
+Level: 29
+IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Protect
+- Supersonic
 
 Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 29
+IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
+EVs: 24 SpA / 16 Def
+Ability: Flame Body
+Modest Nature
+- Incinerate
+- Rock Slide
+- Clear Smog
+- Yawn
 
-Grovyle
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tropius
+Level: 29
+IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
+EVs: 24 HP / 16 SpA
+Ability: Chlorophyll
+Mild Nature
+- Magical Leaf
+- Gust
+- Stomp
+- Growth
+
+Grovyle @ Sitrus Berry
+Level: 31
+IVs: 9 HP / 16 Atk / 6 Def / 20 SpA / 5 SpD / 21 Spe
+EVs: 40 SpA / 40 Spe / 20 Atk
+Ability: Overgrow
+Naive Nature
+- Energy Ball
+- X-Scissor
+- Quick Attack
+- Detect
 
 === TRAINER_MAY_ROUTE_119_MUDKIP ===
 Name: MAY
@@ -10926,7 +11054,7 @@ Torchic
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-=== TRAINER_MAY_ROUTE_110_TREECKO ===
+=== TRAINER_MAY_ROUTE_111_TREECKO ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -10935,17 +11063,49 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pelipper
+Level: 29
+IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Protect
+- Supersonic
 
 Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 29
+IVs: 15 HP / 9 Atk / 6 Def / 17 SpA / 5 SpD / 8 Spe
+EVs: 24 SpA / 16 HP
+Ability: Swift Swim
+Modest Nature
+- Bubble Beam
+- Mega Drain
+- Fake Out
+- Knock Off
 
-Combusken
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tropius
+Level: 29
+IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
+EVs: 24 HP / 16 SpA
+Ability: Chlorophyll
+Mild Nature
+- Magical Leaf
+- Gust
+- Stomp
+- Growth
+
+Combusken @ Sitrus Berry
+Level: 31
+IVs: 10 HP / 18 Atk / 7 Def / 21 SpA / 6 SpD / 20 Spe
+EVs: 40 SpA / 36 Atk / 24 Spe
+Ability: Blaze
+Hasty Nature
+- Flamethrower
+- Double Kick
+- Aerial Ace
+- Quick Attack
 
 === TRAINER_MAY_ROUTE_119_TREECKO ===
 Name: MAY
@@ -10981,7 +11141,7 @@ Mudkip
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-=== TRAINER_MAY_ROUTE_110_TORCHIC ===
+=== TRAINER_MAY_ROUTE_111_TORCHIC ===
 Name: MAY
 Class: Rival
 Pic: May
@@ -10990,17 +11150,49 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pelipper
+Level: 29
+IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Protect
+- Supersonic
 
 Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Level: 29
+IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
+EVs: 24 SpA / 16 Def
+Ability: Flame Body
+Modest Nature
+- Incinerate
+- Rock Slide
+- Clear Smog
+- Yawn
 
-Marshtomp
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tropius
+Level: 29
+IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
+EVs: 24 HP / 16 SpA
+Ability: Chlorophyll
+Mild Nature
+- Magical Leaf
+- Gust
+- Stomp
+- Growth
+
+Marshtomp @ Sitrus Berry
+Level: 31
+IVs: 20 HP / 9 Atk / 12 Def / 19 SpA / 7 SpD / 6 Spe
+EVs: 40 SpA / 36 HP / 24 Def
+Ability: Torrent
+Modest Nature
+- Mud Shot
+- Water Pulse
+- Rock Slide
+- Protect
 
 === TRAINER_MAY_ROUTE_119_TORCHIC ===
 Name: MAY

@@ -324,9 +324,17 @@ Psyducks.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
   answer to his question. The woman in House 2 gives the Coin Case without
   asking for Mail.
-- **Route 110**: the rival no longer gives the Itemfinder. The Trick
+- **Route 110**: no rival battle (moved to Route 111). The Trick
   Master's final reward is TM92 Trick Room (instead of a tent), and
   Mechadoll 3's first question asks about Burn Heals and a Super Potion.
+- **Route 111 rival and Go-Goggles**: the first time the player walks
+  down the path north of the desert (y 35, x 6–10) without the
+  Go-Goggles, the rival comes up from the desert and battles (required;
+  `VAR_ROUTE111_RIVAL_STATE`, rival object hidden by
+  `FLAG_HIDE_ROUTE_111_RIVAL`). After a win the rival gives the
+  Go-Goggles (`FLAG_RECEIVED_GO_GOGGLES`) and leaves into the desert;
+  after a loss the scene repeats. The rival no longer appears in
+  Lavaridge Town after Flannery.
 - **Route 111**: the north part no longer needs the Mach Bike (the muddy
   slopes were replaced by paths and steps). The south entrance of the
   desert was narrowed and is blocked by three Rock Smash rocks at

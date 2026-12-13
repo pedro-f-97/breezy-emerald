@@ -45,6 +45,7 @@ Route111_OnTransition:
 	call_if_eq VAR_MIRAGE_TOWER_STATE, 2, Route111_EventScript_SetMirageTowerGone
 	call Route111_EventScript_CheckSetSandstorm
 	call GabbyAndTy_EventScript_UpdateLocation
+	call Route111_EventScript_SetRivalGfx
 	goto_if_not_defeated TRAINER_VICKY, Route111_EventScript_SetWinstratesNotDefeated
 	end
 
@@ -747,3 +748,309 @@ Route111_Text_NoelleDefeat:
 Route111_Text_NoellePostBattle:
 	.string "DAISUKE and I take turns\n"
 	.string "climbing these rocks.$"
+
+@ Breezy Emerald: the rival battle before the desert. Stepping on the
+@ path north of the desert (y 35, x 6-10) without the Go-Goggles makes the
+@ rival come up from the desert and battle; the Go-Goggles are the reward.
+@ VAR_ROUTE111_RIVAL_STATE becomes 1 after the win; a loss repeats it.
+Route111_EventScript_SetRivalGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, Route111_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+Route111_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+Route111_EventScript_RivalTrigger::
+	lockall
+	getplayerxy VAR_0x8008, VAR_0x8009
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, Route111_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, Route111_EventScript_PlayBrendanMusic
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	addobject LOCALID_ROUTE111_RIVAL
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalWalkUp
+	waitmovement 0
+	call_if_eq VAR_0x8008, 9, Route111_EventScript_RivalApproachX9
+	call_if_eq VAR_0x8008, 8, Route111_EventScript_RivalApproachX8
+	call_if_eq VAR_0x8008, 7, Route111_EventScript_RivalApproachX7
+	call_if_eq VAR_0x8008, 6, Route111_EventScript_RivalApproachX6
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, Route111_EventScript_MayBattle
+	goto Route111_EventScript_BrendanBattle
+	end
+
+Route111_EventScript_PlayMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+Route111_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+Route111_EventScript_RivalApproachX9::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX9
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachX8::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX8
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachX7::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX7
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachX6::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX6
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	return
+
+Route111_EventScript_MayBattle::
+	msgbox Route111_Text_MayLetsBattle, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route111_EventScript_MayBattleTreecko
+	case 1, Route111_EventScript_MayBattleTorchic
+	case 2, Route111_EventScript_MayBattleMudkip
+	end
+
+Route111_EventScript_MayBattleTreecko::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_111_TREECKO, Route111_Text_MayDefeated
+	goto Route111_EventScript_MayGiveGoGoggles
+	end
+
+Route111_EventScript_MayBattleTorchic::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_111_TORCHIC, Route111_Text_MayDefeated
+	goto Route111_EventScript_MayGiveGoGoggles
+	end
+
+Route111_EventScript_MayBattleMudkip::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_111_MUDKIP, Route111_Text_MayDefeated
+	goto Route111_EventScript_MayGiveGoGoggles
+	end
+
+Route111_EventScript_MayGiveGoGoggles::
+	msgbox Route111_Text_MayTakeThis, MSGBOX_DEFAULT
+	giveitem ITEM_GO_GOGGLES
+	setflag FLAG_RECEIVED_GO_GOGGLES
+	msgbox Route111_Text_MayExplainGoGoggles, MSGBOX_DEFAULT
+	goto Route111_EventScript_RivalExit
+	end
+
+Route111_EventScript_BrendanBattle::
+	msgbox Route111_Text_BrendanLetsBattle, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route111_EventScript_BrendanBattleTreecko
+	case 1, Route111_EventScript_BrendanBattleTorchic
+	case 2, Route111_EventScript_BrendanBattleMudkip
+	end
+
+Route111_EventScript_BrendanBattleTreecko::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_111_TREECKO, Route111_Text_BrendanDefeated
+	goto Route111_EventScript_BrendanGiveGoGoggles
+	end
+
+Route111_EventScript_BrendanBattleTorchic::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_111_TORCHIC, Route111_Text_BrendanDefeated
+	goto Route111_EventScript_BrendanGiveGoGoggles
+	end
+
+Route111_EventScript_BrendanBattleMudkip::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_111_MUDKIP, Route111_Text_BrendanDefeated
+	goto Route111_EventScript_BrendanGiveGoGoggles
+	end
+
+Route111_EventScript_BrendanGiveGoGoggles::
+	msgbox Route111_Text_BrendanTakeThis, MSGBOX_DEFAULT
+	giveitem ITEM_GO_GOGGLES
+	setflag FLAG_RECEIVED_GO_GOGGLES
+	msgbox Route111_Text_BrendanExplainGoGoggles, MSGBOX_DEFAULT
+	goto Route111_EventScript_RivalExit
+	end
+
+Route111_EventScript_RivalExit::
+	closemessage
+	call_if_eq VAR_0x8008, 10, Route111_EventScript_RivalExitX10
+	call_if_eq VAR_0x8008, 9, Route111_EventScript_RivalExitX9
+	call_if_eq VAR_0x8008, 8, Route111_EventScript_RivalExitX8
+	call_if_eq VAR_0x8008, 7, Route111_EventScript_RivalExitX7
+	call_if_eq VAR_0x8008, 6, Route111_EventScript_RivalExitX6
+	removeobject LOCALID_ROUTE111_RIVAL
+	setvar VAR_ROUTE111_RIVAL_STATE, 1
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+Route111_EventScript_RivalExitX10::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX10
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitX9::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX9
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitX8::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX8
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitX7::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX7
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitX6::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX6
+	waitmovement 0
+	return
+
+@ The rival starts at (10, 43) and walks up to (10, 36)
+Route111_Movement_RivalWalkUp:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+Route111_Movement_RivalApproachX9:
+	walk_left
+	walk_in_place_faster_up
+	step_end
+
+Route111_Movement_RivalApproachX8:
+	walk_left
+	walk_left
+	walk_in_place_faster_up
+	step_end
+
+Route111_Movement_RivalApproachX7:
+	walk_left
+	walk_left
+	walk_left
+	walk_in_place_faster_up
+	step_end
+
+Route111_Movement_RivalApproachX6:
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_in_place_faster_left
+	step_end
+
+Route111_Movement_RivalExitX10:
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route111_Movement_RivalExitX9:
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route111_Movement_RivalExitX8:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route111_Movement_RivalExitX7:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route111_Movement_RivalExitX6:
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route111_Text_MayLetsBattle:
+	.string "MAY: {PLAYER}{KUN}! I knew I'd\n"
+	.string "catch up with you around here!\p"
+	.string "Heading into the desert?\n"
+	.string "Not before a battle with me!$"
+
+Route111_Text_MayDefeated:
+	.string "Wow… You've gotten really\n"
+	.string "strong, {PLAYER}{KUN}!$"
+
+Route111_Text_MayTakeThis:
+	.string "MAY: The sand out there is so\n"
+	.string "thick, you can't see a thing.\p"
+	.string "I picked these up in town.\n"
+	.string "Here, they're yours!$"
+
+Route111_Text_MayExplainGoGoggles:
+	.string "MAY: With the GO-GOGGLES on, the\n"
+	.string "sandstorm won't stop you.\p"
+	.string "I'm going on ahead.\n"
+	.string "See you out there, {PLAYER}{KUN}!$"
+
+Route111_Text_BrendanLetsBattle:
+	.string "BRENDAN: Hey, {PLAYER}!\n"
+	.string "I thought you'd come this way.\p"
+	.string "Going into the desert?\n"
+	.string "Show me what you've got first!$"
+
+Route111_Text_BrendanDefeated:
+	.string "Hmm… You're pretty good,\n"
+	.string "{PLAYER}.$"
+
+Route111_Text_BrendanTakeThis:
+	.string "BRENDAN: You can't see a thing in\n"
+	.string "that sandstorm without these.\p"
+	.string "I picked them up in town.\n"
+	.string "Here, take them.$"
+
+Route111_Text_BrendanExplainGoGoggles:
+	.string "BRENDAN: With the GO-GOGGLES on,\n"
+	.string "the sandstorm won't stop you.\p"
+	.string "I'm heading on ahead.\n"
+	.string "See you around, {PLAYER}!$"

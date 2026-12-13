@@ -226,6 +226,13 @@ fixed and retested.
   - [ ] The narrowed entrance (x 10–16, y 60–63) has no invisible walls; the rocks at (12, 60), (14, 61) and (13, 62) block it from both sides.
   - [ ] Each rock breaks with Rock Smash and comes back after leaving the route; once broken, the sandstorm and the Go-Goggles check still work when walking into the desert.
 
+- [ ] **Route 111: rival battle and Go-Goggles** (new save recommended) — in-game testing pending.
+  - [ ] Walking down the path north of the desert (y 35, any of x 6–10) without the Go-Goggles: the rival's music plays, the rival walks up from the desert to the player (from the right side at x 6) and the battle starts; the texts fit the boxes (May with a male player, Brendan with a female one).
+  - [ ] The team matches the player's starter (world viewer, Trainers mode: `MAY_ROUTE_111_*` / `BRENDAN_ROUTE_111_*`): Pelipper, Lombre or Slugma and Tropius at 29, evolved starter at 31 with a Sitrus Berry.
+  - [ ] After a win the rival gives the Go-Goggles, walks back into the desert and disappears; the scene never repeats and the desert can be entered.
+  - [ ] After a loss the player wakes up at the Pokémon Center; walking down the path again repeats the scene.
+  - [ ] Route 110 has no rival battle (the Birch Match Call scene still works) and Lavaridge Town shows no rival after Flannery.
+
 - [ ] **Route 113 wild encounters** — in-game testing pending.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
@@ -446,7 +453,6 @@ fixed and retested.
   - [ ] The Route 101 intro with Birch's bag still shows the bag.
 
 - [ ] **Dowsing Machine removed** — in-game testing pending.
-  - [ ] Route 110 rival battle (May and Brendan): no item is given, the farewell message reads correctly and the rival leaves as before.
   - [ ] Birch's Pokédex rating at 30–39 species shows the new text.
 
 - [ ] **Generations I–VI only** (new save required) — in-game testing pending.

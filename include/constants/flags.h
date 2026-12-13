@@ -1237,7 +1237,7 @@
 #define FLAG_ITEM_METEOR_FALLS_1F_1R_SUPER_POTION_2                 0x49A // Breezy Emerald
 #define FLAG_ITEM_METEOR_FALLS_1F_1R_REVIVE                         0x49B // Breezy Emerald
 #define FLAG_ITEM_METEOR_FALLS_FOSSIL_TUNNEL_SKULL_FOSSIL           0x49C // Breezy Emerald
-#define FLAG_UNUSED_0x49D                                           0x49D // Unused Flag
+#define FLAG_HIDE_ROUTE_111_RIVAL                                   0x49D // Breezy Emerald
 #define FLAG_UNUSED_0x49E                                           0x49E // Unused Flag
 #define FLAG_UNUSED_0x49F                                           0x49F // Unused Flag
 #define FLAG_UNUSED_0x4A0                                           0x4A0 // Unused Flag
