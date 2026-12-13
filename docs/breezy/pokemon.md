@@ -68,6 +68,8 @@ Early surfing: Lv. 15–21.
   Clefairy at night. Carbink is rare there (5%, Lv. 19–21, day and night).
   Surfing there gives Tympole (90%, Lv. 18–22; Palpitoad only from
   level 25) and Solrock by day or Lunatone at night (10%, Lv. 19–23).
+- **Route 114 surfing**: Poliwag (60%) and Tympole (30%), Lv. 20–24;
+  rarely Poliwhirl (6%) and Palpitoad (4%), Lv. 25–27.
 - **Obtained only by breeding** from a wild evolved form: Poochyena
   (Mightyena, Route 121), Seedot (Nuzleaf, Routes 114 and 121), Lotad
   (Lombre, Route 114), Shroomish (Breloom,
@@ -82,7 +84,7 @@ Early surfing: Lv. 15–21.
 ### Temporary tables
 
 These tables are placeholders until their area is redesigned: Routes
-110, 112, 113, 118, 120 and 123, Route 114 except the grass, Desert Underpass, Fiery Path,
+110, 112, 113, 118, 120 and 123, Route 114 fishing, Desert Underpass, Fiery Path,
 Granite Cave 1F and Steven's room, Meteor Falls, Victory Road, Sky
 Pillar, the Safari Zone, Seafloor Cavern, Cave of Origin and Shoal Cave.
 In particular:

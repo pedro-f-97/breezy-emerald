@@ -141,10 +141,11 @@ fixed and retested.
   - [ ] Pokémon Storage System and the player's PC menus, the decoration menus, the Bring X Pick Y menu and the Storyteller menu: smaller font, cursor aligned.
   - [ ] Message boxes and dialogue still use the normal font.
 
-- [ ] **Route 114 grass, day and night, and Rock Smash** — in-game testing pending.
+- [ ] **Route 114 grass (day and night), surfing and Rock Smash** — in-game testing pending.
   - [ ] By day (06:00–19:00), the Route 114 grass gives Lombre, Nuzleaf, Pancham and Yanma (Lv. 20–24), rarely Hawlucha; never Lotad, Zangoose or Seviper.
   - [ ] At night (19:00–06:00), Murkrow appears in place of Yanma; the other species are the same.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 114 (Yanma only by day, Murkrow only at night).
+  - [ ] Surfing on Route 114 gives Poliwag and Tympole (Lv. 20–24), rarely Poliwhirl or Palpitoad (Lv. 25–27); never Marill or Goldeen.
   - [ ] With the Dynamo Badge, smashing the rocks on Route 114 and in the Meteor Falls Fossil Tunnel can start a battle with Roggenrola (Lv. 20–24) or, rarely, Boldore (Lv. 25–26); never Geodude.
 
 - [ ] **Route 115 day and night tables** — in-game testing pending.
