@@ -328,8 +328,9 @@ Psyducks.
   Master's final reward is TM92 Trick Room (instead of a tent), and
   Mechadoll 3's first question asks about Burn Heals and a Super Potion.
 - **Desert (new map)**: the desert is no longer part of Route 111. It is
-  its own map (`MAP_DESERT`, named DESERT, region map cell x 9, y 2–3,
-  east of Route 111), connected to Route 111's east edge (Desert y 0 is
+  its own map (`MAP_DESERT`, named DESERT, region map cells x 9, y 2–4,
+  drawn as a route beside Route 111, Mirage Tower landmark at the top
+  cell and Desert Ruins at the bottom), connected to Route 111's east edge (Desert y 0 is
   Route 111 y 35). It keeps the old desert's tiles, trainers, items, the
   Mirage Tower and the Desert Ruins, shifted by (−11, −35); its weather
   is always a sandstorm and its music the desert theme, so Route 111 has
