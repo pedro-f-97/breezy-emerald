@@ -160,6 +160,7 @@ In story order:
 | Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |
 | Scott's Battle Palace | Spenser | 22–25 |
 | Route 115 | South trainers, then the north forest | 23–24, 24–26 |
+| Meteor Falls | Three Team Magma Grunts | 25–27 |
 
 ## Notes by Area
 
@@ -222,3 +223,11 @@ In story order:
 - Levels sit around Norman's, since the route comes after his Gym and
   Scott's Battle Palace.
 - Cyndy uses Hariyama, as Makuhita evolves at level 24.
+
+### Meteor Falls
+
+- The player's first Team Magma battles: three required Grunts on the
+  way from the Route 115 entrance to Prof. Cozmo.
+- Grunts 1 and 2 are casual; Grunt 3, the last before Cozmo, is the
+  optimized one.
+- No Numel line, kept for Flannery, the next Gym.

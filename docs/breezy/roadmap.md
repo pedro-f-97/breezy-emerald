@@ -115,9 +115,9 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115 (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115 and the Meteor Falls Grunts (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
-| Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers already follow them (`trainers.md`) |
+| Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers and the Meteor Falls Magma Grunts already follow them (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
@@ -305,7 +305,9 @@ Fallarbor, Mt. Chimney) to Flannery as the third Gym; Wattson fourth
 (Mauville Gym closed until an event) and Brawly fifth (Dewford Gym closed
 until an event), with higher levels for both; more Team Aqua and Team Magma
 events along the way. Not yet decided: when the blockade is removed, the Gym
-closures, Steven at Meteor Falls, events, levels.
+closures, Steven at Meteor Falls, events, levels. Meteor Falls becomes
+the first Team Magma encounter, without Team Aqua: its three Grunts are
+in (Implemented – Untested); the new meteorite scene is not yet decided.
 
 ### Story and Characters Rework
 

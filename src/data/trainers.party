@@ -19008,3 +19008,90 @@ Relaxed Nature
 - Vine Whip
 - Bind
 - Sweet Scent
+
+=== TRAINER_GRUNT_METEOR_FALLS_1 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Sandile
+Level: 25
+IVs: 5 HP / 12 Atk / 4 Def / 3 SpA / 6 SpD / 9 Spe
+Ability: Intimidate
+Hardy Nature
+- Bite
+- Dig
+- Sand Tomb
+- Scary Face
+
+Baltoy
+Level: 25
+IVs: 7 HP / 2 Atk / 11 Def / 6 SpA / 4 SpD / 3 Spe
+Ability: Levitate
+Naughty Nature
+- Psybeam
+- Ancient Power
+- Mud-Slap
+- Cosmic Power
+
+=== TRAINER_GRUNT_METEOR_FALLS_2 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt F
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Nidorina
+Level: 25
+IVs: 13 HP / 4 Atk / 9 Def / 2 SpA / 5 SpD / 6 Spe
+Ability: Poison Point
+Docile Nature
+- Poison Jab
+- Dig
+- Fury Swipes
+- Toxic Spikes
+
+Donphan
+Level: 26
+IVs: 6 HP / 10 Atk / 3 Def / 5 SpA / 2 SpD / 7 Spe
+Ability: Sturdy
+Mild Nature
+- Bulldoze
+- Knock Off
+- Slam
+- Rollout
+
+=== TRAINER_GRUNT_METEOR_FALLS_3 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Golett
+Level: 26
+IVs: 4 HP / 11 Atk / 7 Def / 2 SpA / 3 SpD / 5 Spe
+Ability: Iron Fist
+Adamant Nature
+- Shadow Punch
+- Stomping Tantrum
+- Night Shade
+- Defense Curl
+
+Graveler
+Level: 27
+IVs: 9 HP / 10 Atk / 12 Def / 3 SpA / 4 SpD / 2 Spe
+Ability: Sturdy
+Impish Nature
+- Smack Down
+- Bulldoze
+- Rollout
+- Defense Curl

@@ -13,6 +13,21 @@ MeteorFalls_1F_1R_EventScript_OpenStevensCave::
 	setmetatile 5, 2, METATILE_MeteorFalls_CaveEntrance_Right, TRUE
 	return
 
+MeteorFalls_1F_1R_EventScript_Grunt1::
+	trainerbattle_single TRAINER_GRUNT_METEOR_FALLS_1, MeteorFalls_1F_1R_Text_Grunt1Intro, MeteorFalls_1F_1R_Text_Grunt1Defeat
+	msgbox MeteorFalls_1F_1R_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MeteorFalls_1F_1R_EventScript_Grunt2::
+	trainerbattle_single TRAINER_GRUNT_METEOR_FALLS_2, MeteorFalls_1F_1R_Text_Grunt2Intro, MeteorFalls_1F_1R_Text_Grunt2Defeat
+	msgbox MeteorFalls_1F_1R_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MeteorFalls_1F_1R_EventScript_Grunt3::
+	trainerbattle_single TRAINER_GRUNT_METEOR_FALLS_3, MeteorFalls_1F_1R_Text_Grunt3Intro, MeteorFalls_1F_1R_Text_Grunt3Defeat
+	msgbox MeteorFalls_1F_1R_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE
+	end
+
 MeteorFalls_1F_1R_EventScript_MagmaStealsMeteoriteScene::
 	lockall
 	playbgm MUS_ENCOUNTER_MAGMA, FALSE
@@ -230,6 +245,47 @@ MeteorFalls_1F_1R_EventScript_MetCozmo::
 	msgbox MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney, MSGBOX_DEFAULT
 	release
 	end
+
+MeteorFalls_1F_1R_Text_Grunt1Intro:
+	.string "Hold it! TEAM MAGMA is working\n"
+	.string "in this cave.\p"
+	.string "Kids who wander in here get\n"
+	.string "buried under the rocks!$"
+
+MeteorFalls_1F_1R_Text_Grunt1Defeat:
+	.string "Urgh…\n"
+	.string "I was supposed to keep watch…$"
+
+MeteorFalls_1F_1R_Text_Grunt1PostBattle:
+	.string "Go ahead, then. The others up\n"
+	.string "there won't be so easy.$"
+
+MeteorFalls_1F_1R_Text_Grunt2Intro:
+	.string "Our LEADER wants more land for\n"
+	.string "people and POKéMON.\p"
+	.string "And you're standing on\n"
+	.string "it. Move!$"
+
+MeteorFalls_1F_1R_Text_Grunt2Defeat:
+	.string "Not fair!\n"
+	.string "My POKéMON are tougher than this!$"
+
+MeteorFalls_1F_1R_Text_Grunt2PostBattle:
+	.string "The land is everything.\n"
+	.string "You'll understand one day.$"
+
+MeteorFalls_1F_1R_Text_Grunt3Intro:
+	.string "So you beat the two below?\p"
+	.string "You won't reach the PROFESSOR.\n"
+	.string "TEAM MAGMA needs him!$"
+
+MeteorFalls_1F_1R_Text_Grunt3Defeat:
+	.string "Tch!\n"
+	.string "Who is this kid?$"
+
+MeteorFalls_1F_1R_Text_Grunt3PostBattle:
+	.string "You're too late anyway.\n"
+	.string "We got what we came for.$"
 
 MeteorFalls_1F_1R_Text_WithThisMeteorite:
 	.string "Hehehe!\p"

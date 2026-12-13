@@ -155,6 +155,11 @@ fixed and retested.
   - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (Cyndy uses Hariyama from the first battle on; no Medicham, Machamp or Machoke below level 28).
   - [ ] Levels: south trainers 23–24, north forest trainers 24–26 (Timothy's Solrock 26).
 
+- [ ] **Meteor Falls Team Magma Grunts** — in-game testing pending.
+  - [ ] Entering from Route 115, the three Grunts (south passage, the turn to the west, the step up to Cozmo's room) spot the player and cannot be walked past without a battle.
+  - [ ] Teams match the world viewer (Trainers mode); the battles use the Team Magma music and texts.
+  - [ ] After the battles the Grunts do not block the way; after the meteorite scene they are gone with the other Magma Grunts.
+
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".
   - [ ] After the GOOD BAIT, fishing gives both Old Rod and Good Rod species and bites more often; after the Mossdeep SUPER BAIT, Super Rod species appear too and every cast gets a bite.

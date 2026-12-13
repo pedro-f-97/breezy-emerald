@@ -252,6 +252,14 @@ Psyducks.
 - Former Secret Base entrances replaced.
 - Three Cut trees in the north forest, each with another way around.
 
+## Meteor Falls
+
+- Three Team Magma Grunts stand by the one-tile passages between the
+  Route 115 entrance and Prof. Cozmo, so all three are required. They
+  share the visibility flag of the Magma Grunts in the meteorite scene
+  (`FLAG_HIDE_METEOR_FALLS_TEAM_MAGMA`) and leave with them.
+- The meteorite scene itself is still vanilla (Team Aqua included).
+
 ## Later Areas
 
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City.
