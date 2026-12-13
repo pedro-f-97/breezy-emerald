@@ -38,8 +38,8 @@ The rules for choosing species, levels and zones are in
   (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`).
 - **Surfing**: slot rates 60/30/5/4/1. Surf comes after Norman's Gym, so
   the early sea levels rise along the path to Slateport City.
-- **Rock Smash** tables on Route 104 (Binacle) and in Petalburg Woods
-  (Dwebble) are for a later visit: Rock Smash works in the field only
+- **Rock Smash** tables on the Route 104 and Route 115 beaches (Binacle)
+  and in Petalburg Woods (Dwebble) are for a later visit: Rock Smash works in the field only
   with the Dynamo Badge.
 
 ### Level curve (grass)
@@ -47,7 +47,7 @@ The rules for choosing species, levels and zones are in
 Route 101 (2–3), Route 103 (2–4), Route 102 (4–5), Route 104 south (4–6),
 Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
-Route 115 (17–20). Early surfing: Lv. 15–21.
+Route 115 (17–20), Meteor Falls entrance room (18–21). Early surfing: Lv. 15–21.
 
 ### Species notes
 
@@ -56,6 +56,13 @@ Route 115 (17–20). Early surfing: Lv. 15–21.
 - **Night only**: Phantump, Pumpkaboo and Carnivine (Deep Petalburg
   Woods), Misdreavus (Route 115), Lunatone (Meteor Falls, in place of
   Solrock).
+- **Day only**: Helioptile and Heliolisk (Route 115).
+- **Heliolisk** (Lv. 20, 1%) and **Fletchinder** (Lv. 19–20, 1% by day,
+  2% at night) are rare on Route 115; Heliolisk is wild although it
+  evolves by stone, as the nearby Solrock can hold Sun Stones.
+- **Meteor Falls entrance room** (1F_1R): Clefairy and Elgyem with
+  Solrock by day and Lunatone at night; Elgyem is more common by day and
+  Clefairy at night. Carbink is rare there (5%, Lv. 19–21, day and night).
 - **Obtained only by breeding** from a wild evolved form: Poochyena
   (Mightyena, Route 121), Seedot (Nuzleaf, Route 121), Shroomish (Breloom,
   Route 123), Ralts (Kirlia, Route 123), Nincada (Ninjask, Route 120),
@@ -73,7 +80,8 @@ Pillar, the Safari Zone, Seafloor Cavern, Cave of Origin and Shoal Cave.
 In particular:
 - Route 118 grass is Wobbuffet only, Route 112 Numel only and Desert
   Underpass Ditto only; Route 120 has two species.
-- Meteor Falls is Solrock by day and Lunatone at night only.
+- The other Meteor Falls rooms are Solrock by day and Lunatone at night
+  only.
 - No grass encounters in Seafloor Cavern and at the Cave of Origin
   entrance; Cave of Origin 1F is Sableye only; Shoal Cave is Spheal and
   Snorunt.

@@ -3767,6 +3767,26 @@
                 "species": "SPECIES_WINGULL"
               },
               {
+                "min_level": 17,
+                "max_level": 19,
+                "species": "SPECIES_FLETCHLING"
+              },
+              {
+                "min_level": 17,
+                "max_level": 19,
+                "species": "SPECIES_HELIOPTILE"
+              },
+              {
+                "min_level": 17,
+                "max_level": 19,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_NATU"
+              },
+              {
                 "min_level": 18,
                 "max_level": 20,
                 "species": "SPECIES_JIGGLYPUFF"
@@ -3777,44 +3797,54 @@
                 "species": "SPECIES_WINGULL"
               },
               {
-                "min_level": 17,
-                "max_level": 19,
-                "species": "SPECIES_CLEFAIRY"
-              },
-              {
-                "min_level": 17,
-                "max_level": 19,
-                "species": "SPECIES_ELGYEM"
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_FLETCHLING"
               },
               {
                 "min_level": 18,
                 "max_level": 20,
-                "species": "SPECIES_CLEFAIRY"
+                "species": "SPECIES_HELIOPTILE"
+              },
+              {
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_FLETCHINDER"
+              },
+              {
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_HELIOLISK"
+              }
+            ]
+          },
+          "rock_smash_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 18,
+                "max_level": 22,
+                "species": "SPECIES_BINACLE"
               },
               {
                 "min_level": 18,
-                "max_level": 20,
-                "species": "SPECIES_ELGYEM"
+                "max_level": 22,
+                "species": "SPECIES_BINACLE"
               },
               {
-                "min_level": 19,
-                "max_level": 20,
-                "species": "SPECIES_CLEFAIRY"
+                "min_level": 18,
+                "max_level": 22,
+                "species": "SPECIES_BINACLE"
               },
               {
-                "min_level": 19,
-                "max_level": 20,
-                "species": "SPECIES_ELGYEM"
+                "min_level": 18,
+                "max_level": 22,
+                "species": "SPECIES_BINACLE"
               },
               {
-                "min_level": 17,
-                "max_level": 19,
-                "species": "SPECIES_CLEFAIRY"
-              },
-              {
-                "min_level": 17,
-                "max_level": 19,
-                "species": "SPECIES_CLEFAIRY"
+                "min_level": 18,
+                "max_level": 22,
+                "species": "SPECIES_BINACLE"
               }
             ]
           },
@@ -3913,37 +3943,27 @@
               {
                 "min_level": 17,
                 "max_level": 19,
-                "species": "SPECIES_CLEFAIRY"
+                "species": "SPECIES_JIGGLYPUFF"
+              },
+              {
+                "min_level": 17,
+                "max_level": 19,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_JIGGLYPUFF"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_NATU"
               },
               {
                 "min_level": 17,
                 "max_level": 19,
                 "species": "SPECIES_MISDREAVUS"
-              },
-              {
-                "min_level": 17,
-                "max_level": 19,
-                "species": "SPECIES_JIGGLYPUFF"
-              },
-              {
-                "min_level": 17,
-                "max_level": 19,
-                "species": "SPECIES_ELGYEM"
-              },
-              {
-                "min_level": 18,
-                "max_level": 20,
-                "species": "SPECIES_JIGGLYPUFF"
-              },
-              {
-                "min_level": 18,
-                "max_level": 20,
-                "species": "SPECIES_ELGYEM"
-              },
-              {
-                "min_level": 18,
-                "max_level": 20,
-                "species": "SPECIES_CLEFAIRY"
               },
               {
                 "min_level": 18,
@@ -3953,22 +3973,32 @@
               {
                 "min_level": 19,
                 "max_level": 20,
-                "species": "SPECIES_ELGYEM"
-              },
-              {
-                "min_level": 19,
-                "max_level": 20,
-                "species": "SPECIES_CLEFAIRY"
+                "species": "SPECIES_MISDREAVUS"
               },
               {
                 "min_level": 17,
                 "max_level": 19,
-                "species": "SPECIES_CLEFAIRY"
+                "species": "SPECIES_FLETCHLING"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_FLETCHLING"
               },
               {
                 "min_level": 19,
                 "max_level": 20,
-                "species": "SPECIES_JIGGLYPUFF"
+                "species": "SPECIES_FLETCHLING"
+              },
+              {
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_FLETCHINDER"
+              },
+              {
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_FLETCHINDER"
               }
             ]
           }
@@ -7719,64 +7749,64 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
                 "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_SOLROCK"
-              },
-              {
-                "min_level": 20,
                 "max_level": 20,
                 "species": "SPECIES_SOLROCK"
               },
               {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
                 "min_level": 19,
-                "max_level": 19,
+                "max_level": 21,
                 "species": "SPECIES_SOLROCK"
               },
               {
+                "min_level": 19,
+                "max_level": 21,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
                 "min_level": 20,
-                "max_level": 20,
+                "max_level": 21,
                 "species": "SPECIES_SOLROCK"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 19,
+                "max_level": 21,
+                "species": "SPECIES_CARBINK"
+              },
+              {
+                "min_level": 20,
+                "max_level": 21,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
+                "min_level": 20,
+                "max_level": 21,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 21,
+                "max_level": 21,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 18,
+                "max_level": 19,
+                "species": "SPECIES_CLEFAIRY"
               }
             ]
           },
@@ -7873,64 +7903,64 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
                 "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 15,
-                "max_level": 15,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_LUNATONE"
-              },
-              {
-                "min_level": 20,
                 "max_level": 20,
                 "species": "SPECIES_LUNATONE"
               },
               {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
                 "min_level": 19,
-                "max_level": 19,
+                "max_level": 21,
                 "species": "SPECIES_LUNATONE"
               },
               {
+                "min_level": 19,
+                "max_level": 21,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
                 "min_level": 20,
-                "max_level": 20,
+                "max_level": 21,
                 "species": "SPECIES_LUNATONE"
+              },
+              {
+                "min_level": 18,
+                "max_level": 20,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
+                "min_level": 19,
+                "max_level": 21,
+                "species": "SPECIES_CARBINK"
+              },
+              {
+                "min_level": 20,
+                "max_level": 21,
+                "species": "SPECIES_CLEFAIRY"
+              },
+              {
+                "min_level": 20,
+                "max_level": 21,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
+                "min_level": 21,
+                "max_level": 21,
+                "species": "SPECIES_ELGYEM"
+              },
+              {
+                "min_level": 18,
+                "max_level": 19,
+                "species": "SPECIES_ELGYEM"
               }
             ]
           },

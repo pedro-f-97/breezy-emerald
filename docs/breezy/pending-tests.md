@@ -26,6 +26,7 @@ fixed and retested.
   - [ ] Route 104 grass: Taillow, Pidgey, Wingull, Farfetch'd and Shellos (West Sea form), Lv. 4–6.
   - [ ] Route 116 grass is Lv. 7–9.
   - [ ] Route 104 beach: four breakable rocks (x 14 y 28, x 14 y 31, x 18 y 39, x 20 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
+  - [ ] Route 115 beaches: four breakable rocks (x 14 y 48, x 17 y 52, x 7 y 62, x 6 y 67) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22, day and night), come back after leaving the map, and block no path or trainer.
   - [ ] Deep Petalburg Woods tall grass by day: Venipede, Spinarak, rare Beedrill and rare Tangela (Lv. 13–16).
   - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
   - [ ] Route 119 grass also gives Wurmple, Silcoon and Cascoon (Lv. 25–26).
@@ -141,10 +142,11 @@ fixed and retested.
   - [ ] Message boxes and dialogue still use the normal font.
 
 - [ ] **Route 115 day and night tables** — in-game testing pending.
-  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Clefairy and Elgyem (Lv. 17–20); never Cleffa, Swellow or Misdreavus.
-  - [ ] At night (19:00–06:00), it gives Clefairy, Misdreavus, Elgyem and Jigglypuff (Lv. 17–20); never Cleffa, Wingull or Swellow.
+  - [ ] By day (06:00–19:00), the Route 115 grass gives Jigglypuff, Wingull, Fletchling, Helioptile and Natu (Lv. 17–20), rarely Fletchinder or Heliolisk; never Clefairy, Elgyem or Misdreavus.
+  - [ ] At night (19:00–06:00), it gives Jigglypuff, Natu, Misdreavus and Fletchling (Lv. 17–20), rarely Fletchinder; never Helioptile, Heliolisk or Wingull.
   - [ ] Surfing and fishing on Route 115 are the same by day and at night.
-  - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night).
+  - [ ] The DexNav and the Pokédex area screen show the new species on Route 115 (Misdreavus only at night, Helioptile and Heliolisk only by day).
+  - [ ] Meteor Falls entrance room (1F_1R) grass, Lv. 18–21: Solrock, Elgyem and Clefairy by day; Lunatone, Clefairy and Elgyem at night; rarely Carbink (Lv. 19–21) at any time.
 
 - [ ] **Route 115: Secret Base spots, Cut trees and trainers** — in-game testing pending.
   - [ ] The replaced Secret Base spots ((23, 8), (26, 15), (21, 18), (25, 24), (32, 39), (32, 46), (32, 6) on the mountain top, (8, 30), (20, 53) and (7–8, 19–20)) look like the surrounding cliffs and trees; (7, 19) and (7, 20) can be walked on; nothing else of the route changed.
@@ -329,7 +331,7 @@ fixed and retested.
   - [ ] The Good Rod still works elsewhere (for example Route 118: Magikarp, Tentacool, rarely Carvanha).
 
 - [ ] **Wild encounter redistribution (grass, caves and Rock Smash)** — in-game testing pending. Tables in `src/data/wild_encounters.json` and the world viewer; water tables are not part of this change. The tables are data: the in-game checks below cover only a sample and the cases that depend on special rules; every other table is checked against the world viewer (`tools/breezy/world_viewer/`) instead of route by route in-game. Feebas is covered by "Feebas fishing spots removed" and Rock Smash at night by "Time-of-day wild encounters" below.
-  - [ ] Meteor Falls (every room, grass): Solrock from 06:00 to 19:00, Lunatone from 19:00 to 06:00.
+  - [ ] Meteor Falls (every room except the entrance room 1F_1R, grass): Solrock from 06:00 to 19:00, Lunatone from 19:00 to 06:00.
 
 - [ ] **Summary-screen Move Reminder disabled** (`P_SUMMARY_SCREEN_MOVE_RELEARNER = FALSE`) — the moves page of the summary screen no longer shows the option to relearn moves; the Fallarbor Move Reminder still works.
 
