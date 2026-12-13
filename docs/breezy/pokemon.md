@@ -47,7 +47,8 @@ The rules for choosing species, levels and zones are in
 Route 101 (2–3), Route 103 (2–4), Route 102 (4–5), Route 104 south (4–6),
 Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
-Route 115 (17–20), Meteor Falls entrance room (18–21). Early surfing: Lv. 15–21.
+Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24).
+Early surfing: Lv. 15–21.
 
 ### Species notes
 
@@ -55,8 +56,9 @@ Route 115 (17–20), Meteor Falls entrance room (18–21). Early surfing: Lv. 15
   Kanto forms; wild Pumpkaboo is always the Average size.
 - **Night only**: Phantump, Pumpkaboo and Carnivine (Deep Petalburg
   Woods), Misdreavus (Route 115), Lunatone (Meteor Falls, in place of
-  Solrock).
-- **Day only**: Helioptile and Heliolisk (Route 115).
+  Solrock), Murkrow (Route 114, in place of Yanma).
+- **Day only**: Helioptile and Heliolisk (Route 115), Yanma (Route 114).
+- **Hawlucha** is rare on Route 114 (2%, Lv. 22–24, day and night).
 - **Heliolisk** (Lv. 20, 1%) and **Fletchinder** (Lv. 19–20, 1% by day,
   2% at night) are rare on Route 115; Heliolisk is wild although it
   evolves by stone, as the nearby Solrock can hold Sun Stones.
@@ -66,17 +68,20 @@ Route 115 (17–20), Meteor Falls entrance room (18–21). Early surfing: Lv. 15
   Surfing there gives Tympole (90%, Lv. 18–22; Palpitoad only from
   level 25) and Solrock by day or Lunatone at night (10%, Lv. 19–23).
 - **Obtained only by breeding** from a wild evolved form: Poochyena
-  (Mightyena, Route 121), Seedot (Nuzleaf, Route 121), Shroomish (Breloom,
+  (Mightyena, Route 121), Seedot (Nuzleaf, Routes 114 and 121), Lotad
+  (Lombre, Route 114), Shroomish (Breloom,
   Route 123), Ralts (Kirlia, Route 123), Nincada (Ninjask, Route 120),
   Weedle and Kakuna (Beedrill, Deep Petalburg Woods).
 - **Not found in the Hoenn wild** (obtained by evolution or breeding):
   Linoone, Loudred, Lairon, Manectric, Gloom, Swellow, Slakoth.
 - **Beldum** stays the gift in Steven's house.
+- **No source yet**: Zangoose and Seviper, removed from Route 114; still
+  to be placed elsewhere (not decided where).
 
 ### Temporary tables
 
 These tables are placeholders until their area is redesigned: Routes
-110, 112, 113, 114, 118, 120 and 123, Desert Underpass, Fiery Path,
+110, 112, 113, 118, 120 and 123, Route 114 except the grass, Desert Underpass, Fiery Path,
 Granite Cave 1F and Steven's room, Meteor Falls, Victory Road, Sky
 Pillar, the Safari Zone, Seafloor Cavern, Cave of Origin and Shoal Cave.
 In particular:
