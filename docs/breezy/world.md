@@ -337,9 +337,9 @@ Psyducks.
   Tent: its building, door and sign were removed (the tent maps remain,
   unreachable). In its place, a cave entrance at (7, 3) leads to the
   Desert Underpass, open from the start (warp 1, so the other warp
-  numbers are unchanged). The Desert Underpass is shown as part of
-  Fallarbor Town on the region map and is no longer a Route 114
-  landmark.
+  numbers are unchanged). The Desert Underpass is shown in Fallarbor
+  Town's cell on the region map and the Pokédex area screen, and is no
+  longer a Route 114 landmark.
 - **Route 114 Fossil Maniac's tunnel**: no longer leads to the Desert
   Underpass. The dug end is a rock wall from the start, and the Fossil
   Maniac's cave-in line and post-game move are removed.
