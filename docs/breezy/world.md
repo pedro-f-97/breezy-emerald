@@ -71,7 +71,8 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
 9. Rustboro City north exit: Scott's Battle Palace challenge, then
    Route 115.
 10. Meteor Falls: Team Magma takes the METEORITE; Tabitha's battle
-    (required) opens the way to Route 114.
+    (required) opens the way to Route 114. Steven, in the Fossil Tunnel,
+    receives Mr. Stone's LETTER.
 11. Route 114: Wally's second battle (required) by the Meteor Falls exit.
 
 The way south by sea is closed by the Route 104 blockade and the Route 103
@@ -197,7 +198,8 @@ Psyducks.
   in the tunnel's entrance room, both required. The rest of the chain is
   vanilla: Peeko, the goods, Mr. Stone.
 - **Devon Corporation 3F**: Mr. Stone gives TM54 False Swipe with the
-  letter (instead of the PokéNav) and TM66 Payback after the delivery
+  letter for Steven, who is in Meteor Falls (not Dewford; his Match Call
+  reminder says the same), instead of the PokéNav and TM66 Payback after the delivery
   (instead of the Exp. Share). The Devon scientist scene outside was
   removed.
 - **Gym**: one corridor, five required trainers (two added). Two pairs
@@ -271,6 +273,15 @@ Psyducks.
   and leave together. The scene still sets `FLAG_MET_ARCHIE_METEOR_FALLS`,
   which only blocks Match Call on Mt. Chimney until Team Magma is beaten
   there.
+- **Fossil Tunnel** (new map `MeteorFalls_FossilTunnel`): its entrance
+  replaces the yellow stalactite above the Moon Stone ledge, at the top
+  of the west stairs of Cozmo's room (x 2, y 12), so it is reached after
+  the meteorite scene. A corridor 3 tiles wide and 24 long with four
+  Rock Smash rocks and fixed rocks, always passable without breaking any.
+- **Steven** digs at the crater at the end: he leaves the second fossil to
+  the player, receives the LETTER and gives TM47 Steel Wing and his Match
+  Call number, then leaves (`FLAG_DELIVERED_STEVEN_LETTER`). The Jaw
+  Fossil on the ground can be taken only after talking to him.
 
 ## Route 114
 
@@ -289,7 +300,9 @@ Psyducks.
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City.
   After Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's
   badge line names Rock Climb.
-- **Granite Cave 1F**: the Hiker gives TM70 Flash.
+- **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer in
+  Granite Cave (Steven's room is empty); the Hiker's line about him
+  passing by is unchanged.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
   answer to his question. The woman in House 2 gives the Coin Case without
   asking for Mail.

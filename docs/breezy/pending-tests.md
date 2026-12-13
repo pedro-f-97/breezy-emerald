@@ -638,6 +638,12 @@ fixed and retested.
 - [ ] **Old Rod fisherman in Petalburg City** — tested in-game (2026-12-10) except the Dewford Town check.
   - [ ] He no longer appears in Dewford Town, and the other Dewford Town characters and events work as before.
 
+- [ ] **Meteor Falls Fossil Tunnel, Steven and the Jaw Fossil** — validated in the emulator (2026-12-13): the new entrance leads to the tunnel and back; Steven's scene (texts fit, LETTER handed over, TM47, Match Call registration, fade out); the fossil gives only its message before the talk and the Jaw Fossil after; Devon 2F takes the Jaw Fossil and gives Tyrunt (Lv. 20). Pending in a real playthrough:
+  - [ ] Mr. Stone's new LETTER texts (Meteor Falls) fit the boxes; his Match Call reminder names Meteor Falls.
+  - [ ] The tunnel can be walked from the entrance to Steven without breaking the Rock Smash rocks; the rocks break with Rock Smash and come back after leaving.
+  - [ ] Steven is not in Granite Cave; after the delivery Mr. Stone gives TM66 Payback and Steven's Match Call works.
+  - [ ] Tyrunt is Lv. 20 in the party or the PC, and the nickname prompt works.
+
 - [ ] **Deep Petalburg Woods diving spot and Dome Fossil** (needs Surf and Dive) — in-game testing pending.
   - [ ] The pond can be surfed from its shore; the dark cross in its middle and the intermediate-shade ring around it (x 29–33, y 21–25) offer Dive, and the rest of the pond does not; diving anywhere on them lands on open floor.
   - [ ] Diving lands in Underwater Deep Petalburg Woods at the same position, with underwater music, bubbles and the right look (no wrong tiles).

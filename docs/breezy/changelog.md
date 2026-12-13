@@ -31,6 +31,7 @@ a new one. Details live in the other documents; history lives in git.
 - Feebas is fished in Meteor Falls instead of the Route 119 tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.
+- Jaw Fossil from Steven in Meteor Falls, revived into Tyrunt.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
@@ -69,6 +70,8 @@ a new one. Details live in the other documents; history lives in git.
   return; a Combee swarm blocks Petalburg Woods until then.
 - Meteor Falls is the first Team Magma encounter, without Team Aqua:
   Tabitha battles the player while a Grunt runs off with the METEORITE.
+- Mr. Stone's LETTER goes to Steven in a new Fossil Tunnel in Meteor
+  Falls instead of Granite Cave.
 - Petalburg Gym closed until Norman returns; its rooms are fought in a
   fixed order.
 - Rustboro Gym redrawn as a single corridor.

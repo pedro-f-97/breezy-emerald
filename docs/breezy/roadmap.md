@@ -107,7 +107,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Time-of-Day Wild Encounters | Implemented – Validated | Day 06:00–19:00, night 19:00–06:00 (`gameplay.md`, `pokemon.md`) |
 | Urban Wild Encounters | In Progress | Rustboro City done (Implemented – Untested, `pokemon.md`); Mauville City planned (see Plans) |
 | Feebas in Meteor Falls | Implemented – Untested | Random Route 119 spots removed; Good Rod 3% in Meteor Falls (`pokemon.md`) |
-| In-Game Trades and Fossils | In Progress | Dome Fossil in Deep Petalburg Woods (Implemented – Untested, `pokemon.md`); Petalburg City Tauros for Miltank trade (Implemented – Untested, `world.md`); see Plans |
+| In-Game Trades and Fossils | In Progress | Dome Fossil in Deep Petalburg Woods and Jaw Fossil from Steven in Meteor Falls (Implemented – Untested, `pokemon.md`); Petalburg City Tauros for Miltank trade (Implemented – Untested, `world.md`); see Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |
 
@@ -305,9 +305,10 @@ Fallarbor, Mt. Chimney) to Flannery as the third Gym; Wattson fourth
 (Mauville Gym closed until an event) and Brawly fifth (Dewford Gym closed
 until an event), with higher levels for both; more Team Aqua and Team Magma
 events along the way. Not yet decided: when the blockade is removed, the Gym
-closures, Steven at Meteor Falls, events, levels. Meteor Falls becomes
+closures, events, levels. Meteor Falls becomes
 the first Team Magma encounter, without Team Aqua: three Grunts and
-Tabitha's meteorite scene (Implemented – Untested, `world.md`).
+Tabitha's meteorite scene, then Steven receives the LETTER in a new Fossil
+Tunnel (both Implemented – Untested, `world.md`).
 
 ### Story and Characters Rework
 

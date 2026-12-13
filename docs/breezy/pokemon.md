@@ -108,6 +108,9 @@ as candidates; see "Urban Wild Encounters" in `roadmap.md`).
   Lv. 20**, like the Root and Claw Fossils. Only one fossil is revived at
   a time; the Dome Fossil is offered first (`VAR_WHICH_FOSSIL_REVIVED` 3 =
   Kabuto).
+- **Jaw Fossil**: given by Steven in the Meteor Falls Fossil Tunnel (see
+  `world.md`). The same researcher revives it into **Tyrunt, Lv. 20**,
+  offered after the Dome Fossil (`VAR_WHICH_FOSSIL_REVIVED` 4 = Tyrunt).
 
 ## Species Availability
 
