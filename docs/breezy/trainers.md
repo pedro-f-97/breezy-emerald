@@ -160,7 +160,7 @@ In story order:
 | Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |
 | Scott's Battle Palace | Spenser | 22–25 |
 | Route 115 | South trainers, then the north forest | 23–24, 24–26 |
-| Meteor Falls | Three Team Magma Grunts | 25–27 |
+| Meteor Falls | Three Team Magma Grunts, then Tabitha | 25–27, 28–30 |
 
 ## Notes by Area
 
@@ -231,3 +231,8 @@ In story order:
 - Grunts 1 and 2 are casual; Grunt 3, the last before Cozmo, is the
   optimized one.
 - No Numel line, kept for Flannery, the next Gym.
+- Tabitha is fought in the meteorite scene (`TRAINER_TABITHA_METEOR_FALLS`),
+  with Marowak as the ace holding a Sitrus Berry; his later battles are
+  separate entries.
+- Drilbur has no strong Ground move yet (Dig comes at level 32 and the
+  Ground TMs are not obtainable): it keeps Mud-Slap.

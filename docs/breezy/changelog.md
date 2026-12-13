@@ -50,7 +50,7 @@ a new one. Details live in the other documents; history lives in git.
 - Team Aqua uses its own species lines.
 - New trainers in Petalburg Woods, Deep Petalburg Woods (including a
   Hex Maniac who hints at its night Pokémon), Rustboro Pond, Route 116,
-  Rusturf Tunnel and Meteor Falls (three Team Magma Grunts).
+  Rusturf Tunnel and Meteor Falls (three Team Magma Grunts and Tabitha).
 - Required battles against Wally in Petalburg City and against the rival
   in Rustboro City.
 - Scott's challenges in Rustboro City: a Battle Dome series against
@@ -67,6 +67,8 @@ a new one. Details live in the other documents; history lives in git.
   and blocks the sea south of Route 104.
 - New map Deep Petalburg Woods with a Team Aqua event and Norman's
   return; a Combee swarm blocks Petalburg Woods until then.
+- Meteor Falls is the first Team Magma encounter, without Team Aqua:
+  Tabitha battles the player while a Grunt runs off with the METEORITE.
 - Petalburg Gym closed until Norman returns; its rooms are fought in a
   fixed order.
 - Rustboro Gym redrawn as a single corridor.

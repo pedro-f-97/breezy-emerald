@@ -158,10 +158,13 @@ fixed and retested.
   - [ ] Later (five badges): Cyndy's and Nob's rematches show the new teams (Cyndy uses Hariyama from the first battle on; no Medicham, Machamp or Machoke below level 28).
   - [ ] Levels: south trainers 23–24, north forest trainers 24–26 (Timothy's Solrock 26).
 
-- [ ] **Meteor Falls Team Magma Grunts** — in-game testing pending.
+- [ ] **Meteor Falls Team Magma Grunts and meteorite scene** — in-game testing pending.
   - [ ] Entering from Route 115, the three Grunts (south passage, the turn to the west, the step up to Cozmo's room) spot the player and cannot be walked past without a battle.
   - [ ] Teams match the world viewer (Trainers mode); the battles use the Team Magma music and texts.
-  - [ ] After the battles the Grunts do not block the way; after the meteorite scene they are gone with the other Magma Grunts.
+  - [ ] After the battles the Grunts do not block the way; after Tabitha's battle they are gone with him.
+  - [ ] Stepping up into Cozmo's room starts the scene: the Grunt runs off with the METEORITE over the bridge, Tabitha walks to the player and battles (Gligar 28, Drilbur 29, Marowak 30 @ Sitrus Berry); no Team Aqua.
+  - [ ] Beaten, Tabitha says it is too late (Mt. Chimney) and leaves over the bridge; Cozmo's text no longer mentions Team Aqua; the way to Route 114 is open.
+  - [ ] Losing to Tabitha: on return he is still by Cozmo, the Grunt is gone, and the step into the room (or talking to him) starts the battle again.
 
 - [ ] **Single Fishing Rod** — level 1 (Petalburg fisherman) tested in-game (2026-12-10); the baits are pending.
   - [ ] The Route 118 fisherman: YES → "Let me fix a GOOD BAIT on your ROD!", jingle and "{PLAYER}'s FISHING ROD got a GOOD BAIT!"; no new item in the Bag; talking again gives the GOOD BAIT line. NO gives "Don't you like to fish?".

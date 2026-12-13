@@ -1,6 +1,17 @@
 MeteorFalls_1F_1R_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, MeteorFalls_1F_1R_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, MeteorFalls_1F_1R_OnTransition
 	.byte 0
+
+@ The Grunt who runs off with the METEORITE uses a temporary flag: he is only
+@ there until the scene starts (variable 0)
+MeteorFalls_1F_1R_OnTransition:
+	call_if_ne VAR_METEOR_FALLS_STATE, 0, MeteorFalls_1F_1R_EventScript_HideMeteoriteGrunt
+	end
+
+MeteorFalls_1F_1R_EventScript_HideMeteoriteGrunt::
+	setflag FLAG_TEMP_11
+	return
 
 MeteorFalls_1F_1R_OnLoad:
 	call_if_set FLAG_SYS_GAME_CLEAR, MeteorFalls_1F_1R_EventScript_OpenStevensCave
@@ -28,90 +39,76 @@ MeteorFalls_1F_1R_EventScript_Grunt3::
 	msgbox MeteorFalls_1F_1R_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ Tabitha and a Grunt stand by Prof. Cozmo. When the player comes up from the
+@ south passage, the Grunt runs off with the METEORITE towards Route 114 and
+@ Tabitha battles the player. After a loss Tabitha stays (variable 1).
 MeteorFalls_1F_1R_EventScript_MagmaStealsMeteoriteScene::
 	lockall
 	playbgm MUS_ENCOUNTER_MAGMA, FALSE
-	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
-	waitmovement 0
-	delay 30
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, Common_Movement_WalkInPlaceDown
-	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_WithThisMeteorite, MSGBOX_DEFAULT
+	msgbox MeteorFalls_1F_1R_Text_GruntMeteoriteIsOurs, MSGBOX_DEFAULT
+	msgbox MeteorFalls_1F_1R_Text_TabithaWithThisMeteorite, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, Common_Movement_WalkInPlaceFasterUp
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_2, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
 	playse SE_PIN
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, Common_Movement_ExclamationMark
+	applymovement LOCALID_METEOR_FALLS_TABITHA, Common_Movement_ExclamationMark
+	applymovement LOCALID_METEOR_FALLS_METEORITE_GRUNT, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, Common_Movement_Delay48
+	applymovement LOCALID_METEOR_FALLS_TABITHA, Common_Movement_FaceLeft
+	applymovement LOCALID_METEOR_FALLS_METEORITE_GRUNT, Common_Movement_FaceLeft
 	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma, MSGBOX_DEFAULT
+	msgbox MeteorFalls_1F_1R_Text_GruntKidGotPast, MSGBOX_DEFAULT
+	msgbox MeteorFalls_1F_1R_Text_TabithaTakeTheMeteorite, MSGBOX_DEFAULT
+	msgbox MeteorFalls_1F_1R_Text_GruntYesSir, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, MeteorFalls_1F_1R_Movement_MagmaGruntApproachPlayer
+	applymovement LOCALID_METEOR_FALLS_METEORITE_GRUNT, MeteorFalls_1F_1R_Movement_MagmaExit
 	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_HoldItRightThereMagma, MSGBOX_DEFAULT
+	removeobject LOCALID_METEOR_FALLS_METEORITE_GRUNT
+	setvar VAR_METEOR_FALLS_STATE, 1
+	goto MeteorFalls_1F_1R_EventScript_TabithaApproach
+
+MeteorFalls_1F_1R_EventScript_TabithaAgainScene::
+	lockall
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	applymovement LOCALID_METEOR_FALLS_TABITHA, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox MeteorFalls_1F_1R_Text_TabithaBackForMore, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, Common_Movement_WalkInPlaceFasterLeft
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_2, Common_Movement_WalkInPlaceFasterLeft
+	goto MeteorFalls_1F_1R_EventScript_TabithaApproach
+
+MeteorFalls_1F_1R_EventScript_TabithaApproach::
+	applymovement LOCALID_PLAYER, MeteorFalls_1F_1R_Movement_PlayerApproach
+	applymovement LOCALID_METEOR_FALLS_TABITHA, MeteorFalls_1F_1R_Movement_TabithaApproach
 	waitmovement 0
-	addobject LOCALID_METEOR_FALLS_ARCHIE
-	addobject LOCALID_METEOR_FALLS_AQUA_GRUNT_1
-	addobject LOCALID_METEOR_FALLS_AQUA_GRUNT_2
-	playbgm MUS_ENCOUNTER_AQUA, FALSE
-	applymovement LOCALID_METEOR_FALLS_ARCHIE, MeteorFalls_1F_1R_Movement_ArchieArrive
-	applymovement LOCALID_METEOR_FALLS_AQUA_GRUNT_1, MeteorFalls_1F_1R_Movement_AquaGrunt1Arrive
-	applymovement LOCALID_METEOR_FALLS_AQUA_GRUNT_2, MeteorFalls_1F_1R_Movement_AquaGrunt2Arrive
-	waitmovement 0
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, Common_Movement_WalkInPlaceFasterLeft
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_2, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua, MSGBOX_DEFAULT
+	msgbox MeteorFalls_1F_1R_Text_TabithaIntro, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, MeteorFalls_1F_1R_Movement_PushPlayerOutOfWay
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, MeteorFalls_1F_1R_Movement_MagmaGrunt1Exit
-	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_2, MeteorFalls_1F_1R_Movement_MagmaGrunt2Exit
-	waitmovement 0
-	removeobject LOCALID_METEOR_FALLS_MAGMA_GRUNT_1
-	removeobject LOCALID_METEOR_FALLS_MAGMA_GRUNT_2
-	applymovement LOCALID_METEOR_FALLS_ARCHIE, MeteorFalls_1F_1R_Movement_ArchieApproachPlayer
-	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_ArchieSeenYouBefore, MSGBOX_DEFAULT
+	goto MeteorFalls_1F_1R_EventScript_BattleTabitha
+
+@ Talking to Tabitha after a loss also starts the battle again
+MeteorFalls_1F_1R_EventScript_Tabitha::
+	lockall
+	faceplayer
+	msgbox MeteorFalls_1F_1R_Text_TabithaBackForMore, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_METEOR_FALLS_AQUA_GRUNT_1, MeteorFalls_1F_1R_Movement_AquaGrunt1ApproachArchie
-	applymovement LOCALID_METEOR_FALLS_AQUA_GRUNT_2, MeteorFalls_1F_1R_Movement_AquaGrunt2ApproachArchie
-	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma, MSGBOX_DEFAULT
-	applymovement LOCALID_METEOR_FALLS_ARCHIE, Common_Movement_WalkInPlaceFasterDown
-	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo, MSGBOX_DEFAULT
-	applymovement LOCALID_METEOR_FALLS_ARCHIE, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	msgbox MeteorFalls_1F_1R_Text_ArchieFarewell, MSGBOX_DEFAULT
+	goto MeteorFalls_1F_1R_EventScript_BattleTabitha
+
+MeteorFalls_1F_1R_EventScript_BattleTabitha::
+	trainerbattle_no_intro TRAINER_TABITHA_METEOR_FALLS, MeteorFalls_1F_1R_Text_TabithaDefeat
+	msgbox MeteorFalls_1F_1R_Text_TabithaTooLate, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_METEOR_FALLS_ARCHIE, MeteorFalls_1F_1R_Movement_ArchieExit
-	applymovement LOCALID_METEOR_FALLS_AQUA_GRUNT_1, MeteorFalls_1F_1R_Movement_AquaGrunt1Exit
-	applymovement LOCALID_METEOR_FALLS_AQUA_GRUNT_2, MeteorFalls_1F_1R_Movement_AquaGrunt2Exit
+	applymovement LOCALID_METEOR_FALLS_TABITHA, MeteorFalls_1F_1R_Movement_TabithaExit
 	waitmovement 0
+	removeobject LOCALID_METEOR_FALLS_TABITHA
 	fadedefaultbgm
-	removeobject LOCALID_METEOR_FALLS_ARCHIE
-	removeobject LOCALID_METEOR_FALLS_AQUA_GRUNT_1
-	removeobject LOCALID_METEOR_FALLS_AQUA_GRUNT_2
 	setflag FLAG_HIDE_ROUTE_112_TEAM_MAGMA
 	setflag FLAG_MET_ARCHIE_METEOR_FALLS
 	setflag FLAG_HIDE_FALLARBOR_TOWN_BATTLE_TENT_SCOTT
-	setvar VAR_METEOR_FALLS_STATE, 1
+	setvar VAR_METEOR_FALLS_STATE, 2
 	releaseall
 	end
 
-MeteorFalls_1F_1R_Movement_MagmaGruntApproachPlayer:
-	walk_right
-	walk_right
-	walk_in_place_faster_up
-	step_end
-
-MeteorFalls_1F_1R_Movement_MagmaGrunt1Exit:
+@ From (14, 22): up to the ledge by the bridge, then east towards Route 114
+MeteorFalls_1F_1R_Movement_MagmaExit:
+	walk_fast_up
+	walk_fast_up
 	walk_fast_up
 	walk_fast_up
 	walk_fast_right
@@ -119,14 +116,6 @@ MeteorFalls_1F_1R_Movement_MagmaGrunt1Exit:
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	step_end
-
-MeteorFalls_1F_1R_Movement_MagmaGrunt2Exit:
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
@@ -136,8 +125,9 @@ MeteorFalls_1F_1R_Movement_MagmaGrunt2Exit:
 	walk_fast_right
 	step_end
 
-MeteorFalls_1F_1R_Movement_ArchieArrive:
-	walk_right
+@ From the trigger at (6, 23) to (11, 22), facing Tabitha
+MeteorFalls_1F_1R_Movement_PlayerApproach:
+	walk_up
 	walk_right
 	walk_right
 	walk_right
@@ -145,91 +135,35 @@ MeteorFalls_1F_1R_Movement_ArchieArrive:
 	walk_right
 	step_end
 
-MeteorFalls_1F_1R_Movement_AquaGrunt1Arrive:
+@ From (13, 22) to (12, 22), facing the player
+MeteorFalls_1F_1R_Movement_TabithaApproach:
 	delay_16
 	delay_16
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-MeteorFalls_1F_1R_Movement_AquaGrunt2Arrive:
 	delay_16
 	delay_16
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-MeteorFalls_1F_1R_Movement_ArchieExit:
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-MeteorFalls_1F_1R_Movement_ArchieApproachPlayer:
-	walk_right
-	walk_right
-	walk_up
-	walk_up
-	walk_in_place_faster_left
-	step_end
-
-MeteorFalls_1F_1R_Movement_AquaGrunt1Exit:
-	walk_up
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-MeteorFalls_1F_1R_Movement_AquaGrunt1ApproachArchie:
-	walk_right
-	walk_right
-	walk_right
-	walk_in_place_faster_up
-	step_end
-
-MeteorFalls_1F_1R_Movement_AquaGrunt2Exit:
-	walk_up
-	walk_up
-	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	walk_right
-	step_end
-
-MeteorFalls_1F_1R_Movement_AquaGrunt2ApproachArchie:
-	walk_right
-	walk_right
-	walk_right
-	walk_in_place_faster_up
-	step_end
-
-MeteorFalls_1F_1R_Movement_PushPlayerOutOfWay:
-	walk_in_place_faster_down
-	delay_4
-	walk_in_place_faster_right
-	lock_facing_direction
 	walk_left
-	unlock_facing_direction
-	face_right
+	step_end
+
+@ From (12, 22): back past Cozmo, then the same way as the Grunt
+MeteorFalls_1F_1R_Movement_TabithaExit:
+	walk_right
+	walk_right
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	step_end
 
 MeteorFalls_1F_1R_EventScript_ProfCozmo::
@@ -287,62 +221,50 @@ MeteorFalls_1F_1R_Text_Grunt3PostBattle:
 	.string "You're too late anyway.\n"
 	.string "We got what we came for.$"
 
-MeteorFalls_1F_1R_Text_WithThisMeteorite:
-	.string "Hehehe!\p"
+MeteorFalls_1F_1R_Text_GruntMeteoriteIsOurs:
+	.string "ADMIN TABITHA!\n"
+	.string "The METEORITE is ours!\p"
+	.string "The PROFESSOR led us right to it.\n"
+	.string "Hehehe!$"
+
+MeteorFalls_1F_1R_Text_TabithaWithThisMeteorite:
+	.string "TABITHA: Hehehe!\p"
 	.string "With this METEORITE, that thing in\n"
 	.string "MT. CHIMNEY will…$"
 
-MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma:
-	.string "Heh?\p"
-	.string "I don't know who you are, but if you get\n"
-	.string "in the way of TEAM MAGMA, don't\l"
-	.string "expect any mercy!$"
+MeteorFalls_1F_1R_Text_GruntKidGotPast:
+	.string "Huh? A kid got past our guards!$"
 
-MeteorFalls_1F_1R_Text_HoldItRightThereMagma:
-	.string "Hold it right there, TEAM MAGMA!\p"
-	.string "You're badly mistaken if you think you\n"
-	.string "can have your way with the world!$"
+MeteorFalls_1F_1R_Text_TabithaTakeTheMeteorite:
+	.string "TABITHA: Hehehe… So you're the one\n"
+	.string "who beat our GRUNTS.\p"
+	.string "You! Take the METEORITE to\n"
+	.string "MT. CHIMNEY at once.\p"
+	.string "I'll deal with this kid myself!$"
 
-MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
-	.string "Hehehe!\n"
-	.string "Even TEAM AQUA joins us!\p"
-	.string "But it's too much trouble to deal with\n"
-	.string "you all…\p"
-	.string "Heh, it doesn't matter!\p"
-	.string "We've got the METEORITE, so off to\n"
-	.string "MT. CHIMNEY we go!\p"
-	.string "Hehehe! Be seeing you, you TEAM\n"
-	.string "AQUA dingbats!$"
+MeteorFalls_1F_1R_Text_GruntYesSir:
+	.string "Yes, sir!$"
 
-MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
-	.string "ARCHIE: Didn't I see you before?\n"
-	.string "At SLATEPORT's MUSEUM?\p"
-	.string "Ah, so your name is {PLAYER}.\p"
-	.string "At the time, I thought you were one\n"
-	.string "of TEAM MAGMA's goons.\p"
-	.string "Humph…\n"
-	.string "You're one odd kid.\p"
-	.string "TEAM MAGMA is a dangerous group of\n"
-	.string "total fanatics.\p"
-	.string "They engage in destruction, claiming\n"
-	.string "to expand the land mass.\p"
-	.string "They are the rivals to us,\n"
-	.string "the sea-loving TEAM AQUA!$"
+MeteorFalls_1F_1R_Text_TabithaIntro:
+	.string "TABITHA: TEAM MAGMA will expand the\n"
+	.string "land for people and POKéMON.\p"
+	.string "A kid like you won't stand in the\n"
+	.string "way of that! Hehehe!$"
 
-MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
-	.string "BOSS, we should give chase to\n"
-	.string "TEAM MAGMA…$"
+MeteorFalls_1F_1R_Text_TabithaBackForMore:
+	.string "TABITHA: Hehehe…\n"
+	.string "Back for more, kid?$"
 
-MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
-	.string "ARCHIE: Yes, yes, we must!\n"
-	.string "We've got to hurry.\p"
-	.string "There's no telling what TEAM MAGMA\n"
-	.string "will do at MT. CHIMNEY!$"
+MeteorFalls_1F_1R_Text_TabithaDefeat:
+	.string "Hehehe…\n"
+	.string "Not bad, kid. Not bad at all.$"
 
-MeteorFalls_1F_1R_Text_ArchieFarewell:
-	.string "ARCHIE: {PLAYER}, you should keep\n"
-	.string "an eye out for TEAM MAGMA, too.\p"
-	.string "Farewell!$"
+MeteorFalls_1F_1R_Text_TabithaTooLate:
+	.string "TABITHA: But it's too late.\p"
+	.string "The METEORITE is already on its way\n"
+	.string "to MT. CHIMNEY.\p"
+	.string "There's nothing you can do to stop\n"
+	.string "TEAM MAGMA now! Hehehe!$"
 
 MeteorFalls_1F_1R_Text_MeetProfCozmo:
 	.string "I… I'm COZMO…\n"
@@ -351,11 +273,6 @@ MeteorFalls_1F_1R_Text_MeetProfCozmo:
 	.string "to METEOR FALLS…\p"
 	.string "But they tricked me.\n"
 	.string "They even took my METEORITE away…\p"
-	.string "And then another similar bunch,\n"
-	.string "TEAM AQUA showed up.\p"
-	.string "After that…\n"
-	.string "I don't understand any of it.\p"
-	.string "But that TEAM MAGMA…\p"
 	.string "What are they going to do with that\n"
 	.string "METEORITE at MT. CHIMNEY?$"
 

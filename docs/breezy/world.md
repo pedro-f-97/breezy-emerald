@@ -70,6 +70,8 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
 8. Petalburg Gym (Norman, second Gym), then Surf from Wally's father.
 9. Rustboro City north exit: Scott's Battle Palace challenge, then
    Route 115.
+10. Meteor Falls: Team Magma takes the METEORITE; Tabitha's battle
+    (required) opens the way to Route 114.
 
 The way south by sea is closed by the Route 104 blockade and the Route 103
 Psyducks.
@@ -254,11 +256,20 @@ Psyducks.
 
 ## Meteor Falls
 
+- The player's first meeting with Team Magma; Team Aqua does not appear.
 - Three Team Magma Grunts stand by the one-tile passages between the
-  Route 115 entrance and Prof. Cozmo, so all three are required. They
-  share the visibility flag of the Magma Grunts in the meteorite scene
-  (`FLAG_HIDE_METEOR_FALLS_TEAM_MAGMA`) and leave with them.
-- The meteorite scene itself is still vanilla (Team Aqua included).
+  Route 115 entrance and Prof. Cozmo, so all three are required.
+- **Meteorite scene**: on the step into Cozmo's room (x 6, y 23), a Grunt
+  runs off with the METEORITE over the bridge towards Route 114 and
+  Tabitha battles the player (required). Beaten, he says it is too late,
+  as the METEORITE is on its way to Mt. Chimney, and leaves the same way.
+- After a loss Tabitha stays by Cozmo (`VAR_METEOR_FALLS_STATE` 1): the
+  same step, or talking to him, starts the battle again; the Grunt with
+  the METEORITE is gone (temporary flag, hidden on map load).
+- Tabitha and the three Grunts share `FLAG_HIDE_METEOR_FALLS_TEAM_MAGMA`
+  and leave together. The scene still sets `FLAG_MET_ARCHIE_METEOR_FALLS`,
+  which only blocks Match Call on Mt. Chimney until Team Magma is beaten
+  there.
 
 ## Later Areas
 
