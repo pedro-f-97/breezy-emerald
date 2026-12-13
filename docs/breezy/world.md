@@ -327,6 +327,10 @@ Psyducks.
 - **Route 110**: the rival no longer gives the Itemfinder. The Trick
   Master's final reward is TM92 Trick Room (instead of a tent), and
   Mechadoll 3's first question asks about Burn Heals and a Super Potion.
+- **Route 111**: the north part no longer needs the Mach Bike (the muddy
+  slopes were replaced by paths and steps). The south entrance of the
+  desert was narrowed and is blocked by three Rock Smash rocks at
+  (12, 60), (14, 61) and (13, 62).
 - **Route 113**: the Glass Workshop makes only the flutes.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen
   fix a GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and

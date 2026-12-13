@@ -222,6 +222,10 @@ fixed and retested.
 - [ ] **Route 111: new trainers in the north part** (placeholder teams) — in-game testing pending.
   - [ ] Hiker Grant (x 31, y 3, facing down), Kindler Rafael (x 36, y 16, facing left) and Battle Girl Noelle (x 20, y 28, facing down) spot the player, battle with a Lv. 5 Zigzagoon, and their texts fit the boxes; after the battle they block no path.
 
+- [ ] **Route 111: Rock Smash rocks at the south desert entrance** (needs Rock Smash) — in-game testing pending.
+  - [ ] The narrowed entrance (x 10–16, y 60–63) has no invisible walls; the rocks at (12, 60), (14, 61) and (13, 62) block it from both sides.
+  - [ ] Each rock breaks with Rock Smash and comes back after leaving the route; once broken, the sandstorm and the Go-Goggles check still work when walking into the desert.
+
 - [ ] **Route 113 wild encounters** — in-game testing pending.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
