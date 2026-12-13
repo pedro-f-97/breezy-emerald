@@ -219,6 +219,9 @@ fixed and retested.
   - [ ] The cuttable tree (now at x 9, y 21) only closes a shortcut between the west path and the path below: nothing needs Cut.
   - [ ] The former Secret Base spots ((35, 1), (13, 19), (14, 19), (27, 27), (35, 31), (33, 34), (24, 36), (34, 50)) look like the surrounding wall; the passage at x 17, y 36–37 is closed and the sandstorm triggers below still work.
 
+- [ ] **Route 111: new trainers in the north part** (placeholder teams) — in-game testing pending.
+  - [ ] Hiker Grant (x 31, y 3, facing down), Kindler Rafael (x 36, y 16, facing left) and Battle Girl Noelle (x 20, y 28, facing down) spot the player, battle with a Lv. 5 Zigzagoon, and their texts fit the boxes; after the battle they block no path.
+
 - [ ] **Route 113 wild encounters** — in-game testing pending.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.

@@ -260,3 +260,10 @@ In story order:
   Koffing; Parasol Lady Madeline uses a sun team (Cherrim and Larvesta)
   instead of Numel.
 - The rematches of Lao and Madeline are still vanilla.
+
+### Route 111
+
+- Three new trainers in the north part, reached on foot since the muddy
+  slopes were replaced: Hiker Grant (x 31, y 3), Kindler Rafael (x 36,
+  y 16) and Battle Girl Noelle (x 20, y 28). Their teams are placeholders
+  (one Zigzagoon, Lv. 5) until the route's trainers are reworked.

@@ -696,3 +696,54 @@ Route111_Text_TrainerHillSign:
 	.string "“Scale the heights, you hot-blooded\n"
 	.string "TRAINERS!”$"
 
+@ Breezy Emerald: trainers in the north part, reached on foot since the
+@ muddy slopes were replaced (placeholder teams).
+Route111_EventScript_Grant::
+	trainerbattle_single TRAINER_GRANT, Route111_Text_GrantIntro, Route111_Text_GrantDefeat
+	msgbox Route111_Text_GrantPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route111_EventScript_Rafael::
+	trainerbattle_single TRAINER_RAFAEL, Route111_Text_RafaelIntro, Route111_Text_RafaelDefeat
+	msgbox Route111_Text_RafaelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route111_EventScript_Noelle::
+	trainerbattle_single TRAINER_NOELLE, Route111_Text_NoelleIntro, Route111_Text_NoelleDefeat
+	msgbox Route111_Text_NoellePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route111_Text_GrantIntro:
+	.string "You climbed all the way up here\n"
+	.string "on foot? Then let's battle!$"
+
+Route111_Text_GrantDefeat:
+	.string "My legs are tired, and now\n"
+	.string "my POKéMON are too!$"
+
+Route111_Text_GrantPostBattle:
+	.string "From up here, you can see the\n"
+	.string "whole desert.$"
+
+Route111_Text_RafaelIntro:
+	.string "The sun on these rocks burns\n"
+	.string "hotter than my fire!$"
+
+Route111_Text_RafaelDefeat:
+	.string "My flame went out…$"
+
+Route111_Text_RafaelPostBattle:
+	.string "Even the wind from the desert\n"
+	.string "feels hot up here.$"
+
+Route111_Text_NoelleIntro:
+	.string "I train on these rocks every day.\n"
+	.string "Show me what you've got!$"
+
+Route111_Text_NoelleDefeat:
+	.string "Hah! You're stronger than\n"
+	.string "these rocks!$"
+
+Route111_Text_NoellePostBattle:
+	.string "DAISUKE and I take turns\n"
+	.string "climbing these rocks.$"

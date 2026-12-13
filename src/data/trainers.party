@@ -19457,3 +19457,39 @@ EVs: 50 SpA / 50 Spe
 - Draining Kiss
 - Hypnosis
 - Life Dew
+
+=== TRAINER_GRANT ===
+Name: GRANT
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Zigzagoon
+Level: 5
+
+=== TRAINER_RAFAEL ===
+Name: RAFAEL
+Class: Kindler
+Pic: Kindler
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Zigzagoon
+Level: 5
+
+=== TRAINER_NOELLE ===
+Name: NOELLE
+Class: Battle Girl
+Pic: Battle Girl
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Zigzagoon
+Level: 5

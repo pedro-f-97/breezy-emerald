@@ -878,6 +878,9 @@
 #define TRAINER_GRUNT_METEOR_FALLS_3        871 // Breezy Emerald
 #define TRAINER_TABITHA_METEOR_FALLS        872 // Breezy Emerald
 #define TRAINER_WALLY_ROUTE_114             873 // Breezy Emerald
+#define TRAINER_GRANT                       874 // Breezy Emerald
+#define TRAINER_RAFAEL                      875 // Breezy Emerald
+#define TRAINER_NOELLE                      876 // Breezy Emerald
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 8 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
@@ -885,7 +888,7 @@
 
 // Breezy Emerald: MAX_TRAINERS_COUNT_EMERALD raised from 864 to 896 (32 more trainer flags);
 // this moves the system flags and makes older saves incompatible.
-#define TRAINERS_COUNT_EMERALD     874
+#define TRAINERS_COUNT_EMERALD     877
 #define MAX_TRAINERS_COUNT_EMERALD 896
 
 #if IS_FRLG
