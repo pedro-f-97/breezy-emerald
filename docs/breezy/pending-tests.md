@@ -213,6 +213,12 @@ fixed and retested.
   - [ ] The moved trainers spot the player and can be fought: Madeline (x 54, y 5), Wyatt (x 83, y 11, facing up); the Ninja Boy (x 77, y 9) wanders without getting stuck.
   - [ ] The Super Repel (x 79, y 3) and the Nugget (x 63, y 12) can be picked up.
 
+- [ ] **Route 111: redrawn north part** — in-game testing pending.
+  - [ ] Coming from Route 113, the north part can be walked down to the desert and back, with no invisible walls and no tall grass; the narrow path on the west (x 8–10, y 13–21) and the open ground at x 22–29, y 19–23 can be walked.
+  - [ ] The plateau at x 27–31, y 7–8 is reached by the steps at x 28–29 (y 6 and y 9) and links the berry area to the path below.
+  - [ ] The cuttable tree (now at x 9, y 21) only closes a shortcut between the west path and the path below: nothing needs Cut.
+  - [ ] The former Secret Base spots ((35, 1), (13, 19), (14, 19), (27, 27), (35, 31), (33, 34), (24, 36), (34, 50)) look like the surrounding wall; the passage at x 17, y 36–37 is closed and the sandstorm triggers below still work.
+
 - [ ] **Route 113 wild encounters** — in-game testing pending.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
