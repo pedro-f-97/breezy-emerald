@@ -209,7 +209,8 @@ In story order:
 - Rustboro Gym: five trainers, all required. With two usable Pokémon,
   Josh and Jade, and Slate and Tommy, are double battles.
 - The rival is a required battle at the south exit; May and Brendan use
-  the same teams, by the player's starter.
+  the same teams, by the player's starter: Pidgey, Venipede (16) and the
+  evolved starter (18, Sitrus Berry).
 - Scott's challenges: Tucker (Battle Dome, three battles in a row, south
   exit) and Spenser (Battle Palace, after Norman, north exit). A loss does
   not white out and can be retried.
@@ -271,6 +272,7 @@ In story order:
 - The rival is a required battle before the desert
   (`TRAINER_MAY_ROUTE_111_*`, `TRAINER_BRENDAN_ROUTE_111_*`, the former
   Route 110 entries); May and Brendan use the same teams, by the player's
-  starter: Pelipper, Lombre or Slugma, Tropius (29) and the evolved
-  starter (31, Sitrus Berry). The vanilla Route 110 rival battle was
+  starter: Pidgeotto, Whirlipede (29), a fourth member by starter
+  (Floatzel 29, Houndour 29 or Clauncher 30) and the evolved starter
+  (31, Sitrus Berry). The vanilla Route 110 rival battle was
   removed.

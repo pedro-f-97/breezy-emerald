@@ -228,7 +228,7 @@ fixed and retested.
 
 - [ ] **Route 111: rival battle and Go-Goggles** (new save recommended) — in-game testing pending.
   - [ ] Walking down the path north of the desert (y 35, any of x 6–10) without the Go-Goggles: the rival's music plays, the rival walks up from the desert to the player (from the right side at x 6) and the battle starts; the texts fit the boxes (May with a male player, Brendan with a female one).
-  - [ ] The team matches the player's starter (world viewer, Trainers mode: `MAY_ROUTE_111_*` / `BRENDAN_ROUTE_111_*`): Pelipper, Lombre or Slugma and Tropius at 29, evolved starter at 31 with a Sitrus Berry.
+  - [ ] The team matches the player's starter (world viewer, Trainers mode: `MAY_ROUTE_111_*` / `BRENDAN_ROUTE_111_*`): Pidgeotto and Whirlipede at 29, Floatzel 29 (player chose Treecko), Houndour 29 (Torchic) or Clauncher 30 (Mudkip), evolved starter at 31 with a Sitrus Berry.
   - [ ] After a win the rival gives the Go-Goggles, walks back into the desert and disappears; the scene never repeats and the desert can be entered.
   - [ ] After a loss the player wakes up at the Pokémon Center; walking down the path again repeats the scene.
   - [ ] Route 110 has no rival battle (the Birch Match Call scene still works) and Lavaridge Town shows no rival after Flannery.
@@ -409,7 +409,7 @@ fixed and retested.
 - [ ] **Rustboro Gym levels raised by 3** — in-game testing pending.
   - [ ] Josh, Tommy, Marc, Jade and Slate have Lv. 13–15 Pokémon, with the natures shown in the world viewer; Jade has Aron and Binacle, Slate has Lunatone and Roggenrola with Rock Tomb; Roxanne has Geodude 15, Dwebble 16, Cranidos 16, Nosepass 18 (Oran Berry, Stealth Rock and Thunder Wave) and uses no Potions.
   - [ ] The difficulty feels right for a player arriving after Route 116, Rusturf Tunnel and the Team Aqua Grunts.
-  - [ ] The Rustboro rival (south exit, after Roxanne) has Wingull 16, Lotad or Slugma 16 and the evolved starter at 18, with the natures, abilities and EVs shown in the world viewer; May no longer sets up on the first turn.
+  - [ ] The Rustboro rival (south exit, after Roxanne) has Pidgey 16, Venipede 16 and the evolved starter at 18 holding a Sitrus Berry, with the natures, abilities and EVs shown in the world viewer; May no longer sets up on the first turn.
 
 - [ ] **Rustboro City layout update and urban encounters** — in-game testing pending.
   - [ ] The four tall grass patches (x 8–9, y 18–21; x 33–34, y 27–29 and 33–36; x 4–5, y 43–51; x 21–29, y 51–52) look right and give Rattata, Pidove, Trubbish, Meowth and Skitty (Lv. 7–9), day and night.

@@ -60,6 +60,8 @@ a new one. Details live in the other documents; history lives in git.
   Rusturf Tunnel and Meteor Falls (three Team Magma Grunts and Tabitha).
 - A required rival battle on Route 111, before the desert, gives the
   Go-Goggles (no longer in Lavaridge Town); no rival battle on Route 110.
+- The rival's teams in Rustboro City and on Route 111 were redone: a
+  Pidgey and a Venipede line, plus one Pokémon by starter on Route 111.
 - Required battles against Wally in Petalburg City and on Route 114 (by
   the Meteor Falls exit), and against the rival in Rustboro City.
 - Scott's challenges in Rustboro City: a Battle Dome series against

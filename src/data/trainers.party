@@ -10715,38 +10715,38 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
+Pidgeotto
 Level: 29
-IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
 EVs: 24 SpA / 16 Spe
 Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Feather Dance
+
+Whirlipede
+Level: 29
+IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 24 Def / 16 HP
+Ability: Poison Point
+Impish Nature
+- Venoshock
+- Bug Bite
+- Toxic Spikes
+- Iron Defense
+
+Clauncher
+Level: 30
+IVs: 15 HP / 6 Atk / 9 Def / 17 SpA / 7 SpD / 5 Spe
+EVs: 24 SpA / 16 HP
+Ability: Mega Launcher
 Modest Nature
 - Water Pulse
-- Air Slash
-- Protect
-- Supersonic
-
-Slugma
-Level: 29
-IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
-EVs: 24 SpA / 16 Def
-Ability: Flame Body
-Modest Nature
-- Incinerate
-- Rock Slide
-- Clear Smog
-- Yawn
-
-Tropius
-Level: 29
-IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
-EVs: 24 HP / 16 SpA
-Ability: Chlorophyll
-Mild Nature
-- Magical Leaf
-- Gust
-- Stomp
-- Growth
+- Aqua Jet
+- Smack Down
+- Vise Grip
 
 Grovyle @ Sitrus Berry
 Level: 31
@@ -10802,38 +10802,38 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
+Pidgeotto
 Level: 29
-IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
 EVs: 24 SpA / 16 Spe
 Ability: Keen Eye
-Modest Nature
-- Water Pulse
-- Air Slash
-- Protect
-- Supersonic
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Feather Dance
 
-Lombre
+Whirlipede
 Level: 29
-IVs: 15 HP / 9 Atk / 6 Def / 17 SpA / 5 SpD / 8 Spe
-EVs: 24 SpA / 16 HP
+IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 24 Def / 16 HP
+Ability: Poison Point
+Impish Nature
+- Venoshock
+- Bug Bite
+- Toxic Spikes
+- Iron Defense
+
+Floatzel
+Level: 29
+IVs: 8 HP / 17 Atk / 6 Def / 5 SpA / 7 SpD / 16 Spe
+EVs: 24 Atk / 16 Spe
 Ability: Swift Swim
-Modest Nature
-- Bubble Beam
-- Mega Drain
-- Fake Out
-- Knock Off
-
-Tropius
-Level: 29
-IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
-EVs: 24 HP / 16 SpA
-Ability: Chlorophyll
-Mild Nature
-- Magical Leaf
-- Gust
-- Stomp
-- Growth
+Adamant Nature
+- Aqua Jet
+- Double Hit
+- Ice Fang
+- Crunch
 
 Combusken @ Sitrus Berry
 Level: 31
@@ -10889,38 +10889,38 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
+Pidgeotto
 Level: 29
-IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
 EVs: 24 SpA / 16 Spe
 Ability: Keen Eye
-Modest Nature
-- Water Pulse
-- Air Slash
-- Protect
-- Supersonic
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Feather Dance
 
-Slugma
+Whirlipede
 Level: 29
-IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
-EVs: 24 SpA / 16 Def
-Ability: Flame Body
-Modest Nature
+IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 24 Def / 16 HP
+Ability: Poison Point
+Impish Nature
+- Venoshock
+- Bug Bite
+- Toxic Spikes
+- Iron Defense
+
+Houndour
+Level: 29
+IVs: 7 HP / 11 Atk / 5 Def / 17 SpA / 6 SpD / 15 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Flash Fire
+Naive Nature
 - Incinerate
-- Rock Slide
-- Clear Smog
-- Yawn
-
-Tropius
-Level: 29
-IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
-EVs: 24 HP / 16 SpA
-Ability: Chlorophyll
-Mild Nature
-- Magical Leaf
-- Gust
-- Stomp
-- Growth
+- Fire Fang
+- Bite
+- Howl
 
 Marshtomp @ Sitrus Berry
 Level: 31
@@ -10976,38 +10976,38 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
+Pidgeotto
 Level: 29
-IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
 EVs: 24 SpA / 16 Spe
 Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Feather Dance
+
+Whirlipede
+Level: 29
+IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 24 Def / 16 HP
+Ability: Poison Point
+Impish Nature
+- Venoshock
+- Bug Bite
+- Toxic Spikes
+- Iron Defense
+
+Clauncher
+Level: 30
+IVs: 15 HP / 6 Atk / 9 Def / 17 SpA / 7 SpD / 5 Spe
+EVs: 24 SpA / 16 HP
+Ability: Mega Launcher
 Modest Nature
 - Water Pulse
-- Air Slash
-- Protect
-- Supersonic
-
-Slugma
-Level: 29
-IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
-EVs: 24 SpA / 16 Def
-Ability: Flame Body
-Modest Nature
-- Incinerate
-- Rock Slide
-- Clear Smog
-- Yawn
-
-Tropius
-Level: 29
-IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
-EVs: 24 HP / 16 SpA
-Ability: Chlorophyll
-Mild Nature
-- Magical Leaf
-- Gust
-- Stomp
-- Growth
+- Aqua Jet
+- Smack Down
+- Vise Grip
 
 Grovyle @ Sitrus Berry
 Level: 31
@@ -11063,38 +11063,38 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
+Pidgeotto
 Level: 29
-IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
 EVs: 24 SpA / 16 Spe
 Ability: Keen Eye
-Modest Nature
-- Water Pulse
-- Air Slash
-- Protect
-- Supersonic
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Feather Dance
 
-Lombre
+Whirlipede
 Level: 29
-IVs: 15 HP / 9 Atk / 6 Def / 17 SpA / 5 SpD / 8 Spe
-EVs: 24 SpA / 16 HP
+IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 24 Def / 16 HP
+Ability: Poison Point
+Impish Nature
+- Venoshock
+- Bug Bite
+- Toxic Spikes
+- Iron Defense
+
+Floatzel
+Level: 29
+IVs: 8 HP / 17 Atk / 6 Def / 5 SpA / 7 SpD / 16 Spe
+EVs: 24 Atk / 16 Spe
 Ability: Swift Swim
-Modest Nature
-- Bubble Beam
-- Mega Drain
-- Fake Out
-- Knock Off
-
-Tropius
-Level: 29
-IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
-EVs: 24 HP / 16 SpA
-Ability: Chlorophyll
-Mild Nature
-- Magical Leaf
-- Gust
-- Stomp
-- Growth
+Adamant Nature
+- Aqua Jet
+- Double Hit
+- Ice Fang
+- Crunch
 
 Combusken @ Sitrus Berry
 Level: 31
@@ -11150,38 +11150,38 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
+Pidgeotto
 Level: 29
-IVs: 10 HP / 4 Atk / 8 Def / 17 SpA / 6 SpD / 14 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
 EVs: 24 SpA / 16 Spe
 Ability: Keen Eye
-Modest Nature
-- Water Pulse
-- Air Slash
-- Protect
-- Supersonic
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Feather Dance
 
-Slugma
+Whirlipede
 Level: 29
-IVs: 16 HP / 3 Atk / 12 Def / 16 SpA / 6 SpD / 4 Spe
-EVs: 24 SpA / 16 Def
-Ability: Flame Body
-Modest Nature
+IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 24 Def / 16 HP
+Ability: Poison Point
+Impish Nature
+- Venoshock
+- Bug Bite
+- Toxic Spikes
+- Iron Defense
+
+Houndour
+Level: 29
+IVs: 7 HP / 11 Atk / 5 Def / 17 SpA / 6 SpD / 15 Spe
+EVs: 24 SpA / 16 Spe
+Ability: Flash Fire
+Naive Nature
 - Incinerate
-- Rock Slide
-- Clear Smog
-- Yawn
-
-Tropius
-Level: 29
-IVs: 17 HP / 7 Atk / 10 Def / 14 SpA / 5 SpD / 9 Spe
-EVs: 24 HP / 16 SpA
-Ability: Chlorophyll
-Mild Nature
-- Magical Leaf
-- Gust
-- Stomp
-- Growth
+- Fire Fang
+- Bite
+- Howl
 
 Marshtomp @ Sitrus Berry
 Level: 31
@@ -12277,29 +12277,29 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
+Pidgey
 Level: 16
-IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
-EVs: 28 Atk / 20 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
+EVs: 28 SpA / 20 Spe
 Ability: Keen Eye
-Jolly Nature
-- Wing Attack
-- Water Gun
+Naive Nature
+- Air Cutter
+- Feint Attack
 - Quick Attack
-- Supersonic
+- Sand Attack
 
-Lotad
+Venipede
 Level: 16
-IVs: 17 HP / 2 Atk / 6 Def / 19 SpA / 4 SpD / 7 Spe
-EVs: 32 SpA / 16 HP
-Ability: Swift Swim
-Modest Nature
-- Mega Drain
-- Water Gun
-- Astonish
-- Growl
+IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
+EVs: 28 Def / 20 HP
+Ability: Poison Point
+Impish Nature
+- Poison Tail
+- Rollout
+- Toxic Spikes
+- Protect
 
-Combusken
+Combusken @ Sitrus Berry
 Level: 18
 IVs: 9 HP / 13 Atk / 6 Def / 27 SpA / 4 SpD / 24 Spe
 EVs: 60 SpA / 40 Spe
@@ -12308,7 +12308,7 @@ Hasty Nature
 - Double Kick
 - Flamethrower
 - Quick Attack
-- Sand Attack
+- Detect
 
 === TRAINER_BRENDAN_RUSTBORO_MUDKIP ===
 Name: BRENDAN
@@ -12319,29 +12319,29 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
+Pidgey
 Level: 16
-IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
-EVs: 28 Atk / 20 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
+EVs: 28 SpA / 20 Spe
 Ability: Keen Eye
-Jolly Nature
-- Wing Attack
-- Water Gun
+Naive Nature
+- Air Cutter
+- Feint Attack
 - Quick Attack
-- Supersonic
+- Sand Attack
 
-Slugma
+Venipede
 Level: 16
-IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
-EVs: 36 SpA / 20 HP
-Ability: Flame Body
-Modest Nature
-- Ember
-- Rock Throw
-- Yawn
-- Harden
+IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
+EVs: 28 Def / 20 HP
+Ability: Poison Point
+Impish Nature
+- Poison Tail
+- Rollout
+- Toxic Spikes
+- Protect
 
-Grovyle
+Grovyle @ Sitrus Berry
 Level: 18
 IVs: 11 HP / 8 Atk / 5 Def / 25 SpA / 3 SpD / 27 Spe
 EVs: 56 Spe / 44 SpA
@@ -12451,29 +12451,29 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
+Pidgey
 Level: 16
-IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
-EVs: 28 Atk / 20 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
+EVs: 28 SpA / 20 Spe
 Ability: Keen Eye
-Jolly Nature
-- Wing Attack
-- Water Gun
+Naive Nature
+- Air Cutter
+- Feint Attack
 - Quick Attack
-- Supersonic
+- Sand Attack
 
-Slugma
+Venipede
 Level: 16
-IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
-EVs: 36 SpA / 20 HP
-Ability: Flame Body
-Modest Nature
-- Ember
-- Rock Throw
-- Yawn
-- Harden
+IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
+EVs: 28 Def / 20 HP
+Ability: Poison Point
+Impish Nature
+- Poison Tail
+- Rollout
+- Toxic Spikes
+- Protect
 
-Marshtomp
+Marshtomp @ Sitrus Berry
 Level: 18
 IVs: 25 HP / 10 Atk / 7 Def / 26 SpA / 12 SpD / 4 Spe
 EVs: 64 SpA / 36 HP
@@ -12493,29 +12493,29 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
+Pidgey
 Level: 16
-IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
-EVs: 28 Atk / 20 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
+EVs: 28 SpA / 20 Spe
 Ability: Keen Eye
-Jolly Nature
-- Wing Attack
-- Water Gun
+Naive Nature
+- Air Cutter
+- Feint Attack
 - Quick Attack
-- Supersonic
+- Sand Attack
 
-Slugma
+Venipede
 Level: 16
-IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
-EVs: 36 SpA / 20 HP
-Ability: Flame Body
-Modest Nature
-- Ember
-- Rock Throw
-- Yawn
-- Harden
+IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
+EVs: 28 Def / 20 HP
+Ability: Poison Point
+Impish Nature
+- Poison Tail
+- Rollout
+- Toxic Spikes
+- Protect
 
-Grovyle
+Grovyle @ Sitrus Berry
 Level: 18
 IVs: 11 HP / 8 Atk / 5 Def / 25 SpA / 3 SpD / 27 Spe
 EVs: 56 Spe / 44 SpA
@@ -16179,29 +16179,29 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
+Pidgey
 Level: 16
-IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
-EVs: 28 Atk / 20 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
+EVs: 28 SpA / 20 Spe
 Ability: Keen Eye
-Jolly Nature
-- Wing Attack
-- Water Gun
+Naive Nature
+- Air Cutter
+- Feint Attack
 - Quick Attack
-- Supersonic
+- Sand Attack
 
-Lotad
+Venipede
 Level: 16
-IVs: 17 HP / 2 Atk / 6 Def / 19 SpA / 4 SpD / 7 Spe
-EVs: 32 SpA / 16 HP
-Ability: Swift Swim
-Modest Nature
-- Mega Drain
-- Water Gun
-- Astonish
-- Growl
+IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
+EVs: 28 Def / 20 HP
+Ability: Poison Point
+Impish Nature
+- Poison Tail
+- Rollout
+- Toxic Spikes
+- Protect
 
-Combusken
+Combusken @ Sitrus Berry
 Level: 18
 IVs: 9 HP / 13 Atk / 6 Def / 27 SpA / 4 SpD / 24 Spe
 EVs: 60 SpA / 40 Spe
@@ -16210,7 +16210,7 @@ Hasty Nature
 - Double Kick
 - Flamethrower
 - Quick Attack
-- Sand Attack
+- Detect
 
 === TRAINER_MAY_RUSTBORO_TORCHIC ===
 Name: MAY
@@ -16221,29 +16221,29 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
+Pidgey
 Level: 16
-IVs: 5 HP / 18 Atk / 7 Def / 3 SpA / 6 SpD / 17 Spe
-EVs: 28 Atk / 20 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
+EVs: 28 SpA / 20 Spe
 Ability: Keen Eye
-Jolly Nature
-- Wing Attack
-- Water Gun
+Naive Nature
+- Air Cutter
+- Feint Attack
 - Quick Attack
-- Supersonic
+- Sand Attack
 
-Slugma
+Venipede
 Level: 16
-IVs: 18 HP / 4 Atk / 9 Def / 17 SpA / 3 SpD / 1 Spe
-EVs: 36 SpA / 20 HP
-Ability: Flame Body
-Modest Nature
-- Ember
-- Rock Throw
-- Yawn
-- Harden
+IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
+EVs: 28 Def / 20 HP
+Ability: Poison Point
+Impish Nature
+- Poison Tail
+- Rollout
+- Toxic Spikes
+- Protect
 
-Marshtomp
+Marshtomp @ Sitrus Berry
 Level: 18
 IVs: 25 HP / 10 Atk / 7 Def / 26 SpA / 12 SpD / 4 Spe
 EVs: 64 SpA / 36 HP
