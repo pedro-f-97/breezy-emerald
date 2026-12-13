@@ -200,6 +200,12 @@ fixed and retested.
   - [ ] Losing to Wally: on return he is back at the stairs and the battle starts again; after winning he leaves and the way north is open.
   - [ ] Wally's Ralts in Petalburg City has Trace.
 
+- [ ] **Route 114: replaced Secret Base spots and west path** — in-game testing pending.
+  - [ ] The former Secret Base spots ((11, 27), (12, 27), (9, 47), (30, 51), (32, 57), (11, 62), (19, 70)) look like the surrounding cliffs and trees.
+  - [ ] Coming out of Meteor Falls, the only way on is the stairs with Wally's battle; the rock at (11, 64) blocks the west path.
+  - [ ] Later (Rock Smash): the rocks at (11, 64), (12, 60) and (7, 54) open the west path to the stair at (8, 49) and back, with no invisible walls.
+  - [ ] Lenny (x 25, y 65, facing left), Shane (x 17, y 49) and Tyra & Ivy (x 23–24, y 42) spot the player and block no path after their battles; the Lanette's House sign (x 25, y 37) reads.
+
 - [ ] **Route 114 trainers** — in-game testing pending.
   - [ ] South trainers (Lenny, Lucas, Angelina) at 26–27; centre (Steve, Bernie, Shane, Tyra & Ivy) and north (Nancy, Charlotte, Claude, Kai, Nolan) at 26–28.
   - [ ] Teams, moves, abilities and natures match the world viewer (Trainers mode); Tyra & Ivy is still a double battle (Gloom 27, Sudowoodo 28).

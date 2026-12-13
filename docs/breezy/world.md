@@ -46,7 +46,6 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
 | Route 110 | (16, 25), (17, 25) |
 | Route 111 | (24, 36), (34, 50), (33, 34), (35, 1), (35, 31), (27, 27), (14, 19), (13, 19) |
 | Route 113 | (49, 8) |
-| Route 114 | (9, 47), (30, 51), (11, 62), (19, 70), (11, 27), (12, 27), (32, 57) |
 | Route 118 | (47, 14), (67, 6), (29, 5), (47, 5), (46, 5) |
 | Route 119 | (5, 2), (4, 89), (5, 15), (7, 101), (34, 24), (31, 73), (16, 81), (16, 28), (26, 81), (19, 76), (18, 76), (4, 15), (6, 2) |
 | Route 120 | (28, 62), (30, 62), (26, 10), (29, 85), (18, 12), (38, 54), (31, 23), (5, 76) |
@@ -306,6 +305,12 @@ Psyducks.
   he walks up the stairs and leaves (`FLAG_HIDE_ROUTE_114_WALLY`, set at
   the start of the game and cleared by Tabitha's battle;
   `VAR_METEOR_FALLS_STATE` 3).
+- Former Secret Base entrances replaced.
+- **West path** from the Meteor Falls exit area: a Rock Smash rock at
+  (11, 64) opens a path north along the west cliffs, with two more rocks
+  at (12, 60) and (7, 54) and a stair at (8, 49) down to the meadow west
+  of the centre.
+  Without Rock Smash it stays closed, so Wally's battle cannot be skipped.
 
 ## Later Areas
 
