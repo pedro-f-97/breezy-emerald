@@ -98,26 +98,27 @@ static const struct SpriteSheet sCeilingCrumbleSpriteSheets[] =
     {}
 };
 
+// Breezy Emerald: coordinates on the Desert map (split from Route 111)
 static const struct MetatileCoords sInvisibleMirageTowerMetatiles[] =
 {
-    {18, 53, METATILE_Mauville_DeepSand_Center},
-    {19, 53, METATILE_Mauville_DeepSand_Center},
-    {20, 53, METATILE_Mauville_DeepSand_Center},
-    {18, 54, METATILE_Mauville_DeepSand_Center},
-    {19, 54, METATILE_Mauville_DeepSand_Center},
-    {20, 54, METATILE_Mauville_DeepSand_Center},
-    {18, 55, METATILE_Mauville_DeepSand_Center},
-    {19, 55, METATILE_Mauville_DeepSand_Center},
-    {20, 55, METATILE_Mauville_DeepSand_Center},
-    {18, 56, METATILE_Mauville_DeepSand_Center},
-    {19, 56, METATILE_Mauville_DeepSand_Center},
-    {20, 56, METATILE_Mauville_DeepSand_Center},
-    {18, 57, METATILE_Mauville_DeepSand_BottomMid},
-    {19, 57, METATILE_Mauville_DeepSand_BottomMid},
-    {20, 57, METATILE_Mauville_DeepSand_BottomMid},
-    {18, 58, METATILE_General_SandPit_Center},
-    {19, 58, METATILE_General_SandPit_Center},
-    {20, 58, METATILE_General_SandPit_Center},
+    {7, 18, METATILE_Mauville_DeepSand_Center},
+    {8, 18, METATILE_Mauville_DeepSand_Center},
+    {9, 18, METATILE_Mauville_DeepSand_Center},
+    {7, 19, METATILE_Mauville_DeepSand_Center},
+    {8, 19, METATILE_Mauville_DeepSand_Center},
+    {9, 19, METATILE_Mauville_DeepSand_Center},
+    {7, 20, METATILE_Mauville_DeepSand_Center},
+    {8, 20, METATILE_Mauville_DeepSand_Center},
+    {9, 20, METATILE_Mauville_DeepSand_Center},
+    {7, 21, METATILE_Mauville_DeepSand_Center},
+    {8, 21, METATILE_Mauville_DeepSand_Center},
+    {9, 21, METATILE_Mauville_DeepSand_Center},
+    {7, 22, METATILE_Mauville_DeepSand_BottomMid},
+    {8, 22, METATILE_Mauville_DeepSand_BottomMid},
+    {9, 22, METATILE_Mauville_DeepSand_BottomMid},
+    {7, 23, METATILE_General_SandPit_Center},
+    {8, 23, METATILE_General_SandPit_Center},
+    {9, 23, METATILE_General_SandPit_Center},
 };
 
 static const union AnimCmd sAnim_FallingFossil[] =
@@ -267,8 +268,8 @@ void TryStartMirageTowerPulseBlendEffect(void)
         return;
     }
 
-    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_ROUTE111)
-     || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_ROUTE111)
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_DESERT)
+     || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_DESERT)
      || !FlagGet(FLAG_MIRAGE_TOWER_VISIBLE))
         return;
 
@@ -281,8 +282,8 @@ void TryStartMirageTowerPulseBlendEffect(void)
 
 void ClearMirageTowerPulseBlendEffect(void)
 {
-    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_ROUTE111)
-     || gSaveBlock1Ptr->location.mapNum   != MAP_NUM(MAP_ROUTE111)
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_DESERT)
+     || gSaveBlock1Ptr->location.mapNum   != MAP_NUM(MAP_DESERT)
      || !FlagGet(FLAG_MIRAGE_TOWER_VISIBLE)
      || sMirageTowerPulseBlend == NULL)
         return;
@@ -335,7 +336,7 @@ static void PlayerDescendMirageTower(u8 taskId)
     struct ObjectEvent *fallingPlayer;
     struct ObjectEvent *player;
 
-    TryGetObjectEventIdByLocalIdAndMap(LOCALID_ROUTE111_PLAYER_FALLING, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId);
+    TryGetObjectEventIdByLocalIdAndMap(LOCALID_DESERT_PLAYER_FALLING, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId);
     fallingPlayer = &gObjectEvents[objectEventId];
     gSprites[fallingPlayer->spriteId].y2 += 4;
     player = &gObjectEvents[gPlayerAvatar.objectEventId];

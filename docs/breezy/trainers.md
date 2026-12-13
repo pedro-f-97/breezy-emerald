@@ -276,3 +276,6 @@ In story order:
   (Floatzel 29, Houndour 29 or Clauncher 30) and the evolved starter
   (31, Sitrus Berry). The vanilla Route 110 rival battle was
   removed.
+- The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia,
+  Branden) are now on the Desert map, at the same places; Dusty's
+  rematches use `MAP_DESERT` in `gRematchTable`.

@@ -27,7 +27,6 @@ static const struct Landmark Landmark_CyclingRoad = {COMPOUND_STRING("CYCLING RO
 static const struct Landmark Landmark_NewMauville = {COMPOUND_STRING("NEW MAUVILLE"), FLAG_LANDMARK_NEW_MAUVILLE};
 static const struct Landmark Landmark_TrickHouse = {COMPOUND_STRING("TRICK HOUSE"), FLAG_LANDMARK_TRICK_HOUSE};
 static const struct Landmark Landmark_OldLadysRestShop = {COMPOUND_STRING("OLD LADY'S REST STOP"), FLAG_LANDMARK_OLD_LADY_REST_SHOP};
-static const struct Landmark Landmark_Desert = {COMPOUND_STRING("DESERT"), -1};
 static const struct Landmark Landmark_WinstrateFamily = {COMPOUND_STRING("THE WINSTRATE FAMILY"), FLAG_LANDMARK_WINSTRATE_FAMILY};
 static const struct Landmark Landmark_CableCar = {COMPOUND_STRING("CABLE CAR"), -1};
 static const struct Landmark Landmark_GlassWorkshop = {COMPOUND_STRING("GLASS WORKSHOP"), FLAG_LANDMARK_GLASS_WORKSHOP};
@@ -129,31 +128,22 @@ static const struct Landmark *const Landmarks_Route111_0[]  =
     NULL,
 };
 
-static const struct Landmark *const Landmarks_Route111_1[]  =
-{
-    &Landmark_Desert,
-    NULL,
-};
-
-static const struct Landmark *const Landmarks_Route111_2[]  =
-{
-    &Landmark_MirageTower,
-    &Landmark_Desert,
-    NULL,
-};
-
-static const struct Landmark *const Landmarks_Route111_3[]  =
-{
-    &Landmark_DesertRuins,
-    &Landmark_Desert,
-    NULL,
-};
-
 static const struct Landmark *const Landmarks_Route111_4[]  =
 {
     &Landmark_TrainerHill,
     &Landmark_WinstrateFamily,
-    &Landmark_Desert,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Desert_0[]  =
+{
+    &Landmark_MirageTower,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Desert_1[]  =
+{
+    &Landmark_DesertRuins,
     NULL,
 };
 
@@ -306,10 +296,9 @@ static const struct LandmarkList sLandmarkLists[] =
     {MAPSEC_ROUTE_110, 1, Landmarks_Route110_1},
     {MAPSEC_ROUTE_110, 2, Landmarks_Route110_2},
     {MAPSEC_ROUTE_111, 0, Landmarks_Route111_0},
-    {MAPSEC_ROUTE_111, 1, Landmarks_Route111_1},
-    {MAPSEC_ROUTE_111, 2, Landmarks_Route111_2},
-    {MAPSEC_ROUTE_111, 3, Landmarks_Route111_3},
     {MAPSEC_ROUTE_111, 4, Landmarks_Route111_4},
+    {MAPSEC_DESERT, 0, Landmarks_Desert_0},
+    {MAPSEC_DESERT, 1, Landmarks_Desert_1},
     {MAPSEC_ROUTE_112, 0, Landmarks_Route112_0},
     {MAPSEC_ROUTE_112, 1, Landmarks_Route112_1},
     {MAPSEC_ROUTE_113, 1, Landmarks_Route113_1},

@@ -190,6 +190,7 @@ gStdScripts_End::
 	.include "data/maps/Underwater_Route105/scripts.inc"
 	.include "data/maps/Underwater_Route125/scripts.inc"
 	.include "data/maps/RustboroPond/scripts.inc"
+	.include "data/maps/Desert/scripts.inc"
 	.include "data/maps/DeepPetalburgWoods/scripts.inc"
 	.include "data/maps/Underwater_DeepPetalburgWoods/scripts.inc"
 	.include "data/maps/MeteorFalls_FossilTunnel/scripts.inc"

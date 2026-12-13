@@ -4303,14 +4303,14 @@
       "layout_version": "emerald"
     },
     {
-      "id": "LAYOUT_ROUTE111_NO_MIRAGE_TOWER",
-      "name": "Route111_NoMirageTower_Layout",
-      "width": 40,
-      "height": 140,
+      "id": "LAYOUT_DESERT_NO_MIRAGE_TOWER",
+      "name": "Desert_NoMirageTower_Layout",
+      "width": 29,
+      "height": 71,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Mauville",
-      "border_filepath": "data/layouts/Route111_NoMirageTower/border.bin",
-      "blockdata_filepath": "data/layouts/Route111_NoMirageTower/map.bin",
+      "border_filepath": "data/layouts/Desert_NoMirageTower/border.bin",
+      "blockdata_filepath": "data/layouts/Desert_NoMirageTower/map.bin",
       "layout_version": "emerald"
     },
     {
@@ -9333,6 +9333,17 @@
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/RustboroPond/border.bin",
       "blockdata_filepath": "data/layouts/RustboroPond/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DESERT",
+      "name": "Desert_Layout",
+      "width": 29,
+      "height": 71,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/Desert/border.bin",
+      "blockdata_filepath": "data/layouts/Desert/map.bin",
       "layout_version": "emerald"
     },
     {

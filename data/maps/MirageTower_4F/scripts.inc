@@ -30,7 +30,7 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	special DoMirageTowerCeilingCrumble
 	setvar VAR_MIRAGE_TOWER_STATE, 1
 	clearflag FLAG_LANDMARK_MIRAGE_TOWER
-	warp MAP_ROUTE111, 19, 59
+	warp MAP_DESERT, 8, 24
 	waitstate
 	release
 	end

@@ -327,18 +327,32 @@ Psyducks.
 - **Route 110**: no rival battle (moved to Route 111). The Trick
   Master's final reward is TM92 Trick Room (instead of a tent), and
   Mechadoll 3's first question asks about Burn Heals and a Super Potion.
+- **Desert (new map)**: the desert is no longer part of Route 111. It is
+  its own map (`MAP_DESERT`, named DESERT, region map cell x 9, y 2–3,
+  east of Route 111), connected to Route 111's east edge (Desert y 0 is
+  Route 111 y 35). It keeps the old desert's tiles, trainers, items, the
+  Mirage Tower and the Desert Ruins, shifted by (−11, −35); its weather
+  is always a sandstorm and its music the desert theme, so Route 111 has
+  no sandstorm triggers. Dusty's rematch is registered on the Desert.
+  The Mirage Tower's hidden version is `LAYOUT_DESERT_NO_MIRAGE_TOWER`;
+  Route 111 no longer swaps layouts (its old no-tower copy was removed).
+- **Route 111 desert entrances**: two openings on the east edge, north
+  (x 39, y 39–41) and south (x 39, y 57–58, blocked by Rock Smash rocks
+  at (39, 57) and (38, 58), with a third at (38, 60)). Stepping on an opening without the Go-Goggles
+  shows the sandstorm message and pushes the player back. The north and
+  south parts of Route 111 are connected only through the Desert.
 - **Route 111 rival and Go-Goggles**: the first time the player walks
-  down the path north of the desert (y 35, x 6–10) without the
-  Go-Goggles, the rival comes up from the desert and battles (required;
-  `VAR_ROUTE111_RIVAL_STATE`, rival object hidden by
-  `FLAG_HIDE_ROUTE_111_RIVAL`). After a win the rival gives the
-  Go-Goggles (`FLAG_RECEIVED_GO_GOGGLES`) and leaves into the desert;
-  after a loss the scene repeats. The rival no longer appears in
+  east towards the north entrance (x 31, y 35–43) without the
+  Go-Goggles, the rival comes out of the desert (spawned off-screen at
+  x 39, y 40) and battles (required; `VAR_ROUTE111_RIVAL_STATE`, rival
+  object hidden by `FLAG_HIDE_ROUTE_111_RIVAL`). After a win the rival
+  gives the Go-Goggles (`FLAG_RECEIVED_GO_GOGGLES`) and leaves into the
+  desert; after a loss the scene repeats. The rival no longer appears in
   Lavaridge Town after Flannery.
 - **Route 111**: the north part no longer needs the Mach Bike (the muddy
-  slopes were replaced by paths and steps). The south entrance of the
-  desert was narrowed and is blocked by three Rock Smash rocks at
-  (12, 60), (14, 61) and (13, 62).
+  slopes were replaced by paths and steps). The former desert area is
+  open ground with tall grass and a pond; the tall grass has no wild
+  table yet (planned).
 - **Route 113**: the Glass Workshop makes only the flutes.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen
   fix a GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and

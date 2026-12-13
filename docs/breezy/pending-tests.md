@@ -217,19 +217,26 @@ fixed and retested.
   - [ ] Coming from Route 113, the north part can be walked down to the desert and back, with no invisible walls and no tall grass; the narrow path on the west (x 8–10, y 13–21) and the open ground at x 22–29, y 19–23 can be walked.
   - [ ] The plateau at x 27–31, y 7–8 is reached by the steps at x 28–29 (y 6 and y 9) and links the berry area to the path below.
   - [ ] The cuttable tree (now at x 9, y 21) only closes a shortcut between the west path and the path below: nothing needs Cut.
-  - [ ] The former Secret Base spots ((35, 1), (13, 19), (14, 19), (27, 27), (35, 31), (33, 34), (24, 36), (34, 50)) look like the surrounding wall; the passage at x 17, y 36–37 is closed and the sandstorm triggers below still work.
+  - [ ] The former Secret Base spots ((35, 1), (13, 19), (14, 19), (27, 27), (35, 31), (33, 34), (24, 36), (34, 50)) look like the surrounding wall; the passage at x 17, y 36–37 is closed.
 
 - [ ] **Route 111: new trainers in the north part** (placeholder teams) — in-game testing pending.
   - [ ] Hiker Grant (x 31, y 3, facing down), Kindler Rafael (x 36, y 16, facing left) and Battle Girl Noelle (x 20, y 28, facing down) spot the player, battle with a Lv. 5 Zigzagoon, and their texts fit the boxes; after the battle they block no path.
 
-- [ ] **Route 111: Rock Smash rocks at the south desert entrance** (needs Rock Smash) — in-game testing pending.
-  - [ ] The narrowed entrance (x 10–16, y 60–63) has no invisible walls; the rocks at (12, 60), (14, 61) and (13, 62) block it from both sides.
-  - [ ] Each rock breaks with Rock Smash and comes back after leaving the route; once broken, the sandstorm and the Go-Goggles check still work when walking into the desert.
+- [ ] **Desert split from Route 111** (new save recommended) — in-game testing pending.
+  - [ ] Route 111's former desert area is open ground with tall grass and a pond, with no invisible walls; its tall grass gives no wild Pokémon (no table yet); fishing and surfing on the pond use Route 111's tables.
+  - [ ] Walking through either opening on Route 111's east edge (x 39, y 39–41 and y 57–58) enters the Desert seamlessly: sandstorm and desert music start, the map name popup shows DESERT; walking back restores Route 111's weather and music.
+  - [ ] Without the Go-Goggles, stepping on an opening shows the sandstorm message and pushes the player back; with them the player passes.
+  - [ ] The south opening is blocked by the Rock Smash rocks at (39, 57) and (38, 58) (a third at (38, 60)); each breaks and comes back after leaving the route.
+  - [ ] Desert wild Pokémon are Sandshrew, Trapinch, Baltoy and Cacnea (Lv. 19–22) on the sand; the DexNav and the Pokédex area screen show them on the Desert.
+  - [ ] The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia, Branden), the Hiker and the items are in the same places as before; Dusty registers in the PokéNav and his rematch works on the Desert.
+  - [ ] Mirage Tower: on days it is visible it can be entered and left (warp in front of the tower); on other days the sand is there instead; the Mirage Tower and Desert Ruins landmarks show on the Desert cell of the PokéNav map.
+  - [ ] Desert Ruins: the entrance is closed until the Regi doors are opened, and leaving the ruins puts the player back in front of the entrance on the Desert.
+  - [ ] Route 111's Winstrate house, Old Lady's Rest Stop and Trainer Hill doors still lead in and out correctly.
 
 - [ ] **Route 111: rival battle and Go-Goggles** (new save recommended) — in-game testing pending.
-  - [ ] Walking down the path north of the desert (y 35, any of x 6–10) without the Go-Goggles: the rival's music plays, the rival walks up from the desert to the player (from the right side at x 6) and the battle starts; the texts fit the boxes (May with a male player, Brendan with a female one).
+  - [ ] Walking east towards the Desert's north entrance (x 31, any of y 35–43) without the Go-Goggles: the rival's music plays, the rival comes from the right (off-screen), stops next to the player and the battle starts; the texts fit the boxes (May with a male player, Brendan with a female one).
   - [ ] The team matches the player's starter (world viewer, Trainers mode: `MAY_ROUTE_111_*` / `BRENDAN_ROUTE_111_*`): Pidgeotto and Whirlipede at 29, Floatzel 29 (player chose Treecko), Houndour 29 (Torchic) or Clauncher 30 (Mudkip), evolved starter at 31 with a Sitrus Berry.
-  - [ ] After a win the rival gives the Go-Goggles, walks back into the desert and disappears; the scene never repeats and the desert can be entered.
+  - [ ] After a win the rival gives the Go-Goggles, walks back to the right into the Desert and disappears; the scene never repeats and the Desert can be entered.
   - [ ] After a loss the player wakes up at the Pokémon Center; walking down the path again repeats the scene.
   - [ ] Route 110 has no rival battle (the Birch Match Call scene still works) and Lavaridge Town shows no rival after Flannery.
 
@@ -247,7 +254,7 @@ fixed and retested.
 
 - [ ] **Root and Claw Fossils without a choice** (new game needed) — in-game testing pending.
   - [ ] The fossil at the far east end of the Desert Underpass gives the Claw Fossil from the start, once, and does not come back after leaving.
-  - [ ] Mirage Tower 4F has only the Root Fossil; taking it makes the tower collapse, the player lands on Route 111 and no fossil falls or message about a lost fossil appears.
+  - [ ] Mirage Tower 4F has only the Root Fossil; taking it makes the tower collapse, the player lands in the Desert and no fossil falls or message about a lost fossil appears.
   - [ ] Devon Corporation 2F revives the Root Fossil into Lileep and the Claw Fossil into Anorith (Lv. 20), one at a time.
 
 - [ ] **Route 114 trainers** — in-game testing pending.

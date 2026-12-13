@@ -1,77 +1,13 @@
 Route111_MapScripts::
-	map_script MAP_SCRIPT_ON_LOAD, Route111_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, Route111_OnTransition
-	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, Route111_OnWarp
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, Route111_OnFrame
 	.byte 0
-
-Route111_OnLoad:
-	call_if_unset FLAG_REGI_DOORS_OPENED, Route111_EventScript_CloseDesertRuins
-	call_if_eq VAR_MIRAGE_TOWER_STATE, 1, Route111_EventScript_ShowTemporaryMirageTower
-	end
-
-Route111_EventScript_CloseDesertRuins::
-	setmetatile 29, 86, METATILE_General_RockWall_RockBase, TRUE
-	setmetatile 29, 87, METATILE_General_RockWall_SandBase, TRUE
-	return
-
-@ Show Mirage Tower just prior to disintegration. Mirage Tower is otherwise handled by the map layout
-Route111_EventScript_ShowTemporaryMirageTower::
-	setmetatile 18, 53, METATILE_Mauville_MirageTower_Tile0, FALSE
-	setmetatile 19, 53, METATILE_Mauville_MirageTower_Tile1, FALSE
-	setmetatile 20, 53, METATILE_Mauville_MirageTower_Tile2, FALSE
-	setmetatile 18, 54, METATILE_Mauville_MirageTower_Tile3, FALSE
-	setmetatile 19, 54, METATILE_Mauville_MirageTower_Tile4, FALSE
-	setmetatile 20, 54, METATILE_Mauville_MirageTower_Tile5, FALSE
-	setmetatile 18, 55, METATILE_Mauville_MirageTower_Tile6, FALSE
-	setmetatile 19, 55, METATILE_Mauville_MirageTower_Tile7, FALSE
-	setmetatile 20, 55, METATILE_Mauville_MirageTower_Tile8, FALSE
-	setmetatile 18, 56, METATILE_Mauville_MirageTower_Tile9, FALSE
-	setmetatile 19, 56, METATILE_Mauville_MirageTower_TileA, FALSE
-	setmetatile 20, 56, METATILE_Mauville_MirageTower_TileB, FALSE
-	setmetatile 18, 57, METATILE_Mauville_MirageTower_TileC, FALSE
-	setmetatile 19, 57, METATILE_Mauville_MirageTower_TileD, FALSE
-	setmetatile 20, 57, METATILE_Mauville_MirageTower_TileE, FALSE
-	setmetatile 18, 58, METATILE_Mauville_MirageTower_TileF, FALSE
-	setmetatile 19, 58, METATILE_Mauville_MirageTower_Tile10, FALSE
-	setmetatile 20, 58, METATILE_Mauville_MirageTower_Tile11, FALSE
-	return
 
 Route111_OnTransition:
 	setvar VAR_TRAINER_HILL_IS_ACTIVE, 0
-	special SetMirageTowerVisibility
-	call_if_unset FLAG_MIRAGE_TOWER_VISIBLE, Route111_EventScript_SetLayoutNoMirageTower
-	call_if_eq VAR_MIRAGE_TOWER_STATE, 1, Route111_EventScript_SetFallingPlayerGfx
-	call_if_eq VAR_MIRAGE_TOWER_STATE, 2, Route111_EventScript_SetMirageTowerGone
-	call Route111_EventScript_CheckSetSandstorm
 	call GabbyAndTy_EventScript_UpdateLocation
 	call Route111_EventScript_SetRivalGfx
 	goto_if_not_defeated TRAINER_VICKY, Route111_EventScript_SetWinstratesNotDefeated
 	end
-
-Route111_EventScript_SetFallingPlayerGfx::
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Route111_EventScript_SetFallingPlayerGfxMale
-	goto_if_eq VAR_RESULT, FEMALE, Route111_EventScript_SetFallingPlayerGfxFemale
-	return
-
-Route111_EventScript_SetFallingPlayerGfxMale::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
-	return
-
-Route111_EventScript_SetFallingPlayerGfxFemale::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
-	return
-
-Route111_EventScript_CheckSetSandstorm::
-	getplayerxy VAR_TEMP_0, VAR_TEMP_1
-	goto_if_notbetween VAR_TEMP_1, 34, 107, Route111_EventScript_EndCheckSetSandstorm
-	goto_if_gt VAR_TEMP_1, 72, Route111_EventScript_SetSandstorm
-	goto_if_notbetween VAR_TEMP_0, 8, 2000, Route111_EventScript_EndCheckSetSandstorm
-Route111_EventScript_SetSandstorm::
-	setweather WEATHER_SANDSTORM
-Route111_EventScript_EndCheckSetSandstorm::
-	return
 
 Route111_EventScript_SetWinstratesNotDefeated::
 	clearflag FLAG_HIDE_ROUTE_111_VICTOR_WINSTRATE
@@ -82,54 +18,6 @@ Route111_EventScript_SetWinstratesNotDefeated::
 	cleartrainerflag TRAINER_VICTORIA
 	cleartrainerflag TRAINER_VIVI
 	end
-
-Route111_EventScript_SetLayoutNoMirageTower::
-	setmaplayoutindex LAYOUT_ROUTE111_NO_MIRAGE_TOWER
-	return
-
-Route111_EventScript_SetMirageTowerGone::
-	setvar VAR_MIRAGE_TOWER_STATE, 3
-	return
-
-Route111_OnWarp:
-	map_script_2 VAR_MIRAGE_TOWER_STATE, 1, Route111_EventScript_HidePlayerForMirageTower
-	.2byte 0
-
-Route111_EventScript_HidePlayerForMirageTower::
-	hideobjectat LOCALID_PLAYER, MAP_LITTLEROOT_TOWN
-	end
-
-Route111_OnFrame:
-	map_script_2 VAR_MIRAGE_TOWER_STATE, 1, Route111_EventScript_MirageTowerDisappear
-	.2byte 0
-
-Route111_EventScript_MirageTowerDisappear::
-	lockall
-	special StartMirageTowerShake
-	delay 24
-	playse SE_FALL
-	addobject LOCALID_ROUTE111_PLAYER_FALLING
-	special StartPlayerDescendMirageTower
-	showobjectat LOCALID_PLAYER, MAP_LITTLEROOT_TOWN
-	removeobject LOCALID_ROUTE111_PLAYER_FALLING
-	delay 16
-	turnobject LOCALID_PLAYER, DIR_NORTH
-	delay 16
-	special StartMirageTowerDisintegration
-	setvar VAR_MIRAGE_TOWER_STATE, 2
-	releaseall
-	end
-
-@ Unused
-Route111_Movement_PlayerFall::
-	lock_anim
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	step_end
 
 Route111_EventScript_Girl::
 	lock
@@ -228,19 +116,6 @@ Route111_Movement_PushLeftFromRoute:
 Route111_Movement_PushRightFromRoute:
 	walk_right
 	step_end
-
-Route111_EventScript_SunTrigger::
-	setweather WEATHER_SUNNY
-	fadenewbgm MUS_ROUTE110
-	doweather
-	setvar VAR_TEMP_3, 0
-	end
-
-Route111_EventScript_SandstormTrigger::
-	setweather WEATHER_SANDSTORM
-	fadenewbgm MUS_DESERT
-	doweather
-	end
 
 Route111_EventScript_Victor::
 	lock
@@ -378,31 +253,6 @@ Route111_EventScript_Man2::
 	msgbox Route111_Text_WinstrateFamilyDestroyedMe, MSGBOX_NPC
 	end
 
-Route111_EventScript_Hiker::
-	lock
-	faceplayer
-	goto_if_eq VAR_MIRAGE_TOWER_STATE, 3, Route111_EventScript_HikerMirageTowerGone
-	goto_if_eq VAR_MIRAGE_TOWER_STATE, 2, Route111_EventScript_HikerMirageTowerDisintegrated
-	goto_if_set FLAG_MIRAGE_TOWER_VISIBLE, Route111_EventScript_HikerMirageTowerVisible
-	msgbox Route111_Text_ShouldBeMirageTowerAroundHere, MSGBOX_DEFAULT
-	release
-	end
-
-Route111_EventScript_HikerMirageTowerGone::
-	msgbox Route111_Text_MirageTowerHasntBeenSeenSince, MSGBOX_DEFAULT
-	release
-	end
-
-Route111_EventScript_HikerMirageTowerDisintegrated::
-	msgbox Route111_Text_ThatWasShockingSandRainedDown, MSGBOX_DEFAULT
-	release
-	end
-
-Route111_EventScript_HikerMirageTowerVisible::
-	msgbox Route111_Text_MirageTowerClearlyVisible, MSGBOX_DEFAULT
-	release
-	end
-
 Route111_EventScript_RockSmashTipFatMan::
 	lockall
 	applymovement LOCALID_ROUTE111_ROCK_SMASH_MAN, Common_Movement_FacePlayer
@@ -412,47 +262,6 @@ Route111_EventScript_RockSmashTipFatMan::
 	applymovement LOCALID_ROUTE111_ROCK_SMASH_MAN, Common_Movement_FaceOriginalDirection
 	waitmovement 0
 	releaseall
-	end
-
-Route111_EventScript_Drew::
-	trainerbattle_single TRAINER_DREW, Route111_Text_DrewIntro, Route111_Text_DrewDefeat
-	msgbox Route111_Text_DrewPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Heidi::
-	trainerbattle_single TRAINER_HEIDI, Route111_Text_HeidiIntro, Route111_Text_HeidiDefeat
-	msgbox Route111_Text_HeidiPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Beau::
-	trainerbattle_single TRAINER_BEAU, Route111_Text_BeauIntro, Route111_Text_BeauDefeat
-	msgbox Route111_Text_BeauPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Becky::
-	trainerbattle_single TRAINER_BECKY, Route111_Text_BeckyIntro, Route111_Text_BeckyDefeat
-	msgbox Route111_Text_BeckyPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Dusty::
-	trainerbattle_single TRAINER_DUSTY_1, Route111_Text_DustyIntro, Route111_Text_DustyDefeat, Route111_EventScript_RegisterDusty
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, Route111_EventScript_RematchDusty
-	msgbox Route111_Text_DustyPostBattle, MSGBOX_DEFAULT
-	release
-	end
-
-Route111_EventScript_RegisterDusty::
-	special PlayerFaceTrainerAfterBattle
-	waitmovement 0
-	msgbox Route111_Text_DustyRegister, MSGBOX_DEFAULT
-	register_matchcall TRAINER_DUSTY_1
-	release
-	end
-
-Route111_EventScript_RematchDusty::
-	trainerbattle_rematch TRAINER_DUSTY_1, Route111_Text_DustyRematchIntro, Route111_Text_DustyRematchDefeat
-	msgbox Route111_Text_DustyPostRematch, MSGBOX_AUTOCLOSE
 	end
 
 Route111_EventScript_Travis::
@@ -530,21 +339,6 @@ Route111_EventScript_Tyron::
 Route111_EventScript_Celina::
 	trainerbattle_single TRAINER_CELINA, Route111_Text_CelinaIntro, Route111_Text_CelinaDefeat
 	msgbox Route111_Text_CelinaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Celia::
-	trainerbattle_single TRAINER_CELIA, Route111_Text_CeliaIntro, Route111_Text_CeliaDefeat
-	msgbox Route111_Text_CeliaPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Bryan::
-	trainerbattle_single TRAINER_BRYAN, Route111_Text_BryanIntro, Route111_Text_BryanDefeat
-	msgbox Route111_Text_BryanPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route111_EventScript_Branden::
-	trainerbattle_single TRAINER_BRANDEN, Route111_Text_BrandenIntro, Route111_Text_BrandenDefeat
-	msgbox Route111_Text_BrandenPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route111_EventScript_TrainerHillSign::
@@ -653,37 +447,6 @@ Route111_Text_TrainerTipsSpAtkSpDef:
 	.string "Likewise, SP. DEF stands for “SPECIAL\n"
 	.string "DEFENSE.”$"
 
-Route111_Text_ShouldBeMirageTowerAroundHere:
-	.string "There should be a tower made of sand\n"
-	.string "around here somewhere.\p"
-	.string "But for some reason, it can be seen\n"
-	.string "sometimes, and sometimes not.\p"
-	.string "That's why I call it the MIRAGE TOWER.$"
-
-Route111_Text_MirageTowerClearlyVisible:
-	.string "I see it!\n"
-	.string "The tower of sand!\p"
-	.string "The sand tower they called a mirage\n"
-	.string "is clearly visible!\p"
-	.string "But it looks so fragile…\n"
-	.string "It could crumble away anytime…\p"
-	.string "I want to go inside it, but I can't\n"
-	.string "get my courage up for it…$"
-
-Route111_Text_ThatWasShockingSandRainedDown:
-	.string "Whoa…\n"
-	.string "That was shocking.\p"
-	.string "Sand rained down in chunks all of\n"
-	.string "a sudden.\p"
-	.string "What was it like inside?\n"
-	.string "Were there sandy ghosts and such?$"
-
-Route111_Text_MirageTowerHasntBeenSeenSince:
-	.string "Since I spoke to you, the tower of sand\n"
-	.string "hasn't been seen.\p"
-	.string "Perhaps it really was\n"
-	.string "the MIRAGE TOWER…$"
-
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
 	.string "Oh, no!\p"
 	.string "My uncle in MAUVILLE told me to take\n"
@@ -749,9 +512,10 @@ Route111_Text_NoellePostBattle:
 	.string "DAISUKE and I take turns\n"
 	.string "climbing these rocks.$"
 
-@ Breezy Emerald: the rival battle before the desert. Stepping on the
-@ path north of the desert (y 35, x 6-10) without the Go-Goggles makes the
-@ rival come up from the desert and battle; the Go-Goggles are the reward.
+@ Breezy Emerald: the rival battle before the desert. Walking east
+@ towards the north entrance of the Desert (column x 31, y 35-43) without
+@ the Go-Goggles makes the rival come out of the desert (spawned at x 39,
+@ y 40, off-screen) and battle; the Go-Goggles are the reward.
 @ VAR_ROUTE111_RIVAL_STATE becomes 1 after the win; a loss repeats it.
 Route111_EventScript_SetRivalGfx::
 	checkplayergender
@@ -769,15 +533,18 @@ Route111_EventScript_RivalTrigger::
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, Route111_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route111_EventScript_PlayBrendanMusic
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	addobject LOCALID_ROUTE111_RIVAL
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalWalkUp
-	waitmovement 0
-	call_if_eq VAR_0x8008, 9, Route111_EventScript_RivalApproachX9
-	call_if_eq VAR_0x8008, 8, Route111_EventScript_RivalApproachX8
-	call_if_eq VAR_0x8008, 7, Route111_EventScript_RivalApproachX7
-	call_if_eq VAR_0x8008, 6, Route111_EventScript_RivalApproachX6
+	call_if_eq VAR_0x8009, 35, Route111_EventScript_RivalApproachY35
+	call_if_eq VAR_0x8009, 36, Route111_EventScript_RivalApproachY36
+	call_if_eq VAR_0x8009, 37, Route111_EventScript_RivalApproachY37
+	call_if_eq VAR_0x8009, 38, Route111_EventScript_RivalApproachY38
+	call_if_eq VAR_0x8009, 39, Route111_EventScript_RivalApproachY39
+	call_if_eq VAR_0x8009, 40, Route111_EventScript_RivalApproachY40
+	call_if_eq VAR_0x8009, 41, Route111_EventScript_RivalApproachY41
+	call_if_eq VAR_0x8009, 42, Route111_EventScript_RivalApproachY42
+	call_if_eq VAR_0x8009, 43, Route111_EventScript_RivalApproachY43
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route111_EventScript_MayBattle
 	goto Route111_EventScript_BrendanBattle
@@ -791,25 +558,48 @@ Route111_EventScript_PlayBrendanMusic::
 	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
 	return
 
-Route111_EventScript_RivalApproachX9::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX9
+Route111_EventScript_RivalApproachY35::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY35
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalApproachX8::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX8
+Route111_EventScript_RivalApproachY36::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY36
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalApproachX7::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX7
+Route111_EventScript_RivalApproachY37::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY37
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalApproachX6::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachX6
+Route111_EventScript_RivalApproachY38::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY38
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	return
+
+Route111_EventScript_RivalApproachY39::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY39
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachY40::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY40
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachY41::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY41
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachY42::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY42
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalApproachY43::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalApproachY43
 	waitmovement 0
 	return
 
@@ -877,11 +667,15 @@ Route111_EventScript_BrendanGiveGoGoggles::
 
 Route111_EventScript_RivalExit::
 	closemessage
-	call_if_eq VAR_0x8008, 10, Route111_EventScript_RivalExitX10
-	call_if_eq VAR_0x8008, 9, Route111_EventScript_RivalExitX9
-	call_if_eq VAR_0x8008, 8, Route111_EventScript_RivalExitX8
-	call_if_eq VAR_0x8008, 7, Route111_EventScript_RivalExitX7
-	call_if_eq VAR_0x8008, 6, Route111_EventScript_RivalExitX6
+	call_if_eq VAR_0x8009, 35, Route111_EventScript_RivalExitY35
+	call_if_eq VAR_0x8009, 36, Route111_EventScript_RivalExitY36
+	call_if_eq VAR_0x8009, 37, Route111_EventScript_RivalExitY37
+	call_if_eq VAR_0x8009, 38, Route111_EventScript_RivalExitY38
+	call_if_eq VAR_0x8009, 39, Route111_EventScript_RivalExitY39
+	call_if_eq VAR_0x8009, 40, Route111_EventScript_RivalExitY40
+	call_if_eq VAR_0x8009, 41, Route111_EventScript_RivalExitY41
+	call_if_eq VAR_0x8009, 42, Route111_EventScript_RivalExitY42
+	call_if_eq VAR_0x8009, 43, Route111_EventScript_RivalExitY43
 	removeobject LOCALID_ROUTE111_RIVAL
 	setvar VAR_ROUTE111_RIVAL_STATE, 1
 	savebgm MUS_DUMMY
@@ -889,61 +683,115 @@ Route111_EventScript_RivalExit::
 	releaseall
 	end
 
-Route111_EventScript_RivalExitX10::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX10
+Route111_EventScript_RivalExitY35::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY35
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalExitX9::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX9
+Route111_EventScript_RivalExitY36::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY36
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalExitX8::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX8
+Route111_EventScript_RivalExitY37::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY37
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalExitX7::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX7
+Route111_EventScript_RivalExitY38::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY38
 	waitmovement 0
 	return
 
-Route111_EventScript_RivalExitX6::
-	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitX6
+Route111_EventScript_RivalExitY39::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY39
 	waitmovement 0
 	return
 
-@ The rival starts at (10, 43) and walks up to (10, 36)
-Route111_Movement_RivalWalkUp:
+Route111_EventScript_RivalExitY40::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY40
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitY41::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY41
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitY42::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY42
+	waitmovement 0
+	return
+
+Route111_EventScript_RivalExitY43::
+	applymovement LOCALID_ROUTE111_RIVAL, Route111_Movement_RivalExitY43
+	waitmovement 0
+	return
+
+@ The rival starts at (39, 40), walks left to x 32 and then to the player's row
+Route111_Movement_RivalApproachY35:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	walk_up
 	walk_up
 	walk_up
 	walk_up
 	walk_up
-	walk_up
-	walk_up
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalApproachX9:
+Route111_Movement_RivalApproachY36:
 	walk_left
-	walk_in_place_faster_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalApproachX8:
+Route111_Movement_RivalApproachY37:
 	walk_left
 	walk_left
-	walk_in_place_faster_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalApproachX7:
+Route111_Movement_RivalApproachY38:
 	walk_left
 	walk_left
 	walk_left
-	walk_in_place_faster_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalApproachX6:
+Route111_Movement_RivalApproachY39:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
 	walk_left
 	walk_left
 	walk_left
@@ -951,64 +799,165 @@ Route111_Movement_RivalApproachX6:
 	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalExitX10:
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
+Route111_Movement_RivalApproachY40:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalExitX9:
-	walk_fast_right
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
+Route111_Movement_RivalApproachY41:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalExitX8:
-	walk_fast_right
-	walk_fast_right
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
+Route111_Movement_RivalApproachY42:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalExitX7:
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
-	walk_fast_down
+Route111_Movement_RivalApproachY43:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_in_place_faster_left
 	step_end
 
-Route111_Movement_RivalExitX6:
+Route111_Movement_RivalExitY35:
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
 	walk_fast_down
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY36:
 	walk_fast_down
 	walk_fast_down
 	walk_fast_down
 	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY37:
 	walk_fast_down
 	walk_fast_down
 	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY38:
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY39:
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY40:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY41:
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY42:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+Route111_Movement_RivalExitY43:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
 	step_end
 
 Route111_Text_MayLetsBattle:
