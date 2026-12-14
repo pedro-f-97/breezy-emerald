@@ -265,6 +265,10 @@ fixed and retested.
   - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
   - [ ] B1F (Lv. 26–28): Dugtrio and Skorupi most often, then Woobat, Cubone and Sandslash, rarely Marowak (Lv. 28) and Gabite; never Gible, Garchomp or Swoobat.
 
+- [ ] **Mirage Tower wild Pokémon** — in-game testing pending:
+  - [ ] 1F and 2F (Lv. 26–28): Baltoy most often, then Bronzor, Yamask and Golett; no Sigilyph, Sandshrew or Trapinch.
+  - [ ] 3F and 4F (Lv. 26–28): Golett most often, then Bronzor, Yamask and Baltoy, rarely Sigilyph (Lv. 27–28); the DexNav and the Pokédex area screen show them.
+
 - [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door at (5, 2) leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
   - [ ] The cave door in the Desert's north-west cliff looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
   - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.

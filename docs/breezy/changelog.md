@@ -102,6 +102,8 @@ a new one. Details live in the other documents; history lives in git.
 - A new cave, the Desert Passage (two floors), opens in the north-west of the
   desert, with Woobat, Skorupi, Sandslash, Cubone and Dugtrio, and Marowak
   and Gabite on the lower floor, four trainers and six items.
+- The Mirage Tower has its own Pokémon: Baltoy, Bronzor, Yamask and Golett,
+  and Sigilyph on the upper floors, instead of Sandshrew and Trapinch.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the
   Desert Underpass from the start, instead of the Fossil Maniac's tunnel
   after the Hall of Fame.

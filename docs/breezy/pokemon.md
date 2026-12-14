@@ -77,7 +77,7 @@ Early surfing: Lv. 15–21.
 - **Desert** (grass, day and night alike): Sandile and Trapinch (20% each,
   Lv. 26), Hippopotas (20%, Lv. 26 and 28), Maractus and Cacnea (15%
   each, Lv. 27–28), and rarely Stunfisk and Vullaby (5% each, Lv. 27–28).
-  No Sandshrew or Baltoy (Baltoy is reserved for the Mirage Tower).
+  No Sandshrew or Baltoy (Baltoy lives in the Mirage Tower).
 - **Desert Passage** (cave floor, day and night alike, Lv. 26–28): 1F has
   Woobat (30%), Skorupi (25%), Sandslash (21%), Cubone (15%) and Dugtrio
   (9%); B1F has Dugtrio (30%), Skorupi (25%), Woobat (14%), Cubone (10%),
@@ -86,6 +86,12 @@ Early surfing: Lv. 15–21.
   (Marowak at 28) and Swoobat is not wild. Gabite is the only form of the
   Garchomp line found here (Gible evolves at 24); Gible comes only by
   breeding and Garchomp only by evolution (Lv. 48).
+- **Mirage Tower** (1F–4F, day and night alike, Lv. 26–28): 1F and 2F have
+  Baltoy (40%), Bronzor (25%), Yamask (20%) and Golett (15%); 3F and 4F
+  have Golett (30%), Bronzor (25%), Yamask (25%), Baltoy (15%) and
+  Sigilyph (5%, Lv. 27–28). Only first stages are wild (Baltoy evolves at
+  36, Bronzor at 33, Yamask at 34, Golett at 43). Sandshrew and Trapinch
+  no longer appear there.
 - **Route 113**: Spinda (30%), Meditite (25%), Kadabra (14%), Drowzee
   (10%, Lv. 23–25), Hypno (5%, Lv. 26), Larvesta by day or Gligar at
   night (11%) and Skarmory (5%), Lv. 23–27.
