@@ -371,9 +371,15 @@ Psyducks.
   door in the north-west cliff of the Desert at (5, 2), open from the start.
   1F has the entrance mat at (5, 23) and a ladder down at (28, 4) to B1F
   (ladder up at (27, 4)). It has its own wild Pokémon (`pokemon.md`) and four
-  trainers (`trainers.md`); its items and a second exit on B1F, leading
-  through a gorge to the north of Route 119 and Fortree City, come later
-  (the map name popup still says DESERT).
+  trainers (`trainers.md`). Items (Poké Balls, one flag each,
+  `FLAG_ITEM_DESERT_PASSAGE_*`): 1F Hyper Potion (3, 5), Escape Rope (1, 12)
+  and Ether (22, 23); B1F Revive (1, 6), Full Heal (3, 23) and Soft Sand
+  (29, 10). A second exit on B1F, leading through a gorge to the north of
+  Route 119 and Fortree City, comes later (the map name popup still says
+  DESERT).
+  - Open: Soft Sand is also given by the girl on Route 109
+    (`Route109_EventScript_SoftSandGirl`); her gift is to be changed to
+    another item (not decided yet).
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the

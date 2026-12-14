@@ -268,6 +268,7 @@ fixed and retested.
 - [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door at (5, 2) leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
   - [ ] The cave door in the Desert's north-west cliff looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
   - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.
+  - [ ] All six item balls can be reached and picked up once (1F: Hyper Potion, Escape Rope, Ether; B1F: Revive, Full Heal, Soft Sand), and none of them blocks a path or sits in a trainer's line of sight.
 
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.

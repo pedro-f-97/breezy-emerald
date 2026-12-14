@@ -101,7 +101,7 @@ a new one. Details live in the other documents; history lives in git.
 - Terra Cave never appears on Routes 114 and 115.
 - A new cave, the Desert Passage (two floors), opens in the north-west of the
   desert, with Woobat, Skorupi, Sandslash, Cubone and Dugtrio, and Marowak
-  and Gabite on the lower floor, and four trainers.
+  and Gabite on the lower floor, four trainers and six items.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the
   Desert Underpass from the start, instead of the Fossil Maniac's tunnel
   after the Hall of Fame.
