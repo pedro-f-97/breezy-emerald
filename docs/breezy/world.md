@@ -407,6 +407,19 @@ Psyducks.
   (10% together; Larvitar Lv. 28–29, Pupitar Lv. 30 in the two rarest
   slots). Three trainers, none required (`trainers.md`). Still to do: the
   connection to Route 119 (to be made when Route 119 is redone) and items.
+- **Fiery Path**: the way between its two doors is closed in the
+  corridor below the north door, so Route 112 (and Route 111) north and
+  south are no longer linked through the cave. From north to south:
+  three Strength boulders at (18, 9), (19, 9) and (20, 9)
+  (`FLAG_TEMP_17`–`19`); a Team Magma drilling machine from the Magma
+  Hideout at (18–19, 10–11) (metatiles `0x358`, `0x359`, `0x360`,
+  `0x361`); a Magma Grunt at (20, 11) who only talks. The grunt is
+  hidden and the machine replaced with cave floor (`FieryPath_OnLoad`)
+  once `FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY` is set (end of the Mt. Chimney
+  event); the boulders need Strength (Heat Badge). The Toxic TM branch
+  (y 15) and the Fire Stone stay on the south side. Unchanged for now:
+  the vanilla first-entry script that moves Scott to Fallarbor
+  (`FLAG_LANDMARK_FIERY_PATH`).
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the

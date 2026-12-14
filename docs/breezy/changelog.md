@@ -106,6 +106,9 @@ a new one. Details live in the other documents; history lives in git.
   and Gabite on the lower floor, four trainers and six items. Its lower
   floor leads to the Rocky Canyon (still being built) with Machoke, Tyrogue,
   Onix, Rhyhorn, and rarely Larvitar and Pupitar, and three trainers.
+- The Fiery Path no longer links the north and south of Route 112: Team
+  Magma blocks it with a drilling machine until the Mt. Chimney event, and
+  Strength boulders stay behind it.
 - The Mirage Tower has its own Pokémon: Baltoy, Bronzor, Yamask and Golett,
   and Sigilyph on the upper floors, instead of Sandshrew and Trapinch.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the

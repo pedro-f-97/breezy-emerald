@@ -288,6 +288,11 @@ fixed and retested.
   - [ ] Wild Pokémon appear anywhere on the canyon floor (a wild Machoke Lv. 29 was met near the door in the emulator) but not on the grass path: Machoke and Tyrogue most often, then Onix and Rhyhorn (Lv. 28–30), rarely Larvitar (Lv. 28–29) and very rarely Pupitar (Lv. 30); the DexNav and the Pokédex area screen show them on the canyon.
   - [ ] In Porymap, the Fortree metatiles `0x318`–`0x325` look like their General originals, and Route 119 and Fortree City look unchanged.
 
+- [ ] **Fiery Path blockade** — partly validated in the emulator (2026-12-14): before the Mt. Chimney event the drilling machine and the Magma Grunt stand below the three boulders and the grunt's line fits the box; with `FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY` set (forced in a test build), the grunt and the machine are gone, the floor looks normal and the boulders still block. Pending:
+  - [ ] Before the event, the machine's four tiles cannot be entered and the corridor cannot be passed from the south; from the north door, the boulders cannot be moved without Strength.
+  - [ ] After the real Mt. Chimney event the grunt and the machine are gone; with the Heat Badge the middle boulder can be pushed and the way to the north door is open in both directions.
+  - [ ] The Toxic TM branch (y 15) and the Fire Stone are reached from the south door as before.
+
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
   - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.
