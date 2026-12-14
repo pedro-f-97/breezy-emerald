@@ -256,6 +256,10 @@ fixed and retested.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
 
+- [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door at (5, 2) leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
+  - [ ] The cave door in the Desert's north-west cliff looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
+  - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.
+
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
   - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.

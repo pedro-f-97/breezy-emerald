@@ -97,6 +97,8 @@ a new one. Details live in the other documents; history lives in git.
   City, Rustboro City and Petalburg Woods redrawn, with new items. The north of Route 115 and
   Meteor Falls are reached from Rustboro by Surf.
 - Terra Cave never appears on Routes 114 and 115.
+- A new cave, the Desert Passage (two floors), opens in the north-west of the
+  desert.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the
   Desert Underpass from the start, instead of the Fossil Maniac's tunnel
   after the Hall of Fame.

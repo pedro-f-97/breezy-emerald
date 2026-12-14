@@ -366,6 +366,13 @@ Psyducks.
   numbers are unchanged). The Desert Underpass is shown in Fallarbor
   Town's cell on the region map and the Pokédex area screen, and is no
   longer a Route 114 landmark.
+- **Desert Passage (new, In Progress)**: a two-floor cave (`MAP_DESERT_PASSAGE_1F`
+  and `MAP_DESERT_PASSAGE_B1F`, Cave tileset, 32×26 each), entered by a cave
+  door in the north-west cliff of the Desert at (5, 2), open from the start.
+  1F has the entrance mat at (5, 23) and a ladder down at (28, 4) to B1F
+  (ladder up at (27, 4)). Only the layouts and warps exist so far; its wild
+  Pokémon, four trainers, items and a second exit on B1F come later (the map
+  name popup still says DESERT).
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the
