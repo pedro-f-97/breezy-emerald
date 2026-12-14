@@ -315,6 +315,8 @@ The Desert Passage and the new Rocky Canyon (In Progress, `world.md`) lead
 from the Desert towards the north of Route 119 and Fortree City; the
 canyon's connection waits for the Route 119 redesign. The Fiery Path is closed between
 its two doors by Team Magma and Strength boulders (Implemented – Untested,
+`world.md`). Team Aqua no longer comes to the Weather Institute, where the
+scientist gives Castform for the Pokédex (Implemented – Untested,
 `world.md`).
 
 ### Story and Characters Rework

@@ -434,6 +434,15 @@ Psyducks.
   Kecleon (`EventScript_Kecleon`): with the Devon Scope it starts a wild
   battle with a Kecleon (Lv. 30) and is gone after the battle. The
   position is temporary, until Route 119 is redone.
+- **Route 119 Weather Institute**: Team Aqua never comes. On entering
+  Route 119 (`Route119_EventScript_SetInstituteWithoutAqua`), the
+  institute is set to its final state (`VAR_WEATHER_INSTITUTE_STATE` = 2,
+  `FLAG_HIDE_ROUTE_119_TEAM_AQUA`): no Grunts on the Route 119 bridge or
+  inside, the workers on 1F and the scientist in his place on 2F. The
+  scientist gives Castform (Lv. 30, holding Mystic Water) the first time
+  the player talks to him, because the player is helping Professor Birch
+  with the Pokédex. The Shelly and Grunt battles (`TRAINER_SHELLY_WEATHER_INSTITUTE`,
+  `TRAINER_GRUNT_WEATHER_INST_1`–`5`) and their scripts are unused.
 - **Fortree City**: the decoration shop sells nothing. Steven gives the
   Devon Scope at the west entrance (from Route 119): the first time the
   player steps on x 1, y 7–10, Steven (at (4, 8)) walks up, gives the

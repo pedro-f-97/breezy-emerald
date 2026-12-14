@@ -16,11 +16,14 @@ Route119_EventScript_TryRemoveKecleon::
 Route119_OnTransition:
 	call Common_EventScript_SetupRivalGfxId
 	call Common_EventScript_SetupRivalOnBikeGfxId
-	call_if_eq VAR_WEATHER_INSTITUTE_STATE, 1, Route119_EventScript_MoveInstituteWorkersDownstairs
+	call_if_ne VAR_WEATHER_INSTITUTE_STATE, 2, Route119_EventScript_SetInstituteWithoutAqua
 	special SetRoute119Weather
 	end
 
-Route119_EventScript_MoveInstituteWorkersDownstairs::
+@ Breezy Emerald: Team Aqua never comes to the Weather Institute
+Route119_EventScript_SetInstituteWithoutAqua::
+	setflag FLAG_HIDE_ROUTE_119_TEAM_AQUA
+	setflag FLAG_HIDE_WEATHER_INSTITUTE_2F_AQUA_GRUNT_M
 	setflag FLAG_HIDE_WEATHER_INSTITUTE_2F_WORKERS
 	clearflag FLAG_HIDE_WEATHER_INSTITUTE_1F_WORKERS
 	setvar VAR_WEATHER_INSTITUTE_STATE, 2

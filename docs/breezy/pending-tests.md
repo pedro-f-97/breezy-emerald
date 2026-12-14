@@ -321,6 +321,11 @@ fixed and retested.
   - [ ] With the Devon Scope, it asks to use the Scope, appears and starts a wild battle with a Kecleon (Lv. 30).
   - [ ] After winning, catching or running, it is gone and does not come back.
 
+- [ ] **Weather Institute without Team Aqua** — partly validated in the emulator (2026-12-14): 1F has the two workers and no Grunts; on 2F (test build with the Route 119 state already set) there is no Team Aqua, the scientist gives Castform and his new lines fit the box. Pending:
+  - [ ] On Route 119, the bridge by the institute (x 13, y 33–34) is free, with no Grunts.
+  - [ ] Entering the institute from Route 119 in a normal game: no Grunts on 1F or 2F; the scientist gives Castform (Lv. 30, holding Mystic Water) once, then talks about the rain.
+  - [ ] The 1F worker's new line and the little boy's line read well.
+
 - [ ] **Route 119 wild Pokémon (water)** — in-game testing pending:
   - [ ] Surfing (Lv. 31–34): Floatzel and Bibarel most often, rarely Masquerain and Golduck; no Tentacool.
   - [ ] Rod level 1: Magikarp only. Rod level 2: Magikarp, Basculin Red-Striped and Corphish, rarely Feebas (Lv. 20–25). Rod level 3: also Basculin Blue-Striped and Crawdaunt, rarely Gyarados; never Carvanha, Sharpedo or Tentacool.
