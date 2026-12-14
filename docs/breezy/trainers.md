@@ -328,9 +328,9 @@ In story order:
 ### Rocky Canyon
 
 - Three trainers that spot the player (`TRAINER_ROYCE`, `TETSUO`,
-  `CORVIN`), none a required battle: the canyon is wide enough to walk
-  around them. Hiker Royce (x 21, y 46), Black Belt Tetsuo in the west
-  nook (x 5, y 31) and Bird Keeper Corvin near the exit (x 21, y 10).
+  `CORVIN`), all required battles: each one's line of sight covers the
+  only way north. Hiker Royce (x 21, y 46), Black Belt Tetsuo (x 13,
+  y 33) and Bird Keeper Corvin near the exit (x 21, y 10).
 - Levels 30–32, just above the Desert Passage. Royce and Tetsuo use
   canyon species (Onix, Pupitar, a Tyrogue evolution) and Hariyama from
   the Jagged Pass line; no Machoke, which Daisuke and Lenny already use.

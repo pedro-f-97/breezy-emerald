@@ -395,18 +395,17 @@ Psyducks.
   lower down; region map tiles 236–238), and it has no Fly point. The player walks along the bottom of a rocky canyon cut
   into a sand plateau that cannot be reached. It is entered in the south
   by a cave door at (10, 60) (warp 0, to the Desert Passage B1F mat). It
-  winds north, with a nook to the west (around (5, 31)) and one to the east
-  (around (25, 23)), and turns east at the top. A grass path through trees
-  leaves by the east edge at y 4–8. The side walls slope down in up to three
-  steps; the plateau has rock outcrops, boulders and pebbles, and the floor
-  has pebbles, one boulder and five small rocks, none of which closes the
-  way. The canyon floor uses metatiles with
+  winds north through narrow passages, with a small nook to the west
+  (around (9, 30)) and one to the east (around (27, 24)), to a second cave
+  door at the top, (21, 5), which has no warp yet. The walls and the
+  plateau are decorated with rocks (details not re-checked since the
+  2026-12-14 redraw). The canyon floor uses metatiles with
   `MB_CAVE`, so wild Pokémon can appear anywhere on it (`gameplay.md`).
   Wild Pokémon (land only, the same day and night, Lv. 28–30): Machoke and
   Tyrogue most often, then Onix and Rhyhorn; the Larvitar line is rare
   (10% together; Larvitar Lv. 28–29, Pupitar Lv. 30 in the two rarest
-  slots). Three trainers, none required (`trainers.md`). Still to do: the
-  connection to Route 119 (to be made when Route 119 is redone) and items.
+  slots). Three trainers, all required (`trainers.md`). Still to do: the
+  warp of the north door to Route 119 and items.
 - **Fiery Path**: the way between its two doors is closed in the
   corridor below the north door, so Route 112 (and Route 111) north and
   south are no longer linked through the cave. From north to south:

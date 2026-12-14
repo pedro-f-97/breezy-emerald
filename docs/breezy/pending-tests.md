@@ -264,7 +264,7 @@ fixed and retested.
   - [ ] Their lines read well; Marcus's and Oswald's post-battle lines mention a gorge towards Fortree City (the Rocky Canyon).
 
 - [ ] **Rocky Canyon trainers** — partly validated in the emulator (2026-12-14): Corvin spots the player, his intro fits the box and the battle starts with three Pokémon. Pending:
-  - [ ] Royce (x 21, y 46), Tetsuo (x 5, y 31) and Corvin (x 21, y 10) each spot the player in their line of sight, none blocks the way through the canyon, and they are not fought again after the win.
+  - [ ] Royce (x 21, y 46), Tetsuo (x 13, y 33) and Corvin (x 21, y 10) each spot the player in their line of sight, none can be walked around (all three are required), none blocks the way afterwards, and they are not fought again after the win.
   - [ ] Teams match the world viewer (Trainers mode); Corvin's Hawlucha speeds up (Unburden) once its Sitrus Berry is eaten.
   - [ ] Their intro, defeat and post-battle lines read well.
 
