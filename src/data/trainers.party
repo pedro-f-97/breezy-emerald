@@ -11136,26 +11136,44 @@ Hasty Nature
 - Aerial Ace
 - Quick Attack
 
-=== TRAINER_BRENDAN_ROUTE_119_TREECKO ===
-Name: BRENDAN
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
+=== TRAINER_GRETA_FORTREE ===
+Name: GRETA
+Class: Arena Tycoon
+Pic: Arena Tycoon Greta
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Heracross
+Level: 38
+Ability: Guts
+Nature: Adamant
+IVs: 12 HP / 17 Atk / 8 Def / 5 SpA / 7 SpD / 15 Spe
+- Brick Break
+- Pin Missile
+- Horn Attack
+- Aerial Ace
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Umbreon
+Level: 38
+Ability: Inner Focus
+Nature: Careful
+IVs: 17 HP / 9 Atk / 15 Def / 6 SpA / 16 SpD / 8 Spe
+- Assurance
+- Snarl
+- Confuse Ray
+- Moonlight
 
-Combusken
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gengar @ Oran Berry
+Level: 39
+Ability: Cursed Body
+Nature: Modest
+IVs: 10 HP / 5 Atk / 8 Def / 18 SpA / 9 SpD / 16 Spe
+- Hex
+- Hypnosis
+- Night Shade
+- Sucker Punch
 
 === TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
 Name: BRENDAN

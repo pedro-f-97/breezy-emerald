@@ -2213,7 +2213,7 @@ static void PlayerHandleChoosePokemon(enum BattlerId battler)
 
     memcpy(gBattleStruct->battlerPartyOrders[battler], gBattlePartyCurrentOrder, sizeof(gBattlePartyCurrentOrder));
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA) && gBattleResources->bufferA[battler][1] != PARTY_ACTION_CANT_SWITCH
+    if (IsArenaStyleBattle() && gBattleResources->bufferA[battler][1] != PARTY_ACTION_CANT_SWITCH
         && gBattleResources->bufferA[battler][1] != PARTY_ACTION_CHOOSE_FAINTED_MON
         && gBattleResources->bufferA[battler][1] != PARTY_ACTION_SEND_MON_TO_BOX)
     {

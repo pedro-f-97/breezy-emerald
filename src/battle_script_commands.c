@@ -1466,7 +1466,7 @@ static void Cmd_cleareffectsonfaint(void)
     if (gBattleControllerExecFlags == 0)
     {
         enum BattlerId battler = GetBattlerForBattleScript(cmd->battler);
-        if (!HasAnyBattleFlags(BATTLE_TYPE_ARENA) || !IsBattlerAlive(battler))
+        if (!IsArenaStyleBattle() || !IsBattlerAlive(battler))
         {
             gBattleMons[battler].status1 = 0;
             BtlController_EmitSetMonData(battler, B_COMM_TO_CONTROLLER, REQUEST_STATUS_BATTLE, 0, sizeof(gBattleMons[battler].status1), &gBattleMons[battler].status1);
@@ -2005,7 +2005,7 @@ static u32 DoesPartyHaveBattleReadyMons(enum BattleTrainer trainer)
         if (!IsMonValidAndAliveForBattle(&mon))
             continue;
 
-        if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+        if (IsArenaStyleBattle())
         {
             if (trainer == B_TRAINER_PLAYER && gBattleStruct->arenaLostPlayerMons & (1u << i))
                 continue;
@@ -2834,13 +2834,13 @@ static void Cmd_switchinanim(void)
 
     gBattlescriptCurrInstr = cmd->nextInstr;
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+    if (IsArenaStyleBattle())
         BattleArena_InitPoints();
 }
 
 bool32 CanBattlerSwitch(enum BattlerId battler)
 {
-    return !HasAnyBattleFlags(BATTLE_TYPE_ARENA)
+    return !IsArenaStyleBattle()
         && !IsCommanderActive(battler)
         && HasBattlerViablePartyMonsForSwitch(battler);
 }
@@ -6931,6 +6931,17 @@ void BS_JumpIfMoreThanHalfHP(void)
         gBattlescriptCurrInstr = cmd->nextInstr;
 }
 
+// Breezy Emerald: see IsArenaStyleBattle
+void BS_JumpIfArenaStyleBattle(void)
+{
+    NATIVE_ARGS(const u8 *jumpInstr);
+
+    if (IsArenaStyleBattle())
+        gBattlescriptCurrInstr = cmd->jumpInstr;
+    else
+        gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
 bool32 CanBurnHitThaw(enum Move move)
 {
     u8 i;
@@ -8816,7 +8827,7 @@ void BS_EndTurnEvents(void)
 
     if (IsPalaceStyleBattle())
         BattleScriptCall(BattleScript_PalacePrintFlavorTextRet);
-    else if (HasAnyBattleFlags(BATTLE_TYPE_ARENA) && gBattleStruct->eventState.arenaTurn == 0)
+    else if (IsArenaStyleBattle() && gBattleStruct->eventState.arenaTurn == 0)
         BattleScriptCall(BattleScript_ArenaTurnBeginningRet);
 }
 

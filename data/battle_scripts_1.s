@@ -267,7 +267,7 @@ BattleScript_MoveSwitchPursuitEnd:
 	end
 
 BattleScript_MoveSwitchPursuitRet:
-	jumpifbattletype BATTLE_TYPE_ARENA, BattleScript_MoveSwitchEnd
+	jumpifarenastylebattle BattleScript_MoveSwitchEnd
 	jumpifcommanderactive BS_ATTACKER, BattleScript_MoveSwitchEnd
 	jumpifcantswitch SWITCH_IGNORE_ESCAPE_PREVENTION | BS_ATTACKER, BattleScript_MoveSwitchEnd
 	printstring STRINGID_PKMNWENTBACK
@@ -276,7 +276,7 @@ BattleScript_MoveSwitchPursuitRet:
 	return
 
 BattleScript_MoveSwitchRet::
-	jumpifbattletype BATTLE_TYPE_ARENA, BattleScript_MoveSwitchEnd
+	jumpifarenastylebattle BattleScript_MoveSwitchEnd
 	jumpifcommanderactive BS_ATTACKER, BattleScript_MoveSwitchEnd
 	jumpifcantswitch SWITCH_IGNORE_ESCAPE_PREVENTION | BS_ATTACKER, BattleScript_MoveSwitchEnd
 	printstring STRINGID_PKMNWENTBACK

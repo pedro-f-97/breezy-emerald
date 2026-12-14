@@ -910,6 +910,12 @@
 	.4byte \jumpInstr
 	.endm
 
+	@ Breezy Emerald: jumps in the Battle Arena and in Arena-style trainer battles
+	.macro jumpifarenastylebattle jumpInstr:req
+	callnative BS_JumpIfArenaStyleBattle
+	.4byte \jumpInstr
+	.endm
+
 	.macro itemrestorehp jumpInstr:req, restoreBattlerInstr:req
 	callnative BS_ItemRestoreHP
 	.4byte \jumpInstr

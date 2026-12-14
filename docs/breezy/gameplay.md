@@ -67,6 +67,15 @@ Systems written or changed for the project, with their main code.
   `FLAG_TEMP_10`) set by a script right before a trainer battle makes
   `IsPalaceStyleBattle()` true: Nature-based move choice without the other
   Battle Frontier rules. Trainer battles only.
+- **Battle Arena style battles**: `FLAG_ARENA_STYLE_BATTLE` (alias of
+  `FLAG_TEMP_F`) set by a script right before a trainer battle makes
+  `IsArenaStyleBattle()` true (`src/battle_main.c`): one-on-one in the
+  chosen order, no switching (moves, items and abilities that switch
+  fail), and the referee's judgment after three turns (Mind, Skill,
+  Body; the loser faints). The other Battle Frontier rules (no
+  experience, Frontier trainer data, Frontier battle end) are not
+  applied. Every former `BATTLE_TYPE_ARENA` check uses the helper; in
+  battle scripts, `jumpifarenastylebattle`. Trainer battles only.
 - **Early rival battles**: only `RIVAL_BATTLE_TUTORIAL` exactly marks the
   tutorial battle (`BattleSetup_StartTrainerBattle`, `src/battle_setup.c`).
 - **Day/night tint in battles**: `TimeMixBattleBgPalette()`,
@@ -239,5 +248,6 @@ version 1.18.1.
   `FLAG_FOLLOWERS_DISABLED` (0x39) use spare space.
 - **Reused flags and vars**: `FLAG_FOLLOWERS_DISABLED` 0x39 (story scenes
   that need no follower; unused so far), `FLAG_BIKE_ACRO_MODE` 0x3A,
-  `FLAG_PALACE_STYLE_BATTLE` = `FLAG_TEMP_10`, and the DexNav's
+  `FLAG_PALACE_STYLE_BATTLE` = `FLAG_TEMP_10`, `FLAG_ARENA_STYLE_BATTLE` =
+  `FLAG_TEMP_F`, and the DexNav's
   `FLAG_UNUSED_0x881`, `0x863`, `0x883`, `VAR_UNUSED_0x40FE`, `0x40FF`.

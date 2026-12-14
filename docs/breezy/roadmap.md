@@ -36,6 +36,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Type Icons in Battle | Implemented – Untested | `B_SHOW_TYPES = SHOW_TYPES_SEEN` (`gameplay.md`) |
 | Day/Night Tint in Battles | Implemented – Validated | Ported from Kasen's `battle-dns` (`gameplay.md`) |
 | Battle Palace Style Battles | Implemented – Validated | Scripted battles where Pokémon pick moves by Nature (`gameplay.md`) |
+| Battle Arena Style Battles | Implemented – Untested | Scripted one-on-one battles with the referee's judgment after three turns (`gameplay.md`) |
 | AI Use of Stat-Lowering Moves | Implemented – Untested | No bonus once the stat is already lowered (`gameplay.md`) |
 | Trainer AI Levels | Implemented – Untested | Four AI levels by trainer role (`trainers.md`, "Global Trainer Rules") |
 
@@ -331,8 +332,9 @@ Briney's Cottage).
    of named trainers, visitors from Kanto), e.g. blocking the next Gym until
    the challenge is done; at the end he invites the player to the Battle
    Frontier. Done: Tucker's Battle Dome challenge in Rustboro City and
-   Spenser's Battle Palace challenge after Norman's Gym. Planned: a
-   challenge after the Fortree Gym.
+   Spenser's Battle Palace challenge after Norman's Gym, and Greta's
+   Battle Arena challenge after the Fortree Gym (Implemented –
+   Untested).
 2. **Teams Aqua and Magma** become more threatening: fewer repeated
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use

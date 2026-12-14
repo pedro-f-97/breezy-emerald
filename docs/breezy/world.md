@@ -457,6 +457,19 @@ Psyducks.
   the Gym past the invisible Kecleon, and flies away
   (`VAR_FORTREE_STEVEN_STATE`, 0 = waiting, 1 = done). The Gym's Kecleon
   at (25, 8) is unchanged.
+- **Scott's Battle Arena challenge** (Fortree City): after Winona's Gym,
+  Scott (1, 8) and Greta, the Arena Tycoon (1, 9), block the west exit to
+  Route 119 (`FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA`, cleared when Winona is
+  beaten). Stepping on x 3, y 7–11 brings the player in front of them;
+  the first time, Greta explains the Arena rules. One battle against
+  Greta (`TRAINER_GRETA_FORTREE`) with three chosen Pokémon, Battle Arena
+  style: one-on-one in the chosen order, no switching, and a judgment
+  after three turns. A loss (or a draw) heals the party without a
+  whiteout and can be retried. Reward: TM86 Grass Knot; Scott's counter
+  (`VAR_SCOTT_STATE`) goes up by one. `VAR_FORTREE_STEVEN_STATE`: 2 =
+  waiting, 3 = rules explained, 4 = done. Scott's PokéNav call after the
+  Fortree Gym was removed (`FLAG_SCOTT_CALL_FORTREE_GYM` is no longer
+  set).
 - **Route 120**: Steven no longer waits on the bridge
   (`FLAG_HIDE_ROUTE_120_STEVEN` is set in Fortree City), so there is no
   battle with the bridge Kecleon; the bridge is clear once the player has

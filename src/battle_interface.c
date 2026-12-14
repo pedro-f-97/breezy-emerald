@@ -1447,7 +1447,7 @@ u8 CreatePartyStatusSummarySprites(enum BattlerId battler, struct HpAndStatus *p
                     // fainted mon
                     gSprites[ballIconSpritesIds[i]].oam.tileNum += 3;
                 }
-                else if (HasAnyBattleFlags(BATTLE_TYPE_ARENA) && gBattleStruct->arenaLostPlayerMons & (1u << j))
+                else if (IsArenaStyleBattle() && gBattleStruct->arenaLostPlayerMons & (1u << j))
                 {
                     // fainted arena mon
                     gSprites[ballIconSpritesIds[i]].oam.tileNum += 3;
@@ -1503,7 +1503,7 @@ u8 CreatePartyStatusSummarySprites(enum BattlerId battler, struct HpAndStatus *p
                      // fainted mon
                     gSprites[ballIconSpritesIds[PARTY_SIZE - 1 - var]].oam.tileNum += 3;
                 }
-                else if (HasAnyBattleFlags(BATTLE_TYPE_ARENA) && gBattleStruct->arenaLostOpponentMons & (1u << j))
+                else if (IsArenaStyleBattle() && gBattleStruct->arenaLostOpponentMons & (1u << j))
                 {
                      // fainted arena mon
                     gSprites[ballIconSpritesIds[PARTY_SIZE - 1 - var]].oam.tileNum += 3;

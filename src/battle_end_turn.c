@@ -1527,7 +1527,7 @@ static bool32 HandleEndTurnArenaTurnEnd(struct BattleCalcValues *cv, enum Battle
 {
     gBattleStruct->eventState.endTurn++;
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA)
+    if (IsArenaStyleBattle()
      && gBattleStruct->eventState.arenaTurn == 2
      && IsBattlerAlive(GetBattlerAtPosition(B_POSITION_PLAYER_LEFT)) && IsBattlerAlive(GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT)))
     {

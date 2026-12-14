@@ -44,8 +44,9 @@ FortreeCity_Gym_EventScript_WinonaDefeated::
 	closemessage
 	delay 30
 	setflag FLAG_ENABLE_WINONA_MATCH_CALL
-	setvar VAR_SCOTT_FORTREE_CALL_STEP_COUNTER, 0
-	setflag FLAG_SCOTT_CALL_FORTREE_GYM
+	@ Breezy Emerald: Scott waits at the west exit with Greta instead of calling
+	clearflag FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA
+	setvar VAR_FORTREE_STEVEN_STATE, 2
 	release
 	end
 

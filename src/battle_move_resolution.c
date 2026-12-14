@@ -5400,7 +5400,7 @@ static bool32 TryRedCard(enum BattlerId battlerAtk, enum BattlerId redCardBattle
      || gBattleStruct->redCardActivated
      || !IsBattlerTurnDamaged(redCardBattler, EXCLUDING_SUBSTITUTES)
      || moveEffect == EFFECT_FUTURE_SIGHT
-     || HasAnyBattleFlags(BATTLE_TYPE_ARENA)
+     || IsArenaStyleBattle()
      || !HasBattlerViablePartyMonsForSwitch(battlerAtk))
         return FALSE;
 
@@ -6042,7 +6042,7 @@ static enum MoveEndResult MoveEndClearBits(struct BattleCalcValues *cv)
     if (cv->move == MOVE_STRUGGLE)
         IncrementGameStat(GAME_STAT_USED_STRUGGLE);
 
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+    if (IsArenaStyleBattle())
         BattleArena_AddSkillPoints(cv->battlerAtk);
 
     if (ShouldSetStompingTantrumTimer())

@@ -87,6 +87,9 @@ a new one. Details live in the other documents; history lives in git.
 - Scott's challenges in Rustboro City: a Battle Dome series against
   Tucker and a Battle Palace battle where the Pokémon choose their own
   moves.
+- Scott's Battle Arena challenge in Fortree City, after Winona: a
+  one-on-one battle against Greta, the Arena Tycoon, with the referee's
+  judgment after three turns. Reward: TM86 Grass Knot.
 
 ## Story and World
 

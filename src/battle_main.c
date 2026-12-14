@@ -3216,7 +3216,7 @@ static void DoBattleIntro(void)
                 break;
             }
 
-            if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+            if (IsArenaStyleBattle())
                 BattleArena_InitPoints();
         }
 
@@ -3581,7 +3581,7 @@ static void TryDoEventsBeforeFirstTurn(void)
         gBattleStruct->eventState.faintedAction = 0;
         gBattleStruct->eventState.endTurn = 0;
 
-        if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+        if (IsArenaStyleBattle())
         {
             StopCryAndClearCrySongs();
             BattleScriptExecute(BattleScript_ArenaTurnBeginning);
@@ -3970,7 +3970,7 @@ static void HandleTurnActionSelectionState(void)
                     break;
                 case B_ACTION_SWITCH:
                     gBattleStruct->battlerPartyIndexes[battler] = gBattlerPartyIndexes[battler];
-                    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA)
+                    if (IsArenaStyleBattle()
                         || gBattleStruct->battlerState[battler].commanderSpecies != SPECIES_NONE
                         || (!CanBattlerEscape(battler) && GetBattlerHoldEffect(battler) != HOLD_EFFECT_SHED_SHELL))
                     {
@@ -5829,6 +5829,16 @@ bool32 IsPalaceStyleBattle(void)
 {
     return HasAnyBattleFlags(BATTLE_TYPE_PALACE)
         || (IsTrainerBattle() && FlagGet(FLAG_PALACE_STYLE_BATTLE));
+}
+
+// Breezy Emerald: the Battle Arena rules (one-on-one in the chosen order, no
+// switching, judgment after three turns) are also used in normal trainer
+// battles while a script has set FLAG_ARENA_STYLE_BATTLE. As with the Palace
+// style, the other Battle Frontier rules are not applied.
+bool32 IsArenaStyleBattle(void)
+{
+    return HasAnyBattleFlags(BATTLE_TYPE_ARENA)
+        || (IsTrainerBattle() && FlagGet(FLAG_ARENA_STYLE_BATTLE));
 }
 
 s32 Factorial(s32 n)

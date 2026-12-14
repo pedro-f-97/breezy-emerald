@@ -130,6 +130,34 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "FortreeCity_EventScript_Steven",
       "flag": "FLAG_RECEIVED_DEVON_SCOPE"
+    },
+    {
+      "local_id": "LOCALID_FORTREE_SCOTT",
+      "graphics_id": "OBJ_EVENT_GFX_SCOTT",
+      "x": 1,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "FortreeCity_EventScript_Scott",
+      "flag": "FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA"
+    },
+    {
+      "local_id": "LOCALID_FORTREE_GRETA",
+      "graphics_id": "OBJ_EVENT_GFX_GRETA",
+      "x": 1,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "FortreeCity_EventScript_Greta",
+      "flag": "FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA"
     }
   ],
   "warp_events": [
@@ -233,6 +261,96 @@
       "var": "VAR_FORTREE_STEVEN_STATE",
       "var_value": "0",
       "script": "FortreeCity_EventScript_StevenTriggerRow10"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "2",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow7"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "2",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow8"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "2",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow9"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 10,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "2",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow10"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "2",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow11"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "3",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow7"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "3",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow8"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "3",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow9"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 10,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "3",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow10"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "3",
+      "script": "FortreeCity_EventScript_ScottArenaTriggerRow11"
     }
   ],
   "bg_events": [

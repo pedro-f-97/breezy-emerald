@@ -317,6 +317,16 @@ fixed and retested.
   - [ ] With the Devon Scope, the invisible Kecleon in front of the Gym can be revealed and the Gym reached.
   - [ ] On Route 120, Steven is not on the bridge and the bridge is clear.
 
+- [ ] **Fortree City: Scott's Battle Arena challenge** — partly validated in the emulator (2026-12-14), with a test build that set the state after Winona: from (3, 8), Scott and Greta notice the player, all lines fit the box, Scott heals the party and the party menu asks for three Pokémon; the battle shows the referee's opening line. A loss (all three Pokémon fainted): no whiteout, Scott encourages the player, "Yes" heals the party and goes straight back to the party menu, without the rules. In a test build where Greta only used Growl: the judgment after three turns (Mind, Skill, Body) made Greta's Pokémon faint, the battled Pokémon kept their experience, and after the win Greta's and Scott's lines fit, TM86 Grass Knot was received, both left and the west exit was free. Pending:
+  - [ ] Before Winona, Scott and Greta are not there and the west exit is free; after the Feather Badge, they wait at (1, 8) and (1, 9).
+  - [ ] From rows 7, 9, 10 and 11 of x 3, the player first walks to stand in front of Scott or Greta; "No" makes the player step back east; walking west again asks again without the rules. Talking to Scott or Greta runs the same script.
+  - [ ] Cancelling the party menu goes back to the "ready?" question with the full party; after the battle (win or loss) the party is back in full, in its usual order.
+  - [ ] No switching during the battle (the Pokémon option only shows the summary); Roar, U-turn, Red Card and Eject Button do not switch.
+  - [ ] A judgment lost by the player makes the player's Pokémon faint and the next one comes out; a draw on the last Pokémon counts as a loss (no whiteout, retry offered).
+  - [ ] Normal trainer battles afterwards are not Arena style.
+  - [ ] Scott no longer calls on the PokéNav after the Fortree Gym.
+  - [ ] Greta's team matches the world viewer (Trainers mode).
+
 - [ ] **Route 119: third invisible Kecleon** — partly validated in the emulator (2026-12-14): at (4, 3) it blocks the player and, without the Devon Scope, shows "Something unseeable is in the way." Pending:
   - [ ] With the Devon Scope, it asks to use the Scope, appears and starts a wild battle with a Kecleon (Lv. 30).
   - [ ] After winning, catching or running, it is gone and does not come back.

@@ -103,7 +103,7 @@ it has seen, plus the guesses below.
 |---|---|---|
 | 1 | Route 102 and Route 104 trainers met before Petalburg Woods | Basic Trainer / HP Aware |
 | 2 | Every other trainer, Grunts and rematches included | Basic Trainer / Assumptions / HP Aware |
-| 3 | Gym Leaders, rivals (May, Brendan, Wally, Steven), Aqua and Magma Admins and Leaders, Tucker in Scott's challenge | Level 2 + Smart Switching / Ace Pokemon / PP Stall Prevention / Randomize Switchin |
+| 3 | Gym Leaders, rivals (May, Brendan, Wally, Steven), Aqua and Magma Admins and Leaders, Tucker and Greta in Scott's challenges | Level 2 + Smart Switching / Ace Pokemon / PP Stall Prevention / Randomize Switchin |
 | 4 | Elite Four, Champion and the Frontier Brain entries | Level 3 + Know Opponent Party |
 
 Extra flags kept from vanilla: Risky (Winona) and Force Setup First Turn
@@ -171,6 +171,7 @@ In story order:
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
 | Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
 | Fortree Gym | Six optional trainers, then Winona | 31–33, 36–40 |
+| Scott's Battle Arena | Greta, three Pokémon | 38–39 |
 | Route 119 | Wally, required, five Pokémon | 37–39 |
 | Route 119 | Seventeen route trainers, north (Fortree City) to south | 35–38 |
 
@@ -350,6 +351,13 @@ In story order:
   Hawlucha 37, Staraptor 38, Talonflame 38 and her ace Altaria 40 @
   Leftovers. No Gligar or Gliscor. Her rematches (`WINONA_2`–`WINONA_5`)
   are still vanilla.
+- Scott's Battle Arena challenge (west exit, after Winona): Greta
+  (`TRAINER_GRETA_FORTREE`, reuses the unused
+  `TRAINER_BRENDAN_ROUTE_119_TREECKO` entry, AI level 3) uses her
+  Frontier lines at their original levels, without EVs: Heracross 38,
+  Umbreon 38 and Gengar 39 @ Oran Berry. Required; a loss does not white
+  out and can be retried. The Frontier entry `TRAINER_GRETA` is
+  unchanged.
 
 ### Route 119
 

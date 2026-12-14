@@ -1326,7 +1326,7 @@ static bool32 CanBattlerConsiderSwitch(enum BattlerId battler)
         return FALSE;
     if (gBattleStruct->battlerState[battler].commanderSpecies)
         return FALSE;
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+    if (IsArenaStyleBattle())
         return FALSE;
     return TRUE;
 }
@@ -2647,7 +2647,7 @@ enum PartySlot GetMostSuitableMonToSwitchInto(enum BattlerId battler, enum Switc
 
     if (gBattleStruct->monToSwitchIntoId[battler] != PARTY_SLOT_NONE)
         return gBattleStruct->monToSwitchIntoId[battler];
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+    if (IsArenaStyleBattle())
         return (enum PartySlot)(gBattlerPartyIndexes[battler] + 1);
 
     opposingBattler = GetActiveBattlerIds(battler, &battlerIn1, &battlerIn2);

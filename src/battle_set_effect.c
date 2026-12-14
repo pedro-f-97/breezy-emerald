@@ -2367,7 +2367,7 @@ static void HandleSetEffectSubstitute(struct BattleCalcValues *cv, struct SetEff
 
 static void HandleSetEffectShedTail(struct BattleCalcValues *cv, struct SetEffect *se)
 {
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA)
+    if (IsArenaStyleBattle()
      || gBattleStruct->battlerState[se->effectBattler].commanderSpecies != SPECIES_NONE
      || gBattleMons[se->effectBattler].volatiles.semiInvulnerable == STATE_COMMANDER
      || !CanBattlerSwitch(se->effectBattler))
@@ -3626,7 +3626,7 @@ static void HandleSetEffectStickyWeb(struct BattleCalcValues *cv, struct SetEffe
 
 static bool32 DoesRoarFail(enum BattlerId battlerAtk, enum BattlerId effectBattler)
 {
-    if (HasAnyBattleFlags(BATTLE_TYPE_ARENA))
+    if (IsArenaStyleBattle())
         return TRUE;
 
     if (IsWildDoubleBattle()

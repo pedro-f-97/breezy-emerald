@@ -284,3 +284,218 @@ FortreeCity_Text_StevenGoodbye:
 	.string "STEVEN: Good luck against WINONA.\p"
 	.string "I'm sure we'll meet again\n"
 	.string "somewhere.$"
+
+@ Breezy Emerald: Scott's Battle Arena challenge. After Winona's Gym, Scott
+@ and Greta wait at the west exit (VAR_FORTREE_STEVEN_STATE 2, or 3 once the
+@ rules have been explained) and the column 3 triggers keep the player from
+@ going west to Route 119 until Greta has been beaten once. The player chooses
+@ three Pokémon; they fight one-on-one in the chosen order, without switching,
+@ and a match still going after three turns is judged (FLAG_ARENA_STYLE_BATTLE).
+@ A loss, or a draw, does not white out: the party is healed and the battle can
+@ be retried. VAR_FORTREE_STEVEN_STATE becomes 4 when Greta is beaten.
+FortreeCity_EventScript_ScottArenaTriggerRow7::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkDown
+	waitmovement 0
+	goto FortreeCity_EventScript_ScottArenaApproach
+	end
+
+FortreeCity_EventScript_ScottArenaTriggerRow8::
+FortreeCity_EventScript_ScottArenaTriggerRow9::
+	lockall
+	goto FortreeCity_EventScript_ScottArenaApproach
+	end
+
+FortreeCity_EventScript_ScottArenaTriggerRow10::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp
+	waitmovement 0
+	goto FortreeCity_EventScript_ScottArenaApproach
+	end
+
+FortreeCity_EventScript_ScottArenaTriggerRow11::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp
+	waitmovement 0
+	goto FortreeCity_EventScript_ScottArenaApproach
+	end
+
+@ The player stands at (2, 8) or (2, 9), facing Scott or Greta
+FortreeCity_EventScript_ScottArenaApproach::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkLeft
+	waitmovement 0
+	setvar VAR_TEMP_2, TRUE
+	goto FortreeCity_EventScript_ScottArena
+	end
+
+FortreeCity_EventScript_Scott::
+FortreeCity_EventScript_Greta::
+	lockall
+	setvar VAR_TEMP_2, FALSE
+	goto FortreeCity_EventScript_ScottArena
+	end
+
+FortreeCity_EventScript_ScottArena::
+	goto_if_eq VAR_FORTREE_STEVEN_STATE, 3, FortreeCity_EventScript_ScottArenaAskReady
+	playse SE_PIN
+	applymovement LOCALID_FORTREE_SCOTT, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_FORTREE_SCOTT, Common_Movement_Delay48
+	waitmovement 0
+	msgbox FortreeCity_Text_ScottArenaIntro, MSGBOX_DEFAULT
+	msgbox FortreeCity_Text_GretaIntro, MSGBOX_DEFAULT
+	msgbox FortreeCity_Text_GretaExplainArena, MSGBOX_DEFAULT
+	msgbox FortreeCity_Text_ScottExplainArena, MSGBOX_DEFAULT
+	setvar VAR_FORTREE_STEVEN_STATE, 3
+FortreeCity_EventScript_ScottArenaAskReady::
+	msgbox FortreeCity_Text_ScottReadyForGreta, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FortreeCity_EventScript_ScottArenaNotReady
+	goto FortreeCity_EventScript_ScottArenaBattle
+	end
+
+@ After a trigger, the player steps back into the city, off the trigger column
+FortreeCity_EventScript_ScottArenaNotReady::
+	msgbox FortreeCity_Text_ScottTakeYourTime, MSGBOX_DEFAULT
+	closemessage
+	goto_if_eq VAR_TEMP_2, FALSE, FortreeCity_EventScript_ScottArenaRelease
+	applymovement LOCALID_PLAYER, FortreeCity_Movement_PlayerStepBack
+	waitmovement 0
+FortreeCity_EventScript_ScottArenaRelease::
+	releaseall
+	end
+
+FortreeCity_EventScript_ScottArenaBattle::
+	msgbox FortreeCity_Text_ScottLetMeHeal, MSGBOX_DEFAULT
+	call Common_EventScript_OutOfCenterPartyHeal
+	closemessage
+	fadescreen FADE_TO_BLACK
+	choosepartyforbattle 3
+	goto_if_eq VAR_RESULT, 0, FortreeCity_EventScript_ScottArenaCancelled
+	call RustboroCity_EventScript_ScottChallengeReduceParty
+	setflag FLAG_ARENA_STYLE_BATTLE
+	cleartrainerflag TRAINER_GRETA_FORTREE
+	trainerbattle_earlyrival TRAINER_GRETA_FORTREE, RIVAL_BATTLE_HEAL_AFTER, FortreeCity_Text_GretaDefeat, FortreeCity_Text_GretaVictory
+	clearflag FLAG_ARENA_STYLE_BATTLE
+	copyvar VAR_TEMP_1, VAR_RESULT
+	setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SAVE_PARTY
+	special CallFrontierUtilFunc
+	special LoadPlayerParty
+	callnative ClearSelectedPartyOrder
+	goto_if_eq VAR_TEMP_1, TRUE, FortreeCity_EventScript_ScottArenaLost
+	goto FortreeCity_EventScript_ScottArenaReward
+	end
+
+FortreeCity_EventScript_ScottArenaCancelled::
+	msgbox FortreeCity_Text_ScottChangedYourMind, MSGBOX_DEFAULT
+	goto FortreeCity_EventScript_ScottArenaAskReady
+	end
+
+FortreeCity_EventScript_ScottArenaLost::
+	msgbox FortreeCity_Text_ScottArenaEncouragement, MSGBOX_DEFAULT
+	msgbox FortreeCity_Text_ScottTryAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FortreeCity_EventScript_ScottArenaNotReady
+	goto FortreeCity_EventScript_ScottArenaBattle
+	end
+
+FortreeCity_EventScript_ScottArenaReward::
+	msgbox FortreeCity_Text_GretaWon, MSGBOX_DEFAULT
+	msgbox FortreeCity_Text_ScottArenaPrize, MSGBOX_DEFAULT
+	giveitem ITEM_TM_GRASS_KNOT
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox FortreeCity_Text_ScottExplainGrassKnot, MSGBOX_DEFAULT
+	closemessage
+	fadescreenswapbuffers FADE_TO_BLACK
+	removeobject LOCALID_FORTREE_SCOTT
+	removeobject LOCALID_FORTREE_GRETA
+	setflag FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA
+	setvar VAR_FORTREE_STEVEN_STATE, 4
+	addvar VAR_SCOTT_STATE, 1
+	fadescreenswapbuffers FADE_FROM_BLACK
+	releaseall
+	end
+
+FortreeCity_Movement_PlayerStepBack:
+	walk_right
+	walk_right
+	step_end
+
+FortreeCity_Text_ScottArenaIntro:
+	.string "SCOTT: Hey, {PLAYER}{KUN}! I heard you\n"
+	.string "beat WINONA. Way to go!\p"
+	.string "I brought another friend from the\n"
+	.string "BATTLE FRONTIER to meet you.\p"
+	.string "This is GRETA, the ARENA TYCOON!$"
+
+FortreeCity_Text_GretaIntro:
+	.string "GRETA: Heheh! So you're the TRAINER\n"
+	.string "SCOTT won't stop talking about!\p"
+	.string "Let's see if you've got real guts!$"
+
+FortreeCity_Text_GretaExplainArena:
+	.string "GRETA: In the BATTLE ARENA, your\n"
+	.string "POKéMON fight one-on-one, in the\l"
+	.string "order you pick. No switching!\p"
+	.string "If neither POKéMON faints within\n"
+	.string "three turns, I judge the match.\p"
+	.string "MIND for attacking, SKILL for landing\n"
+	.string "hits, BODY for HP left.\p"
+	.string "The loser of the judgment faints!$"
+
+FortreeCity_Text_ScottExplainArena:
+	.string "SCOTT: Choose three of your POKéMON\n"
+	.string "and the order they go out in.\p"
+	.string "Win, and there's a prize for you.\p"
+	.string "Sorry, but the road west stays\n"
+	.string "closed until then!$"
+
+FortreeCity_Text_ScottReadyForGreta:
+	.string "SCOTT: So, are you ready to take on\n"
+	.string "GRETA?$"
+
+FortreeCity_Text_ScottTakeYourTime:
+	.string "SCOTT: Sure, take your time!\p"
+	.string "Get your POKéMON ready and come back\n"
+	.string "when you're set.$"
+
+FortreeCity_Text_ScottLetMeHeal:
+	.string "SCOTT: First, let me restore your\n"
+	.string "POKéMON.$"
+
+FortreeCity_Text_ScottChangedYourMind:
+	.string "SCOTT: Changed your mind?\n"
+	.string "No problem.$"
+
+FortreeCity_Text_GretaDefeat:
+	.string "Whoa! You've got guts AND brains!$"
+
+FortreeCity_Text_GretaVictory:
+	.string "Heheh! Not enough guts this time!$"
+
+FortreeCity_Text_ScottArenaEncouragement:
+	.string "SCOTT: Don't let it get you down!\n"
+	.string "Every turn counts in the ARENA.\p"
+	.string "Keep attacking, land your hits and\n"
+	.string "watch your HP.\p"
+	.string "Choose your three, and their order,\n"
+	.string "carefully. You can do this!$"
+
+FortreeCity_Text_ScottTryAgain:
+	.string "SCOTT: Want to try that battle\n"
+	.string "again right now?$"
+
+FortreeCity_Text_GretaWon:
+	.string "GRETA: Heheh! That was a hot battle!\p"
+	.string "Come to my BATTLE ARENA one day.\n"
+	.string "I'll be waiting!$"
+
+FortreeCity_Text_ScottArenaPrize:
+	.string "SCOTT: That was great! Here's your\n"
+	.string "prize, as promised!$"
+
+FortreeCity_Text_ScottExplainGrassKnot:
+	.string "SCOTT: That's GRASS KNOT. The heavier\n"
+	.string "the target, the more it hurts.\p"
+	.string "Well, the road west is all yours.\n"
+	.string "See you around, {PLAYER}{KUN}!$"

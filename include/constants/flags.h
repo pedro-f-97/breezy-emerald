@@ -25,7 +25,7 @@
 #define FLAG_TEMP_C      (TEMP_FLAGS_START + 0xC)  // Unused Flag
 #define FLAG_TEMP_D      (TEMP_FLAGS_START + 0xD)  // Unused Flag
 #define FLAG_TEMP_E      (TEMP_FLAGS_START + 0xE)  // When set, follower Pokémon won't be spawned
-#define FLAG_TEMP_F      (TEMP_FLAGS_START + 0xF)  // Unused Flag
+#define FLAG_TEMP_F      (TEMP_FLAGS_START + 0xF)  // Breezy Emerald: FLAG_ARENA_STYLE_BATTLE
 #define FLAG_TEMP_10     (TEMP_FLAGS_START + 0x10) // Breezy Emerald: FLAG_PALACE_STYLE_BATTLE
 #define FLAG_TEMP_11     (TEMP_FLAGS_START + 0x11)
 #define FLAG_TEMP_12     (TEMP_FLAGS_START + 0x12)
@@ -48,6 +48,11 @@
 // Battle Palace move selection (each Pokémon picks its own move by Nature).
 // Temporary, so it is cleared on every warp even if a script fails to clear it.
 #define FLAG_PALACE_STYLE_BATTLE FLAG_TEMP_10
+
+// Breezy Emerald: set by a script right before a trainer battle to use the
+// Battle Arena rules (one-on-one, no switching, judgment after three turns).
+// Temporary, so it is cleared on every warp even if a script fails to clear it.
+#define FLAG_ARENA_STYLE_BATTLE FLAG_TEMP_F
 #define NUM_TEMP_FLAGS   (TEMP_FLAGS_END - TEMP_FLAGS_START + 1)
 
 #if IS_FRLG
@@ -86,7 +91,7 @@
 #define FLAG_PETALBURG_NPC_TRADE_COMPLETED    0x3B // Breezy Emerald: Tauros for Miltank trade done in Petalburg City (was FLAG_UNUSED_0x03B)
 #define FLAG_HIDE_ROUTE_114_WALLY    0x3C // Breezy Emerald: Wally at the Route 114 exit of Meteor Falls (was FLAG_UNUSED_0x03C)
 #define FLAG_HIDE_ROUTE_119_KECLEON_3    0x3D // Breezy Emerald: third invisible Kecleon on Route 119 (was FLAG_UNUSED_0x03D)
-#define FLAG_UNUSED_0x03E    0x3E // Unused Flag
+#define FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA    0x3E // Breezy Emerald: Scott and Greta at the Fortree City west exit (was FLAG_UNUSED_0x03E)
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag
 #define FLAG_UNUSED_0x041    0x41 // Unused Flag
