@@ -256,6 +256,11 @@ fixed and retested.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
 
+- [ ] **Desert Passage trainers** — partly validated in the emulator (2026-12-14): Arlo and Oswald spot the player, the texts fit the box and the battles open with Nosepass 29 and Sandslash 30. Pending:
+  - [ ] Arlo (1F, x 11, y 8) and Leon (1F, x 28, y 21), Marcus (B1F, x 13, y 6) and Oswald (B1F, x 14, y 23) each spot the player on their row, block no path afterwards and are not fought again after the win.
+  - [ ] Teams match the world viewer (Trainers mode): Nosepass 29 and Graveler 30; Marowak 29 and Golbat 30; Swoobat 30 @ Sitrus Berry and Dugtrio 30; Sandslash 30, Crobat 31 and Gabite 31 @ Sitrus Berry.
+  - [ ] Their lines read well; Marcus's and Oswald's post-battle lines mention a gorge towards Fortree City (the exit does not exist yet).
+
 - [ ] **Desert Passage wild Pokémon** — partly validated in the emulator (2026-12-14): B1F gives wild encounters (a Cubone Lv. 27). Pending:
   - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
   - [ ] B1F (Lv. 26–28): Dugtrio and Skorupi most often, then Woobat, Cubone and Sandslash, rarely Marowak (Lv. 28) and Gabite; never Gible, Garchomp or Swoobat.

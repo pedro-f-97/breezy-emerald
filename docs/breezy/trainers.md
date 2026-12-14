@@ -167,6 +167,7 @@ In story order:
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
 | Route 111 (grass south of the desert) | Two route trainers | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
+| Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
 
 ## Notes by Area
 
@@ -289,3 +290,16 @@ In story order:
 - The eight desert trainers are reworked, at 29–31: two Pokémon each (Beau
   three), with the strongest, Branden's Skarmory (Lv. 31), at the south
   end. Dusty's rematches (`DUSTY_2`–`DUSTY_5`) are still vanilla.
+
+### Desert Passage
+
+- Four trainers that spot the player (`TRAINER_ARLO`, `LEON`, `MARCUS`,
+  `OSWALD`), none a required battle: Hiker Arlo
+  (x 11, y 8) and Ruin Maniac Leon (x 28, y 21) on 1F, Pokémaniac Marcus
+  (x 13, y 6) and Expert Oswald (x 14, y 23) on B1F.
+- Oswald, the last, has three Pokémon (Sandslash, Crobat, Gabite) and uses
+  two TMs on his Sandslash (Swords Dance, Rock Tomb); Marcus and Oswald
+  are the optimized ones.
+- Arlo and Leon have plain classic lines; Marcus and Oswald mention a
+  gorge that leads to the north of Route 119 and Fortree City (the exit
+  on B1F does not exist yet).

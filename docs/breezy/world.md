@@ -370,9 +370,10 @@ Psyducks.
   and `MAP_DESERT_PASSAGE_B1F`, Cave tileset, 32×26 each), entered by a cave
   door in the north-west cliff of the Desert at (5, 2), open from the start.
   1F has the entrance mat at (5, 23) and a ladder down at (28, 4) to B1F
-  (ladder up at (27, 4)). It has its own wild Pokémon (`pokemon.md`); its four
-  trainers, items and a second exit on B1F come later (the map name popup
-  still says DESERT).
+  (ladder up at (27, 4)). It has its own wild Pokémon (`pokemon.md`) and four
+  trainers (`trainers.md`); its items and a second exit on B1F, leading
+  through a gorge to the north of Route 119 and Fortree City, come later
+  (the map name popup still says DESERT).
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the

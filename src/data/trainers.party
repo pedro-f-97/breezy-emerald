@@ -19890,3 +19890,129 @@ Adamant Nature
 - Assurance
 - Fury Swipes
 - Focus Energy
+
+=== TRAINER_ARLO ===
+Name: ARLO
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Nosepass
+Level: 29
+IVs: 7 HP / 2 Atk / 4 Def / 3 SpA / 8 SpD / 4 Spe
+Ability: Sturdy
+Impish Nature
+- Rock Slide
+- Power Gem
+- Spark
+- Harden
+
+Graveler
+Level: 30
+IVs: 7 HP / 5 Atk / 6 Def / 3 SpA / 11 SpD / 5 Spe
+Ability: Sturdy
+Adamant Nature
+- Bulldoze
+- Smack Down
+- Stealth Rock
+- Rollout
+
+=== TRAINER_LEON ===
+Name: LEON
+Class: Ruin Maniac
+Pic: Ruin Maniac
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Marowak
+Level: 29
+IVs: 3 HP / 7 Atk / 10 Def / 3 SpA / 7 SpD / 0 Spe
+Ability: Rock Head
+Adamant Nature
+- Stomping Tantrum
+- Retaliate
+- Headbutt
+- Fling
+
+Golbat
+Level: 30
+IVs: 5 HP / 6 Atk / 5 Def / 7 SpA / 3 SpD / 5 Spe
+Ability: Inner Focus
+Jolly Nature
+- Air Cutter
+- Poison Fang
+- Mean Look
+- Supersonic
+
+=== TRAINER_MARCUS ===
+Name: MARCUS
+Class: Pokemaniac
+Pic: Pokemaniac
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Swoobat @ Sitrus Berry
+Level: 30
+IVs: 12 HP / 5 Atk / 3 Def / 6 SpA / 3 SpD / 3 Spe
+Ability: Unaware
+Timid Nature
+- Air Cutter
+- Assurance
+- Amnesia
+- Confusion
+
+Dugtrio
+Level: 30
+IVs: 4 HP / 14 Atk / 6 Def / 1 SpA / 9 SpD / 3 Spe
+Ability: Arena Trap
+Jolly Nature
+- Sand Tomb
+- Night Slash
+- Sucker Punch
+- Slash
+
+=== TRAINER_OSWALD ===
+Name: OSWALD
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Sandslash
+Level: 30
+IVs: 5 HP / 7 Atk / 14 Def / 4 SpA / 6 SpD / 5 Spe
+Ability: Sand Veil
+Adamant Nature
+- Swords Dance
+- Crush Claw
+- Bulldoze
+- Rock Tomb
+
+Crobat
+Level: 31
+IVs: 14 HP / 5 Atk / 9 Def / 1 SpA / 1 SpD / 2 Spe
+Ability: Inner Focus
+Jolly Nature
+- Cross Poison
+- Air Cutter
+- Tailwind
+- Mean Look
+
+Gabite @ Sitrus Berry
+Level: 31
+IVs: 5 HP / 3 Atk / 1 Def / 3 SpA / 4 SpD / 14 Spe
+Ability: Sand Veil
+Jolly Nature
+- Dragon Breath
+- Bulldoze
+- Bite
+- Sand Tomb
