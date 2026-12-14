@@ -338,6 +338,9 @@ Psyducks.
   no sandstorm triggers. Dusty's rematch is registered on the Desert.
   The Mirage Tower's hidden version is `LAYOUT_DESERT_NO_MIRAGE_TOWER`;
   Route 111 no longer swaps layouts (its old no-tower copy was removed).
+  Five Rock Smash rocks on the sand, never blocking a path: (6, 11),
+  (19, 8), (12, 13), (26, 44) and (22, 58) (`FLAG_TEMP_11`–`15`); they give
+  Shuckle (`pokemon.md`).
 - **Route 111 desert entrances**: two openings on the east edge, north
   (x 39, y 39–41) and south (x 39, y 57–58, blocked by Rock Smash rocks
   at (39, 57) and (38, 58), with a third at (38, 60)). Stepping on an opening without the Go-Goggles

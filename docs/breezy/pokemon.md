@@ -77,7 +77,9 @@ Early surfing: Lv. 15–21.
 - **Desert** (grass, day and night alike): Sandile and Trapinch (20% each,
   Lv. 26), Hippopotas (20%, Lv. 26 and 28), Maractus and Cacnea (15%
   each, Lv. 27–28), and rarely Stunfisk and Vullaby (5% each, Lv. 27–28).
-  No Sandshrew or Baltoy (Baltoy lives in the Mirage Tower).
+  No Sandshrew or Baltoy (Baltoy lives in the Mirage Tower). Rock Smash
+  (five rocks, `world.md`): only Shuckle (60% Lv. 26, 30% Lv. 27, 5%
+  Lv. 27, 4% and 1% Lv. 28).
 - **Desert Passage** (cave floor, day and night alike, Lv. 26–28): 1F has
   Woobat (30%), Skorupi (25%), Sandslash (21%), Cubone (15%) and Dugtrio
   (9%); B1F has Dugtrio (30%), Skorupi (25%), Woobat (14%), Cubone (10%),
