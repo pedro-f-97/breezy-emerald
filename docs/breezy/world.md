@@ -381,14 +381,17 @@ Psyducks.
   `FLAG_ITEM_DESERT_PASSAGE_*`): 1F Hyper Potion (3, 5), Escape Rope (1, 12)
   and Ether (22, 23); B1F Revive (1, 6), Full Heal (3, 23) and Soft Sand
   (29, 10). B1F has a second exit, a mat at (17, 24) (warp 1), leading to
-  the Desert Canyon (the map name popup still says DESERT).
+  the Rocky Canyon.
   - Open: Soft Sand is also given by the girl on Route 109
     (`Route109_EventScript_SoftSandGirl`); her gift is to be changed to
     another item (not decided yet).
-- **Desert Canyon (new, In Progress)**: `MAP_DESERT_CANYON`, a route-type map
+- **Rocky Canyon (new, In Progress)**: `MAP_DESERT_CANYON`, a route-type map
   (36×72, General + Fortree tilesets, `MAP_TYPE_ROUTE`, so it is tinted by
-  time of day; music `MUS_ROUTE110`, the Route 111 theme; map name popup
-  DESERT for now). The player walks along the bottom of a rocky canyon cut
+  time of day; music `MUS_ROUTE110`, the Route 111 theme). Its own region
+  map section `MAPSEC_ROCKY_CANYON`, named ROCKY CANYON (stone popup), takes
+  the three empty cells x 10, y 0–2 between the Desert and Route 119
+  (its top cell touches the northernmost Route 119 cell); the map
+  graphics are unchanged and it has no Fly point. The player walks along the bottom of a rocky canyon cut
   into a sand plateau that cannot be reached. It is entered in the south
   by a cave door at (10, 60) (warp 0, to the Desert Passage B1F mat). It
   winds north, with a nook to the west (around (5, 31)) and one to the east

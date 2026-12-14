@@ -309,7 +309,7 @@ closures, events, levels. Meteor Falls becomes
 the first Team Magma encounter, without Team Aqua: three Grunts and
 Tabitha's meteorite scene, then Steven receives the LETTER in a new Fossil
 Tunnel (both Implemented – Untested, `world.md`).
-The Desert Passage and the new Desert Canyon (In Progress, `world.md`) lead
+The Desert Passage and the new Rocky Canyon (In Progress, `world.md`) lead
 from the Desert towards the north of Route 119 and Fortree City; the
 canyon's connection waits for the Route 119 redesign.
 

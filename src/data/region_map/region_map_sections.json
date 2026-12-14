@@ -1646,6 +1646,14 @@
       "y": 2,
       "width": 1,
       "height": 3
+    },
+    {
+      "id": "MAPSEC_ROCKY_CANYON",
+      "name": "ROCKY CANYON",
+      "x": 10,
+      "y": 0,
+      "width": 1,
+      "height": 3
     }
   ]
 }

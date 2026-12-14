@@ -211,7 +211,7 @@ version 1.18.1.
 - **Side forest entrances** (Rustboro tileset): `0x35E`/`0x35F` side
   entrance (east/west arrow warp), `0x360` dark floor beyond it,
   `0x361`/`0x362` light exit (west/east arrow warp).
-- **Desert Canyon metatiles** (Fortree tileset, `0x318`–`0x325`): built
+- **Rocky Canyon metatiles** (Fortree tileset, `0x318`–`0x325`): built
   from General graphics. `0x31D` is the mountain ground `0x071` with
   `MB_CAVE`, and `0x322`/`0x31E` are the pebble grounds `0x076`/`0x077`
   with `MB_CAVE`; on these tiles land encounters happen without grass.

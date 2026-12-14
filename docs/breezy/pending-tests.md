@@ -276,7 +276,8 @@ fixed and retested.
   - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.
   - [ ] All six item balls can be reached and picked up once (1F: Hyper Potion, Escape Rope, Ether; B1F: Revive, Full Heal, Soft Sand), and none of them blocks a path or sits in a trainer's line of sight.
 
-- [ ] **Desert Canyon map** — partly validated in the emulator (2026-12-14): the B1F mat at (17, 24) leads to the canyon door at (10, 60), the canyon floor, walls and sand plateau look right, and the grass path reaches the east edge. Pending:
+- [ ] **Rocky Canyon map** (`MAP_DESERT_CANYON`) — partly validated in the emulator (2026-12-14): the B1F mat at (17, 24) leads to the canyon door at (10, 60), the canyon floor, walls and sand plateau look right, the grass path reaches the east edge, and on entering, the popup and the PokéNav map show ROCKY CANYON (player icon at x 10, between the Desert and Route 119). Pending:
+  - [ ] The Pokédex area screen and the DexNav show the canyon Pokémon on the ROCKY CANYON cells; a Pokémon caught there shows ROCKY CANYON as its met location; the Fly map cursor names the three cells (x 10, y 0–2) ROCKY CANYON and they are not a Fly point.
   - [ ] The whole canyon can be walked with no invisible walls or gaps; walls, the sand plateau and the trees cannot be entered; the boulder and the small rocks on the floor block only their own tiles.
   - [ ] Entering the door at (10, 60) returns to the B1F mat; the map is darker at night like other routes.
   - [ ] Wild Pokémon appear anywhere on the canyon floor (a wild Machoke Lv. 29 was met near the door in the emulator) but not on the grass path: Machoke and Tyrogue most often, then Onix and Rhyhorn (Lv. 28–30), rarely Larvitar (Lv. 28–29) and very rarely Pupitar (Lv. 30); the DexNav and the Pokédex area screen show them on the canyon.
