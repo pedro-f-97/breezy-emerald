@@ -58,6 +58,10 @@ Early surfing: Lv. 15–21.
 
 - **Forms**: Shellos is the West Sea form; Rattata and Meowth are the
   Kanto forms; wild Pumpkaboo is always the Average size.
+- **Petalburg Woods and Deep Petalburg Woods**: Kricketot (14%, Lv. 5–7)
+  lives in Petalburg Woods and Foongus (15% by day, Lv. 15–16, and 10% at
+  night, Lv. 13–16) in Deep Petalburg Woods; Kricketot evolves at Lv. 10
+  and Foongus at Lv. 39.
 - **Night only**: Phantump, Pumpkaboo and Carnivine (Deep Petalburg
   Woods), Misdreavus (Route 115), Lunatone (Meteor Falls, in place of
   Solrock), Murkrow (Route 114, in place of Yanma).

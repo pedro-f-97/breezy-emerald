@@ -22,12 +22,13 @@ fixed and retested.
   - [ ] Route 102: Lillipup, Mareep, Skiddo, Ponyta and rare Tauros (Lv. 4–5), the same at night; no Zigzagoon.
   - [ ] Route 103: Hoppip, Chatot, Slowpoke, Buizel and rare Psyduck (Lv. 2–4); no Lotad and no Farfetch'd.
   - [ ] Rustboro Pond grass: Surskit, Oddish, Ducklett and Emolga (Lv. 6–8); no Meowth and no Skitty.
-  - [ ] Petalburg Woods: Caterpie, Cherubi, Sewaddle, Foongus, Combee and Burmy (Plant Cloak), Lv. 5–7; no Wurmple, Silcoon or Cascoon.
+  - [ ] Petalburg Woods: Caterpie, Cherubi, Sewaddle, Kricketot, Combee and Burmy (Plant Cloak), Lv. 5–7; no Foongus, Wurmple, Silcoon or Cascoon.
   - [ ] Route 104 grass: Taillow, Pidgey, Wingull, Farfetch'd and Shellos (West Sea form), Lv. 4–6.
   - [ ] Route 116 grass is Lv. 7–9.
   - [ ] Route 104 beach: four breakable rocks (x 14 y 28, x 14 y 31, x 18 y 39, x 20 y 40) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22), come back after leaving the map, and block no path or trainer.
   - [ ] Route 115 beaches: four breakable rocks (x 14 y 48, x 17 y 52, x 10 y 63, x 8 y 69) can be smashed with Rock Smash (Dynamo Badge), can start a battle with Binacle (Lv. 18–22, day and night), come back after leaving the map, and block no path or trainer.
-  - [ ] Deep Petalburg Woods tall grass by day: Venipede, Spinarak, rare Beedrill and rare Tangela (Lv. 13–16).
+  - [ ] Deep Petalburg Woods tall grass by day: Venipede, Spinarak, Foongus (Lv. 15–16), rare Beedrill and rare Tangela (Lv. 13–16).
+  - [ ] Deep Petalburg Woods tall grass at night: Foongus (10%, Lv. 13–16) appears alongside Spinarak, Phantump, Venipede, Pumpkaboo and Carnivine.
   - [ ] Route 123: Breloom, Swablu and Kirlia (Lv. 25–28).
   - [ ] Route 119 grass also gives Wurmple, Silcoon and Cascoon (Lv. 25–26).
   - [ ] Route 121: Nuzleaf and Mightyena (Lv. 25–28), Mightyena more common at night.

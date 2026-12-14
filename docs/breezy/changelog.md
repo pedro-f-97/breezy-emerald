@@ -28,6 +28,7 @@ a new one. Details live in the other documents; history lives in git.
 - Wild encounters reworked across Hoenn: each evolution line in fewer
   places, new species from Generations I–VI, and day and night tables.
 - Rustboro City has tall grass with its own wild Pokémon.
+- Petalburg Woods has Kricketot; Foongus lives in Deep Petalburg Woods.
 - Desert Underpass: Woobat, Ditto, Zubat and Golbat around level 21–25.
 - Desert: Sandile, Trapinch, Hippopotas, Maractus, Cacnea, and rarely
   Stunfisk and Vullaby around level 26–28.
