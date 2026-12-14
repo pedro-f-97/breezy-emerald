@@ -832,13 +832,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandslash
-Level: 23
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-- Dig
+Sandslash @ Sitrus Berry
+Level: 30
+IVs: 13 HP / 10 Atk / 5 Def / 2 SpA / 5 SpD / 1 Spe
+Ability: Sand Veil
+Adamant Nature
+- Bulldoze
+- Crush Claw
+- Fury Swipes
+- Swift
+
+Dugtrio
+Level: 30
+IVs: 6 HP / 0 Atk / 4 Def / 11 SpA / 6 SpD / 0 Spe
+Ability: Arena Trap
+Jolly Nature
+- Night Slash
 - Slash
-- Sand Attack
-- Poison Sting
+- Sucker Punch
+- Bulldoze
 
 === TRAINER_CHIP ===
 Name: CHIP
@@ -4233,13 +4245,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 23
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Trapinch
+Level: 29
+IVs: 4 HP / 7 Atk / 7 Def / 6 SpA / 0 SpD / 9 Spe
+Ability: Hyper Cutter
+Brave Nature
+- Crunch
 - Dig
-- Sand Attack
-- Poison Sting
-- Slash
+- Sand Tomb
+- Mud-Slap
+
+Cacnea
+Level: 30
+IVs: 5 HP / 5 Atk / 11 Def / 6 SpA / 2 SpD / 4 Spe
+Ability: Sand Veil
+Naive Nature
+- Payback
+- Bullet Seed
+- Spikes
+- Growth
 
 === TRAINER_BEAU ===
 Name: BEAU
@@ -4251,28 +4275,34 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Baltoy
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rapid Spin
-- Mud Slap
-- Psybeam
+Level: 29
+IVs: 7 HP / 7 Atk / 0 Def / 5 SpA / 7 SpD / 2 Spe
+Ability: Levitate
+Calm Nature
+- Extrasensory
+- Ancient Power
 - Rock Tomb
+- Rapid Spin
 
-Sandshrew
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Sting
-- Sand Attack
-- Scratch
+Dwebble
+Level: 29
+IVs: 6 HP / 2 Atk / 6 Def / 2 SpA / 1 SpD / 12 Spe
+Ability: Sturdy
+Impish Nature
+- Rock Slide
+- Slash
+- Bug Bite
+- Smack Down
+
+Hippopotas
+Level: 30
+IVs: 4 HP / 4 Atk / 9 Def / 7 SpA / 9 SpD / 3 Spe
+Ability: Sand Force
+Relaxed Nature
+- Crunch
 - Dig
-
-Baltoy
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rapid Spin
-- Mud Slap
-- Psybeam
-- Rock Tomb
+- Take Down
+- Yawn
 
 === TRAINER_LARRY ===
 Name: LARRY
@@ -9736,21 +9766,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Dig
-- Sand Attack
-- Poison Sting
-- Slash
+Maractus
+Level: 29
+IVs: 10 HP / 3 Atk / 1 Def / 7 SpA / 0 SpD / 0 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Pin Missile
+- Sucker Punch
+- Growth
 
-Baltoy
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rapid Spin
-- Mud Slap
-- Psybeam
-- Rock Tomb
+Vullaby
+Level: 30
+IVs: 1 HP / 0 Atk / 6 Def / 6 SpA / 2 SpD / 3 Spe
+Ability: Big Pecks
+Impish Nature
+- Knock Off
+- Pluck
+- Tailwind
+- Iron Defense
 
 === TRAINER_BECKY ===
 Name: BECKY
@@ -9761,21 +9795,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sand Attack
-- Poison Sting
-- Slash
+Krokorok
+Level: 29
+IVs: 5 HP / 3 Atk / 13 Def / 4 SpA / 5 SpD / 2 Spe
+Ability: Intimidate
+Jolly Nature
+- Crunch
 - Dig
+- Swagger
+- Sand Tomb
 
-Marill
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rollout
-- Bubble Beam
-- Tail Whip
-- Defense Curl
+Stunfisk
+Level: 30
+IVs: 7 HP / 8 Atk / 5 Def / 6 SpA / 2 SpD / 1 Spe
+Ability: Static
+Relaxed Nature
+- Mud Shot
+- Sucker Punch
+- Thunder Shock
+- Charge
 
 === TRAINER_CAROL ===
 Name: CAROL
@@ -15736,13 +15774,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Helioptile
+Level: 30
+IVs: 7 HP / 0 Atk / 2 Def / 9 SpA / 0 SpD / 7 Spe
+Ability: Dry Skin
+Timid Nature
+- Parabolic Charge
+- Volt Switch
+- Bulldoze
+- Quick Attack
 
-Lombre
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skorupi
+Level: 31
+IVs: 3 HP / 5 Atk / 5 Def / 1 SpA / 4 SpD / 0 Spe
+Ability: Battle Armor
+Jolly Nature
+- Pin Missile
+- Knock Off
+- Venoshock
+- Toxic Spikes
 
 === TRAINER_BRYAN ===
 Name: BRYAN
@@ -15753,13 +15803,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sigilyph
+Level: 30
+IVs: 3 HP / 5 Atk / 12 Def / 7 SpA / 6 SpD / 12 Spe
+Ability: Magic Guard
+Modest Nature
+- Psybeam
+- Air Cutter
+- Hypnosis
+- Cosmic Power
 
-Sandslash
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhyhorn @ Oran Berry
+Level: 31
+IVs: 6 HP / 2 Atk / 0 Def / 8 SpA / 15 SpD / 2 Spe
+Ability: Rock Head
+Adamant Nature
+- Rock Blast
+- Stomp
+- Horn Attack
+- Bulldoze
 
 === TRAINER_BRANDEN ===
 Name: BRANDEN
@@ -15770,13 +15832,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Numel
+Level: 30
+IVs: 6 HP / 8 Atk / 5 Def / 1 SpA / 2 SpD / 2 Spe
+Ability: Oblivious
+Modest Nature
+- Lava Plume
+- Earth Power
+- Amnesia
+- Incinerate
 
-Nuzleaf
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skarmory
+Level: 31
+IVs: 2 HP / 6 Atk / 0 Def / 5 SpA / 14 SpD / 2 Spe
+Ability: Keen Eye
+Impish Nature
+- Steel Wing
+- Slash
+- Wing Attack
+- Agility
 
 === TRAINER_BRYANT ===
 Name: BRYANT

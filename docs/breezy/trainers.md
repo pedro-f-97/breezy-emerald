@@ -166,6 +166,7 @@ In story order:
 | Route 113 | Ten route trainers | 27–29 |
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
 | Route 111 (grass south of the desert) | Two route trainers | 29–30 |
+| Desert | Eight route trainers, north to south | 29–31 |
 
 ## Notes by Area
 
@@ -285,3 +286,6 @@ In story order:
 - The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia,
   Branden) are now on the Desert map, at the same places; Dusty's
   rematches use `MAP_DESERT` in `gRematchTable`.
+- The eight desert trainers are reworked, at 29–31: two Pokémon each (Beau
+  three), with the strongest, Branden's Skarmory (Lv. 31), at the south
+  end. Dusty's rematches (`DUSTY_2`–`DUSTY_5`) are still vanilla.
