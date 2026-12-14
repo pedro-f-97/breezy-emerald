@@ -154,3 +154,133 @@ FortreeCity_Text_GymSign:
 	.string "“The bird user taking flight into\n"
 	.string "the world.”$"
 
+
+@ Breezy Emerald: Steven gives the Devon Scope at the west entrance (no longer on Route 120)
+FortreeCity_EventScript_StevenTriggerRow7::
+	setvar VAR_0x8008, 7
+	goto FortreeCity_EventScript_StevenScene
+	end
+
+FortreeCity_EventScript_StevenTriggerRow8::
+	setvar VAR_0x8008, 8
+	goto FortreeCity_EventScript_StevenScene
+	end
+
+FortreeCity_EventScript_StevenTriggerRow9::
+	setvar VAR_0x8008, 9
+	goto FortreeCity_EventScript_StevenScene
+	end
+
+FortreeCity_EventScript_StevenTriggerRow10::
+	setvar VAR_0x8008, 10
+	goto FortreeCity_EventScript_StevenScene
+	end
+
+FortreeCity_EventScript_StevenScene::
+	lockall
+	goto_if_set FLAG_RECEIVED_DEVON_SCOPE, FortreeCity_EventScript_StevenAlreadyDone
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_FORTREE_STEVEN, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_FORTREE_STEVEN, Common_Movement_Delay48
+	waitmovement 0
+	call_if_eq VAR_0x8008, 7, FortreeCity_EventScript_StevenApproachRow7
+	call_if_eq VAR_0x8008, 8, FortreeCity_EventScript_StevenApproachRow8
+	call_if_eq VAR_0x8008, 9, FortreeCity_EventScript_StevenApproachRow9
+	call_if_eq VAR_0x8008, 10, FortreeCity_EventScript_StevenApproachRow10
+	goto FortreeCity_EventScript_StevenGiveDevonScope
+	end
+
+FortreeCity_EventScript_StevenAlreadyDone::
+	setvar VAR_FORTREE_STEVEN_STATE, 1
+	releaseall
+	end
+
+FortreeCity_EventScript_Steven::
+	lockall
+	faceplayer
+	goto FortreeCity_EventScript_StevenGiveDevonScope
+	end
+
+FortreeCity_EventScript_StevenGiveDevonScope::
+	msgbox FortreeCity_Text_StevenGiveDevonScope, MSGBOX_DEFAULT
+	giveitem ITEM_DEVON_SCOPE
+	setflag FLAG_RECEIVED_DEVON_SCOPE
+	setflag FLAG_HIDE_ROUTE_120_STEVEN
+	msgbox FortreeCity_Text_StevenGoodbye, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	setfieldeffectargument 0, 1
+	dofieldeffect FLDEFF_NPCFLY_OUT
+	delay 15
+	removeobject LOCALID_FORTREE_STEVEN
+	waitfieldeffect FLDEFF_NPCFLY_OUT
+	setvar VAR_FORTREE_STEVEN_STATE, 1
+	releaseall
+	end
+
+FortreeCity_EventScript_StevenApproachRow7::
+	applymovement LOCALID_FORTREE_STEVEN, FortreeCity_Movement_StevenApproachRow7
+	waitmovement 0
+	return
+
+FortreeCity_EventScript_StevenApproachRow8::
+	applymovement LOCALID_FORTREE_STEVEN, FortreeCity_Movement_StevenApproachRow8
+	waitmovement 0
+	return
+
+FortreeCity_EventScript_StevenApproachRow9::
+	applymovement LOCALID_FORTREE_STEVEN, FortreeCity_Movement_StevenApproachRow9
+	waitmovement 0
+	return
+
+FortreeCity_EventScript_StevenApproachRow10::
+	applymovement LOCALID_FORTREE_STEVEN, FortreeCity_Movement_StevenApproachRow10
+	waitmovement 0
+	return
+
+FortreeCity_Movement_StevenApproachRow7:
+	walk_left
+	walk_left
+	walk_up
+	face_left
+	step_end
+
+FortreeCity_Movement_StevenApproachRow8:
+	walk_left
+	walk_left
+	step_end
+
+FortreeCity_Movement_StevenApproachRow9:
+	walk_left
+	walk_left
+	walk_down
+	face_left
+	step_end
+
+FortreeCity_Movement_StevenApproachRow10:
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	face_left
+	step_end
+
+FortreeCity_Text_StevenGiveDevonScope:
+	.string "STEVEN: {PLAYER}{KUN}!\n"
+	.string "What a pleasant surprise!\p"
+	.string "I'm glad to see you made it\n"
+	.string "all the way to FORTREE.\p"
+	.string "You're here to challenge the GYM,\n"
+	.string "aren't you?\p"
+	.string "But something unseeable is\n"
+	.string "blocking the way to it.\p"
+	.string "Take this DEVON SCOPE.\n"
+	.string "It reveals hidden POKéMON.$"
+
+FortreeCity_Text_StevenGoodbye:
+	.string "STEVEN: Good luck against WINONA.\p"
+	.string "I'm sure we'll meet again\n"
+	.string "somewhere.$"

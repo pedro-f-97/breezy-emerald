@@ -95,6 +95,8 @@ a new one. Details live in the other documents; history lives in git.
   return; a Combee swarm blocks Petalburg Woods until then.
 - Meteor Falls is the first Team Magma encounter, without Team Aqua:
   Tabitha battles the player while a Grunt runs off with the METEORITE.
+- Steven gives the Devon Scope at the west entrance of Fortree City
+  instead of on Route 120.
 - Mr. Stone's LETTER goes to Steven in a new Fossil Tunnel in Meteor
   Falls instead of Granite Cave.
 - Petalburg Gym closed until Norman returns; its rooms are fought in a

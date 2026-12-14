@@ -302,6 +302,11 @@ fixed and retested.
   - [ ] Fiery Path (including the small room by the north door): Slugma, Torkoal and Numel, sometimes Houndoom, very rarely Magby (Lv. 27–28), Lv. 26–28, day and night alike; no Camerupt or Magmar.
   - [ ] The DexNav and the Pokédex area screen show them on Route 112 and the Fiery Path.
 
+- [ ] **Fortree City: Steven and the Devon Scope** — partly validated in the emulator (2026-12-14): entering from Route 119 on row 8, Steven walks up, his lines fit the box, the Devon Scope is received and Steven flies away. Pending:
+  - [ ] Entering on rows 7, 9 and 10, Steven stops next to the player, facing them; the scene does not repeat.
+  - [ ] With the Devon Scope, the invisible Kecleon in front of the Gym can be revealed and the Gym reached.
+  - [ ] On Route 120, Steven is not on the bridge and the bridge is clear.
+
 - [ ] **Route 119 wild Pokémon (grass)** — partly validated in the emulator (2026-12-14): a wild Weepinbell Lv. 34 in the south grass. Pending:
   - [ ] By day: Weepinbell and Exeggcute most often, then Swalot and Beautifly, sometimes Croagunk, Scyther and Vigoroth, rarely Kecleon, Lv. 31–34; no Tropius, Gulpin, Wurmple, Silcoon or Cascoon.
   - [ ] At night: the same, with Dustox instead of Beautifly; surfing and fishing stay the same day and night.

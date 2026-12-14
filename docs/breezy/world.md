@@ -428,7 +428,17 @@ Psyducks.
   Underpass. The dug end is a rock wall from the start, and the Fossil
   Maniac's cave-in line and post-game move are removed.
 - **Slateport City**: the market decoration stall sells nothing.
-- **Fortree City**: the decoration shop sells nothing.
+- **Fortree City**: the decoration shop sells nothing. Steven gives the
+  Devon Scope at the west entrance (from Route 119): the first time the
+  player steps on x 1, y 7–10, Steven (at (4, 8)) walks up, gives the
+  Devon Scope (`FLAG_RECEIVED_DEVON_SCOPE`) so that the player can reach
+  the Gym past the invisible Kecleon, and flies away
+  (`VAR_FORTREE_STEVEN_STATE`, 0 = waiting, 1 = done). The Gym's Kecleon
+  at (25, 8) is unchanged.
+- **Route 120**: Steven no longer waits on the bridge
+  (`FLAG_HIDE_ROUTE_120_STEVEN` is set in Fortree City), so there is no
+  battle with the bridge Kecleon; the bridge is clear once the player has
+  the Devon Scope, as before.
 - **Lilycove City**: Department Store 3F right counter is empty (X items);
   5F poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism

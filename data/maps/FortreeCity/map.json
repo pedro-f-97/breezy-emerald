@@ -116,6 +116,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "FortreeCity_EventScript_Kecleon",
       "flag": "FLAG_HIDE_FORTREE_CITY_KECLEON"
+    },
+    {
+      "local_id": "LOCALID_FORTREE_STEVEN",
+      "graphics_id": "OBJ_EVENT_GFX_STEVEN",
+      "x": 4,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "FortreeCity_EventScript_Steven",
+      "flag": "FLAG_RECEIVED_DEVON_SCOPE"
     }
   ],
   "warp_events": [
@@ -183,7 +197,44 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "0",
+      "script": "FortreeCity_EventScript_StevenTriggerRow7"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "0",
+      "script": "FortreeCity_EventScript_StevenTriggerRow8"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "0",
+      "script": "FortreeCity_EventScript_StevenTriggerRow9"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 10,
+      "elevation": 3,
+      "var": "VAR_FORTREE_STEVEN_STATE",
+      "var_value": "0",
+      "script": "FortreeCity_EventScript_StevenTriggerRow10"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",
