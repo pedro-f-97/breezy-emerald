@@ -171,6 +171,7 @@ In story order:
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
 | Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
 | Fortree Gym | Six optional trainers, then Winona | 31–33, 36–40 |
+| Route 119 | Seventeen route trainers, north (Fortree City) to south | 35–38 |
 
 ## Notes by Area
 
@@ -348,3 +349,20 @@ In story order:
   Hawlucha 37, Staraptor 38, Talonflame 38 and her ace Altaria 40 @
   Leftovers. No Gligar or Gliscor. Her rematches (`WINONA_2`–`WINONA_5`)
   are still vanilla.
+
+### Route 119
+
+- Reached after the Fortree Gym, walking south towards Route 118 and
+  Mauville City. The seventeen route trainers are reworked, at 35–38,
+  rising from the north (35–36) to the bug trainers of the south (37–38);
+  two Pokémon each, three for Fisherman Chris and the two Pkmn Rangers.
+- Species from the route and its river (Croagunk, Kecleon, Scyther,
+  Swalot, Weepinbell, Exeggcute, Floatzel, Masquerain, Golduck, Basculin,
+  Crawdaunt, Beautifly, Dustox) and from earlier areas, by class.
+- Pkmn Rangers Jackson and Catherine are the optimized ones. Doug's
+  Ninjask can Baton Pass Agility to a Shedinja (Wonder Guard, approved);
+  Rachel's Azumarill sets rain for Floatzel's Swift Swim.
+- Weezing (Hideo) and Pyroar (Dayton) replace Koffing and Litleo, which
+  evolve at 35. Donald's Vivillon has the Jungle pattern.
+- Still vanilla: the rival battle (to be reworked separately) and the
+  rematches of Jackson and Catherine.

@@ -4503,9 +4503,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Surskit
-Level: 26
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Masquerain
+Level: 37
+IVs: 4 HP / 5 Atk / 3 Def / 13 SpA / 3 SpD / 7 Spe
+Ability: Intimidate
+Modest Nature
+- Air Slash
+- Stun Spore
+- Quick Attack
+- Scary Face
+
+Pinsir
+Level: 37
+IVs: 5 HP / 13 Atk / 12 Def / 5 SpA / 7 SpD / 5 Spe
+Ability: Hyper Cutter
+Brave Nature
+- X-Scissor
+- Storm Throw
+- Strength
+- Bind
 
 === TRAINER_DONALD ===
 Name: DONALD
@@ -4516,17 +4532,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wurmple
-Level: 24
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Vivillon-Jungle
+Level: 37
+IVs: 5 HP / 5 Atk / 3 Def / 14 SpA / 8 SpD / 3 Spe
+Ability: Shield Dust
+Modest Nature
+- Bug Buzz
+- Psybeam
+- Draining Kiss
+- Stun Spore
 
-Silcoon
-Level: 24
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Beautifly
-Level: 24
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Beautifly @ Oran Berry
+Level: 38
+IVs: 5 HP / 7 Atk / 3 Def / 14 SpA / 4 SpD / 15 Spe
+Ability: Swarm
+Modest Nature
+- Bug Buzz
+- Giga Drain
+- Air Cutter
+- Morning Sun
 
 === TRAINER_TAYLOR ===
 Name: TAYLOR
@@ -4537,17 +4561,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wurmple
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ariados
+Level: 37
+IVs: 7 HP / 11 Atk / 3 Def / 3 SpA / 8 SpD / 6 Spe
+Ability: Swarm
+Careful Nature
+- Pin Missile
+- Sucker Punch
+- Night Shade
+- Scary Face
 
-Cascoon
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Dustox
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Dustox @ Oran Berry
+Level: 38
+IVs: 5 HP / 6 Atk / 5 Def / 11 SpA / 14 SpD / 7 Spe
+Ability: Shield Dust
+Calm Nature
+- Bug Buzz
+- Psybeam
+- Toxic
+- Protect
 
 === TRAINER_JEFFREY_1 ===
 Name: JEFFREY
@@ -8441,13 +8473,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper
+Level: 36
+IVs: 4 HP / 8 Atk / 3 Def / 12 SpA / 7 SpD / 4 Spe
+Ability: Keen Eye
+Mild Nature
+- Water Pulse
+- Air Slash
+- Tailwind
+- Supersonic
 
-Tropius
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tropius @ Oran Berry
+Level: 37
+IVs: 13 HP / 6 Atk / 5 Def / 6 SpA / 15 SpD / 5 Spe
+Ability: Chlorophyll
+Docile Nature
+- Magical Leaf
+- Air Slash
+- Stomp
+- Sweet Scent
 
 === TRAINER_PHIL ===
 Name: PHIL
@@ -8458,9 +8502,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Swellow
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Farfetch'd
+Level: 36
+IVs: 8 HP / 11 Atk / 3 Def / 6 SpA / 6 SpD / 3 Spe
+Ability: Inner Focus
+Adamant Nature
+- Aerial Ace
+- Knock Off
+- Fury Cutter
+- Sand Attack
+
+Swellow @ Oran Berry
+Level: 37
+IVs: 3 HP / 13 Atk / 7 Def / 8 SpA / 7 SpD / 11 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Quick Attack
+- Agility
+- Double Team
 
 === TRAINER_JARED ===
 Name: JARED
@@ -8741,9 +8801,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Ninjask
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kecleon
+Level: 35
+IVs: 5 HP / 4 Atk / 6 Def / 7 SpA / 11 SpD / 6 Spe
+Ability: Color Change
+Sassy Nature
+- Shadow Claw
+- Slash
+- Shadow Sneak
+- Detect
+
+Seviper @ Oran Berry
+Level: 36
+IVs: 13 HP / 14 Atk / 8 Def / 8 SpA / 3 SpD / 8 Spe
+Ability: Shed Skin
+Lonely Nature
+- Poison Jab
+- Glare
+- Feint
+- Haze
 
 === TRAINER_TAKASHI ===
 Name: TAKASHI
@@ -8754,13 +8830,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Ninjask
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Scyther
+Level: 36
+IVs: 4 HP / 12 Atk / 6 Def / 6 SpA / 6 SpD / 7 Spe
+Ability: Technician
+Adamant Nature
+- Wing Attack
+- Double Hit
+- Slash
+- Agility
 
-Koffing
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swalot
+Level: 36
+IVs: 15 HP / 7 Atk / 15 Def / 4 SpA / 3 SpD / 3 Spe
+Ability: Sticky Hold
+Relaxed Nature
+- Sludge
+- Body Slam
+- Yawn
+- Encore
 
 === TRAINER_DIANNE ===
 Name: DIANNE
@@ -11788,9 +11876,35 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Breloom
-Level: 27
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Vigoroth
+Level: 37
+IVs: 8 HP / 15 Atk / 7 Def / 5 SpA / 4 SpD / 17 Spe
+Ability: Vital Spirit
+Jolly Nature
+- Throat Chop
+- Slash
+- Encore
+- Counter
+
+Crawdaunt
+Level: 37
+IVs: 16 HP / 15 Atk / 7 Def / 4 SpA / 7 SpD / 3 Spe
+Ability: Adaptability
+Adamant Nature
+- Razor Shell
+- Night Slash
+- Knock Off
+- Protect
+
+Breloom @ Sitrus Berry
+Level: 38
+IVs: 8 HP / 15 Atk / 6 Def / 8 SpA / 4 SpD / 16 Spe
+Ability: Technician
+Adamant Nature
+- Spore
+- Mach Punch
+- Force Palm
+- Mega Drain
 
 === TRAINER_LORENZO ===
 Name: LORENZO
@@ -11898,13 +12012,35 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
-Gloom
-Level: 26
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Exeggcute
+Level: 37
+IVs: 16 HP / 7 Atk / 7 Def / 16 SpA / 3 SpD / 4 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Confusion
+- Hypnosis
+- Reflect
 
-Roselia
-Level: 26
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Weepinbell
+Level: 37
+IVs: 4 HP / 15 Atk / 4 Def / 6 SpA / 7 SpD / 17 Spe
+Ability: Chlorophyll
+Adamant Nature
+- Knock Off
+- Vine Whip
+- Acid
+- Stun Spore
+
+Roselia @ Sitrus Berry
+Level: 38
+IVs: 6 HP / 3 Atk / 6 Def / 17 SpA / 8 SpD / 16 Spe
+Ability: Natural Cure
+Timid Nature
+- Giga Drain
+- Toxic Spikes
+- Stun Spore
+- Synthesis
 
 === TRAINER_JENNA ===
 Name: JENNA
@@ -13149,13 +13285,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Nincada
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 Ninjask
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 37
+IVs: 7 HP / 3 Atk / 6 Def / 6 SpA / 3 SpD / 12 Spe
+Ability: Infiltrator
+Hasty Nature
+- Bug Bite
+- Aerial Ace
+- Agility
+- Baton Pass
+
+Shedinja
+Level: 37
+IVs: 6 HP / 12 Atk / 6 Def / 7 SpA / 8 SpD / 3 Spe
+Ability: Wonder Guard
+Adamant Nature
+- Shadow Claw
+- Shadow Sneak
+- Confuse Ray
+- Dig
 
 === TRAINER_GREG ===
 Name: GREG
@@ -13167,12 +13315,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 37
+IVs: 7 HP / 5 Atk / 7 Def / 14 SpA / 4 SpD / 3 Spe
+Ability: Swarm
+Modest Nature
+- Tail Glow
+- Bug Buzz
+- Confuse Ray
+- Moonlight
 
 Illumise
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 37
+IVs: 15 HP / 6 Atk / 5 Def / 3 SpA / 3 SpD / 6 Spe
+Ability: Tinted Lens
+Calm Nature
+- Struggle Bug
+- Zen Headbutt
+- Wish
+- Flatter
 
 === TRAINER_KENT ===
 Name: KENT
@@ -13183,9 +13343,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Ninjask
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kricketune
+Level: 37
+IVs: 3 HP / 15 Atk / 7 Def / 6 SpA / 7 SpD / 8 Spe
+Ability: Technician
+Adamant Nature
+- X-Scissor
+- Fell Stinger
+- Slash
+- Sing
+
+Vespiquen @ Oran Berry
+Level: 38
+IVs: 5 HP / 8 Atk / 13 Def / 14 SpA / 4 SpD / 6 Spe
+Ability: Pressure
+Calm Nature
+- Air Slash
+- Power Gem
+- Toxic
+- Roost
 
 === TRAINER_JAMES_1 ===
 Name: JAMES
@@ -13916,21 +14092,25 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Koffing
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Self Destruct
-- Sludge
+Weezing
+Level: 35
+IVs: 5 HP / 4 Atk / 15 Def / 15 SpA / 6 SpD / 3 Spe
+Ability: Levitate
+Quiet Nature
+- Sludge Bomb
+- Clear Smog
 - Smokescreen
+- Self-Destruct
 
-Koffing
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Poison Gas
-- Sludge
-- Smokescreen
+Croagunk
+Level: 35
+IVs: 3 HP / 6 Atk / 8 Def / 4 SpA / 4 SpD / 13 Spe
+Ability: Dry Skin
+Naughty Nature
+- Poison Jab
+- Sucker Punch
+- Low Kick
+- Taunt
 
 === TRAINER_KEIGO ===
 Name: KEIGO
@@ -14937,21 +15117,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magikarp
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Basculin-Red-Striped
+Level: 37
+IVs: 8 HP / 4 Atk / 6 Def / 3 SpA / 4 SpD / 15 Spe
+Ability: Reckless
+Adamant Nature
+- Take Down
+- Aqua Jet
+- Crunch
+- Scary Face
 
-Tentacool
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golduck
+Level: 37
+IVs: 4 HP / 3 Atk / 5 Def / 11 SpA / 3 SpD / 6 Spe
+Ability: Cloud Nine
+Modest Nature
+- Water Pulse
+- Confusion
+- Amnesia
+- Fury Swipes
 
-Feebas
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Carvanha
-Level: 23
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados
+Level: 38
+IVs: 11 HP / 11 Atk / 6 Def / 7 SpA / 8 SpD / 5 Spe
+Ability: Intimidate
+Adamant Nature
+- Waterfall
+- Crunch
+- Ice Fang
+- Scary Face
 
 === TRAINER_DAWSON ===
 Name: DAWSON
@@ -16243,9 +16437,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
+Loudred
+Level: 35
+IVs: 13 HP / 4 Atk / 4 Def / 6 SpA / 3 SpD / 7 Spe
+Ability: Soundproof
+Hardy Nature
+- Echoed Voice
+- Stomp
+- Bite
+- Howl
+
 Manectric
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 36
+IVs: 7 HP / 8 Atk / 6 Def / 14 SpA / 3 SpD / 11 Spe
+Ability: Static
+Hasty Nature
+- Discharge
+- Fire Fang
+- Bite
+- Quick Attack
 
 === TRAINER_DAYTON ===
 Name: DAYTON
@@ -16256,13 +16466,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pyroar
+Level: 36
+IVs: 4 HP / 7 Atk / 7 Def / 4 SpA / 8 SpD / 12 Spe
+Ability: Unnerve
+Rash Nature
+- Fire Fang
+- Echoed Voice
+- Noble Roar
+- Take Down
 
-Numel
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Camerupt
+Level: 36
+IVs: 6 HP / 8 Atk / 12 Def / 14 SpA / 5 SpD / 7 Spe
+Ability: Magma Armor
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_RACHEL ===
 Name: RACHEL
@@ -16273,9 +16495,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Goldeen
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azumarill
+Level: 36
+IVs: 13 HP / 8 Atk / 7 Def / 4 SpA / 5 SpD / 5 Spe
+Ability: Thick Fat
+Bold Nature
+- Rain Dance
+- Bubble Beam
+- Play Rough
+- Aqua Ring
+
+Floatzel
+Level: 36
+IVs: 6 HP / 12 Atk / 5 Def / 7 SpA / 4 SpD / 14 Spe
+Ability: Swift Swim
+Hasty Nature
+- Aqua Jet
+- Crunch
+- Ice Fang
+- Double Hit
 
 === TRAINER_LEONEL ===
 Name: LEONEL

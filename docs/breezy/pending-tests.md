@@ -277,6 +277,11 @@ fixed and retested.
   - [ ] Teams match the world viewer (Trainers mode); Winona's Altaria (Lv. 40) holds Leftovers.
   - [ ] Beating Winona gives the Feather Badge and TM Aerial Ace.
 
+- [ ] **Route 119 trainers** — partly validated in the emulator (2026-12-14): Donald's battle starts with a Vivillon (Jungle pattern, Lv. 37) that uses Bug Buzz. Pending:
+  - [ ] The seventeen route trainers spot the player as before and are not fought again after the win.
+  - [ ] Teams match the world viewer (Trainers mode); Shedinja's Wonder Guard works and Doug's Ninjask can Baton Pass to it.
+  - [ ] Jackson's and Catherine's rematches (still vanilla) still trigger after five badges.
+
 - [ ] **Desert Passage wild Pokémon** — partly validated in the emulator (2026-12-14): B1F gives wild encounters (a Cubone Lv. 27). Pending:
   - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
   - [ ] B1F (Lv. 26–28): Dugtrio and Skorupi most often, then Woobat, Cubone and Sandslash, rarely Marowak (Lv. 28) and Gabite; never Gible, Garchomp or Swoobat.

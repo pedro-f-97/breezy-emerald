@@ -66,8 +66,8 @@ a new one. Details live in the other documents; history lives in git.
 ## Trainers
 
 - Early-game trainers reworked, from Route 102 to Route 116, Rusturf
-  Tunnel, Route 115, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon
-  and the north of Route 112, with
+  Tunnel, Route 115, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon,
+  the north of Route 112 and Route 119, with
   new teams, movesets and abilities.
 - Winona and the Fortree Gym have new teams of flying Pokémon from every
   region, at higher levels; the Gym trainers are optional.
