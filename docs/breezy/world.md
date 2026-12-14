@@ -397,9 +397,12 @@ Psyducks.
   steps; the plateau has rock outcrops, boulders and pebbles, and the floor
   has pebbles, one boulder and five small rocks, none of which closes the
   way. The canyon floor uses metatiles with
-  `MB_CAVE`, so wild Pokémon can appear anywhere on it (`gameplay.md`), but
-  it has no wild table yet. Still to do: the connection to Route 119 (to
-  be made when Route 119 is redone), wild Pokémon, trainers and items.
+  `MB_CAVE`, so wild Pokémon can appear anywhere on it (`gameplay.md`).
+  Wild Pokémon (land only, the same day and night, Lv. 28–30): Machoke and
+  Tyrogue most often, then Onix and Rhyhorn; the Larvitar line is rare
+  (10% together; Larvitar Lv. 28–29, Pupitar Lv. 30 in the two rarest
+  slots). Still to do: the connection to Route 119 (to be made when
+  Route 119 is redone), trainers and items.
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the

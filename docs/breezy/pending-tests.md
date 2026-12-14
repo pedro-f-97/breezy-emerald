@@ -279,6 +279,7 @@ fixed and retested.
 - [ ] **Desert Canyon map** — partly validated in the emulator (2026-12-14): the B1F mat at (17, 24) leads to the canyon door at (10, 60), the canyon floor, walls and sand plateau look right, and the grass path reaches the east edge. Pending:
   - [ ] The whole canyon can be walked with no invisible walls or gaps; walls, the sand plateau and the trees cannot be entered; the boulder and the small rocks on the floor block only their own tiles.
   - [ ] Entering the door at (10, 60) returns to the B1F mat; the map is darker at night like other routes.
+  - [ ] Wild Pokémon appear anywhere on the canyon floor (a wild Machoke Lv. 29 was met near the door in the emulator) but not on the grass path: Machoke and Tyrogue most often, then Onix and Rhyhorn (Lv. 28–30), rarely Larvitar (Lv. 28–29) and very rarely Pupitar (Lv. 30); the DexNav and the Pokédex area screen show them on the canyon.
   - [ ] In Porymap, the Fortree metatiles `0x318`–`0x325` look like their General originals, and Route 119 and Fortree City look unchanged.
 
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
