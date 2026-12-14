@@ -698,9 +698,9 @@ fixed and retested.
   - [ ] Without Cut and before the swarm, the woods can be crossed from the south-west entrance to the north exit; the Honey ball (x 37, y 22; was X Attack) and the girl NPC (x 32, y 15) are in their new places.
 
 - [ ] **Petalburg Woods: Picnicker Hazel and Twins Tia & Nia** — in-game testing pending.
-  - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun Lv. 7, then Volbeat Lv. 8 and Illumise Lv. 7) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
+  - [ ] Twins Tia & Nia (x 12–13, y 24) spot the player on x 12–13, y 25–27 and start a double battle (Plusle and Minun Lv. 7 with no held items, then Volbeat Lv. 8 and Illumise Lv. 7) with the texts in `scripts.inc`; with only one Pokémon, the player is not stopped and talking to them shows the "only one Pokémon" text.
   - [ ] Picnicker Hazel (x 32, y 29) spots the player on x 33–35, y 29 and battles with Oddish Lv. 8 and Skitty Lv. 9; her post-battle line is shown afterwards.
-  - [ ] The twins' battle is no longer too hard for a team at the usual level here (rebalanced on 2026-12-11: less paralysis, no Thunder Wave or Double Team).
+  - [ ] The twins' battle is no longer too hard for a team at the usual level here (rebalanced on 2026-12-11: less paralysis; on 2026-12-14: no held items and no Thunder Wave).
   - [ ] Both trainer pics, names ("TIA & NIA", "HAZEL") and classes (Twins, Picnicker) look right in battle; no leftover Brendan/May placeholder data.
   - [ ] The Pokédex area map and the DexNav show Dwebble in Petalburg Woods.
 

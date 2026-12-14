@@ -19072,7 +19072,7 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Plusle @ Oran Berry
+Plusle
 Level: 7
 IVs: 7 HP / 1 Atk / 4 Def / 2 SpA / 0 SpD / 8 Spe
 Ability: Plus
@@ -19082,13 +19082,13 @@ Jolly Nature
 - Quick Attack
 - Helping Hand
 
-Minun @ Oran Berry
+Minun
 Level: 7
 IVs: 3 HP / 10 Atk / 4 Def / 1 SpA / 0 SpD / 10 Spe
 Ability: Minus
 Adamant Nature
 - Spark
-- Thunder Wave
+- Growl
 - Quick Attack
 - Helping Hand
 
