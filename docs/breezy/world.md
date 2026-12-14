@@ -405,8 +405,8 @@ Psyducks.
   Wild Pokémon (land only, the same day and night, Lv. 28–30): Machoke and
   Tyrogue most often, then Onix and Rhyhorn; the Larvitar line is rare
   (10% together; Larvitar Lv. 28–29, Pupitar Lv. 30 in the two rarest
-  slots). Still to do: the connection to Route 119 (to be made when
-  Route 119 is redone), trainers and items.
+  slots). Three trainers, none required (`trainers.md`). Still to do: the
+  connection to Route 119 (to be made when Route 119 is redone) and items.
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the

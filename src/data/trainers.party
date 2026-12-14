@@ -20016,3 +20016,100 @@ Jolly Nature
 - Bulldoze
 - Bite
 - Sand Tomb
+
+=== TRAINER_ROYCE ===
+Name: ROYCE
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Onix
+Level: 30
+IVs: 6 HP / 3 Atk / 9 Def / 2 SpA / 4 SpD / 5 Spe
+Ability: Sturdy
+Impish Nature
+- Rock Slide
+- Dragon Breath
+- Sand Tomb
+- Screech
+
+Pupitar
+Level: 31
+IVs: 4 HP / 10 Atk / 5 Def / 3 SpA / 6 SpD / 2 Spe
+Ability: Shed Skin
+Adamant Nature
+- Crunch
+- Rock Slide
+- Stomping Tantrum
+- Scary Face
+
+=== TRAINER_TETSUO ===
+Name: TETSUO
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Hariyama
+Level: 30
+IVs: 9 HP / 7 Atk / 3 Def / 2 SpA / 4 SpD / 3 Spe
+Ability: Guts
+Brave Nature
+- Force Palm
+- Knock Off
+- Fake Out
+- Bulk Up
+
+Hitmonlee
+Level: 31
+IVs: 3 HP / 5 Atk / 2 Def / 6 SpA / 4 SpD / 10 Spe
+Ability: Limber
+Adamant Nature
+- Brick Break
+- Blaze Kick
+- Sucker Punch
+- Focus Energy
+
+=== TRAINER_CORVIN ===
+Name: CORVIN
+Class: Bird Keeper
+Pic: Bird Keeper
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Fletchinder
+Level: 30
+IVs: 6 HP / 14 Atk / 5 Def / 3 SpA / 6 SpD / 15 Spe
+Ability: Flame Body
+Jolly Nature
+- Acrobatics
+- Flame Charge
+- Tailwind
+- Quick Attack
+
+Hawlucha @ Sitrus Berry
+Level: 31
+IVs: 7 HP / 15 Atk / 4 Def / 2 SpA / 5 SpD / 14 Spe
+Ability: Unburden
+Jolly Nature
+- Brick Break
+- Aerial Ace
+- Hone Claws
+- Detect
+
+Dodrio @ Sharp Beak
+Level: 32
+IVs: 5 HP / 15 Atk / 6 Def / 3 SpA / 4 SpD / 14 Spe
+Ability: Early Bird
+Jolly Nature
+- Pluck
+- Double Hit
+- Tri Attack
+- Agility

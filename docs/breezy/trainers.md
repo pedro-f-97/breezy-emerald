@@ -168,6 +168,7 @@ In story order:
 | Route 111 (grass south of the desert) | Two route trainers | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
+| Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
 
 ## Notes by Area
 
@@ -301,5 +302,18 @@ In story order:
   two TMs on his Sandslash (Swords Dance, Rock Tomb); Marcus and Oswald
   are the optimized ones.
 - Arlo and Leon have plain classic lines; Marcus and Oswald mention a
-  gorge that leads to the north of Route 119 and Fortree City (the exit
-  on B1F does not exist yet).
+  gorge that leads to the north of Route 119 and Fortree City (the Rocky
+  Canyon, reached from B1F; its link to Route 119 is not built yet).
+
+### Rocky Canyon
+
+- Three trainers that spot the player (`TRAINER_ROYCE`, `TETSUO`,
+  `CORVIN`), none a required battle: the canyon is wide enough to walk
+  around them. Hiker Royce (x 21, y 46), Black Belt Tetsuo in the west
+  nook (x 5, y 31) and Bird Keeper Corvin near the exit (x 21, y 10).
+- Levels 30–32, just above the Desert Passage. Royce and Tetsuo use
+  canyon species (Onix, Pupitar, a Tyrogue evolution) and Hariyama from
+  the Jagged Pass line; no Machoke, which Daisuke and Lenny already use.
+- Corvin is the optimized one: three birds of different types, a Sitrus
+  Berry that triggers Hawlucha's Unburden, a Sharp Beak on Dodrio and one
+  egg move (Tailwind on Fletchinder); no Gale Wings.

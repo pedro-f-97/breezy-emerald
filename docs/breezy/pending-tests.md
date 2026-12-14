@@ -261,7 +261,12 @@ fixed and retested.
 - [ ] **Desert Passage trainers** — partly validated in the emulator (2026-12-14): Arlo and Oswald spot the player, the texts fit the box and the battles open with Nosepass 29 and Sandslash 30. Pending:
   - [ ] Arlo (1F, x 11, y 8) and Leon (1F, x 28, y 21), Marcus (B1F, x 13, y 6) and Oswald (B1F, x 14, y 23) each spot the player on their row, block no path afterwards and are not fought again after the win.
   - [ ] Teams match the world viewer (Trainers mode): Nosepass 29 and Graveler 30; Marowak 29 and Golbat 30; Swoobat 30 @ Sitrus Berry and Dugtrio 30; Sandslash 30, Crobat 31 and Gabite 31 @ Sitrus Berry.
-  - [ ] Their lines read well; Marcus's and Oswald's post-battle lines mention a gorge towards Fortree City (the exit does not exist yet).
+  - [ ] Their lines read well; Marcus's and Oswald's post-battle lines mention a gorge towards Fortree City (the Rocky Canyon).
+
+- [ ] **Rocky Canyon trainers** — partly validated in the emulator (2026-12-14): Corvin spots the player, his intro fits the box and the battle starts with three Pokémon. Pending:
+  - [ ] Royce (x 21, y 46), Tetsuo (x 5, y 31) and Corvin (x 21, y 10) each spot the player in their line of sight, none blocks the way through the canyon, and they are not fought again after the win.
+  - [ ] Teams match the world viewer (Trainers mode); Corvin's Hawlucha speeds up (Unburden) once its Sitrus Berry is eaten.
+  - [ ] Their intro, defeat and post-battle lines read well.
 
 - [ ] **Desert Passage wild Pokémon** — partly validated in the emulator (2026-12-14): B1F gives wild encounters (a Cubone Lv. 27). Pending:
   - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
