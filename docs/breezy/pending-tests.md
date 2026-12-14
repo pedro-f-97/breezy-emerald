@@ -312,6 +312,10 @@ fixed and retested.
   - [ ] With the Devon Scope, the invisible Kecleon in front of the Gym can be revealed and the Gym reached.
   - [ ] On Route 120, Steven is not on the bridge and the bridge is clear.
 
+- [ ] **Route 119: third invisible Kecleon** — partly validated in the emulator (2026-12-14): at (4, 3) it blocks the player and, without the Devon Scope, shows "Something unseeable is in the way." Pending:
+  - [ ] With the Devon Scope, it asks to use the Scope, appears and starts a wild battle with a Kecleon (Lv. 30).
+  - [ ] After winning, catching or running, it is gone and does not come back.
+
 - [ ] **Route 119 wild Pokémon (grass)** — partly validated in the emulator (2026-12-14): a wild Weepinbell Lv. 34 in the south grass. Pending:
   - [ ] By day: Weepinbell and Exeggcute most often, then Swalot and Beautifly, sometimes Croagunk, Scyther and Vigoroth, rarely Kecleon, Lv. 31–34; no Tropius, Gulpin, Wurmple, Silcoon or Cascoon.
   - [ ] At night: the same, with Dustox instead of Beautifly; surfing and fishing stay the same day and night.

@@ -85,7 +85,7 @@
 #define FLAG_BIKE_ACRO_MODE    0x3A // Breezy Emerald: the Bike is in Acro mode (clear = Mach mode; was FLAG_UNUSED_0x03A)
 #define FLAG_PETALBURG_NPC_TRADE_COMPLETED    0x3B // Breezy Emerald: Tauros for Miltank trade done in Petalburg City (was FLAG_UNUSED_0x03B)
 #define FLAG_HIDE_ROUTE_114_WALLY    0x3C // Breezy Emerald: Wally at the Route 114 exit of Meteor Falls (was FLAG_UNUSED_0x03C)
-#define FLAG_UNUSED_0x03D    0x3D // Unused Flag
+#define FLAG_HIDE_ROUTE_119_KECLEON_3    0x3D // Breezy Emerald: third invisible Kecleon on Route 119 (was FLAG_UNUSED_0x03D)
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag

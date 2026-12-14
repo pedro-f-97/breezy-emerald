@@ -428,6 +428,12 @@ Psyducks.
   Underpass. The dug end is a rock wall from the start, and the Fossil
   Maniac's cave-in line and post-game move are removed.
 - **Slateport City**: the market decoration stall sells nothing.
+- **Route 119**: a third invisible Kecleon (`Route119_EventScript_Kecleon3`,
+  `FLAG_HIDE_ROUTE_119_KECLEON_3`) at (4, 3), in the north-west grass nook
+  near where the Rocky Canyon is to connect. It works like the two vanilla
+  Kecleon (`EventScript_Kecleon`): with the Devon Scope it starts a wild
+  battle with a Kecleon (Lv. 30) and is gone after the battle. The
+  position is temporary, until Route 119 is redone.
 - **Fortree City**: the decoration shop sells nothing. Steven gives the
   Devon Scope at the west entrance (from Route 119): the first time the
   player steps on x 1, y 7–10, Steven (at (4, 8)) walks up, gives the
