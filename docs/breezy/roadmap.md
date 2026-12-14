@@ -106,7 +106,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Wild Encounters (all routes/areas) | In Progress | See Plans |
 | Time-of-Day Wild Encounters | Implemented – Validated | Day 06:00–19:00, night 19:00–06:00 (`gameplay.md`, `pokemon.md`) |
 | Urban Wild Encounters | In Progress | Rustboro City done (Implemented – Untested, `pokemon.md`); Mauville City planned (see Plans) |
-| Feebas in Meteor Falls | Implemented – Untested | Random Route 119 spots removed; Good Rod 3% in Meteor Falls (`pokemon.md`) |
+| Feebas in Meteor Falls | Implemented – Untested | Random Route 119 spots removed; Good Rod 3% in Meteor Falls and on the Route 119 river (`pokemon.md`) |
 | In-Game Trades and Fossils | In Progress | Dome Fossil in Deep Petalburg Woods and Skull Fossil from Steven in Meteor Falls (Implemented – Untested, `pokemon.md`); Petalburg City Tauros for Miltank trade (Implemented – Untested, `world.md`); see Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |

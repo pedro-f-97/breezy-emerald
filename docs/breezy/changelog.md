@@ -45,7 +45,10 @@ a new one. Details live in the other documents; history lives in git.
 - Route 119: Weepinbell, Exeggcute, Swalot, Croagunk, Scyther, Vigoroth
   and Kecleon around level 31–34, with Beautifly by day and Dustox at
   night.
-- Feebas is fished in Meteor Falls instead of the Route 119 tiles.
+- Feebas is fished in Meteor Falls and anywhere on the Route 119 river
+  instead of the Route 119 tiles.
+- Route 119 river: Floatzel, Bibarel, Masquerain and Golduck when
+  surfing; Basculin, Corphish, Crawdaunt and rare Gyarados when fishing.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.
 - Skull Fossil from Steven in Meteor Falls, revived into Cranidos.

@@ -33,8 +33,8 @@ The rules for choosing species, levels and zones are in
   Good 60%, level 3 Old 20% / Good 30% / Super 50%.
 - **Good Rod slot rates** are 60/37/3 on every map (vanilla 60/20/20), to
   allow a rare slot (`fishing_mons` in `wild_encounters.json`).
-- **Feebas** is fished in Meteor Falls with the Good Rod (3%, Lv. 20–25,
-  every room with fishing). Meteor Falls fishing has no Goldeen: Barboach
+- **Feebas** is fished with the Good Rod (3%, Lv. 20–25) in Meteor Falls
+  (every room with fishing) and on Route 119 (anywhere on the river). Meteor Falls fishing has no Goldeen: Barboach
   takes its Old Rod and Good Rod slots, next to Magikarp. The Route 119 Feebas tiles are disabled
   (`WE_FEEBAS_SPOTS = FALSE` in `include/config/wild_encounter.h`).
 - **Surfing**: slot rates 60/30/5/4/1. Surf comes after Norman's Gym, so
@@ -111,7 +111,15 @@ Early surfing: Lv. 15–21.
   Lv. 33–34). Only evolved forms of the Wurmple line (Silcoon and Cascoon
   evolve at 10), Weepinbell (Bellsprout evolves at 21) and Swalot (Gulpin
   evolves at 26). No Tropius: it is not obtainable for now (place not
-  decided). Surfing and fishing are still temporary (see below).
+  decided).
+- **Route 119 water** (river, the same day and night): surfing gives
+  Floatzel (60%) and Bibarel (30%), Lv. 31–33, then Masquerain (5%,
+  Lv. 32–34) and Golduck (5%, Lv. 33–34). Old Rod: Magikarp only. Good
+  Rod: Basculin Red-Striped (60%), Corphish (37%, Lv. 10–29, below
+  Crawdaunt's level) and Feebas (3%). Super Rod: Basculin Red-Striped
+  (40%), Crawdaunt (40%), Basculin Blue-Striped (19%) and Gyarados (1%).
+  No Tentacool, Carvanha or Sharpedo (sea species). Bidoof is not wild:
+  it is obtained by breeding from Bibarel.
 - **Mirage Tower** (1F–4F, day and night alike, Lv. 26–28): 1F and 2F have
   Baltoy (40%), Bronzor (25%), Yamask (20%) and Golett (15%); 3F and 4F
   have Golett (30%), Bronzor (25%), Yamask (25%), Baltoy (15%) and
@@ -124,7 +132,7 @@ Early surfing: Lv. 15–21.
 - **Route 114 surfing**: Poliwag (60%) and Tympole (30%), Lv. 20–24;
   rarely Poliwhirl (6%) and Palpitoad (4%), Lv. 25–27.
 - **Obtained only by breeding** from a wild evolved form: Poochyena
-  (Mightyena, Route 121), Seedot (Nuzleaf, Routes 114 and 121), Lotad
+  (Mightyena, Route 121), Bidoof (Bibarel, Route 119), Seedot (Nuzleaf, Routes 114 and 121), Lotad
   (Lombre, Route 114), Shroomish (Breloom,
   Route 123), Ralts (Kirlia, Route 123), Nincada (Ninjask, Route 120),
   Weedle and Kakuna (Beedrill, Deep Petalburg Woods), Abra (Kadabra,

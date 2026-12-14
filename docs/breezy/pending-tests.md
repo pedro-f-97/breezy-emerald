@@ -316,6 +316,11 @@ fixed and retested.
   - [ ] With the Devon Scope, it asks to use the Scope, appears and starts a wild battle with a Kecleon (Lv. 30).
   - [ ] After winning, catching or running, it is gone and does not come back.
 
+- [ ] **Route 119 wild Pokémon (water)** — in-game testing pending:
+  - [ ] Surfing (Lv. 31–34): Floatzel and Bibarel most often, rarely Masquerain and Golduck; no Tentacool.
+  - [ ] Rod level 1: Magikarp only. Rod level 2: Magikarp, Basculin Red-Striped and Corphish, rarely Feebas (Lv. 20–25). Rod level 3: also Basculin Blue-Striped and Crawdaunt, rarely Gyarados; never Carvanha, Sharpedo or Tentacool.
+  - [ ] The DexNav and the Pokédex area screen show them on Route 119.
+
 - [ ] **Route 119 wild Pokémon (grass)** — partly validated in the emulator (2026-12-14): a wild Weepinbell Lv. 34 in the south grass. Pending:
   - [ ] By day: Weepinbell and Exeggcute most often, then Swalot and Beautifly, sometimes Croagunk, Scyther and Vigoroth, rarely Kecleon, Lv. 31–34; no Tropius, Gulpin, Wurmple, Silcoon or Cascoon.
   - [ ] At night: the same, with Dustox instead of Beautifly; surfing and fishing stay the same day and night.
