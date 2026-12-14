@@ -50,7 +50,8 @@ Route 101 (2–3), Route 103 (2–4), Route 102 (4–5), Route 104 south (4–6)
 Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
-Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27).
+Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
+Desert (26–28).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -73,6 +74,12 @@ Early surfing: Lv. 15–21.
 - **Desert Underpass**: Woobat (35%, Lv. 21–25), Ditto (35%, Lv. 21–25),
   Zubat (20%, Lv. 21–22) and Golbat (10%, Lv. 23–25), day and night.
   Swoobat and Crobat are not wild (friendship evolutions).
+- **Desert** (grass, day and night alike): Sandile and Trapinch (20% each,
+  Lv. 26), Hippopotas (20%, Lv. 26 and 28), Maractus and Cacnea (15%
+  each, Lv. 27–28), and rarely Stunfisk and Vullaby (5% each, Lv. 27–28).
+  No Sandshrew or Baltoy (Baltoy is reserved for the Mirage Tower);
+  Cubone, Sandslash, Diglett and Skorupi lines are planned for the
+  Desert Passage cave.
 - **Route 113**: Spinda (30%), Meditite (25%), Kadabra (14%), Drowzee
   (10%, Lv. 23–25), Hypno (5%, Lv. 26), Larvesta by day or Gligar at
   night (11%) and Skarmory (5%), Lv. 23–27.

@@ -232,7 +232,7 @@ fixed and retested.
   - [ ] Walking through either opening on Route 111's east edge (x 39, y 39–41 and y 57–58) enters the Desert seamlessly: sandstorm and desert music start, the map name popup shows DESERT; walking back restores Route 111's weather and music.
   - [ ] Without the Go-Goggles, stepping on an opening shows the sandstorm message and pushes the player back; with them the player passes.
   - [ ] The south opening is blocked by the Rock Smash rocks at (39, 57) and (38, 58) (a third at (38, 60)); each breaks and comes back after leaving the route.
-  - [ ] Desert wild Pokémon are Sandshrew, Trapinch, Baltoy and Cacnea (Lv. 19–22) on the sand; the DexNav and the Pokédex area screen show them on the Desert.
+  - [ ] Desert wild Pokémon (Lv. 26–28, day and night): Sandile and Trapinch (20% each), Hippopotas (20%), Maractus and Cacnea (15% each), rarely Stunfisk and Vullaby; no Sandshrew or Baltoy; the DexNav and the Pokédex area screen show them on the Desert.
   - [ ] The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia, Branden), the Hiker and the items are in the same places as before; Dusty registers in the PokéNav and his rematch works on the Desert.
   - [ ] Mirage Tower: on days it is visible it can be entered and left (warp in front of the tower); on other days the sand is there instead; the Mirage Tower landmark shows on the top Desert cell of the PokéNav map and the Desert Ruins on the bottom one.
   - [ ] Region map (Pokédex area, PokéNav, Fly map): the Desert is drawn as a route beside Route 111 (x 9, y 2–4); the cursor shows DESERT on all three cells and the player icon follows the Desert's position.

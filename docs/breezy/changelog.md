@@ -29,6 +29,8 @@ a new one. Details live in the other documents; history lives in git.
   places, new species from Generations I–VI, and day and night tables.
 - Rustboro City has tall grass with its own wild Pokémon.
 - Desert Underpass: Woobat, Ditto, Zubat and Golbat around level 21–25.
+- Desert: Sandile, Trapinch, Hippopotas, Maractus, Cacnea, and rarely
+  Stunfisk and Vullaby around level 26–28.
 - Route 113: Spinda, Meditite, Kadabra, Drowzee, Hypno and Skarmory
   around level 23–27, with Larvesta by day and Gligar at night.
 - Route 111: Nidoran, Phanpy, Blitzle, Doduo and Girafarig in the grass,
