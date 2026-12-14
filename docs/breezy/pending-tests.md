@@ -302,6 +302,11 @@ fixed and retested.
   - [ ] Fiery Path (including the small room by the north door): Slugma, Torkoal and Numel, sometimes Houndoom, very rarely Magby (Lv. 27–28), Lv. 26–28, day and night alike; no Camerupt or Magmar.
   - [ ] The DexNav and the Pokédex area screen show them on Route 112 and the Fiery Path.
 
+- [ ] **Route 119 wild Pokémon (grass)** — partly validated in the emulator (2026-12-14): a wild Weepinbell Lv. 34 in the south grass. Pending:
+  - [ ] By day: Weepinbell and Exeggcute most often, then Swalot and Beautifly, sometimes Croagunk, Scyther and Vigoroth, rarely Kecleon, Lv. 31–34; no Tropius, Gulpin, Wurmple, Silcoon or Cascoon.
+  - [ ] At night: the same, with Dustox instead of Beautifly; surfing and fishing stay the same day and night.
+  - [ ] The DexNav and the Pokédex area screen show them on Route 119.
+
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
   - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.

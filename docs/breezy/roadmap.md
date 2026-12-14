@@ -202,6 +202,8 @@ Deep Petalburg Woods. Old Rod tables done for the early water areas (Routes
 Route 103 to Slateport City. Deferred: the other surfing tables, Good Rod,
 Super Rod and Dive, legendaries, fossils, other-generation starters and the
 Safari Zone.
+Open: a place for Tropius, which is not obtainable since it was removed
+from Route 119.
 
 ### Urban Wild Encounters (Mauville City)
 

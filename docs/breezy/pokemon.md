@@ -52,7 +52,7 @@ Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
 Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
 Route 112 (25–28, reached early from the north of Route 111), Desert and
-Desert Passage (26–28), Rocky Canyon (28–30), Fiery Path (26–28, entered
+Desert Passage (26–28), Rocky Canyon (28–30), Route 119 (31–34), Fiery Path (26–28, entered
 from the south after Mauville City).
 Early surfing: Lv. 15–21.
 
@@ -105,6 +105,13 @@ Early surfing: Lv. 15–21.
   (the way south is blocked, `world.md`) but has the same table. Houndour
   is not wild here (it evolves at 24), nor Camerupt (Numel evolves at 33)
   or Magmar (Magby evolves at 30).
+- **Route 119** (grass, Lv. 31–34): Weepinbell (30%), Exeggcute (30%),
+  Swalot (14%), Beautifly by day or Dustox at night (10%, Lv. 31–32),
+  Croagunk (5%), Scyther (5%), Vigoroth (4%) and rarely Kecleon (2%,
+  Lv. 33–34). Only evolved forms of the Wurmple line (Silcoon and Cascoon
+  evolve at 10), Weepinbell (Bellsprout evolves at 21) and Swalot (Gulpin
+  evolves at 26). No Tropius: it is not obtainable for now (place not
+  decided). Surfing and fishing are still temporary (see below).
 - **Mirage Tower** (1F–4F, day and night alike, Lv. 26–28): 1F and 2F have
   Baltoy (40%), Bronzor (25%), Yamask (20%) and Golett (15%); 3F and 4F
   have Golett (30%), Bronzor (25%), Yamask (25%), Baltoy (15%) and

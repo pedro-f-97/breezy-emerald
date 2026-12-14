@@ -42,6 +42,9 @@ a new one. Details live in the other documents; history lives in git.
   by day and Vulpix at night.
 - Fiery Path: Slugma, Torkoal, Numel, Houndoom and rarely Magby around
   level 26–28.
+- Route 119: Weepinbell, Exeggcute, Swalot, Croagunk, Scyther, Vigoroth
+  and Kecleon around level 31–34, with Beautifly by day and Dustox at
+  night.
 - Feebas is fished in Meteor Falls instead of the Route 119 tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.
