@@ -390,8 +390,9 @@ Psyducks.
   time of day; music `MUS_ROUTE110`, the Route 111 theme). Its own region
   map section `MAPSEC_ROCKY_CANYON`, named ROCKY CANYON (stone popup), takes
   the three empty cells x 10, y 0–2 between the Desert and Route 119
-  (its top cell touches the northernmost Route 119 cell); the map
-  graphics are unchanged and it has no Fly point. The player walks along the bottom of a rocky canyon cut
+  (its top cell touches the northernmost Route 119 cell). The cells are
+  drawn as a route in the style of the others (orange at the top, sand
+  lower down; region map tiles 236–238), and it has no Fly point. The player walks along the bottom of a rocky canyon cut
   into a sand plateau that cannot be reached. It is entered in the south
   by a cave door at (10, 60) (warp 0, to the Desert Passage B1F mat). It
   winds north, with a nook to the west (around (5, 31)) and one to the east
