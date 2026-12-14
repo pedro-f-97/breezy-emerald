@@ -11011,26 +11011,64 @@ Naive Nature
 - Quick Attack
 - Detect
 
-=== TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
-Name: BRENDAN
+=== TRAINER_WALLY_ROUTE_119 ===
+Name: WALLY
 Class: Rival
-Pic: Brendan
+Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Altaria @ Sitrus Berry
+Level: 37
+IVs: 14 HP / 6 Atk / 12 Def / 22 SpA / 11 SpD / 21 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Pulse
+- Round
+- Sing
+- Cotton Guard
 
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Roserade
+Level: 37
+IVs: 12 HP / 5 Atk / 10 Def / 23 SpA / 21 SpD / 22 Spe
+Ability: Natural Cure
+Timid Nature
+- Giga Drain
+- Toxic
+- Toxic Spikes
+- Synthesis
 
-Grovyle
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Lopunny
+Level: 37
+IVs: 13 HP / 22 Atk / 9 Def / 6 SpA / 10 SpD / 23 Spe
+Ability: Limber
+Jolly Nature
+- Fake Out
+- Facade
+- Double Kick
+- Agility
+
+Mismagius
+Level: 38
+IVs: 11 HP / 5 Atk / 12 Def / 22 SpA / 21 SpD / 13 Spe
+Ability: Levitate
+Timid Nature
+- Hex
+- Mystical Fire
+- Power Gem
+- Pain Split
+
+Gardevoir @ Twisted Spoon
+Level: 39
+IVs: 21 HP / 6 Atk / 12 Def / 31 SpA / 22 SpD / 31 Spe
+Ability: Trace
+Modest Nature
+- Psybeam
+- Dazzling Gleam
+- Mystical Fire
+- Calm Mind
 
 === TRAINER_BRENDAN_ROUTE_103_TREECKO ===
 Name: BRENDAN

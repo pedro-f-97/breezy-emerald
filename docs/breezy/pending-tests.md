@@ -321,6 +321,11 @@ fixed and retested.
   - [ ] With the Devon Scope, it asks to use the Scope, appears and starts a wild battle with a Kecleon (Lv. 30).
   - [ ] After winning, catching or running, it is gone and does not come back.
 
+- [ ] **Route 119: Wally's battle** — partly validated in the emulator (2026-12-14): stepping on (25, 31), Wally walks across the bridge, his lines fit the box and the battle starts with Altaria (Lv. 37); in a test build without the battle, he gives HM02 Fly, his lines fit and he flies away. Pending:
+  - [ ] The trigger also works from (26, 31); after a loss the battle starts again on the next visit; after the win the scene does not repeat.
+  - [ ] Wally's team matches the world viewer (Trainers mode); Gardevoir's Trace works.
+  - [ ] Fly can be used with the Feather Badge; Scott no longer appears.
+
 - [ ] **Weather Institute without Team Aqua** — partly validated in the emulator (2026-12-14): 1F has the two workers and no Grunts; on 2F (test build with the Route 119 state already set) there is no Team Aqua, the scientist gives Castform and his new lines fit the box. Pending:
   - [ ] On Route 119, the bridge by the institute (x 13, y 33–34) is free, with no Grunts.
   - [ ] Entering the institute from Route 119 in a normal game: no Grunts on 1F or 2F; the scientist gives Castform (Lv. 30, holding Mystic Water) once, then talks about the rain.

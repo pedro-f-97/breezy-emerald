@@ -103,6 +103,7 @@ a new one. Details live in the other documents; history lives in git.
 - Steven gives the Devon Scope at the west entrance of Fortree City
   instead of on Route 120.
 - A third invisible Kecleon waits in the north-west of Route 119.
+- Wally replaces the rival battle on Route 119 and gives HM02 Fly.
 - Team Aqua no longer takes over the Weather Institute; its scientist
   gives Castform (level 30) to help with the Pokédex.
 - Mr. Stone's LETTER goes to Steven in a new Fossil Tunnel in Meteor

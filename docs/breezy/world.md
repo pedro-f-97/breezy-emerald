@@ -434,6 +434,13 @@ Psyducks.
   Kecleon (`EventScript_Kecleon`): with the Devon Scope it starts a wild
   battle with a Kecleon (Lv. 30) and is gone after the battle. The
   position is temporary, until Route 119 is redone.
+- **Route 119 Wally**: Wally replaces the rival battle. Stepping on
+  (25, 31) or (26, 31) the first time (`VAR_ROUTE119_STATE` 0) makes him
+  walk across the bridge from (17, 33); the battle is required. Beaten, he
+  gives HM02 Fly (`FLAG_RECEIVED_HM_FLY`) and flies away on his Altaria
+  (`VAR_ROUTE119_STATE` 1). The two rival objects now show Wally
+  (`LOCALID_ROUTE119_WALLY_ON_BRIDGE`, `LOCALID_ROUTE119_WALLY`); Scott no
+  longer appears after the battle and his object was removed.
 - **Route 119 Weather Institute**: Team Aqua never comes. On entering
   Route 119 (`Route119_EventScript_SetInstituteWithoutAqua`), the
   institute is set to its final state (`VAR_WEATHER_INSTITUTE_STATE` = 2,

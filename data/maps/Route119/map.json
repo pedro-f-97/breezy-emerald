@@ -222,8 +222,8 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_ROUTE119_RIVAL",
-      "graphics_id": "OBJ_EVENT_GFX_VAR_0",
+      "local_id": "LOCALID_ROUTE119_WALLY",
+      "graphics_id": "OBJ_EVENT_GFX_WALLY",
       "x": 25,
       "y": 32,
       "elevation": 3,
@@ -340,8 +340,8 @@
       "flag": "FLAG_HIDE_ROUTE_119_TEAM_AQUA"
     },
     {
-      "local_id": "LOCALID_ROUTE119_RIVAL_ON_BIKE",
-      "graphics_id": "OBJ_EVENT_GFX_VAR_3",
+      "local_id": "LOCALID_ROUTE119_WALLY_ON_BRIDGE",
+      "graphics_id": "OBJ_EVENT_GFX_WALLY",
       "x": 17,
       "y": 33,
       "elevation": 4,
@@ -575,20 +575,6 @@
       "flag": "FLAG_ITEM_ROUTE_119_ELIXIR_2"
     },
     {
-      "local_id": "LOCALID_ROUTE119_SCOTT",
-      "graphics_id": "OBJ_EVENT_GFX_SCOTT",
-      "x": 28,
-      "y": 25,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "0x0",
-      "flag": "FLAG_HIDE_ROUTE_119_SCOTT"
-    },
-    {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 17,
       "y": 82,
@@ -678,7 +664,7 @@
       "elevation": 0,
       "var": "VAR_ROUTE119_STATE",
       "var_value": "0",
-      "script": "Route119_EventScript_RivalTrigger1"
+      "script": "Route119_EventScript_WallyTrigger1"
     },
     {
       "type": "trigger",
@@ -687,7 +673,7 @@
       "elevation": 0,
       "var": "VAR_ROUTE119_STATE",
       "var_value": "0",
-      "script": "Route119_EventScript_RivalTrigger2"
+      "script": "Route119_EventScript_WallyTrigger2"
     },
     {
       "type": "weather",

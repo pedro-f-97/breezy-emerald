@@ -115,7 +115,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115, Meteor Falls, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon, the north of Route 112, the Fortree Gym and Route 119 (the south of Route 112, after Mauville City, and the rematches of Routes 114, 111 and 112 and of Dusty, Winona's rematches, the Route 119 rival battle and the rematches of Jackson and Catherine still vanilla) (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115, Meteor Falls, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon, the north of Route 112, the Fortree Gym and Route 119 (the south of Route 112, after Mauville City, and the rematches of Routes 114, 111 and 112 and of Dusty, Winona's rematches and the rematches of Jackson and Catherine still vanilla) (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
 | Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
@@ -331,7 +331,8 @@ Briney's Cottage).
    of named trainers, visitors from Kanto), e.g. blocking the next Gym until
    the challenge is done; at the end he invites the player to the Battle
    Frontier. Done: Tucker's Battle Dome challenge in Rustboro City and
-   Spenser's Battle Palace challenge after Norman's Gym.
+   Spenser's Battle Palace challenge after Norman's Gym. Planned: a
+   challenge after the Fortree Gym.
 2. **Teams Aqua and Magma** become more threatening: fewer repeated
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
@@ -356,7 +357,7 @@ Briney's Cottage).
 5. **Not yet defined**: the dozen remaining lines that treat the player as
    Norman's child (e.g. Wally's house, Oldale Town); whether the Trick House
    puzzle that needs the Balance Badge (now the second badge) should change;
-   Wally's other appearances (beyond Petalburg City and Route 114), Scott's trainer list and
+   Wally's other appearances (beyond Petalburg City and Routes 114 and 119), Scott's trainer list and
    Gyms, how the weather effects work, which legendaries join as guests and
    how the guest is implemented.
 

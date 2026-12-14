@@ -171,6 +171,7 @@ In story order:
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
 | Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
 | Fortree Gym | Six optional trainers, then Winona | 31–33, 36–40 |
+| Route 119 | Wally, required, five Pokémon | 37–39 |
 | Route 119 | Seventeen route trainers, north (Fortree City) to south | 35–38 |
 
 ## Notes by Area
@@ -254,7 +255,7 @@ In story order:
   Falls exit, after Tabitha. His new Roselia and Buneary join Swablu and
   Kirlia, his ace (level 29, below Gardevoir's evolution level).
 - Wally's Ralts line has Trace in every battle (Petalburg City and
-  Route 114), as it is the same Pokémon.
+  Routes 114 and 119), as it is the same Pokémon.
 - Route trainers come after Wally: south trainers at 26–27, centre and
   north trainers at 26–28.
 - Sr. and Jr. Tyra & Ivy (double battle) no longer use Roselia, which is
@@ -364,5 +365,11 @@ In story order:
   Rachel's Azumarill sets rain for Floatzel's Swift Swim.
 - Weezing (Hideo) and Pyroar (Dayton) replace Koffing and Litleo, which
   evolve at 35. Donald's Vivillon has the Jungle pattern.
-- Still vanilla: the rival battle (to be reworked separately) and the
-  rematches of Jackson and Catherine.
+- Wally (`TRAINER_WALLY_ROUTE_119`, the former
+  `TRAINER_BRENDAN_ROUTE_119_MUDKIP` entry) replaces the rival battle,
+  since the last battle was against the rival on Route 111: Altaria (the
+  Pokémon he flies away on), Roserade, Lopunny, Mismagius and Gardevoir
+  (39, his ace, Twisted Spoon). Roserade and Mismagius are approved
+  exceptions to the stone rule (the Shiny Stone and Dusk Stone are not
+  obtainable). The six Route 119 rival entries are unused.
+- Still vanilla: the rematches of Jackson and Catherine.
