@@ -277,7 +277,7 @@ fixed and retested.
   - [ ] All six item balls can be reached and picked up once (1F: Hyper Potion, Escape Rope, Ether; B1F: Revive, Full Heal, Soft Sand), and none of them blocks a path or sits in a trainer's line of sight.
 
 - [ ] **Desert Canyon map** — partly validated in the emulator (2026-12-14): the B1F mat at (17, 24) leads to the canyon door at (10, 60), the canyon floor, walls and sand plateau look right, and the grass path reaches the east edge. Pending:
-  - [ ] The whole canyon can be walked with no invisible walls or gaps; walls, the sand plateau and the trees cannot be entered; the small rocks on the floor block the way only on their own tile.
+  - [ ] The whole canyon can be walked with no invisible walls or gaps; walls, the sand plateau and the trees cannot be entered; the boulder and the small rocks on the floor block only their own tiles.
   - [ ] Entering the door at (10, 60) returns to the B1F mat; the map is darker at night like other routes.
   - [ ] In Porymap, the Fortree metatiles `0x318`–`0x325` look like their General originals, and Route 119 and Fortree City look unchanged.
 

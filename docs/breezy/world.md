@@ -390,7 +390,10 @@ Psyducks.
   by a cave door at (10, 60) (warp 0, to the Desert Passage B1F mat). It
   winds north, with a nook to the west (around (5, 31)) and one to the east
   (around (25, 23)), and turns east at the top. A grass path through trees
-  leaves by the east edge at y 4–8. The canyon floor uses metatiles with
+  leaves by the east edge at y 4–8. The side walls slope down in up to three
+  steps; the plateau has rock outcrops, boulders and pebbles, and the floor
+  has pebbles, one boulder and five small rocks, none of which closes the
+  way. The canyon floor uses metatiles with
   `MB_CAVE`, so wild Pokémon can appear anywhere on it (`gameplay.md`), but
   it has no wild table yet. Still to do: the connection to Route 119 (to
   be made when Route 119 is redone), wild Pokémon, trainers and items.
