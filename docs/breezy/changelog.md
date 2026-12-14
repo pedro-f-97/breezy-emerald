@@ -38,6 +38,10 @@ a new one. Details live in the other documents; history lives in git.
 - Route 111: Nidoran, Phanpy, Blitzle, Doduo and Girafarig in the grass,
   with Zangoose by day and Seviper at night; Wooper, Psyduck and Quagsire
   on the pond, and Barboach, Goldeen and their evolutions when fishing.
+- Route 112: Litleo, Heatmor and Durant around level 25–28, with Growlithe
+  by day and Vulpix at night.
+- Fiery Path: Slugma, Torkoal, Numel, Houndoom and rarely Magby around
+  level 26–28.
 - Feebas is fished in Meteor Falls instead of the Route 119 tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.

@@ -51,7 +51,9 @@ Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
 Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
-Desert and Desert Passage (26–28).
+Route 112 (25–28, reached early from the north of Route 111), Desert and
+Desert Passage (26–28), Rocky Canyon (28–30), Fiery Path (26–28, entered
+from the south after Mauville City).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -92,6 +94,17 @@ Early surfing: Lv. 15–21.
   (Marowak at 28) and Swoobat is not wild. Gabite is the only form of the
   Garchomp line found here (Gible evolves at 24); Gible comes only by
   breeding and Garchomp only by evolution (Lv. 48).
+- **Route 112** (grass, Lv. 25–28): one table for the north and south
+  grass, at the level of the north part, which is reached early from the
+  north of Route 111. Litleo (34%), Growlithe by day or Vulpix at night
+  (34%), Heatmor (16%) and Durant (16%). No Numel.
+- **Fiery Path** (cave floor, day and night alike, Lv. 26–28): Slugma
+  (34%), Torkoal (34%), Numel (20%), Houndoom (10%) and rarely Magby (2%,
+  Lv. 27–28; an exception to the rule that baby Pokémon are wild only on
+  the first routes). The small room by the north door is reached early
+  (the way south is blocked, `world.md`) but has the same table. Houndour
+  is not wild here (it evolves at 24), nor Camerupt (Numel evolves at 33)
+  or Magmar (Magby evolves at 30).
 - **Mirage Tower** (1F–4F, day and night alike, Lv. 26–28): 1F and 2F have
   Baltoy (40%), Bronzor (25%), Yamask (20%) and Golett (15%); 3F and 4F
   have Golett (30%), Bronzor (25%), Yamask (25%), Baltoy (15%) and
@@ -118,11 +131,11 @@ Early surfing: Lv. 15–21.
 ### Temporary tables
 
 These tables are placeholders until their area is redesigned: Routes
-110, 112, 118, 120 and 123, Route 114 fishing, Fiery Path,
+110, 118, 120 and 123, Route 114 fishing,
 Granite Cave 1F and Steven's room, Meteor Falls, Victory Road, Sky
 Pillar, the Safari Zone, Seafloor Cavern, Cave of Origin and Shoal Cave.
 In particular:
-- Route 118 grass is Wobbuffet only and Route 112 Numel only; Route 120
+- Route 118 grass is Wobbuffet only; Route 120
   has two species.
 - The other Meteor Falls rooms are Solrock by day and Lunatone at night
   only, on grass and surfing.

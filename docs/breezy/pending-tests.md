@@ -293,6 +293,11 @@ fixed and retested.
   - [ ] After the real Mt. Chimney event the grunt and the machine are gone; with the Heat Badge the middle boulder can be pushed and the way to the north door is open in both directions.
   - [ ] The Toxic TM branch (y 15) and the Fire Stone are reached from the south door as before.
 
+- [ ] **Route 112 and Fiery Path wild Pokémon** — partly validated in the emulator (2026-12-14): a wild Durant Lv. 28 in the south grass of Route 112 and a wild Numel Lv. 26 in the Fiery Path. Pending:
+  - [ ] Route 112 grass (north and south parts): Litleo, Heatmor and Durant, with Growlithe by day and Vulpix at night, Lv. 25–28; no Numel.
+  - [ ] Fiery Path (including the small room by the north door): Slugma, Torkoal and Numel, sometimes Houndoom, very rarely Magby (Lv. 27–28), Lv. 26–28, day and night alike; no Camerupt or Magmar.
+  - [ ] The DexNav and the Pokédex area screen show them on Route 112 and the Fiery Path.
+
 - [ ] **Fallarbor Town: Desert Underpass entrance, no Battle Tent** — in-game testing pending.
   - [ ] Fallarbor shows no Battle Tent building or sign; the area in its place can be walked on and the cave entrance at (7, 3) looks right.
   - [ ] Entering the cave leads to the Desert Underpass before the Hall of Fame; leaving it puts the player back in front of the cave in Fallarbor.
