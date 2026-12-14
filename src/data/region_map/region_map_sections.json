@@ -659,8 +659,8 @@
     {
       "id": "MAPSEC_DESERT_RUINS",
       "name": "DESERT RUINS",
-      "x": 8,
-      "y": 3,
+      "x": 9,
+      "y": 4,
       "width": 1,
       "height": 1
     },
@@ -1546,7 +1546,7 @@
     {
       "id": "MAPSEC_MIRAGE_TOWER",
       "name": "MIRAGE TOWER",
-      "x": 8,
+      "x": 9,
       "y": 2,
       "width": 1,
       "height": 1
