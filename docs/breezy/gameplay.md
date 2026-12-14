@@ -211,6 +211,15 @@ version 1.18.1.
 - **Side forest entrances** (Rustboro tileset): `0x35E`/`0x35F` side
   entrance (east/west arrow warp), `0x360` dark floor beyond it,
   `0x361`/`0x362` light exit (west/east arrow warp).
+- **Desert Canyon metatiles** (Fortree tileset, `0x318`–`0x325`): built
+  from General graphics. `0x31D` is the mountain ground `0x071` with
+  `MB_CAVE`, and `0x322`/`0x31E` are the pebble grounds `0x076`/`0x077`
+  with `MB_CAVE`; on these tiles land encounters happen without grass.
+  `0x320` (NW), `0x323` (N), `0x325` (NE), `0x321` (W), `0x31C` (E),
+  `0x324` (SW) and `0x31F` (SE) are the mountain edges `0x068`–`0x07A`
+  over the rock ground instead of grass, and `0x318`–`0x31B` are the
+  boulder `0x093`/`0x094`/`0x09B`/`0x09C` over sand (`0x121`). Existing
+  Fortree metatiles are unchanged.
 - **Secret Base entrance metatiles**: in `sSecretBaseEntranceMetatiles`
   the tree and the red and yellow caves open into their own closed
   metatile, because their open metatiles are now Rock Climb walls.

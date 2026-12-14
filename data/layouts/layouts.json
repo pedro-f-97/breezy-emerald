@@ -9400,6 +9400,17 @@
       "border_filepath": "data/layouts/DesertPassage_B1F/border.bin",
       "blockdata_filepath": "data/layouts/DesertPassage_B1F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DESERT_CANYON",
+      "name": "DesertCanyon_Layout",
+      "width": 36,
+      "height": 72,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/DesertCanyon/border.bin",
+      "blockdata_filepath": "data/layouts/DesertCanyon/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

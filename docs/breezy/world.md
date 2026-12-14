@@ -377,12 +377,23 @@ Psyducks.
   trainers (`trainers.md`). Items (Poké Balls, one flag each,
   `FLAG_ITEM_DESERT_PASSAGE_*`): 1F Hyper Potion (3, 5), Escape Rope (1, 12)
   and Ether (22, 23); B1F Revive (1, 6), Full Heal (3, 23) and Soft Sand
-  (29, 10). A second exit on B1F, leading through a gorge to the north of
-  Route 119 and Fortree City, comes later (the map name popup still says
-  DESERT).
+  (29, 10). B1F has a second exit, a mat at (17, 24) (warp 1), leading to
+  the Desert Canyon (the map name popup still says DESERT).
   - Open: Soft Sand is also given by the girl on Route 109
     (`Route109_EventScript_SoftSandGirl`); her gift is to be changed to
     another item (not decided yet).
+- **Desert Canyon (new, In Progress)**: `MAP_DESERT_CANYON`, a route-type map
+  (36×72, General + Fortree tilesets, `MAP_TYPE_ROUTE`, so it is tinted by
+  time of day; music `MUS_ROUTE110`, the Route 111 theme; map name popup
+  DESERT for now). The player walks along the bottom of a rocky canyon cut
+  into a sand plateau that cannot be reached. It is entered in the south
+  by a cave door at (10, 60) (warp 0, to the Desert Passage B1F mat). It
+  winds north, with a nook to the west (around (5, 31)) and one to the east
+  (around (25, 23)), and turns east at the top. A grass path through trees
+  leaves by the east edge at y 4–8. The canyon floor uses metatiles with
+  `MB_CAVE`, so wild Pokémon can appear anywhere on it (`gameplay.md`), but
+  it has no wild table yet. Still to do: the connection to Route 119 (to
+  be made when Route 119 is redone), wild Pokémon, trainers and items.
 - **Desert Underpass**: the Claw Fossil is there from the start (no longer
   the fossil left over from the Mirage Tower choice).
 - **Mirage Tower 4F**: only the Root Fossil; taking it still makes the

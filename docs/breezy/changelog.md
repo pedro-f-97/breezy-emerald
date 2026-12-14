@@ -103,7 +103,8 @@ a new one. Details live in the other documents; history lives in git.
 - Terra Cave never appears on Routes 114 and 115.
 - A new cave, the Desert Passage (two floors), opens in the north-west of the
   desert, with Woobat, Skorupi, Sandslash, Cubone and Dugtrio, and Marowak
-  and Gabite on the lower floor, four trainers and six items.
+  and Gabite on the lower floor, four trainers and six items. Its lower
+  floor leads to a rocky canyon (still being built).
 - The Mirage Tower has its own Pokémon: Baltoy, Bronzor, Yamask and Golett,
   and Sigilyph on the upper floors, instead of Sandshrew and Trapinch.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the

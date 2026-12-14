@@ -196,6 +196,7 @@ gStdScripts_End::
 	.include "data/maps/MeteorFalls_FossilTunnel/scripts.inc"
 	.include "data/maps/DesertPassage_1F/scripts.inc"
 	.include "data/maps/DesertPassage_B1F/scripts.inc"
+	.include "data/maps/DesertCanyon/scripts.inc"
 	.include "data/maps/LittlerootTown_BrendansHouse_1F/scripts.inc"
 	.include "data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc"
 	.include "data/maps/LittlerootTown_MaysHouse_1F/scripts.inc"
