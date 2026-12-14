@@ -327,9 +327,14 @@ fixed and retested.
   - [ ] Scott no longer calls on the PokéNav after the Fortree Gym.
   - [ ] Greta's team matches the world viewer (Trainers mode).
 
-- [ ] **Route 119: third invisible Kecleon** — partly validated in the emulator (2026-12-14): at (4, 3) it blocks the player and, without the Devon Scope, shows "Something unseeable is in the way." Pending:
+- [ ] **Route 119: third invisible Kecleon** — partly validated in the emulator (2026-12-14): at (4, 3), its old position, it blocked the player and, without the Devon Scope, showed "Something unseeable is in the way." Pending:
+  - [ ] At (28, 11) it blocks the nook in the same way.
   - [ ] With the Devon Scope, it asks to use the Scope, appears and starts a wild battle with a Kecleon (Lv. 30).
   - [ ] After winning, catching or running, it is gone and does not come back.
+
+- [ ] **Route 119 north-west redraw** — the new lake, bridge and cave door (2026-12-14). Pending:
+  - [ ] The bridge west of the Fortree City path leads to the cave door at (5, 6) (no warp yet, so nothing happens there).
+  - [ ] The Rare Candy (13, 18), the two berry trees (8, 23) and (9, 23) and the Nugget (19, 5), behind the invisible Kecleon at (19, 6), can be picked up.
 
 - [ ] **Route 119: Wally's battle** — partly validated in the emulator (2026-12-14): stepping on (25, 31), Wally walks across the bridge, his lines fit the box and the battle starts with Altaria (Lv. 37); in a test build without the battle, he gives HM02 Fly, his lines fit and he flies away. Pending:
   - [ ] The trigger also works from (26, 31); after a loss the battle starts again on the next visit; after the win the scene does not repeat.

@@ -105,7 +105,7 @@ a new one. Details live in the other documents; history lives in git.
   Tabitha battles the player while a Grunt runs off with the METEORITE.
 - Steven gives the Devon Scope at the west entrance of Fortree City
   instead of on Route 120.
-- A third invisible Kecleon waits in the north-west of Route 119.
+- A third invisible Kecleon waits in the north of Route 119, near Fortree City.
 - Wally replaces the rival battle on Route 119 and gives HM02 Fly.
 - Team Aqua no longer takes over the Weather Institute; its scientist
   gives Castform (level 30) to help with the Pokédex.

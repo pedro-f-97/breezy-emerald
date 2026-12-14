@@ -428,11 +428,17 @@ Psyducks.
   Maniac's cave-in line and post-game move are removed.
 - **Slateport City**: the market decoration stall sells nothing.
 - **Route 119**: a third invisible Kecleon (`Route119_EventScript_Kecleon3`,
-  `FLAG_HIDE_ROUTE_119_KECLEON_3`) at (4, 3), in the north-west grass nook
-  near where the Rocky Canyon is to connect. It works like the two vanilla
-  Kecleon (`EventScript_Kecleon`): with the Devon Scope it starts a wild
-  battle with a Kecleon (Lv. 30) and is gone after the battle. The
-  position is temporary, until Route 119 is redone.
+  `FLAG_HIDE_ROUTE_119_KECLEON_3`) at (28, 11), in a one-tile nook south
+  of the path west of Fortree City, next to the Trainer Tips sign. It
+  works like the two vanilla Kecleon (`EventScript_Kecleon`): with the
+  Devon Scope it starts a wild battle with a Kecleon (Lv. 30) and is gone
+  after the battle.
+- **Route 119 north-west**: the area above the waterfall north of the
+  Weather Institute is redrawn as a lake (elevation 1) fed by the river. A
+  bridge at y 8–9 crosses it from the path west of Fortree City to a cave
+  door at (5, 6) for the Rocky Canyon (no warp yet). The lake can only be
+  reached by climbing the waterfall; most of it uses the vanilla river
+  metatile, which has no Surf encounters. The Rare Candy is at (13, 18).
 - **Route 119 Wally**: Wally replaces the rival battle. Stepping on
   (25, 31) or (26, 31) the first time (`VAR_ROUTE119_STATE` 0) makes him
   walk across the bridge from (17, 33); the battle is required. Beaten, he
