@@ -340,6 +340,10 @@ fixed and retested.
   - [ ] Before Winona, the way south from Fortree City and from the Rocky Canyon door is closed (dirt path and tall grass).
   - [ ] After beating Winona, all five are gone on the next visit and the route is open.
 
+- [ ] **Route 120: couple on the bridge** — partly validated in the emulator (2026-12-14), in a test build with Steven's Route 120 flag set: the woman (13, 15) and the man (13, 16) stand on the bridge and their lines fit the box. Pending:
+  - [ ] Coming from Fortree City in a normal game, Steven is not on the bridge and the couple blocks both rows; the way south (west end of the bridge) cannot be reached.
+  - [ ] The couple faces west again after talking, towards the invisible Kecleon.
+
 - [ ] **Route 119: Wally's battle** — partly validated in the emulator (2026-12-14): stepping on (25, 31), Wally walks across the bridge, his lines fit the box and the battle starts with Altaria (Lv. 37); in a test build without the battle, he gives HM02 Fly, his lines fit and he flies away. Pending:
   - [ ] The trigger also works from (26, 31); after a loss the battle starts again on the next visit; after the win the scene does not repeat.
   - [ ] Wally's team matches the world viewer (Trainers mode); Gardevoir's Trace works.

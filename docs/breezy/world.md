@@ -483,8 +483,11 @@ Psyducks.
   set).
 - **Route 120**: Steven no longer waits on the bridge
   (`FLAG_HIDE_ROUTE_120_STEVEN` is set in Fortree City), so there is no
-  battle with the bridge Kecleon; the bridge is clear once the player has
-  the Devon Scope, as before.
+  battle with the bridge Kecleon. The bridge Kecleon at (12, 16) stays
+  (invisible, "Something unseeable is in the way."), and a couple at
+  (13, 15) and (13, 16), stuck behind it and unable to see it, blocks the
+  bridge, which is the only way south. Nothing removes them yet
+  (`FLAG_HIDE_ROUTE_120_BRIDGE_COUPLE` is not set by any script).
 - **Lilycove City**: Department Store 3F right counter is empty (X items);
   5F poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism

@@ -423,3 +423,26 @@ Route120_Text_RouteSignFortree:
 Route120_Text_RouteSign121:
 	.string "{RIGHT_ARROW} ROUTE 121\n"
 	.string "{LEFT_ARROW} ROUTE 120$"
+
+@ Breezy Emerald: a couple at (13, 15) and (13, 16) is stuck behind the
+@ invisible bridge Kecleon at (12, 16) and blocks the bridge
+@ (FLAG_HIDE_ROUTE_120_BRIDGE_COUPLE, not set by any script yet)
+Route120_EventScript_BridgeCoupleMan::
+	msgbox Route120_Text_BridgeCoupleMan, MSGBOX_NPC
+	end
+
+Route120_EventScript_BridgeCoupleWoman::
+	msgbox Route120_Text_BridgeCoupleWoman, MSGBOX_NPC
+	end
+
+Route120_Text_BridgeCoupleMan:
+	.string "There's something in the way…\n"
+	.string "I keep bumping into it, but I can't\l"
+	.string "see anything!\p"
+	.string "We're not moving until we figure out\n"
+	.string "what it is!$"
+
+Route120_Text_BridgeCoupleWoman:
+	.string "It feels cold and a little bumpy…\n"
+	.string "Could it be an invisible wall?\p"
+	.string "Honey, maybe the bridge is haunted…$"

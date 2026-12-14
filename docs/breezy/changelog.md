@@ -109,6 +109,8 @@ a new one. Details live in the other documents; history lives in git.
 - Wally replaces the rival battle on Route 119 and gives HM02 Fly.
 - A never-ending Snorlax and Blissey battle blocks Route 119 south of
   Fortree City until Winona is beaten.
+- A puzzled couple, stuck behind an invisible Kecleon, blocks the Route 120
+  bridge.
 - Team Aqua no longer takes over the Weather Institute; its scientist
   gives Castform (level 30) to help with the Pokédex.
 - Mr. Stone's LETTER goes to Steven in a new Fossil Tunnel in Meteor
