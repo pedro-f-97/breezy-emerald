@@ -171,6 +171,7 @@ fixed and retested.
   - [ ] The stairs at x 10–11, y 70 link the meadow and the west beach both ways; no invisible walls on the meadow or on the north beaches (flowers and grass by the trees can be walked on).
   - [ ] Without Surf the player cannot leave the south part; with Surf the north beaches, the trainers and Meteor Falls are reached.
   - [ ] The Woman, the Rustboro sign (x 16, y 64), the Super Potion (x 24, y 60) and the PP Up (x 30, y 61) can be reached and used.
+  - [ ] The two berry trees on the meadow (x 31, y 64–65) can be used from the tiles beside them: picking (validated in the emulator, 2026-12-14), planting and watering (fixed on 2026-12-14: their soil was one elevation below the meadow).
   - [ ] The Meteor Falls entrance at x 24, y 8 leads into Meteor Falls 1F, and leaving Meteor Falls that way puts the player back in front of it; the sign at x 22, y 9 reads.
   - [ ] Nob (x 19, y 46), Hector (x 16, y 31) and Marlene (x 29, y 46) spot the player and block no path after their battles; the Great Ball (x 32, y 55) can be picked up.
   - [ ] Later (post-game): the abnormal weather event never picks Route 115, and Route 115 shows no cave entrance or harsh sunlight.
