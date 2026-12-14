@@ -15861,13 +15861,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Growlithe
+Level: 29
+IVs: 4 HP / 9 Atk / 3 Def / 2 SpA / 5 SpD / 8 Spe
+Ability: Intimidate
+Brave Nature
+- Fire Fang
+- Bite
+- Retaliate
+- Howl
 
 Slugma
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 30
+IVs: 7 HP / 2 Atk / 5 Def / 10 SpA / 3 SpD / 2 Spe
+Ability: Flame Body
+Quiet Nature
+- Incinerate
+- Rock Slide
+- Clear Smog
+- Harden
 
 === TRAINER_SHAYLA ===
 Name: SHAYLA
@@ -15878,13 +15890,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Floette
+Level: 29
+IVs: 3 HP / 1 Atk / 4 Def / 8 SpA / 9 SpD / 5 Spe
+Ability: Flower Veil
+Calm Nature
+- Magical Leaf
+- Fairy Wind
+- Wish
+- Grassy Terrain
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bellossom
+Level: 30
+IVs: 6 HP / 2 Atk / 4 Def / 10 SpA / 5 SpD / 3 Spe
+Ability: Chlorophyll
+Gentle Nature
+- Petal Blizzard
+- Moonblast
+- Stun Spore
+- Moonlight
 
 === TRAINER_KYRA ===
 Name: KYRA

@@ -166,6 +166,7 @@ In story order:
 | Route 113 | Ten route trainers | 27–29 |
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
 | Route 111 (grass south of the desert) | Two route trainers | 29–30 |
+| Route 112 (north) | Kindler Bryant, Aroma Lady Shayla | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
 | Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
@@ -291,6 +292,21 @@ In story order:
 - The eight desert trainers are reworked, at 29–31: two Pokémon each (Beau
   three), with the strongest, Branden's Skarmory (Lv. 31), at the south
   end. Dusty's rematches (`DUSTY_2`–`DUSTY_5`) are still vanilla.
+
+### Route 112
+
+- Only the north part is reworked: Kindler Bryant (x 31, y 7) and Aroma
+  Lady Shayla (x 31, y 11), reached early from the north of Route 111,
+  at 29–30 like the trainers there.
+- The south part (Hiker Brice, Camper Larry, Picnicker Carol, Hiker
+  Trent and Trent's rematches) is still vanilla: it is reached only after
+  Mauville City in the planned story order, so its levels wait for the
+  curve of Fortree City, Routes 119 and 118 and Mauville.
+- Bryant uses local fire species (Growlithe from Route 112, Slugma from
+  the Fiery Path); no Houndour, which evolves at 24.
+- Shayla uses flower species from outside the area (Floette, and
+  Bellossom at Lv. 30, the minimum for a stone evolution); Floette's
+  Grassy Terrain helps Bellossom.
 
 ### Desert Passage
 

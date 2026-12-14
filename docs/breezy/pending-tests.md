@@ -268,6 +268,10 @@ fixed and retested.
   - [ ] Teams match the world viewer (Trainers mode); Corvin's Hawlucha speeds up (Unburden) once its Sitrus Berry is eaten.
   - [ ] Their intro, defeat and post-battle lines read well.
 
+- [ ] **Route 112 (north) trainers** — partly validated in the emulator (2026-12-14): Shayla spots the player and her battle starts with Floette (Lv. 29), which uses Grassy Terrain and Magical Leaf. Pending:
+  - [ ] Bryant (x 31, y 7) and Shayla (x 31, y 11) spot the player and are not fought again after the win.
+  - [ ] Teams match the world viewer (Trainers mode).
+
 - [ ] **Desert Passage wild Pokémon** — partly validated in the emulator (2026-12-14): B1F gives wild encounters (a Cubone Lv. 27). Pending:
   - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
   - [ ] B1F (Lv. 26–28): Dugtrio and Skorupi most often, then Woobat, Cubone and Sandslash, rarely Marowak (Lv. 28) and Gabite; never Gible, Garchomp or Swoobat.
