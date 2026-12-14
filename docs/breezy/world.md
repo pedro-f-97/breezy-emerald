@@ -397,15 +397,14 @@ Psyducks.
   by a cave door at (10, 60) (warp 0, to the Desert Passage B1F mat). It
   winds north through narrow passages, with a small nook to the west
   (around (9, 30)) and one to the east (around (27, 24)), to a second cave
-  door at the top, (21, 5), which has no warp yet. The walls and the
+  door at the top, (21, 5) (warp 1, to the Route 119 cave door at (5, 6)). The walls and the
   plateau are decorated with rocks (details not re-checked since the
   2026-12-14 redraw). The canyon floor uses metatiles with
   `MB_CAVE`, so wild Pokémon can appear anywhere on it (`gameplay.md`).
   Wild Pokémon (land only, the same day and night, Lv. 28–30): Machoke and
   Tyrogue most often, then Onix and Rhyhorn; the Larvitar line is rare
   (10% together; Larvitar Lv. 28–29, Pupitar Lv. 30 in the two rarest
-  slots). Three trainers, all required (`trainers.md`). Still to do: the
-  warp of the north door to Route 119 and items.
+  slots). Three trainers, all required (`trainers.md`). Still to do: items.
 - **Fiery Path**: the way between its two doors is closed in the
   corridor below the north door, so Route 112 (and Route 111) north and
   south are no longer linked through the cave. From north to south:
@@ -436,7 +435,7 @@ Psyducks.
 - **Route 119 north-west**: the area above the waterfall north of the
   Weather Institute is redrawn as a lake (elevation 1) fed by the river. A
   bridge at y 8–9 crosses it from the path west of Fortree City to a cave
-  door at (5, 6) for the Rocky Canyon (no warp yet). The lake can only be
+  door at (5, 6) (warp 2, to the Rocky Canyon north door at (21, 5)). The lake can only be
   reached by climbing the waterfall; most of it uses the vanilla river
   metatile, which has no Surf encounters. The Rare Candy is at (13, 18).
 - **Route 119 Wally**: Wally replaces the rival battle. Stepping on

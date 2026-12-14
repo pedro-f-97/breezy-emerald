@@ -323,7 +323,7 @@ In story order:
   are the optimized ones.
 - Arlo and Leon have plain classic lines; Marcus and Oswald mention a
   gorge that leads to the north of Route 119 and Fortree City (the Rocky
-  Canyon, reached from B1F; its link to Route 119 is not built yet).
+  Canyon, reached from B1F; its north door leads to Route 119).
 
 ### Rocky Canyon
 

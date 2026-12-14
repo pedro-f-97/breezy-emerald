@@ -333,7 +333,7 @@ fixed and retested.
   - [ ] After winning, catching or running, it is gone and does not come back.
 
 - [ ] **Route 119 north-west redraw** — the new lake, bridge and cave door (2026-12-14). Pending:
-  - [ ] The bridge west of the Fortree City path leads to the cave door at (5, 6) (no warp yet, so nothing happens there).
+  - [ ] The bridge west of the Fortree City path leads to the cave door at (5, 6).
   - [ ] The Rare Candy (13, 18), the two berry trees (8, 23) and (9, 23) and the Nugget (19, 5), behind the invisible Kecleon at (19, 6), can be picked up.
 
 - [ ] **Route 119: Wally's battle** — partly validated in the emulator (2026-12-14): stepping on (25, 31), Wally walks across the bridge, his lines fit the box and the battle starts with Altaria (Lv. 37); in a test build without the battle, he gives HM02 Fly, his lines fit and he flies away. Pending:
