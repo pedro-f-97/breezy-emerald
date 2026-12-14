@@ -259,7 +259,7 @@ fixed and retested.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
 
 - [ ] **Desert Passage trainers** — partly validated in the emulator (2026-12-14): Arlo and Oswald spot the player, the texts fit the box and the battles open with Nosepass 29 and Sandslash 30. Pending:
-  - [ ] Arlo (1F, x 11, y 8) and Leon (1F, x 28, y 21), Marcus (B1F, x 13, y 6) and Oswald (B1F, x 14, y 23) each spot the player on their row, block no path afterwards and are not fought again after the win.
+  - [ ] Arlo (1F, x 2, y 13) and Leon (1F, x 12, y 19), Marcus (B1F, x 13, y 6) and Oswald (B1F, x 14, y 23) each spot the player on their row, block no path afterwards and are not fought again after the win.
   - [ ] Teams match the world viewer (Trainers mode): Nosepass 29 and Graveler 30; Marowak 29 and Golbat 30; Swoobat 30 @ Sitrus Berry and Dugtrio 30; Sandslash 30, Crobat 31 and Gabite 31 @ Sitrus Berry.
   - [ ] Their lines read well; Marcus's and Oswald's post-battle lines mention a gorge towards Fortree City (the Rocky Canyon).
 
@@ -291,7 +291,7 @@ fixed and retested.
   - [ ] 3F and 4F (Lv. 26–28): Golett most often, then Bronzor, Yamask and Baltoy, rarely Sigilyph (Lv. 27–28); the DexNav and the Pokédex area screen show them.
 
 - [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door, then at (5, 2), leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
-  - [ ] The cave door in the Desert's north cliff, now at (19, 1), looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
+  - [ ] The cave door in the Desert's north cliff, now at (19, 1), looks right and works from the sand below it; arriving on 1F, the player steps out of the door at (5, 4); walking back into it puts the player back in front of the Desert door.
   - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.
   - [ ] All six item balls can be reached and picked up once (1F: Hyper Potion, Escape Rope, Ether; B1F: Revive, Full Heal, Soft Sand), and none of them blocks a path or sits in a trainer's line of sight.
 

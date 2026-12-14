@@ -377,11 +377,11 @@ Psyducks.
 - **Desert Passage (new, In Progress)**: a two-floor cave (`MAP_DESERT_PASSAGE_1F`
   and `MAP_DESERT_PASSAGE_B1F`, Cave tileset, 32×26 each), entered by a cave
   door in the north cliff of the Desert at (19, 1), open from the start.
-  1F has the entrance mat at (5, 23) and a ladder down at (28, 4) to B1F
+  1F has the entrance, a cave door in its north wall at (5, 4), and a ladder down at (28, 4) to B1F
   (ladder up at (27, 4)). It has its own wild Pokémon (`pokemon.md`) and four
   trainers (`trainers.md`). Items (Poké Balls, one flag each,
-  `FLAG_ITEM_DESERT_PASSAGE_*`): 1F Hyper Potion (3, 5), Escape Rope (1, 12)
-  and Ether (22, 23); B1F Revive (1, 6), Full Heal (3, 23) and Soft Sand
+  `FLAG_ITEM_DESERT_PASSAGE_*`): 1F Hyper Potion (18, 10), Escape Rope (6, 9)
+  and Ether (16, 22); B1F Revive (1, 6), Full Heal (3, 23) and Soft Sand
   (29, 10). B1F has a second exit, a mat at (17, 24) (warp 1), leading to
   the Rocky Canyon.
   - Open: Soft Sand is also given by the girl on Route 109
