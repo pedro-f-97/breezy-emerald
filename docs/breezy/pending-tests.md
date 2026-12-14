@@ -256,6 +256,10 @@ fixed and retested.
   - [ ] By day the ash grass gives Spinda, Meditite, Kadabra, Drowzee (up to Lv. 25), Hypno (Lv. 26), Larvesta and Skarmory (Lv. 23–27); at night Gligar instead of Larvesta; no Abra.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
 
+- [ ] **Desert Passage wild Pokémon** — partly validated in the emulator (2026-12-14): B1F gives wild encounters (a Cubone Lv. 27). Pending:
+  - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
+  - [ ] B1F (Lv. 26–28): Dugtrio and Skorupi most often, then Woobat, Cubone and Sandslash, rarely Marowak (Lv. 28) and Gabite; never Gible, Garchomp or Swoobat.
+
 - [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door at (5, 2) leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
   - [ ] The cave door in the Desert's north-west cliff looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
   - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.

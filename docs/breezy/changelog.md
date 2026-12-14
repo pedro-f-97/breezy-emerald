@@ -100,7 +100,8 @@ a new one. Details live in the other documents; history lives in git.
   Meteor Falls are reached from Rustboro by Surf.
 - Terra Cave never appears on Routes 114 and 115.
 - A new cave, the Desert Passage (two floors), opens in the north-west of the
-  desert.
+  desert, with Woobat, Skorupi, Sandslash, Cubone and Dugtrio, and Marowak
+  and Gabite on the lower floor.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the
   Desert Underpass from the start, instead of the Fossil Maniac's tunnel
   after the Hall of Fame.

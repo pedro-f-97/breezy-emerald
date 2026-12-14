@@ -51,7 +51,7 @@ Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
 Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
-Desert (26–28).
+Desert and Desert Passage (26–28).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -77,9 +77,15 @@ Early surfing: Lv. 15–21.
 - **Desert** (grass, day and night alike): Sandile and Trapinch (20% each,
   Lv. 26), Hippopotas (20%, Lv. 26 and 28), Maractus and Cacnea (15%
   each, Lv. 27–28), and rarely Stunfisk and Vullaby (5% each, Lv. 27–28).
-  No Sandshrew or Baltoy (Baltoy is reserved for the Mirage Tower);
-  Cubone, Sandslash, Diglett and Skorupi lines are planned for the
-  Desert Passage cave.
+  No Sandshrew or Baltoy (Baltoy is reserved for the Mirage Tower).
+- **Desert Passage** (cave floor, day and night alike, Lv. 26–28): 1F has
+  Woobat (30%), Skorupi (25%), Sandslash (21%), Cubone (15%) and Dugtrio
+  (9%); B1F has Dugtrio (30%), Skorupi (25%), Woobat (14%), Cubone (10%),
+  Sandslash (10%), Marowak (6%) and Gabite (5%). Dugtrio is wild at
+  Lv. 26 or more (Diglett evolves at 26), Cubone only up to Lv. 27
+  (Marowak at 28) and Swoobat is not wild. Gabite is the only form of the
+  Garchomp line found here (Gible evolves at 24); Gible comes only by
+  breeding and Garchomp only by evolution (Lv. 48).
 - **Route 113**: Spinda (30%), Meditite (25%), Kadabra (14%), Drowzee
   (10%, Lv. 23–25), Hypno (5%, Lv. 26), Larvesta by day or Gligar at
   night (11%) and Skarmory (5%), Lv. 23–27.
