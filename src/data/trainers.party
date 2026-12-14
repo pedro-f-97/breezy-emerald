@@ -5614,45 +5614,55 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
-Swablu
-Level: 29
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Perish Song
-- Mirror Move
-- Safeguard
-- Aerial Ace
-
-Tropius
-Level: 29
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Synthesis
-
-Pelipper
-Level: 30
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Water Gun
-- Supersonic
-- Protect
-- Aerial Ace
-
 Skarmory
-Level: 31
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Sand Attack
-- Fury Attack
+Level: 36
+IVs: 18 HP / 9 Atk / 19 Def / 4 SpA / 8 SpD / 7 Spe
+Ability: Sturdy
+Impish Nature
+- Drill Peck
 - Steel Wing
-- Aerial Ace
+- Rock Tomb
+- Payback
 
-Altaria @ Oran Berry
-Level: 33
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Dragon Breath
-- Dragon Dance
+Hawlucha @ Sitrus Berry
+Level: 37
+IVs: 8 HP / 19 Atk / 6 Def / 5 SpA / 7 SpD / 18 Spe
+Ability: Mold Breaker
+Adamant Nature
+- Brick Break
 - Aerial Ace
+- Roost
+- Encore
+
+Staraptor @ Sitrus Berry
+Level: 38
+IVs: 7 HP / 19 Atk / 5 Def / 4 SpA / 8 SpD / 17 Spe
+Ability: Intimidate
+Adamant Nature
+- Close Combat
+- Aerial Ace
+- Take Down
+- Quick Attack
+
+Talonflame
+Level: 38
+IVs: 9 HP / 18 Atk / 6 Def / 5 SpA / 7 SpD / 19 Spe
+Ability: Flame Body
+Jolly Nature
+- Flare Blitz
+- Acrobatics
+- Agility
+- Quick Attack
+
+Altaria @ Leftovers
+Level: 40
+IVs: 31 HP / 6 Atk / 18 Def / 31 SpA / 31 SpD / 9 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Pulse
+- Disarming Voice
+- Cotton Guard
+- Sing
 
 === TRAINER_TATE_AND_LIZA_1 ===
 Name: TATE&LIZA
@@ -8461,17 +8471,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tranquill
+Level: 31
+IVs: 7 HP / 16 Atk / 5 Def / 3 SpA / 6 SpD / 14 Spe
+Ability: Super Luck
+Adamant Nature
+- Aerial Ace
+- Quick Attack
+- Feather Dance
+- Taunt
 
-Skarmory
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Tropius
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Chatot @ Oran Berry
+Level: 31
+IVs: 6 HP / 2 Atk / 5 Def / 15 SpA / 8 SpD / 14 Spe
+Ability: Big Pecks
+Modest Nature
+- Chatter
+- Hyper Voice
+- Sing
+- Taunt
 
 === TRAINER_HUMBERTO ===
 Name: HUMBERTO
@@ -8482,9 +8500,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Skarmory
-Level: 30
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Murkrow
+Level: 32
+IVs: 5 HP / 16 Atk / 4 Def / 7 SpA / 3 SpD / 15 Spe
+Ability: Super Luck
+Naughty Nature
+- Assurance
+- Aerial Ace
+- Taunt
+- Haze
+
+Swoobat @ Oran Berry
+Level: 32
+IVs: 7 HP / 4 Atk / 6 Def / 15 SpA / 5 SpD / 17 Spe
+Ability: Unaware
+Timid Nature
+- Air Cutter
+- Confusion
+- Amnesia
+- Assurance
 
 === TRAINER_PRESLEY ===
 Name: PRESLEY
@@ -8512,13 +8546,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Unfezant
+Level: 32
+IVs: 6 HP / 17 Atk / 4 Def / 2 SpA / 7 SpD / 14 Spe
+Ability: Super Luck
+Adamant Nature
+- Air Cutter
+- Aerial Ace
+- Quick Attack
+- Swagger
 
-Pelipper
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Pelipper @ Sitrus Berry
+Level: 32
+IVs: 8 HP / 3 Atk / 15 Def / 16 SpA / 6 SpD / 4 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Supersonic
+- Protect
 
 === TRAINER_COLIN ===
 Name: COLIN
@@ -13945,13 +13991,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Swellow
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Xatu @ Oran Berry
+Level: 32
+IVs: 8 HP / 2 Atk / 6 Def / 16 SpA / 7 SpD / 14 Spe
+Ability: Synchronize
+Modest Nature
+- Air Slash
+- Night Shade
+- Confuse Ray
+- Tailwind
 
-Xatu
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ducklett
+Level: 32
+IVs: 15 HP / 3 Atk / 7 Def / 14 SpA / 5 SpD / 6 Spe
+Ability: Keen Eye
+Modest Nature
+- Bubble Beam
+- Air Slash
+- Roost
+- Feather Dance
 
 === TRAINER_ASHLEY ===
 Name: ASHLEY
@@ -13962,17 +14020,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Swablu
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Swablu @ Oran Berry
+Level: 31
+IVs: 14 HP / 3 Atk / 15 Def / 8 SpA / 7 SpD / 5 Spe
+Ability: Natural Cure
+Bold Nature
+- Dragon Breath
+- Disarming Voice
+- Sing
+- Safeguard
 
-Swablu
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Swablu
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Emolga
+Level: 31
+IVs: 5 HP / 4 Atk / 6 Def / 15 SpA / 7 SpD / 16 Spe
+Ability: Static
+Timid Nature
+- Spark
+- Acrobatics
+- Nuzzle
+- Double Team
 
 === TRAINER_WALLY_MAUVILLE ===
 Name: WALLY
@@ -18128,9 +18194,35 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tropius
-Level: 30
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Staravia
+Level: 33
+IVs: 6 HP / 17 Atk / 5 Def / 3 SpA / 7 SpD / 16 Spe
+Ability: Intimidate
+Jolly Nature
+- Take Down
+- Aerial Ace
+- Quick Attack
+- Whirlwind
+
+Fletchinder
+Level: 33
+IVs: 8 HP / 15 Atk / 4 Def / 5 SpA / 6 SpD / 17 Spe
+Ability: Flame Body
+Jolly Nature
+- Flame Charge
+- Acrobatics
+- Agility
+- Quick Attack
+
+Tropius @ Sitrus Berry
+Level: 33
+IVs: 16 HP / 7 Atk / 15 Def / 8 SpA / 5 SpD / 3 Spe
+Ability: Harvest
+Relaxed Nature
+- Magical Leaf
+- Aerial Ace
+- Stomp
+- Growth
 
 === TRAINER_STEVEN ===
 Name: STEVEN

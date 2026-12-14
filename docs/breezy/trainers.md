@@ -170,6 +170,7 @@ In story order:
 | Desert | Eight route trainers, north to south | 29–31 |
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
 | Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
+| Fortree Gym | Six optional trainers, then Winona | 31–33, 36–40 |
 
 ## Notes by Area
 
@@ -333,3 +334,17 @@ In story order:
 - Corvin is the optimized one: three birds of different types, a Sitrus
   Berry that triggers Hawlucha's Unburden, a Sharp Beak on Dodrio and one
   egg move (Tailwind on Fletchinder); no Gale Wings.
+
+### Fortree City
+
+- Fortree Gym is the third Gym. Its six trainers (Bird Keepers Jared,
+  Edwardo, Humberto and Darius, Picnicker Ashley, Camper Flint) are
+  optional: no script requires them (whether the layout lets the player
+  avoid every one of them is unverified). Levels 31–33, two Pokémon each (Darius three).
+- The Gym uses flying species from other generations; the trainers may
+  repeat species of Winona's lines. Darius is the optimized one, with a
+  Staravia, a Fletchinder and a Tropius @ Sitrus Berry.
+- Winona (`TRAINER_WINONA_1`, AI level 3, Risky kept): Skarmory 36,
+  Hawlucha 37, Staraptor 38, Talonflame 38 and her ace Altaria 40 @
+  Leftovers. No Gligar or Gliscor. Her rematches (`WINONA_2`–`WINONA_5`)
+  are still vanilla.

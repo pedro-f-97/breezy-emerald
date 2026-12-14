@@ -272,6 +272,11 @@ fixed and retested.
   - [ ] Bryant (x 31, y 7) and Shayla (x 31, y 11) spot the player and are not fought again after the win.
   - [ ] Teams match the world viewer (Trainers mode).
 
+- [ ] **Fortree Gym trainers** — partly validated in the emulator (2026-12-14): Winona's battle starts with Skarmory (Lv. 36), which uses Steel Wing and Drill Peck. Pending:
+  - [ ] Jared, Flint, Ashley, Edwardo, Humberto and Darius spot the player, can all be avoided on the way to Winona, and are not fought again after the win.
+  - [ ] Teams match the world viewer (Trainers mode); Winona's Altaria (Lv. 40) holds Leftovers.
+  - [ ] Beating Winona gives the Feather Badge and TM Aerial Ace.
+
 - [ ] **Desert Passage wild Pokémon** — partly validated in the emulator (2026-12-14): B1F gives wild encounters (a Cubone Lv. 27). Pending:
   - [ ] 1F (Lv. 26–28): Woobat and Skorupi most often, then Sandslash and Cubone (up to Lv. 27), rarely Dugtrio; the DexNav and the Pokédex area screen show them.
   - [ ] B1F (Lv. 26–28): Dugtrio and Skorupi most often, then Woobat, Cubone and Sandslash, rarely Marowak (Lv. 28) and Gabite; never Gible, Garchomp or Swoobat.

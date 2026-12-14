@@ -66,6 +66,8 @@ a new one. Details live in the other documents; history lives in git.
   Tunnel, Route 115, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon
   and the north of Route 112, with
   new teams, movesets and abilities.
+- Winona and the Fortree Gym have new teams of flying Pokémon from every
+  region, at higher levels; the Gym trainers are optional.
 - Norman's Gym is the second Gym, with a Normal-type team and seven
   required trainers.
 - Roxanne and the Rustboro Gym have new teams and higher levels.

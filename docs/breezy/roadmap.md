@@ -115,7 +115,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115, Meteor Falls, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon and the north of Route 112 (the south of Route 112, after Mauville City, and the rematches of Routes 114, 111 and 112 and of Dusty still vanilla) (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115, Meteor Falls, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon, the north of Route 112 and the Fortree Gym (the south of Route 112, after Mauville City, and the rematches of Routes 114, 111 and 112 and of Dusty, and Winona's rematches, still vanilla) (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
 | Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
