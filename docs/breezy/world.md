@@ -341,9 +341,11 @@ Psyducks.
   no sandstorm triggers. Dusty's rematch is registered on the Desert.
   The Mirage Tower's hidden version is `LAYOUT_DESERT_NO_MIRAGE_TOWER`;
   Route 111 no longer swaps layouts (its old no-tower copy was removed).
-  Five Rock Smash rocks on the sand, never blocking a path: (6, 11),
-  (19, 8), (12, 13), (26, 44) and (22, 58) (`FLAG_TEMP_11`–`15`); they give
-  Shuckle (`pokemon.md`).
+  The north was redrawn on 2026-12-14 for the Desert Passage door; Drew
+  moved from (18, 2) to (18, 22) and the Protein from (8, 20) to (19, 9).
+  Five Rock Smash rocks on the sand, never blocking a path: (10, 16),
+  (20, 21), (21, 13), (22, 45) and (22, 60) (`FLAG_TEMP_11`–`15`); they
+  give Shuckle (`pokemon.md`).
 - **Route 111 desert entrances**: two openings on the east edge, north
   (x 39, y 39–41) and south (x 39, y 57–58, blocked by Rock Smash rocks
   at (39, 57) and (38, 58), with a third at (38, 60)). Stepping on an opening without the Go-Goggles
@@ -374,7 +376,7 @@ Psyducks.
   longer a Route 114 landmark.
 - **Desert Passage (new, In Progress)**: a two-floor cave (`MAP_DESERT_PASSAGE_1F`
   and `MAP_DESERT_PASSAGE_B1F`, Cave tileset, 32×26 each), entered by a cave
-  door in the north-west cliff of the Desert at (5, 2), open from the start.
+  door in the north cliff of the Desert at (19, 1), open from the start.
   1F has the entrance mat at (5, 23) and a ladder down at (28, 4) to B1F
   (ladder up at (27, 4)). It has its own wild Pokémon (`pokemon.md`) and four
   trainers (`trainers.md`). Items (Poké Balls, one flag each,

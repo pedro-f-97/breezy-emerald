@@ -234,8 +234,8 @@ fixed and retested.
   - [ ] Without the Go-Goggles, stepping on an opening shows the sandstorm message and pushes the player back; with them the player passes.
   - [ ] The south opening is blocked by the Rock Smash rocks at (39, 57) and (38, 58) (a third at (38, 60)); each breaks and comes back after leaving the route.
   - [ ] Desert wild Pokémon (Lv. 26–28, day and night): Sandile and Trapinch (20% each), Hippopotas (20%), Maractus and Cacnea (15% each), rarely Stunfisk and Vullaby; no Sandshrew or Baltoy; the DexNav and the Pokédex area screen show them on the Desert.
-  - [ ] The five Rock Smash rocks on the Desert (at (6, 11), (19, 8), (12, 13), (26, 44) and (22, 58)) can be reached, none blocks a path, and smashing one can give a Shuckle (Lv. 26–28); each rock is back after leaving and re-entering the map.
-  - [ ] The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia, Branden), the Hiker and the items are in the same places as before, with the new teams (Lv. 29–31, two Pokémon each, Beau three; Branden's Skarmory is the strongest) as in the world viewer (Trainers mode); Dusty registers in the PokéNav and his rematch works on the Desert.
+  - [ ] The five Rock Smash rocks on the Desert (at (10, 16), (20, 21), (21, 13), (22, 45) and (22, 60)) can be reached, none blocks a path, and smashing one can give a Shuckle (Lv. 26–28); each rock is back after leaving and re-entering the map.
+  - [ ] The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia, Branden), the Hiker and the items are in the same places as before (except Drew, now at (18, 22), and the Protein, now at (19, 9)), with the new teams (Lv. 29–31, two Pokémon each, Beau three; Branden's Skarmory is the strongest) as in the world viewer (Trainers mode); Dusty registers in the PokéNav and his rematch works on the Desert.
   - [ ] Mirage Tower: on days it is visible it can be entered and left (warp in front of the tower); on other days the sand is there instead; the Mirage Tower landmark shows on the top Desert cell of the PokéNav map and the Desert Ruins on the bottom one. Inside the tower the PokéNav map shows DESERT (checked in the emulator); the Pokédex area screen of a tower Pokémon (e.g. Baltoy) marks the top Desert cell, not Route 111.
   - [ ] Region map (Pokédex area, PokéNav, Fly map): the Desert is drawn as a route beside Route 111 (x 9, y 2–4); the cursor shows DESERT on all three cells and the player icon follows the Desert's position.
   - [ ] Desert Ruins: the entrance is closed until the Regi doors are opened, and leaving the ruins puts the player back in front of the entrance on the Desert.
@@ -290,8 +290,8 @@ fixed and retested.
   - [ ] 1F and 2F (Lv. 26–28): Baltoy most often, then Bronzor, Yamask and Golett; no Sigilyph, Sandshrew or Trapinch.
   - [ ] 3F and 4F (Lv. 26–28): Golett most often, then Bronzor, Yamask and Baltoy, rarely Sigilyph (Lv. 27–28); the DexNav and the Pokédex area screen show them.
 
-- [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door at (5, 2) leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
-  - [ ] The cave door in the Desert's north-west cliff looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
+- [ ] **Desert Passage, maps and entrance** — partly validated in the emulator (2026-12-14): the door, then at (5, 2), leads into 1F, the ladders link the floors, and both floors can be walked. Pending in a real playthrough:
+  - [ ] The cave door in the Desert's north cliff, now at (19, 1), looks right and works from the sand below it; leaving by the mat at (5, 23) puts the player back in front of it.
   - [ ] Both floors can be walked everywhere with no invisible walls or gaps in the cave walls, and the ladders work both ways.
   - [ ] All six item balls can be reached and picked up once (1F: Hyper Potion, Escape Rope, Ether; B1F: Revive, Full Heal, Soft Sand), and none of them blocks a path or sits in a trainer's line of sight.
 

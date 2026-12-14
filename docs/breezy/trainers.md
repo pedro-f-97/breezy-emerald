@@ -291,8 +291,9 @@ In story order:
   (31, Sitrus Berry). The vanilla Route 110 rival battle was
   removed.
 - The desert trainers (Drew, Heidi, Beau, Becky, Dusty, Bryan, Celia,
-  Branden) are now on the Desert map, at the same places; Dusty's
-  rematches use `MAP_DESERT` in `gRematchTable`.
+  Branden) are now on the Desert map, at the same places except Drew,
+  now at (18, 22); Dusty's rematches use `MAP_DESERT` in
+  `gRematchTable`.
 - The eight desert trainers are reworked, at 29–31: two Pokémon each (Beau
   three), with the strongest, Branden's Skarmory (Lv. 31), at the south
   end. Dusty's rematches (`DUSTY_2`–`DUSTY_5`) are still vanilla.
