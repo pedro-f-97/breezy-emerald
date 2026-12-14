@@ -362,3 +362,68 @@ Route119_Text_TrainerTipsDecoration:
 	.string "in your room at home.\p"
 	.string "Use the PC in your room to decorate\n"
 	.string "it exactly the way you want.$"
+
+@ Breezy Emerald: a Snorlax and a Blissey, both stalling, block the way south
+@ from (29, 13) to (32, 13), with a spectator in the tall grass at (34, 13),
+@ until Winona is beaten (FLAG_HIDE_ROUTE_119_STALL_BATTLE)
+Route119_EventScript_SnorlaxTrainer::
+	lock
+	msgbox Route119_Text_SnorlaxTrainer, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_EventScript_Snorlax::
+	lock
+	playmoncry SPECIES_SNORLAX, CRY_MODE_NORMAL
+	msgbox Route119_Text_Snorlax, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route119_EventScript_Blissey::
+	lock
+	playmoncry SPECIES_BLISSEY, CRY_MODE_NORMAL
+	msgbox Route119_Text_Blissey, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route119_EventScript_BlisseyTrainer::
+	lock
+	msgbox Route119_Text_BlisseyTrainer, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_EventScript_StallSpectator::
+	msgbox Route119_Text_StallSpectator, MSGBOX_NPC
+	end
+
+Route119_Text_SnorlaxTrainer:
+	.string "My SNORLAX takes any hit, then eats\n"
+	.string "LEFTOVERS and RESTS.\p"
+	.string "That BLISSEY will run out of PP\n"
+	.string "sooner or later!\p"
+	.string "Sorry, nobody gets past until this\n"
+	.string "battle is over!$"
+
+Route119_Text_Snorlax:
+	.string "SNORLAX is fast asleep…\p"
+	.string "It just used REST again!$"
+
+Route119_Text_Blissey:
+	.string "BLISSEY: Bliiiss!\p"
+	.string "It looks perfectly healthy.\n"
+	.string "It just used SOFT-BOILED again!$"
+
+Route119_Text_BlisseyTrainer:
+	.string "My BLISSEY has more HP than any\n"
+	.string "POKéMON. SOFT-BOILED, again and\l"
+	.string "again…\p"
+	.string "That SNORLAX will run out of PP first!\p"
+	.string "Sorry, nobody gets past until this\n"
+	.string "battle is over!$"
+
+Route119_Text_StallSpectator:
+	.string "They've been battling for hours…\p"
+	.string "Neither POKéMON has fainted yet.\n"
+	.string "I can't look away now!$"

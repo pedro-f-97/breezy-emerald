@@ -438,6 +438,13 @@ Psyducks.
   door at (5, 6) (warp 2, to the Rocky Canyon north door at (21, 5)). The lake can only be
   reached by climbing the waterfall; most of it uses the vanilla river
   metatile, which has no Surf encounters. The Rare Candy is at (13, 18).
+- **Route 119 stall battle**: until Winona is beaten, a battle between a
+  Snorlax and a Blissey blocks the way south at y 13: a trainer (29, 13),
+  Snorlax (30, 13), Blissey (31, 13) and a trainer (32, 13), plus a
+  spectator in the tall grass at (34, 13). Talking to them is flavour only
+  (both trainers are stalling). They disappear when Winona is beaten
+  (`FLAG_HIDE_ROUTE_119_STALL_BATTLE`, set in the Fortree Gym), so Route
+  119 south of Fortree City is reached after the Feather Badge.
 - **Route 119 Wally**: Wally replaces the rival battle. Stepping on
   (25, 31) or (26, 31) the first time (`VAR_ROUTE119_STATE` 0) makes him
   walk across the bridge from (17, 33); the battle is required. Beaten, he

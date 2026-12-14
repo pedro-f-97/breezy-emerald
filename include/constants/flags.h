@@ -92,7 +92,7 @@
 #define FLAG_HIDE_ROUTE_114_WALLY    0x3C // Breezy Emerald: Wally at the Route 114 exit of Meteor Falls (was FLAG_UNUSED_0x03C)
 #define FLAG_HIDE_ROUTE_119_KECLEON_3    0x3D // Breezy Emerald: third invisible Kecleon on Route 119 (was FLAG_UNUSED_0x03D)
 #define FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA    0x3E // Breezy Emerald: Scott and Greta at the Fortree City west exit (was FLAG_UNUSED_0x03E)
-#define FLAG_UNUSED_0x03F    0x3F // Unused Flag
+#define FLAG_HIDE_ROUTE_119_STALL_BATTLE    0x3F // Breezy Emerald: Snorlax and Blissey battle blocking Route 119 until Winona is beaten (was FLAG_UNUSED_0x03F)
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag
 #define FLAG_UNUSED_0x041    0x41 // Unused Flag
 #define FLAG_UNUSED_0x042    0x42 // Unused Flag

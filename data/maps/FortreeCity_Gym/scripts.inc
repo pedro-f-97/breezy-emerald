@@ -46,6 +46,8 @@ FortreeCity_Gym_EventScript_WinonaDefeated::
 	setflag FLAG_ENABLE_WINONA_MATCH_CALL
 	@ Breezy Emerald: Scott waits at the west exit with Greta instead of calling
 	clearflag FLAG_HIDE_FORTREE_CITY_SCOTT_ARENA
+	@ Breezy Emerald: the Snorlax and Blissey battle on Route 119 is over
+	setflag FLAG_HIDE_ROUTE_119_STALL_BATTLE
 	setvar VAR_FORTREE_STEVEN_STATE, 2
 	release
 	end
