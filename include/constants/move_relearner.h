@@ -10,7 +10,8 @@
 #define TM_TUTOR_GROUP_NONE     0
 #define TM_TUTOR_GROUP_BEGINNER 1
 #define TM_TUTOR_GROUP_MID      2
-#define TM_TUTOR_GROUP_LATE     3
+#define TM_TUTOR_GROUP_MID_LATE 3
+#define TM_TUTOR_GROUP_LATE     4
 
 // Move Relearner menu change constants
 enum MoveRelearnerStates

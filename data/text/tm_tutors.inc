@@ -11,6 +11,12 @@ TmTutor_Text_IntroMid:
 	.string "your POKéMON can learn are shown.\p"
 	.string "Would you like to learn one?$"
 
+TmTutor_Text_IntroMidLate:
+	.string "I teach the best TM moves a TRAINER\n"
+	.string "can pick up before the final stretch.\p"
+	.string "No TM needed, you pay per move.\n"
+	.string "Would you like to learn one?$"
+
 TmTutor_Text_IntroLate:
 	.string "I teach the rarest and most\n"
 	.string "powerful TM moves.\p"

@@ -1,10 +1,12 @@
 @ TM tutors: one in the Pokémon Center of Rustboro City (beginner TMs), Mauville
-@ City (mid-game TMs) and Sootopolis City (late-game TMs). Each teaches only the
+@ City (mid-game TMs), Dewford Town (mid-to-late TMs) and Sootopolis City
+@ (late-game TMs). Each teaches only the
 @ TMs of its group (src/data/tm_tutor_groups.h) that the chosen Pokémon can
 @ learn and does not know, for a price per move, without needing the TM.
 @ Keep the prices below in sync with docs/breezy/moves.md.
 .set TM_TUTOR_PRICE_BEGINNER, 500
 .set TM_TUTOR_PRICE_MID, 1250
+.set TM_TUTOR_PRICE_MID_LATE, 1500
 .set TM_TUTOR_PRICE_LATE, 2250
 
 	.macro tm_tutor_script name:req, group:req, price:req, introMsg:req
@@ -55,6 +57,7 @@
 
 	tm_tutor_script RustboroCity_PokemonCenter_1F_EventScript_TmTutor, TM_TUTOR_GROUP_BEGINNER, TM_TUTOR_PRICE_BEGINNER, TmTutor_Text_IntroBeginner
 	tm_tutor_script MauvilleCity_PokemonCenter_1F_EventScript_TmTutor, TM_TUTOR_GROUP_MID, TM_TUTOR_PRICE_MID, TmTutor_Text_IntroMid
+	tm_tutor_script DewfordTown_PokemonCenter_1F_EventScript_TmTutor, TM_TUTOR_GROUP_MID_LATE, TM_TUTOR_PRICE_MID_LATE, TmTutor_Text_IntroMidLate
 	tm_tutor_script SootopolisCity_PokemonCenter_1F_EventScript_TmTutor, TM_TUTOR_GROUP_LATE, TM_TUTOR_PRICE_LATE, TmTutor_Text_IntroLate
 
 TmTutor_EventScript_NotEnoughMoney::

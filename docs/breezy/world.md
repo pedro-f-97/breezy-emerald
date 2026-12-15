@@ -26,8 +26,8 @@ ground items, gifts and shop stock, are shown in the world viewer.
   also applies in Lilycove Department Store 2F, the Battle Frontier Mart and
   Trainer Hill. Honey is sold in Petalburg, Rustboro and Fortree.
 - **Move Tutors** charge ¥250 per move and can teach any number of times.
-- **TM tutors** in the Pokémon Centers of Rustboro, Mauville and Sootopolis
-  (`moves.md`).
+- **TM tutors** in the Pokémon Centers of Rustboro, Mauville, Dewford and
+  Sootopolis (`moves.md`).
 - **Night lights**: lamps and Pokémon Center and Poké Mart signs glow at
   night (light objects in each map).
 

@@ -45,7 +45,7 @@ TM tutors (below), except the TMs of the Move Tutors (next section).
 
 **Status:** Implemented – Untested.
 
-Three tutors, one in each Pokémon Center, teach TMs without the item. After
+Four tutors, one in each Pokémon Center, teach TMs without the item. After
 choosing a Pokémon, the list shows only the moves of the tutor's group that
 it can learn and does not know; HMs and the TMs of Gym Leaders, of the table
 above and of the Move Tutors are in no group.
@@ -54,11 +54,14 @@ above and of the Move Tutors are in no group.
 |---|---|---|
 | Rustboro City | Beginner | ¥500 |
 | Mauville City | Mid-game | ¥1250 |
+| Dewford Town | Mid-to-late | ¥1500 |
 | Sootopolis City | Late game | ¥2250 |
 
 Attacks are grouped by base power: up to 65 beginner, 70–95 mid-game, 100 or
-more late game; variable-power attacks are mid-game. Status moves were
-grouped by hand, as were a few exceptions (the group of each move is in
+more late game; variable-power attacks are mid-game. Moves whose power
+depends on a condition or on repetition are mid-game or later, and the
+mid-game moves with the best competitive use are taught in Dewford Town.
+Status moves were grouped by hand, as were a few exceptions (the group of each move is in
 `src/data/tm_tutor_groups.h`).
 
 ### Move Tutors
