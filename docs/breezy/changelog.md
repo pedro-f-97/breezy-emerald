@@ -84,7 +84,8 @@ a new one. Details live in the other documents; history lives in git.
 ## Items, TMs and Shops
 
 - Generation IV TM list plus every later TM move (TM01–TM300); TMs are
-  reusable.
+  reusable. Tutors in the Rustboro, Mauville and Sootopolis Pokémon Centers
+  teach most of them, in three groups of rising price.
 - Rock Climb is HM05, given by Scott in Dewford Town; Flash is TM70.
 - One Fishing Rod, upgraded with the Good Bait and Super Bait.
 - One Bike with Mach and Acro modes, switched with L.

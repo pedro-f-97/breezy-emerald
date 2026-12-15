@@ -101,6 +101,11 @@ Systems written or changed for the project, with their main code.
 - **Move Tutors and Move Reminder prices**: `price` argument of the
   `move_tutor` macro (`MOVE_TUTOR_PRICE` = ¥250,
   `data/scripts/move_tutors.inc`); the Move Reminder costs ¥500.
+- **TM tutors**: the move relearner in TM mode with the group set by the
+  `settmtutorgroup` command (`gTmTutorGroup`, `IsTmAvailable()`,
+  `src/move_relearner.c`; groups in `src/data/tm_tutor_groups.h`; scripts in
+  `data/scripts/tm_tutors.inc`). With a group set, the list ignores the Bag.
+  `MAX_RELEARNER_MOVES` is 300 so a Pokémon compatible with every TM fits.
 - **Bag**: pockets Items 110, Medicine 40, Poké Balls 30, TMs & HMs 308,
   Berries 70, Key Items 50 (`enum BagCounts`). `POCKET_MEDICINE` has a case
   in `data/scripts/obtain_item.inc` (`STDSTRING_MEDICINE`). Items, Medicine

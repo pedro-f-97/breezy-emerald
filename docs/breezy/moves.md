@@ -32,19 +32,34 @@ unchanged.
 
 ### TM sources
 
-Every TM not listed here has no source yet and is not obtainable; placing
-them in the world and in shops is planned (`roadmap.md`, "TM Availability").
+The TMs of the Gym Leaders are as in Emerald. Every other TM is taught by the
+TM tutors (below), except the TMs of the Move Tutors (next section).
 
 | TM | Move | Source |
 |---|---|---|
 | TM54 | False Swipe | Mr. Stone, Devon Corporation 3F, when he asks the player to deliver the letter to Steven (replaces the PokéNav) |
-| TM66 | Payback | Mr. Stone, after the letter is delivered (replaces the Exp. Share) |
 | TM70 | Flash | Granite Cave 1F Hiker (replaces HM05 Flash) |
-| TM75 | Swords Dance | Scott, Rustboro City north exit, after Spenser (Battle Palace challenge) |
-| TM86 | Grass Knot | Fortree City west exit, after Greta (Battle Arena challenge) |
 | TM92 | Trick Room | Route 110 Trick House, final puzzle reward |
-| TM100 | Low Sweep | Scott, Rustboro City south exit, after Tucker's three battles (Battle Dome challenge) |
-| TM102 | Echoed Voice | Norman, at the end of the Deep Petalburg Woods event |
+
+### TM Tutors
+
+**Status:** Implemented – Untested.
+
+Three tutors, one in each Pokémon Center, teach TMs without the item. After
+choosing a Pokémon, the list shows only the moves of the tutor's group that
+it can learn and does not know; HMs and the TMs of Gym Leaders, of the table
+above and of the Move Tutors are in no group.
+
+| Tutor | Group | Price per move |
+|---|---|---|
+| Rustboro City | Beginner | ¥500 |
+| Mauville City | Mid-game | ¥1250 |
+| Sootopolis City | Late game | ¥2250 |
+
+Attacks are grouped by base power: up to 65 beginner, 70–95 mid-game, 100 or
+more late game; variable-power attacks are mid-game. Status moves were
+grouped by hand, as were a few exceptions (the group of each move is in
+`src/data/tm_tutor_groups.h`).
 
 ### Move Tutors
 

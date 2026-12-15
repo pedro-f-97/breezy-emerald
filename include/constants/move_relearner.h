@@ -2,9 +2,15 @@
 #define GUARD_CONSTANTS_MOVE_RELEARNER_H
 
 // Max number of moves shown by the move relearner.
-// Increased from 25 to 60 so Mew can display all TMs/HMs.
-// If you plan on adding more TMs, increase this number too.
-#define MAX_RELEARNER_MOVES 60
+// Raised so that a Pokémon compatible with every TM (300) fits in one list.
+#define MAX_RELEARNER_MOVES 300
+
+// TM tutor groups (src/data/tm_tutor_groups.h). The group a tutor teaches is
+// set with the settmtutorgroup script command; NONE disables the filter.
+#define TM_TUTOR_GROUP_NONE     0
+#define TM_TUTOR_GROUP_BEGINNER 1
+#define TM_TUTOR_GROUP_MID      2
+#define TM_TUTOR_GROUP_LATE     3
 
 // Move Relearner menu change constants
 enum MoveRelearnerStates

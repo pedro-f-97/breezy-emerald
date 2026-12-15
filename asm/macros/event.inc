@@ -2947,6 +2947,12 @@
 	.2byte \state
 	.endm
 
+	@ Sets the group of TMs a TM tutor teaches
+	.macro settmtutorgroup group:req
+	callnative ScrCmd_settmtutorgroup, requests_effects=1
+	.2byte \group
+	.endm
+
 	@ Sets a starting status for the next battle. Can be stacked.
 	.macro setstartingstatus status:req
 	callnative ScrCmd_setstartingstatus

@@ -3351,6 +3351,17 @@ bool8 ScrCmd_setmoverelearnerstate(struct ScriptContext *ctx)
     return FALSE;
 }
 
+// Sets the group of TMs a TM tutor teaches (TM_TUTOR_GROUP_*)
+bool8 ScrCmd_settmtutorgroup(struct ScriptContext *ctx)
+{
+    u32 group = VarGet(ScriptReadHalfword(ctx));
+
+    Script_RequestEffects(SCREFF_V1);
+
+    gTmTutorGroup = group;
+    return FALSE;
+}
+
 bool8 ScrCmd_setstartingstatus(struct ScriptContext *ctx)
 {
     enum StartingStatus status = ScriptReadByte(ctx);

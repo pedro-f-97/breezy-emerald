@@ -32,6 +32,7 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "data/tutor_moves.h"
+#include "data/tm_tutor_groups.h"
 
 // The different versions of hearts are selected using animation
 // commands.
@@ -80,6 +81,7 @@ static EWRAM_DATA struct {
 } sMoveRelearnerScrollState = {0};
 
 EWRAM_DATA enum MoveRelearnerStates gMoveRelearnerState = MOVE_RELEARNER_LEVEL_UP_MOVES;
+EWRAM_DATA u8 gTmTutorGroup = TM_TUTOR_GROUP_NONE;
 EWRAM_DATA enum RelearnMode gRelearnMode = RELEARN_MODE_NONE;
 
 static const u16 sUI_Pal[] = INCGFX_U16("graphics/interface/ui_learn_move.png", ".gbapal");
@@ -902,8 +904,11 @@ static void SortMovesAlphabetically(u16 *moves, u32 numMoves)
         QuickSortMoves(moves, 0, numMoves - 1);
 }
 
-static bool32 IsTmAvailable(enum Item item)
+static bool32 IsTmAvailable(enum Item item, enum Move move)
 {
+    // A TM tutor teaches the TMs of its group, whether or not they are in the bag.
+    if (gTmTutorGroup != TM_TUTOR_GROUP_NONE && gRelearnMode == RELEARN_MODE_SCRIPT)
+        return sTmTutorGroups[move] == gTmTutorGroup;
     if (P_ENABLE_ALL_TM_MOVES)
         return TRUE;
     if (gRelearnMode == RELEARN_MODE_SCRIPT)
@@ -978,7 +983,7 @@ static u32 GetRelearnerTMMoves(struct BoxPokemon *mon, u16 *moves)
         if (move == MOVE_NONE)
             continue;
 
-        if (!IsTmAvailable(item))
+        if (!IsTmAvailable(item, move))
             continue;
 
         if (!CanLearnTeachableMove(species, move))
@@ -1089,7 +1094,7 @@ static bool32 HasRelearnerTMMoves(struct BoxPokemon *boxMon)
         if (move == MOVE_NONE)
             continue;
 
-        bool32 tmAvailable = IsTmAvailable(item);
+        bool32 tmAvailable = IsTmAvailable(item, move);
         if (!tmAvailable)
             continue;
 
