@@ -17,91 +17,91 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Base Pokémon rules | Implemented – Validated | Provided by pokeemerald-expansion or set by a config value: Physical/Special Split, Fairy Type, latest moves and abilities, modern experience and breeding, Exp. Share as in Emerald, no level cap, vanilla shiny odds (`gameplay.md`) |
-| IVs, EVs and Natures | Implemented – Validated | Exact IVs/EVs shown by the BW-style summary screen, plus the EV total (`gameplay.md`) |
+| IVs, EVs and Natures | Implemented – Validated | `gameplay.md` |
 | Hidden Abilities | Implemented – Validated | Only through the DexNav (8%, caught species); no other source, by decision (`gameplay.md`) |
 | Obedience by Badge Count | Implemented – Untested | `gameplay.md` |
-| Mandatory Set Battle Style | Implemented – Validated | `B_FORCE_SET_STYLE = TRUE` (`gameplay.md`) |
-| No Item Use in Trainer Battles | Implemented – Validated | No Bag for the player, no bag items for trainers; held items unaffected (`gameplay.md`) |
-| Overworld Fog Without Battle Effect | Implemented – Validated | `B_OVERWORLD_FOG = GEN_3`: map fog only visual (`gameplay.md`) |
+| Mandatory Set Battle Style | Implemented – Validated | `gameplay.md` |
+| No Item Use in Trainer Battles | Implemented – Validated | `gameplay.md` |
+| Overworld Fog Without Battle Effect | Implemented – Validated | `gameplay.md` |
 | Accuracy-Lowering Fog for Specific Situations | Planned | See Plans |
 | Dynamax and Terastallization Disabled | Implemented – Untested | `gameplay.md` |
 | Mega Evolution and Primal Reversion | Planned | Legendary, sub-legendary and mythical Pokémon only; unavailable until implemented (see Plans) |
-| Faster Battle Pauses | Implemented – Untested | `B_WAIT_TIME_MULTIPLIER` 16 → 8 (`gameplay.md`) |
-| Type Icons in Battle | Implemented – Untested | `B_SHOW_TYPES = SHOW_TYPES_SEEN` (`gameplay.md`) |
-| Day/Night Tint in Battles | Implemented – Validated | Ported from Kasen's `battle-dns` (`gameplay.md`) |
-| Battle Palace Style Battles | Implemented – Validated | Scripted battles where Pokémon pick moves by Nature (`gameplay.md`) |
-| Battle Arena Style Battles | Implemented – Untested | Scripted one-on-one battles with the referee's judgment after three turns (`gameplay.md`) |
-| AI Use of Stat-Lowering Moves | Implemented – Untested | No bonus once the stat is already lowered (`gameplay.md`) |
-| Trainer AI Levels | Implemented – Untested | Four AI levels by trainer role (`trainers.md`, "Global Trainer Rules") |
+| Faster Battle Pauses | Implemented – Untested | `gameplay.md` |
+| Type Icons in Battle | Implemented – Untested | `gameplay.md` |
+| Day/Night Tint in Battles | Implemented – Validated | `gameplay.md` |
+| Battle Palace Style Battles | Implemented – Validated | `gameplay.md` |
+| Battle Arena Style Battles | Implemented – Untested | `gameplay.md` |
+| AI Use of Stat-Lowering Moves | Implemented – Untested | `gameplay.md` |
+| Trainer AI Levels | Implemented – Untested | `trainers.md` |
 
 ## Overworld and Interface
 
 | Feature | Status | Summary |
 |---|---|---|
-| Day/Night Cycle | Implemented – Validated | Provided by pokeemerald-expansion (`gameplay.md`) |
-| RTC Clock Only | Implemented – Validated | No wall clock setting; the game uses the RTC/emulator clock (`gameplay.md`, `world.md`) |
+| Day/Night Cycle | Implemented – Validated | `gameplay.md` |
+| RTC Clock Only | Implemented – Validated | `gameplay.md`, `world.md` |
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion |
-| Night Lighting Effects | Implemented – Validated | Glowing windows, night palettes, lamp and sign lights (`gameplay.md`, `world.md`) |
-| Following Pokémon | Implemented – Validated | HGSS style; `FLAG_FOLLOWERS_DISABLED` hides it; no Options toggle (`gameplay.md`) |
+| Night Lighting Effects | Implemented – Validated | `gameplay.md`, `world.md` |
+| Following Pokémon | Implemented – Validated | `gameplay.md` |
 | Wandering Overworld Pokémon | Implemented – Untested | `gameplay.md` |
 | NPC Pokémon Outside Their Balls | Planned | See Plans |
-| Running Indoors | Implemented – Validated | `OW_RUNNING_INDOORS = GEN_LATEST` (`gameplay.md`) |
-| Auto-Run Option | Implemented – Validated | Replaces SOUND in the Options menu (`gameplay.md`) |
-| Text Speed | Implemented – Validated | INSTANT by default; FAST or INSTANT only (`gameplay.md`) |
-| Overworld Poison (Generation IV) | Implemented – Validated | Never faints outside battle (`gameplay.md`) |
+| Running Indoors | Implemented – Validated | `gameplay.md` |
+| Auto-Run Option | Implemented – Validated | `gameplay.md` |
+| Text Speed | Implemented – Validated | `gameplay.md` |
+| Overworld Poison (Generation IV) | Implemented – Validated | `gameplay.md` |
 | Reusable TMs | Implemented – Validated | `gameplay.md` |
-| Reduced HM Restrictions | Implemented – Validated | HMs can be forgotten; badge requirements unchanged except Flash (TM70, no badge) (`gameplay.md`) |
-| "Can Learn" Field Moves | Implemented – Untested | A party Pokémon that can learn the HM can use it, with the HM in the Bag (`gameplay.md`) |
-| Automatic Field Moves | Implemented – Untested | Walking into an obstacle uses its field move; FIELD MOVES option AUTO/ASK (`gameplay.md`) |
+| Reduced HM Restrictions | Implemented – Validated | `gameplay.md` |
+| "Can Learn" Field Moves | Implemented – Untested | `gameplay.md` |
+| Automatic Field Moves | Implemented – Untested | `gameplay.md` |
 | Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles; one test wall on Route 116, tested in-game (`gameplay.md`). See Plans |
-| Single Bike with Two Modes | Implemented – Untested | One BIKE, L switches Mach/Acro (`gameplay.md`, `world.md`) |
-| Single Fishing Rod | Implemented – Untested | One rod with levels 1–3 from three fishermen (`gameplay.md`, `world.md`) |
-| Easier Fishing | Implemented – Validated | No reaction minigame; higher bite chances (`gameplay.md`) |
-| Good Rod Slot Rates | Implemented – Untested | 60/37/3 instead of 60/20/20 (`pokemon.md`) |
+| Single Bike with Two Modes | Implemented – Untested | `gameplay.md`, `world.md` |
+| Single Fishing Rod | Implemented – Untested | `gameplay.md`, `world.md` |
+| Easier Fishing | Implemented – Validated | `gameplay.md` |
+| Good Rod Slot Rates | Implemented – Untested | `pokemon.md` |
 | DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules (`gameplay.md`). EV yield panel and level rule: Implemented – Untested |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
 | No Extra Save Confirmation | Implemented – Untested | `gameplay.md` |
-| Continue Screen | Implemented – Validated | Graphics by Mudskip (`gameplay.md`) |
-| BW-Style Summary Screen | Implemented – Validated | RavePossum's Generation V screen (`gameplay.md`) |
-| Party Screen Redesign | Implemented – Untested | Summary screen look; Cancel/Confirm off the cursor, B and START hints (`gameplay.md`) |
-| Smaller Menu Font | Implemented – Untested | `FONT_SHORT` in small menus (`gameplay.md`) |
-| Registered Item List | Implemented – Untested | Up to 10 registered key items (`gameplay.md`) |
-| Item Icon When Obtaining Items | Implemented – Untested | Description box the first time (`gameplay.md`) |
-| "Use Another Repel?" Prompt | Implemented – Validated | `I_REPEL_LURE_MENU = TRUE` (`gameplay.md`) |
-| Vanilla PC, Fly and Teleport | Implemented – Validated | No portable PC; Fly and Teleport unchanged (`gameplay.md`) |
+| Continue Screen | Implemented – Validated | `gameplay.md` |
+| BW-Style Summary Screen | Implemented – Validated | `gameplay.md` |
+| Party Screen Redesign | Implemented – Untested | `gameplay.md` |
+| Smaller Menu Font | Implemented – Untested | `gameplay.md` |
+| Registered Item List | Implemented – Untested | `gameplay.md` |
+| Item Icon When Obtaining Items | Implemented – Untested | `gameplay.md` |
+| "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |
+| Vanilla PC, Fly and Teleport | Implemented – Validated | `gameplay.md` |
 
 ## Items and Economy
 
 | Feature | Status | Summary |
 |---|---|---|
-| Generation IV TM List | Implemented – Validated | TM01–TM92; Flash is TM70, Rock Climb is HM05 (`moves.md`) |
-| TM List up to Generation IX | Implemented – Untested | TM93–TM300 (`moves.md`) |
+| Generation IV TM List | Implemented – Validated | `moves.md` |
+| TM List up to Generation IX | Implemented – Untested | `moves.md` |
 | TM Availability | Planned | See Plans |
-| Bag Space and Organization | Implemented – Untested | Larger pockets, auto-sorted Items, Medicine and Poké Balls pockets; breaks old saves (`gameplay.md`) |
+| Bag Space and Organization | Implemented – Untested | `gameplay.md` |
 | Medicine Pocket | Implemented – Validated | `gameplay.md` |
 | Battle Items Pocket | Planned | See Plans |
-| Remove Items Out of Scope | Implemented – Validated | Items 1–869 renumbered with no gaps (`gameplay.md`) |
-| Keep EV Berries and Vitamins | Implemented – Validated | Vanilla sources kept (`gameplay.md`) |
-| Consumable Escape Rope | Implemented – Untested | `I_KEY_ESCAPE_ROPE = GEN_7`, ¥550 (`gameplay.md`) |
-| Cheaper Move Reminder and Tutors | Implemented – Untested | Reminder ¥500 per move (NPC only), Tutors ¥250 and reusable (`gameplay.md`, `world.md`) |
-| Poké Mart Stock by Badge Count | Implemented – Untested | Common stock by badges plus special items per city (`gameplay.md`, `world.md`) |
+| Remove Items Out of Scope | Implemented – Validated | `gameplay.md` |
+| Keep EV Berries and Vitamins | Implemented – Validated | `gameplay.md` |
+| Consumable Escape Rope | Implemented – Untested | `gameplay.md` |
+| Cheaper Move Reminder and Tutors | Implemented – Untested | `gameplay.md`, `world.md` |
+| Poké Mart Stock by Badge Count | Implemented – Untested | `gameplay.md`, `world.md` |
 | No X Items in the World | Implemented – Untested | `world.md` |
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Slateport market decoration stall, Fortree decoration shop (`world.md`) |
 | Evolution Item Availability | Planned | See Plans |
-| Hidden Items Made Visible | Implemented – Validated | 111 hidden items made visible; item ball sprite for all ground items (`world.md`) |
+| Hidden Items Made Visible | Implemented – Validated | `world.md` |
 | Easier Access to Essential Items | In Progress | Beginner pack from Mom and Mr. Stone's TMs: Implemented – Validated (`world.md`). See Plans |
 
 ## Pokémon and Encounters
 
 | Feature | Status | Summary |
 |---|---|---|
-| Pokédex Limited to Generations I–VI | Implemented – Untested | Regional forms excluded; later evolutions of Gen I–VI species kept (`pokemon.md`, `gameplay.md`) |
-| Trade Evolutions by Level | Implemented – Untested | Level 36; held-item trade evolutions by using the item (`pokemon.md`) |
+| Pokédex Limited to Generations I–VI | Implemented – Untested | `pokemon.md`, `gameplay.md` |
+| Trade Evolutions by Level | Implemented – Untested | `pokemon.md` |
 | Later-Generation Evolution Methods | Implemented – Untested | `pokemon.md` |
 | Wild Encounters (all routes/areas) | In Progress | See Plans |
-| Time-of-Day Wild Encounters | Implemented – Validated | Day 06:00–19:00, night 19:00–06:00 (`gameplay.md`, `pokemon.md`) |
+| Time-of-Day Wild Encounters | Implemented – Validated | `gameplay.md`, `pokemon.md` |
 | Urban Wild Encounters | In Progress | Rustboro City done (Implemented – Untested, `pokemon.md`); Mauville City planned (see Plans) |
-| Feebas in Meteor Falls | Implemented – Untested | Random Route 119 spots removed; Good Rod 3% in Meteor Falls and on the Route 119 river (`pokemon.md`) |
+| Feebas in Meteor Falls | Implemented – Untested | `pokemon.md` |
 | In-Game Trades and Fossils | In Progress | Dome Fossil in Deep Petalburg Woods and Skull Fossil from Steven in Meteor Falls (Implemented – Untested, `pokemon.md`); Petalburg City Tauros for Miltank trade (Implemented – Untested, `world.md`); see Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |
@@ -111,7 +111,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym and Route 119 (`trainers.md`); the south of Route 112 and several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
-| Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
+| Roxanne's Level Check | Implemented – Untested | `trainers.md` |
 | Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them; the later vanilla Aqua trainers, Matt, Archie and all other Magma trainers are still to be revised in story order (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
