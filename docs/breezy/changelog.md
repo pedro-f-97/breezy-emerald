@@ -29,28 +29,8 @@ a new one. Details live in the other documents; history lives in git.
 
 - Wild encounters reworked across Hoenn: each evolution line in fewer
   places, new species from Generations I–VI, and day and night tables.
-- Rustboro City has tall grass with its own wild Pokémon.
-- Petalburg Woods has Kricketot; Foongus lives in Deep Petalburg Woods.
-- Desert Underpass: Woobat, Ditto, Zubat and Golbat around level 21–25.
-- Desert: Sandile, Trapinch, Hippopotas, Maractus, Cacnea, and rarely
-  Stunfisk and Vullaby around level 26–28.
-  Five Rock Smash rocks on its sand hide Shuckle.
-- Route 113: Spinda, Meditite, Kadabra, Drowzee, Hypno and Skarmory
-  around level 23–27, with Larvesta by day and Gligar at night.
-- Route 111: Nidoran, Phanpy, Blitzle, Doduo and Girafarig in the grass,
-  with Zangoose by day and Seviper at night; Wooper, Psyduck and Quagsire
-  on the pond, and Barboach, Goldeen and their evolutions when fishing.
-- Route 112: Litleo, Heatmor and Durant around level 25–28, with Growlithe
-  by day and Vulpix at night.
-- Fiery Path: Slugma, Torkoal, Numel, Houndoom and rarely Magby around
-  level 26–28.
-- Route 119: Weepinbell, Exeggcute, Swalot, Croagunk, Scyther, Vigoroth
-  and Kecleon around level 31–34, with Beautifly by day and Dustox at
-  night.
-- Feebas is fished in Meteor Falls and anywhere on the Route 119 river
-  instead of the Route 119 tiles.
-- Route 119 river: Floatzel, Bibarel, Masquerain and Golduck when
-  surfing; Basculin, Corphish, Crawdaunt and rare Gyarados when fishing.
+- Feebas is fished with the Good Rod in Meteor Falls and on the Route 119
+  river, not on special tiles.
 - Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
   Kabuto.
 - Skull Fossil from Steven in Meteor Falls, revived into Cranidos.
@@ -62,36 +42,28 @@ a new one. Details live in the other documents; history lives in git.
 - Later-generation evolution methods simplified.
 - HMs can be replaced by new moves; Dive cannot be forgotten underwater
   by the only Pokémon that knows it.
-- IVs and EVs shown on the summary screen; the EV view also shows the EV
-  total out of 510 with an orange progress bar.
+- IVs, EVs and the EV total shown on the summary screen.
 
 ## Trainers
 
-- Early-game trainers reworked, from Route 102 to Route 116, Rusturf
-  Tunnel, Route 115, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon,
-  the north of Route 112 and Route 119, with
-  new teams, movesets and abilities.
+- Route trainers reworked from Route 102 to Route 119, the Desert and the
+  Rocky Canyon, with new teams, movesets and abilities.
 - Winona and the Fortree Gym have new teams of flying Pokémon from every
   region, at higher levels; the Gym trainers are optional.
 - Norman's Gym is the second Gym, with a Normal-type team and seven
   required trainers.
 - Roxanne and the Rustboro Gym have new teams and higher levels.
 - Team Aqua uses its own species lines.
-- New trainers in Petalburg Woods, Deep Petalburg Woods (including a
-  Hex Maniac who hints at its night Pokémon), Rustboro Pond, Route 116,
-  Rusturf Tunnel and Meteor Falls (three Team Magma Grunts and Tabitha).
+- New trainers in Petalburg Woods, Deep Petalburg Woods, Rustboro Pond,
+  Route 116, Rusturf Tunnel and Meteor Falls (three Team Magma Grunts and
+  Tabitha).
 - A required rival battle on Route 111, before the desert, gives the
   Go-Goggles (no longer in Lavaridge Town); no rival battle on Route 110.
-- The rival's teams in Rustboro City and on Route 111 were redone: a
-  Pidgey and a Venipede line, plus one Pokémon by starter on Route 111.
 - Required battles against Wally in Petalburg City and on Route 114 (by
   the Meteor Falls exit), and against the rival in Rustboro City.
-- Scott's challenges in Rustboro City: a Battle Dome series against
-  Tucker and a Battle Palace battle where the Pokémon choose their own
-  moves.
-- Scott's Battle Arena challenge in Fortree City, after Winona: a
-  one-on-one battle against Greta, the Arena Tycoon, with the referee's
-  judgment after three turns. Reward: TM86 Grass Knot.
+- Scott's challenges: a Battle Dome series against Tucker and a Battle
+  Palace battle in Rustboro City, and a Battle Arena battle against Greta
+  in Fortree City after Winona.
 
 ## Story and World
 
@@ -107,12 +79,9 @@ a new one. Details live in the other documents; history lives in git.
   Tabitha battles the player while a Grunt runs off with the METEORITE.
 - Steven gives the Devon Scope at the west entrance of Fortree City
   instead of on Route 120.
-- A third invisible Kecleon waits in the north of Route 119, near Fortree City.
-- Wally replaces the rival battle on Route 119 and gives HM02 Fly.
-- A never-ending Snorlax and Blissey battle blocks Route 119 south of
-  Fortree City until Winona is beaten.
-- A puzzled couple, stuck behind an invisible Kecleon, blocks the Route 120
-  bridge.
+- Wally replaces the rival battle on Route 119 and gives HM02 Fly. A
+  Snorlax and Blissey battle blocks Route 119 south of Fortree City until
+  Winona is beaten; a couple blocks the Route 120 bridge.
 - Team Aqua no longer takes over the Weather Institute; its scientist
   gives Castform (level 30) to help with the Pokédex.
 - Mr. Stone's LETTER goes to Steven in a new Fossil Tunnel in Meteor
@@ -125,20 +94,15 @@ a new one. Details live in the other documents; history lives in git.
 - The desert is its own map, east of Route 111, entered from two
   openings on Route 111's east side; the former desert area of Route 111
   is grassland with a pond.
-- Routes 101–104, 113, 115 and 116, the north of Route 111, Petalburg
-  City, Rustboro City and Petalburg Woods redrawn, with new items. The north of Route 115 and
-  Meteor Falls are reached from Rustboro by Surf.
+- Many routes and towns redrawn, with new items. The north of Route 115
+  and Meteor Falls are reached from Rustboro by Surf.
 - Terra Cave never appears on Routes 114 and 115.
-- A new cave, the Desert Passage (two floors), opens in the north-west of the
-  desert, with Woobat, Skorupi, Sandslash, Cubone and Dugtrio, and Marowak
-  and Gabite on the lower floor, four trainers and six items. Its lower
-  floor leads to the Rocky Canyon (still being built) with Machoke, Tyrogue,
-  Onix, Rhyhorn, and rarely Larvitar and Pupitar, and three trainers.
+- New caves: the Desert Passage, below the Desert, and the Rocky Canyon
+  (still being built), which leads to Route 119, with their own Pokémon,
+  trainers and items.
 - The Fiery Path no longer links the north and south of Route 112: Team
   Magma blocks it with a drilling machine until the Mt. Chimney event, and
   Strength boulders stay behind it.
-- The Mirage Tower has its own Pokémon: Baltoy, Bronzor, Yamask and Golett,
-  and Sigilyph on the upper floors, instead of Sandshrew and Trapinch.
 - No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the
   Desert Underpass from the start, instead of the Fossil Maniac's tunnel
   after the Hall of Fame.
@@ -168,16 +132,8 @@ a new one. Details live in the other documents; history lives in git.
 
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
-- The DexNav screen matches the look of the summary screen. Its panel
-  shows the species' EV yield, its Hidden Ability (even before it is
-  caught) and the held items it can have, with their chances. The unused
-  Hidden row is gone.
-- The party screen matches the look of the summary screen. The cursor
-  moves only between Pokémon; B cancels and, when choosing Pokémon for a
-  challenge, START confirms, as shown in the bottom right corner.
-- The DexNav's shaking grass shows only the grass blades, not a square
-  of ground, so it no longer stands out from the fog in Deep Petalburg
-  Woods.
+- DexNav and party screens match the summary screen; the DexNav panel
+  shows EV yield, Hidden Ability and held items with their chances.
 - HM field moves usable by any party Pokémon that can learn them, and
   used automatically when walking into the obstacle.
 - Rock Climb walls.
