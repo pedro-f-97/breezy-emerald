@@ -23,7 +23,6 @@ Design principles are in the repository's `AGENTS.md`.
 | Mandatory Set Battle Style | Implemented – Validated | `gameplay.md` |
 | No Item Use in Trainer Battles | Implemented – Validated | `gameplay.md` |
 | Overworld Fog Without Battle Effect | Implemented – Validated | `gameplay.md` |
-| Accuracy-Lowering Fog for Specific Situations | Planned | See Plans |
 | Dynamax and Terastallization Disabled | Implemented – Validated | `gameplay.md` |
 | Mega Evolution and Primal Reversion | Planned | Legendary, sub-legendary and mythical Pokémon only; unavailable until implemented (see Plans) |
 | Faster Battle Pauses | Implemented – Validated | `gameplay.md` |
@@ -58,10 +57,11 @@ Design principles are in the repository's `AGENTS.md`.
 | Single Fishing Rod | Implemented – Untested | `gameplay.md`, `world.md` |
 | Easier Fishing | Implemented – Validated | `gameplay.md` |
 | Good Rod Slot Rates | Implemented – Untested | `pokemon.md` |
-| DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules (`gameplay.md`). EV yield panel and level rule: Implemented – Untested |
+| DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules, EV yield in the info panel (`gameplay.md`) |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
 | No Extra Save Confirmation | Implemented – Validated | `gameplay.md` |
-| Continue Screen | Implemented – Validated | `gameplay.md`. Version without a save and build ID: Implemented – Untested |
+| Continue Screen | Implemented – Validated | `gameplay.md` |
+| Title Menu Without a Save and Build ID | Implemented – Untested | `gameplay.md` |
 | BW-Style Summary Screen | Implemented – Validated | `gameplay.md` |
 | Party Screen Redesign | Implemented – Validated | `gameplay.md` |
 | Smaller Menu Font | Implemented – Validated | `gameplay.md` |
@@ -89,7 +89,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Slateport market decoration stall, Fortree decoration shop (`world.md`) |
 | Evolution Item Availability | Planned | See Plans |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
-| Easier Access to Essential Items | In Progress | Beginner pack from Mom and Mr. Stone's False Swipe: Implemented – Validated; Mr. Stone's Great Balls: Implemented – Untested (`world.md`). See Plans |
+| Beginner Pack, False Swipe and Macho Brace | Implemented – Validated | Mom's pack, Mr. Stone's False Swipe, Mr. Briney's Macho Brace (`world.md`) |
+| Great Balls from Mr. Stone | Implemented – Untested | `world.md` |
 
 ## Pokémon and Encounters
 
@@ -100,9 +101,11 @@ Design principles are in the repository's `AGENTS.md`.
 | Later-Generation Evolution Methods | Implemented – Untested | `pokemon.md` |
 | Wild Encounters (all routes/areas) | In Progress | See Plans |
 | Time-of-Day Wild Encounters | Implemented – Validated | `gameplay.md`, `pokemon.md` |
-| Urban Wild Encounters | In Progress | Rustboro City done (Implemented – Untested, `pokemon.md`); Mauville City planned (see Plans) |
+| Urban Wild Encounters (Rustboro City) | Implemented – Validated | `pokemon.md` |
+| Urban Wild Encounters (Mauville City) | Planned | See Plans |
 | Feebas in Meteor Falls | Implemented – Untested | `pokemon.md` |
-| In-Game Trades and Fossils | In Progress | Dome Fossil in Deep Petalburg Woods and Skull Fossil from Steven in Meteor Falls (Implemented – Untested, `pokemon.md`); Petalburg City Tauros for Miltank trade (Implemented – Untested, `world.md`); see Plans |
+| Dome and Skull Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
+| More In-Game Trades and Fossils | Planned | See Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |
 
@@ -126,8 +129,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |
 | Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 and when the blockade is removed |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
-| Route Rework After Norman | In Progress | See Plans |
-| World/Progression Changes | Planned | Route layouts, connections, gates |
+| Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |
 | Access to Event-Only Areas | Planned | See Plans |
 | Day Care in Rustboro City | Planned | See Plans |
@@ -135,12 +137,6 @@ Design principles are in the repository's `AGENTS.md`.
 ## Plans
 
 Approved designs and open decisions of features not finished yet.
-
-### Accuracy-Lowering Fog for Specific Situations
-
-The Generation IV fog weather (accuracy × 0.6) is not used for map fog; it
-may be used later for specific battles or events (where and how not yet
-defined).
 
 ### Mega Evolution and Primal Reversion
 
@@ -151,14 +147,14 @@ Pokémon. Mega Ring source not yet defined. Details in `gameplay.md`.
 
 ### NPC Pokémon Outside Their Balls
 
-Idea only. A Pokémon object (`OBJ_EVENT_GFX_SPECIES`) next to a few
-stationary trainers and NPCs: one of the trainer's battle team (ideally the
+Approved, low priority. A Pokémon object (`OBJ_EVENT_GFX_SPECIES`) next to
+a few stationary trainers and NPCs: one of the trainer's battle team (ideally the
 first), only 1–2 per route or city, never blocking paths or sight lines,
 small sprites indoors, cry and a short line when talked to, stays after the
 battle. Possible pilots (positions not checked): Tiana (Marill) and Allen
 (Meowth) on Route 102, Cindy (Zigzagoon) on Route 104, Winston (Ponyta) on
 Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
-116. Not yet decided whether to do it, or where.
+116. Where not yet decided.
 
 ### Rock Climb in the Overworld
 
@@ -177,11 +173,6 @@ Nine held-item evolution items, the Leader's Crest and the Black Augurite
 have no Hoenn source, and Metal Coat is wild-only (`pokemon.md`). Some will
 be placed in the world, the rest sold in a shop (locations not yet defined).
 
-### Easier Access to Essential Items
-
-Not yet defined: the Macho Brace source (still the Winstrate family on Route
-111).
-
 ### Wild Encounters
 
 Many tables are still temporary or have few species. Still to do: surfing
@@ -194,7 +185,7 @@ Tropius, which is not obtainable since it was removed from Route 119.
 Tall grass not drawn yet; candidates Patrat, Purrloin, Grimer, Glameow;
 levels and an optional night table not yet defined.
 
-### In-Game Trades and Fossils
+### More In-Game Trades and Fossils
 
 Expanded to provide Pokémon from other generations; the other fossils and
 the trades are not yet defined.
@@ -207,8 +198,8 @@ Pokédex keeps the official numbers.
 
 ### Honey Trees
 
-To start after the former Secret Base entrance tiles are replaced in
-Porymap (this frees the General metatiles `0x026`/`0x027`).
+Approved. To start after the former Secret Base entrance tiles are
+replaced in Porymap (this frees the General metatiles `0x026`/`0x027`).
 pokeemerald-expansion has no honey trees, only the Honey item (in the field
 it works like Sweet Scent; today it comes from Honey Gather and wild held
 items).
@@ -260,8 +251,9 @@ reworked, in story order.
 
 ### Gym Leader Rematches per Badge
 
-Idea only. Every Gym Leader already beaten can be fought again at a level
-that fits the player's progress.
+Approved, to start once the full story order is done. Every Gym Leader
+already beaten can be fought again at a level that fits the player's
+progress.
 
 - **Trigger (decided)**: each new badge makes every Leader already beaten
   call on Match Call for a rematch, spaced out (an interval, e.g. steps) so
@@ -281,16 +273,14 @@ that fits the player's progress.
 Whether the Route 118 and Mossdeep City fishermen (rod levels 2 and 3) move
 is not yet decided.
 
-### Route Rework After Norman
+### Story Order After Route 119
 
-Approved direction, details not decided: with the way south blocked by Team
-Aqua at the south of Route 104, the player goes north after Norman (Route
-115, Meteor Falls, Routes 114 and 113, Fallarbor, Mt. Chimney) to Flannery
-as the third Gym; Wattson fourth (Mauville Gym closed until an event) and
-Brawly fifth (Dewford Gym closed until an event), with higher levels for
-both; more Team Aqua and Team Magma events along the way. Not yet decided:
-when the blockade is removed, the Gym closures, events and levels. The Rocky
-Canyon's connection to Route 119 waits for the Route 119 redesign.
+The path up to Fortree City and Route 119 is done (`world.md`). Approved
+next: Wattson fourth, then Flannery, then Brawly with the Dewford Gym closed
+until an event; higher levels along the way and more Team Aqua and Team
+Magma events. Not yet decided: the place of the other Gyms (Juan; Tate and
+Liza), the Mauville Gym closure, when the Route 104 blockade is removed,
+the events and the levels.
 
 ### Story and Characters Rework
 
@@ -329,7 +319,8 @@ decided.
 
 ### Access to Event-Only Areas
 
-Areas normally reached only through events or rare conditions (e.g. Mirage
+Approved, each when the story reaches the matching area. Areas normally
+reached only through events or rare conditions (e.g. Mirage
 Island, shown only on some days by `IsMirageIslandPresent()` in
 `src/overworld.c`; Southern Island, Birth Island, Faraway Island and Navel
 Rock, reached with event tickets) become reachable in normal play, each

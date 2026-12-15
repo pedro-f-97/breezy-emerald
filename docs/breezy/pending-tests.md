@@ -28,6 +28,7 @@ Apply these to each area below; the area lists only what is specific to it.
 ## Battle
 
 - [ ] **AI levels** — an opponent at full HP with a healing move attacks; at half HP or less it stops using stat moves; from level 2 it avoids moves the target is immune to; Gym Leaders and rivals switch out of bad matchups, keep the ace for last and do not keep using an immune move. Level 1–4 trainers (Calvin, Roxanne, an Elite Four member via debug) cause no errors, freezes or long waits. A trainer that can KO in two hits attacks instead of using Leer, Growl or Tail Whip; Tucker's Quilava uses Leer or Smokescreen at most once each.
+- [ ] **Battle Arena style battles** (Scott's Arena challenge in Fortree City) — the battle is one-on-one in the chosen order; switching is refused and moves, items and abilities that switch fail; after three turns the referee judges (Mind, Skill, Body) and the loser faints; no Frontier experience or end-of-battle rules apply and the game continues normally afterwards.
 - [ ] **Experience against two trainers** — every Pokémon of both trainers gives experience (Rustboro Gym doubles). The test runner cannot cover this.
 - [ ] **Obedience** — after the Stone and Balance Badges the limit is level 30: a Pokémon above it may disobey, one at or below obeys.
 
@@ -81,4 +82,4 @@ Apply these to each area below; the area lists only what is specific to it.
 The tables are checked against the world viewer, not in-game route by route. In-game, check only the special rules below.
 
 - [ ] **Rock Smash** — the rocks on Routes 104, 114 and 115, in the Meteor Falls Fossil Tunnel, in Petalburg Woods and on the Desert start battles with their own species, return after leaving the map and block no path.
-- [ ] **Fishing** — Old, Good and Super Rod tables follow the rod level and the baits, with levels 4–8, 25–35 and 30–50 everywhere; Feebas comes from the Good Rod (about 3% of bites) in Meteor Falls and on Route 119, anywhere on the water, with no special tiles.
+- [ ] **Fishing** — Old, Good and Super Rod tables follow the rod level and the baits, with levels 4–8, 25–35 and 30–50 everywhere; the Good Rod picks its three species at 60/37/3; Feebas comes from the Good Rod (about 3% of bites) in Meteor Falls and on Route 119, anywhere on the water, with no special tiles.
