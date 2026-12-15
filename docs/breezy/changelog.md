@@ -69,6 +69,8 @@ a new one. Details live in the other documents; history lives in git.
 - Routes 115, 114 and 113 are reached by Surf from Rustboro. Meteor Falls is
   the first Team Magma encounter, and Mr. Stone's LETTER goes to Steven in a
   new Fossil Tunnel there.
+- The Pokémon Day Care is in Rustboro City instead of Route 117, so it is
+  available early.
 - New maps: Deep Petalburg Woods, Rustboro Pond, the Desert (its own map east
   of Route 111) and, still being built, the Desert Passage and the Rocky
   Canyon, which lead to Route 119.

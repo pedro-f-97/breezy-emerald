@@ -1,51 +1,51 @@
-Route117_EventScript_DaycareMan::
+RustboroCity_EventScript_DaycareMan::
 	lock
 	faceplayer
 	special GetDaycareMonNicknames
 	specialvar VAR_RESULT, GetDaycareState
-	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, Route117_EventScript_DaycareEggWaiting
-	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, Route117_EventScript_CheckOnOneMon
-	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, Route117_EventScript_CheckOnTwoMons
-	msgbox Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon, MSGBOX_DEFAULT
+	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, RustboroCity_EventScript_DaycareEggWaiting
+	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, RustboroCity_EventScript_CheckOnOneMon
+	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, RustboroCity_EventScript_CheckOnTwoMons
+	msgbox RustboroCity_Text_SeeWifeIfYoudLikeMeToRaiseMon, MSGBOX_DEFAULT
 	release
 	end
 
-Route117_EventScript_DaycareEggWaiting::
-	msgbox Route117_Text_DoYouWantEgg, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, Route117_EventScript_DaycareAcceptEgg
-	msgbox Route117_Text_IWillKeepDoYouWantIt, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, Route117_EventScript_DaycareAcceptEgg
-	msgbox Route117_Text_IllKeepIt, MSGBOX_DEFAULT
+RustboroCity_EventScript_DaycareEggWaiting::
+	msgbox RustboroCity_Text_DoYouWantEgg, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, RustboroCity_EventScript_DaycareAcceptEgg
+	msgbox RustboroCity_Text_IWillKeepDoYouWantIt, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, RustboroCity_EventScript_DaycareAcceptEgg
+	msgbox RustboroCity_Text_IllKeepIt, MSGBOX_DEFAULT
 	special RejectEggFromDayCare
 	release
 	end
 
-Route117_EventScript_DaycareAcceptEgg::
+RustboroCity_EventScript_DaycareAcceptEgg::
 	specialvar VAR_RESULT, CalculatePlayerPartyCount
-	goto_if_ne VAR_RESULT, PARTY_SIZE, Route117_EventScript_DaycareReceiveEgg
-	msgbox Route117_Text_YouHaveNoRoomForIt, MSGBOX_DEFAULT
+	goto_if_ne VAR_RESULT, PARTY_SIZE, RustboroCity_EventScript_DaycareReceiveEgg
+	msgbox RustboroCity_Text_YouHaveNoRoomForIt, MSGBOX_DEFAULT
 	release
 	end
 
-Route117_EventScript_DaycareReceiveEgg::
-	message Route117_Text_ReceivedEgg
+RustboroCity_EventScript_DaycareReceiveEgg::
+	message RustboroCity_Text_ReceivedEgg
 	playfanfare MUS_LEVEL_UP
 	waitfanfare
 	waitbuttonpress
-	msgbox Route117_Text_TakeGoodCareOfIt, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_TakeGoodCareOfIt, MSGBOX_DEFAULT
 	special GiveEggFromDaycare
 	release
 	end
 
-Route117_EventScript_CheckOnOneMon::
+RustboroCity_EventScript_CheckOnOneMon::
 	special GetDaycareMonNicknames
-	msgbox Route117_Text_YourMonIsDoingFine, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_YourMonIsDoingFine, MSGBOX_DEFAULT
 	release
 	end
 
-Route117_EventScript_CheckOnTwoMons::
+RustboroCity_EventScript_CheckOnTwoMons::
 	special GetDaycareMonNicknames
-	msgbox Route117_Text_YourMonsAreDoingFine, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_YourMonsAreDoingFine, MSGBOX_DEFAULT
 	special SetDaycareCompatibilityString
 	special ShowFieldMessageStringVar4
 	waitmessage
@@ -250,14 +250,14 @@ EventScript_EggHatch::
 	releaseall
 	end
 
-Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
+RustboroCity_Text_SeeWifeIfYoudLikeMeToRaiseMon:
 	.string "I'm the DAY-CARE MAN.\p"
 	.string "I help take care of the precious\n"
 	.string "POKéMON of TRAINERS.\p"
 	.string "If you'd like me to raise your POKéMON,\n"
 	.string "have a word with my wife.$"
 
-Route117_Text_DoYouWantEgg:
+RustboroCity_Text_DoYouWantEgg:
 	.string "Ah, it's you!\p"
 	.string "We were raising your POKéMON,\n"
 	.string "and my goodness, were we surprised!\p"
@@ -266,35 +266,35 @@ Route117_Text_DoYouWantEgg:
 	.string "but your POKéMON had it.\p"
 	.string "You do want it, yes?$"
 
-Route117_Text_YourMonIsDoingFine:
+RustboroCity_Text_YourMonIsDoingFine:
 	.string "Ah, it's you! Good to see you.\n"
 	.string "Your {STR_VAR_1}'s doing fine.$"
 
-Route117_Text_IllKeepIt:
+RustboroCity_Text_IllKeepIt:
 	.string "Well then, I'll keep it.\n"
 	.string "Thanks!$"
 
-Route117_Text_YouHaveNoRoomForIt:
+RustboroCity_Text_YouHaveNoRoomForIt:
 	.string "You have no room for it…\n"
 	.string "Come back when you've made room.$"
 
-Route117_Text_ReceivedEgg:
+RustboroCity_Text_ReceivedEgg:
 	.string "{PLAYER} received the EGG from\n"
 	.string "the DAY-CARE MAN.$"
 
-Route117_Text_TakeGoodCareOfIt:
+RustboroCity_Text_TakeGoodCareOfIt:
 	.string "Take good care of it.$"
 
 @ Unused
-Route117_Text_SeeWifeIfYouWantToPickUpMon:
+RustboroCity_Text_SeeWifeIfYouWantToPickUpMon:
 	.string "If you want to pick up your POKéMON,\n"
 	.string "have a word with my wife.$"
 
-Route117_Text_YourMonsAreDoingFine:
+RustboroCity_Text_YourMonsAreDoingFine:
 	.string "Ah, it's you! Your {STR_VAR_1} and\n"
 	.string "{STR_VAR_2} are doing fine.$"
 
-Route117_Text_IWillKeepDoYouWantIt:
+RustboroCity_Text_IWillKeepDoYouWantIt:
 	.string "I really will keep it.\n"
 	.string "You do want this, yes?$"
 
