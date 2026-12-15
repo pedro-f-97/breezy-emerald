@@ -16,15 +16,10 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Physical/Special Split, Fairy Type, Latest Moves and Abilities | Implemented – Validated | Provided by pokeemerald-expansion (`GEN_LATEST`), trusted without project testing (`gameplay.md`) |
+| Base Pokémon rules | Implemented – Validated | Provided by pokeemerald-expansion or set by a config value: Physical/Special Split, Fairy Type, latest moves and abilities, modern experience and breeding, Exp. Share as in Emerald, no level cap, vanilla shiny odds (`gameplay.md`) |
 | IVs, EVs and Natures | Implemented – Validated | Exact IVs/EVs shown by the BW-style summary screen, plus the EV total (`gameplay.md`) |
 | Hidden Abilities | Implemented – Validated | Only through the DexNav (8%, caught species); no other source, by decision (`gameplay.md`) |
-| Modern Experience Rules | Implemented – Validated | Split, scaled and catch experience at `GEN_LATEST` (`gameplay.md`) |
-| Exp. Share (Emerald behaviour) | Implemented – Validated | Held item; no party-wide Exp. Share (`gameplay.md`) |
-| No Level Cap | Implemented – Validated | `LEVEL_CAP_NONE`, `EXP_CAP_NONE` (`gameplay.md`) |
 | Obedience by Badge Count | Implemented – Untested | `gameplay.md` |
-| Modern Breeding | Implemented – Validated | Everstone and Destiny Knot inheritance at `GEN_LATEST` (`gameplay.md`) |
-| Vanilla Shiny Odds, No Shiny Charm | Implemented – Validated | 1/8192 (`gameplay.md`) |
 | Mandatory Set Battle Style | Implemented – Validated | `B_FORCE_SET_STYLE = TRUE` (`gameplay.md`) |
 | No Item Use in Trainer Battles | Implemented – Validated | No Bag for the player, no bag items for trainers; held items unaffected (`gameplay.md`) |
 | Overworld Fog Without Battle Effect | Implemented – Validated | `B_OVERWORLD_FOG = GEN_3`: map fog only visual (`gameplay.md`) |
@@ -117,7 +112,7 @@ Design principles are in the repository's `AGENTS.md`.
 |---|---|---|
 | Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym and Route 119 (`trainers.md`); the south of Route 112 and several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
-| Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them (`trainers.md`) |
+| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them; the later vanilla Aqua trainers, Matt, Archie and all other Magma trainers are still to be revised in story order (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
@@ -238,9 +233,8 @@ items).
 
 ### Team Aqua and Team Magma Rosters
 
-Design only; per-trainer teams, levels and movesets not yet defined. The
-later vanilla Team Aqua trainers, Matt, Archie and all Team Magma trainers
-must be revised in story order.
+Decided; to apply when the later Team Aqua and Team Magma encounters are
+reworked, in story order.
 
 - **Team Aqua**: Water types, mostly dual-typed (Water/Dark, Water/Poison,
   Water/Flying, Water/Psychic…); pure Water allowed; no Water/Ground (kept
