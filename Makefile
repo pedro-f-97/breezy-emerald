@@ -51,7 +51,7 @@ DEBUG        ?= 0
 LTO          ?= 0
 # Makes an optimized build for release, also enabling NDEBUG macro and disabling other debugging features
 # Enables LTO by default, but can be changed in the config.mk file
-RELEASE      ?= 0
+RELEASE      ?= 1
 
 ifeq (compare,$(MAKECMDGOALS))
   COMPARE := 1

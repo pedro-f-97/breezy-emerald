@@ -15,7 +15,7 @@ URL="http://localhost:$PORT/"
 
 cd "$ROOT"
 
-echo "== Building pokeemerald.gba"
+echo "== Building pokeemerald-release.gba"
 make -j"$(nproc)"
 
 echo "== Generating the world viewer"
