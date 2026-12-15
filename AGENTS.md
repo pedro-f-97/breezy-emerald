@@ -57,21 +57,27 @@ and when in doubt leave it out.
 - Never record coordinates, elevations, flag and variable names, script or
   event IDs, how a map was redrawn, why a bug happened, design reasoning or
   test results.
-- One fact lives in one file; the others point to it. A change to a map or
-  to trainers is one line in `changelog.md`, not a section in each file.
+- Each document has one role, so a feature is described in one place. The
+  topic documents (`world.md`, `trainers.md`, `pokemon.md`, `moves.md`,
+  `gameplay.md`) are the only place that describes what exists; the others
+  point to them instead of retelling it.
 - Mark status clearly (Planned, In Progress, Implemented – Untested,
   Implemented – Validated; see `roadmap.md`) and update `roadmap.md` when
   a status changes. Something no longer planned is deleted, not recorded.
   Never claim something is implemented or tested when it is not, and never
   invent missing information: mark unknown details as unverified.
-- `changelog.md`: short, player-facing release notes of the current game,
-  grouped by area. Edit or remove a bullet that a later change replaces;
-  never stack a new one.
-- `pending-tests.md`: only what still has to be tested, as the behaviour
-  to check, never a copy of data from the viewer or the JSON. When a check
-  passes, delete it and set the roadmap status; keep no results, dates or
-  "validated" notes (git history has them). A check that fails becomes a
-  fix, not a note.
+- `roadmap.md`: status and plans only. A row of something implemented gives
+  its status and points to the topic document; it does not describe it.
+- `changelog.md`: player-facing highlights of the current game, grouped by
+  area, one line per change, with no scenes, coordinates or place-by-place
+  lists. Edit or remove a bullet that a later change replaces; never stack a
+  new one.
+- `pending-tests.md`: only what still has to be tested, as the behaviour to
+  check. It does not retell how the feature works (the topic document does)
+  and never copies data from the viewer or the JSON. Checks that apply to every
+  area go in "Checks for every area". When a check passes, delete it and set
+  the roadmap status; keep no results, dates or "validated" notes (git history
+  has them). A check that fails becomes a fix, not a note.
 - If the change affects wild encounters, items, TMs, gifts, trades, shops,
   other Pokémon or item sources, or trainers, regenerate the world viewer
   (`python3 tools/breezy/world_viewer/generate.py`) and republish it, as
