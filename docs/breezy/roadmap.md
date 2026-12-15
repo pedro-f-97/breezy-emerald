@@ -130,6 +130,7 @@ Design principles are in the repository's `AGENTS.md`.
 | World/Progression Changes | Planned | Route layouts, connections, gates |
 | Story and Characters Rework | In Progress | See Plans |
 | Access to Event-Only Areas | Planned | See Plans |
+| Day Care in Rustboro City | Planned | See Plans |
 
 ## Plans
 
@@ -319,6 +320,12 @@ with a bigger role for Scott. The implemented opening and early game are in
    Wally's other appearances (beyond Petalburg City and Routes 114 and 119), Scott's trainer list and
    Gyms, how the weather effects work, which legendaries join as guests and
    how the guest is implemented.
+
+### Day Care in Rustboro City
+
+Move the Pokémon Day Care from Route 117 to Rustboro City, so it is available
+early. Where in the city, and what happens to the Route 117 building, not
+decided.
 
 ### Access to Event-Only Areas
 
