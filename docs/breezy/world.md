@@ -382,8 +382,8 @@ Psyducks.
   trainers (`trainers.md`). Items (Poké Balls, one flag each,
   `FLAG_ITEM_DESERT_PASSAGE_*`): 1F Hyper Potion (18, 10), Escape Rope (6, 9)
   and Ether (16, 22); B1F Revive (1, 6), Full Heal (3, 23) and Soft Sand
-  (29, 10). B1F has a second exit, a mat at (17, 24) (warp 1), leading to
-  the Rocky Canyon.
+  (29, 10). B1F has a second exit, a mat at (17, 24) (warp 1) above the
+  cave opening in the south wall (16–18, 25), leading to the Rocky Canyon.
   - Open: Soft Sand is also given by the girl on Route 109
     (`Route109_EventScript_SoftSandGirl`); her gift is to be changed to
     another item (not decided yet).

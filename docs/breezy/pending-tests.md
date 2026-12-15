@@ -259,7 +259,7 @@ fixed and retested.
   - [ ] The DexNav and the Pokédex area screen show the new species on Route 113, by day and at night.
 
 - [ ] **Desert Passage trainers** — partly validated in the emulator (2026-12-14): Arlo and Oswald spot the player, the texts fit the box and the battles open with Nosepass 29 and Sandslash 30. Pending:
-  - [ ] Arlo (1F, x 2, y 13) and Leon (1F, x 12, y 19), Marcus (B1F, x 13, y 6) and Oswald (B1F, x 14, y 23) each spot the player on their row, block no path afterwards and are not fought again after the win.
+  - [ ] Arlo (1F, x 2, y 13) and Leon (1F, x 12, y 19), Marcus (B1F, x 3, y 12) and Oswald (B1F, x 8, y 21) each spot the player on their row (Marcus cannot be walked around; the others can), block no path afterwards and are not fought again after the win.
   - [ ] Teams match the world viewer (Trainers mode): Nosepass 29 and Graveler 30; Marowak 29 and Golbat 30; Swoobat 30 @ Sitrus Berry and Dugtrio 30; Sandslash 30, Crobat 31 and Gabite 31 @ Sitrus Berry.
   - [ ] Their lines read well; Marcus's and Oswald's post-battle lines mention a gorge towards Fortree City (the Rocky Canyon).
 

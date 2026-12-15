@@ -316,9 +316,10 @@ In story order:
 ### Desert Passage
 
 - Four trainers that spot the player (`TRAINER_ARLO`, `LEON`, `MARCUS`,
-  `OSWALD`), none a required battle: Hiker Arlo
-  (x 2, y 13) and Ruin Maniac Leon (x 12, y 19) on 1F, Pokémaniac Marcus
-  (x 13, y 6) and Expert Oswald (x 14, y 23) on B1F.
+  `OSWALD`): Hiker Arlo (x 2, y 13) and Ruin Maniac Leon (x 12, y 19) on
+  1F, Pokémaniac Marcus (x 3, y 12) and Expert Oswald (x 8, y 21) on B1F.
+  Only Marcus is a required battle: his line of sight covers the only way
+  from the north of B1F to the exit to the Rocky Canyon.
 - Oswald, the last, has three Pokémon (Sandslash, Crobat, Gabite) and uses
   two TMs on his Sandslash (Swords Dance, Rock Tomb); Marcus and Oswald
   are the optimized ones.
