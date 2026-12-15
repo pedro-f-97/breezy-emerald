@@ -1069,12 +1069,26 @@ RustboroCity_EventScript_ScottChallengeLost::
 	goto RustboroCity_EventScript_ScottChallengeNextRound
 	end
 
+@ A full bag after the first item of a reward takes it back, so the player
+@ can return and get both.
+RustboroCity_Challenge_EventScript_BagFullTakeBack::
+	removeitem ITEM_PP_UP, 1
+	goto Common_EventScript_ShowBagIsFull
+	end
+
+RustboroCity_Palace_EventScript_BagFullTakeBack::
+	removeitem ITEM_PROTEIN, 1
+	goto Common_EventScript_ShowBagIsFull
+	end
+
 RustboroCity_EventScript_ScottChallengeReward::
 	msgbox RustboroCity_Text_TuckerAllWins, MSGBOX_DEFAULT
-	msgbox RustboroCity_Text_ScottHeresYourPrize, MSGBOX_DEFAULT
-	giveitem ITEM_TM_LOW_SWEEP
+	msgbox RustboroCity_Text_ScottWonChallenge, MSGBOX_DEFAULT
+	giveitem ITEM_PP_UP
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	msgbox RustboroCity_Text_ScottExplainLowSweep, MSGBOX_DEFAULT
+	giveitem ITEM_HP_UP
+	goto_if_eq VAR_RESULT, FALSE, RustboroCity_Challenge_EventScript_BagFullTakeBack
+	msgbox RustboroCity_Text_ScottChallengeFarewell, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_RUSTBORO_SCOTT
@@ -1189,10 +1203,12 @@ RustboroCity_EventScript_ScottPalaceLost::
 
 RustboroCity_EventScript_ScottPalaceReward::
 	msgbox RustboroCity_Text_SpenserWon, MSGBOX_DEFAULT
-	msgbox RustboroCity_Text_ScottPalacePrize, MSGBOX_DEFAULT
-	giveitem ITEM_TM_SWORDS_DANCE
+	msgbox RustboroCity_Text_ScottPalaceWon, MSGBOX_DEFAULT
+	giveitem ITEM_PROTEIN
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	msgbox RustboroCity_Text_ScottExplainSwordsDance, MSGBOX_DEFAULT
+	giveitem ITEM_IRON
+	goto_if_eq VAR_RESULT, FALSE, RustboroCity_Palace_EventScript_BagFullTakeBack
+	msgbox RustboroCity_Text_ScottPalaceFarewell, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_RUSTBORO_SCOTT_NORTH
@@ -1627,16 +1643,14 @@ RustboroCity_Text_TuckerAllWins:
 	.string "I'll be waiting for you at the\l"
 	.string "BATTLE FRONTIER.$"
 
-RustboroCity_Text_ScottHeresYourPrize:
+RustboroCity_Text_ScottWonChallenge:
 	.string "SCOTT: Fantastic! I had a good\n"
 	.string "feeling about you.\p"
 	.string "Here's your prize, as promised!$"
 
-RustboroCity_Text_ScottExplainLowSweep:
-	.string "SCOTT: That's LOW SWEEP. It hits the\n"
-	.string "foe's legs and lowers its SPEED.\p"
-	.string "Being faster than your foe is a big\n"
-	.string "advantage in the BATTLE DOME…\l"
+RustboroCity_Text_ScottChallengeFarewell:
+	.string "SCOTT: Being faster than your foe is\n"
+	.string "a big advantage in the BATTLE DOME…\l"
 	.string "and everywhere else!\p"
 	.string "Well, we'll be off.\n"
 	.string "Keep it up, {PLAYER}{KUN}!$"
@@ -1736,12 +1750,11 @@ RustboroCity_Text_SpenserWon:
 	.string "Come to my BATTLE PALACE one day.\n"
 	.string "I will be waiting.$"
 
-RustboroCity_Text_ScottPalacePrize:
+RustboroCity_Text_ScottPalaceWon:
 	.string "SCOTT: That was great! Here's your\n"
 	.string "prize, as promised!$"
 
-RustboroCity_Text_ScottExplainSwordsDance:
-	.string "SCOTT: That's SWORDS DANCE.\n"
-	.string "It sharply raises ATTACK.\p"
-	.string "Well, the road north is all yours.\n"
+RustboroCity_Text_ScottPalaceFarewell:
+	.string "SCOTT: Well, the road north is\n"
+	.string "all yours.\p"
 	.string "See you around, {PLAYER}{KUN}!$"

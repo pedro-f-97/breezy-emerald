@@ -154,7 +154,8 @@ DeepPetalburgWoods_EventScript_BattleShelly::
 	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_GRUNTS
 	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox DeepPetalburgWoods_Text_NormanThankYou, MSGBOX_DEFAULT
-	giveitem ITEM_TM_ECHOED_VOICE
+	giveitem ITEM_SUPER_POTION, 2
+	giveitem ITEM_ETHER, 2
 	msgbox DeepPetalburgWoods_Text_NormanGoingBack, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK

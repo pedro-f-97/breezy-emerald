@@ -171,13 +171,13 @@ RustboroCity_DevonCorp_3F_EventScript_MrStone::
 	end
 
 @ Breezy Emerald: Mom gives the Exp. Share at the start of the game; Mr. Stone
-@ gives TM66 Payback instead. FLAG_RECEIVED_EXP_SHARE still marks this reward.
+@ gives 7 Great Balls instead. FLAG_RECEIVED_EXP_SHARE still marks this reward.
 RustboroCity_DevonCorp_3F_EventScript_GiveExpShare::
 	msgbox RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter, MSGBOX_DEFAULT
-	giveitem ITEM_TM_PAYBACK
+	giveitem ITEM_GREAT_BALL, 7
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_EXP_SHARE
-	msgbox RustboroCity_DevonCorp_3F_Text_ExplainPayback, MSGBOX_DEFAULT
+	msgbox RustboroCity_DevonCorp_3F_Text_ExplainGreatBalls, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
@@ -262,11 +262,10 @@ RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
 	.string "This is my way of thanking you.\n"
 	.string "It should help you, a TRAINER.$"
 
-RustboroCity_DevonCorp_3F_Text_ExplainPayback:
-	.string "MR. STONE: That TM contains\n"
-	.string "PAYBACK.\p"
-	.string "Its power doubles if the user moves\n"
-	.string "after its target.\p"
+RustboroCity_DevonCorp_3F_Text_ExplainGreatBalls:
+	.string "MR. STONE: Those are GREAT BALLS.\n"
+	.string "They catch POKéMON better than\l"
+	.string "a regular POKé BALL.\p"
 	.string "Consider it my way of paying you\n"
 	.string "back! Wahahaha!$"
 

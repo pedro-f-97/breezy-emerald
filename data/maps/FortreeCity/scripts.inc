@@ -399,12 +399,21 @@ FortreeCity_EventScript_ScottArenaLost::
 	goto FortreeCity_EventScript_ScottArenaBattle
 	end
 
+@ A full bag after the first item takes it back, so the player can return
+@ and get both.
+FortreeCity_Arena_EventScript_BagFullTakeBack::
+	removeitem ITEM_CALCIUM, 1
+	goto Common_EventScript_ShowBagIsFull
+	end
+
 FortreeCity_EventScript_ScottArenaReward::
 	msgbox FortreeCity_Text_GretaWon, MSGBOX_DEFAULT
-	msgbox FortreeCity_Text_ScottArenaPrize, MSGBOX_DEFAULT
-	giveitem ITEM_TM_GRASS_KNOT
+	msgbox FortreeCity_Text_ScottArenaWon, MSGBOX_DEFAULT
+	giveitem ITEM_CALCIUM
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	msgbox FortreeCity_Text_ScottExplainGrassKnot, MSGBOX_DEFAULT
+	giveitem ITEM_ZINC
+	goto_if_eq VAR_RESULT, FALSE, FortreeCity_Arena_EventScript_BagFullTakeBack
+	msgbox FortreeCity_Text_ScottArenaFarewell, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject LOCALID_FORTREE_SCOTT
@@ -490,12 +499,11 @@ FortreeCity_Text_GretaWon:
 	.string "Come to my BATTLE ARENA one day.\n"
 	.string "I'll be waiting!$"
 
-FortreeCity_Text_ScottArenaPrize:
+FortreeCity_Text_ScottArenaWon:
 	.string "SCOTT: That was great! Here's your\n"
 	.string "prize, as promised!$"
 
-FortreeCity_Text_ScottExplainGrassKnot:
-	.string "SCOTT: That's GRASS KNOT. The heavier\n"
-	.string "the target, the more it hurts.\p"
-	.string "Well, the road west is all yours.\n"
+FortreeCity_Text_ScottArenaFarewell:
+	.string "SCOTT: Well, the road west is\n"
+	.string "all yours.\p"
 	.string "See you around, {PLAYER}{KUN}!$"

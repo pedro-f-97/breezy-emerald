@@ -26,6 +26,8 @@ ground items, gifts and shop stock, are shown in the world viewer.
   also applies in Lilycove Department Store 2F, the Battle Frontier Mart and
   Trainer Hill. Honey is sold in Petalburg, Rustboro and Fortree.
 - **Move Tutors** charge ¥250 per move and can teach any number of times.
+- **TM tutors** in the Pokémon Centers of Rustboro, Mauville and Sootopolis
+  (`moves.md`).
 - **Night lights**: lamps and Pokémon Center and Poké Mart signs glow at
   night (light objects in each map).
 
@@ -174,8 +176,8 @@ Psyducks.
   Route 116 and another stands in the tunnel entrance, both required. The
   rest of the chain is vanilla: Peeko, the goods, Mr. Stone.
 - Devon Corporation 3F: Mr. Stone gives TM54 False Swipe and the letter for
-  Steven, who is in Meteor Falls (not Dewford), instead of the PokéNav; TM66
-  Payback comes after the delivery instead of the Exp. Share. The Devon
+  Steven, who is in Meteor Falls (not Dewford), instead of the PokéNav; after
+  the delivery he gives 7 Great Balls instead of the Exp. Share. The Devon
   scientist scene outside was removed.
 - Gym: one corridor, five required trainers (two added); two pairs are
   double battles.
@@ -184,11 +186,11 @@ Psyducks.
 - Scott's Battle Dome challenge: after the rival, Scott and Tucker block the
   south exit. Three battles against Tucker; before each, the player sees his
   two Pokémon and picks one or two. A loss heals the party without a
-  whiteout; won rounds are kept. Reward: TM100 Low Sweep.
+  whiteout; won rounds are kept. Reward: PP Up and HP Up.
 - Scott's Battle Palace challenge: after Norman's Gym, Scott and Spenser
   block the north exit to Route 115. One battle against Spenser with three
   chosen Pokémon, Battle Palace style (moves picked by Nature). A loss heals
-  the party without a whiteout. Reward: TM75 Swords Dance.
+  the party without a whiteout. Reward: Protein and Iron.
 
 ## Route 116
 
@@ -203,8 +205,8 @@ Psyducks.
 - Event: five Team Aqua Grunts (two required) guard the way to the pond,
   where Matt and Shelly search for the Blue Orb. Norman arrives and faces
   Matt; the player battles Shelly (a loss can be retried). Then Team Aqua
-  leaves, the Combee swarm calms down, and Norman gives TM102 Echoed Voice
-  and returns to his Gym.
+  leaves, the Combee swarm calms down, and Norman gives 2 Super Potions and 2 Ethers and returns to
+  his Gym.
 - After the event, Bug Catchers Liam and Rory appear by the pond. Fisherman
   Miles and Hex Maniac Selene are optional and always there.
 - Items: Silver Powder, Super Potion, Escape Rope.
@@ -322,7 +324,7 @@ Psyducks.
   Tycoon, block the west exit to Route 119. One battle against Greta with
   three chosen Pokémon, Battle Arena style (one-on-one in the chosen order, no
   switching, a judgment after three turns). A loss or draw heals the party
-  without a whiteout and can be retried. Reward: TM86 Grass Knot. Scott's
+  without a whiteout and can be retried. Reward: Calcium and Zinc. Scott's
   PokéNav call after the Fortree Gym was removed.
 
 ## Route 119 and Route 120
