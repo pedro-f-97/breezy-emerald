@@ -29,6 +29,12 @@ KEEP_TEMPS  ?= 0
 FILE_NAME := poke$(BUILD_NAME)
 BUILD_DIR := build
 
+# Build ID (short commit hash, "-dirty" with uncommitted changes to tracked
+# files) printed on the title menu. The header is only rewritten when the ID
+# changes, so only the files that include it are rebuilt.
+BUILD_ID := $(shell git rev-parse --short=7 HEAD 2>/dev/null || echo unknown)$(if $(shell git status --porcelain --untracked-files=no 2>/dev/null),-dirty)
+$(shell printf '\043define BUILD_ID "%s"\n' '$(BUILD_ID)' | cmp -s - include/build_version.h || printf '\043define BUILD_ID "%s"\n' '$(BUILD_ID)' > include/build_version.h)
+
 # Compares the ROM to a checksum of the original - only makes sense using when non-modern
 COMPARE     ?= 0
 # Executes the Test Runner System that checks that all mechanics work as expected

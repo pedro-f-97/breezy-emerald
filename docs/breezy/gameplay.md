@@ -134,7 +134,11 @@ Systems written or changed for the project, with their main code.
 - **Smaller menu font**: `MENU_FONT` and `MENU_FONT_NARROW`
   (`include/menu.h`); START menu rows 14 pixels (`START_MENU_ROW_HEIGHT`).
 - **Continue screen**: `src/continue_menu.c`, used when the save is valid
-  (`InitMainMenu()`, `src/main_menu.c`).
+  (`InitMainMenu()`, `src/main_menu.c`). With no save it shows only NEW GAME
+  and OPTION, in the same style, at the top; save or clock errors still go through the
+  classic menu first. The build ID (short commit hash, `-dirty` with
+  uncommitted changes to tracked files) is printed small in the bottom right
+  corner of both; the `Makefile` generates `include/build_version.h`.
 - **Quick Pokémon Center healing**: `Common_EventScript_PkmnCenterNurse`
   (`data/scripts/pkmn_center_nurse.inc`).
 - **DexNav**: given with the Pokédex; the info panel is in `src/dexnav.c`

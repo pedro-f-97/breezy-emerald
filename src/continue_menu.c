@@ -1,8 +1,10 @@
-// Continue screen shown by the main menu when a saved game exists.
-// Shows the player's mugshot, name, Pokédex and badge counts, the saved
-// location, the play time and the party, above the Continue / New Game /
-// Option buttons. The selected button is highlighted with GPU window 0 while
-// everything else is darkened.
+// Title menu screen, shown by the main menu.
+// With a saved game it shows the player's mugshot, name, Pokédex and badge
+// counts, the saved location, the play time and the party, above the
+// Continue / New Game / Option buttons. Without one only the New Game and
+// Option buttons are shown. The selected button is
+// highlighted with GPU window 0 while everything else is darkened. The build
+// ID is printed in the bottom right corner.
 //
 // Graphics from Mudskip's main menu (TeamAquasHideout/pokeemerald, branch
 // main_menu; female variants by mudskipper13), used with credit. See the
@@ -34,6 +36,7 @@
 #include "text.h"
 #include "title_screen.h"
 #include "window.h"
+#include "build_version.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
@@ -49,6 +52,7 @@ enum ContinueMenuWindow
 {
     WIN_LOCATION_TIME,
     WIN_TRAINER_INFO,
+    WIN_BUILD_ID,
 };
 
 #define TAG_MUGSHOT     0x5A10
@@ -59,6 +63,10 @@ enum ContinueMenuWindow
 #define MON_SLOT_GAP    32
 
 #define DARKEN_LEVEL    7
+
+// Without a save the buttons move up by this many pixels, to where the
+// Continue panel is; the panel itself ends up below the screen.
+#define NO_SAVE_SCROLL          96
 
 struct ContinueMenu
 {
@@ -79,6 +87,7 @@ struct ButtonArea
 
 static EWRAM_DATA struct ContinueMenu *sMenu = NULL;
 static EWRAM_DATA bool8 sReturningFromOptions = FALSE;
+static EWRAM_DATA bool8 sHasSave = FALSE;
 
 static void CB2_SetupContinueMenu(void);
 static void CB2_ContinueMenu(void);
@@ -137,6 +146,16 @@ static const struct WindowTemplate sWindowTemplates[] =
         .paletteNum = 0,
         .baseBlock = 1 + 18 * 2,
     },
+    [WIN_BUILD_ID] =
+    {
+        .bg = 0,
+        .tilemapLeft = 18,
+        .tilemapTop = 18,
+        .width = 12,
+        .height = 2,
+        .paletteNum = 0,
+        .baseBlock = 1 + 18 * 2 + 10 * 7,
+    },
     DUMMY_WIN_TEMPLATE
 };
 
@@ -153,6 +172,7 @@ static const u8 sTextColors[] = {TEXT_COLOR_TRANSPARENT, 2, 5};
 
 static const u8 sText_Pokedex[] = _("Pokédex {STR_VAR_1}");
 static const u8 sText_Badges[] = _("Badges {STR_VAR_1}");
+static const u8 sText_BuildId[] = _(BUILD_ID);
 
 static const struct OamData sOam_64x64 =
 {
@@ -190,9 +210,10 @@ static const struct SpriteTemplate sSpriteTemplate_MonSlot =
     .callback = SpriteCallbackDummy,
 };
 
-void StartContinueMenu(bool32 returningFromOptions)
+void StartContinueMenu(bool32 returningFromOptions, bool32 hasSave)
 {
     sReturningFromOptions = returningFromOptions;
+    sHasSave = hasSave;
     gMain.state = 0;
     SetMainCallback2(CB2_SetupContinueMenu);
 }
@@ -238,6 +259,11 @@ static void LoadBackgrounds(void)
     DecompressAndCopyTileDataToVram(2, sScrollTiles, 0, 0, 0);
     DecompressDataWithHeaderWram(isFemale ? sMainTilemapFemale : sMainTilemapMale, sMenu->bg1Tilemap);
     DecompressDataWithHeaderWram(sScrollTilemap, sMenu->bg2Tilemap);
+    if (!sHasSave)
+    {
+        // Bring the two buttons to the top, where the Continue panel is.
+        ChangeBgY(1, NO_SAVE_SCROLL << 8, BG_COORD_SET);
+    }
     LoadPalette(isFemale ? sMainPalFemale : sMainPalMale, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
     LoadPalette(sScrollPal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
 }
@@ -313,8 +339,6 @@ static void PrintSaveInfo(void)
     u8 playTime[16];
     u8 *ptr;
 
-    InitWindows(sWindowTemplates);
-    DeactivateAllTextPrinters();
     FillWindowPixelBuffer(WIN_LOCATION_TIME, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
     FillWindowPixelBuffer(WIN_TRAINER_INFO, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
 
@@ -352,12 +376,32 @@ static void PrintSaveInfo(void)
     CopyWindowToVram(WIN_TRAINER_INFO, COPYWIN_FULL);
 }
 
+// Build ID, small and right-aligned in the bottom right corner.
+static void PrintBuildId(void)
+{
+    FillWindowPixelBuffer(WIN_BUILD_ID, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    AddTextPrinterParameterized4(WIN_BUILD_ID, FONT_SMALL_NARROW, GetStringRightAlignXOffset(FONT_SMALL_NARROW, sText_BuildId, 12 * 8 - 4),
+                                 4, 0, 0, sTextColors, TEXT_SKIP_DRAW, sText_BuildId);
+    PutWindowTilemap(WIN_BUILD_ID);
+    CopyWindowToVram(WIN_BUILD_ID, COPYWIN_FULL);
+}
+
+static void PrintMenuText(void)
+{
+    InitWindows(sWindowTemplates);
+    DeactivateAllTextPrinters();
+    if (sHasSave)
+        PrintSaveInfo();
+    PrintBuildId();
+}
+
 static void HighlightButton(void)
 {
     const struct ButtonArea *area = &sButtonAreas[sMenu->button];
+    u32 scroll = sHasSave ? 0 : NO_SAVE_SCROLL;
 
     SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(area->left, area->right));
-    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(area->top, area->bottom));
+    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(area->top - scroll, area->bottom - scroll));
 }
 
 static void SetupHighlight(void)
@@ -378,7 +422,10 @@ static void CB2_SetupContinueMenu(void)
     case 0:
         ResetDisplay();
         sMenu = AllocZeroed(sizeof(*sMenu));
-        sMenu->button = sReturningFromOptions ? BUTTON_OPTION : BUTTON_CONTINUE;
+        if (sReturningFromOptions)
+            sMenu->button = BUTTON_OPTION;
+        else
+            sMenu->button = sHasSave ? BUTTON_CONTINUE : BUTTON_NEW_GAME;
         gMain.state++;
         break;
     case 1:
@@ -393,9 +440,12 @@ static void CB2_SetupContinueMenu(void)
         gMain.state++;
         break;
     case 3:
-        LoadSprites();
-        CreateMenuSprites();
-        PrintSaveInfo();
+        if (sHasSave)
+        {
+            LoadSprites();
+            CreateMenuSprites();
+        }
+        PrintMenuText();
         gMain.state++;
         break;
     case 4:
@@ -475,7 +525,12 @@ static void Task_ContinueMenu_HandleInput(u8 taskId)
         return;
     }
 
-    if (JOY_NEW(DPAD_UP | DPAD_DOWN))
+    if (!sHasSave)
+    {
+        if (JOY_NEW(DPAD_ANY))
+            sMenu->button = (sMenu->button == BUTTON_NEW_GAME) ? BUTTON_OPTION : BUTTON_NEW_GAME;
+    }
+    else if (JOY_NEW(DPAD_UP | DPAD_DOWN))
         sMenu->button = (sMenu->button == BUTTON_CONTINUE) ? BUTTON_NEW_GAME : BUTTON_CONTINUE;
     else if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT) && sMenu->button != BUTTON_CONTINUE)
         sMenu->button = (sMenu->button == BUTTON_NEW_GAME) ? BUTTON_OPTION : BUTTON_NEW_GAME;
@@ -502,6 +557,7 @@ static void Task_ContinueMenu_Exit(u8 taskId)
     SetGpuReg(REG_OFFSET_WINOUT, 0);
     SetGpuReg(REG_OFFSET_BLDCNT, 0);
     SetGpuReg(REG_OFFSET_BLDY, 0);
+    ChangeBgY(1, 0, BG_COORD_SET);
     ChangeBgX(2, 0, BG_COORD_SET);
     ChangeBgY(2, 0, BG_COORD_SET);
     SetVBlankCallback(NULL);

@@ -584,14 +584,14 @@ void CB2_NewGameBirchSpeechFromContinueMenu(void)
     InitMainMenu(FALSE);
 }
 
-// A valid save with a working clock skips the classic menu and shows the
-// continue screen instead. Save or clock errors still go through the classic
-// menu, which hands over once the error messages have been read.
+// A valid or empty save with a working clock skips the classic menu and shows
+// the continue screen instead. Save or clock errors still go through the
+// classic menu, which hands over once the error messages have been read.
 static bool32 ShouldShowContinueMenu(void)
 {
     if (IS_FRLG)
         return FALSE;
-    if (gSaveFileStatus != SAVE_STATUS_OK)
+    if (gSaveFileStatus != SAVE_STATUS_OK && gSaveFileStatus != SAVE_STATUS_EMPTY)
         return FALSE;
     return !(RtcGetErrorStatus() & RTC_ERR_FLAG_MASK);
 }
@@ -604,7 +604,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
     if (!startBirchSpeech && ShouldShowContinueMenu())
     {
         sCurrItemAndOptionMenuCheck = 0;
-        StartContinueMenu(returningFromOptionsMenu);
+        StartContinueMenu(returningFromOptionsMenu, gSaveFileStatus == SAVE_STATUS_OK);
         return 0;
     }
 
@@ -806,12 +806,12 @@ static void Task_DisplayMainMenu(u8 taskId)
 
     if (!gPaletteFade.active)
     {
-        if (!IS_FRLG && tMenuType != HAS_NO_SAVED_GAME)
+        if (!IS_FRLG)
         {
             sCurrItemAndOptionMenuCheck = 0;
             FreeAllWindowBuffers();
             DestroyTask(taskId);
-            StartContinueMenu(FALSE);
+            StartContinueMenu(FALSE, tMenuType != HAS_NO_SAVED_GAME);
             return;
         }
         SetGpuReg(REG_OFFSET_WIN0H, 0);

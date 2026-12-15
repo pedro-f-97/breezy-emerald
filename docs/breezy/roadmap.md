@@ -61,7 +61,7 @@ Design principles are in the repository's `AGENTS.md`.
 | DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules (`gameplay.md`). EV yield panel and level rule: Implemented – Untested |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
 | No Extra Save Confirmation | Implemented – Validated | `gameplay.md` |
-| Continue Screen | Implemented – Validated | `gameplay.md` |
+| Continue Screen | Implemented – Validated | `gameplay.md`. Version without a save and build ID: Implemented – Untested |
 | BW-Style Summary Screen | Implemented – Validated | `gameplay.md` |
 | Party Screen Redesign | Implemented – Validated | `gameplay.md` |
 | Smaller Menu Font | Implemented – Validated | `gameplay.md` |
