@@ -11,7 +11,6 @@ Design principles are in the repository's `AGENTS.md`.
 - **In Progress** — Currently being implemented
 - **Implemented – Untested** — Code complete, not yet tested in-game (see `pending-tests.md`)
 - **Implemented – Validated** — Code complete and verified working in-game, or provided by pokeemerald-expansion and trusted without project testing
-- **Deferred** — Not planned for now; may be reconsidered later
 
 ## Battle and Pokémon Mechanics
 
@@ -125,7 +124,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). Deferred to the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
+| Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). To do with the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | First redesign tested; second redesign, new trainers and the map split itself untested (`world.md`) |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
@@ -200,7 +199,7 @@ passes); many tables are still temporary or have few species. Species from
 other generations placed so far on Routes 101–103 and in Petalburg Woods and
 Deep Petalburg Woods. Old Rod tables done for the early water areas (Routes
 102–107, 110, 115, Dewford Town, Rustboro Pond); surfing tables done from
-Route 103 to Slateport City. Deferred: the other surfing tables, Good Rod,
+Route 103 to Slateport City. Still to do: the other surfing tables, Good Rod,
 Super Rod and Dive, legendaries, fossils, other-generation starters and the
 Safari Zone.
 Open: a place for Tropius, which is not obtainable since it was removed
