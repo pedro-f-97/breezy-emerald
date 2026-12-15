@@ -84,25 +84,13 @@ Systems written or changed for the project, with their main code.
 - **BW-style summary screen**: `src/bw_summary_screen.c`, opened by
   `ShowPokemonSummaryScreen()`. The original screen is kept only for the
   Bring X Pick Y enemy team sheet (`SUMMARY_MODE_BXPY`). In the EV view of
-  the skills page, `ShowEvTotal()` replaces the EXP rows with the EV total
-  out of `MAX_TOTAL_EVS` (510), the "EVS" labels (tiles 0x109–0x10F and 0x119 of
-  `graphics/summary_screen/bw/tiles.png`) and an orange EV bar (BG palette 9).
-- **Party screen**: background and slot art in `graphics/party_menu/bg.png`
-  and the `slot_*.bin` tilemaps (box state colours in its palettes 3–10).
-  Cancel and Confirm are no longer cursor positions: the cursor wraps
-  around the party, B cancels and, in `PARTY_MENU_TYPE_CHOOSE_NUMBER`,
-  START runs the confirm check (`Task_HandleChooseMonInput()`,
-  `src/party_menu.c`). `CreateButtonHintWindow()` draws the B CANCEL and
-  START CONFIRM hints; none where B cannot cancel (send-out after a
-  faint, showcase). The default message box is 20 tiles wide instead of
-  21 to make room (`sDefaultPartyMsgWindowTemplate`), and the "Do what
-  with this Pokémon?" box 20 instead of 16, up to the action menu. Party menu windows
-  use their own frame (`graphics/party_menu/window_frame.png`,
-  `LoadPartyMenuWindowFrame()`) and grey text colours, not the frame
-  chosen in the options; the short prompts (`DisplayPartyMenuStdMessage()`)
-  and the action menus (`DisplaySelectionWindow()`) use
-  `FONT_SMALL_NARROWER`, like the hints; the action menu is as narrow as
-  its longest option, but never narrower than the hints panel.
+  the skills page, `ShowEvTotal()` shows the EV total out of 510.
+- **Party screen**: Cancel and Confirm are no longer cursor positions: the
+  cursor wraps, B cancels and, in `PARTY_MENU_TYPE_CHOOSE_NUMBER`, START
+  confirms (`Task_HandleChooseMonInput()`, `src/party_menu.c`).
+  `CreateButtonHintWindow()` draws the hints; party menu windows use their
+  own frame (`LoadPartyMenuWindowFrame()`), not the one chosen in the
+  options.
 - **TM list**: TM01–TM300 (`FOREACH_TM`, `include/constants/tms_hms.h`;
   list in `moves.md`); HM05 is Rock Climb, Flash is TM70 with no badge.
   TM93–TM300 have no item description: `GetItemDescription()`
@@ -144,16 +132,11 @@ Systems written or changed for the project, with their main code.
   (`InitMainMenu()`, `src/main_menu.c`).
 - **Quick Pokémon Center healing**: `Common_EventScript_PkmnCenterNurse`
   (`data/scripts/pkmn_center_nurse.inc`).
-- **DexNav**: given with the Pokédex (`DN_FLAG_DEXNAV_GET`); R in the GUI
-  unregisters a species. The info panel (`src/dexnav.c`, background in
-  `graphics/dexnav/gui_tiles.png`) shows species, type and EV yield (it
-  replaces the search level), then the Hidden Ability, always, and the
-  held items with their chances, counted from the same roll the search
-  uses (`DexNavPickHeldItem()`). The Hidden row and the SEARCH button
-  were removed; an "A SEARCH" prompt in the top bar replaces the map name.
-  No Match Call starts during a search (`IsDexNavSearchActive()` in
-  `TryStartMatchCall()`), and Repel and Lure steps pause
-  (`UpdateRepelCounter()`), so neither can interrupt it.
+- **DexNav**: given with the Pokédex; the info panel is in `src/dexnav.c`
+  (held items counted from the same roll the search uses,
+  `DexNavPickHeldItem()`). No Match Call starts during a search
+  (`IsDexNavSearchActive()` in `TryStartMatchCall()`), and Repel and Lure
+  steps pause (`UpdateRepelCounter()`).
 - **Ledge landing check**: the player does not jump a ledge when an
   object stands on the landing tile (`CheckForObjectEventCollision()`,
   `src/field_player_avatar.c`); the player bumps instead. While surfing,
@@ -188,37 +171,17 @@ Systems written or changed for the project, with their main code.
 ## Fixed pokeemerald-expansion Bugs
 
 Bugs of pokeemerald-expansion itself, fixed here and not reported to the
-project; the first two were still in its `master` and `upcoming` branches
-after version 1.18.1.
+project.
 
-- **DexNav duplicate egg move**: the egg move given to a DexNav Pokémon
-  could be a move it already knew, so it had the same move twice. Fix:
-  `GetRandomEggMove()` (`src/dexnav.c`) picks only among egg moves the
-  Pokémon does not know, and gives none if there is no such move.
-- **Battle freeze after replacing a fainted Pokémon**: with
-  `B_ANIMATE_MON_AFTER_KO`, the opponent's KO animation raises
-  `battlerKOAnimsRunning`; if the party menu opens before it ends, the menu
-  resets all tasks, the counter never returns to 0 and the next
-  `waitanimation` (the first move of the next turn) waits forever. Fix:
-  `ReshowBattleScreenAfterMenu()` (`src/reshow_battle_screen.c`) sets the
-  counter to 0.
-- **No experience from the second trainer in two-trainer battles**: the
-  bits of opponent Pokémon that already gave experience
-  (`gBattleStruct->givenExpMons[2]`) were indexed by
-  `GetBattlerTrainer() & BIT_FLANK`, which is 2 for the second trainer
-  (`B_TRAINER_OPPONENT_B`, 3): its bits were written past the array, into
-  `expSentInMons` (the player's Pokémon sent in). When one of its Pokémon
-  fainted, it was skipped if the bit of its party slot happened to be set
-  there, so it gave no experience. Fix: `givenExpMons` has one entry per
-  trainer (`MAX_BATTLE_TRAINERS`) and is indexed by `GetBattlerTrainer()`
-  (`include/battle.h`, `src/battle_main.c`, `src/battle_script_commands.c`,
-  `src/battle_util.c`). This one was checked in the `upcoming` branch on
-  2026-12-15 (the `master` branch has different code there, not checked).
-  Regression test: "Each opposing trainer has its own given-exp entry in a
-  two-trainer battle" (`test/battle/exp.c`) checks that both opposing
-  trainers' indexes fit in `givenExpMons`; it fails with the old array.
-  Test battles against trainers never give experience (they run as
-  recorded link battles), so the experience itself is not checked there.
+- **DexNav duplicate egg move**: `GetRandomEggMove()` (`src/dexnav.c`) now
+  picks only moves the Pokémon does not know.
+- **Battle freeze after replacing a fainted Pokémon**:
+  `ReshowBattleScreenAfterMenu()` (`src/reshow_battle_screen.c`) resets
+  `battlerKOAnimsRunning`.
+- **No experience from the second trainer in two-trainer battles**:
+  `givenExpMons` (`include/battle.h`) has one entry per trainer and is
+  indexed by `GetBattlerTrainer()`. Regression test in `test/battle/exp.c`
+  (it checks the indexes; test trainer battles never give experience).
 
 ## Maintenance Rules
 
