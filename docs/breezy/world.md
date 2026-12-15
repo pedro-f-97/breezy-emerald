@@ -302,6 +302,11 @@ Psyducks.
   items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
   is also given by the girl on Route 109, whose gift is to be changed (not
   decided).
+- B1F has two ponds, each with a diving spot (Surf and Dive) into Underwater
+  Desert Passage B1F, an empty room with no items or encounters. The upper
+  pond is a sealed area with no way in on foot, reached only by diving in the
+  lower pond and surfacing under it; the Jaw Fossil lies at the west end of
+  its sand strip (revived into Tyrunt on Devon Corporation 2F).
 - **Rocky Canyon** (new, In Progress): a route-type map between the Desert
   Passage and Route 119, with its own name and region map cells (no Fly
   point). Wild encounters happen anywhere on its floor. Three required

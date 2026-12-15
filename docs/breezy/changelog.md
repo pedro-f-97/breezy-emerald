@@ -32,8 +32,9 @@ a new one. Details live in the other documents; history lives in git.
 - Feebas is fished with the Good Rod in Meteor Falls and on the Route 119
   river, not on special tiles.
 - Fossils without a choice: Dome Fossil (Kabuto) in Deep Petalburg Woods,
-  Skull Fossil (Cranidos) from Steven, and the Root and Claw Fossils each in
-  its own place.
+  Skull Fossil (Cranidos) from Steven, the Jaw Fossil (Tyrunt) in a hidden
+  corner of the Desert Passage, and the Root and Claw Fossils each in its own
+  place.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.

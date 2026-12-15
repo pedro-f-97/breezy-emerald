@@ -9411,6 +9411,17 @@
       "border_filepath": "data/layouts/DesertCanyon/border.bin",
       "blockdata_filepath": "data/layouts/DesertCanyon/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_DESERT_PASSAGE_B1F",
+      "name": "Underwater_DesertPassage_B1F_Layout",
+      "width": 32,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/Underwater_DesertPassage_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/Underwater_DesertPassage_B1F/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

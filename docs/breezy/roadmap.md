@@ -104,7 +104,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Urban Wild Encounters (Rustboro City) | Implemented – Validated | `pokemon.md` |
 | Urban Wild Encounters (Mauville City) | Planned | See Plans |
 | Feebas in Meteor Falls | Implemented – Untested | `pokemon.md` |
-| Dome and Skull Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
+| Dome, Skull and Jaw Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |

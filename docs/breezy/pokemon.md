@@ -69,8 +69,10 @@ as candidates; see "Urban Wild Encounters" in `roadmap.md`).
   Petalburg Woods pond (needs Surf and Dive), revived into **Kabuto, Lv. 20**
   on Devon Corporation 2F. One fossil is revived at a time.
 - **Skull Fossil**: given by Steven in the Meteor Falls Fossil Tunnel,
-  revived into **Cranidos, Lv. 20**. It replaced the Jaw Fossil (Tyrunt),
-  too strong this early; Tyrunt has no source for now.
+  revived into **Cranidos, Lv. 20**.
+- **Jaw Fossil**: lies on Desert Passage B1F, in a sealed area reached only
+  by diving in the lower pond and surfacing under the upper one. Revived on
+  Devon Corporation 2F into **Tyrunt, Lv. 20** (Implemented – Untested).
 - **Root Fossil and Claw Fossil**: no longer a choice. The Root Fossil is the
   only fossil on Mirage Tower 4F (taking it still collapses the tower); the
   Claw Fossil is always in the Desert Underpass. Revived into **Lileep** and
