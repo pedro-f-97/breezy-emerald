@@ -115,7 +115,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order so far up to Route 115, Meteor Falls, Route 114, Route 113, most of Route 111, the Desert, the Desert Passage, the Rocky Canyon, the north of Route 112, the Fortree Gym and Route 119 (the south of Route 112, after Mauville City, and the rematches of Routes 114, 111 and 112 and of Dusty, Winona's rematches and the rematches of Jackson and Catherine still vanilla) (`trainers.md`). Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym and Route 119 (`trainers.md`); the south of Route 112 and several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Untested | Rustboro Gym raised by 3 levels (`trainers.md`) |
 | Team Aqua and Team Magma Rosters | Planned | Species lines agreed (see Plans); reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
@@ -125,7 +125,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). To do with the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
-| Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | First redesign tested; second redesign, new trainers and the map split itself untested (`world.md`) |
+| Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Untested | `world.md` |
@@ -194,16 +194,10 @@ Not yet defined: the Macho Brace source (still the Winstrate family on Route
 
 ### Wild Encounters
 
-Grass, cave and Rock Smash tables reviewed in Hoenn Pokédex order (two
-passes); many tables are still temporary or have few species. Species from
-other generations placed so far on Routes 101–103 and in Petalburg Woods and
-Deep Petalburg Woods. Old Rod tables done for the early water areas (Routes
-102–107, 110, 115, Dewford Town, Rustboro Pond); surfing tables done from
-Route 103 to Slateport City. Still to do: the other surfing tables, Good Rod,
-Super Rod and Dive, legendaries, fossils, other-generation starters and the
-Safari Zone.
-Open: a place for Tropius, which is not obtainable since it was removed
-from Route 119.
+Many tables are still temporary or have few species. Still to do: surfing
+tables after Slateport City, Good Rod, Super Rod and Dive tables, legendaries,
+fossils, other-generation starters and the Safari Zone. Open: a place for
+Tropius, which is not obtainable since it was removed from Route 119.
 
 ### Urban Wild Encounters (Mauville City)
 
@@ -301,39 +295,25 @@ is not yet decided.
 ### Route Rework After Norman
 
 Approved direction, details not decided: with the way south blocked by Team
-Aqua at the south of Route 104 (Implemented – Untested), the player goes
-north after Norman (Route 115, Meteor Falls with Steven, Routes 114 and 113,
-Fallarbor, Mt. Chimney) to Flannery as the third Gym; Wattson fourth
-(Mauville Gym closed until an event) and Brawly fifth (Dewford Gym closed
-until an event), with higher levels for both; more Team Aqua and Team Magma
-events along the way. Not yet decided: when the blockade is removed, the Gym
-closures, events, levels. Meteor Falls becomes
-the first Team Magma encounter, without Team Aqua: three Grunts and
-Tabitha's meteorite scene, then Steven receives the LETTER in a new Fossil
-Tunnel (both Implemented – Untested, `world.md`).
-The Desert Passage and the new Rocky Canyon (In Progress, `world.md`) lead
-from the Desert towards the north of Route 119 and Fortree City; the
-canyon's connection waits for the Route 119 redesign. The Fiery Path is closed between
-its two doors by Team Magma and Strength boulders (Implemented – Untested,
-`world.md`). Team Aqua no longer comes to the Weather Institute, where the
-scientist gives Castform for the Pokédex (Implemented – Untested,
-`world.md`).
+Aqua at the south of Route 104, the player goes north after Norman (Route
+115, Meteor Falls, Routes 114 and 113, Fallarbor, Mt. Chimney) to Flannery
+as the third Gym; Wattson fourth (Mauville Gym closed until an event) and
+Brawly fifth (Dewford Gym closed until an event), with higher levels for
+both; more Team Aqua and Team Magma events along the way. Not yet decided:
+when the blockade is removed, the Gym closures, events and levels. The Rocky
+Canyon's connection to Route 119 waits for the Route 119 redesign.
 
 ### Story and Characters Rework
 
 Same era as Emerald, improving the original story rather than replacing it,
-with a bigger role for Scott. Implemented parts are described in `world.md`
-(Littleroot Town, Petalburg City, Petalburg Woods, Rustboro City, Mr.
-Briney's Cottage).
+with a bigger role for Scott. The implemented opening and early game are in
+`world.md`.
 
 1. **Scott's challenge**: Scott follows the player and requires battles
    against strong trainers (candidates: Frontier Brains, stronger versions
    of named trainers, visitors from Kanto), e.g. blocking the next Gym until
    the challenge is done; at the end he invites the player to the Battle
-   Frontier. Done: Tucker's Battle Dome challenge in Rustboro City and
-   Spenser's Battle Palace challenge after Norman's Gym, and Greta's
-   Battle Arena challenge after the Fortree Gym (Implemented –
-   Untested).
+   Frontier. Three challenges are done (`world.md`).
 2. **Teams Aqua and Magma** become more threatening: fewer repeated
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
@@ -345,17 +325,7 @@ Briney's Cottage).
    caught and cannot be caught again. Which ones and when, not yet decided.
    Earlier idea to revisit: catching legendaries only after becoming
    Champion.
-4. **Opening and early game (decided)**: the player is not Norman's child
-   and the father is never mentioned; the player moves to Littleroot because
-   Mom wanted to leave the big city; the TV news reports the Aqua and Magma
-   attacks; the Petalburg Gym is closed while Norman investigates and
-   reopens after the Deep Petalburg Woods event, making Norman the second
-   Gym (Balance Badge and Surf much earlier); Wally becomes a second rival
-   (first battle in Petalburg City, no catching tutorial) and his
-   Verdanturf arc stays; Brendan/May stays as the main rival; Mr. Briney's
-   boat trips are removed; in Rustboro City the Devon robbery and Mr. Stone's
-   request come before the Gym.
-5. **Not yet defined**: the dozen remaining lines that treat the player as
+4. **Not yet defined**: the dozen remaining lines that treat the player as
    Norman's child (e.g. Wally's house, Oldale Town); whether the Trick House
    puzzle that needs the Balance Badge (now the second badge) should change;
    Wally's other appearances (beyond Petalburg City and Routes 114 and 119), Scott's trainer list and
