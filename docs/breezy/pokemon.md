@@ -31,6 +31,8 @@ The rules for choosing species, levels and zones are in
   "Old Rod", "Good Rod" and "Super Rod" name the slot groups of each
   fishing table: level 1 uses the Old Rod slots, level 2 mixes Old 40% /
   Good 60%, level 3 Old 20% / Good 30% / Super 50%.
+- **Fishing levels** depend on the slot group, not on the map: Old Rod 4–8,
+  Good Rod 25–35, Super Rod 30–50.
 - **Good Rod slot rates** are 60/37/3 on every map (vanilla 60/20/20), to
   allow a rare slot (`fishing_mons` in `wild_encounters.json`).
 - **Feebas** is fished with the Good Rod (3%) in Meteor Falls and on the

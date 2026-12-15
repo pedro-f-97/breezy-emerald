@@ -80,4 +80,4 @@ Apply these to each area below; the area lists only what is specific to it.
 The tables are checked against the world viewer, not in-game route by route. In-game, check only the special rules below.
 
 - [ ] **Rock Smash** — the rocks on Routes 104, 114 and 115, in the Meteor Falls Fossil Tunnel, in Petalburg Woods and on the Desert start battles with their own species, return after leaving the map and block no path.
-- [ ] **Fishing** — Old, Good and Super Rod tables follow the rod level and the baits; Feebas comes from the Good Rod (about 3% of bites) in Meteor Falls and on Route 119, anywhere on the water, with no special tiles.
+- [ ] **Fishing** — Old, Good and Super Rod tables follow the rod level and the baits, with levels 4–8, 25–35 and 30–50 everywhere; Feebas comes from the Good Rod (about 3% of bites) in Meteor Falls and on Route 119, anywhere on the water, with no special tiles.
