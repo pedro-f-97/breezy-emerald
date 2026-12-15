@@ -68,6 +68,10 @@ and when in doubt leave it out.
   invent missing information: mark unknown details as unverified.
 - `roadmap.md`: status and plans only. A row of something implemented gives
   its status and points to the topic document; it does not describe it.
+  A row has one status: if parts of a feature are in different states,
+  split the row. Planned means approved; an idea not yet approved is asked
+  about first and is not recorded as a row. Every Implemented – Untested row
+  has a check in `pending-tests.md`, added in the same change.
 - `changelog.md`: player-facing highlights of the current game, grouped by
   area, one line per change, with no scenes, coordinates or place-by-place
   lists. Edit or remove a bullet that a later change replaces; never stack a
@@ -83,7 +87,9 @@ and when in doubt leave it out.
   (`python3 tools/breezy/world_viewer/generate.py`) and republish it, as
   described in `tools/breezy/world_viewer/README.md`.
 - Before finishing a task, check that nothing written repeats the code,
-  the viewer or another document, and cut it.
+  the viewer or another document, and cut it; and that what it states does
+  not contradict another document (the roadmap against the topic documents,
+  for example the order of the Gyms).
 
 ## Language
 
