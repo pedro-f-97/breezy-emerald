@@ -41,27 +41,43 @@ Documentation is part of every change: update it in the same task as the
 implementation, and keep it consistent with the code. Files and their
 contents are listed in `docs/breezy/README.md`.
 
+Documentation is a guide to what differs from base Emerald, not a record
+of how it was done. The code, the data files, the world viewer and git
+already hold the details and the history; if one of them answers the
+question, do not copy the answer into the docs. Write only the essential,
+and when in doubt leave it out.
+
 - Document only what differs from base Emerald and pokeemerald-expansion.
-- Record exact locations, conditions and exceptions: for encounters the
-  rules, special conditions and exceptions (tables stay in
-  `wild_encounters.json` and the world viewer); for evolutions the old and new
-  method; for trainers the global rules, the level curve and short
-  facts by area such as required battles, access and exceptions (teams
-  stay in `trainers.party` and the world viewer, and design reasoning is
-  not recorded); for moves the properties, availability and learnset changes.
+- Record rules, conditions and exceptions, not data: for encounters the
+  rules and special conditions; for evolutions the old and new method; for
+  trainers the global rules and the level curve; for moves the properties,
+  availability and learnset changes. Tables, teams, species lists, levels
+  and item locations stay in `wild_encounters.json`, `trainers.party`, the
+  map files and the world viewer.
+- Never record coordinates, elevations, flag and variable names, script or
+  event IDs, how a map was redrawn, why a bug happened, design reasoning or
+  test results.
+- One fact lives in one file; the others point to it. A change to a map or
+  to trainers is one line in `changelog.md`, not a section in each file.
 - Mark status clearly (Planned, In Progress, Implemented – Untested,
-  Implemented – Validated, Deferred; see `roadmap.md`) and update
-  `roadmap.md` when a status changes. Never claim something is
-  implemented or tested when it is not, and never invent missing
-  information: mark unknown details as unverified.
-- Keep `changelog.md` as short, player-facing release notes of the
-  current game, grouped by area: add or edit a bullet for significant
-  changes, and remove bullets that no longer apply. Add a checklist to
-  `pending-tests.md` for anything that needs in-game testing.
+  Implemented – Validated; see `roadmap.md`) and update `roadmap.md` when
+  a status changes. Something no longer planned is deleted, not recorded.
+  Never claim something is implemented or tested when it is not, and never
+  invent missing information: mark unknown details as unverified.
+- `changelog.md`: short, player-facing release notes of the current game,
+  grouped by area. Edit or remove a bullet that a later change replaces;
+  never stack a new one.
+- `pending-tests.md`: only what still has to be tested, as the behaviour
+  to check, never a copy of data from the viewer or the JSON. When a check
+  passes, delete it and set the roadmap status; keep no results, dates or
+  "validated" notes (git history has them). A check that fails becomes a
+  fix, not a note.
 - If the change affects wild encounters, items, TMs, gifts, trades, shops,
   other Pokémon or item sources, or trainers, regenerate the world viewer
   (`python3 tools/breezy/world_viewer/generate.py`) and republish it, as
   described in `tools/breezy/world_viewer/README.md`.
+- Before finishing a task, check that nothing written repeats the code,
+  the viewer or another document, and cut it.
 
 ## Language
 
