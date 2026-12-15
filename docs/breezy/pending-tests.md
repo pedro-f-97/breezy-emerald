@@ -103,5 +103,5 @@ The tables are checked against the world viewer, not in-game route by route. In-
 
 - [ ] **Time of day** — Meteor Falls (except the entrance room) gives Solrock by day and Lunatone at night; the day and night variants on Routes 111, 113, 114, 115 and 119 and in Deep Petalburg Woods match the viewer (Deep Petalburg Woods' night-only species never appear by day); water tables do not change with time.
 - [ ] **Rock Smash** — the rocks on Routes 104, 114 and 115, in the Meteor Falls Fossil Tunnel, in Petalburg Woods and on the Desert start battles with their own species, return after leaving the map and block no path.
-- [ ] **Fishing** — Old, Good and Super Rod tables follow the rod level and the baits; Feebas appears only in Meteor Falls with the Good Rod (about 3% of bites) and never on Route 119.
+- [ ] **Fishing** — Old, Good and Super Rod tables follow the rod level and the baits; Feebas comes from the Good Rod (about 3% of bites) in Meteor Falls and on Route 119, anywhere on the water, with no special tiles.
 - [ ] **Area exceptions** — the Desert Underpass, Desert, Desert Passage, Mirage Tower and Rocky Canyon tables match the viewer; the canyon gives encounters anywhere on its floor except the grass path.
