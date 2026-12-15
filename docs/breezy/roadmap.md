@@ -24,10 +24,10 @@ Design principles are in the repository's `AGENTS.md`.
 | No Item Use in Trainer Battles | Implemented – Validated | `gameplay.md` |
 | Overworld Fog Without Battle Effect | Implemented – Validated | `gameplay.md` |
 | Accuracy-Lowering Fog for Specific Situations | Planned | See Plans |
-| Dynamax and Terastallization Disabled | Implemented – Untested | `gameplay.md` |
+| Dynamax and Terastallization Disabled | Implemented – Validated | `gameplay.md` |
 | Mega Evolution and Primal Reversion | Planned | Legendary, sub-legendary and mythical Pokémon only; unavailable until implemented (see Plans) |
-| Faster Battle Pauses | Implemented – Untested | `gameplay.md` |
-| Type Icons in Battle | Implemented – Untested | `gameplay.md` |
+| Faster Battle Pauses | Implemented – Validated | `gameplay.md` |
+| Type Icons in Battle | Implemented – Validated | `gameplay.md` |
 | Day/Night Tint in Battles | Implemented – Validated | `gameplay.md` |
 | Battle Palace Style Battles | Implemented – Validated | `gameplay.md` |
 | Battle Arena Style Battles | Implemented – Untested | `gameplay.md` |
@@ -43,7 +43,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Time-Based Evolutions and Moves | Implemented – Validated | Provided by pokeemerald-expansion |
 | Night Lighting Effects | Implemented – Validated | `gameplay.md`, `world.md` |
 | Following Pokémon | Implemented – Validated | `gameplay.md` |
-| Wandering Overworld Pokémon | Implemented – Untested | `gameplay.md` |
+| Wandering Overworld Pokémon | Implemented – Validated | `gameplay.md` |
 | NPC Pokémon Outside Their Balls | Planned | See Plans |
 | Running Indoors | Implemented – Validated | `gameplay.md` |
 | Auto-Run Option | Implemented – Validated | `gameplay.md` |
@@ -52,7 +52,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Reusable TMs | Implemented – Validated | `gameplay.md` |
 | Reduced HM Restrictions | Implemented – Validated | `gameplay.md` |
 | "Can Learn" Field Moves | Implemented – Untested | `gameplay.md` |
-| Automatic Field Moves | Implemented – Untested | `gameplay.md` |
+| Automatic Field Moves | Implemented – Validated | `gameplay.md` |
 | Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles; one test wall on Route 116, tested in-game (`gameplay.md`). See Plans |
 | Single Bike with Two Modes | Implemented – Untested | `gameplay.md`, `world.md` |
 | Single Fishing Rod | Implemented – Untested | `gameplay.md`, `world.md` |
@@ -60,13 +60,13 @@ Design principles are in the repository's `AGENTS.md`.
 | Good Rod Slot Rates | Implemented – Untested | `pokemon.md` |
 | DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules (`gameplay.md`). EV yield panel and level rule: Implemented – Untested |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
-| No Extra Save Confirmation | Implemented – Untested | `gameplay.md` |
+| No Extra Save Confirmation | Implemented – Validated | `gameplay.md` |
 | Continue Screen | Implemented – Validated | `gameplay.md` |
 | BW-Style Summary Screen | Implemented – Validated | `gameplay.md` |
-| Party Screen Redesign | Implemented – Untested | `gameplay.md` |
-| Smaller Menu Font | Implemented – Untested | `gameplay.md` |
+| Party Screen Redesign | Implemented – Validated | `gameplay.md` |
+| Smaller Menu Font | Implemented – Validated | `gameplay.md` |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
-| Item Icon When Obtaining Items | Implemented – Untested | `gameplay.md` |
+| Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
 | "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |
 | Vanilla PC, Fly and Teleport | Implemented – Validated | `gameplay.md` |
 
@@ -77,15 +77,15 @@ Design principles are in the repository's `AGENTS.md`.
 | Generation IV TM List | Implemented – Validated | `moves.md` |
 | TM List up to Generation IX | Implemented – Untested | `moves.md` |
 | TM Availability | Planned | See Plans |
-| Bag Space and Organization | Implemented – Untested | `gameplay.md` |
+| Bag Space and Organization | Implemented – Validated | `gameplay.md` |
 | Medicine Pocket | Implemented – Validated | `gameplay.md` |
 | Battle Items Pocket | Planned | See Plans |
 | Remove Items Out of Scope | Implemented – Validated | `gameplay.md` |
 | Keep EV Berries and Vitamins | Implemented – Validated | `gameplay.md` |
-| Consumable Escape Rope | Implemented – Untested | `gameplay.md` |
+| Consumable Escape Rope | Implemented – Validated | `gameplay.md` |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | `gameplay.md`, `world.md` |
-| Poké Mart Stock by Badge Count | Implemented – Untested | `gameplay.md`, `world.md` |
-| No X Items in the World | Implemented – Untested | `world.md` |
+| Poké Mart Stock by Badge Count | Implemented – Validated | `gameplay.md`, `world.md` |
+| No X Items in the World | Implemented – Validated | `world.md` |
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Slateport market decoration stall, Fortree decoration shop (`world.md`) |
 | Evolution Item Availability | Planned | See Plans |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
@@ -111,7 +111,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym and Route 119 (`trainers.md`); the south of Route 112 and several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
-| Roxanne's Level Check | Implemented – Untested | `trainers.md` |
+| Roxanne's Level Check | Implemented – Validated | `trainers.md` |
 | Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them; the later vanilla Aqua trainers, Matt, Archie and all other Magma trainers are still to be revised in story order (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
@@ -123,8 +123,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
-| Petalburg Gym Sequential Rooms | Implemented – Untested | `world.md` |
-| Early Surf Blockers (Routes 103 and 104) | Implemented – Untested | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 and when the blockade is removed |
+| Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |
+| Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 and when the blockade is removed |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Route Rework After Norman | In Progress | See Plans |
 | World/Progression Changes | Planned | Route layouts, connections, gates |
