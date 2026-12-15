@@ -17,6 +17,10 @@ fixed and retested.
 
 ## Features
 
+- [ ] **Experience in battles against two trainers** (fix of a pokeemerald-expansion bug) — not tested in-game: the emulator test with the current save could not start the Rustboro Gym double battle, and the automated test runner gives no experience in trainer battles at all (they run as recorded link battles), so its regression test in `test/battle/exp.c` only checks the array indexes, not the experience. Pending:
+  - [ ] Rustboro Gym, Josh and Jade together: every one of their four Pokémon gives experience when it faints, Bonsly included.
+  - [ ] Another two-trainer battle (e.g. Rustboro Gym, Slate and Tommy): the same.
+
 - [ ] **Wild encounters, third pass** (Routes 101–104, Rustboro Pond, Rustboro City, Petalburg Woods, Deep Petalburg Woods, Route 115, Routes 119, 121 and 123) — in-game testing pending.
   - [ ] Route 101: Zigzagoon, Sentret, Lillipup, Plusle and Minun (Lv. 2–3), the same at night; no Poochyena.
   - [ ] Route 102: Lillipup, Mareep, Skiddo, Ponyta and rare Tauros (Lv. 4–5), the same at night; no Zigzagoon.

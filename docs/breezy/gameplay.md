@@ -188,8 +188,8 @@ Systems written or changed for the project, with their main code.
 ## Fixed pokeemerald-expansion Bugs
 
 Bugs of pokeemerald-expansion itself, fixed here and not reported to the
-project; both were still in its `master` and `upcoming` branches after
-version 1.18.1.
+project; the first two were still in its `master` and `upcoming` branches
+after version 1.18.1.
 
 - **DexNav duplicate egg move**: the egg move given to a DexNav Pokémon
   could be a move it already knew, so it had the same move twice. Fix:
@@ -202,6 +202,23 @@ version 1.18.1.
   `waitanimation` (the first move of the next turn) waits forever. Fix:
   `ReshowBattleScreenAfterMenu()` (`src/reshow_battle_screen.c`) sets the
   counter to 0.
+- **No experience from the second trainer in two-trainer battles**: the
+  bits of opponent Pokémon that already gave experience
+  (`gBattleStruct->givenExpMons[2]`) were indexed by
+  `GetBattlerTrainer() & BIT_FLANK`, which is 2 for the second trainer
+  (`B_TRAINER_OPPONENT_B`, 3): its bits were written past the array, into
+  `expSentInMons` (the player's Pokémon sent in). When one of its Pokémon
+  fainted, it was skipped if the bit of its party slot happened to be set
+  there, so it gave no experience. Fix: `givenExpMons` has one entry per
+  trainer (`MAX_BATTLE_TRAINERS`) and is indexed by `GetBattlerTrainer()`
+  (`include/battle.h`, `src/battle_main.c`, `src/battle_script_commands.c`,
+  `src/battle_util.c`). This one was checked in the `upcoming` branch on
+  2026-12-15 (the `master` branch has different code there, not checked).
+  Regression test: "Each opposing trainer has its own given-exp entry in a
+  two-trainer battle" (`test/battle/exp.c`) checks that both opposing
+  trainers' indexes fit in `givenExpMons`; it fails with the old array.
+  Test battles against trainers never give experience (they run as
+  recorded link battles), so the experience itself is not checked there.
 
 ## Maintenance Rules
 

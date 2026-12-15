@@ -1,5 +1,6 @@
 #include "global.h"
 #include "test/battle.h"
+#include "battle_controllers.h"
 
 WILD_BATTLE_TEST("Pokemon gain experience after catching a Pokemon (Gen6+)")
 {
@@ -232,5 +233,29 @@ AI_ONE_VS_TWO_BATTLE_TEST("Both opponent's Pokemon give experience in battle aga
         TURN { }
     } THEN {
         EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_EXP), expectedXp);
+    }
+}
+
+// Breezy Emerald: the bits of opponent Pokémon that already gave exp were kept
+// in givenExpMons[2], indexed by GetBattlerTrainer() & BIT_FLANK. For the second
+// trainer of a two-trainer battle (B_TRAINER_OPPONENT_B) that index was 2, past
+// the array, so its bits went into expSentInMons and some of its Pokémon gave
+// no exp. Test battles against trainers are recorded link battles, which never
+// give exp, so the exp itself cannot be checked here: this checks that each
+// opposing trainer has its own entry inside the array.
+ONE_VS_TWO_BATTLE_TEST("Each opposing trainer has its own given-exp entry in a two-trainer battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT_A(SPECIES_WOBBUFFET);
+        OPPONENT_B(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_CELEBRATE); MOVE(playerRight, MOVE_CELEBRATE); MOVE(opponentLeft, MOVE_CELEBRATE); MOVE(opponentRight, MOVE_CELEBRATE); }
+    } THEN {
+        EXPECT_EQ(GetBattlerTrainer(GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT)), B_TRAINER_OPPONENT_A);
+        EXPECT_EQ(GetBattlerTrainer(GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT)), B_TRAINER_OPPONENT_B);
+        EXPECT_LT(GetBattlerTrainer(GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT)), ARRAY_COUNT(gBattleStruct->givenExpMons));
+        EXPECT_LT(GetBattlerTrainer(GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT)), ARRAY_COUNT(gBattleStruct->givenExpMons));
     }
 }
