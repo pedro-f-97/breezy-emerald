@@ -76,7 +76,7 @@ Design principles are in the repository's `AGENTS.md`.
 |---|---|---|
 | Generation IV TM List | Implemented – Validated | `moves.md` |
 | TM List up to Generation IX | Implemented – Untested | `moves.md` |
-| TM Availability | Planned | See Plans |
+| TM Availability | Implemented – Untested | `moves.md` |
 | Bag Space and Organization | Implemented – Validated | `gameplay.md` |
 | Medicine Pocket | Implemented – Validated | `gameplay.md` |
 | Battle Items Pocket | Planned | See Plans |
@@ -89,7 +89,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Slateport market decoration stall, Fortree decoration shop (`world.md`) |
 | Evolution Item Availability | Planned | See Plans |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
-| Easier Access to Essential Items | In Progress | Beginner pack from Mom and Mr. Stone's TMs: Implemented – Validated (`world.md`). See Plans |
+| Easier Access to Essential Items | In Progress | Beginner pack from Mom and Mr. Stone's False Swipe: Implemented – Validated; Mr. Stone's Great Balls: Implemented – Untested (`world.md`). See Plans |
 
 ## Pokémon and Encounters
 
@@ -163,12 +163,6 @@ Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
 
 Place the walls in the maps with Porymap; add side walls and climbable
 versions of secondary-tileset cliffs (General metatile `0x1B1` is free).
-
-### TM Availability
-
-Place every TM without a source (all except TM54, TM66, TM70, TM75, TM92 and
-TM100) in the world and in shops, spread out; locations decided while
-looking at the maps.
 
 ### Battle Items Pocket
 
