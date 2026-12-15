@@ -1,37 +1,30 @@
 # Breezy Emerald — World
 
 Changes to maps, events, progression and NPCs compared with base Emerald.
-Areas follow the current story order up to Route 115; later areas, which
-have only a few changes so far, come at the end. Teams are in
+Areas follow the current story order up to Route 119; smaller changes in
+other places come at the end. Teams are in
 `trainers.party` and wild tables in `wild_encounters.json`; both, with
 ground items, gifts and shop stock, are shown in the world viewer.
 
 ## Hoenn-Wide Rules
 
 - **Unchanged**: Contests, the PC, Fly and Teleport.
-- **No Secret Bases**: Secret Power is only a battle move and every Secret
-  Base entrance was removed from the maps. Only DOLLS and CUSHIONS can be
-  placed, in the player's room. Decorations of other kinds are no longer
-  sold or given, except the Kiss Poster in the Battle Frontier Exchange
-  Service Corner. NPC lines about Secret Bases were rewritten (Route 111
-  Secret Power man, Route 119 boy and sign, Mossdeep ninja boy's house,
-  Fortree decoration shop). The Rhydon doll is no longer obtainable.
-- **No hidden items**: every hidden item is a visible item on the ground,
-  with the same position, item and flag. Only exception: the Nugget in
-  the Trick House end room.
-- **No Itemfinder**: the Dowsing Machine has no source.
-- **No Mail**: every Mail source gives another item or nothing (ground
-  items in the Trick House and the Abandoned Ship, Poké Marts, the
-  Lilycove Quiz Lady's preset prizes, the held items of in-game trades),
-  and the player's PC has no MAILBOX.
-- **No X items**: X items, Dire Hit and Guard Spec. have no source (ground
-  items, Poké Marts, Trainer Hill, Battle Pyramid floor items). NPCs that
+- **No Secret Bases**: Secret Power is only a battle move and every entrance
+  was removed from the maps. Only DOLLS and CUSHIONS can be placed, in the
+  player's room; other decorations are no longer sold or given, except the
+  Kiss Poster in the Battle Frontier Exchange Service Corner. The Rhydon doll
+  is not obtainable. NPC lines about Secret Bases were rewritten.
+- **No hidden items**: every hidden item is a visible item on the ground
+  (except the Nugget in the Trick House end room). **No Itemfinder**: the
+  Dowsing Machine has no source.
+- **No Mail**: every Mail source gives another item or nothing, and the
+  player's PC has no MAILBOX.
+- **No X items**: X items, Dire Hit and Guard Spec. have no source; NPCs that
   recommended them talk about held items instead.
-- **Poké Marts**: the city Marts share one common stock whose items unlock
-  with the number of badges, plus each city's own special items, always
-  on sale. The badge requirement also applies where the same items are
-  sold in other shops (Lilycove Department Store 2F, Battle Frontier Mart,
-  Trainer Hill). Honey is sold in Petalburg, Rustboro and Fortree.
+- **Poké Marts**: the city Marts share one common stock that unlocks with the
+  number of badges, plus each city's own special items. The badge requirement
+  also applies in Lilycove Department Store 2F, the Battle Frontier Mart and
+  Trainer Hill. Honey is sold in Petalburg, Rustboro and Fortree.
 - **Move Tutors** charge ¥250 per move and can teach any number of times.
 - **Night lights**: lamps and Pokémon Center and Poké Mart signs glow at
   night (light objects in each map).
@@ -71,6 +64,15 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
     (required) opens the way to Route 114. Steven, in the Fossil Tunnel,
     receives Mr. Stone's LETTER.
 11. Route 114: Wally's second battle (required) by the Meteor Falls exit.
+12. Route 113 and Fallarbor Town, then the north of Route 111 (and the north
+    of Route 112), where the rival's required battle comes before the Desert
+    and gives the Go-Goggles.
+13. The Desert, the Desert Passage and the Rocky Canyon lead to Route 119 and
+    Fortree City.
+14. Fortree City: Steven's Devon Scope, the Gym (Winona), then Scott's Battle
+    Arena challenge; Route 119 south, with Wally's required battle.
+
+The areas after Route 119 (Mauville City and beyond) are not reworked yet.
 The way south by sea is closed by the Route 104 blockade and the Route 103
 Psyducks.
 
@@ -262,82 +264,99 @@ Psyducks.
 - A west path from the Meteor Falls exit area opens with Rock Smash; without
   it the path stays closed, so Wally's battle cannot be skipped.
 
-## Later Areas
+## Route 113 and Fallarbor Town
+
+- The Glass Workshop makes only the flutes.
+- Fallarbor Town has no Battle Tent; a cave entrance in its place leads to the
+  Desert Underpass, open from the start. The Move Reminder charges ¥500 per
+  move.
+- Desert Underpass: the Claw Fossil is there from the start. The Fossil
+  Maniac's tunnel on Route 114 no longer leads to it (the dug end is a rock
+  wall) and his cave-in line is removed.
+
+## Route 111 and the Desert
+
+- Route 111: the north part no longer needs the Mach Bike (the muddy slopes
+  were replaced by paths and steps). The former desert area is open ground
+  with tall grass and a pond. The north and south parts are connected only
+  through the Desert.
+- The rival's required battle comes before the Desert, on the way to its north
+  entrance; the rival gives the Go-Goggles after a win, and the scene repeats
+  after a loss. No rival on Route 110, and none in Lavaridge Town after
+  Flannery.
+- The Desert is a new map, no longer part of Route 111, entered through two
+  openings on Route 111's east edge (the south one blocked by Rock Smash
+  rocks). Without the Go-Goggles the sandstorm pushes the player back. It
+  keeps the old desert's trainers, items, Mirage Tower and Desert Ruins, always
+  has a sandstorm with the desert music, and is drawn as a route on the region
+  map. Five Rock Smash rocks on the sand can give a Shuckle.
+- Mirage Tower 4F has only the Root Fossil; taking it still collapses the
+  tower.
+
+## Desert Passage and Rocky Canyon
+
+- **Desert Passage** (new, In Progress): a two-floor cave entered from the
+  Desert's north cliff, with its own wild Pokémon, four trainers and six
+  items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
+  is also given by the girl on Route 109, whose gift is to be changed (not
+  decided).
+- **Rocky Canyon** (new, In Progress): a route-type map between the Desert
+  Passage and Route 119, with its own name and region map cells (no Fly
+  point). Wild encounters happen anywhere on its floor. Three required
+  trainers. Still to do: items.
+
+## Route 112 and Fiery Path
+
+- The Fiery Path is closed below its north door by three Strength boulders, a
+  Team Magma drilling machine and a Magma Grunt who only talks, so Route 112
+  north and south are not linked through the cave. After the Mt. Chimney event
+  the Grunt and the machine are gone and the boulders need Strength (Heat
+  Badge). The Toxic TM branch and the Fire Stone stay on the south side.
+
+## Fortree City
+
+- The decoration shop sells nothing.
+- Steven gives the Devon Scope at the west entrance and flies away, so the
+  player can reach the Gym past the invisible Kecleon.
+- Scott's Battle Arena challenge: after Winona, Scott and Greta, the Arena
+  Tycoon, block the west exit to Route 119. One battle against Greta with
+  three chosen Pokémon, Battle Arena style (one-on-one in the chosen order, no
+  switching, a judgment after three turns). A loss or draw heals the party
+  without a whiteout and can be retried. Reward: TM86 Grass Knot. Scott's
+  PokéNav call after the Fortree Gym was removed.
+
+## Route 119 and Route 120
+
+- Until Winona is beaten, a Snorlax and Blissey stall battle blocks the way
+  south, so Route 119 south of Fortree City is reached after the Feather
+  Badge.
+- A third invisible Kecleon, working like the vanilla ones (Devon Scope, wild
+  Kecleon). The area north-west of the Weather Institute is a lake with a
+  bridge to a cave door leading to the Rocky Canyon.
+- Wally replaces the rival battle (required): he walks across the bridge and,
+  once beaten, gives HM02 Fly and flies away. Scott no longer appears.
+- Team Aqua never comes to the Weather Institute; no Grunts on the bridge or
+  inside. The scientist gives Castform (Lv. 30, holding Mystic Water) the
+  first time the player talks to him, because the player is helping Professor
+  Birch with the Pokédex.
+- Route 120: Steven no longer waits on the bridge. The bridge Kecleon stays,
+  and a couple stuck behind it blocks the bridge, the only way south. Nothing
+  removes them yet.
+
+## Other Changes
 
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City. After
   Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's badge line
   names Rock Climb.
-- **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer in
-  Granite Cave.
+- **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
   answer. The woman in House 2 gives the Coin Case without asking for Mail.
-- **Route 110**: no rival battle (moved to Route 111). The Trick Master's
-  final reward is TM92 Trick Room (instead of a tent).
-- **Route 111**: the north part no longer needs the Mach Bike (the muddy
-  slopes were replaced by paths and steps). The former desert area is open
-  ground with tall grass and a pond. The north and south parts are connected
-  only through the Desert. The rival's required battle comes before the
-  Desert and the rival no longer appears in Lavaridge Town after Flannery.
-- **Desert** (new map, no longer part of Route 111): connected to Route 111's
-  east edge through two openings, the south one blocked by Rock Smash rocks;
-  without the Go-Goggles the player is pushed back by the sandstorm. The
-  rival gives the Go-Goggles after a win, and the scene repeats after a loss.
-  It keeps the old desert's trainers, items, Mirage Tower and Desert Ruins;
-  its weather is always a sandstorm with the desert music. Five Rock Smash
-  rocks on the sand can give a Shuckle. It is drawn as a route on the region
-  map, with the Mirage Tower and Desert Ruins landmarks.
-- **Desert Passage** (new, In Progress): a two-floor cave entered by a cave
-  door in the Desert's north cliff, open from the start, with its own wild
-  Pokémon, four trainers and six items. B1F has a second exit to the Rocky
-  Canyon. Open: the Soft Sand here is also given by the girl on Route 109,
-  whose gift is to be changed (not decided).
-- **Rocky Canyon** (new, In Progress): a route-type map between the Desert
-  Passage and Route 119, with its own name and region map cells (no Fly
-  point). The canyon floor can give wild encounters anywhere. Three required
-  trainers. Still to do: items.
-- **Fiery Path**: closed in the corridor below the north door by three
-  Strength boulders, a Team Magma drilling machine and a Magma Grunt who only
-  talks, so Route 112 north and south are not linked through the cave. After
-  the Mt. Chimney event the Grunt and the machine are gone and the boulders
-  need Strength (Heat Badge). The Toxic TM branch and the Fire Stone stay on
-  the south side.
-- **Route 113**: the Glass Workshop makes only the flutes.
+- **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
+  of a tent).
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.
-- **Fallarbor Town**: the Move Reminder charges ¥500 per move. No Battle
-  Tent; a cave entrance in its place leads to the Desert Underpass, open from
-  the start.
-- **Desert Underpass**: the Claw Fossil is there from the start. **Mirage
-  Tower 4F**: only the Root Fossil; taking it still collapses the tower.
-  **Route 114 Fossil Maniac's tunnel**: no longer leads to the Desert
-  Underpass; the dug end is a rock wall, and the cave-in line is removed.
 - **Slateport City**: the market decoration stall sells nothing.
-- **Route 119**: a third invisible Kecleon in a nook south of the path west of
-  Fortree City, working like the vanilla ones (Devon Scope, wild Kecleon).
-  The area north-west of the Weather Institute is a lake with a bridge to a
-  cave door leading to the Rocky Canyon. Until Winona is beaten, a Snorlax
-  and Blissey stall battle blocks the way south, so Route 119 south of Fortree
-  City is reached after the Feather Badge.
-- **Route 119 Wally**: Wally replaces the rival battle (required). He walks
-  across the bridge, and once beaten gives HM02 Fly and flies away; Scott no
-  longer appears.
-- **Route 119 Weather Institute**: Team Aqua never comes; no Grunts on the
-  bridge or inside. The scientist gives Castform (Lv. 30, holding Mystic
-  Water) the first time the player talks to him, because the player is
-  helping Professor Birch with the Pokédex.
-- **Fortree City**: the decoration shop sells nothing. Steven gives the Devon
-  Scope at the west entrance and flies away, so the player can reach the Gym
-  past the invisible Kecleon.
-- **Scott's Battle Arena challenge** (Fortree City): after Winona, Scott and
-  Greta, the Arena Tycoon, block the west exit to Route 119. One battle
-  against Greta with three chosen Pokémon, Battle Arena style (one-on-one in
-  the chosen order, no switching, a judgment after three turns). A loss or
-  draw heals the party without a whiteout and can be retried. Reward: TM86
-  Grass Knot. Scott's PokéNav call after the Fortree Gym was removed.
-- **Route 120**: Steven no longer waits on the bridge. The bridge Kecleon
-  stays, and a couple stuck behind it blocks the bridge, the only way south.
-  Nothing removes them yet.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism
