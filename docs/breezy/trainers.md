@@ -145,8 +145,7 @@ In story order:
 | Scott's Battle Dome | Tucker, three battles | 15–17 |
 | Petalburg Woods (Cut area) | Picnicker Hazel, the Deep Woods opening Grunt | 17–18 |
 | Deep Petalburg Woods | Five Grunts, then Shelly | 17–19, 22 |
-| Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory | 18–20 |
-| Deep Petalburg Woods (optional) | Fisherman Miles, Hex Maniac Selene | 18–20 |
+| Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 18–20 |
 | Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |
 | Scott's Battle Palace | Spenser | 22–25 |
 | Route 115 | South trainers, then the north forest | 23–24, 24–26 |

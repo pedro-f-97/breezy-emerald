@@ -207,8 +207,8 @@ Psyducks.
   Matt; the player battles Shelly (a loss can be retried). Then Team Aqua
   leaves, the Combee swarm calms down, and Norman gives 2 Super Potions and 2 Ethers and returns to
   his Gym.
-- After the event, Bug Catchers Liam and Rory appear by the pond. Fisherman
-  Miles and Hex Maniac Selene are optional and always there.
+- After the event, Bug Catchers Liam and Rory, Fisherman Miles and Hex Maniac
+  Selene appear.
 - Items: Silver Powder, Super Potion, Escape Rope.
 - Underwater Deep Petalburg Woods: a corridor under the pond with a Dome
   Fossil (revived into Kabuto at Devon Corporation 2F).

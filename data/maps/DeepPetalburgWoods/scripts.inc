@@ -4,18 +4,18 @@ DeepPetalburgWoods_MapScripts::
 
 DeepPetalburgWoods_OnTransition:
 	call_if_eq VAR_DEEP_PETALBURG_WOODS_STATE, 1, DeepPetalburgWoods_EventScript_SetNormanAndMattFacing
-	call_if_ne VAR_DEEP_PETALBURG_WOODS_STATE, 2, DeepPetalburgWoods_EventScript_HideBugCatchers
-	call_if_eq VAR_DEEP_PETALBURG_WOODS_STATE, 2, DeepPetalburgWoods_EventScript_ShowBugCatchers
+	call_if_ne VAR_DEEP_PETALBURG_WOODS_STATE, 2, DeepPetalburgWoods_EventScript_HideAfterEventTrainers
+	call_if_eq VAR_DEEP_PETALBURG_WOODS_STATE, 2, DeepPetalburgWoods_EventScript_ShowAfterEventTrainers
 	end
 
-@ The two Bug Catchers only come to the pond after Team Aqua has left. Since this runs
+@ The two Bug Catchers, Miles and Selene only appear after Team Aqua has left. Since this runs
 @ when the map loads, they appear on the next visit, not right after the event.
-DeepPetalburgWoods_EventScript_HideBugCatchers::
-	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS
+DeepPetalburgWoods_EventScript_HideAfterEventTrainers::
+	setflag FLAG_HIDE_DEEP_PETALBURG_WOODS_AFTER_EVENT
 	return
 
-DeepPetalburgWoods_EventScript_ShowBugCatchers::
-	clearflag FLAG_HIDE_DEEP_PETALBURG_WOODS_BUG_CATCHERS
+DeepPetalburgWoods_EventScript_ShowAfterEventTrainers::
+	clearflag FLAG_HIDE_DEEP_PETALBURG_WOODS_AFTER_EVENT
 	return
 
 @ While the player has not beaten Shelly, Norman and Matt stand facing each other
