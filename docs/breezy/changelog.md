@@ -31,11 +31,9 @@ a new one. Details live in the other documents; history lives in git.
   places, new species from Generations I–VI, and day and night tables.
 - Feebas is fished with the Good Rod in Meteor Falls and on the Route 119
   river, not on special tiles.
-- Dome Fossil in an underwater area of Deep Petalburg Woods, revived into
-  Kabuto.
-- Skull Fossil from Steven in Meteor Falls, revived into Cranidos.
-- No fossil choice in the Mirage Tower: the Root Fossil is there and the
-  Claw Fossil is in the Desert Underpass.
+- Fossils without a choice: Dome Fossil (Kabuto) in Deep Petalburg Woods,
+  Skull Fossil (Cranidos) from Steven, and the Root and Claw Fossils each in
+  its own place.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
@@ -47,69 +45,41 @@ a new one. Details live in the other documents; history lives in git.
 ## Trainers
 
 - Route trainers reworked from Route 102 to Route 119, the Desert and the
-  Rocky Canyon, with new teams, movesets and abilities.
-- Winona and the Fortree Gym have new teams of flying Pokémon from every
-  region, at higher levels; the Gym trainers are optional.
-- Norman's Gym is the second Gym, with a Normal-type team and seven
-  required trainers.
-- Roxanne and the Rustboro Gym have new teams and higher levels.
-- Team Aqua uses its own species lines.
-- New trainers in Petalburg Woods, Deep Petalburg Woods, Rustboro Pond,
-  Route 116, Rusturf Tunnel and Meteor Falls (three Team Magma Grunts and
-  Tabitha).
-- A required rival battle on Route 111, before the desert, gives the
-  Go-Goggles (no longer in Lavaridge Town); no rival battle on Route 110.
-- Required battles against Wally in Petalburg City and on Route 114 (by
-  the Meteor Falls exit), and against the rival in Rustboro City.
-- Scott's challenges: a Battle Dome series against Tucker and a Battle
-  Palace battle in Rustboro City, and a Battle Arena battle against Greta
-  in Fortree City after Winona.
+  Rocky Canyon, with new teams, movesets and abilities; new trainers in
+  several areas, including Team Magma in Meteor Falls.
+- New teams and higher levels for Roxanne, Norman (second Gym, seven required
+  trainers), Winona and the Gym trainers; Team Aqua and Team Magma use
+  their own species lines.
+- Required battles against the rival in Rustboro City and on Route 111
+  (which gives the Go-Goggles), and against Wally in Petalburg City and on
+  Routes 114 and 119.
+- Scott's challenges: a Battle Dome series and a Battle Palace battle in
+  Rustboro City, and a Battle Arena battle in Fortree City after Winona.
 
 ## Story and World
 
-- New opening without the player's father; Mom gives a beginner pack and
-  reacts to each badge.
-- Professor Birch gives the Pokédex, the DexNav and the starting Poké
-  Balls.
-- Team Aqua robs Devon before the Rustboro Gym, steals Mr. Briney's boat
-  and blocks the sea south of Route 104.
-- New map Deep Petalburg Woods with a Team Aqua event and Norman's
-  return; a Combee swarm blocks Petalburg Woods until then.
-- Meteor Falls is the first Team Magma encounter, without Team Aqua:
-  Tabitha battles the player while a Grunt runs off with the METEORITE.
-- Steven gives the Devon Scope at the west entrance of Fortree City
-  instead of on Route 120.
-- Wally replaces the rival battle on Route 119 and gives HM02 Fly. A
-  Snorlax and Blissey battle blocks Route 119 south of Fortree City until
-  Winona is beaten; a couple blocks the Route 120 bridge.
-- Team Aqua no longer takes over the Weather Institute; its scientist
-  gives Castform (level 30) to help with the Pokédex.
-- Mr. Stone's LETTER goes to Steven in a new Fossil Tunnel in Meteor
-  Falls instead of Granite Cave.
-- Petalburg Gym closed until Norman returns; its rooms are fought in a
-  fixed order.
-- Rustboro Gym redrawn as a single corridor.
-- Psyducks block surfing on Route 103 until cured with the Soothing Tea.
-- Rustboro Pond is its own map, north of Route 104.
-- The desert is its own map, east of Route 111, entered from two
-  openings on Route 111's east side; the former desert area of Route 111
-  is grassland with a pond.
-- Many routes and towns redrawn, with new items. The north of Route 115
-  and Meteor Falls are reached from Rustboro by Surf.
-- Terra Cave never appears on Routes 114 and 115.
-- New caves: the Desert Passage, below the Desert, and the Rocky Canyon
-  (still being built), which leads to Route 119, with their own Pokémon,
-  trainers and items.
-- The Fiery Path no longer links the north and south of Route 112: Team
-  Magma blocks it with a drilling machine until the Mt. Chimney event, and
-  Strength boulders stay behind it.
-- No Battle Tent in Fallarbor Town; a cave in Fallarbor leads to the
-  Desert Underpass from the start, instead of the Fossil Maniac's tunnel
-  after the Hall of Fame.
-- Night lighting: glowing windows, street lamps and signs.
-- Match Call available from the start.
-- Hidden items are visible.
-- Secret Bases removed; decorations replaced with useful rewards.
+- New opening without the player's father: Mom gives a beginner pack and
+  reacts to each badge; Birch gives the Pokédex, the DexNav and the starting
+  Poké Balls.
+- Team Aqua robs Devon before the Rustboro Gym and blocks the sea south of
+  Route 104; Psyducks block surfing on Route 103.
+- Petalburg Gym closed until Norman returns after a new Team Aqua event in
+  Deep Petalburg Woods; it is the second Gym, with its rooms in a fixed order.
+- Routes 115, 114 and 113 are reached by Surf from Rustboro. Meteor Falls is
+  the first Team Magma encounter, and Mr. Stone's LETTER goes to Steven in a
+  new Fossil Tunnel there.
+- New maps: Deep Petalburg Woods, Rustboro Pond, the Desert (its own map east
+  of Route 111) and, still being built, the Desert Passage and the Rocky
+  Canyon, which lead to Route 119.
+- Fortree City and Route 119: Steven gives the Devon Scope, Wally replaces the
+  rival and gives HM02 Fly, the way south is blocked until Winona is beaten,
+  and Team Aqua no longer takes over the Weather Institute.
+- The Fiery Path is blocked by Team Magma until the Mt. Chimney event; a cave
+  in Fallarbor Town replaces the Battle Tent.
+- Many routes and towns redrawn with new items; Rustboro Gym is a single
+  corridor.
+- Night lighting, Match Call from the start, visible hidden items; Secret
+  Bases removed.
 
 ## Items, TMs and Shops
 
