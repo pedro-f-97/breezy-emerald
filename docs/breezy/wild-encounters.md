@@ -18,8 +18,7 @@ single species are in `pokemon.md`; the day and night periods are in
 
 - **Habitat**: each zone has a defined, thematic habitat, and its species
   fit it, while keeping variety inside the theme.
-- **Repetition**: avoid repeating a species in many zones, to leave room
-  for as many different species as possible. There is no fixed maximum.
+- **Repetition**: avoid reusing a species across different habitat themes, so that as many distinct species as possible remain available. Reuse is acceptable—and expected—between zones that share the same thematic habitat: for example, coastal zones may keep the same core species with only small local differences. No fixed maximum is set; repetition should be justified by habitat similarity rather than convenience.
 - **Table size**: no fixed template; each table is built for its zone.
 - **Generation III species** have slight priority, ideally in a different
   place from vanilla Emerald, so that the game feels fresh to players who
@@ -32,7 +31,7 @@ single species are in `pokemon.md`; the day and night periods are in
 
 - **Evolved forms** appear only where their levels are above the
   evolution level.
-- **Baby Pokémon** appear in the wild only on the first routes, and only
+- **Baby Pokémon** appear in the wild sparingly, and only
   when their family is chosen for that zone; otherwise they are obtained
   by breeding.
 - **Rare species**, pseudo-legendaries included, appear in the wild with
