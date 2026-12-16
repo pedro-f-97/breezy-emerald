@@ -180,8 +180,7 @@ Systems written or changed for the project, with their main code.
 
 ## Fixed pokeemerald-expansion Bugs
 
-Bugs of pokeemerald-expansion itself, fixed here and not reported to the
-project.
+Bugs inherited from the pokeemerald-expansion project, fixed here:
 
 - **DexNav duplicate egg move**: `GetRandomEggMove()` (`src/dexnav.c`) now
   picks only moves the Pokémon does not know.
