@@ -3501,15 +3501,13 @@ bool8 IsDestinationBoxFull(void)
     return FALSE;
 }
 
-// Routes 114 and 115 have no Terra Cave entrances in Breezy Emerald, so
+// Routes 114, 115 and 118 have no Terra Cave entrances in Breezy Emerald, so
 // their locations are never chosen. Their constants keep their values so
 // that the tables indexed by them stay valid.
 static const u8 sTerraCaveLocations[] =
 {
     ABNORMAL_WEATHER_ROUTE_116_NORTH,
     ABNORMAL_WEATHER_ROUTE_116_SOUTH,
-    ABNORMAL_WEATHER_ROUTE_118_EAST,
-    ABNORMAL_WEATHER_ROUTE_118_WEST,
 };
 
 void CreateAbnormalWeatherEvent(void)

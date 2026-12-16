@@ -264,8 +264,8 @@ Psyducks.
   loss he stays and the battle starts again; beaten, he leaves up the stairs.
 - Former Secret Base entrances replaced.
 - No Terra Cave: both entrances were removed. The abnormal weather event
-  never picks Routes 114 or 115, so Groudon's Terra Cave appears only on
-  Routes 116 and 118.
+  never picks Routes 114, 115 or 118, so Groudon's Terra Cave appears only
+  on Route 116.
 - A west path from the Meteor Falls exit area opens with Rock Smash; without
   it the path stays closed, so Wally's battle cannot be skipped.
 
