@@ -41,18 +41,17 @@ fixed rules.
   plausible but imperfect ones: neutral or mismatched natures,
   unconventional abilities or moves that fit the class and personality.
   Movesets, abilities and natures are chosen by hand.
-- **Species**: chosen by the class's theme, not by difficulty. Novices use
-  species from the zone and the nearby zones; experienced trainers use
-  more varied species from farther away. Gym trainers use the Gym's type,
+- **Species**: chosen mainly by the class's theme. Novices use
+  species from the area and adjacent zones; experienced trainers use
+  more varied species. Gym trainers use the Gym's type,
   with no species repeated in the same battle.
 - **Team size** grows with the story and the class's experience; novices
   have the smallest teams.
 - **Moves**: level-up moves at or below the Pokémon's level (level 1 and
   evolution moves included).
-  - Egg moves: never for novices; at most one for themed and Gym
+  - Egg moves: never for novices; occasionally for themed and Gym
     trainers, from the third badge; allowed for experienced trainers and bosses.
-  - TM and tutor moves: only experienced trainers and bosses, and only
-    those the player can already obtain at that point of the story. A Gym
+  - TM and tutor moves: only experienced trainers and bosses. A Gym
     Leader and the Gym's trainers can also use the Gym's own TM.
 - **Held items**: novices have none or a simple Berry; themed and Gym
   trainers Berries and simple items (e.g. type-boosting items); experienced
