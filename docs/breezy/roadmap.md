@@ -52,7 +52,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Reduced HM Restrictions | Implemented – Validated | `gameplay.md` |
 | "Can Learn" Field Moves | Implemented – Untested | `gameplay.md` |
 | Automatic Field Moves | Implemented – Validated | `gameplay.md` |
-| Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles; one test wall on Route 116, tested in-game (`gameplay.md`). See Plans |
+| Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles, tested in-game (`gameplay.md`). Walls being placed in the maps. See Plans |
 | Single Bike with Two Modes | Implemented – Untested | `gameplay.md`, `world.md` |
 | Single Fishing Rod | Implemented – Untested | `gameplay.md`, `world.md` |
 | Easier Fishing | Implemented – Validated | `gameplay.md` |
