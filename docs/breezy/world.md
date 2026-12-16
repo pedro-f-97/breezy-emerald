@@ -301,8 +301,8 @@ Psyducks.
 ## Desert Passage and Rocky Canyon
 
 - **Desert Passage** (new, In Progress): a two-floor cave entered from the
-  Desert's north cliff, with its own wild Pokémon, four trainers and six
-  items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
+  Desert's north cliff, with its own name and region map section, its own
+  wild Pokémon, four trainers and six items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
   is also given by the girl on Route 109, whose gift is to be changed (not
   decided).
 - B1F has two ponds, each with a diving spot (Surf and Dive) into Underwater
