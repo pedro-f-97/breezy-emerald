@@ -191,13 +191,9 @@ Psyducks.
   block the north exit to Route 115. One battle against Spenser with three
   chosen Pokémon, Battle Palace style (moves picked by Nature). A loss heals
   the party without a whiteout. Reward: Protein and Iron.
-- The Pokémon Day Care moved here from Route 117 (building, Day Care Man and
-  sign). The entrance is in the north of the city (door at 26,7, sign at
-  28,8); the Day Care Man stands outside at 30,7 and steps down to 30,8 when
-  an egg is waiting. The Day Care Pokémon wander outside at 27,2 and 30,3.
-  Route 117 no longer has the building, the man, the sign or the Pokémon. The
-  inside map is unchanged (still named Route 117 Pokémon Day Care). The
-  Tunnel sign moved east along the fence.
+- The Pokémon Day Care moved here from Route 117, in the north of the city.
+  The Day Care Man stands outside and steps aside when an egg is waiting, and
+  the Pokémon being raised wander outside. Route 117 has no Day Care any more.
 
 ## Route 116
 
