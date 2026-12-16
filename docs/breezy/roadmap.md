@@ -123,6 +123,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). To do with the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
+| Mauville Game Corner Removal and New Mauville Entrance | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |

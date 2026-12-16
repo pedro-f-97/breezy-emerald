@@ -360,7 +360,9 @@ Psyducks.
   names Rock Climb.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
-  answer. The woman in House 2 gives the Coin Case without asking for Mail.
+  answer. There is no Game Corner and no Coin Case; the gray house in the
+  west of the city is the New Mauville entrance (the Basement Key still
+  opens the inner door), and Route 110 has no entrance.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
   of a tent).
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
