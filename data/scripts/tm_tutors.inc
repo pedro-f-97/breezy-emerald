@@ -16,8 +16,8 @@
 	faceplayer
 	msgbox \introMsg, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, TmTutor_EventScript_ComeBack
-	buffernumberstring STR_VAR_1, \price
 	showmoneybox 0, 0
+	buffernumberstring STR_VAR_1, \price
 	msgbox MoveTutor_Text_ItCostsMoney, MSGBOX_YESNO
 	hidemoneybox
 	goto_if_eq VAR_RESULT, NO, TmTutor_EventScript_ComeBack
