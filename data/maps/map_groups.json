@@ -228,7 +228,6 @@
     "MauvilleCity_Gym",
     "MauvilleCity_BikeShop",
     "MauvilleCity_House1",
-    "MauvilleCity_GameCorner",
     "MauvilleCity_House2",
     "MauvilleCity_PokemonCenter_1F",
     "MauvilleCity_PokemonCenter_2F",
@@ -478,7 +477,8 @@
     "Underwater_DeepPetalburgWoods",
     "MeteorFalls_FossilTunnel",
     "DesertPassage_1F",
-    "DesertPassage_B1F"
+    "DesertPassage_B1F",
+    "Underwater_DesertPassage_B1F"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

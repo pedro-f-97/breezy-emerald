@@ -52,7 +52,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Reduced HM Restrictions | Implemented – Validated | `gameplay.md` |
 | "Can Learn" Field Moves | Implemented – Untested | `gameplay.md` |
 | Automatic Field Moves | Implemented – Validated | `gameplay.md` |
-| Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles; one test wall on Route 116, tested in-game (`gameplay.md`). See Plans |
+| Rock Climb in the Overworld | In Progress | HM05 with the Knuckle Badge; four wall metatiles, tested in-game (`gameplay.md`). Walls being placed in the maps. See Plans |
 | Single Bike with Two Modes | Implemented – Untested | `gameplay.md`, `world.md` |
 | Single Fishing Rod | Implemented – Untested | `gameplay.md`, `world.md` |
 | Easier Fishing | Implemented – Validated | `gameplay.md` |
@@ -103,8 +103,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Time-of-Day Wild Encounters | Implemented – Validated | `gameplay.md`, `pokemon.md` |
 | Urban Wild Encounters (Rustboro City) | Implemented – Validated | `pokemon.md` |
 | Urban Wild Encounters (Mauville City) | Planned | See Plans |
-| Feebas in Meteor Falls | Implemented – Untested | `pokemon.md` |
-| Dome and Skull Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
+| Simpler Feebas | Implemented – Untested | `pokemon.md` |
+| Dome, Skull and Jaw Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |
@@ -123,6 +123,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Feature | Status | Summary |
 |---|---|---|
 | Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). To do with the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
+| Mauville Game Corner Removal and New Mauville Entrance | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
@@ -132,7 +133,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |
 | Access to Event-Only Areas | Planned | See Plans |
-| Day Care in Rustboro City | Planned | See Plans |
+| Day Care in Rustboro City | Implemented – Untested | `world.md` |
 
 ## Plans
 
@@ -177,8 +178,7 @@ be placed in the world, the rest sold in a shop (locations not yet defined).
 
 Many tables are still temporary or have few species. Still to do: surfing
 tables after Slateport City, Good Rod, Super Rod and Dive tables, legendaries,
-fossils, other-generation starters and the Safari Zone. Open: a place for
-Tropius, which is not obtainable since it was removed from Route 119.
+fossils, other-generation starters and the Safari Zone. 
 
 ### Urban Wild Encounters (Mauville City)
 
@@ -284,8 +284,7 @@ the events and the levels.
 
 ### Story and Characters Rework
 
-Same era as Emerald, improving the original story rather than replacing it,
-with a bigger role for Scott. The implemented opening and early game are in
+Same era as Emerald, mixing up the original story rather than replacing it. The implemented opening and early game are in
 `world.md`.
 
 1. **Scott's challenge**: Scott follows the player and requires battles
@@ -310,12 +309,6 @@ with a bigger role for Scott. The implemented opening and early game are in
    Wally's other appearances (beyond Petalburg City and Routes 114 and 119), Scott's trainer list and
    Gyms, how the weather effects work, which legendaries join as guests and
    how the guest is implemented.
-
-### Day Care in Rustboro City
-
-Move the Pokémon Day Care from Route 117 to Rustboro City, so it is available
-early. Where in the city, and what happens to the Route 117 building, not
-decided.
 
 ### Access to Event-Only Areas
 

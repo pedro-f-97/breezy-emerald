@@ -180,8 +180,7 @@ Systems written or changed for the project, with their main code.
 
 ## Fixed pokeemerald-expansion Bugs
 
-Bugs of pokeemerald-expansion itself, fixed here and not reported to the
-project.
+Bugs inherited from the pokeemerald-expansion project, fixed here:
 
 - **DexNav duplicate egg move**: `GetRandomEggMove()` (`src/dexnav.c`) now
   picks only moves the Pokémon does not know.
@@ -219,6 +218,11 @@ project.
   over the rock ground instead of grass, and `0x318`–`0x31B` are the
   boulder `0x093`/`0x094`/`0x09B`/`0x09C` over sand (`0x121`). Existing
   Fortree metatiles are unchanged.
+- **Gray house** (Mauville tileset): the Rustboro City gray house, copied
+  into 17 unused metatile slots (door `METATILE_Mauville_Door_GrayHouse`).
+  It uses palette 12, the only free Mauville palette, and 35 of the 38
+  unused tiles, so three remain. Its door animation has its own graphic
+  (`graphics/door_anims/mauville_gray_house.png`).
 - **Secret Base entrance metatiles**: in `sSecretBaseEntranceMetatiles`
   the tree and the red and yellow caves open into their own closed
   metatile, because their open metatiles are now Rock Climb walls.

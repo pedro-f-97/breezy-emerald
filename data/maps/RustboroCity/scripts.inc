@@ -7,6 +7,53 @@ RustboroCity_MapScripts::
 RustboroCity_OnTransition:
 	setflag FLAG_VISITED_RUSTBORO_CITY
 	call Common_EventScript_SetupRivalGfxId
+	call RustboroCity_EventScript_TryMoveDayCareMan
+	@ set flags for OW daycare mons (VAR_OBJ_GFX_ID_0 is the rival's)
+	setflag FLAG_TEMP_1
+	setflag FLAG_TEMP_2
+	getdaycaregfx VAR_OBJ_GFX_ID_1, VAR_OBJ_GFX_ID_2, VAR_TEMP_A, VAR_TEMP_B
+	switch VAR_RESULT
+	case 2, RustboroCity_EventScript_ShowDaycareMon1
+	case 1, RustboroCity_EventScript_ShowDaycareMon0
+	end
+
+RustboroCity_EventScript_ShowDaycareMon1:
+	@ set pokemon movement type based on compatibility
+	special SetDaycareCompatibilityString
+	call_if_eq VAR_RESULT, PARENTS_INCOMPATIBLE, RustboroCity_EventScript_DaycareMonIncompatible
+	@ Don't do anything if PARENTS_LOW_COMPATIBILITY
+	call_if_eq VAR_RESULT, PARENTS_MED_COMPATIBILITY, RustboroCity_EventScript_DaycareMonMedCompatibility
+	call_if_eq VAR_RESULT, PARENTS_MAX_COMPATIBILITY, RustboroCity_EventScript_DaycareMonMaxCompatibility
+	clearflag FLAG_TEMP_2
+RustboroCity_EventScript_ShowDaycareMon0:
+	clearflag FLAG_TEMP_1
+	end
+
+RustboroCity_EventScript_DaycareMonIncompatible: @ mons never face each other
+	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_FACE_DOWN_UP_AND_LEFT
+	setobjectmovementtype LOCALID_DAYCARE_MON_1, MOVEMENT_TYPE_FACE_DOWN_UP_AND_RIGHT
+	return
+
+RustboroCity_EventScript_DaycareMonMedCompatibility: @ down and towards each other
+	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT
+	setobjectmovementtype LOCALID_DAYCARE_MON_1, MOVEMENT_TYPE_FACE_DOWN_AND_LEFT
+	return
+
+RustboroCity_EventScript_DaycareMonMaxCompatibility: @ facing; walk in place
+	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_WALK_IN_PLACE_RIGHT
+	setobjectmovementtype LOCALID_DAYCARE_MON_1, MOVEMENT_TYPE_WALK_IN_PLACE_LEFT
+	return
+
+@ Breezy Emerald: the Day Care moved here from Route 117. The Day Care Man
+@ steps down next to the sign when an egg is waiting.
+RustboroCity_EventScript_TryMoveDayCareMan::
+	goto_if_unset FLAG_PENDING_DAYCARE_EGG, RustboroCity_EventScript_StopMoveDayCareMan
+	setobjectxyperm LOCALID_DAYCARE_MAN, 30, 8
+RustboroCity_EventScript_StopMoveDayCareMan::
+	return
+
+RustboroCity_EventScript_DayCareSign::
+	msgbox RustboroCity_Text_DayCareSign, MSGBOX_SIGN
 	end
 
 @ Breezy Emerald: the police guard the city until the Devon Goods are returned.
@@ -1758,3 +1805,7 @@ RustboroCity_Text_ScottPalaceFarewell:
 	.string "SCOTT: Well, the road north is\n"
 	.string "all yours.\p"
 	.string "See you around, {PLAYER}{KUN}!$"
+
+RustboroCity_Text_DayCareSign:
+	.string "POKéMON DAY CARE\n"
+	.string "“Let us raise your POKéMON.”$"

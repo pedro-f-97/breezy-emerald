@@ -32,8 +32,9 @@ a new one. Details live in the other documents; history lives in git.
 - Feebas is fished with the Good Rod in Meteor Falls and on the Route 119
   river, not on special tiles.
 - Fossils without a choice: Dome Fossil (Kabuto) in Deep Petalburg Woods,
-  Skull Fossil (Cranidos) from Steven, and the Root and Claw Fossils each in
-  its own place.
+  Skull Fossil (Cranidos) from Steven, the Jaw Fossil (Tyrunt) in a hidden
+  corner of the Desert Passage, and the Root and Claw Fossils each in its own
+  place.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
@@ -68,6 +69,8 @@ a new one. Details live in the other documents; history lives in git.
 - Routes 115, 114 and 113 are reached by Surf from Rustboro. Meteor Falls is
   the first Team Magma encounter, and Mr. Stone's LETTER goes to Steven in a
   new Fossil Tunnel there.
+- The Pokémon Day Care is in Rustboro City instead of Route 117, so it is
+  available early.
 - New maps: Deep Petalburg Woods, Rustboro Pond, the Desert (its own map east
   of Route 111) and, still being built, the Desert Passage and the Rocky
   Canyon, which lead to Route 119.
@@ -78,6 +81,8 @@ a new one. Details live in the other documents; history lives in git.
   in Fallarbor Town replaces the Battle Tent.
 - Many routes and towns redrawn with new items; Rustboro Gym is a single
   corridor.
+- Mauville City has no Game Corner: New Mauville is entered through a gray
+  house in town instead of from Route 110.
 - Night lighting, Match Call from the start, visible hidden items; Secret
   Bases removed.
 

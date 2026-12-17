@@ -1249,7 +1249,7 @@
 #define FLAG_ITEM_DESERT_PASSAGE_B1F_REVIVE                         0x4A1 // Breezy Emerald
 #define FLAG_ITEM_DESERT_PASSAGE_B1F_FULL_HEAL                      0x4A2 // Breezy Emerald
 #define FLAG_ITEM_DESERT_PASSAGE_B1F_SOFT_SAND                      0x4A3 // Breezy Emerald
-#define FLAG_UNUSED_0x4A4                                           0x4A4 // Unused Flag
+#define FLAG_ITEM_DESERT_PASSAGE_B1F_JAW_FOSSIL                     0x4A4 // Breezy Emerald
 #define FLAG_UNUSED_0x4A5                                           0x4A5 // Unused Flag
 #define FLAG_UNUSED_0x4A6                                           0x4A6 // Unused Flag
 #define FLAG_UNUSED_0x4A7                                           0x4A7 // Unused Flag

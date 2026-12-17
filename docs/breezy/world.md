@@ -191,6 +191,9 @@ Psyducks.
   block the north exit to Route 115. One battle against Spenser with three
   chosen Pokémon, Battle Palace style (moves picked by Nature). A loss heals
   the party without a whiteout. Reward: Protein and Iron.
+- The Pokémon Day Care moved here from Route 117, in the north of the city.
+  The Day Care Man stands outside and steps aside when an egg is waiting, and
+  the Pokémon being raised wander outside. Route 117 has no Day Care any more.
 
 ## Route 116
 
@@ -261,8 +264,8 @@ Psyducks.
   loss he stays and the battle starts again; beaten, he leaves up the stairs.
 - Former Secret Base entrances replaced.
 - No Terra Cave: both entrances were removed. The abnormal weather event
-  never picks Routes 114 or 115, so Groudon's Terra Cave appears only on
-  Routes 116 and 118.
+  never picks Routes 114, 115 or 118, so Groudon's Terra Cave appears only
+  on Route 116.
 - A west path from the Meteor Falls exit area opens with Rock Smash; without
   it the path stays closed, so Wally's battle cannot be skipped.
 
@@ -298,10 +301,15 @@ Psyducks.
 ## Desert Passage and Rocky Canyon
 
 - **Desert Passage** (new, In Progress): a two-floor cave entered from the
-  Desert's north cliff, with its own wild Pokémon, four trainers and six
-  items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
+  Desert's north cliff, with its own name and region map section, its own
+  wild Pokémon, four trainers and six items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
   is also given by the girl on Route 109, whose gift is to be changed (not
   decided).
+- B1F has two ponds, each with a diving spot (Surf and Dive) into Underwater
+  Desert Passage B1F, an empty room with no items or encounters. The upper
+  pond is a sealed area with no way in on foot, reached only by diving in the
+  lower pond and surfacing under it; the Jaw Fossil lies at the west end of
+  its sand strip (revived into Tyrunt on Devon Corporation 2F).
 - **Rocky Canyon** (new, In Progress): a route-type map between the Desert
   Passage and Route 119, with its own name and region map cells (no Fly
   point). Wild encounters happen anywhere on its floor. Three required
@@ -352,7 +360,9 @@ Psyducks.
   names Rock Climb.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
-  answer. The woman in House 2 gives the Coin Case without asking for Mail.
+  answer. There is no Game Corner and no Coin Case; the gray house in the
+  west of the city is the New Mauville entrance (the Basement Key still
+  opens the inner door), and Route 110 has no entrance.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
   of a tent).
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
