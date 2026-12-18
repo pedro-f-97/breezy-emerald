@@ -5588,41 +5588,64 @@ Class: Leader
 Pic: Leader Wattson
 Gender: Male
 Music: Male
-Items: Super Potion / Super Potion
+Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Voltorb
-Level: 20
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rollout
-- Spark
-- Self Destruct
-- Shock Wave
+Eelektross
+Level: 42
+IVs: 8 HP / 19 Atk / 6 Def / 5 SpA / 7 SpD / 18 Spe
+EVs: 140 Atk / 100 Spe
+Ability: Levitate
+Adamant Nature
+- Wild Charge
+- Crunch
+- Crush Claw
+- Coil
 
-Electrike
-Level: 20
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Shock Wave
-- Leer
+Ampharos
+Level: 43
+IVs: 7 HP / 5 Atk / 6 Def / 20 SpA / 9 SpD / 18 Spe
+EVs: 150 SpA / 100 HP
+Ability: Static
+Modest Nature
+- Discharge
+- Dragon Pulse
+- Power Gem
+- Cotton Spore
+
+Magnezone @ Sitrus Berry
+Level: 44
+IVs: 9 HP / 4 Atk / 19 Def / 20 SpA / 6 SpD / 5 Spe
+EVs: 160 SpA / 100 Def
+Ability: Sturdy
+Modest Nature
+- Discharge
+- Flash Cannon
+- Tri Attack
+- Magnet Rise
+
+Electivire @ Sitrus Berry
+Level: 45
+IVs: 6 HP / 19 Atk / 8 Def / 5 SpA / 7 SpD / 21 Spe
+EVs: 150 Atk / 110 Spe
+Ability: Motor Drive
+Adamant Nature
+- Thunder Punch
+- Low Kick
+- Discharge
 - Quick Attack
-- Howl
 
-Magneton
-Level: 22
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Supersonic
-- Shock Wave
-- Thunder Wave
-- Sonic Boom
-
-Manectric @ Sitrus Berry
-Level: 24
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Manectric @ Leftovers
+Level: 46
+IVs: 31 HP / 5 Atk / 7 Def / 31 SpA / 8 SpD / 31 Spe
+EVs: 160 SpA / 120 Spe
+Ability: Static
+Timid Nature
+- Discharge
+- Thunder Fang
+- Fire Fang
 - Quick Attack
-- Thunder Wave
-- Shock Wave
-- Howl
 
 === TRAINER_FLANNERY_1 ===
 Name: FLANNERY
