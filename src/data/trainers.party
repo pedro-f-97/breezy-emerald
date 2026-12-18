@@ -3908,20 +3908,49 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Electrike
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Zebstrika
+Level: 40
+IVs: 7 HP / 19 Atk / 5 Def / 4 SpA / 6 SpD / 20 Spe
+EVs: 50 Atk / 40 Spe
+Ability: Motor Drive
+Jolly Nature
+- Discharge
+- Flame Charge
+- Stomp
 - Quick Attack
-- Thunder Wave
-- Spark
-- Leer
 
-Voltorb
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Charge
-- Shock Wave
-- Screech
+Plusle @ Magnet
+Level: 39
+IVs: 8 HP / 3 Atk / 6 Def / 18 SpA / 9 SpD / 20 Spe
+EVs: 50 SpA / 30 Spe
+Ability: Lightning Rod
+Timid Nature
+- Discharge
+- Encore
+- Helping Hand
+- Quick Attack
+
+Jolteon
+Level: 40
+IVs: 6 HP / 4 Atk / 5 Def / 19 SpA / 7 SpD / 21 Spe
+EVs: 60 SpA / 30 Spe
+Ability: Volt Absorb
+Timid Nature
+- Discharge
+- Thunder Fang
+- Pin Missile
+- Quick Attack
+
+Manectric @ Oran Berry
+Level: 39
+IVs: 9 HP / 5 Atk / 4 Def / 18 SpA / 6 SpD / 19 Spe
+EVs: 40 SpA / 40 Spe
+Ability: Lightning Rod
+Timid Nature
+- Discharge
+- Fire Fang
+- Thunder Wave
+- Roar
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
 Name: GRUNT
@@ -3962,13 +3991,38 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Voltorb
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ampharos @ Sitrus Berry
+Level: 40
+IVs: 20 HP / 4 Atk / 7 Def / 19 SpA / 6 SpD / 5 Spe
+EVs: 70 HP / 40 SpA
+Ability: Static
+Modest Nature
+- Discharge
+- Power Gem
+- Dragon Pulse
+- Confuse Ray
 
-Magnemite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxray
+Level: 39
+IVs: 8 HP / 20 Atk / 6 Def / 3 SpA / 7 SpD / 18 Spe
+EVs: 60 Atk / 30 Spe
+Ability: Intimidate
+Adamant Nature
+- Spark
+- Bite
+- Volt Switch
+- Roar
+
+Eelektross
+Level: 40
+IVs: 18 HP / 21 Atk / 6 Def / 4 SpA / 5 SpD / 3 Spe
+EVs: 70 HP / 50 Atk
+Ability: Levitate
+Adamant Nature
+- Wild Charge
+- Crunch
+- Crush Claw
+- Coil
 
 === TRAINER_FERNANDO_1 ===
 Name: FERNANDO
@@ -7062,21 +7116,38 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 17
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Headbutt
-- Sand Attack
-- Growl
+Pikachu
+Level: 39
+IVs: 6 HP / 3 Atk / 5 Def / 19 SpA / 8 SpD / 20 Spe
+EVs: 50 SpA / 30 Spe
+Ability: Static
+Timid Nature
 - Thunderbolt
+- Nasty Plot
+- Iron Tail
+- Quick Attack
 
-Gulpin
-Level: 17
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Amnesia
-- Sludge
-- Yawn
-- Pound
+Stunfisk @ Cheri Berry
+Level: 40
+IVs: 20 HP / 5 Atk / 19 Def / 4 SpA / 6 SpD / 3 Spe
+EVs: 60 HP / 40 Def
+Ability: Static
+Relaxed Nature
+- Muddy Water
+- Thunderbolt
+- Sucker Punch
+- Bounce
+
+Lanturn
+Level: 39
+IVs: 19 HP / 3 Atk / 6 Def / 5 SpA / 20 SpD / 4 Spe
+EVs: 60 HP / 40 SpD
+Ability: Volt Absorb
+Calm Nature
+- Discharge
+- Bubble Beam
+- Confuse Ray
+- Thunder Wave
 
 === TRAINER_QUINCY ===
 Name: QUINCY
@@ -14258,21 +14329,49 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
+Electabuzz @ Black Belt
+Level: 40
+IVs: 7 HP / 20 Atk / 5 Def / 4 SpA / 6 SpD / 19 Spe
+EVs: 50 Atk / 40 Spe
+Ability: Static
+Adamant Nature
 - Thunder Punch
+- Low Kick
+- Discharge
+- Quick Attack
 
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Thunder Punch
-- Detect
-- Confusion
-- Meditate
+Minun
+Level: 39
+IVs: 8 HP / 3 Atk / 6 Def / 18 SpA / 9 SpD / 20 Spe
+EVs: 40 SpA / 40 Spe
+Ability: Minus
+Timid Nature
+- Electro Ball
+- Nuzzle
+- Encore
+- Agility
+
+Emolga
+Level: 39
+IVs: 6 HP / 19 Atk / 4 Def / 5 SpA / 7 SpD / 21 Spe
+EVs: 50 Atk / 40 Spe
+Ability: Static
+Timid Nature
+- Acrobatics
+- Spark
+- Quick Attack
+- Encore
+
+Heliolisk @ Oran Berry
+Level: 40
+IVs: 5 HP / 4 Atk / 7 Def / 20 SpA / 8 SpD / 19 Spe
+EVs: 60 SpA / 40 Spe
+Ability: Dry Skin
+Modest Nature
+- Thunderbolt
+- Volt Switch
+- Bulldoze
+- Eerie Impulse
 
 === TRAINER_DANIELLE ===
 Name: DANIELLE
@@ -18641,19 +18740,49 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Illumise
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Shock Wave
-- Quick Attack
-- Charm
+Galvantula @ Silver Powder
+Level: 40
+IVs: 6 HP / 5 Atk / 4 Def / 18 SpA / 7 SpD / 21 Spe
+EVs: 40 SpA / 50 Spe
+Ability: Compound Eyes
+Timid Nature
+- Discharge
+- Sucker Punch
+- Slash
+- Sticky Web
 
-Volbeat
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Shock Wave
+Electrode
+Level: 39
+IVs: 5 HP / 4 Atk / 6 Def / 19 SpA / 7 SpD / 21 Spe
+EVs: 40 SpA / 50 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Light Screen
+- Self-Destruct
+
+Magnezone @ Magnet
+Level: 40
+IVs: 19 HP / 4 Atk / 8 Def / 20 SpA / 6 SpD / 5 Spe
+EVs: 50 HP / 50 SpA
+Ability: Sturdy
+Modest Nature
+- Discharge
+- Flash Cannon
+- Tri Attack
+- Magnet Rise
+
+Raichu
+Level: 39
+IVs: 7 HP / 18 Atk / 5 Def / 4 SpA / 6 SpD / 20 Spe
+EVs: 40 Atk / 40 Spe
+Ability: Lightning Rod
+Timid Nature
+- Thunderbolt
+- Thunder Punch
 - Quick Attack
-- Confuse Ray
+- Iron Tail
 
 === TRAINER_DARIUS ===
 Name: DARIUS
