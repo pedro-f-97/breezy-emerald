@@ -95,8 +95,8 @@
 #define FLAG_HIDE_ROUTE_119_STALL_BATTLE    0x3F // Breezy Emerald: Snorlax and Blissey battle blocking Route 119 until Winona is beaten (was FLAG_UNUSED_0x03F)
 #define FLAG_HIDE_ROUTE_120_BRIDGE_COUPLE    0x40 // Breezy Emerald: couple blocked by the invisible Kecleon on the Route 120 bridge (was FLAG_UNUSED_0x040)
 #define FLAG_HIDE_MAUVILLE_CITY_GYM_GUARD    0x41 // Breezy Emerald: guard blocking the Mauville Gym door until Team Magma is beaten in New Mauville (was FLAG_UNUSED_0x041)
-#define FLAG_UNUSED_0x042    0x42 // Unused Flag
-#define FLAG_UNUSED_0x043    0x43 // Unused Flag
+#define FLAG_HIDE_NEW_MAUVILLE_MAGMA    0x42 // Breezy Emerald: Team Magma in New Mauville until the Admin candidate is beaten (was FLAG_UNUSED_0x042)
+#define FLAG_HIDE_NEW_MAUVILLE_WATTSON    0x43 // Breezy Emerald: Wattson beside the Admin candidate in New Mauville (was FLAG_UNUSED_0x043)
 #define FLAG_UNUSED_0x044    0x44 // Unused Flag
 #define FLAG_UNUSED_0x045    0x45 // Unused Flag
 #define FLAG_UNUSED_0x046    0x46 // Unused Flag

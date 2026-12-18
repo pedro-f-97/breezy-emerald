@@ -163,3 +163,4 @@ In story order:
 | Route 119 | Wally, required, five Pokémon | 37–39 |
 | Route 119 | Seventeen route trainers, north (Fortree City) to south | 35–38 |
 | Route 118 | Seven route trainers, west (Mauville) to east | 36–38 |
+| New Mauville | Four Team Magma Grunts, then an Admin candidate with four Pokémon | 38–40, 43–45 |

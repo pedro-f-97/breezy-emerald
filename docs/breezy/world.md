@@ -73,8 +73,10 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
     Fortree City.
 14. Fortree City: Steven's Devon Scope, the Gym (Winona), then Scott's Battle
     Arena challenge; Route 119 south, with Wally's required battle.
+15. Route 118 and Mauville City: Team Magma holds New Mauville and the
+    Gym stays closed until it is beaten.
 
-The areas after Route 119 (Mauville City and beyond) are not reworked yet.
+The areas after Mauville City are not reworked yet.
 The way south by sea is closed by the Route 104 blockade and the Route 103
 Psyducks.
 
@@ -353,6 +355,19 @@ Psyducks.
   and a couple stuck behind it blocks the bridge, the only way south. Nothing
   removes them yet.
 
+## Mauville City and New Mauville
+
+- Team Magma has taken New Mauville, looking for more about the Red Orb
+  that powered it. A guard blocks the Gym door until the event is over, and
+  several townspeople comment on it.
+- There is no Basement Key: the door is open. A Grunt guards the entrance,
+  more Grunts stand inside along the puzzle's route, and an Admin
+  candidate (a Grunt chosen by the leader, who must prove herself) waits
+  by the generator with Wattson, whom she beat.
+- After she is beaten the player learns the Red Orb is already at Mt.
+  Chimney, and Team Magma leaves. Wattson gives TM Thunderbolt, switches the
+  generator off and returns to his Gym.
+
 ## Other Changes
 
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City. After
@@ -361,8 +376,8 @@ Psyducks.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: Rydel gives a single BIKE with two modes whatever the
   answer. There is no Game Corner and no Coin Case; the gray house in the
-  west of the city is the New Mauville entrance (the Basement Key still
-  opens the inner door), and Route 110 has no entrance.
+  west of the city is the New Mauville entrance, and Route 110 has no
+  entrance. Wally, his uncle and Scott no longer appear in the city.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
   of a tent).
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a

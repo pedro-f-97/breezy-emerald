@@ -140,14 +140,6 @@ NewMauville_Inside_EventScript_SetBarrierStateGreenButton::
 	setmetatile 30, 38, METATILE_BikeShop_Button_Blue, FALSE
 	return
 
-NewMauville_Inside_EventScript_RedButton::
-	lockall
-	msgbox NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped, MSGBOX_DEFAULT
-	call NewMauville_Inside_EventScript_SetGeneratorOffMetatiles
-	setvar VAR_NEW_MAUVILLE_STATE, 2
-	releaseall
-	end
-
 NewMauville_Inside_EventScript_SetGeneratorOffMetatiles::
 	setmetatile 33, 6, METATILE_BikeShop_Button_Pressed, FALSE
 	setmetatile 32, 2, METATILE_BikeShop_Generator_Off_Tile0, TRUE
@@ -254,10 +246,145 @@ NewMauville_Inside_Text_GeneratorRadiatingHeat:
 NewMauville_Inside_Text_GeneratorQuietedDown:
 	.string "The generator quieted down.$"
 
-NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
-	.string "{PLAYER} stepped on the switch.\p"
-	.string "Click…\p"
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "The generator appears to have\n"
-	.string "stopped…$"
+NewMauville_Inside_EventScript_Grunt2::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_2, NewMauville_Inside_Text_Grunt2Intro, NewMauville_Inside_Text_Grunt2Defeat
+	msgbox NewMauville_Inside_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_Grunt3::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_3, NewMauville_Inside_Text_Grunt3Intro, NewMauville_Inside_Text_Grunt3Defeat
+	msgbox NewMauville_Inside_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_Grunt4::
+	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_4, NewMauville_Inside_Text_Grunt4Intro, NewMauville_Inside_Text_Grunt4Defeat
+	msgbox NewMauville_Inside_Text_Grunt4PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+NewMauville_Inside_EventScript_AdminCandidate::
+	trainerbattle_single TRAINER_ADMIN_CANDIDATE_NEW_MAUVILLE, NewMauville_Inside_Text_AdminCandidateIntro, NewMauville_Inside_Text_AdminCandidateDefeat, NewMauville_Inside_EventScript_AdminCandidateDefeated
+	end
+
+NewMauville_Inside_EventScript_AdminCandidateDefeated::
+	msgbox NewMauville_Inside_Text_AdminCandidateAfterDefeat, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_NEW_MAUVILLE_MAGMA
+	removeobject LOCALID_NEW_MAUVILLE_ADMIN_CANDIDATE
+	removeobject LOCALID_NEW_MAUVILLE_GRUNT_2
+	removeobject LOCALID_NEW_MAUVILLE_GRUNT_3
+	removeobject LOCALID_NEW_MAUVILLE_GRUNT_4
+	fadescreen FADE_FROM_BLACK
+	applymovement LOCALID_NEW_MAUVILLE_WATTSON, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox NewMauville_Inside_Text_WattsonThanksTakeTM, MSGBOX_DEFAULT
+	goto NewMauville_Inside_EventScript_WattsonGiveTM
+	end
+
+NewMauville_Inside_EventScript_Wattson::
+	lock
+	faceplayer
+	goto NewMauville_Inside_EventScript_WattsonGiveTM
+	end
+
+NewMauville_Inside_EventScript_WattsonGiveTM::
+	goto_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, NewMauville_Inside_EventScript_WattsonLeaves
+	giveitem ITEM_TM_THUNDERBOLT
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
+	goto NewMauville_Inside_EventScript_WattsonLeaves
+	end
+
+NewMauville_Inside_EventScript_WattsonLeaves::
+	msgbox NewMauville_Inside_Text_WattsonShutsDownGenerator, MSGBOX_DEFAULT
+	closemessage
+	call NewMauville_Inside_EventScript_SetGeneratorOffMetatiles
+	playse SE_PIN
+	setvar VAR_NEW_MAUVILLE_STATE, 2
+	setflag FLAG_HIDE_MAUVILLE_CITY_GYM_GUARD
+	setflag FLAG_HIDE_NEW_MAUVILLE_WATTSON
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_NEW_MAUVILLE_WATTSON
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+NewMauville_Inside_Text_Grunt2Intro:
+	.string "Hey! This place is off limits!\p"
+	.string "We're searching the whole sector for\n"
+	.string "anything on the RED ORB, and we\l"
+	.string "won't be interrupted!$"
+
+NewMauville_Inside_Text_Grunt2Defeat:
+	.string "Ow! That hurt!$"
+
+NewMauville_Inside_Text_Grunt2PostBattle:
+	.string "The boss already has the RED ORB,\n"
+	.string "but there might be more to learn\l"
+	.string "from this old machinery.$"
+
+NewMauville_Inside_Text_Grunt3Intro:
+	.string "These machines ran on the RED ORB's\n"
+	.string "power for years.\p"
+	.string "There has to be a record of how\n"
+	.string "somewhere. Don't distract me!$"
+
+NewMauville_Inside_Text_Grunt3Defeat:
+	.string "Argh! I lost my place in the notes!$"
+
+NewMauville_Inside_Text_Grunt3PostBattle:
+	.string "The deeper you go, the hotter it\n"
+	.string "gets. That generator is no joke.$"
+
+NewMauville_Inside_Text_Grunt4Intro:
+	.string "That old man WATTSON was tough,\n"
+	.string "but ELECTRIC POKéMON are nothing\l"
+	.string "against our GROUND types.\p"
+	.string "You're going down the same way!$"
+
+NewMauville_Inside_Text_Grunt4Defeat:
+	.string "No way! A GROUND type should have\n"
+	.string "won that!$"
+
+NewMauville_Inside_Text_Grunt4PostBattle:
+	.string "SIENNA is waiting by the generator.\n"
+	.string "She wants to be an ADMIN, so she's\l"
+	.string "in a really bad mood.$"
+
+NewMauville_Inside_Text_AdminCandidateIntro:
+	.string "So you're the kid who keeps getting\n"
+	.string "in TEAM MAGMA's way.\p"
+	.string "I'm SIENNA. Our leader picked me as a\n"
+	.string "candidate for ADMIN, and I have to\l"
+	.string "prove I deserve it.\p"
+	.string "WATTSON? I beat him easily. GROUND\n"
+	.string "always wins against ELECTRIC.\p"
+	.string "You're my next proof!$"
+
+NewMauville_Inside_Text_AdminCandidateDefeat:
+	.string "No… I lost?!$"
+
+NewMauville_Inside_Text_AdminCandidateAfterDefeat:
+	.string "Hmph… Fine, you win.\p"
+	.string "Are you here for the RED ORB? Too\n"
+	.string "late. Our leader already took it to\l"
+	.string "MT. CHIMNEY.\p"
+	.string "We only stayed to see if this place\n"
+	.string "had more clues about it. It doesn't.\p"
+	.string "TEAM MAGMA, we're pulling out!$"
+
+NewMauville_Inside_Text_WattsonThanksTakeTM:
+	.string "WATTSON: Wahahahaha!\p"
+	.string "{PLAYER}{KUN}, you saved the day!\n"
+	.string "Their GROUND POKéMON were too\l"
+	.string "much for my ELECTRIC team.\p"
+	.string "I won't forget this. Take this TM\n"
+	.string "with THUNDERBOLT as my thanks!$"
+
+NewMauville_Inside_Text_WattsonShutsDownGenerator:
+	.string "WATTSON: I'll switch off the\n"
+	.string "generator myself. It's been running\l"
+	.string "far too hot.\p"
+	.string "The GYM is open again. Come and\n"
+	.string "challenge me, {PLAYER}{KUN}!\p"
+	.string "Wahahahaha!$"

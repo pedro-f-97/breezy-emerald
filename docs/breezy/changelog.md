@@ -82,7 +82,9 @@ a new one. Details live in the other documents; history lives in git.
 - Many routes and towns redrawn with new items; Rustboro Gym is a single
   corridor.
 - Mauville City has no Game Corner: New Mauville is entered through a gray
-  house in town instead of from Route 110.
+  house in town instead of from Route 110. Team Magma holds New Mauville
+  and the Gym stays closed until they are beaten; Wattson gives TM
+  Thunderbolt afterwards.
 - Night lighting, Match Call from the start, visible hidden items; Secret
   Bases removed.
 

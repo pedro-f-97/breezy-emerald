@@ -532,16 +532,16 @@
 #define TRAINER_GRETA_FORTREE               525 // Breezy Emerald: reuses the unused TRAINER_BRENDAN_ROUTE_119_TREECKO entry
 #define TRAINER_BRENDAN_ROUTE_103_TORCHIC   526
 #define TRAINER_BRENDAN_ROUTE_111_TORCHIC   527
-#define TRAINER_BRENDAN_ROUTE_119_TORCHIC   528
+#define TRAINER_GRUNT_NEW_MAUVILLE_2   528
 #define TRAINER_MAY_ROUTE_103_MUDKIP        529
 #define TRAINER_MAY_ROUTE_111_MUDKIP        530
-#define TRAINER_MAY_ROUTE_119_MUDKIP        531
+#define TRAINER_GRUNT_NEW_MAUVILLE_3        531
 #define TRAINER_MAY_ROUTE_103_TREECKO       532
 #define TRAINER_MAY_ROUTE_111_TREECKO       533
-#define TRAINER_MAY_ROUTE_119_TREECKO       534
+#define TRAINER_GRUNT_NEW_MAUVILLE_4       534
 #define TRAINER_MAY_ROUTE_103_TORCHIC       535
 #define TRAINER_MAY_ROUTE_111_TORCHIC       536
-#define TRAINER_MAY_ROUTE_119_TORCHIC       537
+#define TRAINER_ADMIN_CANDIDATE_NEW_MAUVILLE 537
 #define TRAINER_ISAAC_1                     538
 #define TRAINER_DAVIS                       539
 #define TRAINER_MITCHELL                    540
@@ -660,7 +660,7 @@
 #define TRAINER_RILEY                       653
 #define TRAINER_FLINT                       654
 #define TRAINER_ASHLEY                      655
-#define TRAINER_WALLY_MAUVILLE              656
+#define TRAINER_GRUNT_NEW_MAUVILLE_1        656
 #define TRAINER_WALLY_VR_2                  657
 #define TRAINER_WALLY_VR_3                  658
 #define TRAINER_WALLY_VR_4                  659

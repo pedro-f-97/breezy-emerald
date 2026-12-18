@@ -11337,26 +11337,34 @@ Modest Nature
 - Rock Slide
 - Protect
 
-=== TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
-Name: BRENDAN
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
+=== TRAINER_GRUNT_NEW_MAUVILLE_2 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt F
+Gender: Female
+Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Assumptions / HP Aware
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Dugtrio
+Level: 38
+IVs: 4 HP / 12 Atk / 3 Def / 5 SpA / 4 SpD / 13 Spe
+Ability: Arena Trap
+Jolly Nature
+- Night Slash
+- Sucker Punch
+- Bulldoze
+- Sand Tomb
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Marshtomp
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Krookodile
+Level: 40
+IVs: 11 HP / 13 Atk / 5 Def / 4 SpA / 3 SpD / 12 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Dig
+- Foul Play
+- Scary Face
 
 === TRAINER_MAY_ROUTE_103_MUDKIP ===
 Name: MAY
@@ -11424,26 +11432,34 @@ Naive Nature
 - Quick Attack
 - Detect
 
-=== TRAINER_MAY_ROUTE_119_MUDKIP ===
-Name: MAY
-Class: Rival
-Pic: May
-Gender: Female
-Music: Female
+=== TRAINER_GRUNT_NEW_MAUVILLE_3 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Claydol
+Level: 39
+IVs: 12 HP / 3 Atk / 5 Def / 13 SpA / 11 SpD / 4 Spe
+Ability: Levitate
+Calm Nature
+- Extrasensory
+- Earth Power
+- Rock Tomb
+- Rapid Spin
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Grovyle
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Camerupt
+Level: 39
+IVs: 13 HP / 4 Atk / 5 Def / 12 SpA / 3 SpD / 4 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_MAY_ROUTE_103_TREECKO ===
 Name: MAY
@@ -11511,26 +11527,34 @@ Hasty Nature
 - Aerial Ace
 - Quick Attack
 
-=== TRAINER_MAY_ROUTE_119_TREECKO ===
-Name: MAY
-Class: Rival
-Pic: May
+=== TRAINER_GRUNT_NEW_MAUVILLE_4 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt F
 Gender: Female
-Music: Female
+Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Assumptions / HP Aware
 
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Marowak
+Level: 38
+IVs: 5 HP / 13 Atk / 12 Def / 3 SpA / 4 SpD / 4 Spe
+Ability: Rock Head
+Adamant Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Headbutt
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Combusken
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Hippowdon
+Level: 40
+IVs: 14 HP / 11 Atk / 13 Def / 3 SpA / 4 SpD / 2 Spe
+Ability: Sand Force
+Impish Nature
+- Crunch
+- Dig
+- Yawn
+- Ice Fang
 
 === TRAINER_MAY_ROUTE_103_TORCHIC ===
 Name: MAY
@@ -11598,26 +11622,58 @@ Modest Nature
 - Rock Slide
 - Protect
 
-=== TRAINER_MAY_ROUTE_119_TORCHIC ===
-Name: MAY
-Class: Rival
-Pic: May
+=== TRAINER_ADMIN_CANDIDATE_NEW_MAUVILLE ===
+Name: SIENNA
+Class: Team Magma
+Pic: Magma Grunt F
 Gender: Female
-Music: Female
+Music: Magma
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Golurk
+Level: 43
+IVs: 10 HP / 21 Atk / 9 Def / 3 SpA / 8 SpD / 9 Spe
+EVs: 80 HP / 60 Atk
+Ability: Iron Fist
+Adamant Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Iron Defense
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Torkoal
+Level: 43
+IVs: 18 HP / 4 Atk / 20 Def / 21 SpA / 9 SpD / 3 Spe
+EVs: 70 HP / 60 SpA
+Ability: Drought
+Quiet Nature
+- Flamethrower
+- Lava Plume
+- Clear Smog
+- Iron Defense
 
-Marshtomp
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Mamoswine
+Level: 44
+IVs: 20 HP / 21 Atk / 9 Def / 4 SpA / 8 SpD / 10 Spe
+EVs: 60 Atk / 50 Spe
+Ability: Thick Fat
+Adamant Nature
+- Ancient Power
+- Ice Shard
+- Ice Fang
+- Take Down
+
+Flygon @ Sitrus Berry
+Level: 45
+IVs: 9 HP / 21 Atk / 10 Def / 8 SpA / 9 SpD / 22 Spe
+EVs: 90 Atk / 80 Spe
+Ability: Levitate
+Jolly Nature
+- Earthquake
+- Dragon Claw
+- Dragon Dance
+- Dragon Tail
 
 === TRAINER_ISAAC_1 ===
 Name: ISAAC
@@ -14372,18 +14428,34 @@ Timid Nature
 - Nuzzle
 - Double Team
 
-=== TRAINER_WALLY_MAUVILLE ===
-Name: WALLY
-Class: Rival
-Pic: Wally
+=== TRAINER_GRUNT_NEW_MAUVILLE_1 ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt M
 Gender: Male
-Music: Male
+Music: Magma
 Double Battle: No
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
+AI: Basic Trainer / Assumptions / HP Aware
 
-Ralts
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Golem
+Level: 38
+IVs: 12 HP / 13 Atk / 11 Def / 4 SpA / 5 SpD / 3 Spe
+Ability: Sturdy
+Adamant Nature
+- Rock Blast
+- Bulldoze
+- Heavy Slam
+- Stealth Rock
+
+Sandslash
+Level: 39
+IVs: 5 HP / 11 Atk / 4 Def / 3 SpA / 13 SpD / 12 Spe
+Ability: Sand Veil
+Jolly Nature
+- Crush Claw
+- Slash
+- Bulldoze
+- Sand Tomb
 
 === TRAINER_WALLY_VR_2 ===
 Name: WALLY

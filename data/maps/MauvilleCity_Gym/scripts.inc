@@ -93,9 +93,8 @@ MauvilleCity_Gym_EventScript_WattsonDefeated::
 	setflag FLAG_DEFEATED_MAUVILLE_GYM
 	setflag FLAG_BADGE03_GET
 	@ Breezy Emerald: the Petalburg Gym no longer counts badges (it opens when Norman returns)
-	@ Breezy Emerald: Wattson moves to the city after his own Gym (was after the Balance Badge)
-	setflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
-	clearflag FLAG_HIDE_MAUVILLE_CITY_WATTSON
+	@ Breezy Emerald: Wattson stays in his Gym; the New Mauville event happens before it
+	setflag FLAG_WATTSON_REMATCH_AVAILABLE
 	setvar VAR_0x8008, 3
 	call Common_EventScript_SetGymTrainers
 	special MauvilleGymDeactivatePuzzle
