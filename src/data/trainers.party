@@ -693,17 +693,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Roselia
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Roserade @ Rawst Berry
+Level: 37
+IVs: 4 HP / 3 Atk / 5 Def / 12 SpA / 10 SpD / 11 Spe
+Ability: Technician
+Modest Nature
+- Giga Drain
+- Magical Leaf
+- Toxic Spikes
+- Leech Seed
 
-Shroomish
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom
+Level: 36
+IVs: 10 HP / 12 Atk / 4 Def / 3 SpA / 5 SpD / 4 Spe
+Ability: Technician
+Adamant Nature
+- Mach Punch
+- Spore
+- Force Palm
+- Headbutt
 
-Roselia
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Victreebel
+Level: 37
+IVs: 4 HP / 5 Atk / 3 Def / 12 SpA / 5 SpD / 10 Spe
+Ability: Chlorophyll
+Modest Nature
+- Razor Leaf
+- Sleep Powder
+- Gastro Acid
+- Sweet Scent
 
 === TRAINER_FELIX ===
 Name: FELIX
@@ -3978,13 +3996,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Magneton
+Level: 36
+IVs: 11 HP / 3 Atk / 5 Def / 12 SpA / 4 SpD / 5 Spe
+Ability: Sturdy
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunder Wave
+- Electro Ball
 
-Whismur
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Loudred
+Level: 36
+IVs: 12 HP / 11 Atk / 4 Def / 3 SpA / 5 SpD / 4 Spe
+Ability: Scrappy
+Adamant Nature
+- Bite
+- Stomp
+- Echoed Voice
+- Supersonic
+
+Raichu @ Oran Berry
+Level: 37
+IVs: 4 HP / 5 Atk / 3 Def / 12 SpA / 5 SpD / 11 Spe
+Ability: Lightning Rod
+Timid Nature
+- Thunderbolt
+- Nasty Plot
+- Quick Attack
+- Iron Tail
 
 === TRAINER_DALTON_2 ===
 Name: DALTON
@@ -7597,13 +7637,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Basculin @ Chesto Berry
+Level: 38
+IVs: 6 HP / 15 Atk / 5 Def / 4 SpA / 6 SpD / 14 Spe
+Ability: Adaptability
+Adamant Nature
+- Aqua Jet
+- Crunch
+- Headbutt
+- Soak
 
-Carvanha
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whiscash
+Level: 38
+IVs: 15 HP / 5 Atk / 6 Def / 14 SpA / 5 SpD / 6 Spe
+Ability: Hydration
+Relaxed Nature
+- Muddy Water
+- Zen Headbutt
+- Aqua Tail
+- Amnesia
 
 === TRAINER_WADE ===
 Name: WADE
@@ -7614,9 +7666,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt @ Oran Berry
+Level: 37
+IVs: 6 HP / 15 Atk / 5 Def / 4 SpA / 6 SpD / 14 Spe
+Ability: Adaptability
+Adamant Nature
+- Night Slash
+- Knock Off
+- Razor Shell
+- Bubble Beam
+
+Golduck
+Level: 37
+IVs: 14 HP / 5 Atk / 6 Def / 15 SpA / 5 SpD / 13 Spe
+Ability: Cloud Nine
+Modest Nature
+- Water Pulse
+- Zen Headbutt
+- Aqua Tail
+- Disable
 
 === TRAINER_CARTER ===
 Name: CARTER
@@ -8460,9 +8528,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Aspear Berry
+Level: 38
+IVs: 14 HP / 5 Atk / 6 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Keen Eye
+Modest Nature
+- Water Pulse
+- Air Slash
+- Tailwind
+- Protect
+
+Fearow
+Level: 38
+IVs: 5 HP / 15 Atk / 4 Def / 5 SpA / 6 SpD / 14 Spe
+Ability: Keen Eye
+Adamant Nature
+- Drill Run
+- Aerial Ace
+- Pluck
+- Roost
 
 === TRAINER_HUGH ===
 Name: HUGH
@@ -8686,13 +8770,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swellow @ Oran Berry
+Level: 37
+IVs: 5 HP / 14 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Quick Attack
+- Pluck
+- Agility
 
-Swellow
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Noctowl
+Level: 37
+IVs: 15 HP / 5 Atk / 6 Def / 14 SpA / 6 SpD / 5 Spe
+Ability: Tinted Lens
+Modest Nature
+- Air Slash
+- Extrasensory
+- Reflect
+- Echoed Voice
 
 === TRAINER_ROBERT_2 ===
 Name: ROBERT
@@ -15655,17 +15751,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Linoone @ Oran Berry
+Level: 36
+IVs: 4 HP / 12 Atk / 4 Def / 3 SpA / 5 SpD / 11 Spe
+Ability: Quick Feet
+Jolly Nature
+- Slash
+- Fury Swipes
+- Headbutt
+- Sand Attack
 
-Aron
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Electrike
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Manectric @ Cheri Berry
+Level: 37
+IVs: 5 HP / 3 Atk / 4 Def / 11 SpA / 4 SpD / 12 Spe
+Ability: Static
+Timid Nature
+- Discharge
+- Thunder Fang
+- Fire Fang
+- Quick Attack
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_1 ===
 Name: GRUNT

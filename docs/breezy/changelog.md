@@ -45,7 +45,7 @@ a new one. Details live in the other documents; history lives in git.
 
 ## Trainers
 
-- Route trainers reworked from Route 102 to Route 119, the Desert and the
+- Route trainers reworked from Route 102 to Route 119 and Route 118, the Desert and the
   Rocky Canyon, with new teams, movesets and abilities; new trainers in
   several areas, including Team Magma in Meteor Falls.
 - New teams and higher levels for Roxanne, Norman (second Gym, seven required
