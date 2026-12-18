@@ -2267,64 +2267,64 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ILLUMISE"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_COTTONEE"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_VOLBEAT"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_PETILIL"
               },
               {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_BUDEW"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PACHIRISU"
               },
               {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_BUDEW"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DEDENNE"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_MARILL"
-              },
-              {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_MARILL"
-              },
-              {
-                "min_level": 13,
-                "max_level": 13,
+                "min_level": 34,
+                "max_level": 34,
                 "species": "SPECIES_ROSELIA"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_BUDEW"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_SUNFLORA"
               },
               {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_ILLUMISE"
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_SUNFLORA"
               },
               {
-                "min_level": 14,
-                "max_level": 14,
-                "species": "SPECIES_VOLBEAT"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_PIKACHU"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_MARILL"
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_ROSELIA"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_MARILL"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_FLOETTE"
+              },
+              {
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROSERADE"
+              },
+              {
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_FLORGES"
               }
             ]
           },
