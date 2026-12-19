@@ -4705,13 +4705,45 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Dustox
-Level: 16
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
 Beautifly
-Level: 16
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Swarm
+Modest Nature
+- Bug Buzz
+- Giga Drain
+- Air Cutter
+- Stun Spore
+
+Dustox
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 14 SpD / 6 Spe
+Ability: Shield Dust
+Calm Nature
+- Bug Buzz
+- Psybeam
+- Toxic
+- Light Screen
+
+Galvantula @ Cheri Berry
+Level: 37
+IVs: 6 HP / 14 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
+Ability: Compound Eyes
+Jolly Nature
+- Electro Ball
+- Sticky Web
+- Sucker Punch
+- Thunder Wave
+
+Pinsir
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Hyper Cutter
+Adamant Nature
+- X-Scissor
+- Strength
+- Vital Throw
+- Double Hit
 
 === TRAINER_JEFFREY_2 ===
 Name: JEFFREY
@@ -6340,20 +6372,25 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+Pikachu
+Level: 35
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 15 Spe
+Ability: Static
+Timid Nature
+- Discharge
+- Quick Attack
+- Iron Tail
+- Thunder Wave
 
-Makuhita
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+Floette
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 15 SpD / 6 Spe
+Ability: Flower Veil
+Calm Nature
+- Petal Blizzard
+- Fairy Wind
+- Wish
+- Safeguard
 
 === TRAINER_ANNA_AND_MEG_2 ===
 Name: ANNA & MEG
@@ -8124,9 +8161,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dodrio
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Early Bird
+Jolly Nature
+- Tri Attack
+- Pluck
+- Agility
+- Double Hit
+
+Electabuzz
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Static
+Timid Nature
+- Discharge
+- Thunder Punch
+- Quick Attack
+- Thunder Wave
 
 === TRAINER_DYLAN_2 ===
 Name: DYLAN
@@ -8189,9 +8242,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swanna
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Hydration
+Modest Nature
+- Air Slash
+- Water Pulse
+- Roost
+- Rain Dance
+
+Masquerain
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 14 SpD / 6 Spe
+Ability: Intimidate
+Modest Nature
+- Air Slash
+- Air Cutter
+- Stun Spore
+- Soak
+
+Seaking
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Swift Swim
+Adamant Nature
+- Waterfall
+- Horn Attack
+- Agility
+- Flail
 
 === TRAINER_MARIA_2 ===
 Name: MARIA
@@ -11778,29 +11857,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Whismur
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pachirisu
+Level: 35
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 15 Spe
+Ability: Volt Absorb
+Timid Nature
+- Electro Ball
+- Thunder Wave
+- Swift
+- Charm
 
-Zigzagoon
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dedenne
+Level: 36
+IVs: 14 HP / 5 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
+Ability: Cheek Pouch
+Timid Nature
+- Parabolic Charge
+- Volt Switch
+- Charm
+- Nuzzle
 
-Aron
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Poochyena
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Taillow
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Makuhita
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azumarill @ Oran Berry
+Level: 37
+IVs: 14 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Thick Fat
+Adamant Nature
+- Aqua Tail
+- Play Rough
+- Aqua Ring
+- Bounce
 
 === TRAINER_DAVIS ===
 Name: DAVIS
@@ -11981,29 +12066,45 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whimsicott @ Oran Berry
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Infiltrator
+Timid Nature
+- Moonblast
+- Giga Drain
+- Cotton Spore
+- Tailwind
 
-Shroomish
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Marill
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lilligant
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Own Tempo
+Modest Nature
+- Giga Drain
+- Sleep Powder
+- Quiver Dance
+- Magical Leaf
 
 Roselia
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 35
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Natural Cure
+Calm Nature
+- Giga Drain
+- Toxic Spikes
+- Synthesis
+- Stun Spore
 
-Skitty
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Goldeen
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sunflora
+Level: 36
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Solar Beam
+- Growth
+- Leech Seed
 
 === TRAINER_HALLE ===
 Name: HALLE
@@ -16734,9 +16835,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Electrode
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 15 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Self-Destruct
+
+Magneton
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 14 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Flash Cannon
+- Electro Ball
+- Screech
+- Magnet Rise
+
+Klink
+Level: 35
+IVs: 6 HP / 15 Atk / 14 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Clear Body
+Adamant Nature
+- Gear Grind
+- Discharge
+- Charge Beam
+- Metal Sound
 
 === TRAINER_BRANDI ===
 Name: BRANDI
@@ -16747,9 +16874,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Ralts
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gardevoir @ Sitrus Berry
+Level: 37
+IVs: 10 HP / 6 Atk / 5 Def / 18 SpA / 6 SpD / 17 Spe
+Ability: Synchronize
+Modest Nature
+- Psychic
+- Calm Mind
+- Dazzling Gleam
+- Mystical Fire
+
+Gallade
+Level: 37
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Justified
+Adamant Nature
+- Swords Dance
+- Sacred Sword
+- Leaf Blade
+- Psychic
 
 === TRAINER_AISHA ===
 Name: AISHA
@@ -16760,9 +16903,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Medicham
+Level: 37
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Telepathy
+Adamant Nature
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Thunder Punch
+
+Toxicroak
+Level: 37
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Anticipation
+Adamant Nature
+- Poison Jab
+- Sucker Punch
+- Low Kick
+- Swagger
 
 === TRAINER_MAKAYLA ===
 Name: MAKAYLA

@@ -10,7 +10,7 @@ Route117_EventScript_LittleBoy::
 	end
 
 Route117_EventScript_Girl::
-	msgbox Route117_Text_DayCarePokemonHadNewMove, MSGBOX_NPC
+	msgbox Route117_Text_PleasantRoute, MSGBOX_NPC
 	end
 
 Route117_EventScript_RouteSignVerdanturf::
@@ -163,11 +163,11 @@ Route117_EventScript_Aisha::
 	msgbox Route117_Text_AishaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route117_Text_DayCarePokemonHadNewMove:
-	.string "I left my POKéMON at the DAY CARE.\p"
-	.string "When I got it back, it had a new move\n"
-	.string "that I didn't teach it.\l"
-	.string "I was really, really surprised.$"
+Route117_Text_PleasantRoute:
+	.string "This route is covered in flowers.\p"
+	.string "The air smells wonderful, and the\n"
+	.string "breeze is so pleasant.\l"
+	.string "I could spend the whole day here!$"
 
 Route117_Text_ArentTheseFlowersPretty:
 	.string "What do you think?\n"
