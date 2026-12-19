@@ -23,8 +23,8 @@ ground items, gifts and shop stock, are shown in the world viewer.
   recommended them talk about held items instead.
 - **Poké Marts**: the city Marts share one common stock that unlocks with the
   number of badges, plus each city's own special items. The badge requirement
-  also applies in Lilycove Department Store 2F, the Battle Frontier Mart and
-  Trainer Hill. Honey is sold in Petalburg, Rustboro and Fortree.
+  also applies in Lilycove Department Store 2F, the Battle Frontier Mart.
+  Honey is sold in Petalburg, Rustboro and Fortree.
 - **Move Tutors** charge ¥250 per move and can teach any number of times.
 - **TM tutors** in the Pokémon Centers of Rustboro, Mauville, Dewford and
   Sootopolis (`moves.md`). They stand behind a counter on the west side and
@@ -290,6 +290,10 @@ Psyducks.
   were replaced by paths and steps). The former desert area is open ground
   with tall grass and a pond. The north and south parts are connected only
   through the Desert.
+- Route 111 has no Trainer Hill. In its mountain area, reached with Rock Climb,
+  the upper level holds the Plume Fossil and seven Rock Smash rocks stand on
+  both levels (none blocks the way). The route's Rock Smash rocks give the
+  Geodude line.
 - The Winstrate family's reward is a Choice Scarf instead of a Macho Brace.
 - The rival's required battle comes before the Desert, on the way to its north
   entrance; the rival gives the Go-Goggles after a win, and the scene repeats

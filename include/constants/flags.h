@@ -1255,7 +1255,7 @@
 #define FLAG_ITEM_DESERT_CANYON_ETHER                               0x4A7 // Breezy Emerald
 #define FLAG_ITEM_DESERT_CANYON_REVIVE_1                            0x4A8 // Breezy Emerald
 #define FLAG_ITEM_DESERT_CANYON_REVIVE_2                            0x4A9 // Breezy Emerald
-#define FLAG_UNUSED_0x4AA                                           0x4AA // Unused Flag
+#define FLAG_ITEM_ROUTE_111_PLUME_FOSSIL                            0x4AA // Breezy Emerald
 #define FLAG_UNUSED_0x4AB                                           0x4AB // Unused Flag
 #define FLAG_UNUSED_0x4AC                                           0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD                                           0x4AD // Unused Flag

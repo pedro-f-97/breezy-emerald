@@ -33,8 +33,8 @@ a new one. Details live in the other documents; history lives in git.
   river, not on special tiles.
 - Fossils without a choice: Dome Fossil (Kabuto) in Deep Petalburg Woods,
   Skull Fossil (Cranidos) from Steven, the Jaw Fossil (Tyrunt) in a hidden
-  corner of the Desert Passage, and the Root and Claw Fossils each in its own
-  place.
+  corner of the Desert Passage, the Plume Fossil (Archen) in the mountains of
+  Route 111, and the Root and Claw Fossils each in its own place.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
