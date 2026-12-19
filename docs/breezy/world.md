@@ -378,6 +378,7 @@ Psyducks.
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City. After
   Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's badge line
   names Rock Climb.
+- **Verdanturf Town**: has no Battle Tent.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: There is no Game Corner and no Coin Case; the gray house
   in the west of the city is the New Mauville entrance, and Route 110 has no
