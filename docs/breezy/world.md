@@ -277,6 +277,8 @@ Psyducks.
 - Fallarbor Town has no Battle Tent; a cave entrance in its place leads to the
   Desert Underpass, open from the start. The Move Reminder charges ¥500 per
   move.
+- Rydel's bike shop is in Fallarbor Town instead of Mauville City; he gives
+  a single BIKE with two modes whatever the answer.
 - Desert Underpass: the Claw Fossil is there from the start. The Fossil
   Maniac's tunnel on Route 114 no longer leads to it (the dug end is a rock
   wall) and his cave-in line is removed.
@@ -374,9 +376,8 @@ Psyducks.
   Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's badge line
   names Rock Climb.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
-- **Mauville City**: Rydel gives a single BIKE with two modes whatever the
-  answer. There is no Game Corner and no Coin Case; the gray house in the
-  west of the city is the New Mauville entrance, and Route 110 has no
+- **Mauville City**: There is no Game Corner and no Coin Case; the gray house
+  in the west of the city is the New Mauville entrance, and Route 110 has no
   entrance. Wally, his uncle and Scott no longer appear in the city.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
   of a tent).
