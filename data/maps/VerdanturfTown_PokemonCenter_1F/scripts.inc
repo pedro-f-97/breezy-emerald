@@ -21,7 +21,7 @@ VerdanturfTown_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
-	msgbox VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent, MSGBOX_NPC
+	msgbox VerdanturfTown_PokemonCenter_1F_Text_VisitForCleanAir, MSGBOX_NPC
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
@@ -32,11 +32,11 @@ VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
 	.string "in their battling POKéMON can win\l"
 	.string "through to the very end.$"
 
-VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
+VerdanturfTown_PokemonCenter_1F_Text_VisitForCleanAir:
 	.string "The reason why anyone would visit\n"
 	.string "VERDANTURF…\p"
-	.string "It's the BATTLE TENT. It goes without\n"
-	.string "saying.\p"
+	.string "It's the clean air and the quiet.\n"
+	.string "It goes without saying.\p"
 	.string "Or is there somebody here that you\n"
 	.string "came to see?$"
 

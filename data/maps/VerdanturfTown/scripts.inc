@@ -29,7 +29,7 @@ VerdanturfTown_EventScript_Man::
 	end
 
 VerdanturfTown_EventScript_Camper::
-	msgbox VerdanturfTown_Text_MakeBattleTentDebut, MSGBOX_NPC
+	msgbox VerdanturfTown_Text_LookingForNextTrainer, MSGBOX_NPC
 	end
 
 VerdanturfTown_EventScript_Boy::
@@ -84,11 +84,11 @@ VerdanturfTown_Text_AirCleanHere:
 	.string "Living here should do wonders for even\l"
 	.string "frail and sickly people.$"
 
-VerdanturfTown_Text_MakeBattleTentDebut:
+VerdanturfTown_Text_LookingForNextTrainer:
 	.string "My POKéMON and I, we've been riding\n"
 	.string "a hot winning streak.\p"
-	.string "So I decided to make my BATTLE TENT\n"
-	.string "debut in this town.$"
+	.string "So I came to this town looking for\n"
+	.string "the next TRAINER to take on.$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
 	.string "Did you see the cave next to the\n"
