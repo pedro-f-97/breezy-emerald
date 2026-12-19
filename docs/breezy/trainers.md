@@ -153,7 +153,6 @@ In story order:
 | Route 114 | South trainers, then the centre and north | 26–27, 26–28 |
 | Route 113 | Ten route trainers | 27–29 |
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
-| Route 111 (grass south of the desert) | Two route trainers | 29–30 |
 | Route 112 (north) | Kindler Bryant, Aroma Lady Shayla | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
@@ -166,4 +165,7 @@ In story order:
 | Route 117 | Nine route trainers with two to four Pokémon each | 35–37 |
 | Rusturf Tunnel (Verdanturf side) | Hiker Mike, reached from Route 117 | 35–36 |
 | New Mauville | Four Team Magma Grunts, then an Admin candidate with four Pokémon | 38–40, 43–45 |
+| Route 111 (south, before Rock Smash) | Four route trainers and the Winstrate family (four in a row) | 36–37, 36–38 |
+| Route 111 (south, past Rock Smash) | Two route trainers | 44–45 |
+| Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |

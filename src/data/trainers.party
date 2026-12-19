@@ -1005,13 +1005,25 @@ Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Magneton
+Level: 44
+IVs: 15 HP / 5 Atk / 4 Def / 16 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunder Wave
+- Discharge
 
-Whismur
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Exploud
+Level: 44
+IVs: 15 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Howl
 
 === TRAINER_GABBY_AND_TY_2 ===
 Name: GABBY & TY
@@ -1022,13 +1034,25 @@ Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Magneton
+Level: 45
+IVs: 16 HP / 5 Atk / 4 Def / 17 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Exploud
+Level: 45
+IVs: 16 HP / 17 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
 
 === TRAINER_GABBY_AND_TY_3 ===
 Name: GABBY & TY
@@ -1040,12 +1064,34 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 30
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 46
+IVs: 17 HP / 5 Atk / 4 Def / 18 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 30
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Exploud
+Level: 46
+IVs: 17 HP / 18 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
+
+Electrode
+Level: 46
+IVs: 6 HP / 5 Atk / 4 Def / 17 SpA / 5 SpD / 18 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
 
 === TRAINER_GABBY_AND_TY_4 ===
 Name: GABBY & TY
@@ -1057,12 +1103,34 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 47
+IVs: 18 HP / 5 Atk / 4 Def / 19 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Exploud
+Level: 47
+IVs: 18 HP / 19 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
+
+Electrode
+Level: 47
+IVs: 6 HP / 5 Atk / 4 Def / 18 SpA / 5 SpD / 19 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
 
 === TRAINER_GABBY_AND_TY_5 ===
 Name: GABBY & TY
@@ -1074,12 +1142,44 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 48
+IVs: 19 HP / 5 Atk / 4 Def / 20 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Exploud
+Level: 48
+IVs: 19 HP / 20 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
+
+Electrode
+Level: 48
+IVs: 6 HP / 5 Atk / 4 Def / 19 SpA / 5 SpD / 20 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
+
+Electabuzz
+Level: 48
+IVs: 6 HP / 5 Atk / 4 Def / 20 SpA / 5 SpD / 19 Spe
+Ability: Static
+Timid Nature
+- Thunderbolt
+- Thunder Punch
+- Low Kick
+- Quick Attack
 
 === TRAINER_GABBY_AND_TY_6 ===
 Name: GABBY & TY
@@ -1091,20 +1191,44 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 39
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sonic Boom
-- Thunder Wave
-- Metal Sound
+Level: 49
+IVs: 20 HP / 5 Atk / 4 Def / 21 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
 - Thunderbolt
+- Screech
 
 Exploud
-Level: 39
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Astonish
+Level: 49
+IVs: 20 HP / 21 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
 - Stomp
-- Supersonic
 - Hyper Voice
+- Uproar
+
+Electrode
+Level: 49
+IVs: 6 HP / 5 Atk / 4 Def / 20 SpA / 5 SpD / 21 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
+
+Electabuzz
+Level: 49
+IVs: 6 HP / 5 Atk / 4 Def / 21 SpA / 5 SpD / 20 Spe
+Ability: Static
+Timid Nature
+- Thunderbolt
+- Thunder Punch
+- Low Kick
+- Quick Attack
 
 === TRAINER_LOLA_1 ===
 Name: LOLA
@@ -4492,25 +4616,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Blitzle
-Level: 29
-IVs: 5 HP / 9 Atk / 4 Def / 6 SpA / 3 SpD / 10 Spe
+Zebstrika
+Level: 44
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 16 Spe
 Ability: Motor Drive
 Hasty Nature
-- Spark
+- Discharge
 - Flame Charge
 - Stomp
-- Thunder Wave
+- Agility
 
 Sandslash
-Level: 30
-IVs: 7 HP / 10 Atk / 9 Def / 2 SpA / 5 SpD / 6 Spe
+Level: 45
+IVs: 6 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
 Ability: Sand Veil
 Adamant Nature
+- Slash
 - Crush Claw
-- Bulldoze
-- Fury Cutter
-- Defense Curl
+- Dig
+- Sand Tomb
 
 === TRAINER_ETHAN_2 ===
 Name: ETHAN
@@ -6497,13 +6621,25 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow @ Oran Berry
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Swellow
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Guts
+Jolly Nature
+- Brave Bird
+- Aerial Ace
+- Quick Attack
+- Agility
 
-Zigzagoon @ Oran Berry
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Linoone
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Quick Feet
+Jolly Nature
+- Slash
+- Headbutt
+- Hone Claws
+- Fury Swipes
 
 === TRAINER_MIGUEL_1 ===
 Name: MIGUEL
@@ -6636,9 +6772,25 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Roselia @ Oran Berry
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Roserade
+Level: 37
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Technician
+Modest Nature
+- Magical Leaf
+- Giga Drain
+- Toxic Spikes
+- Synthesis
+
+Clefable
+Level: 37
+IVs: 15 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 6 Spe
+Ability: Magic Guard
+Bold Nature
+- Moonblast
+- Meteor Mash
+- Cosmic Power
+- Moonlight
 
 === TRAINER_VANESSA ===
 Name: VANESSA
@@ -6933,13 +7085,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 18
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Medicham @ Sitrus Berry
+Level: 38
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Telepathy
+Adamant Nature
 - High Jump Kick
-- Meditate
-- Confusion
+- Zen Headbutt
+- Fire Punch
 - Detect
+
+Hariyama
+Level: 38
+IVs: 17 HP / 18 Atk / 10 Def / 7 SpA / 6 SpD / 7 Spe
+Ability: Guts
+Adamant Nature
+- Fake Out
+- Force Palm
+- Knock Off
+- Bulk Up
 
 === TRAINER_SHELBY_1 ===
 Name: SHELBY
@@ -10328,25 +10492,35 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wooper
-Level: 29
-IVs: 9 HP / 6 Atk / 8 Def / 5 SpA / 7 SpD / 3 Spe
+Quagsire
+Level: 44
+IVs: 15 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
 Ability: Water Absorb
 Relaxed Nature
 - Muddy Water
 - Aqua Tail
-- Mud Shot
 - Yawn
+- Haze
 
-Phanpy
-Level: 30
-IVs: 10 HP / 8 Atk / 9 Def / 2 SpA / 5 SpD / 4 Spe
-Ability: Pickup
+Scolipede
+Level: 44
+IVs: 6 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
+Ability: Swarm
+Jolly Nature
+- Poison Tail
+- Bug Bite
+- Venoshock
+- Agility
+
+Donphan
+Level: 45
+IVs: 6 HP / 16 Atk / 15 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Sturdy
 Impish Nature
-- Take Down
-- Bulldoze
-- Rollout
-- Defense Curl
+- Earthquake
+- Knock Off
+- Stomping Tantrum
+- Rapid Spin
 
 === TRAINER_DIANA_2 ===
 Name: DIANA
@@ -13367,17 +13541,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Azumarill
+Level: 37
+IVs: 14 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Thick Fat
+Adamant Nature
+- Aqua Tail
+- Play Rough
+- Bounce
+- Aqua Ring
 
-Shroomish
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Numel
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Wigglytuff
+Level: 37
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Frisk
+Calm Nature
+- Hyper Voice
+- Play Rough
+- Sing
+- Double-Edge
 
 === TRAINER_HALEY_2 ===
 Name: HALEY
@@ -15809,9 +15991,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sandslash
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Sand Veil
+Adamant Nature
+- Slash
+- Crush Claw
+- Bulldoze
+- Sand Tomb
+
+Seviper
+Level: 37
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Shed Skin
+Adamant Nature
+- Poison Jab
+- Poison Fang
+- Glare
+- Haze
 
 === TRAINER_CELINA ===
 Name: CELINA
@@ -15822,9 +16020,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tangrowth
+Level: 36
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Regenerator
+Relaxed Nature
+- Giga Drain
+- Knock Off
+- Ancient Power
+- Sleep Powder
+
+Bellossom
+Level: 37
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 14 SpD / 6 Spe
+Ability: Chlorophyll
+Calm Nature
+- Giga Drain
+- Sleep Powder
+- Quiver Dance
+- Moonblast
 
 === TRAINER_BIANCA ===
 Name: BIANCA
@@ -15835,9 +16049,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Vileplume
+Level: 36
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Sleep Powder
+- Moonblast
+- Toxic
+
+Breloom
+Level: 37
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Technician
+Adamant Nature
+- Spore
+- Mach Punch
+- Force Palm
+- Headbutt
 
 === TRAINER_HAYDEN ===
 Name: HAYDEN
@@ -15848,9 +16078,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal
+Level: 36
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: White Smoke
+Relaxed Nature
+- Lava Plume
+- Body Slam
+- Iron Defense
+- Protect
+
+Houndoom
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 14 Spe
+Ability: Flash Fire
+Timid Nature
+- Incinerate
+- Nasty Plot
+- Thunder Fang
+- Smog
+
+Camerupt @ Oran Berry
+Level: 37
+IVs: 14 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 6 Spe
+Ability: Solid Rock
+Modest Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_SOPHIE ===
 Name: SOPHIE

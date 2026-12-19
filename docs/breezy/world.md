@@ -289,6 +289,7 @@ Psyducks.
   were replaced by paths and steps). The former desert area is open ground
   with tall grass and a pond. The north and south parts are connected only
   through the Desert.
+- The Winstrate family's reward is a Choice Scarf instead of a Macho Brace.
 - The rival's required battle comes before the Desert, on the way to its north
   entrance; the rival gives the Go-Goggles after a win, and the scene repeats
   after a loss. No rival on Route 110, and none in Lavaridge Town after
