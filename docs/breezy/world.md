@@ -319,7 +319,8 @@ Psyducks.
 - **Rocky Canyon** (new, In Progress): a route-type map between the Desert
   Passage and Route 119, with its own name and region map cells (no Fly
   point). Wild encounters happen anywhere on its floor. Three required
-  trainers. Still to do: items.
+  trainers and a few consumable items. Two Rock Climb walls and a Mach Bike
+  slope are optional; one of the items is reachable only with Rock Climb.
 
 ## Route 112 and Fiery Path
 
