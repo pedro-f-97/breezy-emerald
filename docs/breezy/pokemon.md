@@ -51,8 +51,9 @@ Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
 Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
 Route 112 (25–28, reached early from the north of Route 111), Desert and
-Desert Passage (26–28), Rocky Canyon (28–30), Route 119 (31–34), Route 118 (33–36), Route 117 (34–37), New Mauville (33–37), Fiery Path (26–28, entered
-from the south after Mauville City).
+Desert Passage (26–28), Rocky Canyon (28–30), Route 119 (31–34), Route 118 (33–36), Route 117 (34–37), Mauville City (33–36),
+New Mauville (33–37), Fiery Path (26–28, entered from the south after
+Mauville City).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -60,8 +61,10 @@ Early surfing: Lv. 15–21.
 - **Forms**: Shellos is the West Sea form; Rattata and Meowth are the
   Kanto forms; wild Pumpkaboo is always the Average size.
 
-Open: Mauville City urban encounters (Patrat, Purrloin, Grimer, Glameow
-as candidates; see "Urban Wild Encounters" in `roadmap.md`).
+- **Urban zones** (Rustboro City, Mauville City): tall grass with
+  common city species. Mauville City uses Patrat, Purrloin, Glameow and
+  Grimer plus the Pidove and Trubbish lines of Rustboro, each in the form
+  its level allows; it has a night table.
 
 ## Fossils
 

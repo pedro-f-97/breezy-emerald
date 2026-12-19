@@ -102,7 +102,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Wild Encounters (all routes/areas) | In Progress | See Plans |
 | Time-of-Day Wild Encounters | Implemented – Validated | `gameplay.md`, `pokemon.md` |
 | Urban Wild Encounters (Rustboro City) | Implemented – Validated | `pokemon.md` |
-| Urban Wild Encounters (Mauville City) | Planned | See Plans |
+| Urban Wild Encounters (Mauville City) | Implemented – Untested | `pokemon.md` |
 | Simpler Feebas | Implemented – Untested | `pokemon.md` |
 | Dome, Skull and Jaw Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
@@ -181,11 +181,6 @@ be placed in the world, the rest sold in a shop (locations not yet defined).
 Many tables are still temporary or have few species. Still to do: surfing
 tables after Slateport City, Good Rod, Super Rod and Dive tables, legendaries,
 fossils, other-generation starters and the Safari Zone. 
-
-### Urban Wild Encounters (Mauville City)
-
-Tall grass not drawn yet; candidates Patrat, Purrloin, Grimer, Glameow;
-levels and an optional night table not yet defined.
 
 ### More In-Game Trades and Fossils
 

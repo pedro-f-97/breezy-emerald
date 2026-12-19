@@ -1104,6 +1104,144 @@
           }
         },
         {
+          "map": "MAP_MAUVILLE_CITY",
+          "base_label": "gMauvilleCity",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_WATCHOG"
+              },
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_LIEPARD"
+              },
+              {
+                "min_level": 34,
+                "max_level": 35,
+                "species": "SPECIES_UNFEZANT"
+              },
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_GLAMEOW"
+              },
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_TRUBBISH"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_WATCHOG"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_LIEPARD"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_TRUBBISH"
+              },
+              {
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_GARBODOR"
+              },
+              {
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_UNFEZANT"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_MAUVILLE_CITY",
+          "base_label": "gMauvilleCity_Night",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_LIEPARD"
+              },
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 34,
+                "max_level": 35,
+                "species": "SPECIES_GLAMEOW"
+              },
+              {
+                "min_level": 33,
+                "max_level": 34,
+                "species": "SPECIES_TRUBBISH"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_LIEPARD"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_GRIMER"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_WATCHOG"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_GLAMEOW"
+              },
+              {
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_GARBODOR"
+              },
+              {
+                "min_level": 35,
+                "max_level": 36,
+                "species": "SPECIES_TRUBBISH"
+              },
+              {
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_LIEPARD"
+              },
+              {
+                "min_level": 34,
+                "max_level": 35,
+                "species": "SPECIES_WATCHOG"
+              }
+            ]
+          }
+        },
+        {
           "map": "MAP_ROUTE111",
           "base_label": "gRoute111",
           "land_mons": {
