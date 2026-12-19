@@ -10,7 +10,42 @@ Route110_OnResume:
 
 Route110_OnTransition:
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
+	call_if_set FLAG_BADGE04_GET, Route110_EventScript_OpenRoad
 	end
+
+Route110_EventScript_OpenRoad::
+	setmetatile 6, 11, METATILE_General_Grass, FALSE
+	setmetatile 7, 11, METATILE_General_Grass, FALSE
+	setmetatile 8, 11, METATILE_General_Grass, FALSE
+	setmetatile 9, 11, METATILE_General_Grass, FALSE
+	setmetatile 6, 12, METATILE_General_Grass, FALSE
+	setmetatile 7, 12, METATILE_General_Grass, FALSE
+	setmetatile 8, 12, METATILE_General_Grass, FALSE
+	setmetatile 9, 12, METATILE_General_Grass, FALSE
+	setmetatile 10, 10, METATILE_General_Grass, FALSE
+	setmetatile 11, 10, METATILE_General_Grass, FALSE
+	setmetatile 15, 10, METATILE_General_Grass, FALSE
+	setmetatile 16, 10, METATILE_General_Grass, FALSE
+	return
+
+Route110_EventScript_RoadGuard::
+	msgbox Route110_Text_RoadClosed, MSGBOX_NPC
+	end
+
+Route110_EventScript_RoadClosedTrigger::
+	lockall
+	goto_if_set FLAG_BADGE04_GET, Route110_EventScript_RoadClosedTriggerDone
+	msgbox Route110_Text_RoadClosed, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Route110_Movement_RoadClosedBack
+	waitmovement 0
+Route110_EventScript_RoadClosedTriggerDone::
+	releaseall
+	end
+
+Route110_Movement_RoadClosedBack:
+	walk_up
+	step_end
 
 Route110_EventScript_SaveCyclingMusic::
 	savebgm MUS_CYCLING
@@ -716,3 +751,9 @@ Route110_Text_KeepAnEyeOutForRival:
 	.string "Well, I had better get going.\n"
 	.string "See you again, {PLAYER}{KUN}!$"
 
+
+Route110_Text_RoadClosed:
+	.string "The road is closed for now.\p"
+	.string "A bicycle race is being organized,\n"
+	.string "and the riders are still getting\l"
+	.string "ready. Please come back later.$"

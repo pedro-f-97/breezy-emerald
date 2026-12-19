@@ -380,7 +380,9 @@ Psyducks.
   in the west of the city is the New Mauville entrance, and Route 110 has no
   entrance. Wally, his uncle and Scott no longer appear in the city.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
-  of a tent).
+  of a tent). The road south of Mauville City is closed for a bicycle race
+  until Flannery is beaten; the guard, the cyclists and the barriers then
+  disappear.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.
