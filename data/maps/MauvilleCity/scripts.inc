@@ -55,6 +55,10 @@ MauvilleCity_EventScript_CitySign::
 	msgbox MauvilleCity_Text_CitySign, MSGBOX_SIGN
 	end
 
+MauvilleCity_EventScript_NewMauvilleSign::
+	msgbox MauvilleCity_Text_NewMauvilleSign, MSGBOX_SIGN
+	end
+
 MauvilleCity_EventScript_GymSign::
 	msgbox MauvilleCity_Text_GymSign, MSGBOX_SIGN
 	end
@@ -131,6 +135,10 @@ MauvilleCity_Text_PokemonCanJumpYouOnBike:
 MauvilleCity_Text_CitySign:
 	.string "MAUVILLE CITY\n"
 	.string "“The bright and shiny city of fun!”$"
+
+MauvilleCity_Text_NewMauvilleSign:
+	.string "NEW MAUVILLE\n"
+	.string "“Closed to the public.”$"
 
 MauvilleCity_Text_GymSign:
 	.string "MAUVILLE CITY POKéMON GYM\n"
