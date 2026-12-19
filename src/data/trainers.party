@@ -14182,17 +14182,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhyhorn
+Level: 35
+IVs: 14 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Stomp
+- Scary Face
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem @ Oran Berry
+Level: 36
+IVs: 6 HP / 15 Atk / 14 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Sturdy
+Adamant Nature
+- Rock Blast
+- Bulldoze
+- Stealth Rock
+- Heavy Slam
 
-Machop
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp
+Level: 36
+IVs: 6 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 14 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Strength
+- Low Kick
 
 === TRAINER_TRENT_2 ===
 Name: TRENT
