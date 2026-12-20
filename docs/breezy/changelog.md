@@ -50,7 +50,7 @@ a new one. Details live in the other documents; history lives in git.
   Rocky Canyon, Route 112, Mt. Chimney and Jagged Pass, with new teams, movesets and abilities; new trainers in
   several areas, including Team Magma in Meteor Falls and the Magma Hideout.
 - New teams and higher levels for Roxanne, Norman (second Gym, seven required
-  trainers), Winona, Wattson and the Gym trainers; Team Aqua and Team Magma use
+  trainers), Winona, Wattson, Flannery and the Gym trainers; Team Aqua and Team Magma use
   their own species lines.
 - Required battles against the rival in Rustboro City and on Route 111
   (which gives the Go-Goggles), and against Wally in Petalburg City and on

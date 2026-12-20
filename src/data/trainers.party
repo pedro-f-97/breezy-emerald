@@ -4411,9 +4411,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Rapidash @ Charcoal
+Level: 42
+IVs: 6 HP / 20 Atk / 5 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 50 Atk / 40 Spe
+Ability: Flash Fire
+Jolly Nature
+- Flame Wheel
+- Smart Strike
+- Megahorn
+- Agility
+
+Magcargo @ Sitrus Berry
+Level: 43
+IVs: 19 HP / 5 Atk / 7 Def / 20 SpA / 6 SpD / 4 Spe
+EVs: 50 SpA / 40 HP
+Ability: Flame Body
+Modest Nature
+- Lava Plume
+- Earth Power
+- Ancient Power
+- Yawn
+
+Heatmor @ Cheri Berry
+Level: 43
+IVs: 5 HP / 20 Atk / 6 Def / 4 SpA / 8 SpD / 18 Spe
+EVs: 60 Atk / 30 Spe
+Ability: Flash Fire
+Adamant Nature
+- Fire Lash
+- Slash
+- Bug Bite
+- Hone Claws
 
 === TRAINER_JEFF ===
 Name: JEFF
@@ -4424,13 +4453,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Delphox @ Oran Berry
+Level: 42
+IVs: 6 HP / 4 Atk / 5 Def / 20 SpA / 19 SpD / 7 Spe
+EVs: 60 SpA / 40 SpD
+Ability: Blaze
+Modest Nature
+- Mystical Fire
+- Psyshock
+- Shadow Ball
+- Light Screen
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Magcargo
+Level: 43
+IVs: 19 HP / 4 Atk / 20 Def / 6 SpA / 5 SpD / 7 Spe
+EVs: 50 HP / 50 Def
+Ability: Magma Armor
+Bold Nature
+- Lava Plume
+- Earth Power
+- Ancient Power
+- Amnesia
+
+Houndoom
+Level: 44
+IVs: 5 HP / 20 Atk / 6 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 60 Atk / 30 Spe
+Ability: Flash Fire
+Jolly Nature
+- Fire Fang
+- Thunder Fang
+- Bite
+- Howl
 
 === TRAINER_AXLE ===
 Name: AXLE
@@ -4441,9 +4495,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Camerupt @ Sitrus Berry
+Level: 42
+IVs: 19 HP / 6 Atk / 5 Def / 20 SpA / 7 SpD / 4 Spe
+EVs: 50 SpA / 40 HP
+Ability: Solid Rock
+Modest Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
+
+Houndoom
+Level: 43
+IVs: 6 HP / 4 Atk / 7 Def / 20 SpA / 5 SpD / 19 Spe
+EVs: 60 SpA / 30 Spe
+Ability: Flash Fire
+Timid Nature
+- Overheat
+- Nasty Plot
+- Incinerate
+- Thunder Fang
+
+Pyroar @ Charcoal
+Level: 43
+IVs: 5 HP / 4 Atk / 6 Def / 20 SpA / 7 SpD / 19 Spe
+EVs: 60 SpA / 30 Spe
+Ability: Unnerve
+Timid Nature
+- Flamethrower
+- Crunch
+- Work Up
+- Echoed Voice
 
 === TRAINER_JACE ===
 Name: JACE
@@ -4454,9 +4537,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Torkoal @ Cheri Berry
+Level: 42
+IVs: 20 HP / 6 Atk / 19 Def / 5 SpA / 7 SpD / 4 Spe
+EVs: 60 HP / 40 Def
+Ability: White Smoke
+Relaxed Nature
+- Flamethrower
+- Lava Plume
+- Body Slam
+- Iron Defense
+
+Magmortar @ Charcoal
+Level: 43
+IVs: 7 HP / 4 Atk / 5 Def / 20 SpA / 6 SpD / 18 Spe
+EVs: 60 SpA / 30 Spe
+Ability: Flame Body
+Modest Nature
+- Lava Plume
+- Overheat
+- Fire Punch
+- Confuse Ray
+
+Lampent @ Spell Tag
+Level: 44
+IVs: 6 HP / 5 Atk / 7 Def / 20 SpA / 19 SpD / 4 Spe
+EVs: 60 SpA / 30 SpD
+Ability: Flash Fire
+Modest Nature
+- Shadow Ball
+- Overheat
+- Will-O-Wisp
+- Hex
 
 === TRAINER_KEEGAN ===
 Name: KEEGAN
@@ -4467,9 +4579,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 23
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Talonflame
+Level: 42
+IVs: 5 HP / 20 Atk / 4 Def / 6 SpA / 7 SpD / 19 Spe
+EVs: 50 Atk / 50 Spe
+Ability: Flame Body
+Jolly Nature
+- Flare Blitz
+- Acrobatics
+- Aerial Ace
+- Agility
+
+Darmanitan @ Sitrus Berry
+Level: 43
+IVs: 6 HP / 20 Atk / 5 Def / 4 SpA / 7 SpD / 18 Spe
+EVs: 60 Atk / 30 Spe
+Ability: Sheer Force
+Adamant Nature
+- Hammer Arm
+- Fire Punch
+- Fire Fang
+- Headbutt
+
+Typhlosion @ Charcoal
+Level: 44
+IVs: 7 HP / 5 Atk / 4 Def / 20 SpA / 6 SpD / 19 Spe
+EVs: 50 SpA / 40 Spe
+Ability: Blaze
+Timid Nature
+- Eruption
+- Lava Plume
+- Swift
+- Quick Attack
 
 === TRAINER_BERNIE_1 ===
 Name: BERNIE
@@ -6001,37 +6142,60 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
+Camerupt @ Sitrus Berry
+Level: 46
+IVs: 24 HP / 5 Atk / 6 Def / 23 SpA / 7 SpD / 4 Spe
+EVs: 100 HP / 140 SpA
+Ability: Magma Armor
+Modest Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Amnesia
 
-Slugma
-Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Smog
-- Light Screen
-- Sunny Day
+Charizard @ Charcoal
+Level: 46
+IVs: 7 HP / 4 Atk / 5 Def / 23 SpA / 6 SpD / 24 Spe
+EVs: 140 SpA / 100 Spe
+Ability: Blaze
+Timid Nature
+- Flamethrower
+- Air Slash
+- Heat Wave
+- Dragon Claw
 
-Camerupt
-Level: 26
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Tackle
-- Sunny Day
-- Attract
+Arcanine @ Sitrus Berry
+Level: 47
+IVs: 23 HP / 24 Atk / 6 Def / 4 SpA / 7 SpD / 22 Spe
+EVs: 140 Atk / 100 Spe
+Ability: Intimidate
+Adamant Nature
+- Flare Blitz
+- Extreme Speed
+- Crunch
+- Reversal
+
+Pyroar
+Level: 47
+IVs: 6 HP / 5 Atk / 7 Def / 24 SpA / 4 SpD / 23 Spe
+EVs: 140 SpA / 100 Spe
+Ability: Unnerve
+Timid Nature
+- Flamethrower
+- Crunch
+- Work Up
+- Fire Fang
 
 Torkoal @ White Herb
-Level: 29
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 50
+IVs: 31 HP / 5 Atk / 24 Def / 31 SpA / 6 SpD / 4 Spe
+EVs: 120 HP / 140 SpA
+Ability: Drought
+Quiet Nature
 - Overheat
-- Sunny Day
 - Body Slam
-- Attract
+- Iron Defense
+- Protect
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN
@@ -11322,9 +11486,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Camerupt
+Level: 42
+IVs: 19 HP / 5 Atk / 6 Def / 20 SpA / 7 SpD / 3 Spe
+EVs: 50 SpA / 40 HP
+Ability: Magma Armor
+Quiet Nature
+- Lava Plume
+- Rock Slide
+- Bulldoze
+- Yawn
+
+Magcargo @ Hard Stone
+Level: 43
+IVs: 20 HP / 6 Atk / 19 Def / 5 SpA / 7 SpD / 3 Spe
+EVs: 50 HP / 50 Def
+Ability: Flame Body
+Relaxed Nature
+- Rock Slide
+- Lava Plume
+- Ancient Power
+- Yawn
+
+Torkoal @ Sitrus Berry
+Level: 44
+IVs: 20 HP / 6 Atk / 19 Def / 4 SpA / 7 SpD / 5 Spe
+EVs: 60 HP / 40 Def
+Ability: White Smoke
+Impish Nature
+- Flamethrower
+- Body Slam
+- Iron Defense
+- Curse
 
 === TRAINER_ANNIKA ===
 Name: ANNIKA
@@ -15058,13 +15251,38 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Kecleon
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Rapidash @ Charcoal
+Level: 43
+IVs: 7 HP / 20 Atk / 4 Def / 6 SpA / 5 SpD / 19 Spe
+EVs: 60 Atk / 40 Spe
+Ability: Flame Body
+Adamant Nature
+- Flame Charge
+- Smart Strike
+- Take Down
+- Stomp
+
+Torkoal
+Level: 43
+IVs: 19 HP / 5 Atk / 7 Def / 20 SpA / 6 SpD / 4 Spe
+EVs: 50 SpA / 40 HP
+Ability: Shell Armor
+Quiet Nature
 - Flamethrower
-- Fury Swipes
-- Feint Attack
-- Bind
+- Lava Plume
+- Body Slam
+- Protect
+
+Darmanitan
+Level: 44
+IVs: 5 HP / 20 Atk / 6 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 60 Atk / 40 Spe
+Ability: Sheer Force
+Jolly Nature
+- Flare Blitz
+- Hammer Arm
+- Fire Punch
+- Headbutt
 
 === TRAINER_VIVIAN ===
 Name: VIVIAN
@@ -15128,13 +15346,38 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
-- Fire Punch
+Flareon @ Charcoal
+Level: 42
+IVs: 6 HP / 20 Atk / 5 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 60 Atk / 30 Spe
+Ability: Flash Fire
+Adamant Nature
+- Fire Fang
+- Bite
+- Quick Attack
+- Take Down
+
+Pyroar @ Cheri Berry
+Level: 43
+IVs: 7 HP / 20 Atk / 4 Def / 6 SpA / 5 SpD / 19 Spe
+EVs: 60 Atk / 30 Spe
+Ability: Rivalry
+Adamant Nature
+- Fire Fang
+- Crunch
+- Take Down
+- Work Up
+
+Emboar @ Black Belt
+Level: 44
+IVs: 20 HP / 19 Atk / 5 Def / 4 SpA / 7 SpD / 6 Spe
+EVs: 60 Atk / 40 HP
+Ability: Blaze
+Adamant Nature
+- Heat Crash
+- Hammer Arm
+- Assurance
+- Flame Charge
 
 === TRAINER_HIDEO ===
 Name: HIDEO

@@ -173,3 +173,4 @@ In story order:
 | Magma Hideout | Sixteen Team Magma Grunts with two or three Pokémon each, rising floor by floor; on the top floor Tabitha with five Pokémon in the Groudon scene (Maxie is not fought) | 42–45, 46–49 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
+| Lavaridge Gym | Eight trainers with three Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her ace | 42–44, 46–50 |
