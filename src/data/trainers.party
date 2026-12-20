@@ -4531,9 +4531,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Nuzleaf
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shiftry
+Level: 44
+IVs: 5 HP / 14 Atk / 4 Def / 6 SpA / 3 SpD / 16 Spe
+Ability: Chlorophyll
+Naughty Nature
+- Leaf Blade
+- Sucker Punch
+- Hurricane
+- Synthesis
+
+Houndoom
+Level: 45
+IVs: 4 HP / 7 Atk / 5 Def / 15 SpA / 6 SpD / 14 Spe
+Ability: Flash Fire
+Hasty Nature
+- Fire Fang
+- Thunder Fang
+- Foul Play
+- Nasty Plot
 
 === TRAINER_SHANE ===
 Name: SHANE
@@ -10391,13 +10407,35 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ludicolo
+Level: 44
+IVs: 7 HP / 4 Atk / 6 Def / 15 SpA / 14 SpD / 5 Spe
+Ability: Rain Dish
+Calm Nature
+- Energy Ball
+- Bubble Beam
+- Zen Headbutt
+- Rain Dance
 
-Lombre
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Grumpig
+Level: 45
+IVs: 13 HP / 3 Atk / 5 Def / 6 SpA / 4 SpD / 15 Spe
+Ability: Thick Fat
+Bold Nature
+- Psyshock
+- Power Gem
+- Confuse Ray
+- Rest
+
+Gogoat
+Level: 45
+IVs: 6 HP / 16 Atk / 4 Def / 5 SpA / 7 SpD / 14 Spe
+Ability: Sap Sipper
+Adamant Nature
+- Seed Bomb
+- Earthquake
+- Bulk Up
+- Double-Edge
 
 === TRAINER_NANCY ===
 Name: NANCY
@@ -14141,13 +14179,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Camerupt
+Level: 44
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 3 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
-Machop
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp
+Level: 45
+IVs: 7 HP / 16 Atk / 5 Def / 3 SpA / 6 SpD / 13 Spe
+Ability: Guts
+Adamant Nature
+- Strength
+- Knock Off
+- Dual Chop
+- Bulk Up
 
 === TRAINER_TRENT_1 ===
 Name: TRENT
@@ -14158,17 +14208,45 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem
+Level: 44
+IVs: 8 HP / 6 Atk / 15 Def / 4 SpA / 14 SpD / 3 Spe
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Blast
+- Earthquake
+- Heavy Slam
 
-Geodude
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal
+Level: 44
+IVs: 5 HP / 3 Atk / 14 Def / 12 SpA / 6 SpD / 4 Spe
+Ability: White Smoke
+Bold Nature
+- Flamethrower
+- Body Slam
+- Iron Defense
+- Protect
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon
+Level: 45
+IVs: 7 HP / 16 Atk / 6 Def / 3 SpA / 4 SpD / 12 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Take Down
+- Hammer Arm
+
+Conkeldurr
+Level: 45
+IVs: 6 HP / 15 Atk / 5 Def / 4 SpA / 7 SpD / 13 Spe
+Ability: Iron Fist
+Brave Nature
+- Hammer Arm
+- Dynamic Punch
+- Rock Slide
+- Bulk Up
 
 === TRAINER_LENNY ===
 Name: LENNY
