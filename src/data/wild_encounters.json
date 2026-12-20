@@ -1740,22 +1740,22 @@
               {
                 "min_level": 28,
                 "max_level": 29,
+                "species": "SPECIES_TYROGUE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
                 "species": "SPECIES_MACHOKE"
               },
               {
                 "min_level": 28,
                 "max_level": 29,
-                "species": "SPECIES_TYROGUE"
+                "species": "SPECIES_SAWK"
               },
               {
-                "min_level": 29,
-                "max_level": 30,
-                "species": "SPECIES_MACHOKE"
-              },
-              {
-                "min_level": 29,
-                "max_level": 30,
-                "species": "SPECIES_TYROGUE"
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_THROH"
               },
               {
                 "min_level": 28,
@@ -1770,12 +1770,12 @@
               {
                 "min_level": 29,
                 "max_level": 30,
-                "species": "SPECIES_ONIX"
+                "species": "SPECIES_SAWK"
               },
               {
                 "min_level": 29,
                 "max_level": 30,
-                "species": "SPECIES_RHYHORN"
+                "species": "SPECIES_THROH"
               },
               {
                 "min_level": 28,
