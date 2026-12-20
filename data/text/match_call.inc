@@ -2408,10 +2408,13 @@ MatchCall_Text_May9::
 
 MatchCall_Text_May10::
 	.string "MAY: Hi, {PLAYER}{KUN}!\n"
-	.string "Did you see the news?\p"
-	.string "They say CAPT. STERN discovered\n"
-	.string "the SEAFLOOR CAVERN while on his\l"
-	.string "submarine expedition.$"
+	.string "Are you okay?\p"
+	.string "It's been so hot since we got out\n"
+	.string "of that hideout…\p"
+	.string "The sun won't stop blazing anywhere\n"
+	.string "in HOENN. It has to be GROUDON…\p"
+	.string "I'm still working on getting us\n"
+	.string "some help!$"
 
 MatchCall_Text_May11::
 	.string "MAY: Hi, {PLAYER}{KUN}!\n"
@@ -2535,11 +2538,14 @@ MatchCall_Text_Brendan9::
 	.string "I think they were TEAM MAGMA.$"
 
 MatchCall_Text_Brendan10::
-	.string "BRENDAN: Hi, {PLAYER}!\n"
-	.string "Did you catch the news?\p"
-	.string "They say CAPT. STERN discovered\n"
-	.string "the SEAFLOOR CAVERN while on his\l"
-	.string "submarine expedition.$"
+	.string "BRENDAN: Hey, {PLAYER}!\n"
+	.string "You doing okay?\p"
+	.string "This heat is crazy. The sun's been\n"
+	.string "blazing all over HOENN since we got\l"
+	.string "out of that hideout.\p"
+	.string "It's GROUDON for sure… I'm still\n"
+	.string "trying to get us some help.\l"
+	.string "Hang in there!$"
 
 MatchCall_Text_Brendan11::
 	.string "BRENDAN: Hey there, {PLAYER}!\n"
