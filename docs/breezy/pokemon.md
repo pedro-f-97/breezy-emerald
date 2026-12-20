@@ -77,7 +77,7 @@ Early surfing: Lv. 15–21.
   by diving in the lower pond and surfacing under the upper one. Revived on
   Devon Corporation 2F into **Tyrunt, Lv. 20** (Implemented – Untested).
 - **Plume Fossil**: on Route 111, in the upper level of the mountain area
-  (needs Rock Climb). Revived on Devon Corporation 2F into **Archen, Lv. 20**.
+  (needs Rock Climb and Rock Smash). Revived on Devon Corporation 2F into **Archen, Lv. 20**.
 - **Root Fossil and Claw Fossil**: no longer a choice. The Root Fossil is the
   only fossil on Mirage Tower 4F (taking it still collapses the tower); the
   Claw Fossil is always in the Desert Underpass. Revived into **Lileep** and
