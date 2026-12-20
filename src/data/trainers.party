@@ -4716,13 +4716,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Linoone
+Level: 45
+IVs: 9 HP / 8 Atk / 9 Def / 17 SpA / 12 SpD / 15 Spe
+Ability: Gluttony
+Jolly Nature
+- Slash
+- Take Down
+- Hone Claws
+- Headbutt
 
-Taillow
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Zangoose
+Level: 46
+IVs: 12 HP / 11 Atk / 12 Def / 8 SpA / 14 SpD / 18 Spe
+Ability: Immunity
+Adamant Nature
+- Night Slash
+- X-Scissor
+- Crush Claw
+- Quick Attack
+
+Swellow
+Level: 46
+IVs: 12 HP / 12 Atk / 17 Def / 10 SpA / 14 SpD / 9 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Air Slash
+- Quick Attack
+- Endeavor
 
 === TRAINER_AUTUMN ===
 Name: AUTUMN
@@ -4733,9 +4755,45 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tropius
+Level: 45
+IVs: 8 HP / 16 Atk / 12 Def / 16 SpA / 10 SpD / 12 Spe
+Ability: Harvest
+Relaxed Nature
+- Leaf Storm
+- Air Slash
+- Body Slam
+- Whirlwind
+
+Jumpluff
+Level: 45
+IVs: 9 HP / 12 Atk / 9 Def / 11 SpA / 16 SpD / 9 Spe
+Ability: Infiltrator
+Timid Nature
+- Giga Drain
+- Acrobatics
+- Sleep Powder
+- U-turn
+
+Sawsbuck
+Level: 46
+IVs: 15 HP / 8 Atk / 9 Def / 12 SpA / 9 SpD / 8 Spe
+Ability: Sap Sipper
+Adamant Nature
+- Horn Leech
+- Megahorn
+- Zen Headbutt
+- Take Down
+
+Roserade
+Level: 46
+IVs: 11 HP / 12 Atk / 17 Def / 8 SpA / 11 SpD / 11 Spe
+Ability: Technician
+Modest Nature
+- Giga Drain
+- Petal Blizzard
+- Toxic Spikes
+- Synthesis
 
 === TRAINER_TRAVIS ===
 Name: TRAVIS
@@ -10654,17 +10712,55 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom
+Level: 45
+IVs: 11 HP / 11 Atk / 9 Def / 16 SpA / 8 SpD / 15 Spe
+Ability: Effect Spore
+Adamant Nature
+- Mach Punch
+- Seed Bomb
+- Brick Break
+- Spore
 
-Oddish
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Vileplume
+Level: 45
+IVs: 17 HP / 11 Atk / 12 Def / 9 SpA / 11 SpD / 12 Spe
+Ability: Effect Spore
+Bold Nature
+- Giga Drain
+- Moonblast
+- Sleep Powder
+- Toxic
 
-Swablu
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Altaria
+Level: 46
+IVs: 12 HP / 15 Atk / 11 Def / 12 SpA / 8 SpD / 9 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Pulse
+- Moonblast
+- Dragon Breath
+- Safeguard
+
+Lilligant
+Level: 46
+IVs: 8 HP / 8 Atk / 17 Def / 12 SpA / 10 SpD / 12 Spe
+Ability: Own Tempo
+Timid Nature
+- Leaf Storm
+- Quiver Dance
+- Giga Drain
+- Sleep Powder
+
+Whimsicott
+Level: 46
+IVs: 12 HP / 11 Atk / 12 Def / 18 SpA / 11 SpD / 11 Spe
+Ability: Infiltrator
+Timid Nature
+- Moonblast
+- Hurricane
+- Giga Drain
+- Tailwind
 
 === TRAINER_CEDRIC ===
 Name: CEDRIC
@@ -12940,9 +13036,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Manectric
+Level: 45
+IVs: 8 HP / 12 Atk / 16 Def / 9 SpA / 8 SpD / 14 Spe
+Ability: Lightning Rod
+Timid Nature
+- Thunder Fang
+- Discharge
+- Fire Fang
+- Quick Attack
+
+Galvantula
+Level: 46
+IVs: 11 HP / 8 Atk / 8 Def / 10 SpA / 10 SpD / 18 Spe
+Ability: Compound Eyes
+Hasty Nature
+- Discharge
+- Electro Ball
+- Bug Bite
+- Sucker Punch
+
+Magnezone
+Level: 46
+IVs: 12 HP / 16 Atk / 10 Def / 12 SpA / 8 SpD / 11 Spe
+Ability: Sturdy
+Modest Nature
+- Flash Cannon
+- Discharge
+- Tri Attack
+- Thunder Wave
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_5 ===
 Name: GRUNT
@@ -14575,13 +14697,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Probopass
+Level: 45
+IVs: 14 HP / 11 Atk / 11 Def / 14 SpA / 8 SpD / 10 Spe
+Ability: Sturdy
+Relaxed Nature
+- Power Gem
+- Earth Power
+- Discharge
+- Thunder Wave
 
-Baltoy
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skarmory
+Level: 46
+IVs: 10 HP / 17 Atk / 10 Def / 8 SpA / 12 SpD / 15 Spe
+Ability: Sturdy
+Impish Nature
+- Drill Peck
+- Steel Wing
+- Spikes
+- Payback
 
 === TRAINER_SLATE ===
 Name: SLATE

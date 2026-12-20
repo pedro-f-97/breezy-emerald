@@ -169,6 +169,7 @@ In story order:
 | Route 111 (south, past Rock Smash) | Two route trainers | 44–45 |
 | Route 112 (south) | Four route trainers, reached after the Rock Smash rocks of Route 111; the first Trent battle only, his rematches keep their old levels | 44–45 |
 | Mt. Chimney | Five route trainers with two to five Pokémon each, a little above Route 112 (south); their rematches keep their old levels | 46–47 |
+| Jagged Pass | Five route trainers with two to five Pokémon each, level with Mt. Chimney; their rematches keep their old levels | 45–46 |
 | Magma Hideout | Sixteen Team Magma Grunts with two or three Pokémon each, rising floor by floor; on the top floor Tabitha with five Pokémon, then Maxie with six after the Groudon scene | 42–45, 46–49, 49–52 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
