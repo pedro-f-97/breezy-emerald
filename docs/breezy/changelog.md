@@ -91,8 +91,8 @@ a new one. Details live in the other documents; history lives in git.
   house in town instead of from Route 110. Rydel's bike shop has moved to
   Fallarbor Town. Team Magma holds New Mauville and the Gym stays closed
   until they are beaten; Wattson gives TM Thunderbolt afterwards.
-- Route 110 is closed south of Mauville City for a bicycle race until Flannery
-  is beaten.
+- Route 110 is closed south of Mauville City for a bicycle race until Groudon
+  awakens in the Magma Hideout.
 - Night lighting, Match Call from the start, visible hidden items; Secret
   Bases removed.
 

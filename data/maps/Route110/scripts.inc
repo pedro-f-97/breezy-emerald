@@ -10,7 +10,7 @@ Route110_OnResume:
 
 Route110_OnTransition:
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
-	call_if_set FLAG_BADGE04_GET, Route110_EventScript_OpenRoad
+	call_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, Route110_EventScript_OpenRoad
 	end
 
 Route110_EventScript_OpenRoad::
@@ -34,7 +34,7 @@ Route110_EventScript_RoadGuard::
 
 Route110_EventScript_RoadClosedTrigger::
 	lockall
-	goto_if_set FLAG_BADGE04_GET, Route110_EventScript_RoadClosedTriggerDone
+	goto_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, Route110_EventScript_RoadClosedTriggerDone
 	msgbox Route110_Text_RoadClosed, MSGBOX_DEFAULT
 	closemessage
 	applymovement OBJ_EVENT_ID_PLAYER, Route110_Movement_RoadClosedBack
