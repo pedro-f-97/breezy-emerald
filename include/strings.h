@@ -1536,7 +1536,6 @@ extern const u8 MatchCall_Text_Norman1[];
 extern const u8 MatchCall_Text_Norman2[];
 extern const u8 MatchCall_Text_Norman3[];
 extern const u8 MatchCall_Text_Norman4[];
-extern const u8 MatchCall_Text_Norman5[];
 extern const u8 MatchCall_Text_Norman_Preparing[];
 extern const u8 MatchCall_Text_Norman_PreparingPostGame[];
 extern const u8 MatchCall_Text_Norman_RematchReady[];
