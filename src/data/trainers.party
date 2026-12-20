@@ -13613,17 +13613,65 @@ Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Mightyena
-Level: 37
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Krookodile
+Level: 49
+IVs: 20 HP / 23 Atk / 24 Def / 21 SpA / 19 SpD / 18 Spe
+Ability: Intimidate
+Adamant Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
 
-Crobat
-Level: 38
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nidoking
+Level: 49
+IVs: 22 HP / 21 Atk / 22 Def / 20 SpA / 21 SpD / 19 Spe
+Ability: Sheer Force
+Hasty Nature
+- Earth Power
+- Sludge Wave
+- Megahorn
+- Poison Jab
 
-Camerupt
-Level: 39
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Claydol
+Level: 50
+IVs: 23 HP / 20 Atk / 20 Def / 21 SpA / 18 SpD / 24 Spe
+Ability: Levitate
+Calm Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Cosmic Power
+
+Flygon @ Sitrus Berry
+Level: 50
+IVs: 19 HP / 18 Atk / 20 Def / 23 SpA / 23 SpD / 19 Spe
+Ability: Levitate
+Jolly Nature
+- Earthquake
+- Dragon Claw
+- Dragon Dance
+- Dragon Tail
+
+Mamoswine
+Level: 51
+IVs: 24 HP / 18 Atk / 21 Def / 19 SpA / 19 SpD / 22 Spe
+Ability: Thick Fat
+Adamant Nature
+- Earthquake
+- Ancient Power
+- Ice Shard
+- Take Down
+
+Camerupt @ Sitrus Berry
+Level: 52
+IVs: 22 HP / 19 Atk / 18 Def / 21 SpA / 23 SpD / 19 Spe
+Ability: Magma Armor
+Modest Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Lava Plume
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
 Name: MAXIE
@@ -16589,9 +16637,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dugtrio
+Level: 42
+IVs: 10 HP / 14 Atk / 17 Def / 9 SpA / 9 SpD / 7 Spe
+Ability: Arena Trap
+Jolly Nature
+- Earth Power
+- Night Slash
+- Sucker Punch
+- Sand Tomb
+
+Camerupt
+Level: 43
+IVs: 7 HP / 15 Atk / 9 Def / 8 SpA / 17 SpD / 7 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
 Name: GRUNT
@@ -16602,9 +16666,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Marowak
+Level: 42
+IVs: 15 HP / 10 Atk / 9 Def / 8 SpA / 6 SpD / 6 Spe
+Ability: Rock Head
+Adamant Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Headbutt
+
+Nidoqueen
+Level: 43
+IVs: 6 HP / 10 Atk / 6 Def / 6 SpA / 14 SpD / 17 Spe
+Ability: Sheer Force
+Relaxed Nature
+- Earth Power
+- Sludge Wave
+- Toxic Spikes
+- Crunch
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
 Name: GRUNT
@@ -16615,9 +16695,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Donphan
+Level: 42
+IVs: 9 HP / 10 Atk / 11 Def / 15 SpA / 9 SpD / 11 Spe
+Ability: Sturdy
+Impish Nature
+- Knock Off
+- Stomping Tantrum
+- Fire Fang
+- Rapid Spin
+
+Claydol
+Level: 43
+IVs: 11 HP / 7 Atk / 8 Def / 11 SpA / 18 SpD / 8 Spe
+Ability: Levitate
+Calm Nature
+- Earth Power
+- Extrasensory
+- Rock Tomb
+- Rapid Spin
+
+Camerupt
+Level: 43
+IVs: 10 HP / 8 Atk / 11 Def / 8 SpA / 18 SpD / 14 Spe
+Ability: Magma Armor
+Modest Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
 Name: GRUNT
@@ -16628,13 +16734,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon
+Level: 43
+IVs: 9 HP / 14 Atk / 10 Def / 7 SpA / 16 SpD / 11 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
 
-Zubat
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile
+Level: 43
+IVs: 7 HP / 9 Atk / 15 Def / 9 SpA / 16 SpD / 10 Spe
+Ability: Moxie
+Jolly Nature
+- Crunch
+- Dig
+- Foul Play
+- Scary Face
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
 Name: GRUNT
@@ -16645,13 +16763,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sandslash
+Level: 42
+IVs: 7 HP / 16 Atk / 8 Def / 10 SpA / 10 SpD / 7 Spe
+Ability: Sand Veil
+Jolly Nature
+- Crush Claw
+- Slash
+- Dig
+- Fury Swipes
 
-Numel
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nidoking
+Level: 43
+IVs: 18 HP / 17 Atk / 10 Def / 9 SpA / 10 SpD / 9 Spe
+Ability: Poison Point
+Hasty Nature
+- Earth Power
+- Sludge Wave
+- Poison Jab
+- Toxic Spikes
+
+Golurk
+Level: 43
+IVs: 10 HP / 7 Atk / 11 Def / 16 SpA / 17 SpD / 7 Spe
+Ability: Iron Fist
+Adamant Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Iron Defense
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
 Name: GRUNT
@@ -16662,9 +16802,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Claydol
+Level: 43
+IVs: 9 HP / 8 Atk / 14 Def / 8 SpA / 10 SpD / 18 Spe
+Ability: Levitate
+Bold Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Cosmic Power
+
+Camerupt
+Level: 44
+IVs: 14 HP / 18 Atk / 11 Def / 7 SpA / 9 SpD / 7 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
 Name: GRUNT
@@ -16675,9 +16831,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile
+Level: 43
+IVs: 9 HP / 11 Atk / 8 Def / 14 SpA / 17 SpD / 10 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Dig
+- Sand Tomb
+- Torment
+
+Dugtrio
+Level: 43
+IVs: 10 HP / 8 Atk / 11 Def / 10 SpA / 14 SpD / 11 Spe
+Ability: Sand Force
+Naive Nature
+- Night Slash
+- Sucker Punch
+- Bulldoze
+- Sand Tomb
+
+Donphan
+Level: 44
+IVs: 14 HP / 10 Atk / 17 Def / 11 SpA / 7 SpD / 8 Spe
+Ability: Sturdy
+Careful Nature
+- Knock Off
+- Stomping Tantrum
+- Assurance
+- Earthquake
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
 Name: GRUNT
@@ -16688,9 +16870,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golurk
+Level: 44
+IVs: 15 HP / 9 Atk / 14 Def / 9 SpA / 10 SpD / 8 Spe
+Ability: No Guard
+Brave Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Heavy Slam
+
+Rhydon
+Level: 44
+IVs: 15 HP / 11 Atk / 7 Def / 10 SpA / 8 SpD / 7 Spe
+Ability: Reckless
+Lonely Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
 Name: GRUNT
@@ -16701,9 +16899,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Marowak
+Level: 44
+IVs: 8 HP / 15 Atk / 8 Def / 8 SpA / 12 SpD / 15 Spe
+Ability: Rock Head
+Jolly Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Endeavor
+
+Krookodile
+Level: 44
+IVs: 10 HP / 10 Atk / 11 Def / 15 SpA / 12 SpD / 8 Spe
+Ability: Moxie
+Adamant Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
 Name: GRUNT
@@ -16714,9 +16928,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon
+Level: 44
+IVs: 11 HP / 11 Atk / 11 Def / 14 SpA / 8 SpD / 8 Spe
+Ability: Lightning Rod
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
+
+Hippowdon
+Level: 45
+IVs: 8 HP / 12 Atk / 10 Def / 10 SpA / 18 SpD / 11 Spe
+Ability: Sand Force
+Sassy Nature
+- Earthquake
+- Crunch
+- Fire Fang
+- Yawn
+
+Camerupt
+Level: 45
+IVs: 12 HP / 11 Atk / 10 Def / 15 SpA / 10 SpD / 14 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
 Name: GRUNT
@@ -16727,9 +16967,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile
+Level: 45
+IVs: 12 HP / 12 Atk / 9 Def / 9 SpA / 17 SpD / 18 Spe
+Ability: Intimidate
+Jolly Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
+
+Claydol
+Level: 45
+IVs: 10 HP / 10 Atk / 17 Def / 8 SpA / 12 SpD / 14 Spe
+Ability: Levitate
+Modest Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Rapid Spin
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
 Name: GRUNT
@@ -16740,9 +16996,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golurk
+Level: 44
+IVs: 11 HP / 17 Atk / 11 Def / 8 SpA / 9 SpD / 12 Spe
+Ability: No Guard
+Adamant Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Heavy Slam
+
+Donphan
+Level: 45
+IVs: 8 HP / 16 Atk / 11 Def / 10 SpA / 8 SpD / 16 Spe
+Ability: Sturdy
+Impish Nature
+- Earthquake
+- Knock Off
+- Rapid Spin
+- Fire Fang
+
+Nidoking
+Level: 45
+IVs: 12 HP / 9 Atk / 12 Def / 10 SpA / 15 SpD / 11 Spe
+Ability: Sheer Force
+Naive Nature
+- Earth Power
+- Sludge Wave
+- Megahorn
+- Toxic Spikes
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
 Name: GRUNT
@@ -16753,9 +17035,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Camerupt
+Level: 45
+IVs: 15 HP / 10 Atk / 17 Def / 11 SpA / 10 SpD / 12 Spe
+Ability: Magma Armor
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
+
+Hippowdon
+Level: 45
+IVs: 17 HP / 8 Atk / 11 Def / 10 SpA / 8 SpD / 11 Spe
+Ability: Sand Force
+Impish Nature
+- Earthquake
+- Crunch
+- Ice Fang
+- Yawn
+
+Rhydon
+Level: 45
+IVs: 8 HP / 10 Atk / 14 Def / 12 SpA / 8 SpD / 11 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
 Name: GRUNT
@@ -16766,9 +17074,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hippowdon
+Level: 43
+IVs: 9 HP / 7 Atk / 9 Def / 18 SpA / 9 SpD / 10 Spe
+Ability: Sand Force
+Impish Nature
+- Crunch
+- Dig
+- Yawn
+- Ice Fang
+
+Marowak
+Level: 43
+IVs: 10 HP / 10 Atk / 8 Def / 18 SpA / 15 SpD / 11 Spe
+Ability: Lightning Rod
+Careful Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Headbutt
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
 Name: GRUNT
@@ -16779,9 +17103,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nidoqueen
+Level: 43
+IVs: 8 HP / 10 Atk / 8 Def / 8 SpA / 16 SpD / 8 Spe
+Ability: Poison Point
+Docile Nature
+- Earth Power
+- Sludge Wave
+- Crunch
+- Toxic Spikes
+
+Camerupt
+Level: 44
+IVs: 10 HP / 8 Atk / 7 Def / 11 SpA / 11 SpD / 17 Spe
+Ability: Magma Armor
+Mild Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Curse
+
+Hippowdon
+Level: 44
+IVs: 10 HP / 11 Atk / 16 Def / 7 SpA / 17 SpD / 11 Spe
+Ability: Sand Force
+Relaxed Nature
+- Crunch
+- Dig
+- Ice Fang
+- Take Down
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
 Name: GRUNT
@@ -16792,9 +17142,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Claydol
+Level: 44
+IVs: 12 HP / 12 Atk / 14 Def / 12 SpA / 12 SpD / 9 Spe
+Ability: Levitate
+Calm Nature
+- Earth Power
+- Extrasensory
+- Rock Tomb
+- Guard Split
+
+Golurk
+Level: 44
+IVs: 10 HP / 12 Atk / 15 Def / 16 SpA / 10 SpD / 12 Spe
+Ability: Iron Fist
+Impish Nature
+- Shadow Punch
+- Stomping Tantrum
+- Mega Punch
+- Iron Defense
+
+Sandslash
+Level: 44
+IVs: 14 HP / 9 Atk / 8 Def / 16 SpA / 12 SpD / 12 Spe
+Ability: Sand Veil
+Jolly Nature
+- Crush Claw
+- Slash
+- Dig
+- Rapid Spin
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
 Name: TABITHA
@@ -16805,21 +17181,55 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 26
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Gliscor
+Level: 46
+IVs: 15 HP / 12 Atk / 13 Def / 20 SpA / 19 SpD / 13 Spe
+Ability: Hyper Cutter
+Jolly Nature
+- Acrobatics
+- Knock Off
+- Night Slash
+- Poison Jab
 
-Mightyena
-Level: 28
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Excadrill
+Level: 47
+IVs: 16 HP / 13 Atk / 14 Def / 15 SpA / 18 SpD / 17 Spe
+Ability: Mold Breaker
+Adamant Nature
+- Drill Run
+- Rock Slide
+- Swords Dance
+- Crush Claw
 
-Zubat
-Level: 30
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Torkoal
+Level: 47
+IVs: 14 HP / 18 Atk / 16 Def / 18 SpA / 15 SpD / 16 Spe
+Ability: Drought
+Bold Nature
+- Lava Plume
+- Flamethrower
+- Body Slam
+- Iron Defense
 
-Camerupt
-Level: 33
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Golurk
+Level: 48
+IVs: 18 HP / 14 Atk / 19 Def / 15 SpA / 12 SpD / 14 Spe
+Ability: Iron Fist
+Adamant Nature
+- Shadow Punch
+- Phantom Force
+- Mega Punch
+- High Horsepower
+
+Camerupt @ Sitrus Berry
+Level: 49
+IVs: 20 HP / 13 Atk / 16 Def / 20 SpA / 13 SpD / 14 Spe
+Ability: Solid Rock
+Quiet Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_DARCY ===
 Name: DARCY

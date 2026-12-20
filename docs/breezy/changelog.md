@@ -47,7 +47,7 @@ a new one. Details live in the other documents; history lives in git.
 
 - Route trainers reworked from Route 102 to Route 119, Route 118 and Route 117, the Desert, the
   Rocky Canyon, Route 112 and Mt. Chimney, with new teams, movesets and abilities; new trainers in
-  several areas, including Team Magma in Meteor Falls.
+  several areas, including Team Magma in Meteor Falls and the Magma Hideout.
 - New teams and higher levels for Roxanne, Norman (second Gym, seven required
   trainers), Winona, Wattson and the Gym trainers; Team Aqua and Team Magma use
   their own species lines.

@@ -115,7 +115,7 @@ Design principles are in the repository's `AGENTS.md`.
 |---|---|---|
 | Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville and the Mauville Gym (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
-| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them; the later vanilla Aqua trainers, Matt, Archie and all other Magma trainers are still to be revised in story order (`trainers.md`) |
+| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers, Matt, Archie and Maxie's later battles are still to be revised in story order (`trainers.md`) |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
