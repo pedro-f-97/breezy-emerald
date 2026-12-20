@@ -1,6 +1,7 @@
 JaggedPass_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, JaggedPass_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, JaggedPass_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, JaggedPass_OnFrame
 	.byte 0
 
 JaggedPass_OnResume:
@@ -9,7 +10,87 @@ JaggedPass_OnResume:
 
 JaggedPass_OnTransition:
 	call_if_eq VAR_JAGGED_PASS_ASH_WEATHER, 1, JaggedPass_EventScript_SetWeatherAsh
+	call_if_eq VAR_MAGMA_HIDEOUT_STATE, 1, JaggedPass_EventScript_SetRivalGfx
 	end
+
+JaggedPass_OnFrame:
+	map_script_2 VAR_MAGMA_HIDEOUT_STATE, 1, JaggedPass_EventScript_RivalAfterEscape
+	.2byte 0
+
+JaggedPass_EventScript_SetRivalGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, JaggedPass_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+JaggedPass_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+@ Breezy Emerald: after the escape from the Magma Hideout the player comes out
+@ of its door (16, 18) to (16, 19); the rival follows, talks and leaves west.
+JaggedPass_EventScript_RivalAfterEscape::
+	lockall
+	applymovement LOCALID_PLAYER, JaggedPass_Movement_PlayerStepAside
+	waitmovement 0
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, JaggedPass_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, JaggedPass_EventScript_PlayBrendanMusic
+	addobject LOCALID_JAGGED_PASS_RIVAL
+	applymovement LOCALID_JAGGED_PASS_RIVAL, JaggedPass_Movement_RivalComeOut
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, JaggedPass_EventScript_MayFindHelp
+	call_if_eq VAR_RESULT, FEMALE, JaggedPass_EventScript_BrendanFindHelp
+	closemessage
+	applymovement LOCALID_JAGGED_PASS_RIVAL, JaggedPass_Movement_RivalLeave
+	waitmovement 0
+	removeobject LOCALID_JAGGED_PASS_RIVAL
+	fadedefaultbgm
+	setvar VAR_MAGMA_HIDEOUT_STATE, 2
+	releaseall
+	end
+
+JaggedPass_EventScript_PlayMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+JaggedPass_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+JaggedPass_EventScript_MayFindHelp::
+	msgbox JaggedPass_Text_MayFindHelp, MSGBOX_DEFAULT
+	return
+
+JaggedPass_EventScript_BrendanFindHelp::
+	msgbox JaggedPass_Text_BrendanFindHelp, MSGBOX_DEFAULT
+	return
+
+JaggedPass_Movement_PlayerStepAside:
+	walk_right
+	face_left
+	step_end
+
+JaggedPass_Movement_RivalComeOut:
+	walk_down
+	face_right
+	step_end
+
+@ From (16, 19) down and west along the path
+JaggedPass_Movement_RivalLeave:
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
 
 JaggedPass_EventScript_SetWeatherAsh::
 	setweather WEATHER_VOLCANIC_ASH
@@ -167,3 +248,18 @@ JaggedPass_Text_AutumnPostBattle:
 	.string "What is that odd rock protrusion\n"
 	.string "a little up the hill from here?$"
 
+JaggedPass_Text_MayFindHelp:
+	.string "MAY: That was way too close…\p"
+	.string "We have to find some way to stop\n"
+	.string "them. I know someone who might be\l"
+	.string "able to help us.\p"
+	.string "Give me a little time, {PLAYER}{KUN}.\n"
+	.string "We'll talk soon!$"
+
+JaggedPass_Text_BrendanFindHelp:
+	.string "BRENDAN: That was way too close…\p"
+	.string "We have to find some way to stop\n"
+	.string "them. I know someone who might be\l"
+	.string "able to help us.\p"
+	.string "Give me a little time, {PLAYER}.\n"
+	.string "We'll talk soon!$"

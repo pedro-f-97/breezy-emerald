@@ -180,7 +180,7 @@
 #define VAR_RUSTURF_TUNNEL_STATE                         0x409A
 #define VAR_FORTREE_STEVEN_STATE                         0x409B // Breezy Emerald: 0 = Steven waiting at the west entrance, 1 = Devon Scope given, 2 = Scott and Greta waiting (Winona beaten), 3 = Arena rules explained, 4 = Greta's challenge done
 #define VAR_ELITE_4_STATE                                0x409C
-#define VAR_UNUSED_0x409D                                0x409D // Unused Var
+#define VAR_MAGMA_HIDEOUT_STATE                          0x409D // Breezy Emerald: 0 = before the Groudon scene, 1 = escaped, rival waiting in Jagged Pass, 2 = rival gone
 #define VAR_MOSSDEEP_SPACE_CENTER_STAIR_GUARD_STATE      0x409E
 #define VAR_MOSSDEEP_SPACE_CENTER_STATE                  0x409F
 #define VAR_SLATEPORT_HARBOR_STATE                       0x40A0

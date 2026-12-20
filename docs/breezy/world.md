@@ -330,17 +330,25 @@ Psyducks.
 
 - The Fiery Path is closed below its north door by three Strength boulders, a
   Team Magma drilling machine and a Magma Grunt who only talks, so Route 112
-  north and south are not linked through the cave. After the Meteorite is
-  recovered in the Magma Hideout the Grunt and the machine are gone and the boulders need Strength (Heat
-  Badge). The Toxic TM branch and the Fire Stone stay on the south side.
+  north and south are not linked through the cave. After the Groudon scene in
+  the Magma Hideout the Grunt and the machine are gone and the boulders need
+  Strength (Heat Badge). The Toxic TM branch and the Fire Stone stay on the south side.
 - The Fiery Path has a second entrance that leads to the Magma Hideout's
   second floor, whose zigzag corridors are blocked by two Strength boulders.
 - The Magma Hideout entrance in Jagged Pass is always open and unguarded. The
   Magma Emblem is no longer given.
 - Mt. Chimney has no Team Aqua and Team Magma event: its trainers and the Lava
-  Cookie lady are there from the start. The Meteorite machine is on the
-  Hideout's lowest floor; taking the Meteorite from it brings Prof. Cozmo home
-  to Fallarbor Town and frees the Fiery Path.
+  Cookie lady are there from the start. The Meteorite machine stands on the
+  Hideout's top floor and does not respond.
+- Groudon scene on the Hideout's top floor: on the way to Maxie, Tabitha
+  blocks the corridor and battles the player (required; after a loss the scene
+  restarts). Beaten, he hands over the METEORITE. Maxie awakens Groudon with
+  the RED ORB and keeps it under his control; Maxie is not fought. The rival
+  (May for a male player, Brendan for a female) arrives, the two escape to
+  Jagged Pass, and the rival says they must find a way to stop Team Magma and
+  leaves. Afterwards the Hideout is empty, Prof. Cozmo is home in Fallarbor
+  Town and the Fiery Path is freed. The scene does not start Captain Stern's
+  events in Slateport City.
 
 ## Fortree City
 

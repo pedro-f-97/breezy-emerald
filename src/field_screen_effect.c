@@ -1319,6 +1319,12 @@ void DoOrbEffect(void)
         tBlueOrb = FALSE;
         tCenterX = 120;
     }
+    // Breezy Emerald: red Orb right of centre (Maxie in the Magma Hideout)
+    else if (gSpecialVar_Result == 4)
+    {
+        tBlueOrb = FALSE;
+        tCenterX = 136;
+    }
     else
     {
         tBlueOrb = TRUE;

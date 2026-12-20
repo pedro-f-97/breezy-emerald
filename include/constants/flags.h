@@ -97,9 +97,9 @@
 #define FLAG_HIDE_MAUVILLE_CITY_GYM_GUARD    0x41 // Breezy Emerald: guard blocking the Mauville Gym door until Team Magma is beaten in New Mauville (was FLAG_UNUSED_0x041)
 #define FLAG_HIDE_NEW_MAUVILLE_MAGMA    0x42 // Breezy Emerald: Team Magma in New Mauville until the Admin candidate is beaten (was FLAG_UNUSED_0x042)
 #define FLAG_HIDE_NEW_MAUVILLE_WATTSON    0x43 // Breezy Emerald: Wattson beside the Admin candidate in New Mauville (was FLAG_UNUSED_0x043)
-#define FLAG_UNUSED_0x044    0x44 // Unused Flag
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
-#define FLAG_UNUSED_0x046    0x46 // Unused Flag
+#define FLAG_HIDE_MAGMA_HIDEOUT_4F_TABITHA    0x44 // Breezy Emerald: Tabitha in the Magma Hideout 4F until the Groudon scene (was FLAG_UNUSED_0x044)
+#define FLAG_HIDE_MAGMA_HIDEOUT_4F_RIVAL    0x45 // Breezy Emerald: the rival in the Magma Hideout 4F until the Groudon scene (was FLAG_UNUSED_0x045)
+#define FLAG_HIDE_JAGGED_PASS_RIVAL    0x46 // Breezy Emerald: the rival outside the Magma Hideout after the escape (was FLAG_UNUSED_0x046)
 #define FLAG_UNUSED_0x047    0x47 // Unused Flag
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
