@@ -335,6 +335,8 @@ Psyducks.
   Badge). The Toxic TM branch and the Fire Stone stay on the south side.
 - The Fiery Path has a second entrance that leads to the Magma Hideout's
   second floor, whose zigzag corridors are blocked by two Strength boulders.
+- The Magma Hideout entrance in Jagged Pass is always open and unguarded. The
+  Magma Emblem is no longer given.
 
 ## Fortree City
 
