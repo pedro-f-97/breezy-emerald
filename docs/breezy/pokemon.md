@@ -53,7 +53,7 @@ Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
 Route 112 (25–28, reached early from the north of Route 111), Desert and
 Desert Passage (26–28), Rocky Canyon (28–30), Route 119 (31–34), Route 118 (33–36), Route 117 (34–37), Mauville City (33–36),
 New Mauville (33–37), Fiery Path (26–28, entered from the south after
-Mauville City).
+Mauville City), Magma Hideout (38–41, one table for every floor).
 Early surfing: Lv. 15–21.
 
 ### Species notes
