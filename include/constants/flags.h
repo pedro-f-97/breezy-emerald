@@ -100,7 +100,7 @@
 #define FLAG_HIDE_MAGMA_HIDEOUT_4F_TABITHA    0x44 // Breezy Emerald: Tabitha in the Magma Hideout 4F until the Groudon scene (was FLAG_UNUSED_0x044)
 #define FLAG_HIDE_MAGMA_HIDEOUT_4F_RIVAL    0x45 // Breezy Emerald: the rival in the Magma Hideout 4F until the Groudon scene (was FLAG_UNUSED_0x045)
 #define FLAG_HIDE_JAGGED_PASS_RIVAL    0x46 // Breezy Emerald: the rival outside the Magma Hideout after the escape (was FLAG_UNUSED_0x046)
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
+#define FLAG_HIDE_MAGMA_HIDEOUT_1F_LEAVING_GRUNT    0x47 // Breezy Emerald: the Grunt leaving the Magma Hideout after the Groudon scene (was FLAG_UNUSED_0x047)
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
 #define FLAG_UNUSED_0x04A    0x4A // Unused Flag

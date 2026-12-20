@@ -347,8 +347,9 @@ Psyducks.
   (May for a male player, Brendan for a female) arrives, the two escape to
   Jagged Pass, and the rival says they must find a way to stop Team Magma and
   leaves. Afterwards the Hideout is empty, Prof. Cozmo is home in Fallarbor
-  Town and the Fiery Path is freed. The scene does not start Captain Stern's
-  events in Slateport City.
+  Town and the Fiery Path is freed. The next time the player enters, a Grunt
+  by the entrance says Team Magma no longer needs the Hideout and leaves. The
+  scene does not start Captain Stern's events in Slateport City.
 
 ## Fortree City
 

@@ -49,6 +49,7 @@ JaggedPass_EventScript_RivalAfterEscape::
 	waitmovement 0
 	removeobject LOCALID_JAGGED_PASS_RIVAL
 	fadedefaultbgm
+	clearflag FLAG_HIDE_MAGMA_HIDEOUT_1F_LEAVING_GRUNT
 	setvar VAR_MAGMA_HIDEOUT_STATE, 2
 	releaseall
 	end
