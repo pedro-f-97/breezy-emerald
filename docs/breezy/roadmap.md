@@ -127,6 +127,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Team Magma in New Mauville (Mauville Gym closed until it is beaten) | Implemented – Untested | `world.md` |
 | Route 110 Closed for a Bicycle Race (until Flannery) | Implemented – Untested | `world.md` |
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |
+| Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
@@ -293,7 +294,7 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
 2. **Teams Aqua and Magma** become more threatening: fewer repeated
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
-   Primal Reversion. Groudon's awakening is done (`world.md`).
+   Primal Reversion. Groudon's awakening and its drought are done (`world.md`).
 3. **Two arcs**: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys
    arc caused by it, inspired by the Delta Episode (Zinnia has no sprite in
    the project). **Guest legendaries**: at some points a legendary joins the

@@ -350,6 +350,12 @@ Psyducks.
   Town and the Fiery Path is freed. The next time the player enters, a Grunt
   by the entrance says Team Magma no longer needs the Hideout and leaves. The
   scene does not start Captain Stern's events in Slateport City.
+- Groudon's drought: from the Groudon scene on, towns, routes and the sea have
+  a drought instead of their normal weather (clear, sunny, cloudy or rain,
+  including the Route 119 and 123 cycles), so battles there start in sunshine.
+  The Desert's sandstorm, volcanic ash, Mt. Pyre's fog and the other special
+  weathers stay; caves, buildings and underwater areas are unaffected. It has
+  no end yet.
 
 ## Fortree City
 
