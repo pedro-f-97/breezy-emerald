@@ -333,6 +333,8 @@ Psyducks.
   north and south are not linked through the cave. After the Mt. Chimney event
   the Grunt and the machine are gone and the boulders need Strength (Heat
   Badge). The Toxic TM branch and the Fire Stone stay on the south side.
+- The Fiery Path has a second entrance that leads to the Magma Hideout's
+  second floor, whose zigzag corridors are blocked by two Strength boulders.
 
 ## Fortree City
 
