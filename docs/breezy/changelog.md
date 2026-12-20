@@ -20,6 +20,7 @@ a new one. Details live in the other documents; history lives in git.
   indicator.
 - Battles take the day/night tint of the map outside.
 - Overworld fog does not change battles.
+- Weather moves and abilities can replace the map's weather in battle.
 - Fixed a freeze on the first move after choosing a new Pokémon when
   one of yours fainted.
 - Fixed Pokémon of the second trainer in battles against two trainers

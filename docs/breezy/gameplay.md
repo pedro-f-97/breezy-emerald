@@ -18,6 +18,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `B_FORCE_SET_STYLE` (battle.h) | `TRUE` | Set battle style always (new) |
 | `B_DYNAMAX_ENABLED`, `B_TERA_ENABLED` (battle.h) | `FALSE` | Nobody can Dynamax or Terastallize, AI included (new) |
 | `B_OVERWORLD_FOG` (battle.h) | `GEN_3` | Map fog has no battle effect |
+| `B_OVERWORLD_WEATHER_OVERRIDE` (battle.h) | `GEN_8` | Moves and abilities can replace the map's weather in battle for their normal duration |
 | `B_WAIT_TIME_MULTIPLIER` (battle.h) | `8` | Battle message pauses halved |
 | `B_INSTANT_WEATHER_INDICATORS` (battle.h) | `TRUE` | Weather indicator does not slide in |
 | `B_SHOW_TYPES` (battle.h) | `SHOW_TYPES_SEEN` | Type icons in battle for seen species |
