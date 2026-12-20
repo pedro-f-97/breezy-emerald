@@ -330,13 +330,17 @@ Psyducks.
 
 - The Fiery Path is closed below its north door by three Strength boulders, a
   Team Magma drilling machine and a Magma Grunt who only talks, so Route 112
-  north and south are not linked through the cave. After the Mt. Chimney event
-  the Grunt and the machine are gone and the boulders need Strength (Heat
+  north and south are not linked through the cave. After the Meteorite is
+  recovered in the Magma Hideout the Grunt and the machine are gone and the boulders need Strength (Heat
   Badge). The Toxic TM branch and the Fire Stone stay on the south side.
 - The Fiery Path has a second entrance that leads to the Magma Hideout's
   second floor, whose zigzag corridors are blocked by two Strength boulders.
 - The Magma Hideout entrance in Jagged Pass is always open and unguarded. The
   Magma Emblem is no longer given.
+- Mt. Chimney has no Team Aqua and Team Magma event: its trainers and the Lava
+  Cookie lady are there from the start. The Meteorite machine is on the
+  Hideout's lowest floor; taking the Meteorite from it brings Prof. Cozmo home
+  to Fallarbor Town and frees the Fiery Path.
 
 ## Fortree City
 

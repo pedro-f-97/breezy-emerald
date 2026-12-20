@@ -221,3 +221,30 @@ MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
 	.string "any need for this blasted volcano.\p"
 	.string "I am going after GROUDON, so this\n"
 	.string "is where we part!$"
+
+MagmaHideout_4F_EventScript_MeteoriteMachine::
+	lockall
+	goto_if_set FLAG_RECEIVED_METEORITE, MagmaHideout_4F_EventScript_MachineOff
+	msgbox MagmaHideout_4F_Text_MeteoriteLeftBehind, MSGBOX_DEFAULT
+	giveitem ITEM_METEORITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_METEORITE
+	setflag FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY
+	clearflag FLAG_HIDE_FALLARBOR_HOUSE_PROF_COZMO
+	setflag FLAG_HIDE_METEOR_FALLS_1F_1R_COZMO
+	releaseall
+	end
+
+MagmaHideout_4F_EventScript_MachineOff::
+	msgbox MagmaHideout_4F_Text_MachineMakesNoResponse, MSGBOX_DEFAULT
+	releaseall
+	end
+
+MagmaHideout_4F_Text_MeteoriteLeftBehind:
+	.string "They left the METEORITE here…\p"
+	.string "It seems to have already served\n"
+	.string "its purpose.$"
+
+MagmaHideout_4F_Text_MachineMakesNoResponse:
+	.string "This mysterious machine…\n"
+	.string "It makes no response whatsoever.$"

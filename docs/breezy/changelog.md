@@ -77,7 +77,7 @@ a new one. Details live in the other documents; history lives in git.
 - Fortree City and Route 119: Steven gives the Devon Scope, Wally replaces the
   rival and gives HM02 Fly, the way south is blocked until Winona is beaten,
   and Team Aqua no longer takes over the Weather Institute.
-- The Fiery Path is blocked by Team Magma until the Mt. Chimney event; a cave
+- The Fiery Path is blocked by Team Magma until the Meteorite is recovered in the Magma Hideout; a cave
   in Fallarbor Town replaces the Battle Tent. Verdanturf Town has no Battle
   Tent either.
 - Many routes and towns redrawn with new items; Rustboro Gym is a single
