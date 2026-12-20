@@ -92,9 +92,55 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem
+Level: 46
+IVs: 6 HP / 5 Atk / 17 Def / 3 SpA / 16 SpD / 4 Spe
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Blast
+- Earthquake
+- Explosion
+
+Excadrill
+Level: 46
+IVs: 5 HP / 17 Atk / 6 Def / 4 SpA / 7 SpD / 16 Spe
+Ability: Mold Breaker
+Adamant Nature
+- Drill Run
+- Rock Slide
+- Swords Dance
+- Metal Claw
+
+Gigalith
+Level: 46
+IVs: 7 HP / 16 Atk / 15 Def / 4 SpA / 5 SpD / 3 Spe
+Ability: Sturdy
+Relaxed Nature
+- Power Gem
+- Rock Slide
+- Smack Down
+- Headbutt
+
+Aggron
+Level: 47
+IVs: 6 HP / 15 Atk / 17 Def / 5 SpA / 4 SpD / 3 Spe
+Ability: Rock Head
+Impish Nature
+- Iron Head
+- Rock Slide
+- Take Down
+- Protect
+
+Krookodile
+Level: 47
+IVs: 5 HP / 18 Atk / 4 Def / 6 SpA / 7 SpD / 16 Spe
+Ability: Intimidate
+Adamant Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
 Name: GRUNT
@@ -2724,9 +2770,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ninetales
+Level: 46
+IVs: 7 HP / 4 Atk / 5 Def / 17 SpA / 6 SpD / 16 Spe
+Ability: Flash Fire
+Timid Nature
+- Flamethrower
+- Extrasensory
+- Nasty Plot
+- Will-O-Wisp
+
+Houndoom
+Level: 46
+IVs: 5 HP / 6 Atk / 4 Def / 15 SpA / 7 SpD / 17 Spe
+Ability: Unnerve
+Hasty Nature
+- Incinerate
+- Foul Play
+- Torment
+- Nasty Plot
+
+Magcargo
+Level: 47
+IVs: 16 HP / 3 Atk / 17 Def / 5 SpA / 6 SpD / 4 Spe
+Ability: Magma Armor
+Bold Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Recover
 
 === TRAINER_SHEILA ===
 Name: SHEILA
@@ -2737,9 +2809,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom
+Level: 46
+IVs: 6 HP / 15 Atk / 5 Def / 4 SpA / 6 SpD / 16 Spe
+Ability: Technician
+Adamant Nature
+- Mach Punch
+- Force Palm
+- Seed Bomb
+- Spore
+
+Magmar
+Level: 47
+IVs: 5 HP / 3 Atk / 6 Def / 17 SpA / 4 SpD / 15 Spe
+Ability: Flame Body
+Modest Nature
+- Flamethrower
+- Lava Plume
+- Confuse Ray
+- Low Kick
 
 === TRAINER_SHIRLEY ===
 Name: SHIRLEY
@@ -2750,9 +2838,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal
+Level: 46
+IVs: 15 HP / 5 Atk / 17 Def / 4 SpA / 6 SpD / 3 Spe
+Ability: Shell Armor
+Bold Nature
+- Lava Plume
+- Body Slam
+- Rapid Spin
+- Iron Defense
+
+Heatmor
+Level: 46
+IVs: 6 HP / 16 Atk / 4 Def / 7 SpA / 5 SpD / 15 Spe
+Ability: Flash Fire
+Hasty Nature
+- Fire Lash
+- Slash
+- Hone Claws
+- Incinerate
+
+Camerupt
+Level: 47
+IVs: 7 HP / 5 Atk / 6 Def / 17 SpA / 15 SpD / 4 Spe
+Ability: Solid Rock
+Quiet Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_JESSICA_1 ===
 Name: JESSICA
@@ -7130,13 +7244,45 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 21
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Hariyama
+Level: 46
+IVs: 18 HP / 17 Atk / 7 Def / 4 SpA / 6 SpD / 5 Spe
+Ability: Guts
+Adamant Nature
+- Fake Out
+- Close Combat
+- Knock Off
+- Bulk Up
 
-Makuhita
-Level: 21
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Mienfoo
+Level: 46
+IVs: 6 HP / 18 Atk / 5 Def / 7 SpA / 4 SpD / 19 Spe
+Ability: Regenerator
+Jolly Nature
+- Drain Punch
+- U-turn
+- Force Palm
+- Aura Sphere
+
+Medicham
+Level: 47
+IVs: 8 HP / 5 Atk / 6 Def / 4 SpA / 18 SpD / 19 Spe
+Ability: Telepathy
+Calm Nature
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Recover
+
+Machamp
+Level: 47
+IVs: 7 HP / 19 Atk / 18 Def / 5 SpA / 6 SpD / 4 Spe
+Ability: Guts
+Adamant Nature
+- Low Sweep
+- Knock Off
+- Dual Chop
+- Bulk Up
 
 === TRAINER_SHELBY_2 ===
 Name: SHELBY
@@ -7152,6 +7298,10 @@ Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 Makuhita
+Level: 30
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+Mienfoo
 Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -7172,6 +7322,10 @@ Hariyama
 Level: 33
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
+Mienfoo
+Level: 33
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+
 === TRAINER_SHELBY_4 ===
 Name: SHELBY
 Class: Expert
@@ -7189,6 +7343,10 @@ Hariyama
 Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
+Mienfoo
+Level: 36
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+
 === TRAINER_SHELBY_5 ===
 Name: SHELBY
 Class: Expert
@@ -7203,6 +7361,10 @@ Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
 Hariyama
+Level: 39
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+
+Mienfoo
 Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
@@ -20011,7 +20173,7 @@ Geodude
 Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Numel
+Roggenrola
 Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
@@ -20024,15 +20186,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Numel
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
 Graveler
+Level: 28
+IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+
+Boldore
+Level: 28
+IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+
+Drilbur
 Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
@@ -20045,15 +20207,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Numel
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
 Graveler
+Level: 30
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Boldore
+Level: 30
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Drilbur
 Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
@@ -20066,15 +20228,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machoke
+Graveler
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-Camerupt
+Excadrill
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-Golem
+Lairon
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 

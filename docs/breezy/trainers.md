@@ -168,5 +168,6 @@ In story order:
 | Route 111 (south, before Rock Smash) | Four route trainers and the Winstrate family (four in a row) | 36–37, 36–38 |
 | Route 111 (south, past Rock Smash) | Two route trainers | 44–45 |
 | Route 112 (south) | Four route trainers, reached after the Rock Smash rocks of Route 111; the first Trent battle only, his rematches keep their old levels | 44–45 |
+| Mt. Chimney | Five route trainers with two to five Pokémon each, a little above Route 112 (south); their rematches keep their old levels | 46–47 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
