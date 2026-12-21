@@ -548,6 +548,16 @@ PetalburgWoods_EventScript_Hazel::
 	msgbox PetalburgWoods_Text_HazelPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+PetalburgWoods_EventScript_Flora::
+	trainerbattle_single TRAINER_FLORA, PetalburgWoods_Text_FloraIntro, PetalburgWoods_Text_FloraDefeat
+	msgbox PetalburgWoods_Text_FloraPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_EventScript_Nico::
+	trainerbattle_single TRAINER_NICO, PetalburgWoods_Text_NicoIntro, PetalburgWoods_Text_NicoDefeat
+	msgbox PetalburgWoods_Text_NicoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 PetalburgWoods_EventScript_TiaAndNia::
 	trainerbattle_double TRAINER_TIA_AND_NIA, PetalburgWoods_Text_TiaAndNiaIntro, PetalburgWoods_Text_TiaAndNiaDefeat, PetalburgWoods_Text_TiaAndNiaNotEnoughMons
 	msgbox PetalburgWoods_Text_TiaAndNiaPostBattle, MSGBOX_AUTOCLOSE
@@ -595,6 +605,31 @@ PetalburgWoods_Text_HazelDefeat:
 PetalburgWoods_Text_HazelPostBattle:
 	.string "My POKéMON came from the fields\n"
 	.string "outside, but they love this shade.$"
+
+PetalburgWoods_Text_FloraIntro:
+	.string "Can you smell the forest air?\n"
+	.string "My POKéMON love this fragrance!\p"
+	.string "Let's see how you handle it!$"
+
+PetalburgWoods_Text_FloraDefeat:
+	.string "Oh my, my little ones wilted…$"
+
+PetalburgWoods_Text_FloraPostBattle:
+	.string "The scent of the woods is calming,\n"
+	.string "but someone deeper in smells off.$"
+
+PetalburgWoods_Text_NicoIntro:
+	.string "That man in the blue bandana up\n"
+	.string "ahead looks suspicious to me.\p"
+	.string "If you want to reach him, you'll\n"
+	.string "have to get past me first!$"
+
+PetalburgWoods_Text_NicoDefeat:
+	.string "I see. You're better than you look.$"
+
+PetalburgWoods_Text_NicoPostBattle:
+	.string "Be careful with that guy.\n"
+	.string "He's definitely up to something.$"
 
 PetalburgWoods_Text_TiaAndNiaIntro:
 	.string "TIA: We're exploring the woods!\n"

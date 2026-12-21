@@ -888,6 +888,9 @@
 #define TRAINER_ROYCE                       881 // Breezy Emerald: Rocky Canyon
 #define TRAINER_TETSUO                      882 // Breezy Emerald: Rocky Canyon
 #define TRAINER_CORVIN                      883 // Breezy Emerald: Rocky Canyon
+#define TRAINER_TOBY                        884 // Breezy Emerald: Route 103
+#define TRAINER_FLORA                       885 // Breezy Emerald: Petalburg Woods
+#define TRAINER_NICO                        886 // Breezy Emerald: Petalburg Woods
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 8 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
@@ -895,7 +898,7 @@
 
 // Breezy Emerald: MAX_TRAINERS_COUNT_EMERALD raised from 864 to 896 (32 more trainer flags);
 // this moves the system flags and makes older saves incompatible.
-#define TRAINERS_COUNT_EMERALD     884
+#define TRAINERS_COUNT_EMERALD     887
 #define MAX_TRAINERS_COUNT_EMERALD 896
 
 #if IS_FRLG

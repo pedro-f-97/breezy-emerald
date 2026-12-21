@@ -257,6 +257,11 @@ Route103_EventScript_RouteSign::
 	msgbox Route103_Text_RouteSign, MSGBOX_SIGN
 	end
 
+Route103_EventScript_Youngster::
+	trainerbattle_single TRAINER_TOBY, Route103_Text_YoungsterIntro, Route103_Text_YoungsterDefeated
+	msgbox Route103_Text_YoungsterPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 Route103_EventScript_Daisy::
 	trainerbattle_single TRAINER_DAISY, Route103_Text_DaisyIntro, Route103_Text_DaisyDefeated
 	msgbox Route103_Text_DaisyPostBattle, MSGBOX_AUTOCLOSE

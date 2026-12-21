@@ -168,7 +168,7 @@ In story order:
 
 | Stage | Trainers | Levels |
 |---|---|---|
-| Route 103 | Rival | 5 |
+| Route 103 | Required Youngster, then the rival | 4–5 |
 | Route 102 | Four route trainers | 5–6 |
 | Petalburg City | Wally, required | 7 |
 | Route 104 | Three route trainers | 7–8 |
@@ -179,7 +179,7 @@ In story order:
 | Roxanne | Four Pokémon | 15–18 |
 | Rustboro rival | Three Pokémon, starter evolved | 16–18 |
 | Scott's Battle Dome | Tucker, three battles | 15–17 |
-| Petalburg Woods (Cut area) | Picnicker Hazel, the Deep Woods opening Grunt | 17–18 |
+| Petalburg Woods (Cut area) | Picnicker Hazel, Aroma Lady Flora, Cooltrainer Nico, the Deep Woods opening Grunt | 17–18 |
 | Deep Petalburg Woods | Five Grunts, then Shelly | 17–19, 22 |
 | Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 18–20 |
 | Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |

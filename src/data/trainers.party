@@ -22329,3 +22329,108 @@ Jolly Nature
 - Double Hit
 - Tri Attack
 - Agility
+
+=== TRAINER_TOBY ===
+Name: TOBY
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / HP Aware
+
+Farfetch'd
+Level: 4
+IVs: 2 HP / 4 Atk / 1 Def / 0 SpA / 3 SpD / 2 Spe
+Ability: Keen Eye
+Docile Nature
+- Peck
+- Sand Attack
+
+=== TRAINER_FLORA ===
+Name: FLORA
+Class: Aroma Lady
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Sunkern
+Level: 18
+IVs: 5 HP / 2 Atk / 9 Def / 3 SpA / 12 SpD / 4 Spe
+Ability: Early Bird
+Careful Nature
+- Absorb
+- Mega Drain
+- Razor Leaf
+- Growth
+
+Bellsprout
+Level: 18
+IVs: 3 HP / 11 Atk / 4 Def / 6 SpA / 1 SpD / 8 Spe
+Ability: Chlorophyll
+Jolly Nature
+- Vine Whip
+- Wrap
+- Sleep Powder
+- Stun Spore
+
+Budew
+Level: 18
+IVs: 7 HP / 3 Atk / 2 Def / 13 SpA / 5 SpD / 4 Spe
+Ability: Poison Point
+Hardy Nature
+- Absorb
+- Growth
+- Stun Spore
+- Worry Seed
+
+Petilil
+Level: 18
+IVs: 2 HP / 4 Atk / 10 Def / 5 SpA / 3 SpD / 12 Spe
+Ability: Own Tempo
+Naive Nature
+- Mega Drain
+- Magical Leaf
+- Charm
+- Helping Hand
+
+=== TRAINER_NICO ===
+Name: NICO
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Aipom
+Level: 18
+IVs: 6 HP / 14 Atk / 5 Def / 2 SpA / 4 SpD / 13 Spe
+Ability: Pickup
+Jolly Nature
+- Fury Swipes
+- Brick Break
+- Thief
+- Sand Attack
+
+Audino
+Level: 18
+IVs: 14 HP / 3 Atk / 12 Def / 6 SpA / 2 SpD / 4 Spe
+Ability: Regenerator
+Bold Nature
+- Disarming Voice
+- Baby-Doll Eyes
+- Thunder Wave
+- Protect
+
+Kecleon
+Level: 18
+IVs: 5 HP / 13 Atk / 6 Def / 3 SpA / 2 SpD / 11 Spe
+Ability: Color Change
+Adamant Nature
+- Shadow Sneak
+- Fury Swipes
+- Thief
+- Psybeam

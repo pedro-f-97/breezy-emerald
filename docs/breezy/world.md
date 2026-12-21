@@ -107,7 +107,8 @@ Psyducks.
 
 ## Route 103
 
-- The rival battle is required; afterwards the rival does not send the
+- A Youngster at the entrance must be beaten before going on, and the
+  rival battle is required too; afterwards the rival does not send the
   player back to the lab or give Poké Balls. No rival scene in Oldale Town.
 - Nine Psyducks on the west beach block surfing from Oldale's side to the
   east part and Route 110. They leave when given the Soothing Tea (new key

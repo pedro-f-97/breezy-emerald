@@ -69,6 +69,19 @@ Route102_Text_TianaPostBattle:
 	.string "To keep winning my way up, I see that\n"
 	.string "I have to catch more POKéMON.$"
 
+Route103_Text_YoungsterIntro:
+	.string "My mom just gave me this\n"
+	.string "Pokémon because I love leeks.\p"
+	.string "I'm going to train it, and you're\n"
+	.string "my first opponent!$"
+
+Route103_Text_YoungsterDefeated:
+	.string "I lost…$"
+
+Route103_Text_YoungsterPostBattle:
+	.string "I need to train a lot more.\n"
+	.string "I'll get this leek lover strong!$"
+
 Route103_Text_DaisyIntro:
 	.string "Did you feel the tug of our\n"
 	.string "soul-soothing fragrance?$"
