@@ -206,8 +206,9 @@ placed and no table is defined yet.
 
 - One `honey_mons` table per map, with the same slots as the grass; each
   tree is placed and each table defined one at a time.
-- Not yet decided: a Honey source in the world, and how the species show in
-  the DexNav and the world viewer.
+- An NPC that introduces honey trees to the player; who and where are not
+  yet decided.
+- Not yet decided: how the species show in the DexNav and the world viewer.
 
 ### Team Aqua and Team Magma Rosters
 
