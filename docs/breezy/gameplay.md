@@ -232,10 +232,10 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
 - **Honey tree metatiles** (General tileset): `0x026` canopy in a tree
   line, `0x027` isolated canopy, `0x02E` trunk
   (`METATILE_General_HoneyTree_*`, all `MB_HONEY_TREE`). The tree is the
-  common 1x2 tree in pink: the front tree is drawn on the top layer with
-  palette 3 over the original green tiles, so the tree behind and the
-  shadow stay green. Its five tiles are `0x2A`, `0x2C`, `0x2D`, `0x3C`
-  and `0x3D`.
+  common 1x2 tree in pink, with white flowers and fallen petals: the front
+  tree is drawn on the top layer with palette 3 over the original green
+  tiles, so the tree behind and the shadow stay green. Its eight tiles are
+  `0x1A`, `0x1F`, `0x2A`, `0x2C`, `0x2D`, `0x3A`, `0x3C` and `0x3D`.
 - **Night palettes**: a `.pla` change alone does not rebuild the palette:
   touch the `.pal` file or do a clean build.
 - **Unobtainable on purpose**: never give a source to the Mega Stones of
