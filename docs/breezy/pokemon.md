@@ -16,7 +16,9 @@ Status is in `roadmap.md`; history is in git.
 - **Trade evolutions without a held item** also happen at level 36
   (`P_TRADE_EVO_LEVEL`); **trade evolutions with a held item** also
   happen by using the item from the Bag. See "Evolution Changes".
-- **Starters**: Treecko, Torchic and Mudkip.
+- **Starters**: Treecko, Torchic and Mudkip, with a fixed Nature and good, but
+  not perfect, IVs: no soft-resetting for a usable one, while perfect ones stay
+  worth chasing.
 - **In-game trades and fossils** will provide Pokémon from other
   generations (see "In-Game Trades and Fossils" in `roadmap.md`).
 

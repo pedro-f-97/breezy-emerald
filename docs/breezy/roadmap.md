@@ -19,6 +19,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Base Pokémon rules | Implemented – Validated | Provided by pokeemerald-expansion or set by a config value: Physical/Special Split, Fairy Type, latest moves and abilities, modern experience and breeding, Exp. Share as in Emerald, no level cap, vanilla shiny odds (`gameplay.md`) |
 | IVs, EVs and Natures | Implemented – Validated | `gameplay.md` |
 | Hidden Abilities | Implemented – Validated | Only through the DexNav (8%, caught species); no other source, by decision (`gameplay.md`) |
+| Fixed Starter Nature and IVs | Implemented – Untested | `pokemon.md` |
 | Obedience by Badge Count | Implemented – Untested | `gameplay.md` |
 | Mandatory Set Battle Style | Implemented – Validated | `gameplay.md` |
 | No Item Use in Trainer Battles | Implemented – Validated | `gameplay.md` |

@@ -1008,13 +1008,38 @@ void ChooseStarter(void)
     gMain.savedCallback = CB2_GiveStarter;
 }
 
+// Starters have a fixed Nature and fixed IVs (HP, Atk, Def, Spe, SpAtk, SpDef order).
+static const struct {
+    u8 nature;
+    u8 ivs[NUM_STATS];
+} sStarterTraits[3] =
+{
+    { NATURE_LONELY, { 14, 26, 12, 16, 13, 15 } }, // Treecko
+    { NATURE_NAUGHTY, { 15, 27, 13, 16, 14, 12 } }, // Torchic
+    { NATURE_MILD, { 16, 13, 14, 12, 25, 15 } }, // Mudkip
+};
+
+static void GiveStarterMon(enum Species species, u8 level, u8 starterId)
+{
+    struct Pokemon mon;
+    u32 personality = GetMonPersonality(species, MON_GENDER_RANDOM, sStarterTraits[starterId].nature, RANDOM_UNOWN_LETTER);
+    u32 i;
+
+    CreateMonWithIVs(&mon, species, level, personality, OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(&mon, MON_DATA_HP_IV + i, &sStarterTraits[starterId].ivs[i]);
+    CalculateMonStats(&mon);
+    GiveMonInitialMoveset(&mon);
+    GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
+}
+
 static void CB2_GiveStarter(void)
 {
     u16 starterMon;
 
     *GetVarPointer(VAR_STARTER_MON) = gSpecialVar_Result;
     starterMon = GetStarterPokemon(gSpecialVar_Result);
-    ScriptGiveMon(starterMon, 5, ITEM_NONE);
+    GiveStarterMon(starterMon, 5, gSpecialVar_Result);
     ResetTasks();
     PlayBattleBGM();
     SetMainCallback2(CB2_StartFirstBattle);

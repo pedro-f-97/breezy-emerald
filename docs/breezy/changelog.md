@@ -27,6 +27,8 @@ a new one. Details live in the other documents; history lives in git.
 
 ## Pokémon
 
+- Starters have a fixed Nature and good, but not perfect, IVs: no
+  soft-resetting for a usable one, while perfect ones stay worth chasing.
 - Wild encounters reworked across Hoenn: each evolution line in fewer
   places, new species from Generations I–VI, and day and night tables.
 - Feebas is fished with the Good Rod in Meteor Falls and on the Route 119

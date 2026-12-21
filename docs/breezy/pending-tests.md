@@ -35,6 +35,7 @@ Apply these to each area below; the area lists only what is specific to it.
 ## Pokémon scope and evolution
 
 - [ ] **National Pokédex** (debug) — the list ends at the last seen Pokémon up to #721 with no blanks; a seen later-generation evolution (Kingambit) appears right after; with every available non-mythical Pokémon caught, the Diploma shows the National Pokédex text.
+- [ ] **Starters** (new game) — each starter always has the same Nature and IVs; gender and shininess stay random.
 - [ ] **Evolution methods** — Ursaring and Stantler evolve at level 36; a Leader's Crest evolves Bisharp from the Bag; Primeape evolves levelling up knowing Rage Fist; trade evolutions happen at level 36 (a Graveler at 35 does not); Metal Coat on Onix evolves it from the Bag, Razor Fang on Gligar only at night, and both can still be held.
 - [ ] **Fossils** (new game) — the Desert Underpass gives only the Claw Fossil; Mirage Tower 4F only the Root Fossil, and taking it collapses the tower into the Desert with no lost-fossil message; Devon 2F revives both at Lv. 20, one at a time. The Meteor Falls crater gives the Skull Fossil (Cranidos) and the Deep Petalburg Woods dive spot the Dome Fossil (Kabuto), each once, with the nickname prompt.
 
