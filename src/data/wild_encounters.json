@@ -2950,7 +2950,7 @@
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_BURMY"
+                "species": "SPECIES_PARAS"
               },
               {
                 "min_level": 6,
@@ -2965,7 +2965,7 @@
               {
                 "min_level": 6,
                 "max_level": 7,
-                "species": "SPECIES_BURMY"
+                "species": "SPECIES_PARAS"
               },
               {
                 "min_level": 6,
@@ -2976,6 +2976,71 @@
                 "min_level": 6,
                 "max_level": 7,
                 "species": "SPECIES_CHERUBI"
+              }
+            ]
+          },
+          "honey_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_BURMY"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_LEDYBA"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_SHELMET"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_BURMY"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_LEDYBA"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_SHELMET"
+              },
+              {
+                "min_level": 5,
+                "max_level": 7,
+                "species": "SPECIES_TEDDIURSA"
+              },
+              {
+                "min_level": 5,
+                "max_level": 7,
+                "species": "SPECIES_MUNCHLAX"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_SHELMET"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_SHELMET"
+              },
+              {
+                "min_level": 5,
+                "max_level": 6,
+                "species": "SPECIES_SHELMET"
+              },
+              {
+                "min_level": 6,
+                "max_level": 7,
+                "species": "SPECIES_SHELMET"
               }
             ]
           }
