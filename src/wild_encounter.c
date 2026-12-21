@@ -67,6 +67,8 @@ EWRAM_DATA u8 gChainFishingDexNavStreak = 0;
 
 #include "data/wild_encounters.h"
 
+STATIC_ASSERT(NUM_HONEY_MONS_ENCOUNTER_SLOTS == NUM_LAND_MONS_ENCOUNTER_SLOTS, HoneyTablesMatchLandTables);
+
 const struct WildPokemon gWildFeebas = {20, 25, SPECIES_FEEBAS};
 
 static const u16 sRoute119WaterTileData[] =
@@ -216,6 +218,35 @@ u32 ChooseWildMonIndex_Land(void)
         wildMonIndex = 11 - wildMonIndex;
 
     return wildMonIndex;
+}
+
+// Breezy Emerald: honey tree slots, chosen with the honey_mons rates.
+static u32 ChooseWildMonIndex_Honey(void)
+{
+    static const u8 sSlotChances[NUM_HONEY_MONS_ENCOUNTER_SLOTS] =
+    {
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_0,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_1,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_2,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_3,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_4,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_5,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_6,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_7,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_8,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_9,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_10,
+        ENCOUNTER_CHANCE_HONEY_MONS_SLOT_11,
+    };
+    u32 i;
+    u32 rand = Random() % ENCOUNTER_CHANCE_HONEY_MONS_TOTAL;
+
+    for (i = 0; i < NUM_HONEY_MONS_ENCOUNTER_SLOTS - 1; i++)
+    {
+        if (rand < sSlotChances[i])
+            break;
+    }
+    return i;
 }
 
 // Mostly equivalent to ChooseWildMonIndex_Land
@@ -523,6 +554,9 @@ enum TimeOfDay GetTimeOfDayForEncounters(u32 headerId, enum WildPokemonArea area
     case WILD_AREA_HIDDEN:
         wildMonInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo;
         break;
+    case WILD_AREA_HONEY:
+        wildMonInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].honeyMonsInfo;
+        break;
     }
 
     if (wildMonInfo == NULL && !OW_TIME_OF_DAY_DISABLE_FALLBACK)
@@ -562,6 +596,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     switch (area)
     {
     case WILD_AREA_LAND:
+    case WILD_AREA_HONEY: // Breezy Emerald: honey tables have as many slots as the grass
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
             break;
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
@@ -575,7 +610,10 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         if (OW_STORM_DRAIN >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_WATER, ABILITY_STORM_DRAIN, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
             break;
 
-        wildMonIndex = ChooseWildMonIndex_Land();
+        if (area == WILD_AREA_HONEY)
+            wildMonIndex = ChooseWildMonIndex_Honey();
+        else
+            wildMonIndex = ChooseWildMonIndex_Land();
         break;
     case WILD_AREA_WATER:
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
@@ -1224,6 +1262,9 @@ static u8 GetMaxLevelOfSpeciesInWildTable(const struct WildPokemon *wildMon, enu
     case WILD_AREA_LAND:
         numMon = NUM_LAND_MONS_ENCOUNTER_SLOTS;
         break;
+    case WILD_AREA_HONEY:
+        numMon = NUM_HONEY_MONS_ENCOUNTER_SLOTS;
+        break;
     case WILD_AREA_WATER:
         numMon = NUM_WATER_MONS_ENCOUNTER_SLOTS;
         break;
@@ -1314,4 +1355,25 @@ u32 ChooseHiddenMonIndex(void)
 bool32 MapHasNoEncounterData(void)
 {
     return (GetCurrentMapWildMonHeaderId() == HEADER_NONE);
+}
+
+// Breezy Emerald: honey trees (MB_HONEY_TREE, EventScript_HoneyTree).
+static const struct WildPokemonInfo *GetHoneyTreeMonsInfo(void)
+{
+    u32 headerId = GetCurrentMapWildMonHeaderId();
+
+    if (headerId == HEADER_NONE)
+        return NULL;
+    return gWildMonHeaders[headerId].encounterTypes[GetTimeOfDayForEncounters(headerId, WILD_AREA_HONEY)].honeyMonsInfo;
+}
+
+void CheckHoneyTreeMons(void)
+{
+    gSpecialVar_Result = (GetHoneyTreeMonsInfo() != NULL);
+}
+
+void StartHoneyTreeBattle(void)
+{
+    TryGenerateWildMon(GetHoneyTreeMonsInfo(), WILD_AREA_HONEY, 0);
+    BattleSetup_StartScriptedWildBattle();
 }

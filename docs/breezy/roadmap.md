@@ -200,22 +200,12 @@ Pokédex keeps the official numbers.
 
 ### Honey Trees
 
-In progress: the tree metatiles and `MB_HONEY_TREE` exist ("Honey tree
-metatiles" in `gameplay.md`); the interaction, the battle and the tables
-are still to do.
-pokeemerald-expansion has no honey trees, only the Honey item (in the field
-it works like Sweet Scent; today it comes from Honey Gather and wild held
-items).
+In progress: the tree metatiles, the interaction and the battle exist
+("Honey trees" and "Honey tree metatiles" in `gameplay.md`); no tree is
+placed and no table is defined yet.
 
-- Generation IV style trees without the waiting time: the player puts Honey
-  on the tree ("You wait a few moments…") and a wild battle starts at once,
-  so no tree state is kept in the save data.
-- Activation: press A facing the tree, then a yes/no prompt; the attempt
-  always starts a battle and costs one Honey.
-- `MB_HONEY_TREE` checked in `src/field_control_avatar.c`, so one script
-  serves every tree; the battle started with `setwildbattle`/`dowildbattle`.
-- One table per map, with the same slots as the grass; each tree is placed
-  and each table defined one at a time.
+- One `honey_mons` table per map, with the same slots as the grass; each
+  tree is placed and each table defined one at a time.
 - Not yet decided: a Honey source in the world, and how the species show in
   the DexNav and the world viewer.
 

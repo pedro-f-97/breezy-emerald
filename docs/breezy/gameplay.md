@@ -156,6 +156,13 @@ Systems written or changed for the project, with their main code.
   as on the Route 102 pond, dropped the player on land still surfing).
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
+- **Honey trees**: pressing A facing an `MB_HONEY_TREE` metatile runs
+  `EventScript_HoneyTree` (`data/scripts/honey_tree.inc`). With Honey in the
+  Bag, a yes/no prompt spends one and a wild battle starts at once from the
+  map's `honey_mons` table (`StartHoneyTreeBattle`, `src/wild_encounter.c`):
+  the same slots and rates as the grass, the same ability effects, Repel
+  ignored, no tree state saved. Without Honey, or on a map with no table,
+  only a message shows.
 - **Time-of-Day Wild Encounters**: two periods (`GetEncounterPeriod`,
   `src/wild_encounter.c`): day 06:00–19:00 uses tables without a suffix,
   night 19:00–06:00 tables ending in `_Night`, falling back to the day

@@ -606,6 +606,8 @@ extern const u8 EventScript_StrengthBoulderAuto[];
 extern const u8 EventScript_UseSurfAuto[];
 extern const u8 EventScript_UseWaterfallAuto[];
 extern const u8 EventScript_UseRockClimbAuto[];
+// Breezy Emerald: honey trees
+extern const u8 EventScript_HoneyTree[];
 extern const u8 EventScript_FallDownHole[];
 extern const u8 EventScript_FieldPoison[];
 extern const u8 EventScript_EggHatch[];

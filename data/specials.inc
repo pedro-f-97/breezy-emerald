@@ -633,3 +633,5 @@ gSpecials::
 	def_special StickerManGetBragFlags
 	def_special CheckAddCoins
 	def_special InitTimeBasedEvents
+	def_special CheckHoneyTreeMons
+	def_special StartHoneyTreeBattle
