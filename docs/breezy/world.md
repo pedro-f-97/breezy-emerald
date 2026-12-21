@@ -23,11 +23,12 @@ ground items, gifts and shop stock, are shown in the world viewer.
   recommended them talk about held items instead.
 - **Poké Marts**: the city Marts share one common stock that unlocks with the
   number of badges, plus each city's own special items. The badge requirement
-  also applies in Lilycove Department Store 2F, the Battle Frontier Mart and
-  Trainer Hill. Honey is sold in Petalburg, Rustboro and Fortree.
+  also applies in Lilycove Department Store 2F, the Battle Frontier Mart.
+  Honey is sold in Petalburg, Rustboro and Fortree.
 - **Move Tutors** charge ¥250 per move and can teach any number of times.
 - **TM tutors** in the Pokémon Centers of Rustboro, Mauville, Dewford and
-  Sootopolis (`moves.md`).
+  Sootopolis (`moves.md`). They stand behind a counter on the west side and
+  are talked to across it; those four centers have no stairs to the 2F.
 - **Night lights**: lamps and Pokémon Center and Poké Mart signs glow at
   night (light objects in each map).
 
@@ -277,6 +278,8 @@ Psyducks.
 - Fallarbor Town has no Battle Tent; a cave entrance in its place leads to the
   Desert Underpass, open from the start. The Move Reminder charges ¥500 per
   move.
+- Rydel's bike shop is in Fallarbor Town instead of Mauville City; he gives
+  a single BIKE with two modes whatever the answer.
 - Desert Underpass: the Claw Fossil is there from the start. The Fossil
   Maniac's tunnel on Route 114 no longer leads to it (the dug end is a rock
   wall) and his cave-in line is removed.
@@ -287,6 +290,11 @@ Psyducks.
   were replaced by paths and steps). The former desert area is open ground
   with tall grass and a pond. The north and south parts are connected only
   through the Desert.
+- Route 111 has no Trainer Hill. In its mountain area, reached with Rock Climb,
+  the upper level holds the Plume Fossil, behind Rock Smash rocks, and seven
+  Rock Smash rocks stand on both levels (the others block no path). The
+  route's Rock Smash rocks give the Geodude line.
+- The Winstrate family's reward is a Choice Scarf instead of a Macho Brace.
 - The rival's required battle comes before the Desert, on the way to its north
   entrance; the rival gives the Go-Goggles after a win, and the scene repeats
   after a loss. No rival on Route 110, and none in Lavaridge Town after
@@ -315,15 +323,39 @@ Psyducks.
 - **Rocky Canyon** (new, In Progress): a route-type map between the Desert
   Passage and Route 119, with its own name and region map cells (no Fly
   point). Wild encounters happen anywhere on its floor. Three required
-  trainers. Still to do: items.
+  trainers and a few consumable items. Two Rock Climb walls and a Mach Bike
+  slope are optional; one of the items is reachable only with Rock Climb.
 
 ## Route 112 and Fiery Path
 
 - The Fiery Path is closed below its north door by three Strength boulders, a
   Team Magma drilling machine and a Magma Grunt who only talks, so Route 112
-  north and south are not linked through the cave. After the Mt. Chimney event
-  the Grunt and the machine are gone and the boulders need Strength (Heat
-  Badge). The Toxic TM branch and the Fire Stone stay on the south side.
+  north and south are not linked through the cave. After the Groudon scene in
+  the Magma Hideout the Grunt and the machine are gone and the boulders need
+  Strength (Heat Badge). The Toxic TM branch and the Fire Stone stay on the south side.
+- The Fiery Path has a second entrance that leads to the Magma Hideout's
+  second floor, whose zigzag corridors are blocked by two Strength boulders.
+- The Magma Hideout entrance in Jagged Pass is always open and unguarded. The
+  Magma Emblem is no longer given.
+- Mt. Chimney has no Team Aqua and Team Magma event: its trainers and the Lava
+  Cookie lady are there from the start. The Meteorite machine stands on the
+  Hideout's top floor and does not respond.
+- Groudon scene on the Hideout's top floor: on the way to Maxie, Tabitha
+  blocks the corridor and battles the player (required; after a loss the scene
+  restarts). Beaten, he hands over the METEORITE. Maxie awakens Groudon with
+  the RED ORB and keeps it under his control; Maxie is not fought. The rival
+  (May for a male player, Brendan for a female) arrives, the two escape to
+  Jagged Pass, and the rival says they must find a way to stop Team Magma and
+  leaves. Afterwards the Hideout is empty, Prof. Cozmo is home in Fallarbor
+  Town and the Fiery Path is freed. The next time the player enters, a Grunt
+  by the entrance says Team Magma no longer needs the Hideout and leaves. The
+  scene does not start Captain Stern's events in Slateport City.
+- Groudon's drought: from the Groudon scene on, towns, routes and the sea have
+  a drought instead of their normal weather (clear, sunny, cloudy or rain,
+  including the Route 119 and 123 cycles), so battles there start in sunshine.
+  The Desert's sandstorm, volcanic ash, Mt. Pyre's fog and the other special
+  weathers stay; caves, buildings and underwater areas are unaffected. It has
+  no end yet.
 
 ## Fortree City
 
@@ -373,13 +405,15 @@ Psyducks.
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City. After
   Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's badge line
   names Rock Climb.
+- **Verdanturf Town**: has no Battle Tent.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
-- **Mauville City**: Rydel gives a single BIKE with two modes whatever the
-  answer. There is no Game Corner and no Coin Case; the gray house in the
-  west of the city is the New Mauville entrance, and Route 110 has no
+- **Mauville City**: There is no Game Corner and no Coin Case; the gray house
+  in the west of the city is the New Mauville entrance, and Route 110 has no
   entrance. Wally, his uncle and Scott no longer appear in the city.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
-  of a tent).
+  of a tent). The road south of Mauville City is closed for a bicycle race
+  until Groudon awakens in the Magma Hideout; the guard, the cyclists and the
+  barriers then disappear.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.

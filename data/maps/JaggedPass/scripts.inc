@@ -1,96 +1,102 @@
 JaggedPass_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, JaggedPass_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, JaggedPass_OnTransition
-	map_script MAP_SCRIPT_ON_LOAD, JaggedPass_OnLoad
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, JaggedPass_OnFrame
 	.byte 0
 
 JaggedPass_OnResume:
 	setstepcallback STEP_CB_ASH
-	call_if_eq VAR_JAGGED_PASS_STATE, 0, JaggedPass_EventScript_CheckHasMagmaEmblem
 	end
-
-JaggedPass_EventScript_CheckHasMagmaEmblem::
-	checkitem ITEM_MAGMA_EMBLEM
-	goto_if_eq VAR_RESULT, TRUE, JaggedPass_EventScript_SetReadyToOpenHideout
-	return
-
-JaggedPass_EventScript_SetReadyToOpenHideout::
-	setvar VAR_JAGGED_PASS_STATE, 1
-	return
 
 JaggedPass_OnTransition:
 	call_if_eq VAR_JAGGED_PASS_ASH_WEATHER, 1, JaggedPass_EventScript_SetWeatherAsh
+	call_if_eq VAR_MAGMA_HIDEOUT_STATE, 1, JaggedPass_EventScript_SetRivalGfx
 	end
+
+JaggedPass_OnFrame:
+	map_script_2 VAR_MAGMA_HIDEOUT_STATE, 1, JaggedPass_EventScript_RivalAfterEscape
+	.2byte 0
+
+JaggedPass_EventScript_SetRivalGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, JaggedPass_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+JaggedPass_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+@ Breezy Emerald: after the escape from the Magma Hideout the player comes out
+@ of its door (16, 18) to (16, 19); the rival follows, talks and leaves west.
+JaggedPass_EventScript_RivalAfterEscape::
+	lockall
+	applymovement LOCALID_PLAYER, JaggedPass_Movement_PlayerStepAside
+	waitmovement 0
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, JaggedPass_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, JaggedPass_EventScript_PlayBrendanMusic
+	addobject LOCALID_JAGGED_PASS_RIVAL
+	applymovement LOCALID_JAGGED_PASS_RIVAL, JaggedPass_Movement_RivalComeOut
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, JaggedPass_EventScript_MayFindHelp
+	call_if_eq VAR_RESULT, FEMALE, JaggedPass_EventScript_BrendanFindHelp
+	closemessage
+	applymovement LOCALID_JAGGED_PASS_RIVAL, JaggedPass_Movement_RivalLeave
+	waitmovement 0
+	removeobject LOCALID_JAGGED_PASS_RIVAL
+	fadedefaultbgm
+	clearflag FLAG_HIDE_MAGMA_HIDEOUT_1F_LEAVING_GRUNT
+	setvar VAR_MAGMA_HIDEOUT_STATE, 2
+	releaseall
+	end
+
+JaggedPass_EventScript_PlayMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+JaggedPass_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+JaggedPass_EventScript_MayFindHelp::
+	msgbox JaggedPass_Text_MayFindHelp, MSGBOX_DEFAULT
+	return
+
+JaggedPass_EventScript_BrendanFindHelp::
+	msgbox JaggedPass_Text_BrendanFindHelp, MSGBOX_DEFAULT
+	return
+
+JaggedPass_Movement_PlayerStepAside:
+	walk_right
+	face_left
+	step_end
+
+JaggedPass_Movement_RivalComeOut:
+	walk_down
+	face_right
+	step_end
+
+@ From (16, 19) down and west along the path
+JaggedPass_Movement_RivalLeave:
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
 
 JaggedPass_EventScript_SetWeatherAsh::
 	setweather WEATHER_VOLCANIC_ASH
 	doweather
 	return
-
-JaggedPass_OnLoad:
-	goto_if_le VAR_JAGGED_PASS_STATE, 1, JaggedPass_EventScript_ConcealHideoutEntrance
-	end
-
-JaggedPass_EventScript_ConcealHideoutEntrance::
-	setmetatile 16, 17, METATILE_Lavaridge_RockWall, TRUE
-	setmetatile 16, 18, METATILE_Lavaridge_RockWall, TRUE
-	end
-
-JaggedPass_EventScript_OpenMagmaHideout::
-	lockall
-	setvar VAR_0x8004, 1  @ vertical pan
-	setvar VAR_0x8005, 1  @ horizontal pan
-	setvar VAR_0x8006, 8  @ num shakes
-	setvar VAR_0x8007, 5  @ shake delay
-	special ShakeCamera
-	waitstate
-	msgbox JaggedPass_Text_BoulderShakingInResponseToEmblem, MSGBOX_DEFAULT
-	closemessage
-	setvar VAR_0x8004, 1   @ vertical pan
-	setvar VAR_0x8005, 1   @ horizontal pan
-	setvar VAR_0x8006, 16  @ num shakes
-	setvar VAR_0x8007, 3   @ shake delay
-	special ShakeCamera
-	waitstate
-	playse SE_EFFECTIVE
-	setmetatile 16, 17, METATILE_Lavaridge_CaveEntrance_Top, TRUE
-	setmetatile 16, 18, METATILE_Lavaridge_CaveEntrance_Bottom, FALSE
-	special DrawWholeMapView
-	delay 30
-	setvar VAR_JAGGED_PASS_STATE, 2
-	waitse
-	releaseall
-	end
-
-JaggedPass_EventScript_MagmaHideoutGuard::
-	lockall
-	goto_if_set FLAG_BEAT_MAGMA_GRUNT_JAGGED_PASS, JaggedPass_EventScript_GuardDefeated
-	waitse
-	playse SE_PIN
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_Delay48
-	waitmovement 0
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FacePlayer
-	waitmovement 0
-	msgbox JaggedPass_Text_GruntIntro, MSGBOX_DEFAULT
-	closemessage
-	trainerbattle_no_intro TRAINER_GRUNT_JAGGED_PASS, JaggedPass_Text_GruntDefeat
-	setflag FLAG_BEAT_MAGMA_GRUNT_JAGGED_PASS
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	releaseall
-	end
-
-JaggedPass_EventScript_GuardDefeated::
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FacePlayer
-	waitmovement 0
-	msgbox JaggedPass_Text_GoWhereverYouWant, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_MAGMA_HIDEOUT_GUARD, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	releaseall
-	end
 
 JaggedPass_EventScript_Eric::
 	trainerbattle_single TRAINER_ERIC, JaggedPass_Text_EricIntro, JaggedPass_Text_EricDefeat
@@ -220,27 +226,6 @@ JaggedPass_Text_EthanPostRematch:
 	.string "I should get an ACRO BIKE from RYDEL\n"
 	.string "in MAUVILLE CITY…$"
 
-JaggedPass_Text_GruntIntro:
-	.string "Wah!\n"
-	.string "What are you doing here?\p"
-	.string "What am I doing in a place like this?\p"
-	.string "What business is it of yours?$"
-
-JaggedPass_Text_GruntDefeat:
-	.string "Urrrgh…\p"
-	.string "I should've ducked into our HIDEOUT\n"
-	.string "right away…$"
-
-JaggedPass_Text_GoWhereverYouWant:
-	.string "Okay, oh-kay!\n"
-	.string "I admit it--you're strong!\p"
-	.string "Don't worry about me.\n"
-	.string "Go wherever you want!$"
-
-JaggedPass_Text_BoulderShakingInResponseToEmblem:
-	.string "Oh! This boulder is shaking in response\n"
-	.string "to the MAGMA EMBLEM!$"
-
 JaggedPass_Text_JulioIntro:
 	.string "Aiyeeh! It's awfully scary to shoot\n"
 	.string "down the mountain in one go!$"
@@ -264,3 +249,18 @@ JaggedPass_Text_AutumnPostBattle:
 	.string "What is that odd rock protrusion\n"
 	.string "a little up the hill from here?$"
 
+JaggedPass_Text_MayFindHelp:
+	.string "MAY: That was way too close…\p"
+	.string "We have to find some way to stop\n"
+	.string "them. I know someone who might be\l"
+	.string "able to help us.\p"
+	.string "Give me a little time, {PLAYER}{KUN}.\n"
+	.string "We'll talk soon!$"
+
+JaggedPass_Text_BrendanFindHelp:
+	.string "BRENDAN: That was way too close…\p"
+	.string "We have to find some way to stop\n"
+	.string "them. I know someone who might be\l"
+	.string "able to help us.\p"
+	.string "Give me a little time, {PLAYER}.\n"
+	.string "We'll talk soon!$"

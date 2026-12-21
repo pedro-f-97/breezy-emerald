@@ -92,9 +92,55 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem
+Level: 46
+IVs: 6 HP / 5 Atk / 17 Def / 3 SpA / 16 SpD / 4 Spe
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Blast
+- Earthquake
+- Explosion
+
+Excadrill
+Level: 46
+IVs: 5 HP / 17 Atk / 6 Def / 4 SpA / 7 SpD / 16 Spe
+Ability: Mold Breaker
+Adamant Nature
+- Drill Run
+- Rock Slide
+- Swords Dance
+- Metal Claw
+
+Gigalith
+Level: 46
+IVs: 7 HP / 16 Atk / 15 Def / 4 SpA / 5 SpD / 3 Spe
+Ability: Sturdy
+Relaxed Nature
+- Power Gem
+- Rock Slide
+- Smack Down
+- Headbutt
+
+Aggron
+Level: 47
+IVs: 6 HP / 15 Atk / 17 Def / 5 SpA / 4 SpD / 3 Spe
+Ability: Rock Head
+Impish Nature
+- Iron Head
+- Rock Slide
+- Take Down
+- Protect
+
+Krookodile
+Level: 47
+IVs: 5 HP / 18 Atk / 4 Def / 6 SpA / 7 SpD / 16 Spe
+Ability: Intimidate
+Adamant Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
 Name: GRUNT
@@ -1005,13 +1051,25 @@ Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Magneton
+Level: 44
+IVs: 15 HP / 5 Atk / 4 Def / 16 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunder Wave
+- Discharge
 
-Whismur
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Exploud
+Level: 44
+IVs: 15 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Howl
 
 === TRAINER_GABBY_AND_TY_2 ===
 Name: GABBY & TY
@@ -1022,13 +1080,25 @@ Music: Interviewer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Magneton
+Level: 45
+IVs: 16 HP / 5 Atk / 4 Def / 17 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Exploud
+Level: 45
+IVs: 16 HP / 17 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
 
 === TRAINER_GABBY_AND_TY_3 ===
 Name: GABBY & TY
@@ -1040,12 +1110,34 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 30
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 46
+IVs: 17 HP / 5 Atk / 4 Def / 18 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 30
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Exploud
+Level: 46
+IVs: 17 HP / 18 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
+
+Electrode
+Level: 46
+IVs: 6 HP / 5 Atk / 4 Def / 17 SpA / 5 SpD / 18 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
 
 === TRAINER_GABBY_AND_TY_4 ===
 Name: GABBY & TY
@@ -1057,12 +1149,34 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 47
+IVs: 18 HP / 5 Atk / 4 Def / 19 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Exploud
+Level: 47
+IVs: 18 HP / 19 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
+
+Electrode
+Level: 47
+IVs: 6 HP / 5 Atk / 4 Def / 18 SpA / 5 SpD / 19 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
 
 === TRAINER_GABBY_AND_TY_5 ===
 Name: GABBY & TY
@@ -1074,12 +1188,44 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 48
+IVs: 19 HP / 5 Atk / 4 Def / 20 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
+- Thunderbolt
+- Screech
 
-Loudred
-Level: 36
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Exploud
+Level: 48
+IVs: 19 HP / 20 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
+- Stomp
+- Hyper Voice
+- Uproar
+
+Electrode
+Level: 48
+IVs: 6 HP / 5 Atk / 4 Def / 19 SpA / 5 SpD / 20 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
+
+Electabuzz
+Level: 48
+IVs: 6 HP / 5 Atk / 4 Def / 20 SpA / 5 SpD / 19 Spe
+Ability: Static
+Timid Nature
+- Thunderbolt
+- Thunder Punch
+- Low Kick
+- Quick Attack
 
 === TRAINER_GABBY_AND_TY_6 ===
 Name: GABBY & TY
@@ -1091,20 +1237,44 @@ Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
 Magneton
-Level: 39
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sonic Boom
-- Thunder Wave
-- Metal Sound
+Level: 49
+IVs: 20 HP / 5 Atk / 4 Def / 21 SpA / 5 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Tri Attack
+- Flash Cannon
 - Thunderbolt
+- Screech
 
 Exploud
-Level: 39
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Astonish
+Level: 49
+IVs: 20 HP / 21 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Soundproof
+Adamant Nature
+- Crunch
 - Stomp
-- Supersonic
 - Hyper Voice
+- Uproar
+
+Electrode
+Level: 49
+IVs: 6 HP / 5 Atk / 4 Def / 20 SpA / 5 SpD / 21 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Light Screen
+
+Electabuzz
+Level: 49
+IVs: 6 HP / 5 Atk / 4 Def / 21 SpA / 5 SpD / 20 Spe
+Ability: Static
+Timid Nature
+- Thunderbolt
+- Thunder Punch
+- Low Kick
+- Quick Attack
 
 === TRAINER_LOLA_1 ===
 Name: LOLA
@@ -2600,9 +2770,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ninetales
+Level: 46
+IVs: 7 HP / 4 Atk / 5 Def / 17 SpA / 6 SpD / 16 Spe
+Ability: Flash Fire
+Timid Nature
+- Flamethrower
+- Extrasensory
+- Nasty Plot
+- Will-O-Wisp
+
+Houndoom
+Level: 46
+IVs: 5 HP / 6 Atk / 4 Def / 15 SpA / 7 SpD / 17 Spe
+Ability: Unnerve
+Hasty Nature
+- Incinerate
+- Foul Play
+- Torment
+- Nasty Plot
+
+Magcargo
+Level: 47
+IVs: 16 HP / 3 Atk / 17 Def / 5 SpA / 6 SpD / 4 Spe
+Ability: Magma Armor
+Bold Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Recover
 
 === TRAINER_SHEILA ===
 Name: SHEILA
@@ -2613,9 +2809,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom
+Level: 46
+IVs: 6 HP / 15 Atk / 5 Def / 4 SpA / 6 SpD / 16 Spe
+Ability: Technician
+Adamant Nature
+- Mach Punch
+- Force Palm
+- Seed Bomb
+- Spore
+
+Magmar
+Level: 47
+IVs: 5 HP / 3 Atk / 6 Def / 17 SpA / 4 SpD / 15 Spe
+Ability: Flame Body
+Modest Nature
+- Flamethrower
+- Lava Plume
+- Confuse Ray
+- Low Kick
 
 === TRAINER_SHIRLEY ===
 Name: SHIRLEY
@@ -2626,9 +2838,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal
+Level: 46
+IVs: 15 HP / 5 Atk / 17 Def / 4 SpA / 6 SpD / 3 Spe
+Ability: Shell Armor
+Bold Nature
+- Lava Plume
+- Body Slam
+- Rapid Spin
+- Iron Defense
+
+Heatmor
+Level: 46
+IVs: 6 HP / 16 Atk / 4 Def / 7 SpA / 5 SpD / 15 Spe
+Ability: Flash Fire
+Hasty Nature
+- Fire Lash
+- Slash
+- Hone Claws
+- Incinerate
+
+Camerupt
+Level: 47
+IVs: 7 HP / 5 Atk / 6 Def / 17 SpA / 15 SpD / 4 Spe
+Ability: Solid Rock
+Quiet Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_JESSICA_1 ===
 Name: JESSICA
@@ -3049,7 +3287,7 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Lairon
+Aron
 Level: 27
 IVs: 2 HP / 0 Atk / 11 Def / 0 SpA / 7 SpD / 0 Spe
 Ability: Sturdy
@@ -3911,7 +4149,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 Zebstrika
 Level: 40
 IVs: 7 HP / 19 Atk / 5 Def / 4 SpA / 6 SpD / 20 Spe
-EVs: 50 Atk / 40 Spe
+EVs: 30 Atk / 25 Spe / 15 SpA / 10 HP / 10 SpD
 Ability: Motor Drive
 Jolly Nature
 - Discharge
@@ -3922,7 +4160,7 @@ Jolly Nature
 Plusle @ Magnet
 Level: 39
 IVs: 8 HP / 3 Atk / 6 Def / 18 SpA / 9 SpD / 20 Spe
-EVs: 50 SpA / 30 Spe
+EVs: 30 SpA / 20 Spe / 15 Atk / 10 SpD / 5 Def
 Ability: Lightning Rod
 Timid Nature
 - Discharge
@@ -3933,7 +4171,7 @@ Timid Nature
 Jolteon
 Level: 40
 IVs: 6 HP / 4 Atk / 5 Def / 19 SpA / 7 SpD / 21 Spe
-EVs: 60 SpA / 30 Spe
+EVs: 30 SpA / 25 Spe / 15 Atk / 10 Def / 10 HP
 Ability: Volt Absorb
 Timid Nature
 - Discharge
@@ -3944,7 +4182,7 @@ Timid Nature
 Manectric @ Oran Berry
 Level: 39
 IVs: 9 HP / 5 Atk / 4 Def / 18 SpA / 6 SpD / 19 Spe
-EVs: 40 SpA / 40 Spe
+EVs: 30 SpA / 20 Spe / 15 HP / 10 Def / 5 SpD
 Ability: Lightning Rod
 Timid Nature
 - Discharge
@@ -3994,7 +4232,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 Ampharos @ Sitrus Berry
 Level: 40
 IVs: 20 HP / 4 Atk / 7 Def / 19 SpA / 6 SpD / 5 Spe
-EVs: 70 HP / 40 SpA
+EVs: 40 HP / 30 SpA / 20 Def / 10 Spe / 10 Atk
 Ability: Static
 Modest Nature
 - Discharge
@@ -4005,7 +4243,7 @@ Modest Nature
 Luxray
 Level: 39
 IVs: 8 HP / 20 Atk / 6 Def / 3 SpA / 7 SpD / 18 Spe
-EVs: 60 Atk / 30 Spe
+EVs: 30 Atk / 25 Spe / 20 HP / 10 Def / 5 SpD
 Ability: Intimidate
 Adamant Nature
 - Spark
@@ -4016,7 +4254,7 @@ Adamant Nature
 Eelektross
 Level: 40
 IVs: 18 HP / 21 Atk / 6 Def / 4 SpA / 5 SpD / 3 Spe
-EVs: 70 HP / 50 Atk
+EVs: 40 HP / 30 Atk / 20 SpA / 20 Def / 10 SpD
 Ability: Levitate
 Adamant Nature
 - Wild Charge
@@ -4173,9 +4411,27 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Rapidash @ Charcoal
+Level: 42
+IVs: 6 HP / 20 Atk / 5 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 30 Atk / 25 Spe / 20 HP / 10 SpA / 5 SpD
+Ability: Flash Fire
+Jolly Nature
+- Flame Wheel
+- Smart Strike
+- Megahorn
+- Agility
+
+Heatmor @ Cheri Berry
+Level: 43
+IVs: 5 HP / 20 Atk / 6 Def / 4 SpA / 8 SpD / 18 Spe
+EVs: 30 Atk / 25 Spe / 15 Def / 15 SpD / 5 HP
+Ability: Flash Fire
+Adamant Nature
+- Fire Lash
+- Slash
+- Bug Bite
+- Hone Claws
 
 === TRAINER_JEFF ===
 Name: JEFF
@@ -4186,13 +4442,27 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Delphox @ Oran Berry
+Level: 42
+IVs: 6 HP / 4 Atk / 5 Def / 20 SpA / 19 SpD / 7 Spe
+EVs: 40 SpA / 30 SpD / 10 HP / 10 Def / 10 Atk
+Ability: Blaze
+Modest Nature
+- Mystical Fire
+- Psyshock
+- Shadow Ball
+- Light Screen
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Houndoom
+Level: 44
+IVs: 5 HP / 20 Atk / 6 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 30 Atk / 25 Spe / 20 HP / 10 SpA / 5 SpD
+Ability: Flash Fire
+Jolly Nature
+- Fire Fang
+- Thunder Fang
+- Bite
+- Howl
 
 === TRAINER_AXLE ===
 Name: AXLE
@@ -4203,9 +4473,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Camerupt @ Sitrus Berry
+Level: 42
+IVs: 19 HP / 6 Atk / 5 Def / 20 SpA / 7 SpD / 4 Spe
+EVs: 30 SpA / 25 HP / 15 SpD / 15 Atk / 5 Def
+Ability: Solid Rock
+Modest Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
+
+Houndoom
+Level: 43
+IVs: 6 HP / 4 Atk / 7 Def / 20 SpA / 5 SpD / 19 Spe
+EVs: 30 SpA / 25 Spe / 20 HP / 10 Def / 5 Atk
+Ability: Flash Fire
+Timid Nature
+- Overheat
+- Nasty Plot
+- Incinerate
+- Thunder Fang
+
+Pyroar @ Charcoal
+Level: 43
+IVs: 5 HP / 4 Atk / 6 Def / 20 SpA / 7 SpD / 19 Spe
+EVs: 30 SpA / 25 Spe / 15 SpD / 15 Def / 5 HP
+Ability: Unnerve
+Timid Nature
+- Flamethrower
+- Crunch
+- Work Up
+- Echoed Voice
 
 === TRAINER_JACE ===
 Name: JACE
@@ -4216,9 +4515,49 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Torkoal @ Cheri Berry
+Level: 42
+IVs: 20 HP / 6 Atk / 19 Def / 5 SpA / 7 SpD / 4 Spe
+EVs: 40 HP / 30 Def / 10 Spe / 10 Atk / 10 SpA
+Ability: White Smoke
+Relaxed Nature
+- Flamethrower
+- Lava Plume
+- Body Slam
+- Iron Defense
+
+Magmortar @ Charcoal
+Level: 43
+IVs: 7 HP / 4 Atk / 5 Def / 20 SpA / 6 SpD / 18 Spe
+EVs: 30 SpA / 25 Spe / 15 Def / 10 Atk / 10 SpD
+Ability: Flame Body
+Modest Nature
+- Lava Plume
+- Overheat
+- Fire Punch
+- Confuse Ray
+
+Magcargo @ Sitrus Berry
+Level: 43
+IVs: 19 HP / 5 Atk / 7 Def / 20 SpA / 6 SpD / 4 Spe
+EVs: 30 SpA / 25 HP / 20 Spe / 10 SpD / 5 Def
+Ability: Flame Body
+Modest Nature
+- Lava Plume
+- Earth Power
+- Ancient Power
+- Yawn
+
+Lampent @ Spell Tag
+Level: 44
+IVs: 6 HP / 5 Atk / 7 Def / 20 SpA / 19 SpD / 4 Spe
+EVs: 30 SpA / 25 SpD / 15 Atk / 10 HP / 10 Spe
+Ability: Flash Fire
+Modest Nature
+- Shadow Ball
+- Overheat
+- Will-O-Wisp
+- Hex
 
 === TRAINER_KEEGAN ===
 Name: KEEGAN
@@ -4229,9 +4568,49 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Slugma
-Level: 23
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Talonflame
+Level: 42
+IVs: 5 HP / 20 Atk / 4 Def / 6 SpA / 7 SpD / 19 Spe
+EVs: 40 Atk / 30 Spe / 10 SpD / 10 Def / 10 SpA
+Ability: Flame Body
+Jolly Nature
+- Flare Blitz
+- Acrobatics
+- Aerial Ace
+- Agility
+
+Darmanitan @ Sitrus Berry
+Level: 43
+IVs: 6 HP / 20 Atk / 5 Def / 4 SpA / 7 SpD / 18 Spe
+EVs: 30 Atk / 25 Spe / 20 SpD / 10 HP / 5 SpA
+Ability: Sheer Force
+Adamant Nature
+- Hammer Arm
+- Fire Punch
+- Fire Fang
+- Headbutt
+
+Magcargo
+Level: 43
+IVs: 19 HP / 4 Atk / 20 Def / 6 SpA / 5 SpD / 7 Spe
+EVs: 40 HP / 30 Def / 10 SpA / 10 SpD / 10 Atk
+Ability: Magma Armor
+Bold Nature
+- Lava Plume
+- Earth Power
+- Ancient Power
+- Amnesia
+
+Typhlosion @ Charcoal
+Level: 44
+IVs: 7 HP / 5 Atk / 4 Def / 20 SpA / 6 SpD / 19 Spe
+EVs: 30 SpA / 25 Spe / 15 SpD / 15 HP / 5 Atk
+Ability: Blaze
+Timid Nature
+- Eruption
+- Lava Plume
+- Swift
+- Quick Attack
 
 === TRAINER_BERNIE_1 ===
 Name: BERNIE
@@ -4407,9 +4786,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Nuzleaf
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shiftry
+Level: 44
+IVs: 5 HP / 14 Atk / 4 Def / 6 SpA / 3 SpD / 16 Spe
+Ability: Chlorophyll
+Naughty Nature
+- Leaf Blade
+- Sucker Punch
+- Hurricane
+- Synthesis
+
+Houndoom
+Level: 45
+IVs: 4 HP / 7 Atk / 5 Def / 15 SpA / 6 SpD / 14 Spe
+Ability: Flash Fire
+Hasty Nature
+- Fire Fang
+- Thunder Fang
+- Foul Play
+- Nasty Plot
 
 === TRAINER_SHANE ===
 Name: SHANE
@@ -4462,13 +4857,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Linoone
+Level: 45
+IVs: 9 HP / 8 Atk / 9 Def / 17 SpA / 12 SpD / 15 Spe
+Ability: Gluttony
+Jolly Nature
+- Slash
+- Take Down
+- Hone Claws
+- Headbutt
 
-Taillow
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Zangoose
+Level: 46
+IVs: 12 HP / 11 Atk / 12 Def / 8 SpA / 14 SpD / 18 Spe
+Ability: Immunity
+Adamant Nature
+- Night Slash
+- X-Scissor
+- Crush Claw
+- Quick Attack
+
+Swellow
+Level: 46
+IVs: 12 HP / 12 Atk / 17 Def / 10 SpA / 14 SpD / 9 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
+- Air Slash
+- Quick Attack
+- Endeavor
 
 === TRAINER_AUTUMN ===
 Name: AUTUMN
@@ -4479,9 +4896,45 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tropius
+Level: 45
+IVs: 8 HP / 16 Atk / 12 Def / 16 SpA / 10 SpD / 12 Spe
+Ability: Harvest
+Relaxed Nature
+- Leaf Storm
+- Air Slash
+- Body Slam
+- Whirlwind
+
+Jumpluff
+Level: 45
+IVs: 9 HP / 12 Atk / 9 Def / 11 SpA / 16 SpD / 9 Spe
+Ability: Infiltrator
+Timid Nature
+- Giga Drain
+- Acrobatics
+- Sleep Powder
+- U-turn
+
+Sawsbuck
+Level: 46
+IVs: 15 HP / 8 Atk / 9 Def / 12 SpA / 9 SpD / 8 Spe
+Ability: Sap Sipper
+Adamant Nature
+- Horn Leech
+- Megahorn
+- Zen Headbutt
+- Take Down
+
+Roserade
+Level: 46
+IVs: 11 HP / 12 Atk / 17 Def / 8 SpA / 11 SpD / 11 Spe
+Ability: Technician
+Modest Nature
+- Giga Drain
+- Petal Blizzard
+- Toxic Spikes
+- Synthesis
 
 === TRAINER_TRAVIS ===
 Name: TRAVIS
@@ -4492,25 +4945,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Blitzle
-Level: 29
-IVs: 5 HP / 9 Atk / 4 Def / 6 SpA / 3 SpD / 10 Spe
+Zebstrika
+Level: 44
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 16 Spe
 Ability: Motor Drive
 Hasty Nature
-- Spark
+- Discharge
 - Flame Charge
 - Stomp
-- Thunder Wave
+- Agility
 
 Sandslash
-Level: 30
-IVs: 7 HP / 10 Atk / 9 Def / 2 SpA / 5 SpD / 6 Spe
+Level: 45
+IVs: 6 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
 Ability: Sand Veil
 Adamant Nature
+- Slash
 - Crush Claw
-- Bulldoze
-- Fury Cutter
-- Defense Curl
+- Dig
+- Sand Tomb
 
 === TRAINER_ETHAN_2 ===
 Name: ETHAN
@@ -4598,7 +5051,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Masquerain
-Level: 37
+Level: 35
 IVs: 4 HP / 5 Atk / 3 Def / 13 SpA / 3 SpD / 7 Spe
 Ability: Intimidate
 Modest Nature
@@ -4608,7 +5061,7 @@ Modest Nature
 - Scary Face
 
 Pinsir
-Level: 37
+Level: 36
 IVs: 5 HP / 13 Atk / 12 Def / 5 SpA / 7 SpD / 5 Spe
 Ability: Hyper Cutter
 Brave Nature
@@ -4627,7 +5080,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Vivillon-Jungle
-Level: 37
+Level: 35
 IVs: 5 HP / 5 Atk / 3 Def / 14 SpA / 8 SpD / 3 Spe
 Ability: Shield Dust
 Modest Nature
@@ -4637,7 +5090,7 @@ Modest Nature
 - Stun Spore
 
 Beautifly @ Oran Berry
-Level: 38
+Level: 36
 IVs: 5 HP / 7 Atk / 3 Def / 14 SpA / 4 SpD / 15 Spe
 Ability: Swarm
 Modest Nature
@@ -4656,7 +5109,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Ariados
-Level: 37
+Level: 35
 IVs: 7 HP / 11 Atk / 3 Def / 3 SpA / 8 SpD / 6 Spe
 Ability: Swarm
 Careful Nature
@@ -4666,7 +5119,7 @@ Careful Nature
 - Scary Face
 
 Dustox @ Oran Berry
-Level: 38
+Level: 37
 IVs: 5 HP / 6 Atk / 5 Def / 11 SpA / 14 SpD / 7 Spe
 Ability: Shield Dust
 Calm Nature
@@ -4705,13 +5158,45 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Dustox
-Level: 16
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
 Beautifly
-Level: 16
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 36
+IVs: 4 HP / 3 Atk / 3 Def / 17 SpA / 3 SpD / 12 Spe
+Ability: Swarm
+Modest Nature
+- Bug Buzz
+- Giga Drain
+- Air Cutter
+- Stun Spore
+
+Dustox
+Level: 36
+IVs: 8 HP / 4 Atk / 4 Def / 18 SpA / 14 SpD / 6 Spe
+Ability: Shield Dust
+Calm Nature
+- Bug Buzz
+- Psybeam
+- Toxic
+- Light Screen
+
+Galvantula @ Cheri Berry
+Level: 37
+IVs: 7 HP / 15 Atk / 4 Def / 5 SpA / 7 SpD / 16 Spe
+Ability: Compound Eyes
+Jolly Nature
+- Electro Ball
+- Sticky Web
+- Sucker Punch
+- Thunder Wave
+
+Pinsir
+Level: 36
+IVs: 5 HP / 17 Atk / 3 Def / 7 SpA / 8 SpD / 12 Spe
+Ability: Hyper Cutter
+Adamant Nature
+- X-Scissor
+- Strength
+- Vital Throw
+- Double Hit
 
 === TRAINER_JEFFREY_2 ===
 Name: JEFFREY
@@ -5595,7 +6080,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Eelektross
 Level: 42
 IVs: 8 HP / 19 Atk / 6 Def / 5 SpA / 7 SpD / 18 Spe
-EVs: 140 Atk / 100 Spe
+EVs: 50 Atk / 40 Spe / 30 HP / 10 SpA / 10 Def
 Ability: Levitate
 Adamant Nature
 - Wild Charge
@@ -5606,7 +6091,7 @@ Adamant Nature
 Ampharos
 Level: 43
 IVs: 7 HP / 5 Atk / 6 Def / 20 SpA / 9 SpD / 18 Spe
-EVs: 150 SpA / 100 HP
+EVs: 50 SpA / 40 HP / 30 Def / 20 Atk / 10 Spe
 Ability: Static
 Modest Nature
 - Discharge
@@ -5617,7 +6102,7 @@ Modest Nature
 Magnezone @ Sitrus Berry
 Level: 44
 IVs: 9 HP / 4 Atk / 19 Def / 20 SpA / 6 SpD / 5 Spe
-EVs: 160 SpA / 100 Def
+EVs: 50 SpA / 40 Def / 30 Spe / 20 Atk / 10 HP
 Ability: Sturdy
 Modest Nature
 - Discharge
@@ -5628,7 +6113,7 @@ Modest Nature
 Electivire @ Sitrus Berry
 Level: 45
 IVs: 6 HP / 19 Atk / 8 Def / 5 SpA / 7 SpD / 21 Spe
-EVs: 150 Atk / 110 Spe
+EVs: 60 Atk / 40 Spe / 30 SpD / 20 HP / 10 SpA
 Ability: Motor Drive
 Adamant Nature
 - Thunder Punch
@@ -5639,7 +6124,7 @@ Adamant Nature
 Manectric @ Leftovers
 Level: 46
 IVs: 31 HP / 5 Atk / 7 Def / 31 SpA / 8 SpD / 31 Spe
-EVs: 160 SpA / 120 Spe
+EVs: 70 SpA / 50 Spe / 40 Atk / 30 HP / 10 Def
 Ability: Static
 Timid Nature
 - Discharge
@@ -5657,37 +6142,60 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
+Camerupt @ Sitrus Berry
+Level: 46
+IVs: 24 HP / 5 Atk / 6 Def / 23 SpA / 7 SpD / 4 Spe
+EVs: 50 SpA / 40 HP / 20 Spe / 20 Atk / 10 SpD
+Ability: Magma Armor
+Modest Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Amnesia
 
-Slugma
-Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Smog
-- Light Screen
-- Sunny Day
+Charizard @ Charcoal
+Level: 46
+IVs: 7 HP / 4 Atk / 5 Def / 23 SpA / 6 SpD / 24 Spe
+EVs: 50 SpA / 40 Spe / 20 SpD / 20 HP / 10 Atk
+Ability: Blaze
+Timid Nature
+- Flamethrower
+- Air Slash
+- Heat Wave
+- Dragon Claw
 
-Camerupt
-Level: 26
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Tackle
-- Sunny Day
-- Attract
+Arcanine @ Sitrus Berry
+Level: 47
+IVs: 23 HP / 24 Atk / 6 Def / 4 SpA / 7 SpD / 22 Spe
+EVs: 50 Atk / 40 Spe / 30 SpA / 20 Def / 10 SpD
+Ability: Intimidate
+Adamant Nature
+- Flare Blitz
+- Extreme Speed
+- Crunch
+- Reversal
+
+Pyroar
+Level: 47
+IVs: 6 HP / 5 Atk / 7 Def / 24 SpA / 4 SpD / 23 Spe
+EVs: 50 SpA / 40 Spe / 30 Def / 20 HP / 10 Atk
+Ability: Unnerve
+Timid Nature
+- Flamethrower
+- Crunch
+- Work Up
+- Fire Fang
 
 Torkoal @ White Herb
-Level: 29
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Level: 50
+IVs: 31 HP / 5 Atk / 24 Def / 31 SpA / 6 SpD / 4 Spe
+EVs: 70 SpA / 50 HP / 30 Spe / 30 SpD / 20 Def
+Ability: Drought
+Quiet Nature
 - Overheat
-- Sunny Day
 - Body Slam
-- Attract
+- Iron Defense
+- Protect
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN
@@ -5701,7 +6209,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Tauros
 Level: 22
 IVs: 8 HP / 18 Atk / 5 Def / 3 SpA / 7 SpD / 19 Spe
-EVs: 36 Atk / 24 Spe
+EVs: 20 Atk / 15 Spe / 10 HP / 10 SpD / 5 Def
 Ability: Intimidate
 Jolly Nature
 - Horn Attack
@@ -5712,7 +6220,7 @@ Jolly Nature
 Miltank
 Level: 23
 IVs: 18 HP / 17 Atk / 9 Def / 2 SpA / 6 SpD / 4 Spe
-EVs: 32 Atk / 28 HP
+EVs: 20 Atk / 15 HP / 10 Spe / 10 SpD / 5 SpA
 Ability: Scrappy
 Adamant Nature
 - Stomp
@@ -5723,7 +6231,7 @@ Adamant Nature
 Linoone @ Sitrus Berry
 Level: 23
 IVs: 6 HP / 19 Atk / 4 Def / 3 SpA / 8 SpD / 17 Spe
-EVs: 40 Atk / 20 Spe
+EVs: 20 Atk / 15 Spe / 10 Def / 10 SpD / 5 HP
 Ability: Gluttony
 Adamant Nature
 - Slash
@@ -5734,7 +6242,7 @@ Adamant Nature
 Munchlax @ Sitrus Berry
 Level: 24
 IVs: 19 HP / 7 Atk / 5 Def / 1 SpA / 18 SpD / 3 Spe
-EVs: 32 HP / 28 SpD
+EVs: 20 HP / 15 SpD / 10 Spe / 10 Def / 5 Atk
 Ability: Thick Fat
 Careful Nature
 - Facade
@@ -5745,7 +6253,7 @@ Careful Nature
 Vigoroth @ Silk Scarf
 Level: 25
 IVs: 13 HP / 27 Atk / 9 Def / 4 SpA / 11 SpD / 25 Spe
-EVs: 60 Atk / 40 Spe
+EVs: 40 Atk / 30 Spe / 10 SpD / 10 SpA / 10 Def
 Ability: Vital Spirit
 Adamant Nature
 - Slash
@@ -5763,29 +6271,10 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin / Risky
 
-Skarmory
-Level: 36
-IVs: 18 HP / 9 Atk / 19 Def / 4 SpA / 8 SpD / 7 Spe
-Ability: Sturdy
-Impish Nature
-- Drill Peck
-- Steel Wing
-- Rock Tomb
-- Payback
-
-Hawlucha @ Sitrus Berry
-Level: 37
-IVs: 8 HP / 19 Atk / 6 Def / 5 SpA / 7 SpD / 18 Spe
-Ability: Mold Breaker
-Adamant Nature
-- Brick Break
-- Aerial Ace
-- Roost
-- Encore
-
 Staraptor @ Sitrus Berry
-Level: 38
+Level: 34
 IVs: 7 HP / 19 Atk / 5 Def / 4 SpA / 8 SpD / 17 Spe
+EVs: 25 Atk / 20 Spe / 15 SpA / 5 SpD / 5 Def
 Ability: Intimidate
 Adamant Nature
 - Close Combat
@@ -5793,9 +6282,32 @@ Adamant Nature
 - Take Down
 - Quick Attack
 
+Skarmory
+Level: 35
+IVs: 18 HP / 9 Atk / 19 Def / 4 SpA / 8 SpD / 7 Spe
+EVs: 25 HP / 20 Def / 15 Atk / 5 Spe / 5 SpD
+Ability: Sturdy
+Impish Nature
+- Aerial Ace
+- Steel Wing
+- Rock Tomb
+- Payback
+
+Hawlucha @ Sitrus Berry
+Level: 35
+IVs: 8 HP / 19 Atk / 6 Def / 5 SpA / 7 SpD / 18 Spe
+EVs: 25 Atk / 20 Spe / 15 SpA / 5 Def / 5 HP
+Ability: Mold Breaker
+Adamant Nature
+- Brick Break
+- Aerial Ace
+- Roost
+- Encore
+
 Talonflame
-Level: 38
+Level: 36
 IVs: 9 HP / 18 Atk / 6 Def / 5 SpA / 7 SpD / 19 Spe
+EVs: 25 Atk / 20 Spe / 15 SpD / 5 Def / 5 SpA
 Ability: Flame Body
 Jolly Nature
 - Flare Blitz
@@ -5804,8 +6316,9 @@ Jolly Nature
 - Quick Attack
 
 Altaria @ Leftovers
-Level: 40
+Level: 37
 IVs: 31 HP / 6 Atk / 18 Def / 31 SpA / 31 SpD / 9 Spe
+EVs: 40 HP / 30 SpA / 10 Spe / 10 SpD / 10 Def
 Ability: Natural Cure
 Modest Nature
 - Dragon Pulse
@@ -6340,20 +6853,25 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growl
-- Tail Whip
-- Headbutt
-- Odor Sleuth
+Pikachu
+Level: 35
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 15 Spe
+Ability: Static
+Timid Nature
+- Discharge
+- Quick Attack
+- Iron Tail
+- Thunder Wave
 
-Makuhita
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Focus Energy
-- Arm Thrust
+Floette
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 15 SpD / 6 Spe
+Ability: Flower Veil
+Calm Nature
+- Petal Blizzard
+- Fairy Wind
+- Wish
+- Safeguard
 
 === TRAINER_ANNA_AND_MEG_2 ===
 Name: ANNA & MEG
@@ -6460,13 +6978,25 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow @ Oran Berry
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Swellow
+Level: 36
+IVs: 6 HP / 13 Atk / 7 Def / 8 SpA / 8 SpD / 17 Spe
+Ability: Guts
+Jolly Nature
+- Brave Bird
+- Aerial Ace
+- Quick Attack
+- Agility
 
-Zigzagoon @ Oran Berry
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Linoone
+Level: 36
+IVs: 8 HP / 18 Atk / 5 Def / 4 SpA / 3 SpD / 14 Spe
+Ability: Quick Feet
+Jolly Nature
+- Slash
+- Headbutt
+- Hone Claws
+- Fury Swipes
 
 === TRAINER_MIGUEL_1 ===
 Name: MIGUEL
@@ -6599,9 +7129,25 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Roselia @ Oran Berry
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Roserade
+Level: 37
+IVs: 9 HP / 7 Atk / 3 Def / 14 SpA / 5 SpD / 14 Spe
+Ability: Technician
+Modest Nature
+- Magical Leaf
+- Giga Drain
+- Toxic Spikes
+- Synthesis
+
+Clefable
+Level: 37
+IVs: 13 HP / 5 Atk / 6 Def / 12 SpA / 8 SpD / 7 Spe
+Ability: Magic Guard
+Bold Nature
+- Moonblast
+- Meteor Mash
+- Cosmic Power
+- Moonlight
 
 === TRAINER_VANESSA ===
 Name: VANESSA
@@ -6896,13 +7442,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 18
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Medicham @ Sitrus Berry
+Level: 38
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Telepathy
+Adamant Nature
 - High Jump Kick
-- Meditate
-- Confusion
+- Zen Headbutt
+- Fire Punch
 - Detect
+
+Hariyama
+Level: 38
+IVs: 17 HP / 18 Atk / 10 Def / 7 SpA / 6 SpD / 7 Spe
+Ability: Guts
+Adamant Nature
+- Fake Out
+- Force Palm
+- Knock Off
+- Bulk Up
 
 === TRAINER_SHELBY_1 ===
 Name: SHELBY
@@ -6913,13 +7471,45 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 21
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Hariyama
+Level: 46
+IVs: 18 HP / 17 Atk / 7 Def / 4 SpA / 6 SpD / 5 Spe
+Ability: Guts
+Adamant Nature
+- Fake Out
+- Close Combat
+- Knock Off
+- Bulk Up
 
-Makuhita
-Level: 21
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Mienfoo
+Level: 46
+IVs: 6 HP / 18 Atk / 5 Def / 7 SpA / 4 SpD / 19 Spe
+Ability: Regenerator
+Jolly Nature
+- Drain Punch
+- U-turn
+- Force Palm
+- Aura Sphere
+
+Medicham
+Level: 47
+IVs: 8 HP / 5 Atk / 6 Def / 4 SpA / 18 SpD / 19 Spe
+Ability: Telepathy
+Calm Nature
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Recover
+
+Machamp
+Level: 47
+IVs: 7 HP / 19 Atk / 18 Def / 5 SpA / 6 SpD / 4 Spe
+Ability: Guts
+Adamant Nature
+- Low Sweep
+- Knock Off
+- Dual Chop
+- Bulk Up
 
 === TRAINER_SHELBY_2 ===
 Name: SHELBY
@@ -6935,6 +7525,10 @@ Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 Makuhita
+Level: 30
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+Mienfoo
 Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -6955,6 +7549,10 @@ Hariyama
 Level: 33
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
+Mienfoo
+Level: 33
+IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
+
 === TRAINER_SHELBY_4 ===
 Name: SHELBY
 Class: Expert
@@ -6972,6 +7570,10 @@ Hariyama
 Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
+Mienfoo
+Level: 36
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+
 === TRAINER_SHELBY_5 ===
 Name: SHELBY
 Class: Expert
@@ -6986,6 +7588,10 @@ Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
 Hariyama
+Level: 39
+IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+
+Mienfoo
 Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
@@ -7142,7 +7748,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 Pikachu
 Level: 39
 IVs: 6 HP / 3 Atk / 5 Def / 19 SpA / 8 SpD / 20 Spe
-EVs: 50 SpA / 30 Spe
+EVs: 30 SpA / 20 Spe / 15 SpD / 10 Def / 5 HP
 Ability: Static
 Timid Nature
 - Thunderbolt
@@ -7153,7 +7759,7 @@ Timid Nature
 Stunfisk @ Cheri Berry
 Level: 40
 IVs: 20 HP / 5 Atk / 19 Def / 4 SpA / 6 SpD / 3 Spe
-EVs: 60 HP / 40 Def
+EVs: 40 HP / 30 Def / 10 SpD / 10 Atk / 10 Spe
 Ability: Static
 Relaxed Nature
 - Muddy Water
@@ -7164,7 +7770,7 @@ Relaxed Nature
 Lanturn
 Level: 39
 IVs: 19 HP / 3 Atk / 6 Def / 5 SpA / 20 SpD / 4 Spe
-EVs: 60 HP / 40 SpD
+EVs: 40 HP / 30 SpD / 10 Spe / 10 Atk / 10 Def
 Ability: Volt Absorb
 Calm Nature
 - Discharge
@@ -8124,9 +8730,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dodrio
+Level: 36
+IVs: 4 HP / 14 Atk / 2 Def / 8 SpA / 5 SpD / 13 Spe
+Ability: Early Bird
+Jolly Nature
+- Tri Attack
+- Pluck
+- Agility
+- Double Hit
+
+Electabuzz
+Level: 36
+IVs: 5 HP / 5 Atk / 6 Def / 14 SpA / 7 SpD / 17 Spe
+Ability: Static
+Timid Nature
+- Discharge
+- Thunder Punch
+- Quick Attack
+- Thunder Wave
 
 === TRAINER_DYLAN_2 ===
 Name: DYLAN
@@ -8189,9 +8811,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swanna
+Level: 36
+IVs: 8 HP / 7 Atk / 7 Def / 15 SpA / 6 SpD / 11 Spe
+Ability: Hydration
+Modest Nature
+- Air Slash
+- Water Pulse
+- Roost
+- Rain Dance
+
+Masquerain
+Level: 36
+IVs: 4 HP / 4 Atk / 3 Def / 15 SpA / 14 SpD / 7 Spe
+Ability: Intimidate
+Modest Nature
+- Air Slash
+- Air Cutter
+- Stun Spore
+- Soak
+
+Seaking
+Level: 36
+IVs: 8 HP / 16 Atk / 6 Def / 8 SpA / 4 SpD / 17 Spe
+Ability: Swift Swim
+Adamant Nature
+- Waterfall
+- Horn Attack
+- Agility
+- Flail
 
 === TRAINER_MARIA_2 ===
 Name: MARIA
@@ -8652,7 +9300,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Pelipper
-Level: 36
+Level: 34
 IVs: 4 HP / 8 Atk / 3 Def / 12 SpA / 7 SpD / 4 Spe
 Ability: Keen Eye
 Mild Nature
@@ -8662,7 +9310,7 @@ Mild Nature
 - Supersonic
 
 Tropius @ Oran Berry
-Level: 37
+Level: 36
 IVs: 13 HP / 6 Atk / 5 Def / 6 SpA / 15 SpD / 5 Spe
 Ability: Chlorophyll
 Docile Nature
@@ -8681,7 +9329,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Farfetch'd
-Level: 36
+Level: 34
 IVs: 8 HP / 11 Atk / 3 Def / 6 SpA / 6 SpD / 3 Spe
 Ability: Inner Focus
 Adamant Nature
@@ -8691,7 +9339,7 @@ Adamant Nature
 - Sand Attack
 
 Swellow @ Oran Berry
-Level: 37
+Level: 35
 IVs: 3 HP / 13 Atk / 7 Def / 8 SpA / 7 SpD / 11 Spe
 Ability: Guts
 Jolly Nature
@@ -8992,7 +9640,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Kecleon
-Level: 35
+Level: 33
 IVs: 5 HP / 4 Atk / 6 Def / 7 SpA / 11 SpD / 6 Spe
 Ability: Color Change
 Sassy Nature
@@ -9002,7 +9650,7 @@ Sassy Nature
 - Detect
 
 Seviper @ Oran Berry
-Level: 36
+Level: 34
 IVs: 13 HP / 14 Atk / 8 Def / 8 SpA / 3 SpD / 8 Spe
 Ability: Shed Skin
 Lonely Nature
@@ -9021,7 +9669,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Scyther
-Level: 36
+Level: 34
 IVs: 4 HP / 12 Atk / 6 Def / 6 SpA / 6 SpD / 7 Spe
 Ability: Technician
 Adamant Nature
@@ -9031,7 +9679,7 @@ Adamant Nature
 - Agility
 
 Swalot
-Level: 36
+Level: 34
 IVs: 15 HP / 7 Atk / 15 Def / 4 SpA / 3 SpD / 3 Spe
 Ability: Sticky Hold
 Relaxed Nature
@@ -9968,7 +10616,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Clauncher
 Level: 15
 IVs: 7 HP / 18 Atk / 5 Def / 3 SpA / 8 SpD / 17 Spe
-EVs: 32 Atk / 20 HP
+EVs: 18 Atk / 14 HP / 8 Spe / 8 SpD / 4 SpA
 Ability: Mega Launcher
 Adamant Nature
 - Vise Grip
@@ -9979,7 +10627,7 @@ Adamant Nature
 Quilava
 Level: 15
 IVs: 4 HP / 6 Atk / 2 Def / 19 SpA / 7 SpD / 17 Spe
-EVs: 36 SpA / 20 Spe
+EVs: 35 SpA / 30 Spe / 25 SpD / 5 Atk / 5 Def
 Ability: Blaze
 Modest Nature
 - Ember
@@ -10148,13 +10796,35 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ludicolo
+Level: 44
+IVs: 7 HP / 4 Atk / 6 Def / 15 SpA / 14 SpD / 5 Spe
+Ability: Rain Dish
+Calm Nature
+- Energy Ball
+- Bubble Beam
+- Zen Headbutt
+- Rain Dance
 
-Lombre
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Grumpig
+Level: 45
+IVs: 13 HP / 3 Atk / 5 Def / 6 SpA / 4 SpD / 15 Spe
+Ability: Thick Fat
+Bold Nature
+- Psyshock
+- Power Gem
+- Confuse Ray
+- Rest
+
+Gogoat
+Level: 45
+IVs: 6 HP / 16 Atk / 4 Def / 5 SpA / 7 SpD / 14 Spe
+Ability: Sap Sipper
+Adamant Nature
+- Seed Bomb
+- Earthquake
+- Bulk Up
+- Double-Edge
 
 === TRAINER_NANCY ===
 Name: NANCY
@@ -10211,17 +10881,55 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom
+Level: 45
+IVs: 11 HP / 11 Atk / 9 Def / 16 SpA / 8 SpD / 15 Spe
+Ability: Effect Spore
+Adamant Nature
+- Mach Punch
+- Seed Bomb
+- Brick Break
+- Spore
 
-Oddish
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Vileplume
+Level: 45
+IVs: 17 HP / 11 Atk / 12 Def / 9 SpA / 11 SpD / 12 Spe
+Ability: Effect Spore
+Bold Nature
+- Giga Drain
+- Moonblast
+- Sleep Powder
+- Toxic
 
-Swablu
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Altaria
+Level: 46
+IVs: 12 HP / 15 Atk / 11 Def / 12 SpA / 8 SpD / 9 Spe
+Ability: Natural Cure
+Modest Nature
+- Dragon Pulse
+- Moonblast
+- Dragon Breath
+- Safeguard
+
+Lilligant
+Level: 46
+IVs: 8 HP / 8 Atk / 17 Def / 12 SpA / 10 SpD / 12 Spe
+Ability: Own Tempo
+Timid Nature
+- Leaf Storm
+- Quiver Dance
+- Giga Drain
+- Sleep Powder
+
+Whimsicott
+Level: 46
+IVs: 12 HP / 11 Atk / 12 Def / 18 SpA / 11 SpD / 11 Spe
+Ability: Infiltrator
+Timid Nature
+- Moonblast
+- Hurricane
+- Giga Drain
+- Tailwind
 
 === TRAINER_CEDRIC ===
 Name: CEDRIC
@@ -10249,25 +10957,35 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wooper
-Level: 29
-IVs: 9 HP / 6 Atk / 8 Def / 5 SpA / 7 SpD / 3 Spe
+Quagsire
+Level: 44
+IVs: 15 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
 Ability: Water Absorb
 Relaxed Nature
 - Muddy Water
 - Aqua Tail
-- Mud Shot
 - Yawn
+- Haze
 
-Phanpy
-Level: 30
-IVs: 10 HP / 8 Atk / 9 Def / 2 SpA / 5 SpD / 4 Spe
-Ability: Pickup
+Scolipede
+Level: 44
+IVs: 6 HP / 16 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
+Ability: Swarm
+Jolly Nature
+- Poison Tail
+- Bug Bite
+- Venoshock
+- Agility
+
+Donphan
+Level: 45
+IVs: 6 HP / 16 Atk / 15 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Sturdy
 Impish Nature
-- Take Down
-- Bulldoze
-- Rollout
-- Defense Curl
+- Earthquake
+- Knock Off
+- Stomping Tantrum
+- Rapid Spin
 
 === TRAINER_DIANA_2 ===
 Name: DIANA
@@ -10773,9 +11491,38 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Camerupt
+Level: 42
+IVs: 19 HP / 5 Atk / 6 Def / 20 SpA / 7 SpD / 3 Spe
+EVs: 30 SpA / 25 HP / 15 SpD / 15 Def / 5 Spe
+Ability: Magma Armor
+Quiet Nature
+- Lava Plume
+- Rock Slide
+- Bulldoze
+- Yawn
+
+Magcargo @ Hard Stone
+Level: 43
+IVs: 20 HP / 6 Atk / 19 Def / 5 SpA / 7 SpD / 3 Spe
+EVs: 40 HP / 30 Def / 10 SpD / 10 Atk / 10 SpA
+Ability: Flame Body
+Relaxed Nature
+- Rock Slide
+- Lava Plume
+- Ancient Power
+- Yawn
+
+Torkoal @ Sitrus Berry
+Level: 44
+IVs: 20 HP / 6 Atk / 19 Def / 4 SpA / 7 SpD / 5 Spe
+EVs: 40 HP / 30 Def / 10 Spe / 10 SpD / 10 SpA
+Ability: White Smoke
+Impish Nature
+- Flamethrower
+- Body Slam
+- Iron Defense
+- Curse
 
 === TRAINER_ANNIKA ===
 Name: ANNIKA
@@ -11159,8 +11906,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Pidgeotto
 Level: 29
-IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
+EVs: 15 SpA / 10 Spe / 5 HP / 5 Atk / 5 Def
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -11170,8 +11917,8 @@ Naive Nature
 
 Whirlipede
 Level: 29
-IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 24 Def / 16 HP
+IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 15 Def / 10 HP / 5 Spe / 5 Atk / 5 SpA
 Ability: Poison Point
 Impish Nature
 - Venoshock
@@ -11181,8 +11928,8 @@ Impish Nature
 
 Clauncher
 Level: 30
-IVs: 15 HP / 6 Atk / 9 Def / 17 SpA / 7 SpD / 5 Spe
-EVs: 24 SpA / 16 HP
+IVs: 18 HP / 6 Atk / 9 Def / 20 SpA / 7 SpD / 5 Spe
+EVs: 15 SpA / 10 HP / 5 Def / 5 Atk / 5 SpD
 Ability: Mega Launcher
 Modest Nature
 - Water Pulse
@@ -11192,8 +11939,8 @@ Modest Nature
 
 Grovyle @ Sitrus Berry
 Level: 31
-IVs: 9 HP / 16 Atk / 6 Def / 20 SpA / 5 SpD / 21 Spe
-EVs: 40 SpA / 40 Spe / 20 Atk
+IVs: 9 HP / 22 Atk / 6 Def / 26 SpA / 5 SpD / 27 Spe
+EVs: 40 SpA / 30 Spe / 10 HP / 10 Atk / 10 SpD
 Ability: Overgrow
 Naive Nature
 - Energy Ball
@@ -11213,6 +11960,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Altaria @ Sitrus Berry
 Level: 37
 IVs: 14 HP / 6 Atk / 12 Def / 22 SpA / 11 SpD / 21 Spe
+EVs: 50 SpA / 40 HP / 30 Def / 10 SpD / 10 Atk
 Ability: Natural Cure
 Modest Nature
 - Dragon Pulse
@@ -11223,6 +11971,7 @@ Modest Nature
 Roserade
 Level: 37
 IVs: 12 HP / 5 Atk / 10 Def / 23 SpA / 21 SpD / 22 Spe
+EVs: 50 SpA / 40 Spe / 30 Atk / 20 Def / 10 SpD
 Ability: Natural Cure
 Timid Nature
 - Giga Drain
@@ -11233,6 +11982,7 @@ Timid Nature
 Lopunny
 Level: 37
 IVs: 13 HP / 22 Atk / 9 Def / 6 SpA / 10 SpD / 23 Spe
+EVs: 50 Atk / 40 Spe / 30 HP / 20 Def / 10 SpA
 Ability: Limber
 Jolly Nature
 - Fake Out
@@ -11243,6 +11993,7 @@ Jolly Nature
 Mismagius
 Level: 38
 IVs: 11 HP / 5 Atk / 12 Def / 22 SpA / 21 SpD / 13 Spe
+EVs: 60 SpA / 40 Spe / 30 HP / 20 Atk / 10 Def
 Ability: Levitate
 Timid Nature
 - Hex
@@ -11253,6 +12004,7 @@ Timid Nature
 Gardevoir @ Twisted Spoon
 Level: 39
 IVs: 21 HP / 6 Atk / 12 Def / 31 SpA / 22 SpD / 31 Spe
+EVs: 70 SpA / 50 Spe / 30 Def / 30 SpD / 20 HP
 Ability: Trace
 Modest Nature
 - Psybeam
@@ -11284,8 +12036,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Pidgeotto
 Level: 29
-IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
+EVs: 15 SpA / 10 Spe / 5 Def / 5 HP / 5 Atk
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -11295,8 +12047,8 @@ Naive Nature
 
 Whirlipede
 Level: 29
-IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 24 Def / 16 HP
+IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 15 Def / 10 HP / 5 SpA / 5 SpD / 5 Atk
 Ability: Poison Point
 Impish Nature
 - Venoshock
@@ -11306,8 +12058,8 @@ Impish Nature
 
 Floatzel
 Level: 29
-IVs: 8 HP / 17 Atk / 6 Def / 5 SpA / 7 SpD / 16 Spe
-EVs: 24 Atk / 16 Spe
+IVs: 8 HP / 20 Atk / 6 Def / 5 SpA / 7 SpD / 19 Spe
+EVs: 15 Atk / 10 Spe / 5 Def / 5 HP / 5 SpD
 Ability: Swift Swim
 Adamant Nature
 - Aqua Jet
@@ -11317,8 +12069,8 @@ Adamant Nature
 
 Combusken @ Sitrus Berry
 Level: 31
-IVs: 10 HP / 18 Atk / 7 Def / 21 SpA / 6 SpD / 20 Spe
-EVs: 40 SpA / 36 Atk / 24 Spe
+IVs: 10 HP / 24 Atk / 7 Def / 27 SpA / 6 SpD / 26 Spe
+EVs: 40 SpA / 30 Atk / 10 HP / 10 Def / 10 SpD
 Ability: Blaze
 Hasty Nature
 - Flamethrower
@@ -11340,6 +12092,7 @@ Level: 38
 Ability: Guts
 Nature: Adamant
 IVs: 12 HP / 17 Atk / 8 Def / 5 SpA / 7 SpD / 15 Spe
+EVs: 50 Atk / 40 Spe / 20 Def / 20 HP / 10 SpD
 - Brick Break
 - Pin Missile
 - Horn Attack
@@ -11350,6 +12103,7 @@ Level: 38
 Ability: Inner Focus
 Nature: Careful
 IVs: 17 HP / 9 Atk / 15 Def / 6 SpA / 16 SpD / 8 Spe
+EVs: 50 HP / 40 SpD / 30 Atk / 10 SpA / 10 Def
 - Assurance
 - Snarl
 - Confuse Ray
@@ -11360,6 +12114,7 @@ Level: 39
 Ability: Cursed Body
 Nature: Modest
 IVs: 10 HP / 5 Atk / 8 Def / 18 SpA / 9 SpD / 16 Spe
+EVs: 70 SpA / 50 Spe / 40 HP / 30 Def / 10 Atk
 - Hex
 - Hypnosis
 - Night Shade
@@ -11389,8 +12144,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Pidgeotto
 Level: 29
-IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
+EVs: 15 SpA / 10 Spe / 5 Def / 5 Atk / 5 SpD
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -11400,8 +12155,8 @@ Naive Nature
 
 Whirlipede
 Level: 29
-IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 24 Def / 16 HP
+IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 15 Def / 10 HP / 5 SpA / 5 Atk / 5 SpD
 Ability: Poison Point
 Impish Nature
 - Venoshock
@@ -11411,8 +12166,8 @@ Impish Nature
 
 Houndour
 Level: 29
-IVs: 7 HP / 11 Atk / 5 Def / 17 SpA / 6 SpD / 15 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 7 HP / 11 Atk / 5 Def / 20 SpA / 6 SpD / 18 Spe
+EVs: 15 SpA / 10 Spe / 5 Def / 5 HP / 5 Atk
 Ability: Flash Fire
 Naive Nature
 - Incinerate
@@ -11422,8 +12177,8 @@ Naive Nature
 
 Marshtomp @ Sitrus Berry
 Level: 31
-IVs: 20 HP / 9 Atk / 12 Def / 19 SpA / 7 SpD / 6 Spe
-EVs: 40 SpA / 36 HP / 24 Def
+IVs: 27 HP / 9 Atk / 12 Def / 26 SpA / 7 SpD / 6 Spe
+EVs: 40 SpA / 30 HP / 10 SpD / 10 Spe / 10 Atk
 Ability: Torrent
 Modest Nature
 - Mud Shot
@@ -11484,8 +12239,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Pidgeotto
 Level: 29
-IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
+EVs: 15 SpA / 10 Spe / 5 Atk / 5 SpD / 5 HP
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -11495,8 +12250,8 @@ Naive Nature
 
 Whirlipede
 Level: 29
-IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 24 Def / 16 HP
+IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 15 Def / 10 HP / 5 Atk / 5 SpD / 5 SpA
 Ability: Poison Point
 Impish Nature
 - Venoshock
@@ -11506,8 +12261,8 @@ Impish Nature
 
 Clauncher
 Level: 30
-IVs: 15 HP / 6 Atk / 9 Def / 17 SpA / 7 SpD / 5 Spe
-EVs: 24 SpA / 16 HP
+IVs: 18 HP / 6 Atk / 9 Def / 20 SpA / 7 SpD / 5 Spe
+EVs: 15 SpA / 10 HP / 5 Atk / 5 SpD / 5 Spe
 Ability: Mega Launcher
 Modest Nature
 - Water Pulse
@@ -11517,8 +12272,8 @@ Modest Nature
 
 Grovyle @ Sitrus Berry
 Level: 31
-IVs: 9 HP / 16 Atk / 6 Def / 20 SpA / 5 SpD / 21 Spe
-EVs: 40 SpA / 40 Spe / 20 Atk
+IVs: 9 HP / 22 Atk / 6 Def / 26 SpA / 5 SpD / 27 Spe
+EVs: 40 SpA / 30 Spe / 10 HP / 10 SpD / 10 Atk
 Ability: Overgrow
 Naive Nature
 - Energy Ball
@@ -11579,8 +12334,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Pidgeotto
 Level: 29
-IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
+EVs: 15 SpA / 10 Spe / 5 Def / 5 HP / 5 SpD
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -11590,8 +12345,8 @@ Naive Nature
 
 Whirlipede
 Level: 29
-IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 24 Def / 16 HP
+IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 15 Def / 10 HP / 5 Atk / 5 SpD / 5 Spe
 Ability: Poison Point
 Impish Nature
 - Venoshock
@@ -11601,8 +12356,8 @@ Impish Nature
 
 Floatzel
 Level: 29
-IVs: 8 HP / 17 Atk / 6 Def / 5 SpA / 7 SpD / 16 Spe
-EVs: 24 Atk / 16 Spe
+IVs: 8 HP / 20 Atk / 6 Def / 5 SpA / 7 SpD / 19 Spe
+EVs: 15 Atk / 10 Spe / 5 Def / 5 HP / 5 SpD
 Ability: Swift Swim
 Adamant Nature
 - Aqua Jet
@@ -11612,8 +12367,8 @@ Adamant Nature
 
 Combusken @ Sitrus Berry
 Level: 31
-IVs: 10 HP / 18 Atk / 7 Def / 21 SpA / 6 SpD / 20 Spe
-EVs: 40 SpA / 36 Atk / 24 Spe
+IVs: 10 HP / 24 Atk / 7 Def / 27 SpA / 6 SpD / 26 Spe
+EVs: 40 SpA / 30 Atk / 10 Def / 10 SpD / 10 Spe
 Ability: Blaze
 Hasty Nature
 - Flamethrower
@@ -11674,8 +12429,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Pidgeotto
 Level: 29
-IVs: 9 HP / 12 Atk / 7 Def / 16 SpA / 6 SpD / 17 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
+EVs: 15 SpA / 10 Spe / 5 Atk / 5 HP / 5 SpD
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -11685,8 +12440,8 @@ Naive Nature
 
 Whirlipede
 Level: 29
-IVs: 14 HP / 12 Atk / 17 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 24 Def / 16 HP
+IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 15 Def / 10 HP / 5 SpA / 5 SpD / 5 Atk
 Ability: Poison Point
 Impish Nature
 - Venoshock
@@ -11696,8 +12451,8 @@ Impish Nature
 
 Houndour
 Level: 29
-IVs: 7 HP / 11 Atk / 5 Def / 17 SpA / 6 SpD / 15 Spe
-EVs: 24 SpA / 16 Spe
+IVs: 7 HP / 11 Atk / 5 Def / 20 SpA / 6 SpD / 18 Spe
+EVs: 15 SpA / 10 Spe / 5 Atk / 5 Def / 5 HP
 Ability: Flash Fire
 Naive Nature
 - Incinerate
@@ -11707,8 +12462,8 @@ Naive Nature
 
 Marshtomp @ Sitrus Berry
 Level: 31
-IVs: 20 HP / 9 Atk / 12 Def / 19 SpA / 7 SpD / 6 Spe
-EVs: 40 SpA / 36 HP / 24 Def
+IVs: 27 HP / 9 Atk / 12 Def / 26 SpA / 7 SpD / 6 Spe
+EVs: 40 SpA / 30 HP / 10 Def / 10 Spe / 10 Atk
 Ability: Torrent
 Modest Nature
 - Mud Shot
@@ -11727,8 +12482,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Golurk
 Level: 43
-IVs: 10 HP / 21 Atk / 9 Def / 3 SpA / 8 SpD / 9 Spe
-EVs: 80 HP / 60 Atk
+IVs: 10 HP / 23 Atk / 9 Def / 3 SpA / 8 SpD / 9 Spe
+EVs: 50 HP / 40 Atk / 30 SpD / 10 Spe / 10 Def
 Ability: Iron Fist
 Adamant Nature
 - Shadow Punch
@@ -11738,8 +12493,8 @@ Adamant Nature
 
 Torkoal
 Level: 43
-IVs: 18 HP / 4 Atk / 20 Def / 21 SpA / 9 SpD / 3 Spe
-EVs: 70 HP / 60 SpA
+IVs: 20 HP / 4 Atk / 22 Def / 23 SpA / 9 SpD / 3 Spe
+EVs: 50 HP / 40 SpA / 20 SpD / 10 Atk / 10 Spe
 Ability: Drought
 Quiet Nature
 - Flamethrower
@@ -11749,8 +12504,8 @@ Quiet Nature
 
 Mamoswine
 Level: 44
-IVs: 20 HP / 21 Atk / 9 Def / 4 SpA / 8 SpD / 10 Spe
-EVs: 60 Atk / 50 Spe
+IVs: 22 HP / 23 Atk / 9 Def / 4 SpA / 8 SpD / 10 Spe
+EVs: 40 Atk / 30 Spe / 20 Def / 10 HP / 10 SpD
 Ability: Thick Fat
 Adamant Nature
 - Ancient Power
@@ -11760,8 +12515,8 @@ Adamant Nature
 
 Flygon @ Sitrus Berry
 Level: 45
-IVs: 9 HP / 21 Atk / 10 Def / 8 SpA / 9 SpD / 22 Spe
-EVs: 90 Atk / 80 Spe
+IVs: 9 HP / 30 Atk / 10 Def / 8 SpA / 9 SpD / 31 Spe
+EVs: 70 Atk / 60 Spe / 35 Def / 25 SpA / 10 SpD
 Ability: Levitate
 Jolly Nature
 - Earthquake
@@ -11778,29 +12533,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Whismur
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pachirisu
+Level: 35
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 15 Spe
+Ability: Volt Absorb
+Timid Nature
+- Electro Ball
+- Thunder Wave
+- Swift
+- Charm
 
-Zigzagoon
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dedenne
+Level: 36
+IVs: 14 HP / 5 Atk / 4 Def / 6 SpA / 5 SpD / 15 Spe
+Ability: Cheek Pouch
+Timid Nature
+- Parabolic Charge
+- Volt Switch
+- Charm
+- Nuzzle
 
-Aron
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Poochyena
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Taillow
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Makuhita
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azumarill @ Oran Berry
+Level: 37
+IVs: 14 HP / 15 Atk / 4 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Thick Fat
+Adamant Nature
+- Aqua Tail
+- Play Rough
+- Aqua Ring
+- Bounce
 
 === TRAINER_DAVIS ===
 Name: DAVIS
@@ -11981,29 +12742,45 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whimsicott @ Oran Berry
+Level: 36
+IVs: 9 HP / 4 Atk / 3 Def / 13 SpA / 7 SpD / 15 Spe
+Ability: Infiltrator
+Timid Nature
+- Moonblast
+- Giga Drain
+- Cotton Spore
+- Tailwind
 
-Shroomish
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Marill
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lilligant
+Level: 36
+IVs: 5 HP / 3 Atk / 3 Def / 13 SpA / 3 SpD / 12 Spe
+Ability: Own Tempo
+Modest Nature
+- Giga Drain
+- Sleep Powder
+- Quiver Dance
+- Magical Leaf
 
 Roselia
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 35
+IVs: 14 HP / 7 Atk / 4 Def / 15 SpA / 3 SpD / 7 Spe
+Ability: Natural Cure
+Calm Nature
+- Giga Drain
+- Toxic Spikes
+- Synthesis
+- Stun Spore
 
-Skitty
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Goldeen
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sunflora
+Level: 36
+IVs: 16 HP / 5 Atk / 7 Def / 16 SpA / 7 SpD / 5 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Solar Beam
+- Growth
+- Leech Seed
 
 === TRAINER_HALLE ===
 Name: HALLE
@@ -12179,7 +12956,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Vigoroth
-Level: 37
+Level: 35
 IVs: 8 HP / 15 Atk / 7 Def / 5 SpA / 4 SpD / 17 Spe
 Ability: Vital Spirit
 Jolly Nature
@@ -12189,7 +12966,7 @@ Jolly Nature
 - Counter
 
 Crawdaunt
-Level: 37
+Level: 35
 IVs: 16 HP / 15 Atk / 7 Def / 4 SpA / 7 SpD / 3 Spe
 Ability: Adaptability
 Adamant Nature
@@ -12199,7 +12976,7 @@ Adamant Nature
 - Protect
 
 Breloom @ Sitrus Berry
-Level: 38
+Level: 36
 IVs: 8 HP / 15 Atk / 6 Def / 8 SpA / 4 SpD / 16 Spe
 Ability: Technician
 Adamant Nature
@@ -12315,7 +13092,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware / Force Setup First Turn
 
 Exeggcute
-Level: 37
+Level: 35
 IVs: 16 HP / 7 Atk / 7 Def / 16 SpA / 3 SpD / 4 Spe
 Ability: Chlorophyll
 Modest Nature
@@ -12325,7 +13102,7 @@ Modest Nature
 - Reflect
 
 Weepinbell
-Level: 37
+Level: 35
 IVs: 4 HP / 15 Atk / 4 Def / 6 SpA / 7 SpD / 17 Spe
 Ability: Chlorophyll
 Adamant Nature
@@ -12335,7 +13112,7 @@ Adamant Nature
 - Stun Spore
 
 Roselia @ Sitrus Berry
-Level: 38
+Level: 36
 IVs: 6 HP / 3 Atk / 6 Def / 17 SpA / 8 SpD / 16 Spe
 Ability: Natural Cure
 Timid Nature
@@ -12465,9 +13242,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Manectric
+Level: 45
+IVs: 8 HP / 12 Atk / 16 Def / 9 SpA / 8 SpD / 14 Spe
+Ability: Lightning Rod
+Timid Nature
+- Thunder Fang
+- Discharge
+- Fire Fang
+- Quick Attack
+
+Galvantula
+Level: 46
+IVs: 11 HP / 8 Atk / 8 Def / 10 SpA / 10 SpD / 18 Spe
+Ability: Compound Eyes
+Hasty Nature
+- Discharge
+- Electro Ball
+- Bug Bite
+- Sucker Punch
+
+Magnezone
+Level: 46
+IVs: 12 HP / 16 Atk / 10 Def / 12 SpA / 8 SpD / 11 Spe
+Ability: Sturdy
+Modest Nature
+- Flash Cannon
+- Discharge
+- Tri Attack
+- Thunder Wave
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_5 ===
 Name: GRUNT
@@ -12717,7 +13520,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Tynamo
 Level: 16
 IVs: 17 HP / 3 Atk / 8 Def / 18 SpA / 5 SpD / 2 Spe
-EVs: 28 SpA / 24 HP
+EVs: 18 SpA / 14 HP / 10 Def / 6 SpD / 4 Atk
 Ability: Levitate
 Modest Nature
 - Spark
@@ -12728,7 +13531,7 @@ Modest Nature
 Diglett
 Level: 16
 IVs: 5 HP / 17 Atk / 1 Def / 4 SpA / 6 SpD / 19 Spe
-EVs: 40 Spe / 16 Atk
+EVs: 35 Spe / 30 Atk / 20 HP / 10 SpA / 5 SpD
 Ability: Arena Trap
 Jolly Nature
 - Bulldoze
@@ -12882,7 +13685,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Pidgey
 Level: 16
 IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
-EVs: 28 SpA / 20 Spe
+EVs: 18 SpA / 12 Spe / 10 HP / 6 SpD / 2 Atk
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -12893,7 +13696,7 @@ Naive Nature
 Venipede
 Level: 16
 IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
-EVs: 28 Def / 20 HP
+EVs: 18 Def / 12 HP / 10 SpD / 4 SpA / 4 Spe
 Ability: Poison Point
 Impish Nature
 - Poison Tail
@@ -12904,7 +13707,7 @@ Impish Nature
 Combusken @ Sitrus Berry
 Level: 18
 IVs: 9 HP / 13 Atk / 6 Def / 27 SpA / 4 SpD / 24 Spe
-EVs: 60 SpA / 40 Spe
+EVs: 40 SpA / 30 Spe / 10 Atk / 10 Def / 10 SpD
 Ability: Blaze
 Hasty Nature
 - Double Kick
@@ -12924,7 +13727,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Pidgey
 Level: 16
 IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
-EVs: 28 SpA / 20 Spe
+EVs: 18 SpA / 12 Spe / 10 HP / 4 Atk / 4 SpD
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -12935,7 +13738,7 @@ Naive Nature
 Venipede
 Level: 16
 IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
-EVs: 28 Def / 20 HP
+EVs: 18 Def / 12 HP / 6 Spe / 6 Atk / 6 SpD
 Ability: Poison Point
 Impish Nature
 - Poison Tail
@@ -12946,7 +13749,7 @@ Impish Nature
 Grovyle @ Sitrus Berry
 Level: 18
 IVs: 11 HP / 8 Atk / 5 Def / 25 SpA / 3 SpD / 27 Spe
-EVs: 56 Spe / 44 SpA
+EVs: 40 Spe / 30 SpA / 10 SpD / 10 Def / 10 Atk
 Ability: Overgrow
 Naive Nature
 - Energy Ball
@@ -13056,7 +13859,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Pidgey
 Level: 16
 IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
-EVs: 28 SpA / 20 Spe
+EVs: 18 SpA / 12 Spe / 8 SpD / 6 Def / 4 Atk
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -13067,7 +13870,7 @@ Naive Nature
 Venipede
 Level: 16
 IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
-EVs: 28 Def / 20 HP
+EVs: 18 Def / 12 HP / 8 SpD / 8 Atk / 2 SpA
 Ability: Poison Point
 Impish Nature
 - Poison Tail
@@ -13078,7 +13881,7 @@ Impish Nature
 Marshtomp @ Sitrus Berry
 Level: 18
 IVs: 25 HP / 10 Atk / 7 Def / 26 SpA / 12 SpD / 4 Spe
-EVs: 64 SpA / 36 HP
+EVs: 40 SpA / 30 HP / 10 Atk / 10 Def / 10 SpD
 Ability: Torrent
 Modest Nature
 - Mud Shot
@@ -13098,7 +13901,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Pidgey
 Level: 16
 IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
-EVs: 28 SpA / 20 Spe
+EVs: 18 SpA / 12 Spe / 10 Def / 4 HP / 4 SpD
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -13109,7 +13912,7 @@ Naive Nature
 Venipede
 Level: 16
 IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
-EVs: 28 Def / 20 HP
+EVs: 18 Def / 12 HP / 10 Spe / 4 SpA / 4 SpD
 Ability: Poison Point
 Impish Nature
 - Poison Tail
@@ -13120,7 +13923,7 @@ Impish Nature
 Grovyle @ Sitrus Berry
 Level: 18
 IVs: 11 HP / 8 Atk / 5 Def / 25 SpA / 3 SpD / 27 Spe
-EVs: 56 Spe / 44 SpA
+EVs: 40 Spe / 30 SpA / 10 SpD / 10 Def / 10 Atk
 Ability: Overgrow
 Naive Nature
 - Energy Ball
@@ -13138,17 +13941,65 @@ Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Mightyena
-Level: 37
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Krookodile
+Level: 49
+IVs: 20 HP / 23 Atk / 24 Def / 21 SpA / 19 SpD / 18 Spe
+Ability: Intimidate
+Adamant Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
 
-Crobat
-Level: 38
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Nidoking
+Level: 49
+IVs: 22 HP / 21 Atk / 22 Def / 20 SpA / 21 SpD / 19 Spe
+Ability: Sheer Force
+Hasty Nature
+- Earth Power
+- Sludge Wave
+- Megahorn
+- Poison Jab
 
-Camerupt
-Level: 39
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Claydol
+Level: 50
+IVs: 23 HP / 20 Atk / 20 Def / 21 SpA / 18 SpD / 24 Spe
+Ability: Levitate
+Calm Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Cosmic Power
+
+Flygon @ Sitrus Berry
+Level: 50
+IVs: 19 HP / 18 Atk / 20 Def / 23 SpA / 23 SpD / 19 Spe
+Ability: Levitate
+Jolly Nature
+- Earthquake
+- Dragon Claw
+- Dragon Dance
+- Dragon Tail
+
+Mamoswine
+Level: 51
+IVs: 24 HP / 18 Atk / 21 Def / 19 SpA / 19 SpD / 22 Spe
+Ability: Thick Fat
+Adamant Nature
+- Earthquake
+- Ancient Power
+- Ice Shard
+- Take Down
+
+Camerupt @ Sitrus Berry
+Level: 52
+IVs: 22 HP / 19 Atk / 18 Def / 21 SpA / 23 SpD / 19 Spe
+Ability: Magma Armor
+Modest Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Lava Plume
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
 Name: MAXIE
@@ -13266,17 +14117,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Azumarill
+Level: 37
+IVs: 16 HP / 13 Atk / 5 Def / 4 SpA / 4 SpD / 9 Spe
+Ability: Thick Fat
+Adamant Nature
+- Aqua Tail
+- Play Rough
+- Bounce
+- Aqua Ring
 
-Shroomish
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Numel
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Wigglytuff
+Level: 37
+IVs: 16 HP / 7 Atk / 3 Def / 12 SpA / 5 SpD / 9 Spe
+Ability: Frisk
+Calm Nature
+- Hyper Voice
+- Play Rough
+- Sing
+- Double-Edge
 
 === TRAINER_HALEY_2 ===
 Name: HALEY
@@ -13588,7 +14447,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
-Level: 37
+Level: 35
 IVs: 7 HP / 3 Atk / 6 Def / 6 SpA / 3 SpD / 12 Spe
 Ability: Infiltrator
 Hasty Nature
@@ -13598,7 +14457,7 @@ Hasty Nature
 - Baton Pass
 
 Shedinja
-Level: 37
+Level: 35
 IVs: 6 HP / 12 Atk / 6 Def / 7 SpA / 8 SpD / 3 Spe
 Ability: Wonder Guard
 Adamant Nature
@@ -13617,7 +14476,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Volbeat
-Level: 37
+Level: 36
 IVs: 7 HP / 5 Atk / 7 Def / 14 SpA / 4 SpD / 3 Spe
 Ability: Swarm
 Modest Nature
@@ -13627,7 +14486,7 @@ Modest Nature
 - Moonlight
 
 Illumise
-Level: 37
+Level: 35
 IVs: 15 HP / 6 Atk / 5 Def / 3 SpA / 3 SpD / 6 Spe
 Ability: Tinted Lens
 Calm Nature
@@ -13646,7 +14505,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Kricketune
-Level: 37
+Level: 36
 IVs: 3 HP / 15 Atk / 7 Def / 6 SpA / 7 SpD / 8 Spe
 Ability: Technician
 Adamant Nature
@@ -13656,7 +14515,7 @@ Adamant Nature
 - Sing
 
 Vespiquen @ Oran Berry
-Level: 38
+Level: 36
 IVs: 5 HP / 8 Atk / 13 Def / 14 SpA / 4 SpD / 6 Spe
 Ability: Pressure
 Calm Nature
@@ -13858,13 +14717,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Camerupt
+Level: 44
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 5 SpD / 3 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
-Machop
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp
+Level: 45
+IVs: 7 HP / 16 Atk / 5 Def / 3 SpA / 6 SpD / 13 Spe
+Ability: Guts
+Adamant Nature
+- Strength
+- Knock Off
+- Dual Chop
+- Bulk Up
 
 === TRAINER_TRENT_1 ===
 Name: TRENT
@@ -13875,17 +14746,45 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem
+Level: 44
+IVs: 8 HP / 6 Atk / 15 Def / 4 SpA / 14 SpD / 3 Spe
+Ability: Sturdy
+Impish Nature
+- Stealth Rock
+- Rock Blast
+- Earthquake
+- Heavy Slam
 
-Geodude
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal
+Level: 44
+IVs: 5 HP / 3 Atk / 14 Def / 12 SpA / 6 SpD / 4 Spe
+Ability: White Smoke
+Bold Nature
+- Flamethrower
+- Body Slam
+- Iron Defense
+- Protect
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon
+Level: 45
+IVs: 7 HP / 16 Atk / 6 Def / 3 SpA / 4 SpD / 12 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Take Down
+- Hammer Arm
+
+Conkeldurr
+Level: 45
+IVs: 6 HP / 15 Atk / 5 Def / 4 SpA / 7 SpD / 13 Spe
+Ability: Iron Fist
+Brave Nature
+- Hammer Arm
+- Dynamic Punch
+- Rock Slide
+- Bulk Up
 
 === TRAINER_LENNY ===
 Name: LENNY
@@ -13907,7 +14806,7 @@ Impish Nature
 - Iron Defense
 
 Machoke
-Level: 27
+Level: 28
 IVs: 5 HP / 1 Atk / 12 Def / 7 SpA / 13 SpD / 1 Spe
 Ability: Guts
 Adamant Nature
@@ -14004,13 +14903,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Probopass
+Level: 45
+IVs: 14 HP / 11 Atk / 11 Def / 14 SpA / 8 SpD / 10 Spe
+Ability: Sturdy
+Relaxed Nature
+- Power Gem
+- Earth Power
+- Discharge
+- Thunder Wave
 
-Baltoy
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skarmory
+Level: 46
+IVs: 10 HP / 17 Atk / 10 Def / 8 SpA / 12 SpD / 15 Spe
+Ability: Sturdy
+Impish Nature
+- Drill Peck
+- Steel Wing
+- Spikes
+- Payback
 
 === TRAINER_SLATE ===
 Name: SLATE
@@ -14053,7 +14964,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Seviper
 Level: 17
 IVs: 18 HP / 19 Atk / 6 Def / 2 SpA / 4 SpD / 9 Spe
-EVs: 44 Atk / 16 HP
+EVs: 20 Atk / 15 HP / 10 Spe / 10 Def / 5 SpD
 Ability: Shed Skin
 Adamant Nature
 - Poison Tail
@@ -14064,7 +14975,7 @@ Adamant Nature
 Tyrogue
 Level: 17
 IVs: 17 HP / 18 Atk / 7 Def / 1 SpA / 9 SpD / 3 Spe
-EVs: 36 Atk / 24 HP
+EVs: 35 Atk / 25 HP / 15 Def / 15 Spe / 10 SpA
 Ability: Guts
 Adamant Nature
 - Fake Out
@@ -14081,17 +14992,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhyhorn
+Level: 35
+IVs: 14 HP / 14 Atk / 6 Def / 9 SpA / 3 SpD / 4 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Stomp
+- Scary Face
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem @ Oran Berry
+Level: 36
+IVs: 7 HP / 18 Atk / 14 Def / 4 SpA / 3 SpD / 6 Spe
+Ability: Sturdy
+Adamant Nature
+- Rock Blast
+- Bulldoze
+- Stealth Rock
+- Heavy Slam
 
-Machop
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp
+Level: 36
+IVs: 8 HP / 18 Atk / 7 Def / 8 SpA / 3 SpD / 13 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Strength
+- Low Kick
 
 === TRAINER_TRENT_2 ===
 Name: TRENT
@@ -14335,13 +15264,49 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Kecleon
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Rapidash @ Charcoal
+Level: 43
+IVs: 7 HP / 20 Atk / 4 Def / 6 SpA / 5 SpD / 19 Spe
+EVs: 40 Atk / 30 Spe / 10 SpD / 10 HP / 10 Def
+Ability: Flame Body
+Adamant Nature
+- Flame Charge
+- Smart Strike
+- Take Down
+- Stomp
+
+Torkoal
+Level: 43
+IVs: 19 HP / 5 Atk / 7 Def / 20 SpA / 6 SpD / 4 Spe
+EVs: 30 SpA / 25 HP / 20 Def / 10 SpD / 5 Atk
+Ability: Shell Armor
+Quiet Nature
 - Flamethrower
-- Fury Swipes
-- Feint Attack
-- Bind
+- Lava Plume
+- Body Slam
+- Protect
+
+Pyroar @ Cheri Berry
+Level: 43
+IVs: 7 HP / 20 Atk / 4 Def / 6 SpA / 5 SpD / 19 Spe
+EVs: 30 Atk / 25 Spe / 20 SpA / 10 HP / 5 SpD
+Ability: Rivalry
+Adamant Nature
+- Fire Fang
+- Crunch
+- Take Down
+- Work Up
+
+Darmanitan
+Level: 44
+IVs: 5 HP / 20 Atk / 6 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 40 Atk / 30 Spe / 10 Def / 10 SpA / 10 SpD
+Ability: Sheer Force
+Jolly Nature
+- Flare Blitz
+- Hammer Arm
+- Fire Punch
+- Headbutt
 
 === TRAINER_VIVIAN ===
 Name: VIVIAN
@@ -14355,7 +15320,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 Electabuzz @ Black Belt
 Level: 40
 IVs: 7 HP / 20 Atk / 5 Def / 4 SpA / 6 SpD / 19 Spe
-EVs: 50 Atk / 40 Spe
+EVs: 30 Atk / 25 Spe / 15 HP / 10 Def / 10 SpD
 Ability: Static
 Adamant Nature
 - Thunder Punch
@@ -14366,7 +15331,7 @@ Adamant Nature
 Minun
 Level: 39
 IVs: 8 HP / 3 Atk / 6 Def / 18 SpA / 9 SpD / 20 Spe
-EVs: 40 SpA / 40 Spe
+EVs: 30 SpA / 20 Spe / 10 Atk / 10 Def / 10 HP
 Ability: Minus
 Timid Nature
 - Electro Ball
@@ -14377,7 +15342,7 @@ Timid Nature
 Emolga
 Level: 39
 IVs: 6 HP / 19 Atk / 4 Def / 5 SpA / 7 SpD / 21 Spe
-EVs: 50 Atk / 40 Spe
+EVs: 30 Atk / 25 Spe / 20 HP / 10 Def / 5 SpA
 Ability: Static
 Timid Nature
 - Acrobatics
@@ -14388,7 +15353,7 @@ Timid Nature
 Heliolisk @ Oran Berry
 Level: 40
 IVs: 5 HP / 4 Atk / 7 Def / 20 SpA / 8 SpD / 19 Spe
-EVs: 60 SpA / 40 Spe
+EVs: 40 SpA / 30 Spe / 10 HP / 10 SpD / 10 Def
 Ability: Dry Skin
 Modest Nature
 - Thunderbolt
@@ -14405,13 +15370,27 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
-- Fire Punch
+Flareon @ Charcoal
+Level: 42
+IVs: 6 HP / 20 Atk / 5 Def / 4 SpA / 7 SpD / 19 Spe
+EVs: 30 Atk / 25 Spe / 20 SpD / 10 HP / 5 SpA
+Ability: Flash Fire
+Adamant Nature
+- Fire Fang
+- Bite
+- Quick Attack
+- Take Down
+
+Emboar @ Black Belt
+Level: 44
+IVs: 20 HP / 19 Atk / 5 Def / 4 SpA / 7 SpD / 6 Spe
+EVs: 40 Atk / 30 HP / 10 Def / 10 SpA / 10 Spe
+Ability: Blaze
+Adamant Nature
+- Heat Crash
+- Hammer Arm
+- Assurance
+- Flame Charge
 
 === TRAINER_HIDEO ===
 Name: HIDEO
@@ -14433,7 +15412,7 @@ Quiet Nature
 - Self-Destruct
 
 Croagunk
-Level: 35
+Level: 33
 IVs: 3 HP / 6 Atk / 8 Def / 4 SpA / 4 SpD / 13 Spe
 Ability: Dry Skin
 Naughty Nature
@@ -15464,7 +16443,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Basculin-Red-Striped
-Level: 37
+Level: 35
 IVs: 8 HP / 4 Atk / 6 Def / 3 SpA / 4 SpD / 15 Spe
 Ability: Reckless
 Adamant Nature
@@ -15474,7 +16453,7 @@ Adamant Nature
 - Scary Face
 
 Golduck
-Level: 37
+Level: 36
 IVs: 4 HP / 3 Atk / 5 Def / 11 SpA / 3 SpD / 6 Spe
 Ability: Cloud Nine
 Modest Nature
@@ -15484,7 +16463,7 @@ Modest Nature
 - Fury Swipes
 
 Gyarados
-Level: 38
+Level: 36
 IVs: 11 HP / 11 Atk / 6 Def / 7 SpA / 8 SpD / 5 Spe
 Ability: Intimidate
 Adamant Nature
@@ -15690,9 +16669,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sandslash
+Level: 36
+IVs: 7 HP / 17 Atk / 7 Def / 4 SpA / 8 SpD / 16 Spe
+Ability: Sand Veil
+Adamant Nature
+- Slash
+- Crush Claw
+- Bulldoze
+- Sand Tomb
+
+Seviper
+Level: 37
+IVs: 6 HP / 13 Atk / 3 Def / 7 SpA / 3 SpD / 17 Spe
+Ability: Shed Skin
+Adamant Nature
+- Poison Jab
+- Poison Fang
+- Glare
+- Haze
 
 === TRAINER_CELINA ===
 Name: CELINA
@@ -15703,9 +16698,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tangrowth
+Level: 36
+IVs: 11 HP / 3 Atk / 5 Def / 17 SpA / 3 SpD / 4 Spe
+Ability: Regenerator
+Relaxed Nature
+- Giga Drain
+- Knock Off
+- Ancient Power
+- Sleep Powder
+
+Bellossom
+Level: 37
+IVs: 7 HP / 7 Atk / 7 Def / 14 SpA / 12 SpD / 6 Spe
+Ability: Chlorophyll
+Calm Nature
+- Giga Drain
+- Sleep Powder
+- Quiver Dance
+- Moonblast
 
 === TRAINER_BIANCA ===
 Name: BIANCA
@@ -15716,9 +16727,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Vileplume
+Level: 36
+IVs: 16 HP / 4 Atk / 3 Def / 14 SpA / 5 SpD / 5 Spe
+Ability: Chlorophyll
+Modest Nature
+- Giga Drain
+- Sleep Powder
+- Moonblast
+- Toxic
+
+Breloom
+Level: 37
+IVs: 7 HP / 16 Atk / 2 Def / 7 SpA / 8 SpD / 13 Spe
+Ability: Technician
+Adamant Nature
+- Spore
+- Mach Punch
+- Force Palm
+- Headbutt
 
 === TRAINER_HAYDEN ===
 Name: HAYDEN
@@ -15729,9 +16756,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal
+Level: 36
+IVs: 16 HP / 3 Atk / 6 Def / 14 SpA / 4 SpD / 9 Spe
+Ability: White Smoke
+Relaxed Nature
+- Lava Plume
+- Body Slam
+- Iron Defense
+- Protect
+
+Houndoom
+Level: 36
+IVs: 6 HP / 4 Atk / 2 Def / 18 SpA / 7 SpD / 12 Spe
+Ability: Flash Fire
+Timid Nature
+- Incinerate
+- Nasty Plot
+- Thunder Fang
+- Smog
+
+Camerupt @ Oran Berry
+Level: 37
+IVs: 15 HP / 3 Atk / 7 Def / 17 SpA / 3 SpD / 7 Spe
+Ability: Solid Rock
+Modest Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_SOPHIE ===
 Name: SOPHIE
@@ -15974,9 +17027,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dugtrio
+Level: 42
+IVs: 10 HP / 14 Atk / 17 Def / 9 SpA / 9 SpD / 7 Spe
+Ability: Arena Trap
+Jolly Nature
+- Earth Power
+- Night Slash
+- Sucker Punch
+- Sand Tomb
+
+Camerupt
+Level: 43
+IVs: 7 HP / 15 Atk / 9 Def / 8 SpA / 17 SpD / 7 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
 Name: GRUNT
@@ -15987,9 +17056,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Marowak
+Level: 42
+IVs: 15 HP / 10 Atk / 9 Def / 8 SpA / 6 SpD / 6 Spe
+Ability: Rock Head
+Adamant Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Headbutt
+
+Nidoqueen
+Level: 43
+IVs: 6 HP / 10 Atk / 6 Def / 6 SpA / 14 SpD / 17 Spe
+Ability: Sheer Force
+Relaxed Nature
+- Earth Power
+- Sludge Wave
+- Toxic Spikes
+- Crunch
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
 Name: GRUNT
@@ -16000,9 +17085,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Donphan
+Level: 42
+IVs: 9 HP / 10 Atk / 11 Def / 15 SpA / 9 SpD / 11 Spe
+Ability: Sturdy
+Impish Nature
+- Knock Off
+- Stomping Tantrum
+- Fire Fang
+- Rapid Spin
+
+Claydol
+Level: 43
+IVs: 11 HP / 7 Atk / 8 Def / 11 SpA / 18 SpD / 8 Spe
+Ability: Levitate
+Calm Nature
+- Earth Power
+- Extrasensory
+- Rock Tomb
+- Rapid Spin
+
+Camerupt
+Level: 43
+IVs: 10 HP / 8 Atk / 11 Def / 8 SpA / 18 SpD / 14 Spe
+Ability: Magma Armor
+Modest Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
 Name: GRUNT
@@ -16013,13 +17124,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon
+Level: 43
+IVs: 9 HP / 14 Atk / 10 Def / 7 SpA / 16 SpD / 11 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
 
-Zubat
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile
+Level: 43
+IVs: 7 HP / 9 Atk / 15 Def / 9 SpA / 16 SpD / 10 Spe
+Ability: Moxie
+Jolly Nature
+- Crunch
+- Dig
+- Foul Play
+- Scary Face
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
 Name: GRUNT
@@ -16030,13 +17153,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sandslash
+Level: 42
+IVs: 7 HP / 16 Atk / 8 Def / 10 SpA / 10 SpD / 7 Spe
+Ability: Sand Veil
+Jolly Nature
+- Crush Claw
+- Slash
+- Dig
+- Fury Swipes
 
-Numel
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nidoking
+Level: 43
+IVs: 18 HP / 17 Atk / 10 Def / 9 SpA / 10 SpD / 9 Spe
+Ability: Poison Point
+Hasty Nature
+- Earth Power
+- Sludge Wave
+- Poison Jab
+- Toxic Spikes
+
+Golurk
+Level: 43
+IVs: 10 HP / 7 Atk / 11 Def / 16 SpA / 17 SpD / 7 Spe
+Ability: Iron Fist
+Adamant Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Iron Defense
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
 Name: GRUNT
@@ -16047,9 +17192,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Claydol
+Level: 43
+IVs: 9 HP / 8 Atk / 14 Def / 8 SpA / 10 SpD / 18 Spe
+Ability: Levitate
+Bold Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Cosmic Power
+
+Camerupt
+Level: 44
+IVs: 14 HP / 18 Atk / 11 Def / 7 SpA / 9 SpD / 7 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
 Name: GRUNT
@@ -16060,9 +17221,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile
+Level: 43
+IVs: 9 HP / 11 Atk / 8 Def / 14 SpA / 17 SpD / 10 Spe
+Ability: Intimidate
+Adamant Nature
+- Crunch
+- Dig
+- Sand Tomb
+- Torment
+
+Dugtrio
+Level: 43
+IVs: 10 HP / 8 Atk / 11 Def / 10 SpA / 14 SpD / 11 Spe
+Ability: Sand Force
+Naive Nature
+- Night Slash
+- Sucker Punch
+- Bulldoze
+- Sand Tomb
+
+Donphan
+Level: 44
+IVs: 14 HP / 10 Atk / 17 Def / 11 SpA / 7 SpD / 8 Spe
+Ability: Sturdy
+Careful Nature
+- Knock Off
+- Stomping Tantrum
+- Assurance
+- Earthquake
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
 Name: GRUNT
@@ -16073,9 +17260,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golurk
+Level: 44
+IVs: 15 HP / 9 Atk / 14 Def / 9 SpA / 10 SpD / 8 Spe
+Ability: No Guard
+Brave Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Heavy Slam
+
+Rhydon
+Level: 44
+IVs: 15 HP / 11 Atk / 7 Def / 10 SpA / 8 SpD / 7 Spe
+Ability: Reckless
+Lonely Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
 Name: GRUNT
@@ -16086,9 +17289,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Marowak
+Level: 44
+IVs: 8 HP / 15 Atk / 8 Def / 8 SpA / 12 SpD / 15 Spe
+Ability: Rock Head
+Jolly Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Endeavor
+
+Krookodile
+Level: 44
+IVs: 10 HP / 10 Atk / 11 Def / 15 SpA / 12 SpD / 8 Spe
+Ability: Moxie
+Adamant Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
 Name: GRUNT
@@ -16099,9 +17318,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon
+Level: 44
+IVs: 11 HP / 11 Atk / 11 Def / 14 SpA / 8 SpD / 8 Spe
+Ability: Lightning Rod
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
+
+Hippowdon
+Level: 45
+IVs: 8 HP / 12 Atk / 10 Def / 10 SpA / 18 SpD / 11 Spe
+Ability: Sand Force
+Sassy Nature
+- Earthquake
+- Crunch
+- Fire Fang
+- Yawn
+
+Camerupt
+Level: 45
+IVs: 12 HP / 11 Atk / 10 Def / 15 SpA / 10 SpD / 14 Spe
+Ability: Solid Rock
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Amnesia
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
 Name: GRUNT
@@ -16112,9 +17357,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile
+Level: 45
+IVs: 12 HP / 12 Atk / 9 Def / 9 SpA / 17 SpD / 18 Spe
+Ability: Intimidate
+Jolly Nature
+- Earthquake
+- Crunch
+- Foul Play
+- Hone Claws
+
+Claydol
+Level: 45
+IVs: 10 HP / 10 Atk / 17 Def / 8 SpA / 12 SpD / 14 Spe
+Ability: Levitate
+Modest Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Rapid Spin
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
 Name: GRUNT
@@ -16125,9 +17386,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golurk
+Level: 44
+IVs: 11 HP / 17 Atk / 11 Def / 8 SpA / 9 SpD / 12 Spe
+Ability: No Guard
+Adamant Nature
+- Shadow Punch
+- High Horsepower
+- Mega Punch
+- Heavy Slam
+
+Donphan
+Level: 45
+IVs: 8 HP / 16 Atk / 11 Def / 10 SpA / 8 SpD / 16 Spe
+Ability: Sturdy
+Impish Nature
+- Earthquake
+- Knock Off
+- Rapid Spin
+- Fire Fang
+
+Nidoking
+Level: 45
+IVs: 12 HP / 9 Atk / 12 Def / 10 SpA / 15 SpD / 11 Spe
+Ability: Sheer Force
+Naive Nature
+- Earth Power
+- Sludge Wave
+- Megahorn
+- Toxic Spikes
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
 Name: GRUNT
@@ -16138,9 +17425,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Camerupt
+Level: 45
+IVs: 15 HP / 10 Atk / 17 Def / 11 SpA / 10 SpD / 12 Spe
+Ability: Magma Armor
+Quiet Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Yawn
+
+Hippowdon
+Level: 45
+IVs: 17 HP / 8 Atk / 11 Def / 10 SpA / 8 SpD / 11 Spe
+Ability: Sand Force
+Impish Nature
+- Earthquake
+- Crunch
+- Ice Fang
+- Yawn
+
+Rhydon
+Level: 45
+IVs: 8 HP / 10 Atk / 14 Def / 12 SpA / 8 SpD / 11 Spe
+Ability: Rock Head
+Adamant Nature
+- Drill Run
+- Rock Blast
+- Smack Down
+- Take Down
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
 Name: GRUNT
@@ -16151,9 +17464,25 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hippowdon
+Level: 43
+IVs: 9 HP / 7 Atk / 9 Def / 18 SpA / 9 SpD / 10 Spe
+Ability: Sand Force
+Impish Nature
+- Crunch
+- Dig
+- Yawn
+- Ice Fang
+
+Marowak
+Level: 43
+IVs: 10 HP / 10 Atk / 8 Def / 18 SpA / 15 SpD / 11 Spe
+Ability: Lightning Rod
+Careful Nature
+- Bone Rush
+- Stomping Tantrum
+- Retaliate
+- Headbutt
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
 Name: GRUNT
@@ -16164,9 +17493,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nidoqueen
+Level: 43
+IVs: 8 HP / 10 Atk / 8 Def / 8 SpA / 16 SpD / 8 Spe
+Ability: Poison Point
+Docile Nature
+- Earth Power
+- Sludge Wave
+- Crunch
+- Toxic Spikes
+
+Camerupt
+Level: 44
+IVs: 10 HP / 8 Atk / 7 Def / 11 SpA / 11 SpD / 17 Spe
+Ability: Magma Armor
+Mild Nature
+- Lava Plume
+- Earth Power
+- Rock Slide
+- Curse
+
+Hippowdon
+Level: 44
+IVs: 10 HP / 11 Atk / 16 Def / 7 SpA / 17 SpD / 11 Spe
+Ability: Sand Force
+Relaxed Nature
+- Crunch
+- Dig
+- Ice Fang
+- Take Down
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
 Name: GRUNT
@@ -16177,9 +17532,35 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Claydol
+Level: 44
+IVs: 12 HP / 12 Atk / 14 Def / 12 SpA / 12 SpD / 9 Spe
+Ability: Levitate
+Calm Nature
+- Earth Power
+- Extrasensory
+- Rock Tomb
+- Guard Split
+
+Golurk
+Level: 44
+IVs: 10 HP / 12 Atk / 15 Def / 16 SpA / 10 SpD / 12 Spe
+Ability: Iron Fist
+Impish Nature
+- Shadow Punch
+- Stomping Tantrum
+- Mega Punch
+- Iron Defense
+
+Sandslash
+Level: 44
+IVs: 14 HP / 9 Atk / 8 Def / 16 SpA / 12 SpD / 12 Spe
+Ability: Sand Veil
+Jolly Nature
+- Crush Claw
+- Slash
+- Dig
+- Rapid Spin
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
 Name: TABITHA
@@ -16190,21 +17571,60 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 26
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Gliscor
+Level: 46
+IVs: 14 HP / 24 Atk / 12 Def / 5 SpA / 8 SpD / 25 Spe
+EVs: 90 Atk / 70 Spe / 60 SpA / 20 SpD / 10 HP
+Ability: Hyper Cutter
+Jolly Nature
+- Acrobatics
+- Knock Off
+- Night Slash
+- Poison Jab
 
-Mightyena
-Level: 28
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Excadrill
+Level: 47
+IVs: 20 HP / 25 Atk / 9 Def / 4 SpA / 7 SpD / 24 Spe
+EVs: 90 Atk / 70 Spe / 50 SpD / 30 HP / 20 SpA
+Ability: Mold Breaker
+Adamant Nature
+- Drill Run
+- Rock Slide
+- Swords Dance
+- Crush Claw
 
-Zubat
-Level: 30
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Torkoal
+Level: 47
+IVs: 25 HP / 6 Atk / 24 Def / 23 SpA / 8 SpD / 5 Spe
+EVs: 100 SpA / 70 HP / 60 Atk / 20 Def / 20 Spe
+Ability: Drought
+Bold Nature
+- Lava Plume
+- Flamethrower
+- Body Slam
+- Iron Defense
 
-Camerupt
-Level: 33
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Golurk
+Level: 48
+IVs: 24 HP / 25 Atk / 23 Def / 5 SpA / 9 SpD / 6 Spe
+EVs: 90 Atk / 70 HP / 50 SpD / 30 Def / 20 SpA
+Ability: Iron Fist
+Adamant Nature
+- Shadow Punch
+- Phantom Force
+- Mega Punch
+- High Horsepower
+
+Camerupt @ Sitrus Berry
+Level: 49
+IVs: 31 HP / 6 Atk / 12 Def / 31 SpA / 31 SpD / 5 Spe
+EVs: 130 SpA / 90 HP / 80 Spe / 40 SpD / 10 Atk
+Ability: Solid Rock
+Quiet Nature
+- Eruption
+- Earth Power
+- Rock Slide
+- Yawn
 
 === TRAINER_DARCY ===
 Name: DARCY
@@ -16734,9 +18154,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Doduo
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Electrode
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 14 SpA / 5 SpD / 15 Spe
+Ability: Static
+Timid Nature
+- Electro Ball
+- Charge Beam
+- Screech
+- Self-Destruct
+
+Magneton
+Level: 36
+IVs: 6 HP / 5 Atk / 4 Def / 15 SpA / 14 SpD / 6 Spe
+Ability: Magnet Pull
+Modest Nature
+- Flash Cannon
+- Electro Ball
+- Screech
+- Magnet Rise
+
+Klink
+Level: 35
+IVs: 6 HP / 15 Atk / 14 Def / 6 SpA / 5 SpD / 6 Spe
+Ability: Clear Body
+Adamant Nature
+- Gear Grind
+- Discharge
+- Charge Beam
+- Metal Sound
 
 === TRAINER_BRANDI ===
 Name: BRANDI
@@ -16747,9 +18193,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Ralts
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gardevoir @ Sitrus Berry
+Level: 37
+IVs: 10 HP / 6 Atk / 5 Def / 18 SpA / 6 SpD / 17 Spe
+Ability: Synchronize
+Modest Nature
+- Psychic
+- Calm Mind
+- Dazzling Gleam
+- Mystical Fire
+
+Gallade
+Level: 37
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Justified
+Adamant Nature
+- Swords Dance
+- Sacred Sword
+- Leaf Blade
+- Psychic
 
 === TRAINER_AISHA ===
 Name: AISHA
@@ -16760,9 +18222,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Medicham
+Level: 37
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Telepathy
+Adamant Nature
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Thunder Punch
+
+Toxicroak
+Level: 37
+IVs: 10 HP / 18 Atk / 5 Def / 7 SpA / 6 SpD / 17 Spe
+Ability: Anticipation
+Adamant Nature
+- Poison Jab
+- Sucker Punch
+- Low Kick
+- Swagger
 
 === TRAINER_MAKAYLA ===
 Name: MAKAYLA
@@ -16792,7 +18270,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Loudred
-Level: 35
+Level: 33
 IVs: 13 HP / 4 Atk / 4 Def / 6 SpA / 3 SpD / 7 Spe
 Ability: Soundproof
 Hardy Nature
@@ -16821,7 +18299,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Pyroar
-Level: 36
+Level: 35
 IVs: 4 HP / 7 Atk / 7 Def / 4 SpA / 8 SpD / 12 Spe
 Ability: Unnerve
 Rash Nature
@@ -16831,7 +18309,7 @@ Rash Nature
 - Take Down
 
 Camerupt
-Level: 36
+Level: 34
 IVs: 6 HP / 8 Atk / 12 Def / 14 SpA / 5 SpD / 7 Spe
 Ability: Magma Armor
 Quiet Nature
@@ -16850,7 +18328,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Azumarill
-Level: 36
+Level: 35
 IVs: 13 HP / 8 Atk / 7 Def / 4 SpA / 5 SpD / 5 Spe
 Ability: Thick Fat
 Bold Nature
@@ -16860,7 +18338,7 @@ Bold Nature
 - Aqua Ring
 
 Floatzel
-Level: 36
+Level: 34
 IVs: 6 HP / 12 Atk / 5 Def / 7 SpA / 4 SpD / 14 Spe
 Ability: Swift Swim
 Hasty Nature
@@ -17018,7 +18496,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Pidgey
 Level: 16
 IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
-EVs: 28 SpA / 20 Spe
+EVs: 18 SpA / 12 Spe / 8 Def / 8 HP / 2 SpD
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -17029,7 +18507,7 @@ Naive Nature
 Venipede
 Level: 16
 IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
-EVs: 28 Def / 20 HP
+EVs: 18 Def / 12 HP / 8 Atk / 8 SpD / 2 Spe
 Ability: Poison Point
 Impish Nature
 - Poison Tail
@@ -17040,7 +18518,7 @@ Impish Nature
 Combusken @ Sitrus Berry
 Level: 18
 IVs: 9 HP / 13 Atk / 6 Def / 27 SpA / 4 SpD / 24 Spe
-EVs: 60 SpA / 40 Spe
+EVs: 40 SpA / 30 Spe / 10 SpD / 10 HP / 10 Atk
 Ability: Blaze
 Hasty Nature
 - Double Kick
@@ -17060,7 +18538,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Pidgey
 Level: 16
 IVs: 9 HP / 6 Atk / 5 Def / 15 SpA / 4 SpD / 17 Spe
-EVs: 28 SpA / 20 Spe
+EVs: 18 SpA / 12 Spe / 10 SpD / 6 Atk / 2 Def
 Ability: Keen Eye
 Naive Nature
 - Air Cutter
@@ -17071,7 +18549,7 @@ Naive Nature
 Venipede
 Level: 16
 IVs: 13 HP / 10 Atk / 16 Def / 3 SpA / 6 SpD / 5 Spe
-EVs: 28 Def / 20 HP
+EVs: 18 Def / 12 HP / 8 SpA / 6 Atk / 4 Spe
 Ability: Poison Point
 Impish Nature
 - Poison Tail
@@ -17082,7 +18560,7 @@ Impish Nature
 Marshtomp @ Sitrus Berry
 Level: 18
 IVs: 25 HP / 10 Atk / 7 Def / 26 SpA / 12 SpD / 4 Spe
-EVs: 64 SpA / 36 HP
+EVs: 40 SpA / 30 HP / 10 Def / 10 Spe / 10 SpD
 Ability: Torrent
 Modest Nature
 - Mud Shot
@@ -18766,7 +20244,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 Galvantula @ Silver Powder
 Level: 40
 IVs: 6 HP / 5 Atk / 4 Def / 18 SpA / 7 SpD / 21 Spe
-EVs: 40 SpA / 50 Spe
+EVs: 30 Spe / 25 SpA / 15 Def / 10 HP / 10 SpD
 Ability: Compound Eyes
 Timid Nature
 - Discharge
@@ -18777,7 +20255,7 @@ Timid Nature
 Electrode
 Level: 39
 IVs: 5 HP / 4 Atk / 6 Def / 19 SpA / 7 SpD / 21 Spe
-EVs: 40 SpA / 50 Spe
+EVs: 30 Spe / 25 SpA / 15 Def / 10 SpD / 10 Atk
 Ability: Static
 Timid Nature
 - Electro Ball
@@ -18788,7 +20266,7 @@ Timid Nature
 Magnezone @ Magnet
 Level: 40
 IVs: 19 HP / 4 Atk / 8 Def / 20 SpA / 6 SpD / 5 Spe
-EVs: 50 HP / 50 SpA
+EVs: 40 HP / 30 SpA / 10 SpD / 10 Def / 10 Atk
 Ability: Sturdy
 Modest Nature
 - Discharge
@@ -18799,7 +20277,7 @@ Modest Nature
 Raichu
 Level: 39
 IVs: 7 HP / 18 Atk / 5 Def / 4 SpA / 6 SpD / 20 Spe
-EVs: 40 Atk / 40 Spe
+EVs: 30 Atk / 20 Spe / 15 SpA / 10 Def / 5 HP
 Ability: Lightning Rod
 Timid Nature
 - Thunderbolt
@@ -19500,7 +20978,7 @@ Geodude
 Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Numel
+Roggenrola
 Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
@@ -19513,15 +20991,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Numel
-Level: 28
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
 Graveler
+Level: 28
+IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+
+Boldore
+Level: 28
+IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+
+Drilbur
 Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
@@ -19534,15 +21012,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
-Numel
-Level: 30
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
 Graveler
+Level: 30
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Boldore
+Level: 30
+IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+
+Drilbur
 Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
@@ -19555,15 +21033,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machoke
+Graveler
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-Camerupt
+Excadrill
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-Golem
+Lairon
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
@@ -20115,7 +21593,7 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 Frillish @ Damp Rock
 Level: 22
 IVs: 18 HP / 4 Atk / 9 Def / 6 SpA / 17 SpD / 3 Spe
-EVs: 40 HP / 20 SpD
+EVs: 20 HP / 15 SpD / 10 Def / 10 Spe / 5 SpA
 Ability: Cursed Body
 Calm Nature
 - Rain Dance
@@ -20126,7 +21604,7 @@ Calm Nature
 Carvanha
 Level: 22
 IVs: 6 HP / 19 Atk / 8 Def / 2 SpA / 5 SpD / 17 Spe
-EVs: 36 Atk / 24 Spe
+EVs: 20 Atk / 15 Spe / 10 Def / 10 SpD / 5 HP
 Ability: Speed Boost
 Adamant Nature
 - Bite
@@ -20137,7 +21615,7 @@ Adamant Nature
 Mantyke @ Oran Berry
 Level: 22
 IVs: 12 HP / 7 Atk / 9 Def / 27 SpA / 14 SpD / 25 Spe
-EVs: 60 SpA / 40 Spe
+EVs: 40 SpA / 30 Spe / 10 HP / 10 Atk / 10 Def
 Ability: Swift Swim
 Modest Nature
 - Water Pulse
@@ -20458,8 +21936,8 @@ AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP 
 
 Gligar
 Level: 28
-IVs: 17 HP / 18 Atk / 9 Def / 5 SpA / 8 SpD / 19 Spe
-EVs: 40 Atk / 30 Spe
+IVs: 18 HP / 19 Atk / 9 Def / 5 SpA / 8 SpD / 20 Spe
+EVs: 25 Atk / 20 Spe / 10 SpA / 10 HP / 5 SpD
 Ability: Immunity
 Jolly Nature
 - Acrobatics
@@ -20469,8 +21947,8 @@ Jolly Nature
 
 Drilbur
 Level: 29
-IVs: 16 HP / 19 Atk / 10 Def / 3 SpA / 9 SpD / 18 Spe
-EVs: 40 Atk / 30 Spe
+IVs: 17 HP / 20 Atk / 10 Def / 3 SpA / 9 SpD / 19 Spe
+EVs: 25 Atk / 20 Spe / 15 SpD / 5 HP / 5 Def
 Ability: Mold Breaker
 Adamant Nature
 - Mud-Slap
@@ -20480,8 +21958,8 @@ Adamant Nature
 
 Marowak @ Sitrus Berry
 Level: 30
-IVs: 19 HP / 21 Atk / 18 Def / 4 SpA / 9 SpD / 7 Spe
-EVs: 50 HP / 50 Atk
+IVs: 25 HP / 27 Atk / 24 Def / 4 SpA / 9 SpD / 7 Spe
+EVs: 40 HP / 30 Atk / 10 Spe / 10 SpD / 10 Def
 Ability: Rock Head
 Adamant Nature
 - Stomping Tantrum
@@ -20502,8 +21980,8 @@ Swablu
 Level: 28
 Ability: Natural Cure
 Modest Nature
-IVs: 14 HP / 6 Atk / 12 Def / 17 SpA / 10 SpD / 15 Spe
-EVs: 40 SpA / 30 Spe
+IVs: 17 HP / 6 Atk / 12 Def / 20 SpA / 10 SpD / 18 Spe
+EVs: 25 SpA / 20 Spe / 10 Atk / 10 HP / 5 Def
 - Dragon Breath
 - Disarming Voice
 - Sing
@@ -20513,8 +21991,8 @@ Roselia
 Level: 28
 Ability: Natural Cure
 Modest Nature
-IVs: 12 HP / 5 Atk / 11 Def / 18 SpA / 15 SpD / 14 Spe
-EVs: 40 SpA / 30 Spe
+IVs: 12 HP / 5 Atk / 11 Def / 20 SpA / 17 SpD / 16 Spe
+EVs: 25 SpA / 20 Spe / 15 Atk / 5 Def / 5 SpD
 - Magical Leaf
 - Mega Drain
 - Stun Spore
@@ -20524,8 +22002,8 @@ Buneary
 Level: 28
 Ability: Limber
 Jolly Nature
-IVs: 13 HP / 17 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
-EVs: 40 Atk / 30 Spe
+IVs: 13 HP / 19 Atk / 10 Def / 4 SpA / 9 SpD / 20 Spe
+EVs: 25 Atk / 20 Spe / 15 Def / 5 SpD / 5 HP
 - Fake Out
 - Facade
 - Double Kick
@@ -20535,8 +22013,8 @@ Kirlia @ Twisted Spoon
 Level: 29
 Ability: Trace
 Modest Nature
-IVs: 18 HP / 5 Atk / 12 Def / 20 SpA / 16 SpD / 15 Spe
-EVs: 50 SpA / 50 Spe
+IVs: 25 HP / 5 Atk / 12 Def / 27 SpA / 23 SpD / 22 Spe
+EVs: 40 SpA / 30 Spe / 10 SpD / 10 Def / 10 HP
 - Psybeam
 - Draining Kiss
 - Hypnosis
@@ -20639,7 +22117,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Nosepass
-Level: 29
+Level: 30
 IVs: 7 HP / 2 Atk / 4 Def / 3 SpA / 8 SpD / 4 Spe
 Ability: Sturdy
 Impish Nature
@@ -20649,7 +22127,7 @@ Impish Nature
 - Harden
 
 Graveler
-Level: 30
+Level: 31
 IVs: 7 HP / 5 Atk / 6 Def / 3 SpA / 11 SpD / 5 Spe
 Ability: Sturdy
 Adamant Nature
@@ -20668,7 +22146,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Marowak
-Level: 29
+Level: 30
 IVs: 3 HP / 7 Atk / 10 Def / 3 SpA / 7 SpD / 0 Spe
 Ability: Rock Head
 Adamant Nature
@@ -20678,7 +22156,7 @@ Adamant Nature
 - Fling
 
 Golbat
-Level: 30
+Level: 31
 IVs: 5 HP / 6 Atk / 5 Def / 7 SpA / 3 SpD / 5 Spe
 Ability: Inner Focus
 Jolly Nature
@@ -20697,7 +22175,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Swoobat @ Sitrus Berry
-Level: 30
+Level: 31
 IVs: 12 HP / 5 Atk / 3 Def / 6 SpA / 3 SpD / 3 Spe
 Ability: Unaware
 Timid Nature
@@ -20707,7 +22185,7 @@ Timid Nature
 - Confusion
 
 Dugtrio
-Level: 30
+Level: 31
 IVs: 4 HP / 14 Atk / 6 Def / 1 SpA / 9 SpD / 3 Spe
 Ability: Arena Trap
 Jolly Nature
@@ -20726,7 +22204,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Sandslash
-Level: 30
+Level: 31
 IVs: 5 HP / 7 Atk / 14 Def / 4 SpA / 6 SpD / 5 Spe
 Ability: Sand Veil
 Adamant Nature
@@ -20736,7 +22214,7 @@ Adamant Nature
 - Rock Tomb
 
 Crobat
-Level: 31
+Level: 32
 IVs: 14 HP / 5 Atk / 9 Def / 1 SpA / 1 SpD / 2 Spe
 Ability: Inner Focus
 Jolly Nature
@@ -20746,7 +22224,7 @@ Jolly Nature
 - Mean Look
 
 Gabite @ Sitrus Berry
-Level: 31
+Level: 32
 IVs: 5 HP / 3 Atk / 1 Def / 3 SpA / 4 SpD / 14 Spe
 Ability: Sand Veil
 Jolly Nature
@@ -20765,7 +22243,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Onix
-Level: 30
+Level: 31
 IVs: 6 HP / 3 Atk / 9 Def / 2 SpA / 4 SpD / 5 Spe
 Ability: Sturdy
 Impish Nature
@@ -20775,7 +22253,7 @@ Impish Nature
 - Screech
 
 Pupitar
-Level: 31
+Level: 32
 IVs: 4 HP / 10 Atk / 5 Def / 3 SpA / 6 SpD / 2 Spe
 Ability: Shed Skin
 Adamant Nature
@@ -20794,7 +22272,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Hariyama
-Level: 30
+Level: 31
 IVs: 9 HP / 7 Atk / 3 Def / 2 SpA / 4 SpD / 3 Spe
 Ability: Guts
 Brave Nature
@@ -20804,7 +22282,7 @@ Brave Nature
 - Bulk Up
 
 Hitmonlee
-Level: 31
+Level: 32
 IVs: 3 HP / 5 Atk / 2 Def / 6 SpA / 4 SpD / 10 Spe
 Ability: Limber
 Adamant Nature
@@ -20823,7 +22301,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Fletchinder
-Level: 30
+Level: 31
 IVs: 6 HP / 14 Atk / 5 Def / 3 SpA / 6 SpD / 15 Spe
 Ability: Flame Body
 Jolly Nature
@@ -20833,7 +22311,7 @@ Jolly Nature
 - Quick Attack
 
 Hawlucha @ Sitrus Berry
-Level: 31
+Level: 32
 IVs: 7 HP / 15 Atk / 4 Def / 2 SpA / 5 SpD / 14 Spe
 Ability: Unburden
 Jolly Nature
@@ -20843,7 +22321,7 @@ Jolly Nature
 - Detect
 
 Dodrio @ Sharp Beak
-Level: 32
+Level: 33
 IVs: 5 HP / 15 Atk / 6 Def / 3 SpA / 4 SpD / 14 Spe
 Ability: Early Bird
 Jolly Nature

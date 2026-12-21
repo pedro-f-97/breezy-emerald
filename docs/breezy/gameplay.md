@@ -18,6 +18,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `B_FORCE_SET_STYLE` (battle.h) | `TRUE` | Set battle style always (new) |
 | `B_DYNAMAX_ENABLED`, `B_TERA_ENABLED` (battle.h) | `FALSE` | Nobody can Dynamax or Terastallize, AI included (new) |
 | `B_OVERWORLD_FOG` (battle.h) | `GEN_3` | Map fog has no battle effect |
+| `B_OVERWORLD_WEATHER_OVERRIDE` (battle.h) | `GEN_8` | Moves and abilities can replace the map's weather in battle for their normal duration |
 | `B_WAIT_TIME_MULTIPLIER` (battle.h) | `8` | Battle message pauses halved |
 | `B_INSTANT_WEATHER_INDICATORS` (battle.h) | `TRUE` | Weather indicator does not slide in |
 | `B_SHOW_TYPES` (battle.h) | `SHOW_TYPES_SEEN` | Type icons in battle for seen species |
@@ -48,6 +49,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `DEXNAV_REQUIRE_CREEPING`, `DEXNAV_MONS_CAN_MOVE` (dexnav.h) | `FALSE` | No creeping needed; Pokémon do not move in caves or on water (new) |
 | `DEXNAV_RARE_LEVEL_BONUS` (dexnav.h) | `5` | Rare DexNav level bonus +5 instead of +10 (new) |
 | `SECRET_BASES_COUNT` | `1` | Secret Base save data reduced |
+| `FREE_TRAINER_HILL` (save.h) | `TRUE` | Trainer Hill save data freed (28 bytes; the Trainer Hill maps stay in the ROM, unreachable) |
 | `BW_SUMMARY_SCREEN` (`include/bw_summary_screen.h`) | `TRUE` | Black/White summary screen; `BW_IV_EV_PRECISE`, friendship heart on, Tera type off |
 
 `include/config/test.h` sets `B_DYNAMAX_ENABLED` and `B_TERA_ENABLED` to

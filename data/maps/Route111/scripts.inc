@@ -3,7 +3,6 @@ Route111_MapScripts::
 	.byte 0
 
 Route111_OnTransition:
-	setvar VAR_TRAINER_HILL_IS_ACTIVE, 0
 	call GabbyAndTy_EventScript_UpdateLocation
 	call Route111_EventScript_SetRivalGfx
 	goto_if_not_defeated TRAINER_VICKY, Route111_EventScript_SetWinstratesNotDefeated
@@ -341,10 +340,6 @@ Route111_EventScript_Celina::
 	msgbox Route111_Text_CelinaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route111_EventScript_TrainerHillSign::
-	msgbox Route111_Text_TrainerHillSign, MSGBOX_SIGN
-	end
-
 Route111_Text_BattleOurFamily:
 	.string "Hello! I take it you're a traveler.\p"
 	.string "How's this? What do you say to taking\n"
@@ -454,11 +449,6 @@ Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
 	.string "ROUTE 111!\p"
 	.string "My uncle? He lives across from\n"
 	.string "the bike shop in MAUVILLE.$"
-
-Route111_Text_TrainerHillSign:
-	.string "{RIGHT_ARROW} TRAINER HILL ENTRANCE\p"
-	.string "“Scale the heights, you hot-blooded\n"
-	.string "TRAINERS!”$"
 
 @ Breezy Emerald: trainers in the north part, reached on foot since the
 @ muddy slopes were replaced (placeholder teams).

@@ -1,22 +1,70 @@
 MagmaHideout_4F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MagmaHideout_4F_OnTransition
 	.byte 0
 
-MagmaHideout_4F_EventScript_Maxie::
+MagmaHideout_4F_OnTransition:
+	call MagmaHideout_4F_EventScript_SetRivalGfx
+	end
+
+MagmaHideout_4F_EventScript_SetRivalGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, MagmaHideout_4F_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+MagmaHideout_4F_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+@ Breezy Emerald: the Groudon scene. Walking down the corridor towards Maxie
+@ (x 4-6, y 17) makes Tabitha come out (from 9, 19) and battle; a loss repeats
+@ it (VAR_MAGMA_HIDEOUT_STATE stays 0). Beaten, he gives the METEORITE and
+@ goes to Maxie; Maxie wakes Groudon with the RED ORB and keeps it at his side;
+@ the rival comes in from the 3F_3R exit (9, 24) and the player escapes with
+@ them to Jagged Pass, where the rival scene ends (VAR_MAGMA_HIDEOUT_STATE 1).
+MagmaHideout_4F_EventScript_TabithaTrigger::
 	lockall
+	getplayerxy VAR_0x8008, VAR_0x8009
 	playbgm MUS_ENCOUNTER_MAGMA, FALSE
-	msgbox MagmaHideout_4F_Text_MaxieAwakenGroudon, MSGBOX_DEFAULT
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	addobject LOCALID_MAGMA_HIDEOUT_4F_TABITHA
+	call_if_eq VAR_0x8008, 4, MagmaHideout_4F_EventScript_TabithaApproachX4
+	call_if_eq VAR_0x8008, 5, MagmaHideout_4F_EventScript_TabithaApproachX5
+	call_if_eq VAR_0x8008, 6, MagmaHideout_4F_EventScript_TabithaApproachX6
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	msgbox MagmaHideout_4F_Text_TabithaHoldIt, MSGBOX_DEFAULT
 	closemessage
+	trainerbattle_no_intro TRAINER_TABITHA_MAGMA_HIDEOUT, MagmaHideout_4F_Text_TabithaDefeat
+	msgbox MagmaHideout_4F_Text_TabithaKeepTheMeteorite, MSGBOX_DEFAULT
+	giveitem ITEM_METEORITE
+	setflag FLAG_RECEIVED_METEORITE
+	closemessage
+	call_if_eq VAR_0x8008, 4, MagmaHideout_4F_EventScript_WalkToMaxieX4
+	call_if_eq VAR_0x8008, 5, MagmaHideout_4F_EventScript_WalkToMaxieX5
+	call_if_eq VAR_0x8008, 6, MagmaHideout_4F_EventScript_WalkToMaxieX6
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaToMaxie
+	waitmovement 0
+	applymovement LOCALID_PLAYER, MagmaHideout_4F_Movement_PlayerToMaxie
+	waitmovement 0
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_MAXIE, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox MagmaHideout_4F_Text_MaxieTooLate, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_MAXIE, Common_Movement_FaceUp
+	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
+	waitmovement 0
 	delay 20
-	setvar VAR_RESULT, 1
+	setvar VAR_RESULT, 4
 	playse SE_M_DETECT
-	dofieldeffectsparkle 18, 42, 0
+	dofieldeffectsparkle 16, 21, 0
 	waitfieldeffect FLDEFF_SPARKLE
-	setvar VAR_RESULT, 1
+	setvar VAR_RESULT, 4  @ red Orb effect centred on Maxie
 	playfanfare MUS_AWAKEN_LEGEND
 	playse SE_ORB
 	special DoOrbEffect
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
 	delay 150
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_GROUDON_SLEEPING
 	addobject LOCALID_MAGMA_HIDEOUT_4F_GROUDON
@@ -25,52 +73,188 @@ MagmaHideout_4F_EventScript_Maxie::
 	applymovement LOCALID_MAGMA_HIDEOUT_4F_GROUDON, MagmaHideout_4F_Movement_GroudonApproach
 	waitmovement 0
 	special FadeOutOrbEffect
+	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
 	setvar VAR_0x8004, 1  @ vertical pan
 	setvar VAR_0x8005, 1  @ horizontal pan
 	setvar VAR_0x8006, 8  @ num shakes
 	setvar VAR_0x8007, 5  @ shake delay
 	special ShakeCamera
 	waitstate
-	applymovement LOCALID_MAGMA_HIDEOUT_4F_GROUDON, MagmaHideout_4F_Movement_GroudonExit
-	waitmovement 0
-	removeobject LOCALID_MAGMA_HIDEOUT_4F_GROUDON
-	delay 4
-	setvar VAR_0x8004, 2  @ vertical pan
-	setvar VAR_0x8005, 2  @ horizontal pan
-	setvar VAR_0x8006, 8  @ num shakes
-	setvar VAR_0x8007, 5  @ shake delay
-	special ShakeCamera
-	waitstate
+	waitmoncry
 	delay 30
-	applymovement LOCALID_MAGMA_HIDEOUT_4F_MAXIE, MagmaHideout_4F_Movement_MaxieLookAround
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_MAXIE, Common_Movement_FaceLeft
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
 	waitmovement 0
-	msgbox MagmaHideout_4F_Text_MaxieGroudonWhatsWrong, MSGBOX_DEFAULT
+	msgbox MagmaHideout_4F_Text_MaxieFeelThatHeat, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, MagmaHideout_4F_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, MagmaHideout_4F_EventScript_PlayBrendanMusic
+	addobject LOCALID_MAGMA_HIDEOUT_4F_RIVAL
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL, MagmaHideout_4F_Movement_RivalApproach
 	waitmovement 0
-	delay 30
-	applymovement LOCALID_MAGMA_HIDEOUT_4F_MAXIE, Common_Movement_FacePlayer
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
 	waitmovement 0
-	msgbox MagmaHideout_4F_Text_MaxieOhItWasYou, MSGBOX_DEFAULT
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, MagmaHideout_4F_EventScript_MayGetOut
+	call_if_eq VAR_RESULT, FEMALE, MagmaHideout_4F_EventScript_BrendanGetOut
 	closemessage
-	trainerbattle_no_intro TRAINER_MAXIE_MAGMA_HIDEOUT, MagmaHideout_4F_Text_MaxieDefeat
-	msgbox MagmaHideout_4F_Text_MaxieImGoingAfterGroudon, MSGBOX_DEFAULT
-	closemessage
-	clearflag FLAG_HIDE_SLATEPORT_CITY_CAPTAIN_STERN
-	clearflag FLAG_HIDE_SLATEPORT_CITY_GABBY_AND_TY
-	setvar VAR_SLATEPORT_CITY_STATE, 1
-	setflag FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT
-	setvar VAR_SLATEPORT_HARBOR_STATE, 1
 	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MAGMA_HIDEOUT_4F_GROUDON
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_MAXIE
+	removeobject LOCALID_MAGMA_HIDEOUT_4F_TABITHA
+	removeobject LOCALID_MAGMA_HIDEOUT_4F_RIVAL
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_GRUNT_1
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_GRUNT_2
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_GRUNT_3
-	removeobject LOCALID_MAGMA_HIDEOUT_4F_TABITHA
 	setflag FLAG_HIDE_MAGMA_HIDEOUT_GRUNTS
-	fadescreen FADE_FROM_BLACK
+	setflag FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT
+	setflag FLAG_GROUDON_DROUGHT
+	setflag FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY
+	clearflag FLAG_HIDE_FALLARBOR_HOUSE_PROF_COZMO
+	setflag FLAG_HIDE_METEOR_FALLS_1F_1R_COZMO
+	setvar VAR_MAGMA_HIDEOUT_STATE, 1
+	warp MAP_JAGGED_PASS, 4
+	waitstate
 	releaseall
 	end
+
+MagmaHideout_4F_EventScript_PlayMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+MagmaHideout_4F_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+MagmaHideout_4F_EventScript_MayGetOut::
+	msgbox MagmaHideout_4F_Text_MayGetOut, MSGBOX_DEFAULT
+	return
+
+MagmaHideout_4F_EventScript_BrendanGetOut::
+	msgbox MagmaHideout_4F_Text_BrendanGetOut, MSGBOX_DEFAULT
+	return
+
+MagmaHideout_4F_EventScript_TabithaApproachX4::
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaApproachX4
+	waitmovement 0
+	return
+
+MagmaHideout_4F_EventScript_TabithaApproachX5::
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaApproachX5
+	waitmovement 0
+	return
+
+MagmaHideout_4F_EventScript_TabithaApproachX6::
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaApproachX6
+	waitmovement 0
+	return
+
+@ Both go round to (8, 19): first Tabitha, then the player
+MagmaHideout_4F_EventScript_WalkToMaxieX4::
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaLeaveX4
+	waitmovement 0
+	applymovement LOCALID_PLAYER, MagmaHideout_4F_Movement_PlayerLeaveX4
+	return
+
+MagmaHideout_4F_EventScript_WalkToMaxieX5::
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaLeaveX5
+	waitmovement 0
+	applymovement LOCALID_PLAYER, MagmaHideout_4F_Movement_PlayerLeaveX5
+	return
+
+MagmaHideout_4F_EventScript_WalkToMaxieX6::
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaLeaveX6
+	waitmovement 0
+	applymovement LOCALID_PLAYER, MagmaHideout_4F_Movement_PlayerLeaveX6
+	return
+
+@ From (9, 19) to below the player at (x, 18)
+MagmaHideout_4F_Movement_TabithaApproachX4:
+	walk_fast_left
+MagmaHideout_4F_Movement_TabithaApproachX5:
+	walk_fast_left
+MagmaHideout_4F_Movement_TabithaApproachX6:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	step_end
+
+@ From (x, 18) to (8, 19)
+MagmaHideout_4F_Movement_TabithaLeaveX4:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+MagmaHideout_4F_Movement_TabithaLeaveX5:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+MagmaHideout_4F_Movement_TabithaLeaveX6:
+	walk_down
+	walk_right
+	walk_right
+	step_end
+
+@ From (8, 19) to (14, 22), beside Maxie
+MagmaHideout_4F_Movement_TabithaToMaxie:
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	face_up
+	step_end
+
+@ From (x, 17) to (8, 19), behind Tabitha
+MagmaHideout_4F_Movement_PlayerLeaveX4:
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+MagmaHideout_4F_Movement_PlayerLeaveX5:
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+MagmaHideout_4F_Movement_PlayerLeaveX6:
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	step_end
+
+@ From (8, 19) to (15, 21), facing Maxie
+MagmaHideout_4F_Movement_PlayerToMaxie:
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	face_right
+	step_end
 
 MagmaHideout_4F_Movement_GroudonApproach:
 	delay_16
@@ -85,23 +269,16 @@ MagmaHideout_4F_Movement_GroudonApproach:
 	delay_16
 	step_end
 
-MagmaHideout_4F_Movement_GroudonExit:
-	slide_up
-	slide_up
-	step_end
-
-MagmaHideout_4F_Movement_MaxieLookAround:
-	face_left
-	delay_16
-	face_right
-	delay_16
-	face_left
-	delay_16
-	face_right
-	delay_16
-	face_up
-	delay_16
-	delay_16
+@ From the 3F_3R exit (9, 24) to (14, 21), beside the player
+MagmaHideout_4F_Movement_RivalApproach:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
 	step_end
 
 MagmaHideout_4F_EventScript_Grunt11::
@@ -119,9 +296,8 @@ MagmaHideout_4F_EventScript_Grunt13::
 	msgbox MagmaHideout_4F_Text_Grunt13PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MagmaHideout_4F_EventScript_Tabitha::
-	trainerbattle_single TRAINER_TABITHA_MAGMA_HIDEOUT, MagmaHideout_4F_Text_TabithaIntro, MagmaHideout_4F_Text_TabithaDefeat
-	msgbox MagmaHideout_4F_Text_TabithaPostBattle, MSGBOX_AUTOCLOSE
+MagmaHideout_4F_EventScript_MeteoriteMachine::
+	msgbox MagmaHideout_4F_Text_MachineMakesNoResponse, MSGBOX_SIGN
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
@@ -161,63 +337,49 @@ MagmaHideout_4F_Text_Grunt13Defeat:
 MagmaHideout_4F_Text_Grunt13PostBattle:
 	.string "C-come on, one more match…$"
 
-MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, GROUDON is sleeping!\p"
-	.string "MAXIE went to GROUDON just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+MagmaHideout_4F_Text_TabithaHoldIt:
+	.string "TABITHA: Hold it right there!\p"
+	.string "MAXIE is not to be disturbed.\n"
+	.string "You'll have to get through me\l"
+	.string "first!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
 	.string "Taken down again…\n"
 	.string "Hehe…$"
 
-MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "MAXIE should have awakened GROUDON…$"
+MagmaHideout_4F_Text_TabithaKeepTheMeteorite:
+	.string "TABITHA: Hehe… You want this rock\n"
+	.string "so badly?\p"
+	.string "Keep it, we don't need it anymore!$"
 
-MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "MAXIE: GROUDON…\p"
-	.string "Nothing could awaken you from your\n"
-	.string "sleep bathed in magma…\p"
-	.string "This BLUE ORB is what you sought.\n"
-	.string "Wasn't it?\p"
-	.string "I have brought you the BLUE ORB.\n"
-	.string "Let its shine awaken you!\p"
-	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+MagmaHideout_4F_Text_MaxieTooLate:
+	.string "MAXIE: You're too late.\p"
+	.string "We found the RED ORB, and with it,\n"
+	.string "GROUDON will answer to no one\l"
+	.string "but me.\p"
+	.string "Awaken, GROUDON!\n"
+	.string "Your power is mine to command!$"
 
-MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "MAXIE: GROUDON!\n"
-	.string "What's wrong?\p"
-	.string "Wasn't the BLUE ORB the key?\p"
-	.string "GROUDON!\n"
-	.string "Where have you gone…$"
+MagmaHideout_4F_Text_MaxieFeelThatHeat:
+	.string "MAXIE: Do you feel that heat?\p"
+	.string "With GROUDON at my side, the land\n"
+	.string "will grow, and no one will stand\l"
+	.string "in our way!$"
 
-MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+MagmaHideout_4F_Text_MayGetOut:
+	.string "MAY: {PLAYER}{KUN}!\n"
+	.string "What are you doing?!\p"
+	.string "We can't fight MAXIE and that thing!\p"
+	.string "Come on, we have to get out\n"
+	.string "of here, now!$"
 
-MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "POKéMON?$"
+MagmaHideout_4F_Text_BrendanGetOut:
+	.string "BRENDAN: {PLAYER}!\n"
+	.string "What are you doing?!\p"
+	.string "We can't fight MAXIE and that thing!\p"
+	.string "Come on, we have to get out\n"
+	.string "of here, now!$"
 
-MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: There has to be some reason\n"
-	.string "why GROUDON fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With GROUDON gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after GROUDON, so this\n"
-	.string "is where we part!$"
+MagmaHideout_4F_Text_MachineMakesNoResponse:
+	.string "This mysterious machine…\n"
+	.string "It makes no response whatsoever.$"

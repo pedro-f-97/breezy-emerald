@@ -1,4 +1,5 @@
 #include "global.h"
+#include "event_data.h"
 #include "battle_anim.h"
 #include "event_object_movement.h"
 #include "fieldmap.h"
@@ -2556,13 +2557,14 @@ static void CreateAbnormalWeatherTask(void)
 #undef tDelay
 
 static enum OverworldWeather TranslateWeatherNum(enum OverworldWeather weather);
+static enum OverworldWeather ApplyGroudonDrought(enum OverworldWeather weather);
 static void UpdateRainCounter(u8, u8);
 static u8 GetDynamicWeather(void);
 
 void SetSavedWeather(enum OverworldWeather weather)
 {
     u8 oldWeather = gSaveBlock1Ptr->weather;
-    gSaveBlock1Ptr->weather = TranslateWeatherNum(weather);
+    gSaveBlock1Ptr->weather = ApplyGroudonDrought(TranslateWeatherNum(weather));
     UpdateRainCounter(gSaveBlock1Ptr->weather, oldWeather);
 }
 
@@ -2574,7 +2576,7 @@ u8 GetSavedWeather(void)
 void SetSavedWeatherFromCurrMapHeader(void)
 {
     enum OverworldWeather oldWeather = gSaveBlock1Ptr->weather;
-    gSaveBlock1Ptr->weather = TranslateWeatherNum(gMapHeader.weather);
+    gSaveBlock1Ptr->weather = ApplyGroudonDrought(TranslateWeatherNum(gMapHeader.weather));
     UpdateRainCounter(gSaveBlock1Ptr->weather, oldWeather);
 }
 
@@ -2737,6 +2739,29 @@ static enum OverworldWeather TranslateWeatherNum(enum OverworldWeather weather)
     }
 
     return WEATHER_NONE;
+}
+
+// Breezy Emerald: while Groudon is awake, the normal weathers of outdoor maps
+// become a drought. Special weathers (sandstorm, volcanic ash, fog, downpour,
+// abnormal weather, underwater) and indoor, cave and underwater maps are kept.
+static enum OverworldWeather ApplyGroudonDrought(enum OverworldWeather weather)
+{
+    if (!FlagGet(FLAG_GROUDON_DROUGHT)
+     || gMapHeader.mapType == MAP_TYPE_UNDERWATER
+     || !IsMapTypeOutdoors(gMapHeader.mapType))
+        return weather;
+
+    switch (weather)
+    {
+    case WEATHER_NONE:
+    case WEATHER_SUNNY_CLOUDS:
+    case WEATHER_SUNNY:
+    case WEATHER_RAIN:
+    case WEATHER_RAIN_THUNDERSTORM:
+        return WEATHER_DROUGHT;
+    default:
+        return weather;
+    }
 }
 
 void UpdateWeatherPerDay(u16 increment)

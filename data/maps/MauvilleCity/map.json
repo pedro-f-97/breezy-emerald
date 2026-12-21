@@ -184,15 +184,8 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 35,
+      "x": 36,
       "y": 5,
-      "elevation": 0,
-      "dest_map": "MAP_MAUVILLE_CITY_BIKE_SHOP",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 23,
-      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_MAUVILLE_CITY_MART",
       "dest_warp_id": "0"
@@ -205,8 +198,8 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 8,
-      "y": 14,
+      "x": 7,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_NEW_MAUVILLE_ENTRANCE",
       "dest_warp_id": "0"
@@ -239,16 +232,16 @@
     },
     {
       "type": "sign",
-      "x": 24,
-      "y": 14,
+      "x": 37,
+      "y": 5,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemartSign"
     },
     {
       "type": "sign",
-      "x": 25,
-      "y": 14,
+      "x": 38,
+      "y": 5,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemartSign"
@@ -271,11 +264,11 @@
     },
     {
       "type": "sign",
-      "x": 33,
-      "y": 6,
+      "x": 10,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "MauvilleCity_EventScript_BikeShopSign"
+      "script": "MauvilleCity_EventScript_NewMauvilleSign"
     }
   ]
 }

@@ -53,8 +53,9 @@ Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
 Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (23–27),
 Route 112 (25–28, reached early from the north of Route 111), Desert and
-Desert Passage (26–28), Rocky Canyon (28–30), Route 119 (31–34), Route 118 (33–36), Route 117 (34–37), New Mauville (33–37), Fiery Path (26–28, entered
-from the south after Mauville City).
+Desert Passage (26–28), Rocky Canyon (28–30), Route 119 (31–34), Route 118 (33–36), Route 117 (34–37), Mauville City (33–36),
+New Mauville (33–37), Fiery Path (26–28, entered from the south after
+Mauville City), Magma Hideout (38–41, one table for every floor), Jagged Pass (38–41).
 Early surfing: Lv. 15–21.
 
 ### Species notes
@@ -62,8 +63,10 @@ Early surfing: Lv. 15–21.
 - **Forms**: Shellos is the West Sea form; Rattata and Meowth are the
   Kanto forms; wild Pumpkaboo is always the Average size.
 
-Open: Mauville City urban encounters (Patrat, Purrloin, Grimer, Glameow
-as candidates; see "Urban Wild Encounters" in `roadmap.md`).
+- **Urban zones** (Rustboro City, Mauville City): tall grass with
+  common city species. Mauville City uses Patrat, Purrloin, Glameow and
+  Grimer plus the Pidove and Trubbish lines of Rustboro, each in the form
+  its level allows; it has a night table.
 
 ## Fossils
 
@@ -75,6 +78,8 @@ as candidates; see "Urban Wild Encounters" in `roadmap.md`).
 - **Jaw Fossil**: lies on Desert Passage B1F, in a sealed area reached only
   by diving in the lower pond and surfacing under the upper one. Revived on
   Devon Corporation 2F into **Tyrunt, Lv. 20** (Implemented – Untested).
+- **Plume Fossil**: on Route 111, in the upper level of the mountain area
+  (needs Rock Climb and Rock Smash). Revived on Devon Corporation 2F into **Archen, Lv. 20**.
 - **Root Fossil and Claw Fossil**: no longer a choice. The Root Fossil is the
   only fossil on Mirage Tower 4F (taking it still collapses the tower); the
   Claw Fossil is always in the Desert Underpass. Revived into **Lileep** and
@@ -159,8 +164,9 @@ the same, with their time of day: Chansey (Oval Stone, day), Weavile
 | Deep Sea Tooth | Huntail | Captain Stern, Slateport Harbor (one-time choice with the Scale); wild Carvanha and Sharpedo (5%) |
 | Deep Sea Scale | Gorebyss | Captain Stern (same choice); wild Chinchou and Relicanth, underwater Routes 124/126 (5%) |
 | Dragon Scale | Kingdra | Held by Horsea "SEASOR", the Pacifidlog Town in-game trade |
+| Protector | Rhyperior | Item on the ground in Mt. Chimney |
 | Prism Scale | Milotic | Lilycove Museum 2F curator, after all five contest paintings are on display |
-| Electirizer, Magmarizer, Protector, Up-Grade, Dubious Disc, Reaper Cloth, Sachet, Whipped Dream, Leader's Crest, Black Augurite | — | **Not obtainable** |
+| Electirizer, Magmarizer, Up-Grade, Dubious Disc, Reaper Cloth, Sachet, Whipped Dream, Leader's Crest, Black Augurite | — | **Not obtainable** |
 
 A wild Pokémon holds its `itemRare` item 5% of the time (20% with a lead
 Pokémon whose ability boosts held items, such as Compound Eyes).

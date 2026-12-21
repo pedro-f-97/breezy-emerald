@@ -29,8 +29,7 @@ single species are in `pokemon.md`; the day and night periods are in
 
 ## Levels and Rarity
 
-- **Evolved forms** appear only where their levels are above the
-  evolution level.
+- **Evolved forms** follow the evolution rule in `trainers.md`.
 - **Baby Pokémon** appear in the wild sparingly, and only
   when their family is chosen for that zone; otherwise they are obtained
   by breeding.

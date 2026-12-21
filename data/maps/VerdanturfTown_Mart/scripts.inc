@@ -24,7 +24,7 @@ VerdanturfTown_Mart_EventScript_Boy::
 	end
 
 VerdanturfTown_Mart_EventScript_ExpertF::
-	msgbox VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent, MSGBOX_NPC
+	msgbox VerdanturfTown_Mart_Text_NoiseFromCave, MSGBOX_NPC
 	end
 
 VerdanturfTown_Mart_EventScript_Lass::
@@ -37,11 +37,12 @@ VerdanturfTown_Mart_Text_XSpecialIsCrucial:
 	.string "Even when you can't use your BAG,\n"
 	.string "you can count on that!$"
 
-VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "They don't seem to sell any winning\n"
-	.string "strategy guides for the BATTLE TENT…\p"
-	.string "It seems one must rely on one's\n"
-	.string "own wits after all…$"
+VerdanturfTown_Mart_Text_NoiseFromCave:
+	.string "That noise coming from the cave…\p"
+	.string "WHISMUR and NOIBAT keep screaming\n"
+	.string "all day long.\p"
+	.string "I can't hear myself think in\n"
+	.string "this town!$"
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
 	.string "The NEST BALL works better on\n"

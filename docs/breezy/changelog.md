@@ -20,6 +20,7 @@ a new one. Details live in the other documents; history lives in git.
   indicator.
 - Battles take the day/night tint of the map outside.
 - Overworld fog does not change battles.
+- Weather moves and abilities can replace the map's weather in battle.
 - Fixed a freeze on the first move after choosing a new Pokémon when
   one of yours fainted.
 - Fixed Pokémon of the second trainer in battles against two trainers
@@ -35,8 +36,8 @@ a new one. Details live in the other documents; history lives in git.
   river, not on special tiles.
 - Fossils without a choice: Dome Fossil (Kabuto) in Deep Petalburg Woods,
   Skull Fossil (Cranidos) from Steven, the Jaw Fossil (Tyrunt) in a hidden
-  corner of the Desert Passage, and the Root and Claw Fossils each in its own
-  place.
+  corner of the Desert Passage, the Plume Fossil (Archen) in the mountains of
+  Route 111, and the Root and Claw Fossils each in its own place.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
@@ -47,11 +48,11 @@ a new one. Details live in the other documents; history lives in git.
 
 ## Trainers
 
-- Route trainers reworked from Route 102 to Route 119 and Route 118, the Desert and the
-  Rocky Canyon, with new teams, movesets and abilities; new trainers in
-  several areas, including Team Magma in Meteor Falls.
+- Route trainers reworked from Route 102 to Route 119, Route 118 and Route 117, the Desert, the
+  Rocky Canyon, Route 112, Mt. Chimney and Jagged Pass, with new teams, movesets and abilities; new trainers in
+  several areas, including Team Magma in Meteor Falls and the Magma Hideout.
 - New teams and higher levels for Roxanne, Norman (second Gym, seven required
-  trainers), Winona, Wattson and the Gym trainers; Team Aqua and Team Magma use
+  trainers), Winona, Wattson, Flannery and the Gym trainers; Team Aqua and Team Magma use
   their own species lines.
 - Required battles against the rival in Rustboro City and on Route 111
   (which gives the Go-Goggles), and against Wally in Petalburg City and on
@@ -79,14 +80,21 @@ a new one. Details live in the other documents; history lives in git.
 - Fortree City and Route 119: Steven gives the Devon Scope, Wally replaces the
   rival and gives HM02 Fly, the way south is blocked until Winona is beaten,
   and Team Aqua no longer takes over the Weather Institute.
-- The Fiery Path is blocked by Team Magma until the Mt. Chimney event; a cave
-  in Fallarbor Town replaces the Battle Tent.
+- Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
+  the Red Orb and takes control of it; the rival helps the player escape.
+  Afterwards a drought covers Hoenn's towns, routes and sea, and battles there
+  start in sunshine.
+- The Fiery Path is blocked by Team Magma until Groudon awakens in the Magma Hideout; a cave
+  in Fallarbor Town replaces the Battle Tent. Verdanturf Town has no Battle
+  Tent either.
 - Many routes and towns redrawn with new items; Rustboro Gym is a single
   corridor.
 - Mauville City has no Game Corner: New Mauville is entered through a gray
-  house in town instead of from Route 110. Team Magma holds New Mauville
-  and the Gym stays closed until they are beaten; Wattson gives TM
-  Thunderbolt afterwards.
+  house in town instead of from Route 110. Rydel's bike shop has moved to
+  Fallarbor Town. Team Magma holds New Mauville and the Gym stays closed
+  until they are beaten; Wattson gives TM Thunderbolt afterwards.
+- Route 110 is closed south of Mauville City for a bicycle race until Groudon
+  awakens in the Magma Hideout.
 - Night lighting, Match Call from the start, visible hidden items; Secret
   Bases removed.
 

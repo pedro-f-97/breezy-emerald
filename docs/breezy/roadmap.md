@@ -103,9 +103,9 @@ Design principles are in the repository's `AGENTS.md`.
 | Wild Encounters (all routes/areas) | In Progress | See Plans |
 | Time-of-Day Wild Encounters | Implemented – Validated | `gameplay.md`, `pokemon.md` |
 | Urban Wild Encounters (Rustboro City) | Implemented – Validated | `pokemon.md` |
-| Urban Wild Encounters (Mauville City) | Planned | See Plans |
+| Urban Wild Encounters (Mauville City) | Implemented – Untested | `pokemon.md` |
 | Simpler Feebas | Implemented – Untested | `pokemon.md` |
-| Dome, Skull and Jaw Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
+| Dome, Skull, Jaw and Plume Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
 | Honey Trees | Planned | See Plans |
@@ -114,9 +114,9 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, New Mauville and the Mauville Gym (`trainers.md`); the south of Route 112 and several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym and the Lavaridge Gym (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
-| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls Magma Grunts and Tabitha already follow them; the later vanilla Aqua trainers, Matt, Archie and all other Magma trainers are still to be revised in story order (`trainers.md`) |
+| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers, Matt, Archie and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
@@ -126,6 +126,9 @@ Design principles are in the repository's `AGENTS.md`.
 | Secret Bases Removal | In Progress | Bases cannot be created; save data freed. Remaining: former entrance tiles in Porymap (`world.md`). To do with the Battle Frontier rework: the Kiss Poster in the Exchange Service Corner. Unverified: whether TV shows and the Mauville Old Man's stories about Secret Bases or the Itemfinder can still appear |
 | Mauville Game Corner Removal and New Mauville Entrance | Implemented – Untested | `world.md` |
 | Team Magma in New Mauville (Mauville Gym closed until it is beaten) | Implemented – Untested | `world.md` |
+| Route 110 Closed for a Bicycle Race (until Groudon awakens) | Implemented – Untested | `world.md` |
+| Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |
+| Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
@@ -181,11 +184,6 @@ be placed in the world, the rest sold in a shop (locations not yet defined).
 Many tables are still temporary or have few species. Still to do: surfing
 tables after Slateport City, Good Rod, Super Rod and Dive tables, legendaries,
 fossils, other-generation starters and the Safari Zone. 
-
-### Urban Wild Encounters (Mauville City)
-
-Tall grass not drawn yet; candidates Patrat, Purrloin, Grimer, Glameow;
-levels and an optional night table not yet defined.
 
 ### More In-Game Trades and Fossils
 
@@ -297,7 +295,7 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
 2. **Teams Aqua and Magma** become more threatening: fewer repeated
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
-   Primal Reversion.
+   Primal Reversion. Groudon's awakening and its drought are done (`world.md`).
 3. **Two arcs**: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys
    arc caused by it, inspired by the Delta Episode (Zinnia has no sprite in
    the project). **Guest legendaries**: at some points a legendary joins the

@@ -97,11 +97,11 @@
 #define FLAG_HIDE_MAUVILLE_CITY_GYM_GUARD    0x41 // Breezy Emerald: guard blocking the Mauville Gym door until Team Magma is beaten in New Mauville (was FLAG_UNUSED_0x041)
 #define FLAG_HIDE_NEW_MAUVILLE_MAGMA    0x42 // Breezy Emerald: Team Magma in New Mauville until the Admin candidate is beaten (was FLAG_UNUSED_0x042)
 #define FLAG_HIDE_NEW_MAUVILLE_WATTSON    0x43 // Breezy Emerald: Wattson beside the Admin candidate in New Mauville (was FLAG_UNUSED_0x043)
-#define FLAG_UNUSED_0x044    0x44 // Unused Flag
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
-#define FLAG_UNUSED_0x046    0x46 // Unused Flag
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
-#define FLAG_UNUSED_0x048    0x48 // Unused Flag
+#define FLAG_HIDE_MAGMA_HIDEOUT_4F_TABITHA    0x44 // Breezy Emerald: Tabitha in the Magma Hideout 4F until the Groudon scene (was FLAG_UNUSED_0x044)
+#define FLAG_HIDE_MAGMA_HIDEOUT_4F_RIVAL    0x45 // Breezy Emerald: the rival in the Magma Hideout 4F until the Groudon scene (was FLAG_UNUSED_0x045)
+#define FLAG_HIDE_JAGGED_PASS_RIVAL    0x46 // Breezy Emerald: the rival outside the Magma Hideout after the escape (was FLAG_UNUSED_0x046)
+#define FLAG_HIDE_MAGMA_HIDEOUT_1F_LEAVING_GRUNT    0x47 // Breezy Emerald: the Grunt leaving the Magma Hideout after the Groudon scene (was FLAG_UNUSED_0x047)
+#define FLAG_GROUDON_DROUGHT    0x48 // Breezy Emerald: Groudon is awake; outdoor maps have a drought instead of their normal weather (was FLAG_UNUSED_0x048)
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
 #define FLAG_UNUSED_0x04A    0x4A // Unused Flag
 #define FLAG_UNUSED_0x04B    0x4B // Unused Flag
@@ -1250,13 +1250,13 @@
 #define FLAG_ITEM_DESERT_PASSAGE_B1F_FULL_HEAL                      0x4A2 // Breezy Emerald
 #define FLAG_ITEM_DESERT_PASSAGE_B1F_SOFT_SAND                      0x4A3 // Breezy Emerald
 #define FLAG_ITEM_DESERT_PASSAGE_B1F_JAW_FOSSIL                     0x4A4 // Breezy Emerald
-#define FLAG_UNUSED_0x4A5                                           0x4A5 // Unused Flag
-#define FLAG_UNUSED_0x4A6                                           0x4A6 // Unused Flag
-#define FLAG_UNUSED_0x4A7                                           0x4A7 // Unused Flag
-#define FLAG_UNUSED_0x4A8                                           0x4A8 // Unused Flag
-#define FLAG_UNUSED_0x4A9                                           0x4A9 // Unused Flag
-#define FLAG_UNUSED_0x4AA                                           0x4AA // Unused Flag
-#define FLAG_UNUSED_0x4AB                                           0x4AB // Unused Flag
+#define FLAG_ITEM_DESERT_CANYON_SUPER_POTION_1                      0x4A5 // Breezy Emerald
+#define FLAG_ITEM_DESERT_CANYON_SUPER_POTION_2                      0x4A6 // Breezy Emerald
+#define FLAG_ITEM_DESERT_CANYON_ETHER                               0x4A7 // Breezy Emerald
+#define FLAG_ITEM_DESERT_CANYON_REVIVE_1                            0x4A8 // Breezy Emerald
+#define FLAG_ITEM_DESERT_CANYON_REVIVE_2                            0x4A9 // Breezy Emerald
+#define FLAG_ITEM_ROUTE_111_PLUME_FOSSIL                            0x4AA // Breezy Emerald
+#define FLAG_ITEM_MT_CHIMNEY_PROTECTOR                              0x4AB // Breezy Emerald
 #define FLAG_UNUSED_0x4AC                                           0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD                                           0x4AD // Unused Flag
 #define FLAG_UNUSED_0x4AE                                           0x4AE // Unused Flag
