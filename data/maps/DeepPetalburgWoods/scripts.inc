@@ -339,9 +339,8 @@ DeepPetalburgWoods_Text_NormanThankYou:
 	.string "Take it as my thanks.$"
 
 DeepPetalburgWoods_Text_NormanGoingBack:
-	.string "NORMAN: That TM is ECHOED VOICE.\n"
-	.string "It grows stronger each turn\l"
-	.string "it is used in a row.\p"
+	.string "NORMAN: Keep those SUPER POTIONS\n"
+	.string "and ETHERS for the road ahead.\p"
 	.string "I'm heading back to PETALBURG.\n"
 	.string "My GYM is open again.\p"
 	.string "Come and challenge me there.\n"
