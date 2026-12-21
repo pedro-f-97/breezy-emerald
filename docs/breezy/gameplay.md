@@ -226,8 +226,16 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
   unused tiles, so three remain. Its door animation has its own graphic
   (`graphics/door_anims/mauville_gray_house.png`).
 - **Secret Base entrance metatiles**: in `sSecretBaseEntranceMetatiles`
-  the tree and the red and yellow caves open into their own closed
-  metatile, because their open metatiles are now Rock Climb walls.
+  the red and yellow caves open into their own closed metatile, because
+  their open metatiles are now Rock Climb walls; the tree entrance
+  metatiles are now honey trees.
+- **Honey tree metatiles** (General tileset): `0x026` canopy in a tree
+  line, `0x027` isolated canopy, `0x02E` trunk
+  (`METATILE_General_HoneyTree_*`, all `MB_HONEY_TREE`). The tree is the
+  common 1x2 tree in pink: the front tree is drawn on the top layer with
+  palette 3 over the original green tiles, so the tree behind and the
+  shadow stay green. Its five tiles are `0x2A`, `0x2C`, `0x2D`, `0x3C`
+  and `0x3D`.
 - **Night palettes**: a `.pla` change alone does not rebuild the palette:
   touch the `.pal` file or do a clean build.
 - **Unobtainable on purpose**: never give a source to the Mega Stones of

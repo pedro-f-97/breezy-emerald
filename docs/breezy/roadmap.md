@@ -108,7 +108,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Dome, Skull, Jaw and Plume Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
 | New Hoenn Regional Pokédex | Planned | See Plans |
-| Honey Trees | Planned | See Plans |
+| Honey Trees | In Progress | See Plans |
 
 ## Trainers
 
@@ -200,9 +200,9 @@ Pokédex keeps the official numbers.
 
 ### Honey Trees
 
-Approved. To start after the former Secret Base entrance tiles are
-replaced in Porymap (this frees the four tiles of the Secret Base tree, which
-hold the new overlay).
+In progress: the tree metatiles and `MB_HONEY_TREE` exist ("Honey tree
+metatiles" in `gameplay.md`); the interaction, the battle and the tables
+are still to do.
 pokeemerald-expansion has no honey trees, only the Honey item (in the field
 it works like Sweet Scent; today it comes from Honey Gather and wild held
 items).
@@ -212,13 +212,8 @@ items).
   so no tree state is kept in the save data.
 - Activation: press A facing the tree, then a yes/no prompt; the attempt
   always starts a battle and costs one Honey.
-- Trees look like the common 1x2 tree (two variants: in a tree line and
-  isolated) with white and pink flowers on the canopy as a top-layer overlay
-  (the six primary palettes are all in use, so a full recolor is not
-  practical); new metatiles in unused General slots.
-- A new metatile behavior (e.g. `MB_HONEY_TREE`) on the new metatiles, checked in
-  `src/field_control_avatar.c`, so one script serves every tree; the battle
-  started with `setwildbattle`/`dowildbattle`.
+- `MB_HONEY_TREE` checked in `src/field_control_avatar.c`, so one script
+  serves every tree; the battle started with `setwildbattle`/`dowildbattle`.
 - One table per map, with the same slots as the grass; each tree is placed
   and each table defined one at a time.
 - Not yet decided: a Honey source in the world, and how the species show in
