@@ -202,9 +202,9 @@ Pokédex keeps the official numbers.
 ### Honey Trees
 
 In progress: the tree metatiles, the interaction and the battle exist
-("Honey trees" and "Honey tree metatiles" in `gameplay.md`); one tree is
-placed, in Petalburg Woods, with its table (Implemented – Untested); no other
-tree or table yet.
+("Honey trees" and "Honey tree metatiles" in `gameplay.md`); two trees are
+placed, in Petalburg Woods and on Route 117, each with its table (Implemented –
+Untested); no other tree or table yet.
 
 - One `honey_mons` table per map, with the same slots as the grass; each
   tree is placed and each table defined one at a time.
