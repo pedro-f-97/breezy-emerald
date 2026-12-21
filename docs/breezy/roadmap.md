@@ -135,6 +135,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |
+| Lavaridge Gym Single-Floor Lava Cave | Implemented – Untested | `world.md` |
 | Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 and when the blockade is removed |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |

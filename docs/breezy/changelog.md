@@ -88,7 +88,7 @@ a new one. Details live in the other documents; history lives in git.
   in Fallarbor Town replaces the Battle Tent. Verdanturf Town has no Battle
   Tent either.
 - Many routes and towns redrawn with new items; Rustboro Gym is a single
-  corridor.
+  corridor and Lavaridge Gym a one-floor lava cave.
 - Mauville City has no Game Corner: New Mauville is entered through a gray
   house in town instead of from Route 110. Rydel's bike shop has moved to
   Fallarbor Town. Team Magma holds New Mauville and the Gym stays closed

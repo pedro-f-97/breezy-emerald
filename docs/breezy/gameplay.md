@@ -209,6 +209,11 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
   and the tile after each end must be walkable and free of objects: the
   player jumps one tile past the wall and the code does not check it.
   `0x1B1` is free for another variant.
+- **Lavaridge Gym tileset**: the cave and lava metatiles `0x23D`–`0x24D`
+  are copies of Lavaridge tileset metatiles, with their tiles and palettes
+  (gym palettes 10–12). The lava bubble tiles are animated with the
+  Lavaridge lava frames (`InitTilesetAnim_LavaridgeGym`,
+  `src/tileset_anims.c`); they must stay the first four new tiles.
 - **In-place fades**: a script that fades out and back in on the same map
   uses `fadescreenswapbuffers`; `fadescreen` applies the time-of-day tint
   twice.

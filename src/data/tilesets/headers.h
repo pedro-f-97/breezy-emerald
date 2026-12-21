@@ -608,7 +608,7 @@ const struct Tileset gTileset_LavaridgeGym =
     .palettes = gTilesetPalettes_LavaridgeGym,
     .metatiles = gMetatiles_LavaridgeGym,
     .metatileAttributes = gMetatileAttributes_LavaridgeGym,
-    .callback = NULL,
+    .callback = InitTilesetAnim_LavaridgeGym,
 };
 
 const struct Tileset gTileset_TrickHousePuzzle =

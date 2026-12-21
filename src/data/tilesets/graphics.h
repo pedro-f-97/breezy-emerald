@@ -1097,7 +1097,7 @@ const u16 gTilesetPalettes_MauvilleGym[][16] =
     INCGFX_U16("data/tilesets/secondary/mauville_gym/palettes/15.pal", ".gbapal"),
 };
 
-const u32 gTilesetTiles_LavaridgeGym[] = INCGFX_U32("data/tilesets/secondary/lavaridge_gym/tiles.png", ".4bpp.fastSmol", "-num_tiles 54 -Wnum_tiles");
+const u32 gTilesetTiles_LavaridgeGym[] = INCGFX_U32("data/tilesets/secondary/lavaridge_gym/tiles.png", ".4bpp.fastSmol", "-num_tiles 85 -Wnum_tiles");
 
 const u16 gTilesetPalettes_LavaridgeGym[][16] =
 {
