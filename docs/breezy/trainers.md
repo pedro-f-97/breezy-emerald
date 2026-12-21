@@ -46,7 +46,8 @@ fixed rules.
   more varied species. Gym trainers use the Gym's type,
   with no species repeated in the same battle.
 - **Team size** grows with the story and the class's experience; novices
-  have the smallest teams.
+  have the smallest teams. In a route or a Gym, no more than half of the
+  trainers share the same team size.
 - **Moves**: level-up moves at or below the Pokémon's level (level 1 and
   evolution moves included).
   - Egg moves: never for novices; occasionally for themed and Gym
@@ -58,39 +59,61 @@ fixed rules.
   trainers and bosses competitive items from the fifth badge, and before
   that only on a boss's ace.
 - **Evolutions**: no Pokémon below the level at which it can evolve.
+  Applies to rematches and wild tables too.
   - Level: the normal evolution level.
   - Trade: level 36 (`P_TRADE_EVO_LEVEL`).
-  - Stone or other item: only once the player can obtain the item, and
-    never below level 30.
+  - Stone or other item: never below level 30, unless the player can
+    obtain the item already.
   - Friendship: a baby into its basic form at any level; into a final
     form, never below level 30.
+  - Exception: a wild table may break the rule where the area explains it
+    (a Sun Stone species beside Solrock).
   - Other methods (e.g. a move known): from the level at which the
     condition can be met.
 
 ### IVs and EVs
 
-Guide values, not fixed numbers:
+Guide values, not fixed numbers. Ranges are per stage, by the badges the
+player has when the battle happens.
 
-| Stage | IVs (normal range) | EVs (maximum total) |
+| Stage | IVs (normal range) | EVs (maximum total per Pokémon) |
 |---|---|---|
 | Before the first badge | 0–10 | 0 |
 | 1–2 badges | 6–14 | bosses only, up to 100 |
-| 3–4 badges | 10–18 | up to 200 |
-| 5–6 badges | 14–22 | up to 350 |
-| 7–8 badges, Victory Road | 18–25 | up to 510 |
+| 3–4 badges | 10–18 | bosses and Gym trainers, up to 200 |
+| 5–6 badges | 14–22 | bosses and Gym trainers, up to 350 |
+| 7–8 badges, Victory Road | 18–25 | bosses and Gym trainers, up to 510 |
 | Elite Four and Champion | 22–28 | up to 510 |
 
+**IVs**
+
 - Novices sit at the bottom of the range and experienced trainers at the
-  top; Gym trainers go from the top of the range up to 3 above it; bosses
-  are 3–5 above the range.
-- IVs never go above 28 in a stat, except on a boss's ace, which can have
-  some stats at 31, never all of them.
+  top; Gym trainers go from the top of the range up to 3 above it; a
+  boss's team goes up to 5 above it.
 - IVs are uneven, like Pokémon caught in the wild: each Pokémon has one
   or two stats in the range for its trainer, and the rest clearly lower,
   at about half the range's top or less. Optimized trainers have the
   useful stats in the range; the others have them at random.
-- EVs: at most 252 in a stat; the total can reach 510 but is spread
-  unevenly, not in the classic 252/252/4 form. Novices have no EVs.
+- IVs never go above 28 in a stat, except on a boss's ace, which can have
+  some stats at 31, never all of them. An ace's best stat is 27 for the
+  first two Gym Leaders and for any other boss up to the second badge,
+  and 31 for the later Gym Leaders and from the third badge; it is never
+  lower than an earlier boss's ace.
+- No two trainers share an IV spread, and no two Pokémon of the same
+  trainer do. Exceptions: May and Brendan, who repeat theirs on purpose,
+  and the all-zero IVs of the earliest novices.
+
+**EVs**
+
+- Only bosses and Gym trainers have EVs (Gym trainers from the third
+  badge). Novices, themed and experienced trainers have none.
+- The total of a Pokémon never goes above the stage's maximum. A boss's
+  ace reaches it and is never below an earlier boss's ace; the rest of
+  the team sits at about half to three-quarters of it, and Gym trainers at
+  50–60%.
+- Spreads are "dirty", never the classic 252/252/4 and never two clean
+  stats: four or five stats, the two main ones clearly the highest and
+  the rest spent on stats the Pokémon does not use.
 
 ### AI levels
 
@@ -127,6 +150,20 @@ Omniscient.
 
 ## Level Curve
 
+Rules, checked whenever levels change:
+
+- **Zone order**: the average level of a zone is never more than 1 below
+  the previous zone's, except optional or side areas.
+- **Trainers against wild**: from Route 116 on, the average of a route's
+  trainers is at least 12% above the average of its grass table,
+  weighted by slot rates (about +3 at level 25, +4 at 33, +5 at 40), so
+  the gap grows with the levels.
+- **Gyms**: a Leader's average is about 10% above the average of the
+  Gym's trainers, and above every route before that Gym. The Gym's
+  trainers vary in team size.
+- **Rematches**: never weaker than the first battle.
+- **Evolutions**: see "Building teams"; wild tables follow it too.
+
 In story order:
 
 | Stage | Trainers | Levels |
@@ -155,12 +192,12 @@ In story order:
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
 | Route 112 (north) | Kindler Bryant, Aroma Lady Shayla | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
-| Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 29–31 |
-| Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 30–32 |
-| Fortree Gym | Six optional trainers, then Winona | 31–33, 36–40 |
+| Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 30–32 |
+| Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 31–33 |
+| Fortree Gym | Six optional trainers, then Winona | 31–33, 34–37 |
 | Scott's Battle Arena | Greta, three Pokémon | 38–39 |
 | Route 119 | Wally, required, five Pokémon | 37–39 |
-| Route 119 | Seventeen route trainers, north (Fortree City) to south | 35–38 |
+| Route 119 | Seventeen route trainers, north (Fortree City) to south | 33–37 |
 | Route 118 | Seven route trainers, west (Mauville) to east | 36–38 |
 | Route 117 | Nine route trainers with two to four Pokémon each | 35–37 |
 | Rusturf Tunnel (Verdanturf side) | Hiker Mike, reached from Route 117 | 35–36 |
@@ -173,4 +210,4 @@ In story order:
 | Magma Hideout | Sixteen Team Magma Grunts with two or three Pokémon each, rising floor by floor; on the top floor Tabitha with five Pokémon in the Groudon scene (Maxie is not fought) | 42–45, 46–49 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
-| Lavaridge Gym | Eight trainers with three Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her ace | 42–44, 46–50 |
+| Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her ace | 42–44, 46–50 |
