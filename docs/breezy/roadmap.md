@@ -201,7 +201,8 @@ Pokédex keeps the official numbers.
 ### Honey Trees
 
 Approved. To start after the former Secret Base entrance tiles are
-replaced in Porymap (this frees the General metatiles `0x026`/`0x027`).
+replaced in Porymap (this frees the four tiles of the Secret Base tree, which
+hold the new overlay).
 pokeemerald-expansion has no honey trees, only the Honey item (in the field
 it works like Sweet Scent; today it comes from Honey Gather and wild held
 items).
@@ -209,15 +210,19 @@ items).
 - Generation IV style trees without the waiting time: the player puts Honey
   on the tree ("You wait a few moments…") and a wild battle starts at once,
   so no tree state is kept in the save data.
-- Trees drawn from the Secret Base tree metatiles with a honey mark as a
-  top-layer overlay (the six primary palettes are all in use, so a full
-  recolor is not practical).
-- A new metatile behavior (e.g. `MB_HONEY_TREE`) checked in
+- Activation: press A facing the tree, then a yes/no prompt; the attempt
+  always starts a battle and costs one Honey.
+- Trees look like the common 1x2 tree (two variants: in a tree line and
+  isolated) with white and pink flowers on the canopy as a top-layer overlay
+  (the six primary palettes are all in use, so a full recolor is not
+  practical); new metatiles in unused General slots.
+- A new metatile behavior (e.g. `MB_HONEY_TREE`) on the new metatiles, checked in
   `src/field_control_avatar.c`, so one script serves every tree; the battle
   started with `setwildbattle`/`dowildbattle`.
-- Not yet decided: species, levels and rarities (one table for all trees,
-  per area or per tree), a Honey source in the world, whether an attempt can
-  fail, and how the species show in the DexNav and the world viewer.
+- One table per map, with the same slots as the grass; each tree is placed
+  and each table defined one at a time.
+- Not yet decided: a Honey source in the world, and how the species show in
+  the DexNav and the world viewer.
 
 ### Team Aqua and Team Magma Rosters
 
