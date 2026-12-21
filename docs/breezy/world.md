@@ -157,6 +157,8 @@ Psyducks.
 - Hiker Eldon is a trainer and gives the Cutter hint; the Devon researcher
   asks about Combee; the Miracle Seed girl no longer mentions the Stone
   Badge. New trainers: Twins Tia & Nia and Picnicker Hazel.
+- An Aroma Lady next to the honey tree explains honey trees and gives 3 Honey,
+  once.
 
 ## Rustboro Pond
 

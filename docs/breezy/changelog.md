@@ -133,7 +133,8 @@ a new one. Details live in the other documents; history lives in git.
 - Generation IV overworld poison.
 - Time-of-day wild encounters; no wall clock setting.
 - Honey trees: spread Honey on one for a wild battle (so far only in
-  Petalburg Woods and Route 117).
+  Petalburg Woods and Route 117); an Aroma Lady in Petalburg Woods explains
+  them and gives 3 Honey.
 - Black/White style summary screen and a new continue screen, also shown without a save, with the build ID in a corner.
 - Item icon when obtaining an item, with its description the first time.
 - Text speed FAST or INSTANT, INSTANT by default.

@@ -553,6 +553,22 @@ PetalburgWoods_EventScript_Flora::
 	msgbox PetalburgWoods_Text_FloraPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+PetalburgWoods_EventScript_AromaLady::
+	lock
+	faceplayer
+	goto_if_set FLAG_PETALBURG_WOODS_HONEY_GIVEN, PetalburgWoods_EventScript_AromaLadyHowTo
+	msgbox PetalburgWoods_Text_AromaLadyHoneyTree, MSGBOX_DEFAULT
+	giveitem ITEM_HONEY, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_PETALBURG_WOODS_HONEY_GIVEN
+	goto PetalburgWoods_EventScript_AromaLadyHowTo
+	end
+
+PetalburgWoods_EventScript_AromaLadyHowTo::
+	msgbox PetalburgWoods_Text_AromaLadyHowTo, MSGBOX_DEFAULT
+	release
+	end
+
 PetalburgWoods_EventScript_Nico::
 	trainerbattle_single TRAINER_NICO, PetalburgWoods_Text_NicoIntro, PetalburgWoods_Text_NicoDefeat
 	msgbox PetalburgWoods_Text_NicoPostBattle, MSGBOX_AUTOCLOSE
@@ -648,3 +664,15 @@ PetalburgWoods_Text_TiaAndNiaPostBattle:
 	.string "on ROUTE 101, one each!\p"
 	.string "NIA: They always cheer each other\n"
 	.string "on, just like us!$"
+
+PetalburgWoods_Text_AromaLadyHoneyTree:
+	.string "Can you smell that sweet aroma?\n"
+	.string "It comes from that pink tree.\p"
+	.string "It's a honey tree. Spread HONEY on\n"
+	.string "it and wild POKéMON come to feed.\p"
+	.string "Here, take a few and try it out!$"
+
+PetalburgWoods_Text_AromaLadyHowTo:
+	.string "Face the tree and press A to spread\n"
+	.string "HONEY. Each one calls one POKéMON.\p"
+	.string "Many kinds of POKéMON may show up.$"

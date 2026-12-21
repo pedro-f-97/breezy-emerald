@@ -204,12 +204,11 @@ Pokédex keeps the official numbers.
 In progress: the tree metatiles, the interaction and the battle exist
 ("Honey trees" and "Honey tree metatiles" in `gameplay.md`); two trees are
 placed, in Petalburg Woods and on Route 117, each with its table (Implemented –
+Untested), and an Aroma Lady in Petalburg Woods introduces them (Implemented –
 Untested); no other tree or table yet.
 
 - One `honey_mons` table per map, with the same slots as the grass; each
   tree is placed and each table defined one at a time.
-- An NPC that introduces honey trees to the player; who and where are not
-  yet decided.
 - Not yet decided: how the species show in the DexNav and the world viewer.
 
 ### Team Aqua and Team Magma Rosters
