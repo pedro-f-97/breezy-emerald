@@ -117,12 +117,12 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_PLUSLE"
+                "species": "SPECIES_BUNNELBY"
               },
               {
                 "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_MINUN"
+                "species": "SPECIES_BUNEARY"
               },
               {
                 "min_level": 2,
@@ -137,7 +137,7 @@
               {
                 "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_PLUSLE"
+                "species": "SPECIES_BUNNELBY"
               },
               {
                 "min_level": 2,
@@ -147,7 +147,7 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_MINUN"
+                "species": "SPECIES_BUNEARY"
               },
               {
                 "min_level": 3,
@@ -157,7 +157,7 @@
               {
                 "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_MINUN"
+                "species": "SPECIES_BUNEARY"
               }
             ]
           }
@@ -2360,7 +2360,7 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_BUNEARY"
+                "species": "SPECIES_PIDGEY"
               },
               {
                 "min_level": 9,
@@ -2370,7 +2370,7 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_BUNEARY"
+                "species": "SPECIES_PLUSLE"
               },
               {
                 "min_level": 9,
@@ -2385,22 +2385,22 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_BUNNELBY"
+                "species": "SPECIES_PLUSLE"
               },
               {
                 "min_level": 11,
                 "max_level": 11,
-                "species": "SPECIES_BUNNELBY"
+                "species": "SPECIES_MINUN"
               },
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_BUNNELBY"
+                "species": "SPECIES_MINUN"
               },
               {
                 "min_level": 11,
                 "max_level": 11,
-                "species": "SPECIES_BUNNELBY"
+                "species": "SPECIES_MINUN"
               },
               {
                 "min_level": 10,
