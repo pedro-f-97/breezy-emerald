@@ -210,7 +210,6 @@ Untested); no other tree or table yet.
 
 - One `honey_mons` table per map, with the same slots as the grass; each
   tree is placed and each table defined one at a time.
-- Not yet decided: how the species show in the world viewer.
 
 ### Team Aqua and Team Magma Rosters
 

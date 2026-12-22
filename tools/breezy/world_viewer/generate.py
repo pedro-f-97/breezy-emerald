@@ -740,7 +740,7 @@ def main():
         if mid in SPLIT_MAPS and SPLIT_MAPS[mid]['suffix'] in label:
             mid = SPLIT_MAPS[mid]['id']
         notes = 'night' if night else ''
-        for kind in ('land_mons', 'water_mons', 'rock_smash_mons', 'fishing_mons'):
+        for kind in ('land_mons', 'water_mons', 'rock_smash_mons', 'fishing_mons', 'honey_mons'):
             if kind not in enc:
                 continue
             mons = enc[kind]['mons']
@@ -757,7 +757,7 @@ def main():
                     t['min'] = min(t['min'], mon['min_level'])
                     t['max'] = max(t['max'], mon['max_level'])
                     t['rate'] += r[i]
-                method = {'land': 'grass', 'water': 'surf', 'rock_smash': 'rock smash',
+                method = {'land': 'grass', 'water': 'surf', 'rock_smash': 'rock smash', 'honey': 'honey tree',
                           'old_rod': 'old rod', 'good_rod': 'good rod', 'super_rod': 'super rod'}.get(gname, gname)
                 if notes:
                     method += f' ({notes})'
