@@ -29,6 +29,7 @@ header p{margin:4px 0 0;opacity:.85;font-size:13px}
 .tot span{font-size:12px;opacity:.85}
 .meter{height:5px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:5px;overflow:hidden}
 .meter i{display:block;height:100%;background:#fff}
+main[hidden]{display:none}
 main{padding:20px max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;max-width:1500px;margin:0 auto}
 .mapbox{background:var(--sea);border-radius:14px;padding:10px;align-self:start;position:sticky;top:12px}
 .map{position:relative;aspect-ratio:3/2;width:100%}
@@ -80,6 +81,8 @@ section.l h3 small{font:400 13px Inter,sans-serif;color:var(--soft);margin-left:
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
 .card{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:3px 8px 3px 4px;cursor:pointer;background:var(--bg);text-align:left;min-height:42px}
 .card:hover{border-color:var(--em)}
+#mout .card{cursor:default}
+#mout .card:hover{border-color:color-mix(in srgb,var(--red) 55%,var(--line))}
 .card.miss{border-color:color-mix(in srgb,var(--red) 55%,var(--line))}
 .card.have{opacity:.42}
 .card.have .ico,.card.have .iti,.card.have .disc{filter:grayscale(1)}
@@ -121,7 +124,7 @@ footer details{margin-top:6px}
   <div><h1>Breezy Emerald world</h1><p id="gen">Reading the game data…</p></div>
   <div class="tot" id="tot"></div>
 </header>
-<div class="modes" id="modes" hidden><div class="seg" id="mode"><button data-m="world" aria-pressed="true">Pokémon &amp; items</button><button data-m="trainers" aria-pressed="false">Trainers</button></div></div>
+<div class="modes" id="modes" hidden><div class="seg" id="mode"><button data-m="world" aria-pressed="true">Pokémon &amp; items</button><button data-m="trainers" aria-pressed="false">Trainers</button><button data-m="missing" aria-pressed="false">Missing species</button></div></div>
 <div id="loading">Loading data.json…</div>
 <main id="main" hidden>
   <div>
@@ -139,6 +142,13 @@ footer details{margin-top:6px}
     <select id="tloc" aria-label="Location"><option value="">All locations</option></select>
   </div>
   <div id="tout"></div>
+</div>
+<div class="lists" id="mlists" hidden>
+  <div class="bar">
+    <h2>Missing species</h2>
+    <input id="mq" type="search" placeholder="Search name or number" aria-label="Search missing species">
+  </div>
+  <div id="mout"></div>
 </div>
 <div class="lists" id="lists" hidden>
   <div class="bar">
@@ -324,11 +334,25 @@ function trLists() {
 }
 const lvRange = t => { const l = t.mons.map(m => +(m.level || 100)); const a = Math.min(...l), b = Math.max(...l); return a === b ? a : a + '–' + b; };
 
+// One card per evolution line with no source at all, shown as its base stage.
+function missingList() {
+  const q = $('mq').value.trim().toLowerCase(), lines = new Map();
+  for (const p of D.pokedex) if (p.status === 'missing') { if (!lines.has(p.line)) lines.set(p.line, []); lines.get(p.line).push(p); }
+  const hit = ms => !q || ms.some(p => p.name.toLowerCase().includes(q) || String(p.dex) === q.replace(/^#?0*/, ''));
+  const rows = [...lines].filter(([, ms]) => hit(ms)).sort(([a], [b]) => a - b);
+  const species = D.pokedex.filter(p => p.status === 'missing').length;
+  $('mout').innerHTML = `<section class="l"><h3>Lines not obtainable<small>${lines.size} lines (${species} species) · showing ${rows.length}</small></h3><div class="grid">` + rows.map(([dex, ms]) => {
+    const b = ms.find(p => p.dex === dex) || ms[0];
+    return `<div class="card miss">${monIco(b.id)}<span class="n">${esc(b.name)}<span class="d">#${String(b.dex).padStart(3, '0')}</span></span></div>`; }).join('') + '</div></section>';
+}
+
 function setMode(m) {
   mode = m;
   for (const x of $('mode').children) x.setAttribute('aria-pressed', x.dataset.m === m);
-  $('lists').hidden = m !== 'world'; $('tlists').hidden = m !== 'trainers';
+  $('lists').hidden = m !== 'world'; $('tlists').hidden = m !== 'trainers'; $('mlists').hidden = m !== 'missing';
+  $('main').hidden = m === 'missing';
   save();
+  if (m === 'missing') { missingList(); return; }
   if (m === 'trainers') trLists(); else lists();
   // Keep the place being looked at; otherwise go back to this mode's last selection.
   let start = sel?.k === 'loc' ? sel : sel?.k === 'tr' && TR[sel.id] ? {k: 'loc', id: TR[sel.id].loc} : null;
@@ -389,6 +413,7 @@ function bind() {
     for (const x of $('seg').children) x.setAttribute('aria-pressed', x === b); save(); lists(); });
   $('q').addEventListener('input', lists);
   $('tq').addEventListener('input', trLists);
+  $('mq').addEventListener('input', missingList);
   $('tloc').addEventListener('change', trLists);
   $('tout').addEventListener('click', e => { const c = e.target.closest('.card'); if (!c) return; select('tr', c.dataset.id);
     if (window.innerWidth <= 900) $('map').scrollIntoView({behavior: 'smooth', block: 'start'}); });
@@ -402,7 +427,7 @@ load().then(data => {
   D = data;
   for (const l of D.locations) { LOC[l.id] = l; for (const m of l.maps) for (const t of m.trainers || []) TR[m.id + '|' + t.id] = {loc: l.id, map: m.id, t}; }
   let startMode = 'world';
-  try { const u = JSON.parse(localStorage.getItem('bew-ui') || 'null'); if (u) { show = Object.assign(show, u.show); filt = u.filt || 'all'; startMode = u.mode === 'trainers' ? 'trainers' : 'world'; } } catch {}
+  try { const u = JSON.parse(localStorage.getItem('bew-ui') || 'null'); if (u) { show = Object.assign(show, u.show); filt = u.filt || 'all'; startMode = ['trainers', 'missing'].includes(u.mode) ? u.mode : 'world'; } } catch {}
   $('tloc').innerHTML += D.locations.filter(l => l.maps.some(m => m.trainers?.length)).map(l => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
   for (const k of ['mon', 'tm', 'item']) $('t-' + k).setAttribute('aria-pressed', show[k]);
   for (const x of $('seg').children) x.setAttribute('aria-pressed', x.dataset.f === filt);

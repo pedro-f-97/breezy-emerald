@@ -855,6 +855,24 @@ def main():
                 status[a] = 'breeding'
                 changed = True
 
+    # Evolution line of each dex number, named after its base stage.
+    parent = {}
+
+    def root(d):
+        while d in parent:
+            d = parent[d]
+        return d
+
+    for a, b in evo_edges:
+        if root(a) != root(b):
+            parent[root(b)] = root(a)
+    evolved = {b for a, b in evo_edges if a != b}
+    line_base = {}
+    for d in sorted(by_dex):
+        if d not in evolved:
+            line_base.setdefault(root(d), d)
+    line_of = {d: line_base.get(root(d), d) for d in by_dex}
+
     item_where = defaultdict(list)
     for loc in locations.values():
         for m in loc['maps']:
@@ -893,6 +911,7 @@ def main():
         'map': {'scale': MAP_SCALE, 'cell': 8, 'origin': MAP_ORIGIN, 'size': [240, 160]},
         'species': {sp['id']: {'name': sp['name'], 'dex': sp['dex']} for sp in species.values()},
         'pokedex': [{'dex': sp['dex'], 'id': sp['id'], 'name': sp['name'], 'icon': n,
+                     'line': line_of[sp['dex']],
                      'status': status.get(sp['dex'], 'missing'), 'where': mon_where.get(sp['dex'], [])}
                     for n, sp in enumerate(dex_list)],
         'items': [{'id': it['id'], 'name': it['name'] or it['id'], 'pocket': it['pocket'].title().replace('_', ' '),

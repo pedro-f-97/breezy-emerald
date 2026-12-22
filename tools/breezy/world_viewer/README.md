@@ -17,6 +17,9 @@ computed and marked "default"), plus their rematch teams. Below the map,
 every placed trainer is listed and can be searched by name, class,
 Pokémon or move, or filtered by place.
 
+A third mode, **Missing species**, lists the evolution lines that cannot
+be obtained in any way, one entry per line (its base stage).
+
 The page is generated from the game's own source files, so it always
 shows the state of the commit it was generated from (shown in its
 header).
