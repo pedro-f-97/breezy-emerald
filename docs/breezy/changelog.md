@@ -82,6 +82,8 @@ a new one. Details live in the other documents; history lives in git.
   and Team Aqua no longer takes over the Weather Institute.
 - Slateport City has no Team Aqua events and no Scott; the Devon parts are
   delivered to Captain Stern at the Museum entrance, without a fight.
+- Later, at the Oceanic Museum, Steven tells the story of Groudon and Kyogre:
+  Kyogre must be woken to restore the balance.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there
