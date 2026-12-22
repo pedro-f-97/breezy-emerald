@@ -192,6 +192,9 @@ SlateportCity_Harbor_Movement_BoardFerryNorth:
 	step_end
 
 SlateportCity_Harbor_EventScript_Sailor::
+	goto_if_set FLAG_BADGE07_GET, SlateportCity_Harbor_EventScript_SailorUsual
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_Harbor_EventScript_SailorSubmarineStolen
+SlateportCity_Harbor_EventScript_SailorUsual::
 	lock
 	faceplayer
 	goto_if_unset FLAG_SYS_GAME_CLEAR, SlateportCity_Harbor_EventScript_SailorNoAbnormalWeather
@@ -201,6 +204,10 @@ SlateportCity_Harbor_EventScript_Sailor::
 	goto_if_eq VAR_0x8004, 2, SlateportCity_Harbor_EventScript_SailorNoAbnormalWeather  @ Defeated both
 	msgbox SlateportCity_Harbor_Text_AbnormalWeather, MSGBOX_DEFAULT
 	release
+	end
+
+SlateportCity_Harbor_EventScript_SailorSubmarineStolen::
+	msgbox SlateportCity_Harbor_Text_SailorSubmarineStolen, MSGBOX_NPC
 	end
 
 SlateportCity_Harbor_EventScript_SailorNoAbnormalWeather::
@@ -213,7 +220,14 @@ SlateportCity_Harbor_EventScript_CountDefeatedLegendary::
 	return
 
 SlateportCity_Harbor_EventScript_FatMan::
+	goto_if_set FLAG_BADGE07_GET, SlateportCity_Harbor_EventScript_FatManUsual
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_Harbor_EventScript_FatManSubmarineStolen
+SlateportCity_Harbor_EventScript_FatManUsual::
 	msgbox SlateportCity_Harbor_Text_SubTooSmallForMe, MSGBOX_NPC
+	end
+
+SlateportCity_Harbor_EventScript_FatManSubmarineStolen::
+	msgbox SlateportCity_Harbor_Text_FatManSubmarineStolen, MSGBOX_NPC
 	end
 
 SlateportCity_Harbor_EventScript_CaptStern::
@@ -493,3 +507,15 @@ SlateportCity_Harbor_Text_StevenGoInvestigate:
 	.string "and investigate?\p"
 	.string "Meanwhile, I'll look for more\n"
 	.string "information about KYOGRE.$"
+
+SlateportCity_Harbor_Text_SailorSubmarineStolen:
+	.string "They took the submarine right in\n"
+	.string "front of us!\p"
+	.string "It all happened so fast that nobody\n"
+	.string "could stop them…$"
+
+SlateportCity_Harbor_Text_FatManSubmarineStolen:
+	.string "All those TEAM AQUA people squeezed\n"
+	.string "into that tiny sub…\p"
+	.string "And I never even got to see the\n"
+	.string "inside of it!$"

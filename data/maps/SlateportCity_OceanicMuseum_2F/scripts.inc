@@ -147,6 +147,9 @@ SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron2::
 	end
 
 SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3::
+	goto_if_set FLAG_BADGE07_GET, SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3Usual
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3SubmarineStolen
+SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3Usual::
 	lock
 	faceplayer
 	msgbox SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine, MSGBOX_DEFAULT
@@ -154,6 +157,10 @@ SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3::
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
 	release
+	end
+
+SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3SubmarineStolen::
+	msgbox SlateportCity_OceanicMuseum_2F_Text_MuseumPatron3SubmarineStolen, MSGBOX_NPC
 	end
 
 SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:
@@ -282,3 +289,7 @@ SlateportCity_OceanicMuseum_2F_Text_StevenOldRecords:
 SlateportCity_OceanicMuseum_2F_Text_RivalAskAround:
 	.string "{RIVAL}: I'll ask around too.\n"
 	.string "Don't fall behind, {PLAYER}!$"
+
+SlateportCity_OceanicMuseum_2F_Text_MuseumPatron3SubmarineStolen:
+	.string "The real submarine got stolen?\p"
+	.string "No fair! I wanted to go for a ride!$"

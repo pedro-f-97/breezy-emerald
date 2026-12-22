@@ -5,6 +5,7 @@ SlateportCity_SternsShipyard_1F_EventScript_Dock::
 	lockall
 	goto_if_set FLAG_SYS_GAME_CLEAR, SlateportCity_SternsShipyard_1F_EventScript_FerryReady
 	goto_if_set FLAG_BADGE07_GET, SlateportCity_SternsShipyard_1F_EventScript_BrineyJoined
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_SternsShipyard_1F_EventScript_DockSubmarineStolen
 	goto_if_set FLAG_DELIVERED_DEVON_GOODS, SlateportCity_SternsShipyard_1F_EventScript_NeedVeteran
 	goto_if_set FLAG_DOCK_REJECTED_DEVON_GOODS, SlateportCity_SternsShipyard_1F_EventScript_GoFindStern
 	msgbox SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails, MSGBOX_DEFAULT
@@ -29,6 +30,13 @@ SlateportCity_SternsShipyard_1F_EventScript_BrineyJoined::
 	applymovement LOCALID_DOCK, Common_Movement_FacePlayer
 	waitmovement 0
 	msgbox SlateportCity_SternsShipyard_1F_Text_BrineyJoinedUs, MSGBOX_DEFAULT
+	releaseall
+	end
+
+SlateportCity_SternsShipyard_1F_EventScript_DockSubmarineStolen::
+	applymovement LOCALID_DOCK, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox SlateportCity_SternsShipyard_1F_Text_DockSubmarineStolen, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -138,3 +146,9 @@ SlateportCity_SternsShipyard_1F_Text_GetSeasickEasily:
 	.string "I get seasick real easily.\n"
 	.string "So I get to help out here instead.$"
 
+SlateportCity_SternsShipyard_1F_Text_DockSubmarineStolen:
+	.string "DOCK: TEAM AQUA stole CAPT. STERN's\n"
+	.string "submarine?!\p"
+	.string "He was so proud of it…\p"
+	.string "I'd better keep a close eye on my\n"
+	.string "ferry, too!$"

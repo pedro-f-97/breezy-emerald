@@ -445,7 +445,8 @@ Psyducks.
   submarine leave. Inside, Captain Stern says that Team Aqua took it to its
   hideout on Route 108; Steven asks the player to investigate while he looks
   for more about Kyogre, and the entrance of the Aqua Hideout is no longer
-  blocked. Scott does not appear. The
+  blocked. Until the seventh Badge, Dock and people in the city, the Harbor and
+  the Museum talk about the theft. Scott does not appear. The
   market decoration stall sells nothing.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the

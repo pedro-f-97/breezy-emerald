@@ -376,17 +376,31 @@ SlateportCity_EventScript_FatMan::
 	end
 
 SlateportCity_EventScript_Man1::
+	goto_if_set FLAG_BADGE07_GET, SlateportCity_EventScript_Man1Usual
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_EventScript_Man1SubmarineStolen
+SlateportCity_EventScript_Man1Usual::
 	lock
 	faceplayer
 	msgbox SlateportCity_Text_EveryoneCallsHimCaptStern, MSGBOX_DEFAULT
 	release
 	end
 
+SlateportCity_EventScript_Man1SubmarineStolen::
+	msgbox SlateportCity_Text_Man1SubmarineStolen, MSGBOX_NPC
+	end
+
 SlateportCity_EventScript_Woman1::
+	goto_if_set FLAG_BADGE07_GET, SlateportCity_EventScript_Woman1Usual
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_EventScript_Woman1SubmarineStolen
+SlateportCity_EventScript_Woman1Usual::
 	lock
 	faceplayer
 	msgbox SlateportCity_Text_VisitedMuseumOften, MSGBOX_DEFAULT
 	release
+	end
+
+SlateportCity_EventScript_Woman1SubmarineStolen::
+	msgbox SlateportCity_Text_Woman1SubmarineStolen, MSGBOX_NPC
 	end
 
 SlateportCity_EventScript_BattleTentSign::
@@ -455,7 +469,14 @@ SlateportCity_EventScript_Woman2::
 	end
 
 SlateportCity_EventScript_Sailor1::
+	goto_if_set FLAG_BADGE07_GET, SlateportCity_EventScript_Sailor1Usual
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_EventScript_Sailor1SubmarineStolen
+SlateportCity_EventScript_Sailor1Usual::
 	msgbox SlateportCity_Text_SeaIsSoWet, MSGBOX_NPC
+	end
+
+SlateportCity_EventScript_Sailor1SubmarineStolen::
+	msgbox SlateportCity_Text_Sailor1SubmarineStolen, MSGBOX_NPC
 	end
 
 SlateportCity_EventScript_Sailor2::
@@ -931,3 +952,20 @@ SlateportCity_Text_StevenTooLate:
 	.string "We're too late.\p"
 	.string "Someone inside must have seen\n"
 	.string "what happened. Come on!$"
+
+SlateportCity_Text_Man1SubmarineStolen:
+	.string "Did you hear? Someone stole\n"
+	.string "CAPT. STERN's submarine!\p"
+	.string "Who would do that to our CAPTAIN?$"
+
+SlateportCity_Text_Woman1SubmarineStolen:
+	.string "Did you see that man in the blue\n"
+	.string "bandanna?\p"
+	.string "He came running up from the beach as\n"
+	.string "if he were late for something.$"
+
+SlateportCity_Text_Sailor1SubmarineStolen:
+	.string "A big shadow passed by under the\n"
+	.string "water not long ago.\p"
+	.string "It turned south, toward ROUTE 109…\n"
+	.string "Was that really a POKéMON?$"
