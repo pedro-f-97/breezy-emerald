@@ -76,7 +76,7 @@ struct SearchMenuItem
 };
 
 // this file's functions
-// Breezy Emerald: the list (and search results) in the DexNav style
+// Breezy Emerald: every Pokédex screen in the DexNav style
 #define BREEZY_POKEDEX_LIST TRUE
 
 static void CB2_Pokedex(void);
@@ -2094,28 +2094,33 @@ static void BreezyDexDrawPokeBall(u32 x, u32 y)
     }
 }
 
-static void BreezyDexDrawTypeBadge(u32 windowId, enum Type type)
+// 58x12 rectangle with the type's symbol and name
+static void BreezyDexDrawBadge(u32 windowId, u32 x, u32 y, enum Type type, u32 colorIndex)
 {
     static const u8 sColor[] = {0, 1, 2};
     const struct BreezyTypeBadge *badge = &sBreezyTypeBadges[type];
-    u32 palette = sBreezyDexWindows[windowId].paletteNum;
     u32 i, j;
-    u16 colors[4] = {RGB_BLACK, RGB_WHITE, RGB(8, 8, 8), badge->color};
 
-    LoadPalette(colors, BG_PLTT_ID(palette), sizeof(colors));
-    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
-    // 58x12 rectangle with cut corners
-    FillWindowPixelRect(windowId, PIXEL_FILL(3), 4, 2, 56, 12);
-    FillWindowPixelRect(windowId, PIXEL_FILL(3), 3, 3, 58, 10);
+    FillWindowPixelRect(windowId, PIXEL_FILL(colorIndex), x + 1, y, 56, 12);
+    FillWindowPixelRect(windowId, PIXEL_FILL(colorIndex), x, y + 1, 58, 10);
     for (i = 0; i < 9; i++)
     {
         for (j = 0; j < 9; j++)
         {
             if (badge->symbol[i] & (1 << j))
-                FillWindowPixelRect(windowId, PIXEL_FILL(1), 6 + j, 3 + i, 1, 1);
+                FillWindowPixelRect(windowId, PIXEL_FILL(1), x + 3 + j, y + 1 + i, 1, 1);
         }
     }
-    BreezyDexPrint(windowId, 18, 0, sColor, gTypesInfo[type].name);
+    BreezyDexPrint(windowId, x + 15, y - 2, sColor, gTypesInfo[type].name);
+}
+
+static void BreezyDexDrawTypeBadge(u32 windowId, enum Type type)
+{
+    u16 colors[4] = {RGB_BLACK, RGB_WHITE, RGB(8, 8, 8), sBreezyTypeBadges[type].color};
+
+    LoadPalette(colors, BG_PLTT_ID(sBreezyDexWindows[windowId].paletteNum), sizeof(colors));
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+    BreezyDexDrawBadge(windowId, 3, 2, type, 3);
     PutWindowTilemap(windowId);
     CopyWindowToVram(windowId, COPYWIN_FULL);
 }
@@ -2442,6 +2447,101 @@ static void BreezyDexOpenMenu(u8 taskId)
 
 #undef tMenuPos
 
+static const u32 sBreezyPagesTiles[] = INCGFX_U32("graphics/pokedex/breezy_pages_tiles.png", ".4bpp.smol");
+static const u32 sBreezyTabsTilemap[] = INCGFX_U32("graphics/pokedex/breezy_tabs.bin", ".smolTM");
+static const u32 sBreezyInfoTilemap[] = INCGFX_U32("graphics/pokedex/breezy_info.bin", ".smolTM");
+static const u32 sBreezyCryTilemap[] = INCGFX_U32("graphics/pokedex/breezy_cry.bin", ".smolTM");
+static const u32 sBreezySizeTilemap[] = INCGFX_U32("graphics/pokedex/breezy_size.bin", ".smolTM");
+static const u32 sBreezySearchTiles[] = INCGFX_U32("graphics/pokedex/breezy_search_tiles.png", ".4bpp.smol");
+static const u16 sBreezySearchNationalTilemap[] = INCBIN_U16("graphics/pokedex/breezy_search_national.bin");
+static const u16 sBreezySearchHoennTilemap[] = INCBIN_U16("graphics/pokedex/breezy_search_hoenn.bin");
+static const u16 sBreezySearchPanelTilemap[] = INCBIN_U16("graphics/pokedex/breezy_search_panel.bin");
+
+// Text of the entry, cry and size screens: 15 = dark text, 3 = its shadow
+static const u16 sBreezyPageTextPal[16] =
+{
+    [1] = RGB(31, 31, 31), [2] = RGB(11, 12, 12), [3] = RGB(23, 23, 23),
+    [4] = RGB(10, 10, 10), [15] = RGB(10, 10, 10),
+};
+
+static void BreezyDexLoadPageBg(const u32 *tilemap)
+{
+    DecompressAndLoadBgGfxUsingHeap(3, sBreezyPagesTiles, 0, 0, 0);
+    CopyToBgTilemapBuffer(3, tilemap, 0, 0);
+}
+
+static void BreezyDexLoadPagePalettes(void)
+{
+    u16 grey = RGB(11, 12, 12);
+
+    LoadPalette(sBreezyDexPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+    LoadPalette(sBreezyDexPal, BG_PLTT_ID(2), PLTT_SIZE_4BPP);      // active tab (green)
+    LoadPalette(sBreezyDexPal, BG_PLTT_ID(4), PLTT_SIZE_4BPP);      // other tabs
+    LoadPalette(&grey, BG_PLTT_ID(4) + 13, sizeof(grey));
+    LoadPalette(sBreezyDexPal, BG_PLTT_ID(5), PLTT_SIZE_4BPP);      // cry screen's A button
+    LoadPalette(sBreezyPageTextPal, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+}
+
+// Tabs: 0 = INFO, 1 = AREA, 2 = CRY, 3 = SIZE
+static void BreezyDexHighlightTab(u32 tab)
+{
+    u32 x, y;
+    u16 *tilemap = GetBgTilemapBuffer(1);
+
+    for (y = 0; y < 2; y++)
+    {
+        for (x = 0; x < 30; x++)
+        {
+            u32 palette = (x >= 1 + tab * 6 && x <= 5 + tab * 6) ? 2 : 4;
+            tilemap[y * 32 + x] = (tilemap[y * 32 + x] & 0x0FFF) | (palette << 12);
+        }
+    }
+    CopyBgTilemapBufferToVram(1);
+}
+
+// Search menu. Palette 0 = selected, 1 = not selected, 3 = disabled
+static void BreezyDexLoadSearchGfx(void)
+{
+    // field, frame and pill colours of each of those palettes
+    static const u16 sColors[][3] =
+    {
+        {RGB(23, 26, 30), RGB(9, 18, 23),  RGB(14, 22, 9)},
+        {RGB(28, 28, 28), RGB(25, 25, 25), RGB(11, 12, 12)},
+        {RGB(25, 25, 25), RGB(23, 23, 23), RGB(18, 18, 19)},
+    };
+    static const u8 sPalettes[] = {0, 1, 3};
+    static const u16 sShadow = RGB(23, 23, 23);
+    static const u16 sDark = RGB(10, 10, 10);
+    u32 i;
+
+    DecompressAndLoadBgGfxUsingHeap(3, sBreezySearchTiles, 0, 0, 0);
+    CopyToBgTilemapBuffer(3, IsNationalPokedexEnabled() ? sBreezySearchNationalTilemap : sBreezySearchHoennTilemap, BG_SCREEN_SIZE, 0);
+    for (i = 0; i < ARRAY_COUNT(sPalettes); i++)
+    {
+        u32 palette = BG_PLTT_ID(sPalettes[i]);
+
+        LoadPalette(sBreezyDexPal, palette, PLTT_SIZE_4BPP);
+        LoadPalette(&sColors[i][0], palette + 10, sizeof(u16));
+        LoadPalette(&sColors[i][1], palette + 12, sizeof(u16));
+        LoadPalette(&sColors[i][2], palette + 14, sizeof(u16));
+        LoadPalette(&sShadow, palette + 2, sizeof(u16));
+        LoadPalette(&sDark, palette + 15, sizeof(u16));
+    }
+}
+
+// The box with the options of a search parameter, at the top right
+static void BreezyDexDrawSearchPanel(bool32 erase)
+{
+    u32 y;
+    u16 *tilemap = GetBgTilemapBuffer(3);
+    const u16 *source = sBreezySearchPanelTilemap;
+
+    if (erase)
+        source = IsNationalPokedexEnabled() ? sBreezySearchNationalTilemap : sBreezySearchHoennTilemap;
+    for (y = 0; y < 14; y++)
+        CpuCopy16(&source[y * 32 + 17], &tilemap[y * 32 + 17], 13 * sizeof(u16));
+}
+
 // For loading main pokedex page or Pokédex search results
 static bool8 LoadPokedexListPage(u8 page)
 {
@@ -2552,6 +2652,8 @@ void LoadPokedexBgPalette(bool8 isSearchResults)
     else
         LoadPalette(gPokedexBgNational_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(6 * 16 - 1));
     LoadPalette(GetOverworldTextboxPalettePtr(), BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+    if (BREEZY_POKEDEX_LIST)
+        BreezyDexLoadPagePalettes();
 }
 
 static void FreeWindowAndBgBuffers(void)
@@ -3700,6 +3802,8 @@ static u8 LoadInfoScreen(struct PokedexListItem *item, u8 monSpriteId)
     SetBgTilemapBuffer(0, AllocZeroed(BG_SCREEN_SIZE));
     if (!TryInitWindows_HGSS())
         InitWindows(sInfoScreen_WindowTemplates);
+    if (BREEZY_POKEDEX_LIST)
+        SetWindowAttribute(WIN_INFO, WINDOW_PALETTE_NUM, 15);
     DeactivateAllTextPrinters();
 
     return taskId;
@@ -3749,13 +3853,20 @@ void Task_LoadInfoScreen(u8 taskId)
         }
         break;
     case 1:
-        DecompressAndLoadBgGfxUsingHeap(3, gPokedexMenu_Gfx, 0x2000, 0, 0);
-        CopyToBgTilemapBuffer(3, gPokedexInfoScreen_Tilemap, 0, 0);
         FillWindowPixelBuffer(WIN_INFO, PIXEL_FILL(0));
         PutWindowTilemap(WIN_INFO);
-        PutWindowTilemap(WIN_FOOTPRINT);
-        DrawFootprint(WIN_FOOTPRINT, NationalPokedexNumToSpeciesForm(sPokedexListItem->dexNum));
-        CopyWindowToVram(WIN_FOOTPRINT, COPYWIN_GFX);
+        if (BREEZY_POKEDEX_LIST)
+        {
+            BreezyDexLoadPageBg(sBreezyInfoTilemap);
+        }
+        else
+        {
+            DecompressAndLoadBgGfxUsingHeap(3, gPokedexMenu_Gfx, 0x2000, 0, 0);
+            CopyToBgTilemapBuffer(3, gPokedexInfoScreen_Tilemap, 0, 0);
+            PutWindowTilemap(WIN_FOOTPRINT);
+            DrawFootprint(WIN_FOOTPRINT, NationalPokedexNumToSpeciesForm(sPokedexListItem->dexNum));
+            CopyWindowToVram(WIN_FOOTPRINT, COPYWIN_GFX);
+        }
         gMain.state++;
         break;
     case 2:
@@ -3873,6 +3984,20 @@ void Task_HandleInfoScreenInput(u8 taskId)
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
         gTasks[taskId].func = Task_ExitInfoScreen;
         PlaySE(SE_PC_OFF);
+        return;
+    }
+
+    // Breezy Emerald: the entry page is the INFO tab; right goes to AREA
+    if (BREEZY_POKEDEX_LIST)
+    {
+        if (JOY_NEW(DPAD_RIGHT)
+         || (JOY_NEW(R_BUTTON) && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_LR))
+        {
+            BeginNormalPaletteFade(PALETTES_ALL & ~(0x14), 0, 0, 16, RGB_BLACK);
+            sPokedexView->screenSwitchState = 1;
+            gTasks[taskId].func = Task_SwitchScreensFromInfoScreen;
+            PlaySE(SE_DEX_PAGE);
+        }
         return;
     }
 
@@ -4085,8 +4210,15 @@ void Task_LoadCryScreen(u8 taskId)
         }
         break;
     case 1:
-        DecompressAndLoadBgGfxUsingHeap(3, &gPokedexMenu_Gfx, 0x2000, 0, 0);
-        CopyToBgTilemapBuffer(3, &gPokedexCryScreen_Tilemap, 0, 0);
+        if (BREEZY_POKEDEX_LIST)
+        {
+            BreezyDexLoadPageBg(sBreezyCryTilemap);
+        }
+        else
+        {
+            DecompressAndLoadBgGfxUsingHeap(3, &gPokedexMenu_Gfx, 0x2000, 0, 0);
+            CopyToBgTilemapBuffer(3, &gPokedexCryScreen_Tilemap, 0, 0);
+        }
         FillWindowPixelBuffer(WIN_INFO, PIXEL_FILL(0));
         PutWindowTilemap(WIN_INFO);
         PutWindowTilemap(WIN_VU_METER);
@@ -4289,8 +4421,15 @@ void Task_LoadSizeScreen(u8 taskId)
         }
         break;
     case 1:
-        DecompressAndLoadBgGfxUsingHeap(3, gPokedexMenu_Gfx, 0x2000, 0, 0);
-        CopyToBgTilemapBuffer(3, gPokedexSizeScreen_Tilemap, 0, 0);
+        if (BREEZY_POKEDEX_LIST)
+        {
+            BreezyDexLoadPageBg(sBreezySizeTilemap);
+        }
+        else
+        {
+            DecompressAndLoadBgGfxUsingHeap(3, gPokedexMenu_Gfx, 0x2000, 0, 0);
+            CopyToBgTilemapBuffer(3, gPokedexSizeScreen_Tilemap, 0, 0);
+        }
         FillWindowPixelBuffer(WIN_INFO, PIXEL_FILL(0));
         PutWindowTilemap(WIN_INFO);
         gMain.state++;
@@ -4307,7 +4446,10 @@ void Task_LoadSizeScreen(u8 taskId)
 
             StringCopy(string, gText_SizeComparedTo);
             StringAppend(string, gSaveBlock2Ptr->playerName);
-            PrintInfoScreenText(string, GetStringCenterAlignXOffset(FONT_NORMAL, string, DISPLAY_WIDTH), 121);
+            if (BREEZY_POKEDEX_LIST)
+                BreezyDexPrint(WIN_INFO, GetStringCenterAlignXOffset(FONT_SMALL, string, DISPLAY_WIDTH), 120, sBreezyDexWhite, string);
+            else
+                PrintInfoScreenText(string, GetStringCenterAlignXOffset(FONT_NORMAL, string, DISPLAY_WIDTH), 121);
             gMain.state++;
         }
         break;
@@ -4415,12 +4557,18 @@ static void Task_SwitchScreensFromSizeScreen(u8 taskId)
 
 static void LoadScreenSelectBarMain(u16 unused)
 {
-    CopyToBgTilemapBuffer(1, gPokedexScreenSelectBarMain_Tilemap, 0, 0);
+    if (BREEZY_POKEDEX_LIST)
+        CopyToBgTilemapBuffer(1, sBreezyTabsTilemap, 0, 0);
+    else
+        CopyToBgTilemapBuffer(1, gPokedexScreenSelectBarMain_Tilemap, 0, 0);
 }
 
 static void LoadScreenSelectBarSubmenu(u16 unused)
 {
-    CopyToBgTilemapBuffer(1, gPokedexScreenSelectBarSubmenu_Tilemap, 0, 0);
+    if (BREEZY_POKEDEX_LIST)
+        CopyToBgTilemapBuffer(1, sBreezyTabsTilemap, 0, 0);
+    else
+        CopyToBgTilemapBuffer(1, gPokedexScreenSelectBarSubmenu_Tilemap, 0, 0);
 }
 
 static void HighlightScreenSelectBarItem(u8 selectedScreen, u16 unused)
@@ -4428,6 +4576,12 @@ static void HighlightScreenSelectBarItem(u8 selectedScreen, u16 unused)
     u8 i;
     u8 j;
     u16 *ptr = GetBgTilemapBuffer(1);
+
+    if (BREEZY_POKEDEX_LIST)
+    {
+        BreezyDexHighlightTab(0);
+        return;
+    }
 
     for (i = 0; i < SCREEN_COUNT; i++)
     {
@@ -4455,6 +4609,12 @@ static void HighlightSubmenuScreenSelectBarItem(u8 a, u16 b)
     u8 i;
     u8 j;
     u16 *ptr = GetBgTilemapBuffer(1);
+
+    if (BREEZY_POKEDEX_LIST)
+    {
+        BreezyDexHighlightTab(a + 1);
+        return;
+    }
 
     for (i = 0; i < 4; i++)
     {
@@ -4545,13 +4705,22 @@ static void Task_DisplayCaughtMonDexPage(u8 taskId)
         }
         break;
     case 1:
-        DecompressAndLoadBgGfxUsingHeap(3, gPokedexMenu_Gfx, 0x2000, 0, 0);
-        CopyToBgTilemapBuffer(3, gPokedexInfoScreen_Tilemap, 0, 0);
+        if (BREEZY_POKEDEX_LIST)
+            SetWindowAttribute(WIN_INFO, WINDOW_PALETTE_NUM, 15);
         FillWindowPixelBuffer(WIN_INFO, PIXEL_FILL(0));
         PutWindowTilemap(WIN_INFO);
-        PutWindowTilemap(WIN_FOOTPRINT);
-        DrawFootprint(WIN_FOOTPRINT, species);
-        CopyWindowToVram(WIN_FOOTPRINT, COPYWIN_GFX);
+        if (BREEZY_POKEDEX_LIST)
+        {
+            BreezyDexLoadPageBg(sBreezyInfoTilemap);
+        }
+        else
+        {
+            DecompressAndLoadBgGfxUsingHeap(3, gPokedexMenu_Gfx, 0x2000, 0, 0);
+            CopyToBgTilemapBuffer(3, gPokedexInfoScreen_Tilemap, 0, 0);
+            PutWindowTilemap(WIN_FOOTPRINT);
+            DrawFootprint(WIN_FOOTPRINT, species);
+            CopyWindowToVram(WIN_FOOTPRINT, COPYWIN_GFX);
+        }
         ResetPaletteFade();
         LoadPokedexBgPalette(FALSE);
         gTasks[taskId].tState++;
@@ -4670,6 +4839,65 @@ static void SpriteCB_SlideCaughtMonToCenter(struct Sprite *sprite)
 #undef tPersonalityLo
 #undef tPersonalityHi
 
+// Breezy Emerald: entry page (and the new entry page after a capture)
+static void BreezyDexPrintMonInfo(enum NationalDexOrder dexNum, u32 number, bool32 owned, bool32 newEntry)
+{
+    enum Species species = NationalPokedexNumToSpeciesForm(dexNum);
+    const u8 *description = sExpandedPlaceholder_PokedexDescription;
+    u8 category[0x30];
+    u8 *str, *heightString, *weightString;
+
+    if (newEntry)
+        BreezyDexPrint(WIN_INFO, GetStringCenterAlignXOffset(FONT_SMALL, sText_PokedexRegistration, DISPLAY_WIDTH), 0, sBreezyDexWhite, sText_PokedexRegistration);
+
+    str = ConvertIntToDecimalStringN(gStringVar4, number, STR_CONV_MODE_LEADING_ZEROS, number >= 1000 ? 4 : 3);
+    str = StringCopy(str, sText_BreezyDexSeparator);
+    StringCopy(str, species ? GetSpeciesName(species) : sText_TenDashes2);
+    BreezyDexPrint(WIN_INFO, 100, 16, sBreezyDexWhite, gStringVar4);
+
+    if (owned)
+        CopyMonCategoryText(species, category);
+    else
+        StringCopy(category, gText_5MarksPokemon);
+    BreezyDexPrint(WIN_INFO, 100, 29, sBreezyDexDark, category);
+
+    if (owned)
+    {
+        heightString = ConvertMonHeightToString(GetSpeciesHeight(species));
+        weightString = ConvertMonWeightToString(GetSpeciesWeight(species));
+        description = GetSpeciesPokedexDescription(species);
+    }
+    else
+    {
+        heightString = GetUnknownMonHeightString();
+        weightString = GetUnknownMonWeightString();
+    }
+    BreezyDexPrint(WIN_INFO, 100, 42, sBreezyDexDark, sText_HTHeight);
+    BreezyDexPrint(WIN_INFO, 114, 42, sBreezyDexDark, heightString);
+    BreezyDexPrint(WIN_INFO, 162, 42, sBreezyDexDark, sText_WTWeight);
+    BreezyDexPrint(WIN_INFO, 178, 42, sBreezyDexDark, weightString);
+    Free(heightString);
+    Free(weightString);
+
+    BreezyDexPrint(WIN_INFO, 100, 57, sBreezyDexWhite, COMPOUND_STRING("TYPE"));
+    if (owned)
+    {
+        u32 i;
+        u32 count = GetSpeciesType(species, 0) == GetSpeciesType(species, 1) ? 1 : 2;
+
+        for (i = 0; i < count; i++)
+        {
+            enum Type type = GetSpeciesType(species, i);
+
+            LoadPalette(&sBreezyTypeBadges[type].color, BG_PLTT_ID(15) + 10 + i, sizeof(u16));
+            BreezyDexDrawBadge(WIN_INFO, 101 + i * 64, 76, type, 10 + i);
+        }
+    }
+
+    BreezyDexPrint(WIN_INFO, 16, 95, sBreezyDexWhite, COMPOUND_STRING("POKéDEX ENTRY"));
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 12, 108, 0, 0, sBreezyDexDark, TEXT_SKIP_DRAW, description);
+}
+
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
 static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
 {
@@ -4681,12 +4909,18 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
     const u8 *description;
     u8 digitCount = (NATIONAL_DEX_COUNT > 999 && IsNationalPokedexEnabled()) ? 4 : 3;
 
-    if (newEntry)
+    if (newEntry && !BREEZY_POKEDEX_LIST)
         PrintInfoScreenText(sText_PokedexRegistration, GetStringCenterAlignXOffset(FONT_NORMAL, sText_PokedexRegistration, DISPLAY_WIDTH), 0);
     if (value == 0)
         value = NationalToRegionalOrder(num);
     else
         value = num;
+
+    if (BREEZY_POKEDEX_LIST)
+    {
+        BreezyDexPrintMonInfo(num, value, owned, newEntry);
+        return;
+    }
 
     ConvertIntToDecimalStringN(StringCopy(str, gText_NumberClear01), value, STR_CONV_MODE_LEADING_ZEROS, digitCount);
     PrintInfoScreenText(str, 0x60, 0x19);
@@ -5599,13 +5833,20 @@ static void Task_LoadSearchMenu(u8 taskId)
             InitWindows(sSearchMenu_WindowTemplate);
             DeactivateAllTextPrinters();
             PutWindowTilemap(0);
-            DecompressAndLoadBgGfxUsingHeap(3, gPokedexSearchMenu_Gfx, 0x2000, 0, 0);
-
-            if (!IsNationalPokedexEnabled())
-                CopyToBgTilemapBuffer(3, gPokedexSearchMenuHoenn_Tilemap, 0, 0);
+            if (BREEZY_POKEDEX_LIST)
+            {
+                BreezyDexLoadSearchGfx();
+            }
             else
-                CopyToBgTilemapBuffer(3, gPokedexSearchMenuNational_Tilemap, 0, 0);
-            LoadPalette(gPokedexSearchMenu_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(4 * 16 - 1));
+            {
+                DecompressAndLoadBgGfxUsingHeap(3, gPokedexSearchMenu_Gfx, 0x2000, 0, 0);
+
+                if (!IsNationalPokedexEnabled())
+                    CopyToBgTilemapBuffer(3, gPokedexSearchMenuHoenn_Tilemap, 0, 0);
+                else
+                    CopyToBgTilemapBuffer(3, gPokedexSearchMenuNational_Tilemap, 0, 0);
+                LoadPalette(gPokedexSearchMenu_Pal + 1, BG_PLTT_ID(0) + 1, PLTT_SIZEOF(4 * 16 - 1));
+            }
             gMain.state = 1;
         }
         break;
@@ -6192,6 +6433,12 @@ static void DrawOrEraseSearchParameterBox(bool8 erase)
     u16 i;
     u16 j;
     u16 *ptr = GetBgTilemapBuffer(3);
+
+    if (BREEZY_POKEDEX_LIST)
+    {
+        BreezyDexDrawSearchPanel(erase);
+        return;
+    }
 
     if (!erase)
     {
