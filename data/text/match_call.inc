@@ -2773,12 +2773,12 @@ MatchCall_Text_Norman_PostRematch::
 
 MatchCall_Text_Steven1::
 	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
-	.string "Have you been to MAUVILLE\n"
-	.string "already?\p"
-	.string "You should visit the BIKE SHOP\n"
-	.string "and get a MACH BIKE.\p"
-	.string "Then, try exploring the GRANITE\n"
-	.string "CAVE thoroughly.\p"
+	.string "Did you pick up that fossil in\n"
+	.string "METEOR FALLS?\p"
+	.string "DEVON in RUSTBORO can bring it\n"
+	.string "back to life.\p"
+	.string "Quiet caves often hide rare stones,\n"
+	.string "so look closely wherever you go.\p"
 	.string "You may make a new discovery\n"
 	.string "there.$"
 
