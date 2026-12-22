@@ -194,7 +194,8 @@ Psyducks.
 - Scott's Battle Dome challenge: after the rival, Scott and Tucker block the
   south exit. Three battles against Tucker; before each, the player sees his
   two Pokémon and picks one or two. A loss heals the party without a
-  whiteout; won rounds are kept. Reward: PP Up and HP Up.
+  whiteout; won rounds are kept. Reward: PP Up and HP Up, and Scott registers
+  in the Match Call.
 - Scott's Battle Palace challenge: after Norman's Gym, Scott and Spenser
   block the north exit to Route 115. One battle against Spenser with three
   chosen Pokémon, Battle Palace style (moves picked by Nature). A loss heals

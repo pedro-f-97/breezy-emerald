@@ -1135,6 +1135,15 @@ RustboroCity_EventScript_ScottChallengeReward::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	giveitem ITEM_HP_UP
 	goto_if_eq VAR_RESULT, FALSE, RustboroCity_Challenge_EventScript_BagFullTakeBack
+	msgbox RustboroCity_Text_ScottLetsRegister, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox RustboroCity_Text_RegisteredScott, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
+	delay 30
+	setflag FLAG_ENABLE_SCOTT_MATCH_CALL
 	msgbox RustboroCity_Text_ScottChallengeFarewell, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
@@ -1694,6 +1703,16 @@ RustboroCity_Text_ScottWonChallenge:
 	.string "SCOTT: Fantastic! I had a good\n"
 	.string "feeling about you.\p"
 	.string "Here's your prize, as promised!$"
+
+RustboroCity_Text_ScottLetsRegister:
+	.string "SCOTT: I'd like to hear how you\n"
+	.string "are getting along.\p"
+	.string "So, let's register each other in our\n"
+	.string "POKéNAVS.\p"
+	.string "… … … … … …$"
+
+RustboroCity_Text_RegisteredScott:
+	.string "Registered SCOTT in the POKéNAV.$"
 
 RustboroCity_Text_ScottChallengeFarewell:
 	.string "SCOTT: Being faster than your foe is\n"
