@@ -20,6 +20,10 @@ SlateportCity_OceanicMuseum_1F_EventScript_PayEntranceFeeRight::
 	end
 
 SlateportCity_OceanicMuseum_1F_EventScript_PayEntranceFee::
+	goto_if_set FLAG_DELIVERED_DEVON_GOODS, SlateportCity_OceanicMuseum_1F_EventScript_AskEntranceFee
+	checkitem ITEM_DEVON_PARTS
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_OceanicMuseum_1F_EventScript_DeliverDevonParts
+SlateportCity_OceanicMuseum_1F_EventScript_AskEntranceFee::
 	showmoneybox 0, 0
 	msgbox SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, SlateportCity_OceanicMuseum_1F_EventScript_CheckMoneyForFee
@@ -43,7 +47,6 @@ SlateportCity_OceanicMuseum_1F_EventScript_CheckMoneyForFee::
 	end
 
 SlateportCity_OceanicMuseum_1F_EventScript_NotEnoughMoney::
-	goto_if_unset FLAG_DELIVERED_DEVON_GOODS, SlateportCity_OceanicMuseum_1F_EventScript_AllowEntranceAnyway
 	msgbox SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney, MSGBOX_DEFAULT
 	closemessage
 	hidemoneybox
@@ -52,12 +55,79 @@ SlateportCity_OceanicMuseum_1F_EventScript_NotEnoughMoney::
 	releaseall
 	end
 
-SlateportCity_OceanicMuseum_1F_EventScript_AllowEntranceAnyway::
-	msgbox SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup, MSGBOX_DEFAULT
+@ Breezy Emerald: the Devon parts are handed to Capt. Stern at the entrance, with
+@ no fee. He comes over from the stairs and leaves by the front door.
+SlateportCity_OceanicMuseum_1F_EventScript_DeliverDevonParts::
+	msgbox SlateportCity_OceanicMuseum_1F_Text_DeliveryForStern, MSGBOX_DEFAULT
+	closemessage
+	addobject LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN
+	applymovement LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN, SlateportCity_OceanicMuseum_1F_Movement_SternApproach
+	waitmovement 0
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 10, SlateportCity_OceanicMuseum_1F_EventScript_SternStepRight
+	applymovement LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox SlateportCity_OceanicMuseum_1F_Text_ThankYouForTheParts, MSGBOX_DEFAULT
+	setvar VAR_0x8004, ITEM_DEVON_PARTS
+	call Common_EventScript_PlayerHandedOverTheItem
+	msgbox SlateportCity_OceanicMuseum_1F_Text_SternIveGotToGo, MSGBOX_DEFAULT
+	closemessage
+	@ The corridor is two tiles wide: he leaves through the column beside the player.
+	call_if_eq VAR_TEMP_0, 9, SlateportCity_OceanicMuseum_1F_EventScript_SternExitRight
+	call_if_eq VAR_TEMP_0, 10, SlateportCity_OceanicMuseum_1F_EventScript_SternExitLeft
+	playse SE_EXIT
+	removeobject LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN
+	setflag FLAG_DELIVERED_DEVON_GOODS
+	clearflag FLAG_HIDE_ROUTE_116_DEVON_EMPLOYEE
+	setflag FLAG_HIDE_RUSTBORO_CITY_DEVON_CORP_3F_EMPLOYEE
 	setvar VAR_SLATEPORT_MUSEUM_1F_STATE, 1
-	hidemoneybox
 	releaseall
 	end
+
+SlateportCity_OceanicMuseum_1F_EventScript_SternStepRight::
+	applymovement LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN, SlateportCity_OceanicMuseum_1F_Movement_SternStepRight
+	waitmovement 0
+	return
+
+SlateportCity_OceanicMuseum_1F_EventScript_SternExitRight::
+	applymovement LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN, SlateportCity_OceanicMuseum_1F_Movement_SternExitRight
+	waitmovement 0
+	return
+
+SlateportCity_OceanicMuseum_1F_EventScript_SternExitLeft::
+	applymovement LOCALID_OCEANIC_MUSEUM_1F_CAPT_STERN, SlateportCity_OceanicMuseum_1F_Movement_SternExitLeft
+	waitmovement 0
+	return
+
+SlateportCity_OceanicMuseum_1F_Movement_SternApproach:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	step_end
+
+SlateportCity_OceanicMuseum_1F_Movement_SternStepRight:
+	walk_up
+	walk_right
+	walk_down
+	step_end
+
+SlateportCity_OceanicMuseum_1F_Movement_SternExitRight:
+	walk_right
+	walk_down
+	walk_down
+	step_end
+
+SlateportCity_OceanicMuseum_1F_Movement_SternExitLeft:
+	walk_left
+	walk_down
+	walk_down
+	step_end
 
 SlateportCity_OceanicMuseum_1F_Movement_PushPlayerBackFromCounter:
 	walk_down
@@ -127,11 +197,25 @@ SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
 	.string "Oh? I'm sorry, but you don't seem to\n"
 	.string "have enough money.$"
 
-SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-	.string "Oh? You're here with a delivery for\n"
-	.string "CAPT. STERN?\p"
-	.string "Then you don't have to pay.\n"
-	.string "Please go right in.$"
+SlateportCity_OceanicMuseum_1F_Text_DeliveryForStern:
+	.string "Welcome to the OCEANIC MUSEUM.\p"
+	.string "Oh, is that a delivery from DEVON?\p"
+	.string "CAPT. STERN! There's someone here\n"
+	.string "with your parts!$"
+
+SlateportCity_OceanicMuseum_1F_Text_ThankYouForTheParts:
+	.string "CAPT. STERN: Did I hear my name?\p"
+	.string "Ah! Those must be the parts I ordered\n"
+	.string "from MR. STONE of DEVON.\p"
+	.string "Thank you! That's great!\n"
+	.string "We can prepare for our expedition now.$"
+
+SlateportCity_OceanicMuseum_1F_Text_SternIveGotToGo:
+	.string "CAPT. STERN: Whoops!\n"
+	.string "There's no time to lose!\p"
+	.string "We have to set out on our ocean-floor\n"
+	.string "expedition really soon.\p"
+	.string "Thanks again, and enjoy the MUSEUM!$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
 	.string "I want to learn about the sea and\n"

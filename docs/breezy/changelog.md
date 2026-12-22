@@ -81,7 +81,7 @@ a new one. Details live in the other documents; history lives in git.
   rival and gives HM02 Fly, the way south is blocked until Winona is beaten,
   and Team Aqua no longer takes over the Weather Institute.
 - Slateport City has no Team Aqua events and no Scott; the Devon parts are
-  delivered to Captain Stern without a fight.
+  delivered to Captain Stern at the Museum entrance, without a fight.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there

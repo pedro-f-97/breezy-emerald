@@ -433,8 +433,9 @@ Psyducks.
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.
 - **Slateport City**: there is no Team Aqua queue outside the Oceanic Museum or
-  Team Aqua inside it, and Captain Stern takes the Devon parts without a
-  battle. Scott does not appear. TM46 Thief is not available for now. The
+  Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:
+  Captain Stern comes to the entrance, takes them without a battle and leaves,
+  with no healing. Scott does not appear. TM46 Thief is not available for now. The
   market decoration stall sells nothing.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
