@@ -423,7 +423,8 @@ Psyducks.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
   of a tent). The road south of Mauville City is closed for a bicycle race
   until Groudon awakens in the Magma Hideout; the guard, the cyclists and the
-  barriers then disappear.
+  barriers then disappear. Team Aqua no longer blocks the path to Slateport
+  City.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.
