@@ -68,6 +68,7 @@ Apply these to each area below; the area lists only what is specific to it.
 ## Story and areas, in game order
 
 - [ ] **Route 103 Youngster** (new game) — walking north from Oldale always starts his battle before the rival; after a loss the battle can be retried; after a win he stays and does not battle again.
+- [ ] **Petalburg Birch call** (new game) — on entering Petalburg City for the first time the PokéNav rings, Birch speaks and is registered once; the Wally battle that follows is unchanged; Route 110 has no Birch scene.
 - [ ] **Petalburg Miltank trade** — the man trades a Tauros for a Miltank (MOOMOO, Moomoo Milk) once, refusing wrong offers.
 - [ ] **Petalburg Woods Cut path** — coming from Rustboro through the Cut trees, the Aroma Lady and then the Cooltrainer each spot the player and cannot be walked around, both before the Deep Woods Grunt.
 - [ ] **Petalburg Woods honey tree** — without Honey the tree only shows a message; with Honey a yes/no prompt spends one and starts a wild battle from the tree's table, with Teddiursa and Munchlax rare; Burmy appears only there and no longer in the grass; the grass matches the viewer. The Aroma Lady next to the tree explains honey trees and gives 3 Honey once; later visits only repeat the explanation; with a full Bag she gives nothing and can be asked again.

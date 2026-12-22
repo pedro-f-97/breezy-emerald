@@ -43,8 +43,25 @@ PetalburgCity_EventScript_SetGymDoorsUnlocked::
 	return
 
 PetalburgCity_OnFrame:
+	map_script_2 VAR_REGISTER_BIRCH_STATE, 0, PetalburgCity_EventScript_BirchCall
 	map_script_2 VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_EventScript_WalkToWallyHouse
 	.2byte 0
+
+@ Breezy Emerald: Prof. Birch calls on the first arrival and is registered
+PetalburgCity_EventScript_BirchCall::
+	lockall
+	pokenavcall PetalburgCity_Text_BirchPokenavCall
+	waitmessage
+	delay 30
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox MatchCall_Text_RegisteredBirch, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
+	delay 30
+	setflag FLAG_ENABLE_PROF_BIRCH_MATCH_CALL
+	setvar VAR_REGISTER_BIRCH_STATE, 2
+	releaseall
+	end
 
 PetalburgCity_EventScript_WalkToWallyHouse::
 	lockall
@@ -692,3 +709,18 @@ PetalburgCity_Text_RancherHerdIsHappy:
 	.string "My herd is doing great since you\n"
 	.string "brought me that TAUROS.\p"
 	.string "Thanks again, kid!$"
+
+PetalburgCity_Text_BirchPokenavCall:
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "PROF. BIRCH: Hello, {PLAYER}{KUN}!\p"
+	.string "{RIVAL} told me that you won\n"
+	.string "your very first battle.\p"
+	.string "That's quite something for\n"
+	.string "a new TRAINER!\p"
+	.string "Your mom gave me your number.\n"
+	.string "Let me register you, too.\p"
+	.string "That way, I can rate your POKéDEX\n"
+	.string "while you're out in the field.\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"

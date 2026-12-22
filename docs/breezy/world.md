@@ -126,6 +126,8 @@ Psyducks.
 - Wally waits at the west entrance on the first visit and challenges the
   player before he moves to Verdanturf; the west exit stays closed until he
   is beaten.
+- Prof. Birch calls on the first arrival and is registered in Match Call (no
+  longer on Route 110).
 - The Gym boy blocks the Gym until Norman returns (end of the Deep
   Petalburg Woods event).
 - The fisherman who gives the Fishing Rod stands by the west pond from the
