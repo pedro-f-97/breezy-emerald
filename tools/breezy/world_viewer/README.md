@@ -93,6 +93,8 @@ Republish all five files from `build/world_viewer/` after regenerating.
   Shared-script sources with no calling map are listed in the page's
   footer.
 - Debug, link (cable club), Mystery Gift and FRLG scripts are ignored.
+- Battle Tents that no other map leads into are ignored. Other maps with
+  no way in are still listed.
 - Trainers are only found in map scripts: battles started from shared
   scripts (Gabby & Ty, Trainer Hill, Battle Frontier) are not listed. A
   battle reached only from another map's script, or through a variable,
