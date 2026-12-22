@@ -92,8 +92,8 @@ a new one. Details live in the other documents; history lives in git.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there
   start in sunshine.
 - The Fiery Path is blocked by Team Magma until Groudon awakens in the Magma Hideout; a cave
-  in Fallarbor Town replaces the Battle Tent. Verdanturf Town has no Battle
-  Tent either.
+  in Fallarbor Town replaces the Battle Tent. Verdanturf Town and Slateport
+  City have no Battle Tent either.
 - Many routes and towns redrawn with new items; Rustboro Gym is a single
   corridor and Lavaridge Gym a one-floor lava cave.
 - Mauville City has no Game Corner: New Mauville is entered through a gray

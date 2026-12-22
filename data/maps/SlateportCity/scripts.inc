@@ -353,7 +353,7 @@ SlateportCity_EventScript_Girl::
 SlateportCity_EventScript_RichBoy::
 	lock
 	faceplayer
-	msgbox SlateportCity_Text_GoingToCompeteInBattleTent, MSGBOX_DEFAULT
+	msgbox SlateportCity_Text_ToughestTrainerAround, MSGBOX_DEFAULT
 	release
 	end
 
@@ -387,10 +387,6 @@ SlateportCity_EventScript_Woman1Usual::
 
 SlateportCity_EventScript_Woman1SubmarineStolen::
 	msgbox SlateportCity_Text_Woman1SubmarineStolen, MSGBOX_NPC
-	end
-
-SlateportCity_EventScript_BattleTentSign::
-	msgbox SlateportCity_Text_BattleTentSign, MSGBOX_SIGN
 	end
 
 SlateportCity_EventScript_SternsShipyardSign::
@@ -474,7 +470,7 @@ SlateportCity_EventScript_PokefanF::
 	end
 
 SlateportCity_EventScript_Man2::
-	msgbox SlateportCity_Text_BattleTentBuiltRecently, MSGBOX_NPC
+	msgbox SlateportCity_Text_MarketGoodsFromAllOver, MSGBOX_NPC
 	end
 
 SlateportCity_EventScript_DollClerk::
@@ -760,9 +756,9 @@ SlateportCity_Text_SlateportWonderfulPlace:
 	.string "scent of the ocean…\p"
 	.string "SLATEPORT is such a wonderful place!$"
 
-SlateportCity_Text_GoingToCompeteInBattleTent:
-	.string "Wroooar! I'm going to compete in\n"
-	.string "the BATTLE TENT, too!\p"
+SlateportCity_Text_ToughestTrainerAround:
+	.string "Wroooar! I'm going to be\n"
+	.string "the toughest TRAINER around!\p"
 	.string "But before that, I need to catch\n"
 	.string "some POKéMON!$"
 
@@ -811,17 +807,11 @@ SlateportCity_Text_CantChangeTradeMonName:
 	.string "The original TRAINER's love for that\n"
 	.string "POKéMON is in the nickname.$"
 
-SlateportCity_Text_BattleTentBuiltRecently:
-	.string "Recently, a BATTLE TENT was built\n"
-	.string "in SLATEPORT.\p"
-	.string "GYMS are fun, but the BATTLE TENT's\n"
-	.string "awesome in its own way.\p"
-	.string "You should go find tough POKéMON\n"
-	.string "for the BATTLE TENT!$"
-
-SlateportCity_Text_BattleTentSign:
-	.string "BATTLE TENT SLATEPORT SITE\n"
-	.string "“Find it! The ultimate POKéMON!”$"
+SlateportCity_Text_MarketGoodsFromAllOver:
+	.string "The MARKET gets goods from all over\n"
+	.string "the world.\p"
+	.string "If you're looking for evolution stones,\n"
+	.string "you should take a look around!$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
 	.string "STERN'S SHIPYARD\p"

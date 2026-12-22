@@ -313,8 +313,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
-      "x": 15,
-      "y": 26,
+      "x": 13,
+      "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -390,8 +390,8 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 13,
-      "y": 26,
+      "x": 11,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_MART",
       "dest_warp_id": "0"
@@ -404,10 +404,10 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 10,
-      "y": 12,
+      "x": 21,
+      "y": 44,
       "elevation": 0,
-      "dest_map": "MAP_SLATEPORT_CITY_BATTLE_TENT_LOBBY",
+      "dest_map": "MAP_SLATEPORT_CITY_HOUSE",
       "dest_warp_id": "0"
     },
     {
@@ -451,13 +451,6 @@
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_HARBOR",
       "dest_warp_id": "2"
-    },
-    {
-      "x": 21,
-      "y": 44,
-      "elevation": 0,
-      "dest_map": "MAP_SLATEPORT_CITY_HOUSE",
-      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -488,8 +481,8 @@
     },
     {
       "type": "sign",
-      "x": 14,
-      "y": 26,
+      "x": 12,
+      "y": 12,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemartSign"
@@ -504,8 +497,8 @@
     },
     {
       "type": "sign",
-      "x": 15,
-      "y": 26,
+      "x": 13,
+      "y": 12,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemartSign"
@@ -541,14 +534,6 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "SlateportCity_EventScript_PokemonFanClubSign"
-    },
-    {
-      "type": "sign",
-      "x": 7,
-      "y": 13,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "SlateportCity_EventScript_BattleTentSign"
     },
     {
       "type": "sign",
