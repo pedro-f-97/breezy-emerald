@@ -431,7 +431,10 @@ Psyducks.
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.
-- **Slateport City**: the market decoration stall sells nothing.
+- **Slateport City**: there is no Team Aqua queue outside the Oceanic Museum or
+  Team Aqua inside it, and Captain Stern takes the Devon parts without a
+  battle. Scott does not appear. TM46 Thief is not available for now. The
+  market decoration stall sells nothing.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism

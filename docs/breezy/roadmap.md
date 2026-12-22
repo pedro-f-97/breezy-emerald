@@ -132,6 +132,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Team Magma in New Mauville (Mauville Gym closed until it is beaten) | Implemented – Untested | `world.md` |
 | Route 110 Closed for a Bicycle Race (until Groudon awakens) | Implemented – Untested | `world.md` |
 | Route 110 Rival Battle | Implemented – Untested | `world.md` |
+| Slateport City and Oceanic Museum without Team Aqua and Scott | Implemented – Untested | `world.md` |
+| TM46 Thief and Scott's Match Call Registration | Planned | Both lost their Slateport source; new places not yet chosen |
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |
 | Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
