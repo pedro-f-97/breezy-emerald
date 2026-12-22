@@ -505,6 +505,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex::
 	setflag FLAG_SYS_POKEDEX_GET
 	setflag DN_FLAG_DEXNAV_GET
 	special SetUnlockedPokedexFlags
+	special EnableNationalPokedex @ Breezy Emerald: National Dex from the start
 	setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
 	setvar VAR_CABLE_CLUB_TUTORIAL_STATE, 1
 	return

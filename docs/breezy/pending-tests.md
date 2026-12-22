@@ -34,6 +34,7 @@ Apply these to each area below; the area lists only what is specific to it.
 
 ## Pokémon scope and evolution
 
+- [ ] **National Pokédex from the start** (new game) — after Birch gives the Pokédex it opens in National mode and lists seen species of any generation; evolutions, Birch's rating and the continue screen work normally; after the Champion, Birch's upgrade scene still plays without problems.
 - [ ] **National Pokédex** (debug) — the list ends at the last seen Pokémon up to #721 with no blanks; a seen later-generation evolution (Kingambit) appears right after; with every available non-mythical Pokémon caught, the Diploma shows the National Pokédex text.
 - [ ] **Starters** (new game) — each starter always has the same Nature and IVs; gender and shininess stay random.
 - [ ] **Evolution methods** — Ursaring and Stantler evolve at level 36; a Leader's Crest evolves Bisharp from the Bag; Primeape evolves levelling up knowing Rage Fist; trade evolutions happen at level 36 (a Graveler at 35 does not); Metal Coat on Onix evolves it from the Bag, Razor Fang on Gligar only at night, and both can still be held.

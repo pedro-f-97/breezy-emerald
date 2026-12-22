@@ -108,7 +108,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Simpler Feebas | Implemented – Untested | `pokemon.md` |
 | Dome, Skull, Jaw and Plume Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
-| New Hoenn Regional Pokédex | Planned | See Plans |
+| National Pokédex from the start | Implemented – Untested | `pokemon.md` |
 | Honey Trees | In Progress | See Plans |
 
 ## Trainers
@@ -193,12 +193,6 @@ fossils, other-generation starters and the Safari Zone.
 
 Expanded to provide Pokémon from other generations; the other fossils and
 the trades are not yet defined.
-
-### New Hoenn Regional Pokédex
-
-Rebuild the Hoenn Pokédex with the Gen I–VI species available in Hoenn,
-numbered consecutively, as part of the wild encounter redesign. The National
-Pokédex keeps the official numbers.
 
 ### Honey Trees
 

@@ -103,8 +103,9 @@ Set in `include/config/species_enabled.h`:
   forces all species on (`include/config/test.h`).
 - **National Pokédex**: 1019 entries, with official numbers (e.g.
   Kingambit #983); unseen entries after #721 are hidden
-  (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`). A Hoenn
-  Regional Pokédex with consecutive numbers is planned (`roadmap.md`).
+  (`P_HIDE_UNSEEN_LATER_GEN_ENTRIES`). Given
+  with the Pokédex, not after the Champion; the Hoenn diploma still asks only
+  for the original Hoenn list.
 
 ## Evolution Changes
 
