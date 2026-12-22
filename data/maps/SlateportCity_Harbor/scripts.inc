@@ -288,7 +288,11 @@ SlateportCity_Harbor_EventScript_CaptStern::
 	goto_if_set FLAG_EVIL_TEAM_ESCAPED_STERN_SPOKE, SlateportCity_Harbor_EventScript_NeedDive
 	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, SlateportCity_Harbor_EventScript_TeamAquaLeftNeedDive
 	goto_if_eq VAR_SLATEPORT_HARBOR_STATE, 2, SlateportCity_Harbor_EventScript_WhyStealSubmarine
-	msgbox SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum, MSGBOX_DEFAULT
+	@ Breezy Emerald: the Scanner trade is open since the Devon parts delivery
+	goto_if_eq VAR_TEMP_1, 1, SlateportCity_Harbor_EventScript_TradedScanner
+	checkitem ITEM_SCANNER
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_Harbor_EventScript_AskToTradeScanner
+	msgbox SlateportCity_Harbor_Text_ThanksToThoseParts, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
@@ -488,6 +492,12 @@ SlateportCity_Harbor_Text_NeedDiveToCatchSub:
 	.string "MOSSDEEP CITY…\p"
 	.string "A lot of divers live out there, so\n"
 	.string "someone might teach you…$"
+
+SlateportCity_Harbor_Text_ThanksToThoseParts:
+	.string "CAPT. STERN: Thanks to those parts,\n"
+	.string "our expedition is coming along.\p"
+	.string "If you ever come across a SCANNER,\n"
+	.string "I'd gladly trade you for it.$"
 
 SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
 	.string "CAPT. STERN: Oh, yes.\n"

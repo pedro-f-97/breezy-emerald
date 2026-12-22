@@ -81,6 +81,8 @@ SlateportCity_OceanicMuseum_1F_EventScript_DeliverDevonParts::
 	setflag FLAG_DELIVERED_DEVON_GOODS
 	clearflag FLAG_HIDE_ROUTE_116_DEVON_EMPLOYEE
 	setflag FLAG_HIDE_RUSTBORO_CITY_DEVON_CORP_3F_EMPLOYEE
+	@ He is at the Harbor from now on, and trades the Scanner there
+	clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_CAPTAIN_STERN
 	setvar VAR_SLATEPORT_MUSEUM_1F_STATE, 1
 	releaseall
 	end

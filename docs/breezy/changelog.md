@@ -82,7 +82,8 @@ a new one. Details live in the other documents; history lives in git.
   and Team Aqua no longer takes over the Weather Institute.
 - TM46 Thief is dropped by the Team Aqua Grunt fleeing in Petalburg Woods.
 - Slateport City has no Team Aqua events and no Scott; the Devon parts are
-  delivered to Captain Stern at the Museum entrance, without a fight.
+  delivered to Captain Stern at the Museum entrance, without a fight, which
+  also opens his Scanner trade at the Harbor.
 - Later, at the Oceanic Museum, Steven tells the story of Groudon and Kyogre:
   Kyogre must be woken to restore the balance.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with

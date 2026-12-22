@@ -437,7 +437,8 @@ Psyducks.
 - **Slateport City**: there is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:
   Captain Stern comes to the entrance, takes them without a battle and leaves,
-  with no healing. After the Route 110 rival battle, Steven and the rival wait
+  with no healing; from then on he is at the Harbor and trades the Scanner for a
+  Deep Sea Tooth or Scale. After the Route 110 rival battle, Steven and the rival wait
   on the Museum 2F: Steven tells of Groudon and Kyogre and says that Kyogre
   must be woken to restore the balance, then both leave separately to look for
   clues. Scott does not appear. The
