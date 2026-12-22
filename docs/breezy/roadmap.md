@@ -89,7 +89,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Cheaper Move Reminder and Tutors | Implemented – Untested | `gameplay.md`, `world.md` |
 | Poké Mart Stock by Badge Count | Implemented – Validated | `gameplay.md`, `world.md` |
 | No X Items in the World | Implemented – Validated | `world.md` |
-| Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Slateport market decoration stall, Fortree decoration shop (`world.md`) |
+| Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Fortree decoration shop (`world.md`) |
+| Evolution Stones at the Slateport Market | Implemented – Untested | `world.md` |
 | Evolution Item Availability | Planned | See Plans |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
 | Beginner Pack, False Swipe and Macho Brace | Implemented – Validated | Mom's pack, Mr. Stone's False Swipe, Mr. Briney's Macho Brace (`world.md`) |
@@ -186,8 +187,7 @@ player genders.
 
 ### Evolution Item Availability
 
-Nine held-item evolution items, the Leader's Crest and the Black Augurite
-have no Hoenn source, and Metal Coat is wild-only (`pokemon.md`). Some will
+Several evolution items still have no Hoenn source (`pokemon.md`). Some will
 be placed in the world, the rest sold in a shop (locations not yet defined).
 
 ### Wild Encounters

@@ -115,6 +115,7 @@ a new one. Details live in the other documents; history lives in git.
 - One Bike with Mach and Acro modes, switched with L.
 - Escape Rope is consumable.
 - Poké Marts sell by badge count, with special items per city.
+- The Slateport City market sells evolution stones.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500
   and is the only way to relearn moves.
 - New Medicine Bag pocket; larger, auto-sorted pockets.

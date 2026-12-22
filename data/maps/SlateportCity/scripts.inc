@@ -494,9 +494,27 @@ SlateportCity_PokemartDecor_Dolls:
 	.2byte DECOR_SKITTY_DOLL
 	pokemartlistend
 
-SlateportCity_EventScript_DecorClerk::
-	msgbox SlateportCity_Text_WaitingForGoodsByShip, MSGBOX_NPC
+SlateportCity_EventScript_StoneClerk::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart SlateportCity_Pokemart_EvolutionStones
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+SlateportCity_Pokemart_EvolutionStones:
+	.2byte ITEM_FIRE_STONE
+	.2byte ITEM_WATER_STONE
+	.2byte ITEM_THUNDER_STONE
+	.2byte ITEM_LEAF_STONE
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_DAWN_STONE
+	.2byte ITEM_ICE_STONE
+	pokemartlistend
 
 SlateportCity_EventScript_PowerTMClerk::
 	lock
@@ -741,11 +759,6 @@ SlateportCity_Text_SlateportWonderfulPlace:
 	.string "Shopping where you can breathe the\n"
 	.string "scent of the ocean…\p"
 	.string "SLATEPORT is such a wonderful place!$"
-
-SlateportCity_Text_WaitingForGoodsByShip:
-	.string "Hello! My stall is empty right now.\p"
-	.string "I'm waiting for new goods to arrive\n"
-	.string "by ship. Please come back later!$"
 
 SlateportCity_Text_GoingToCompeteInBattleTent:
 	.string "Wroooar! I'm going to compete in\n"

@@ -164,10 +164,13 @@ the same, with their time of day: Chansey (Oval Stone, day), Weavile
 | Metal Coat | Steelix, Scizor | Wild only: Magnemite and Magneton, New Mauville; Skarmory, Route 113 (5%) |
 | Deep Sea Tooth | Huntail | Captain Stern, Slateport Harbor (one-time choice with the Scale); wild Carvanha and Sharpedo (5%) |
 | Deep Sea Scale | Gorebyss | Captain Stern (same choice); wild Chinchou and Relicanth, underwater Routes 124/126 (5%) |
-| Dragon Scale | Kingdra | Held by Horsea "SEASOR", the Pacifidlog Town in-game trade |
+| Dragon Scale | Kingdra | Held by Horsea "SEASOR", the Pacifidlog Town in-game trade; wild Horsea (5%) |
+| Electirizer | Electivire | Wild Electabuzz, New Mauville (5%) |
+| Magmarizer | Magmortar | Wild Magby, Fiery Path; Magmar, Magma Hideout (5%) |
+| Fire, Water, Thunder, Leaf, Shiny, Dusk, Dawn, Ice Stones | Many | Slateport City market, unlimited |
 | Protector | Rhyperior | Item on the ground in Mt. Chimney |
 | Prism Scale | Milotic | Lilycove Museum 2F curator, after all five contest paintings are on display |
-| Electirizer, Magmarizer, Up-Grade, Dubious Disc, Reaper Cloth, Sachet, Whipped Dream, Leader's Crest, Black Augurite | — | **Not obtainable** |
+| Up-Grade, Dubious Disc, Reaper Cloth, Sachet, Whipped Dream, Razor Claw, Razor Fang, Oval Stone, Leader's Crest, Black Augurite | — | **Not obtainable** |
 
 A wild Pokémon holds its `itemRare` item 5% of the time (20% with a lead
 Pokémon whose ability boosts held items, such as Compound Eyes).
