@@ -120,6 +120,8 @@ a new one. Details live in the other documents; history lives in git.
 
 - National Pokédex from the moment the Pokédex is received, listing only
   seen Pokémon.
+- Pokédex list and search results redrawn in the DexNav style, with icons,
+  type badges and a Poké Ball on caught species.
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
 - DexNav and party screens match the summary screen; the DexNav panel

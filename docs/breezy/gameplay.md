@@ -150,6 +150,10 @@ Systems written or changed for the project, with their main code.
   and honey tree species. No Match Call starts during a search
   (`IsDexNavSearchActive()` in `TryStartMatchCall()`), and Repel and Lure
   steps pause (`UpdateRepelCounter()`).
+- **Pokédex list**: the list and search results are redrawn in the DexNav
+  style (`LoadBreezyDexListPage()` in `src/pokedex.c`,
+  `BREEZY_POKEDEX_LIST`); the entry, area, cry, size and search screens are
+  the original ones.
 - **Ledge landing check**: the player does not jump a ledge when an
   object stands on the landing tile (`CheckForObjectEventCollision()`,
   `src/field_player_avatar.c`); the player bumps instead. While surfing,
