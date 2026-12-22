@@ -11,7 +11,7 @@ SlateportCity_OnTransition:
 	end
 
 @ Breezy Emerald: on leaving the Museum after Steven's talk (state 2), a late
-@ Team Aqua Grunt runs to the Harbor. Steven and the rival come back, the three
+@ Team Aqua Grunt runs up from the beach to the Harbor. Steven and the rival come back, the three
 @ run there and see the submarine leave. The scene goes on inside the Harbor
 @ (state 3).
 SlateportCity_EventScript_ReadySubmarineScene::
@@ -35,14 +35,12 @@ SlateportCity_EventScript_SubmarineScene::
 	lockall
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
 	call_if_eq VAR_TEMP_0, 31, SlateportCity_EventScript_PlayerLeaveRightDoor
-	delay 30
-	playse SE_EXIT
-	addobject LOCALID_SLATEPORT_LATE_GRUNT
-	applymovement LOCALID_SLATEPORT_LATE_GRUNT, SlateportCity_Movement_GruntLeaveMuseum
-	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_PLAYER, SlateportCity_Movement_PlayerLeavePlaza
 	waitmovement 0
 	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	addobject LOCALID_SLATEPORT_LATE_GRUNT
+	applymovement LOCALID_SLATEPORT_LATE_GRUNT, SlateportCity_Movement_GruntRunFromBeach
+	waitmovement 0
 	msgbox SlateportCity_Text_GruntImLate, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_SLATEPORT_LATE_GRUNT, SlateportCity_Movement_GruntRunToHarbor
@@ -93,28 +91,37 @@ SlateportCity_EventScript_PlayerLeaveRightDoor::
 	waitmovement 0
 	return
 
-SlateportCity_Movement_GruntLeaveMuseum:
-	walk_fast_down
-	walk_in_place_faster_left
+SlateportCity_Movement_PlayerLeavePlaza:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+SlateportCity_Movement_GruntRunFromBeach:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
 	step_end
 
 SlateportCity_Movement_GruntRunToHarbor:
-	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
 	step_end
 
 SlateportCity_Movement_PlayerWatchGrunt:
 	delay_16
-	walk_in_place_faster_down
+	walk_in_place_faster_up
 	delay_8
 	walk_in_place_faster_left
 	step_end
@@ -129,13 +136,6 @@ SlateportCity_Movement_ComeBackToPlayer:
 	step_end
 
 SlateportCity_Movement_StevenRunToHarbor:
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
@@ -177,13 +177,6 @@ SlateportCity_Movement_PlayerRunToHarbor:
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	walk_fast_up
 	walk_fast_up
 	walk_fast_up
@@ -216,13 +209,6 @@ SlateportCity_Movement_RivalRunToHarbor:
 	delay_16
 	delay_8
 	walk_fast_up
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
