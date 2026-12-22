@@ -148,6 +148,7 @@ footer details{margin-top:6px}
     <h2>Missing species</h2>
     <input id="mq" type="search" placeholder="Search name or number" aria-label="Search missing species">
     <div class="seg" id="mseg"><button data-c="" aria-pressed="true">All</button><button data-c="starter" aria-pressed="false">Starters</button><button data-c="legendary" aria-pressed="false">Legendary &amp; mythical</button><button data-c="fossil" aria-pressed="false">Fossils</button></div>
+    <button class="chip" id="mhide" aria-pressed="false">Hide starters, legendaries &amp; fossils</button>
   </div>
   <div id="mout"></div>
 </div>
@@ -175,7 +176,7 @@ const HOW = {grass:'Grass', surf:'Surfing', 'rock smash':'Rock Smash', 'honey tr
   gift:'Gift', static:'Static encounter', trade:'In-game trade', egg:'Egg', roaming:'Roaming', ground:'On the ground', hidden:'Hidden',
   found:'Found', shop:'Shop', 'berry tree':'Berry tree', pickup:'Pickup', frontier:'Frontier exchange', 'wild held':'Held by wild Pokémon'};
 const TYPE = {Normal:'#a8a77a',Fire:'#ee8130',Water:'#6390f0',Electric:'#f7d02c',Grass:'#7ac74c',Ice:'#96d9d6',Fighting:'#c22e28',Poison:'#a33ea1',Ground:'#e2bf65',Flying:'#a98ff3',Psychic:'#f95587',Bug:'#a6b91a',Rock:'#b6a136',Ghost:'#735797',Dragon:'#6f35fc',Dark:'#705746',Steel:'#b7b7ce',Fairy:'#d685ad'};
-let D, LOC = {}, sel = null, show = {mon:true, tm:true, item:false}, filt = 'all', mcat = '', mode = 'world', TR = {};
+let D, LOC = {}, sel = null, show = {mon:true, tm:true, item:false}, filt = 'all', mcat = '', mhide = false, mode = 'world', TR = {};
 const pos = (i, s) => `background-position:-${(i % 32) * s}px -${Math.floor(i / 32) * s}px`;
 const monIco = id => { const i = D.mon_icons[id]; return i == null ? '<span class="ico"></span>' : `<span class="ico" style="${pos(i, 32)}"></span>`; };
 const itemIco = id => { const i = D.item_icons[id]; return i == null ? '<span class="iti"></span>' : `<span class="iti" style="${pos(i, 24)}"></span>`; };
@@ -340,7 +341,7 @@ function missingList() {
   const q = $('mq').value.trim().toLowerCase(), lines = new Map();
   for (const p of D.pokedex) if (p.status === 'missing') { if (!lines.has(p.line)) lines.set(p.line, []); lines.get(p.line).push(p); }
   const hit = ms => !q || ms.some(p => p.name.toLowerCase().includes(q) || String(p.dex) === q.replace(/^#?0*/, ''));
-  const rows = [...lines].filter(([, ms]) => (!mcat || ms.some(p => p.category === mcat)) && hit(ms)).sort(([a], [b]) => a - b);
+  const rows = [...lines].filter(([, ms]) => (mcat ? ms.some(p => p.category === mcat) : !mhide || !ms.some(p => p.category)) && hit(ms)).sort(([a], [b]) => a - b);
   const species = D.pokedex.filter(p => p.status === 'missing').length;
   $('mout').innerHTML = `<section class="l"><h3>Lines not obtainable<small>${lines.size} lines (${species} species) · showing ${rows.length}</small></h3><div class="grid">` + rows.map(([dex, ms]) => {
     const b = ms.find(p => p.dex === dex) || ms[0];
@@ -416,7 +417,8 @@ function bind() {
   $('tq').addEventListener('input', trLists);
   $('mq').addEventListener('input', missingList);
   $('mseg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; mcat = b.dataset.c;
-    for (const x of $('mseg').children) x.setAttribute('aria-pressed', x === b); missingList(); });
+    for (const x of $('mseg').children) x.setAttribute('aria-pressed', x === b); $('mhide').hidden = !!mcat; missingList(); });
+  $('mhide').addEventListener('click', e => { mhide = !mhide; e.currentTarget.setAttribute('aria-pressed', mhide); missingList(); });
   $('tloc').addEventListener('change', trLists);
   $('tout').addEventListener('click', e => { const c = e.target.closest('.card'); if (!c) return; select('tr', c.dataset.id);
     if (window.innerWidth <= 900) $('map').scrollIntoView({behavior: 'smooth', block: 'start'}); });
