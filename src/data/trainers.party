@@ -3337,18 +3337,69 @@ Rhyhorn
 Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_GRUNT_MT_CHIMNEY_1 ===
-Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt F
+=== TRAINER_MAY_ROUTE_110_TREECKO ===
+Name: MAY
+Class: Rival
+Pic: May
 Gender: Female
-Music: Magma
+Music: Female
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot @ Sharp Beak
+Level: 47
+IVs: 11 HP / 8 Atk / 6 Def / 24 SpA / 9 SpD / 26 Spe
+EVs: 30 HP / 20 Atk / 10 Def / 90 SpA / 80 Spe
+Ability: Keen Eye
+Timid Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
+
+Scolipede @ Black Sludge
+Level: 47
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Speed Boost
+Jolly Nature
+- Megahorn
+- Poison Jab
+- Rock Slide
+- Protect
+
+Floatzel @ Mystic Water
+Level: 48
+IVs: 8 HP / 24 Atk / 9 Def / 6 SpA / 11 SpD / 25 Spe
+EVs: 30 HP / 110 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Water Veil
+Jolly Nature
+- Liquidation
+- Aqua Jet
+- Crunch
+- Ice Fang
+
+Heracross @ Flame Orb
+Level: 49
+IVs: 24 HP / 27 Atk / 11 Def / 5 SpA / 10 SpD / 19 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Guts
+Adamant Nature
+- Megahorn
+- Close Combat
+- Facade
+- Rock Slide
+
+Blaziken @ Life Orb
+Level: 50
+IVs: 22 HP / 31 Atk / 8 Def / 21 SpA / 9 SpD / 31 Spe
+EVs: 30 HP / 140 Atk / 60 SpA / 120 Spe
+Ability: Blaze
+Naive Nature
+- Blaze Kick
+- Close Combat
+- Thunder Punch
+- Protect
 
 === TRAINER_STEVE_2 ===
 Name: STEVE
@@ -13545,22 +13596,69 @@ Zubat
 Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_GRUNT_JAGGED_PASS ===
-Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
+=== TRAINER_MAY_ROUTE_110_TORCHIC ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Poochyena
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pidgeot @ Sharp Beak
+Level: 47
+IVs: 11 HP / 8 Atk / 6 Def / 24 SpA / 9 SpD / 26 Spe
+EVs: 30 HP / 20 Atk / 10 Def / 90 SpA / 80 Spe
+Ability: Keen Eye
+Timid Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
 
-Numel
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Scolipede @ Black Sludge
+Level: 47
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Speed Boost
+Jolly Nature
+- Megahorn
+- Poison Jab
+- Rock Slide
+- Protect
+
+Houndoom @ Charcoal
+Level: 48
+IVs: 10 HP / 3 Atk / 7 Def / 25 SpA / 9 SpD / 27 Spe
+EVs: 30 HP / 20 Def / 110 SpA / 10 SpD / 80 Spe
+Ability: Flash Fire
+Timid Nature
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
+
+Heracross @ Flame Orb
+Level: 49
+IVs: 24 HP / 27 Atk / 11 Def / 5 SpA / 10 SpD / 19 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Guts
+Adamant Nature
+- Megahorn
+- Close Combat
+- Facade
+- Rock Slide
+
+Swampert @ Leftovers
+Level: 50
+IVs: 31 HP / 31 Atk / 22 Def / 7 SpA / 10 SpD / 9 Spe
+EVs: 130 HP / 150 Atk / 30 Def / 30 SpD / 10 Spe
+Ability: Torrent
+Adamant Nature
+- Waterfall
+- Earthquake
+- Ice Punch
+- Rock Slide
 
 === TRAINER_MARC ===
 Name: MARC
@@ -13692,18 +13790,69 @@ Tentacruel
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_GRUNT_MT_CHIMNEY_2 ===
-Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
+=== TRAINER_MAY_ROUTE_110_MUDKIP ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Zubat
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot @ Sharp Beak
+Level: 47
+IVs: 11 HP / 8 Atk / 6 Def / 24 SpA / 9 SpD / 26 Spe
+EVs: 30 HP / 20 Atk / 10 Def / 90 SpA / 80 Spe
+Ability: Keen Eye
+Timid Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
+
+Scolipede @ Black Sludge
+Level: 47
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Speed Boost
+Jolly Nature
+- Megahorn
+- Poison Jab
+- Rock Slide
+- Protect
+
+Clawitzer @ Mystic Water
+Level: 48
+IVs: 22 HP / 5 Atk / 11 Def / 27 SpA / 10 SpD / 7 Spe
+EVs: 80 HP / 10 Atk / 30 Def / 120 SpA / 10 SpD
+Ability: Mega Launcher
+Modest Nature
+- Water Pulse
+- Dark Pulse
+- Dragon Pulse
+- Aura Sphere
+
+Heracross @ Flame Orb
+Level: 49
+IVs: 24 HP / 27 Atk / 11 Def / 5 SpA / 10 SpD / 19 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Guts
+Adamant Nature
+- Megahorn
+- Close Combat
+- Facade
+- Rock Slide
+
+Sceptile @ Life Orb
+Level: 50
+IVs: 21 HP / 9 Atk / 10 Def / 31 SpA / 11 SpD / 31 Spe
+EVs: 50 HP / 10 Def / 140 SpA / 30 SpD / 120 Spe
+Ability: Overgrow
+Timid Nature
+- Giga Drain
+- Dragon Pulse
+- Focus Blast
+- Leaf Storm
 
 === TRAINER_CLARENCE ===
 Name: CLARENCE
@@ -14014,30 +14163,69 @@ Poochyena
 Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_TABITHA_MT_CHIMNEY ===
-Name: TABITHA
-Class: Magma Admin
-Pic: Magma Admin
+=== TRAINER_BRENDAN_ROUTE_110_TREECKO ===
+Name: BRENDAN
+Class: Rival
+Pic: Brendan
 Gender: Male
-Music: Magma
+Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pidgeot @ Sharp Beak
+Level: 47
+IVs: 11 HP / 8 Atk / 6 Def / 24 SpA / 9 SpD / 26 Spe
+EVs: 30 HP / 20 Atk / 10 Def / 90 SpA / 80 Spe
+Ability: Keen Eye
+Timid Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
 
-Poochyena
-Level: 20
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Scolipede @ Black Sludge
+Level: 47
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Speed Boost
+Jolly Nature
+- Megahorn
+- Poison Jab
+- Rock Slide
+- Protect
 
-Numel
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Floatzel @ Mystic Water
+Level: 48
+IVs: 8 HP / 24 Atk / 9 Def / 6 SpA / 11 SpD / 25 Spe
+EVs: 30 HP / 110 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Water Veil
+Jolly Nature
+- Liquidation
+- Aqua Jet
+- Crunch
+- Ice Fang
 
-Zubat
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Heracross @ Flame Orb
+Level: 49
+IVs: 24 HP / 27 Atk / 11 Def / 5 SpA / 10 SpD / 19 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Guts
+Adamant Nature
+- Megahorn
+- Close Combat
+- Facade
+- Rock Slide
+
+Blaziken @ Life Orb
+Level: 50
+IVs: 22 HP / 31 Atk / 8 Def / 21 SpA / 9 SpD / 31 Spe
+EVs: 30 HP / 140 Atk / 60 SpA / 120 Spe
+Ability: Blaze
+Naive Nature
+- Blaze Kick
+- Close Combat
+- Thunder Punch
+- Protect
 
 === TRAINER_JONATHAN ===
 Name: JONATHAN
@@ -21560,31 +21748,133 @@ Wobbuffet
 Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_RED ===
-Name: RED
+=== TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
+Name: BRENDAN
 Class: Rival
-Pic: Red
+Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Charmander
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot @ Sharp Beak
+Level: 47
+IVs: 11 HP / 8 Atk / 6 Def / 24 SpA / 9 SpD / 26 Spe
+EVs: 30 HP / 20 Atk / 10 Def / 90 SpA / 80 Spe
+Ability: Keen Eye
+Timid Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
 
-=== TRAINER_LEAF ===
-Name: LEAF
+Scolipede @ Black Sludge
+Level: 47
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Speed Boost
+Jolly Nature
+- Megahorn
+- Poison Jab
+- Rock Slide
+- Protect
+
+Houndoom @ Charcoal
+Level: 48
+IVs: 10 HP / 3 Atk / 7 Def / 25 SpA / 9 SpD / 27 Spe
+EVs: 30 HP / 20 Def / 110 SpA / 10 SpD / 80 Spe
+Ability: Flash Fire
+Timid Nature
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
+
+Heracross @ Flame Orb
+Level: 49
+IVs: 24 HP / 27 Atk / 11 Def / 5 SpA / 10 SpD / 19 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Guts
+Adamant Nature
+- Megahorn
+- Close Combat
+- Facade
+- Rock Slide
+
+Swampert @ Leftovers
+Level: 50
+IVs: 31 HP / 31 Atk / 22 Def / 7 SpA / 10 SpD / 9 Spe
+EVs: 130 HP / 150 Atk / 30 Def / 30 SpD / 10 Spe
+Ability: Torrent
+Adamant Nature
+- Waterfall
+- Earthquake
+- Ice Punch
+- Rock Slide
+
+=== TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
+Name: BRENDAN
 Class: Rival
-Pic: Leaf
-Gender: Female
+Pic: Brendan
+Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Bulbasaur
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot @ Sharp Beak
+Level: 47
+IVs: 11 HP / 8 Atk / 6 Def / 24 SpA / 9 SpD / 26 Spe
+EVs: 30 HP / 20 Atk / 10 Def / 90 SpA / 80 Spe
+Ability: Keen Eye
+Timid Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
+
+Scolipede @ Black Sludge
+Level: 47
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 10 Def / 10 SpD / 90 Spe
+Ability: Speed Boost
+Jolly Nature
+- Megahorn
+- Poison Jab
+- Rock Slide
+- Protect
+
+Clawitzer @ Mystic Water
+Level: 48
+IVs: 22 HP / 5 Atk / 11 Def / 27 SpA / 10 SpD / 7 Spe
+EVs: 80 HP / 10 Atk / 30 Def / 120 SpA / 10 SpD
+Ability: Mega Launcher
+Modest Nature
+- Water Pulse
+- Dark Pulse
+- Dragon Pulse
+- Aura Sphere
+
+Heracross @ Flame Orb
+Level: 49
+IVs: 24 HP / 27 Atk / 11 Def / 5 SpA / 10 SpD / 19 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Guts
+Adamant Nature
+- Megahorn
+- Close Combat
+- Facade
+- Rock Slide
+
+Sceptile @ Life Orb
+Level: 50
+IVs: 21 HP / 9 Atk / 10 Def / 31 SpA / 11 SpD / 31 Spe
+EVs: 50 HP / 10 Def / 140 SpA / 30 SpD / 120 Spe
+Ability: Overgrow
+Timid Nature
+- Giga Drain
+- Dragon Pulse
+- Focus Blast
+- Leaf Storm
 
 === TRAINER_HAZEL ===
 Name: HAZEL

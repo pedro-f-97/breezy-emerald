@@ -131,6 +131,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Mauville Game Corner Removal and New Mauville Entrance | Implemented – Untested | `world.md` |
 | Team Magma in New Mauville (Mauville Gym closed until it is beaten) | Implemented – Untested | `world.md` |
 | Route 110 Closed for a Bicycle Race (until Groudon awakens) | Implemented – Untested | `world.md` |
+| Route 110 Rival Battle | Implemented – Untested | `world.md` |
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |
 | Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |

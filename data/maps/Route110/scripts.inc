@@ -9,6 +9,7 @@ Route110_OnResume:
 	end
 
 Route110_OnTransition:
+	call Route110_EventScript_SetRivalGfx
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
 	call_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, Route110_EventScript_OpenRoad
 	end
@@ -27,6 +28,141 @@ Route110_EventScript_OpenRoad::
 	setmetatile 15, 10, METATILE_General_Grass, FALSE
 	setmetatile 16, 10, METATILE_General_Grass, FALSE
 	return
+
+@ Breezy Emerald: the rival waits for the player by the way into Slateport
+@ City (row y 99). VAR_ROUTE110_RIVAL_STATE becomes 1 after the win; a loss
+@ repeats it.
+Route110_EventScript_SetRivalGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, Route110_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+Route110_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+Route110_EventScript_RivalTrigger::
+	lockall
+	getplayerxy VAR_0x8008, VAR_0x8009
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, Route110_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, Route110_EventScript_PlayBrendanMusic
+	call_if_eq VAR_0x8008, 15, Route110_EventScript_RivalStepRight
+	call_if_eq VAR_0x8008, 20, Route110_EventScript_RivalStepLeft
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	setobjectxyperm LOCALID_ROUTE110_RIVAL, VAR_0x8008, 105
+	addobject LOCALID_ROUTE110_RIVAL
+	applymovement LOCALID_ROUTE110_RIVAL, Route110_Movement_RivalApproach
+	waitmovement 0
+	msgbox Route110_Text_RivalLetsBattle, MSGBOX_DEFAULT
+	closemessage
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, Route110_EventScript_MayBattle
+	goto Route110_EventScript_BrendanBattle
+	end
+
+@ The end columns have trees just south of the map: step inwards first
+Route110_EventScript_RivalStepRight::
+	applymovement LOCALID_PLAYER, Route110_Movement_PlayerStepRight
+	waitmovement 0
+	setvar VAR_0x8008, 16
+	return
+
+Route110_EventScript_RivalStepLeft::
+	applymovement LOCALID_PLAYER, Route110_Movement_PlayerStepLeft
+	waitmovement 0
+	setvar VAR_0x8008, 19
+	return
+
+Route110_EventScript_PlayMayMusic::
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+Route110_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+Route110_EventScript_MayBattle::
+	switch VAR_STARTER_MON
+	case 0, Route110_EventScript_MayBattleTreecko
+	case 1, Route110_EventScript_MayBattleTorchic
+	case 2, Route110_EventScript_MayBattleMudkip
+	end
+
+Route110_EventScript_MayBattleTreecko::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_110_TREECKO, Route110_Text_RivalDefeated
+	goto Route110_EventScript_RivalAfterBattle
+	end
+
+Route110_EventScript_MayBattleTorchic::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_110_TORCHIC, Route110_Text_RivalDefeated
+	goto Route110_EventScript_RivalAfterBattle
+	end
+
+Route110_EventScript_MayBattleMudkip::
+	trainerbattle_no_intro TRAINER_MAY_ROUTE_110_MUDKIP, Route110_Text_RivalDefeated
+	goto Route110_EventScript_RivalAfterBattle
+	end
+
+Route110_EventScript_BrendanBattle::
+	switch VAR_STARTER_MON
+	case 0, Route110_EventScript_BrendanBattleTreecko
+	case 1, Route110_EventScript_BrendanBattleTorchic
+	case 2, Route110_EventScript_BrendanBattleMudkip
+	end
+
+Route110_EventScript_BrendanBattleTreecko::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_110_TREECKO, Route110_Text_RivalDefeated
+	goto Route110_EventScript_RivalAfterBattle
+	end
+
+Route110_EventScript_BrendanBattleTorchic::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_110_TORCHIC, Route110_Text_RivalDefeated
+	goto Route110_EventScript_RivalAfterBattle
+	end
+
+Route110_EventScript_BrendanBattleMudkip::
+	trainerbattle_no_intro TRAINER_BRENDAN_ROUTE_110_MUDKIP, Route110_Text_RivalDefeated
+	goto Route110_EventScript_RivalAfterBattle
+	end
+
+Route110_EventScript_RivalAfterBattle::
+	msgbox Route110_Text_RivalStevenAtMuseum, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ROUTE110_RIVAL, Route110_Movement_RivalExit
+	waitmovement 0
+	removeobject LOCALID_ROUTE110_RIVAL
+	setvar VAR_ROUTE110_RIVAL_STATE, 1
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+Route110_Movement_PlayerStepRight:
+	walk_right
+	step_end
+
+Route110_Movement_PlayerStepLeft:
+	walk_left
+	step_end
+
+Route110_Movement_RivalApproach:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+Route110_Movement_RivalExit:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
 
 Route110_EventScript_RoadGuard::
 	msgbox Route110_Text_RoadClosed, MSGBOX_NPC
@@ -508,3 +644,25 @@ Route110_Text_RoadClosed:
 	.string "A bicycle race is being organized,\n"
 	.string "and the riders are still getting\l"
 	.string "ready. Please come back later.$"
+
+Route110_Text_RivalLetsBattle:
+	.string "{RIVAL}: {PLAYER}!\n"
+	.string "I've been looking for you.\p"
+	.string "I think I know who can help us\n"
+	.string "with GROUDON.\p"
+	.string "But first, battle me!\p"
+	.string "We need to make our POKéMON\n"
+	.string "stronger for what's coming.$"
+
+Route110_Text_RivalDefeated:
+	.string "Wow…\n"
+	.string "You're still ahead of me.$"
+
+Route110_Text_RivalStevenAtMuseum:
+	.string "{RIVAL}: It's STEVEN.\p"
+	.string "He knows more about these ancient\n"
+	.string "POKéMON than anyone.\p"
+	.string "He's at the MUSEUM in\n"
+	.string "SLATEPORT CITY.\p"
+	.string "I'll go on ahead.\n"
+	.string "Come and meet us there!$"

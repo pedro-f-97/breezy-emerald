@@ -302,8 +302,7 @@ Psyducks.
 - The Winstrate family's reward is a Choice Scarf instead of a Macho Brace.
 - The rival's required battle comes before the Desert, on the way to its north
   entrance; the rival gives the Go-Goggles after a win, and the scene repeats
-  after a loss. No rival on Route 110, and none in Lavaridge Town after
-  Flannery.
+  after a loss. No rival in Lavaridge Town after Flannery.
 - The Desert is a new map, no longer part of Route 111, entered through two
   openings on Route 111's east edge (the south one blocked by Rock Smash
   rocks). Without the Go-Goggles the sandstorm pushes the player back. It
@@ -426,7 +425,9 @@ Psyducks.
   of a tent). The road south of Mauville City is closed for a bicycle race
   until Groudon awakens in the Magma Hideout; the guard, the cyclists and the
   barriers then disappear. Team Aqua no longer blocks the path to Slateport
-  City.
+  City. The rival's required battle is at the south end, by the way into
+  Slateport City; afterwards the rival sends the player to meet Steven at the
+  Museum (that scene is not made yet).
 - **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none.

@@ -56,7 +56,7 @@ a new one. Details live in the other documents; history lives in git.
   their own species lines.
 - Required battles against the rival in Rustboro City and on Route 111
   (which gives the Go-Goggles), and against Wally in Petalburg City and on
-  Routes 114 and 119.
+  Routes 114 and 119, and against the rival again on Route 110.
 - Scott's challenges: a Battle Dome series and a Battle Palace battle in
   Rustboro City, and a Battle Arena battle in Fortree City after Winona.
 

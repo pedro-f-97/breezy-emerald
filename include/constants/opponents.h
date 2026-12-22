@@ -150,7 +150,7 @@
 #define TRAINER_STEVE_1                     143
 #define TRAINER_THALIA_1                    144
 #define TRAINER_MARK                        145
-#define TRAINER_GRUNT_MT_CHIMNEY_1          146
+#define TRAINER_MAY_ROUTE_110_TREECKO       146 // Breezy Emerald: reuses the unused TRAINER_GRUNT_MT_CHIMNEY_1 entry
 #define TRAINER_STEVE_2                     147
 #define TRAINER_STEVE_3                     148
 #define TRAINER_STEVE_4                     149
@@ -574,7 +574,7 @@
 #define TRAINER_GRUNT_SEAFLOOR_CAVERN_5     567
 #define TRAINER_GRUNT_PETALBURG_WOODS_2     568 // Breezy Emerald: former TRAINER_GRUNT_UNUSED
 #define TRAINER_GRUNT_MT_PYRE_4             569
-#define TRAINER_GRUNT_JAGGED_PASS           570
+#define TRAINER_MAY_ROUTE_110_TORCHIC       570 // Breezy Emerald: reuses the unused TRAINER_GRUNT_JAGGED_PASS entry
 #define TRAINER_MARC                        571
 #define TRAINER_BRENDEN                     572
 #define TRAINER_LILITH                      573
@@ -583,7 +583,7 @@
 #define TRAINER_LEONARDO                    576
 #define TRAINER_ATHENA                      577
 #define TRAINER_HARRISON                    578
-#define TRAINER_GRUNT_MT_CHIMNEY_2          579
+#define TRAINER_MAY_ROUTE_110_MUDKIP        579 // Breezy Emerald: reuses the unused TRAINER_GRUNT_MT_CHIMNEY_2 entry
 #define TRAINER_CLARENCE                    580
 #define TRAINER_TUCKER_RUSTBORO_2           581 // Breezy Emerald: reuses the unused TRAINER_TERRY entry
 #define TRAINER_NATE                        582
@@ -601,7 +601,7 @@
 #define TRAINER_PAXTON                      594
 #define TRAINER_ISABELLA                    595
 #define TRAINER_GRUNT_WEATHER_INST_5        596
-#define TRAINER_TABITHA_MT_CHIMNEY          597
+#define TRAINER_BRENDAN_ROUTE_110_TREECKO   597 // Breezy Emerald: reuses the unused TRAINER_TABITHA_MT_CHIMNEY entry
 #define TRAINER_JONATHAN                    598
 #define TRAINER_BRENDAN_RUSTBORO_TORCHIC    599
 #define TRAINER_MAY_RUSTBORO_MUDKIP         600
@@ -855,8 +855,8 @@
 #define TRAINER_MARIELA                     848
 #define TRAINER_ALVARO                      849
 #define TRAINER_EVERETT                     850
-#define TRAINER_RED                         851
-#define TRAINER_LEAF                        852
+#define TRAINER_BRENDAN_ROUTE_110_TORCHIC   851 // Breezy Emerald: reuses the unused TRAINER_RED entry
+#define TRAINER_BRENDAN_ROUTE_110_MUDKIP    852 // Breezy Emerald: reuses the unused TRAINER_LEAF entry
 #define TRAINER_HAZEL                       853 // Breezy Emerald: reuses the unused TRAINER_BRENDAN_PLACEHOLDER entry
 #define TRAINER_TIA_AND_NIA                 854 // Breezy Emerald: reuses the unused TRAINER_MAY_PLACEHOLDER entry
 #define TRAINER_WALLY_PETALBURG             855 // Breezy Emerald
