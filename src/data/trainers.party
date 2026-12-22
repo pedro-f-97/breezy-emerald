@@ -5303,10 +5303,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Abra
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Hidden Power
+Alakazam
+Level: 45
+IVs: 3 HP / 3 Atk / 8 Def / 5 SpA / 11 SpD / 15 Spe
+Ability: Inner Focus
+Quirky Nature
+- Psychic
+- Psyshock
+- Recover
+- Reflect
+
+Girafarig
+Level: 45
+IVs: 3 HP / 4 Atk / 14 Def / 10 SpA / 4 SpD / 8 Spe
+Ability: Sap Sipper
+Gentle Nature
+- Twin Beam
+- Crunch
+- Double Hit
+- Agility
 
 === TRAINER_PRESTON ===
 Name: PRESTON
@@ -5475,10 +5490,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Abra
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Hidden Power
+Slowbro
+Level: 44
+IVs: 9 HP / 21 Atk / 7 Def / 11 SpA / 15 SpD / 11 Spe
+Ability: Own Tempo
+Docile Nature
+- Psychic
+- Surf
+- Yawn
+- Slack Off
+
+Exeggutor
+Level: 44
+IVs: 3 HP / 4 Atk / 15 Def / 5 SpA / 21 SpD / 3 Spe
+Ability: Harvest
+Lonely Nature
+- Psyshock
+- Giga Drain
+- Hypnosis
+- Leech Seed
 
 === TRAINER_HANNAH ===
 Name: HANNAH
@@ -7192,13 +7222,35 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Plusle @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Plusle @ Sitrus Berry
+Level: 47
+IVs: 9 HP / 5 Atk / 10 Def / 6 SpA / 4 SpD / 21 Spe
+Ability: Lightning Rod
+Docile Nature
+- Thunder
+- Nasty Plot
+- Nuzzle
+- Helping Hand
 
-Minun @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dedenne @ Sitrus Berry
+Level: 47
+IVs: 4 HP / 16 Atk / 5 Def / 9 SpA / 8 SpD / 21 Spe
+Ability: Cheek Pouch
+Serious Nature
+- Discharge
+- Play Rough
+- Charm
+- Nuzzle
+
+Wigglytuff
+Level: 47
+IVs: 18 HP / 3 Atk / 21 Def / 10 SpA / 11 SpD / 4 Spe
+Ability: Competitive
+Lax Nature
+- Hyper Voice
+- Disarming Voice
+- Sing
+- Body Slam
 
 === TRAINER_ISABEL_2 ===
 Name: ISABEL
@@ -8087,13 +8139,15 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Aron
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Electrike
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Aggron @ Sitrus Berry
+Level: 47
+IVs: 11 HP / 21 Atk / 19 Def / 10 SpA / 8 SpD / 11 Spe
+Ability: Sturdy
+Adamant Nature
+- Iron Head
+- Rock Slide
+- Earthquake
+- Rock Tomb
 
 === TRAINER_WALLACE ===
 Name: WALLACE
@@ -8283,21 +8337,45 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel
+Level: 44
+IVs: 7 HP / 18 Atk / 8 Def / 8 SpA / 15 SpD / 9 Spe
+Ability: Liquid Ooze
+Hardy Nature
+- Water Pulse
+- Poison Jab
+- Hex
+- Acid Armor
 
-Wailmer
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingler
+Level: 44
+IVs: 6 HP / 18 Atk / 20 Def / 10 SpA / 6 SpD / 5 Spe
+Ability: Shell Armor
+Modest Nature
+- Razor Shell
+- Stomp
+- Mud Shot
+- Metal Claw
 
-Tentacool
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wailord
+Level: 45
+IVs: 21 HP / 19 Atk / 8 Def / 6 SpA / 5 SpD / 7 Spe
+Ability: Water Veil
+Relaxed Nature
+- Brine
+- Body Slam
+- Bounce
+- Rest
 
-Wailmer
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados
+Level: 45
+IVs: 7 HP / 16 Atk / 3 Def / 7 SpA / 5 SpD / 3 Spe
+Ability: Intimidate
+Quirky Nature
+- Waterfall
+- Crunch
+- Ice Fang
+- Scary Face
 
 === TRAINER_NOLAN ===
 Name: NOLAN
@@ -8541,17 +8619,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Voltorb
-Level: 6
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Magneton
+Level: 47
+IVs: 4 HP / 6 Atk / 3 Def / 3 SpA / 16 SpD / 9 Spe
+Ability: Analytic
+Serious Nature
+- Flash Cannon
+- Discharge
+- Tri Attack
+- Thunder Wave
 
-Voltorb
-Level: 6
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Unfezant
+Level: 47
+IVs: 15 HP / 16 Atk / 3 Def / 6 SpA / 10 SpD / 3 Spe
+Ability: Super Luck
+Naughty Nature
+- Air Slash
+- Quick Attack
+- Detect
+- Feather Dance
 
-Magnemite
-Level: 14
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Rapidash
+Level: 47
+IVs: 9 HP / 6 Atk / 9 Def / 14 SpA / 9 SpD / 10 Spe
+Ability: Flame Body
+Hardy Nature
+- Flame Wheel
+- Smart Strike
+- Stomp
+- Agility
 
 === TRAINER_ANTHONY ===
 Name: ANTHONY
@@ -8562,13 +8658,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Klang
+Level: 45
+IVs: 6 HP / 21 Atk / 11 Def / 21 SpA / 8 SpD / 11 Spe
+Ability: Clear Body
+Bashful Nature
+- Gear Grind
+- Discharge
+- Screech
+- Shift Gear
 
-Magnemite
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dodrio
+Level: 45
+IVs: 20 HP / 9 Atk / 14 Def / 8 SpA / 9 SpD / 4 Spe
+Ability: Early Bird
+Lax Nature
+- Tri Attack
+- Drill Peck
+- Double Hit
+- Agility
 
 === TRAINER_BENJAMIN_1 ===
 Name: BENJAMIN
@@ -8579,9 +8687,25 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Liepard
+Level: 46
+IVs: 11 HP / 16 Atk / 9 Def / 8 SpA / 9 SpD / 16 Spe
+Ability: Unburden
+Lonely Nature
+- Night Slash
+- Sucker Punch
+- Fake Out
+- Hone Claws
+
+Zebstrika
+Level: 46
+IVs: 8 HP / 16 Atk / 7 Def / 6 SpA / 9 SpD / 7 Spe
+Ability: Motor Drive
+Docile Nature
+- Discharge
+- Flame Charge
+- Stomp
+- Thunder Wave
 
 === TRAINER_BENJAMIN_2 ===
 Name: BENJAMIN
@@ -8644,9 +8768,35 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Electrode
+Level: 45
+IVs: 21 HP / 11 Atk / 5 Def / 5 SpA / 11 SpD / 4 Spe
+Ability: Static
+Serious Nature
+- Discharge
+- Swift
+- Light Screen
+- Screech
+
+Floatzel
+Level: 45
+IVs: 16 HP / 5 Atk / 5 Def / 4 SpA / 11 SpD / 7 Spe
+Ability: Water Veil
+Naive Nature
+- Liquidation
+- Aqua Jet
+- Crunch
+- Ice Fang
+
+Fearow
+Level: 45
+IVs: 4 HP / 6 Atk / 11 Def / 4 SpA / 14 SpD / 3 Spe
+Ability: Keen Eye
+Mild Nature
+- Drill Run
+- Drill Peck
+- Agility
+- Assurance
 
 === TRAINER_JASMINE ===
 Name: JASMINE
@@ -8657,17 +8807,55 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 14
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Electabuzz
+Level: 46
+IVs: 11 HP / 8 Atk / 7 Def / 21 SpA / 8 SpD / 22 Spe
+Ability: Vital Spirit
+Naive Nature
+- Thunderbolt
+- Low Kick
+- Screech
+- Swift
 
-Magnemite
-Level: 14
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Swanna
+Level: 46
+IVs: 3 HP / 10 Atk / 5 Def / 20 SpA / 9 SpD / 21 Spe
+Ability: Hydration
+Timid Nature
+- Bubble Beam
+- Air Slash
+- Aqua Ring
+- Tailwind
 
-Voltorb
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Galvantula
+Level: 46
+IVs: 7 HP / 10 Atk / 11 Def / 19 SpA / 9 SpD / 19 Spe
+Ability: Compound Eyes
+Timid Nature
+- Discharge
+- Bug Bite
+- Thunder Wave
+- Agility
+
+Heliolisk
+Level: 47
+IVs: 4 HP / 8 Atk / 9 Def / 20 SpA / 6 SpD / 19 Spe
+Ability: Dry Skin
+Modest Nature
+- Thunderbolt
+- Parabolic Charge
+- Volt Switch
+- Mud-Slap
+
+Linoone
+Level: 46
+IVs: 8 HP / 19 Atk / 10 Def / 9 SpA / 3 SpD / 19 Spe
+Ability: Quick Feet
+Jolly Nature
+- Slash
+- Pin Missile
+- Headbutt
+- Baby-Doll Eyes
 
 === TRAINER_ABIGAIL_2 ===
 Name: ABIGAIL
@@ -11705,13 +11893,35 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Lombre
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ludicolo
+Level: 45
+IVs: 11 HP / 6 Atk / 10 Def / 16 SpA / 4 SpD / 3 Spe
+Ability: Own Tempo
+Bashful Nature
+- Energy Ball
+- Bubble Beam
+- Zen Headbutt
+- Fake Out
 
-Nuzleaf
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shiftry
+Level: 45
+IVs: 3 HP / 20 Atk / 5 Def / 11 SpA / 9 SpD / 3 Spe
+Ability: Pickpocket
+Naughty Nature
+- Leaf Blade
+- Sucker Punch
+- Extrasensory
+- Payback
+
+Kecleon
+Level: 46
+IVs: 6 HP / 5 Atk / 20 Def / 10 SpA / 6 SpD / 17 Spe
+Ability: Color Change
+Impish Nature
+- Shadow Claw
+- Sucker Punch
+- Ancient Power
+- Psybeam
 
 === TRAINER_HECTOR ===
 Name: HECTOR
@@ -16596,13 +16806,35 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Minun @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Minun @ Sitrus Berry
+Level: 47
+IVs: 3 HP / 8 Atk / 11 Def / 3 SpA / 3 SpD / 18 Spe
+Ability: Volt Absorb
+Quirky Nature
+- Discharge
+- Encore
+- Charge
+- Swift
 
-Plusle @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pachirisu @ Sitrus Berry
+Level: 47
+IVs: 17 HP / 11 Atk / 8 Def / 4 SpA / 9 SpD / 6 Spe
+Ability: Volt Absorb
+Impish Nature
+- Super Fang
+- Discharge
+- Sweet Kiss
+- Nuzzle
+
+Azumarill
+Level: 47
+IVs: 8 HP / 9 Atk / 21 Def / 20 SpA / 8 SpD / 6 Spe
+Ability: Thick Fat
+Careful Nature
+- Play Rough
+- Aqua Tail
+- Double-Edge
+- Aqua Ring
 
 === TRAINER_JOSEPH ===
 Name: JOSEPH
@@ -16613,13 +16845,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Electrike
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Exploud
+Level: 46
+IVs: 15 HP / 16 Atk / 4 Def / 5 SpA / 9 SpD / 4 Spe
+Ability: Scrappy
+Rash Nature
+- Uproar
+- Crunch
+- Stomp
+- Supersonic
 
-Voltorb
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Chatot
+Level: 46
+IVs: 19 HP / 6 Atk / 9 Def / 11 SpA / 6 SpD / 6 Spe
+Ability: Tangled Feet
+Hardy Nature
+- Hyper Voice
+- Chatter
+- Sing
+- Roost
 
 === TRAINER_ALYSSA ===
 Name: ALYSSA
@@ -16630,9 +16874,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magnemite
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Manectric
+Level: 45
+IVs: 10 HP / 9 Atk / 11 Def / 18 SpA / 10 SpD / 6 Spe
+Ability: Lightning Rod
+Docile Nature
+- Discharge
+- Fire Fang
+- Bite
+- Thunder Wave
+
+Pelipper
+Level: 46
+IVs: 6 HP / 21 Atk / 11 Def / 10 SpA / 18 SpD / 6 Spe
+Ability: Rain Dish
+Rash Nature
+- Water Pulse
+- Air Slash
+- Tailwind
+- Protect
 
 === TRAINER_MARCOS ===
 Name: MARCOS

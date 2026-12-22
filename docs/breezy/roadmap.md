@@ -116,7 +116,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym and the Lavaridge Gym (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym and Route 110 (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Route 103 Required Youngster | Implemented – Untested | `trainers.md` |
 | Petalburg Woods Cut Path Trainers | Implemented – Untested | `trainers.md` |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
