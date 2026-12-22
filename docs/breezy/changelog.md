@@ -122,6 +122,8 @@ a new one. Details live in the other documents; history lives in git.
   and the end of a Repel no longer interrupt a search.
 - DexNav and party screens match the summary screen; the DexNav panel
   shows EV yield, Hidden Ability and held items with their chances.
+- DexNav second page (SELECT) with the area's fishing and honey tree
+  Pokémon.
 - HM field moves usable by any party Pokémon that can learn them, and
   used automatically when walking into the obstacle.
 - Rock Climb walls.

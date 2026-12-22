@@ -4,20 +4,40 @@
 #include "config/dexnav.h"
 
 // GUI Info
+// Breezy Emerald: two pages, each with two sections of 6x2 icons.
+// Page 1 is Water / Land, page 2 (SELECT, view only) is Fishing / Honey.
+enum DexNavPage
+{
+    DEXNAV_PAGE_MAIN,
+    DEXNAV_PAGE_EXTRA,
+    DEXNAV_PAGE_COUNT
+};
+
+enum DexNavSection
+{
+    DEXNAV_SECTION_TOP,     // Water or Fishing
+    DEXNAV_SECTION_BOTTOM,  // Land or Honey
+    DEXNAV_SECTION_COUNT
+};
+
 enum RowGUIInfo
 {
-    ROW_WATER,
-    ROW_LAND_TOP,
-    ROW_LAND_BOT,
+    ROW_TOP_FIRST,
+    ROW_TOP_SECOND,
+    ROW_BOTTOM_FIRST,
+    ROW_BOTTOM_SECOND,
     ROWS_COUNT
 };
 
-#define ROW_WATER_ICON_X        25
-#define ROW_WATER_ICON_Y        37
+#define DEXNAV_COLS             6
+#define DEXNAV_ROWS_PER_SECTION 2
+#define DEXNAV_SECTION_SLOTS    (DEXNAV_COLS * DEXNAV_ROWS_PER_SECTION)
 
-#define ROW_LAND_ICON_X         23
-#define ROW_LAND_TOP_ICON_Y     74
-#define ROW_LAND_BOT_ICON_Y     (ROW_LAND_TOP_ICON_Y + 28)
+#define DEXNAV_ICON_X           21
+#define DEXNAV_ICON_X_STEP      24
+#define DEXNAV_TOP_ICON_Y       32
+#define DEXNAV_BOTTOM_ICON_Y    84
+#define DEXNAV_ICON_Y_STEP      20
 
 enum EncounterType
 {
@@ -25,12 +45,6 @@ enum EncounterType
     ENCOUNTER_TYPE_WATER,
     ENCOUNTER_TYPE_HIDDEN // Get from species
 };
-
-#define COL_WATER_COUNT         5
-#define COL_LAND_COUNT          6
-
-#define COL_WATER_MAX           (COL_WATER_COUNT - 1)
-#define COL_LAND_MAX            (COL_LAND_COUNT - 1)
 
 // SEARCH INFO
 #define SCANSTART_X             0

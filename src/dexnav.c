@@ -18,6 +18,7 @@
 #include "gpu_regs.h"
 #include "graphics.h"
 #include "item.h"
+#include "item_use.h"
 #include "international_string_util.h"
 #include "m4a.h"
 #include "map_name_popup.h"
@@ -120,9 +121,10 @@ struct DexNavGUI
     MainCallback savedCallback;
     u8 state;
     u8 cursorSpriteId;
-    enum Species landSpecies[NUM_LAND_MONS_ENCOUNTER_SLOTS];
-    enum Species waterSpecies[NUM_WATER_MONS_ENCOUNTER_SLOTS];
-    enum Species hiddenSpecies[NUM_HIDDEN_MONS_ENCOUNTER_SLOTS];
+    enum Species species[DEXNAV_PAGE_COUNT][DEXNAV_SECTION_COUNT][DEXNAV_SECTION_SLOTS];
+    u8 page;
+    u8 iconSpriteIds[DEXNAV_SECTION_COUNT][DEXNAV_SECTION_SLOTS];
+    u8 capturedSpriteIds[DEXNAV_SECTION_COUNT];
     u8 cursorRow;
     u8 cursorCol;
     u8 environment;
@@ -157,6 +159,8 @@ static u8 GetPlayerDistance(s16 x, s16 y);
 static u8 DexNavPickTile(enum EncounterType environment, u8 xSize, u8 ySize, bool8 smallScan);
 static void DexNavProximityUpdate(void);
 static void DexNavDrawIcons(void);
+static bool32 HasExtraPage(void);
+static bool32 IsSectionShown(u32 page, u32 section);
 static void DexNavUpdateSearchWindow(u8 proximity, u8 searchLevel);
 // HIDDEN MONS
 static void DexNavDrawHiddenIcons(void);
@@ -167,6 +171,9 @@ static void RevealHiddenMon(void);
 // gui image data
 static const u32 sDexNavGuiTiles[] = INCGFX_U32("graphics/dexnav/gui_tiles.png", ".4bpp.smol");
 static const u32 sDexNavGuiTilemap[] = INCGFX_U32("graphics/dexnav/gui_tilemap.bin", ".smolTM");
+static const u32 sDexNavFishingHoneyTilemap[] = INCGFX_U32("graphics/dexnav/gui_tilemap_fishing_honey.bin", ".smolTM");
+static const u32 sDexNavFishingTilemap[] = INCGFX_U32("graphics/dexnav/gui_tilemap_fishing.bin", ".smolTM");
+static const u32 sDexNavHoneyTilemap[] = INCGFX_U32("graphics/dexnav/gui_tilemap_honey.bin", ".smolTM");
 static const u32 sDexNavGuiPal[] = INCGFX_U32("graphics/dexnav/gui.pal", ".gbapal");
 
 static const u32 sSelectionCursorGfx[] = INCGFX_U32("graphics/dexnav/cursor.png", ".4bpp.smol");
@@ -1693,33 +1700,26 @@ static bool8 DexNav_LoadGraphics(void)
     return FALSE;
 }
 
+static s16 GetSlotX(u32 slot)
+{
+    return DEXNAV_ICON_X + DEXNAV_ICON_X_STEP * (slot % DEXNAV_COLS);
+}
+
+static s16 GetSlotY(u32 section, u32 slot)
+{
+    s16 y = (section == DEXNAV_SECTION_TOP) ? DEXNAV_TOP_ICON_Y : DEXNAV_BOTTOM_ICON_Y;
+
+    return y + DEXNAV_ICON_Y_STEP * (slot / DEXNAV_COLS);
+}
+
 static void UpdateCursorPosition(void)
 {
-    u16 x, y;
+    u32 section = sDexNavUiDataPtr->cursorRow / DEXNAV_ROWS_PER_SECTION;
+    u32 slot = (sDexNavUiDataPtr->cursorRow % DEXNAV_ROWS_PER_SECTION) * DEXNAV_COLS + sDexNavUiDataPtr->cursorCol;
 
-    switch (sDexNavUiDataPtr->cursorRow)
-    {
-    case ROW_WATER:
-        x = ROW_WATER_ICON_X + (24 * sDexNavUiDataPtr->cursorCol);
-        y = ROW_WATER_ICON_Y;
-        sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_WATER;
-        break;
-    case ROW_LAND_TOP: //land 1
-        x = ROW_LAND_ICON_X + (24 * sDexNavUiDataPtr->cursorCol);
-        y = ROW_LAND_TOP_ICON_Y;
-        sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
-        break;
-    case ROW_LAND_BOT: //land 2
-        x = ROW_LAND_ICON_X + (24 * sDexNavUiDataPtr->cursorCol);
-        y = ROW_LAND_BOT_ICON_Y;
-        sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
-        break;
-    default:
-        return;
-    }
-
-    gSprites[sDexNavUiDataPtr->cursorSpriteId].x = x;
-    gSprites[sDexNavUiDataPtr->cursorSpriteId].y = y;
+    sDexNavUiDataPtr->environment = (section == DEXNAV_SECTION_TOP) ? ENCOUNTER_TYPE_WATER : ENCOUNTER_TYPE_LAND;
+    gSprites[sDexNavUiDataPtr->cursorSpriteId].x = GetSlotX(slot);
+    gSprites[sDexNavUiDataPtr->cursorSpriteId].y = GetSlotY(section, slot);
 
     PrintCurrentSpeciesInfo();
 }
@@ -1743,89 +1743,30 @@ static void CreateSelectionCursor(void)
     UpdateCursorPosition();
 }
 
-static void CreateNoDataIcon(s16 x, s16 y)
-{
-    CreateSprite(&sNoDataIconTemplate, x, y, 0);
-}
-
-static bool8 CapturedAllLandMons(u32 headerId)
-{
-    u16 i;
-    enum Species species;
-    int count = 0;
-    enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
-
-    const struct WildPokemonInfo *landMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
-
-    if (landMonsInfo != NULL)
-    {
-        for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; ++i)
-        {
-            species = landMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE)
-            {
-                if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
-                    break;
-
-                count++;
-            }
-        }
-
-        if (i >= NUM_LAND_MONS_ENCOUNTER_SLOTS && count > 0) //All land mons caught
-            return TRUE;
-        else
-            return FALSE;
-    }
-
-    return TRUE;    //technically, no mon data means you caught them all
-}
-
-//Checks if all Pokemon that can be encountered while surfing have been capture
-static bool8 CapturedAllWaterMons(u32 headerId)
+// Counts what the section lists: an empty section has no symbol
+static bool32 CapturedAllListedMons(const enum Species *list)
 {
     u32 i;
-    enum Species species;
-    u8 count = 0;
-    enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_WATER);
 
-    const struct WildPokemonInfo *waterMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo;
-
-    if (waterMonsInfo != NULL)
+    for (i = 0; i < DEXNAV_SECTION_SLOTS && list[i] != SPECIES_NONE; i++)
     {
-        for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; ++i)
-        {
-            species = waterMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE)
-            {
-                count++;
-                if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
-                    break;
-            }
-        }
-
-        if (i >= NUM_WATER_MONS_ENCOUNTER_SLOTS && count > 0)
-            return TRUE;
-        else
+        if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(list[i]), FLAG_GET_CAUGHT))
             return FALSE;
     }
 
-    return TRUE;    //technically, no mon data means you caught them all
+    return i > 0;
 }
 
-static void DexNavLoadCapturedAllSymbols(void)
+static void DexNavDrawCapturedAllSymbols(void)
 {
-    u32 headerId = GetCurrentMapWildMonHeaderId();
-    if (headerId == HEADER_NONE)
-        return;
+    u32 section;
 
-    LoadCompressedSpriteSheetUsingHeap(&sCapturedAllPokemonSpriteSheet);
-
-    // Breezy: next to the WATER and LAND labels of the redesigned GUI
-    if (CapturedAllLandMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 57, 61, 0);
-
-    if (CapturedAllWaterMons(headerId))
-        CreateSprite(&sCaptureAllMonsSpriteTemplate, 65, 21, 0);
+    for (section = 0; section < DEXNAV_SECTION_COUNT; section++)
+    {
+        // Breezy: next to the section labels of the redesigned GUI
+        if (CapturedAllListedMons(sDexNavUiDataPtr->species[sDexNavUiDataPtr->page][section]))
+            sDexNavUiDataPtr->capturedSpriteIds[section] = CreateSprite(&sCaptureAllMonsSpriteTemplate, 62, section == DEXNAV_SECTION_TOP ? 21 : 73, 0);
+    }
 }
 
 //#define WIN_DETAILS_TILE        0x3a3
@@ -1884,51 +1825,53 @@ static void DexNavFadeAndExit(void)
     SetMainCallback2(DexNav_MainCB);
 }
 
-static bool8 SpeciesInArray(enum Species species, u8 section)
+// Appends the species of the first `count` slots, without repeating any
+static void DexNavAddSpecies(enum Species *list, const struct WildPokemonInfo *info, u32 count)
 {
-    u32 i;
-    enum NationalDexOrder dexNum = SpeciesToNationalPokedexNum(species);
+    u32 i, j;
 
-    switch (section)
+    for (i = 0; i < count; i++)
     {
-    case 0: //land
-        for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
-        {
-            if (SpeciesToNationalPokedexNum(sDexNavUiDataPtr->landSpecies[i]) == dexNum)
-                return TRUE;
-        }
-        break;
-    case 1: //water
-        for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
-        {
-            if (SpeciesToNationalPokedexNum(sDexNavUiDataPtr->waterSpecies[i]) == dexNum)
-                return TRUE;
-        }
-        break;
-    case 2: //hidden
-        for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; i++)
-        {
-            if (SpeciesToNationalPokedexNum(sDexNavUiDataPtr->hiddenSpecies[i]) == dexNum)
-                return TRUE;
-        }
-        break;
-    default:
-        break;
-    }
+        enum Species species = info->wildPokemon[i].species;
 
-    return FALSE;
+        if (species == SPECIES_NONE)
+            continue;
+
+        for (j = 0; j < DEXNAV_SECTION_SLOTS && list[j] != SPECIES_NONE; j++)
+        {
+            if (SpeciesToNationalPokedexNum(list[j]) == SpeciesToNationalPokedexNum(species))
+                break;
+        }
+
+        if (j < DEXNAV_SECTION_SLOTS && list[j] == SPECIES_NONE)
+            list[j] = species;
+    }
+}
+
+// Fishing table slots unlocked by the current rod; none without the rod
+static u32 DexNavGetFishingSlotCount(void)
+{
+    if (!CheckBagHasItem(ITEM_OLD_ROD, 1))
+        return 0;
+
+    switch (GetFishingRodLevel(ITEM_OLD_ROD))
+    {
+    case SUPER_ROD:
+        return NUM_FISHING_MONS_ENCOUNTER_SLOTS;
+    case GOOD_ROD:
+        return NUM_FISHING_MONS_OLD_ROD_ENCOUNTER_SLOTS + NUM_FISHING_MONS_GOOD_ROD_ENCOUNTER_SLOTS;
+    default:
+        return NUM_FISHING_MONS_OLD_ROD_ENCOUNTER_SLOTS;
+    }
 }
 
 // get unique wild encounters on current map
 static void DexNavLoadEncounterData(void)
 {
-    u8 grassIndex = 0;
-    u8 waterIndex = 0;
-    u8 hiddenIndex = 0;
-    enum Species species;
-    u32 i;
     u32 headerId = GetCurrentMapWildMonHeaderId();
     enum TimeOfDay timeOfDay;
+
+    memset(sDexNavUiDataPtr->species, 0, sizeof(sDexNavUiDataPtr->species));
 
     if (headerId == HEADER_NONE)
         return;
@@ -1937,100 +1880,99 @@ static void DexNavLoadEncounterData(void)
     const struct WildPokemonInfo *landMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
     timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_WATER);
     const struct WildPokemonInfo *waterMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo;
-    timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HIDDEN);
-    const struct WildPokemonInfo *hiddenMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo;
+    timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_FISHING);
+    const struct WildPokemonInfo *fishingMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].fishingMonsInfo;
+    timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HONEY);
+    const struct WildPokemonInfo *honeyMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].honeyMonsInfo;
 
-    // nop struct data
-    memset(sDexNavUiDataPtr->landSpecies, 0, sizeof(sDexNavUiDataPtr->landSpecies));
-    memset(sDexNavUiDataPtr->waterSpecies, 0, sizeof(sDexNavUiDataPtr->waterSpecies));
-    memset(sDexNavUiDataPtr->hiddenSpecies, 0, sizeof(sDexNavUiDataPtr->hiddenSpecies));
-
-    // land mons
-    if (landMonsInfo != NULL && landMonsInfo->encounterRate != 0)
-    {
-        for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
-        {
-            species = landMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE && !SpeciesInArray(species, 0))
-                sDexNavUiDataPtr->landSpecies[grassIndex++] = landMonsInfo->wildPokemon[i].species;
-        }
-    }
-
-    // water mons
     if (waterMonsInfo != NULL && waterMonsInfo->encounterRate != 0)
-    {
-        for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
-        {
-            species = waterMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE && !SpeciesInArray(species, 1))
-                sDexNavUiDataPtr->waterSpecies[waterIndex++] = waterMonsInfo->wildPokemon[i].species;
-        }
-    }
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_MAIN][DEXNAV_SECTION_TOP], waterMonsInfo, NUM_WATER_MONS_ENCOUNTER_SLOTS);
 
-    // hidden mons
-    if (hiddenMonsInfo != NULL) // no encounter rate check since 0 means land, 1 means water encounters
-    {
-        for (i = 0; i < NUM_HIDDEN_MONS_ENCOUNTER_SLOTS; i++)
-        {
-            species = hiddenMonsInfo->wildPokemon[i].species;
-            if (species != SPECIES_NONE && !SpeciesInArray(species, 2))
-                sDexNavUiDataPtr->hiddenSpecies[hiddenIndex++] = hiddenMonsInfo->wildPokemon[i].species;
-        }
-    }
+    if (landMonsInfo != NULL && landMonsInfo->encounterRate != 0)
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_MAIN][DEXNAV_SECTION_BOTTOM], landMonsInfo, NUM_LAND_MONS_ENCOUNTER_SLOTS);
+
+    if (fishingMonsInfo != NULL && fishingMonsInfo->encounterRate != 0)
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_EXTRA][DEXNAV_SECTION_TOP], fishingMonsInfo, DexNavGetFishingSlotCount());
+
+    if (honeyMonsInfo != NULL)
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_EXTRA][DEXNAV_SECTION_BOTTOM], honeyMonsInfo, NUM_HONEY_MONS_ENCOUNTER_SLOTS);
 }
 
-static void TryDrawIconInSlot(enum Species species, s16 x, s16 y)
+// Water and Land are always drawn; Fishing and Honey only when they have species
+static bool32 IsSectionShown(u32 page, u32 section)
+{
+    return page == DEXNAV_PAGE_MAIN || sDexNavUiDataPtr->species[page][section][0] != SPECIES_NONE;
+}
+
+static bool32 HasExtraPage(void)
+{
+    return IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_TOP)
+        || IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_BOTTOM);
+}
+
+static u8 TryDrawIconInSlot(enum Species species, s16 x, s16 y, u8 subpriority)
 {
     if (species == SPECIES_NONE || species > NUM_SPECIES)
-        CreateNoDataIcon(x, y);   //'X' in slot
+        return CreateSprite(&sNoDataIconTemplate, x, y, subpriority);   //'X' in slot
     else if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_SEEN))
-        CreateMonIcon(SPECIES_NONE, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF); //question mark
+        return CreateMonIcon(SPECIES_NONE, SpriteCB_MonIcon, x, y, subpriority, 0xFFFFFFFF); //question mark
     else
-        CreateMonIcon(species, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF);
+        return CreateMonIcon(species, SpriteCB_MonIcon, x, y, subpriority, 0xFFFFFFFF);
 }
 
 static void DrawSpeciesIcons(void)
 {
-    s16 x, y;
-    u32 i;
-    enum Species species;
+    u32 section, slot;
+    u32 page = sDexNavUiDataPtr->page;
 
-    LoadCompressedSpriteSheetUsingHeap(&sNoDataIconSpriteSheet);
-    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+    for (section = 0; section < DEXNAV_SECTION_COUNT; section++)
     {
-        species = sDexNavUiDataPtr->landSpecies[i];
-        x = ROW_LAND_ICON_X + (24 * (i % COL_LAND_COUNT));
-        y = ROW_LAND_TOP_ICON_Y + (i > COL_LAND_MAX ? 28 : 0);
-        TryDrawIconInSlot(species, x, y);
+        for (slot = 0; slot < DEXNAV_SECTION_SLOTS; slot++)
+        {
+            // Rows are close together, so each one is drawn in front of the one above it
+            u32 row = section * DEXNAV_ROWS_PER_SECTION + slot / DEXNAV_COLS;
+
+            sDexNavUiDataPtr->iconSpriteIds[section][slot] = SPRITE_NONE;
+            if (IsSectionShown(page, section))
+                sDexNavUiDataPtr->iconSpriteIds[section][slot] = TryDrawIconInSlot(sDexNavUiDataPtr->species[page][section][slot],
+                                                                                   GetSlotX(slot), GetSlotY(section, slot), ROWS_COUNT - row);
+        }
     }
+}
 
-    for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+// Removes the icons and symbols of the current page
+static void DestroyPageSprites(void)
+{
+    u32 section, slot;
+
+    for (section = 0; section < DEXNAV_SECTION_COUNT; section++)
     {
-        species = sDexNavUiDataPtr->waterSpecies[i];
-        x = ROW_WATER_ICON_X + 24 * i;
-        y = ROW_WATER_ICON_Y;
-        TryDrawIconInSlot(species, x, y);
+        for (slot = 0; slot < DEXNAV_SECTION_SLOTS; slot++)
+        {
+            u8 spriteId = sDexNavUiDataPtr->iconSpriteIds[section][slot];
+
+            if (spriteId == SPRITE_NONE)
+                continue;
+
+            if (sDexNavUiDataPtr->species[sDexNavUiDataPtr->page][section][slot] == SPECIES_NONE)
+                DestroySprite(&gSprites[spriteId]);
+            else
+                FreeAndDestroyMonIconSprite(&gSprites[spriteId]);
+        }
+
+        if (sDexNavUiDataPtr->capturedSpriteIds[section] != SPRITE_NONE)
+        {
+            DestroySprite(&gSprites[sDexNavUiDataPtr->capturedSpriteIds[section]]);
+            sDexNavUiDataPtr->capturedSpriteIds[section] = SPRITE_NONE;
+        }
     }
 }
 
 static enum Species DexNavGetSpecies(void)
 {
-    enum Species species;
-
-    switch (sDexNavUiDataPtr->cursorRow)
-    {
-    case ROW_WATER:
-        species = sDexNavUiDataPtr->waterSpecies[sDexNavUiDataPtr->cursorCol];
-        break;
-    case ROW_LAND_TOP:
-        species = sDexNavUiDataPtr->landSpecies[sDexNavUiDataPtr->cursorCol];
-        break;
-    case ROW_LAND_BOT:
-        species = sDexNavUiDataPtr->landSpecies[sDexNavUiDataPtr->cursorCol + COL_LAND_COUNT];
-        break;
-    default:
-        return SPECIES_NONE;
-    }
+    u32 section = sDexNavUiDataPtr->cursorRow / DEXNAV_ROWS_PER_SECTION;
+    u32 slot = (sDexNavUiDataPtr->cursorRow % DEXNAV_ROWS_PER_SECTION) * DEXNAV_COLS + sDexNavUiDataPtr->cursorCol;
+    enum Species species = sDexNavUiDataPtr->species[sDexNavUiDataPtr->page][section][slot];
 
     if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_SEEN))
         return SPECIES_NONE;
@@ -2282,8 +2224,17 @@ static void PrintCurrentSpeciesInfo(void)
 // "A VIEW IV"; the A button icon is part of the background (gui_tiles.png, x 186)
 static const u8 sText_DexNav_SearchPrompt[] = _("SEARCH");
 
+static const u8 sText_DexNav_PagePrompt[] = _("{SELECT_BUTTON}");
+
+static void PrintPagePrompt(void)
+{
+    if (HasExtraPage())
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 154 - 32, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_PagePrompt);
+}
+
 static void PrintSearchPrompt(void)
 {
+    PrintPagePrompt();
     AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 202 - 32, 0, sFontColor_White, 0, sText_DexNav_SearchPrompt);
     CopyWindowToVram(WINDOW_REGISTERED, 3);
 }
@@ -2319,6 +2270,60 @@ static void CreateTypeIconSprites(void)
 
         SetSpriteInvisibility(i, TRUE);
     }
+}
+
+static const u32 *GetPageTilemap(void)
+{
+    if (sDexNavUiDataPtr->page == DEXNAV_PAGE_MAIN)
+        return sDexNavGuiTilemap;
+    if (!IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_BOTTOM))
+        return sDexNavFishingTilemap;
+    if (!IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_TOP))
+        return sDexNavHoneyTilemap;
+    return sDexNavFishingHoneyTilemap;
+}
+
+static void DexNavSwitchPage(void)
+{
+    DestroyPageSprites();
+    sDexNavUiDataPtr->page ^= 1;
+
+    DecompressDataWithHeaderWram(GetPageTilemap(), sBg1TilemapBuffer);
+    ScheduleBgCopyTilemapToVram(1);
+
+    // The extra page is view only: no registering and no search
+    if (sDexNavUiDataPtr->page == DEXNAV_PAGE_EXTRA)
+    {
+        FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+        PrintPagePrompt();
+        CopyWindowToVram(WINDOW_REGISTERED, 3);
+    }
+    else
+    {
+        PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
+    }
+
+    DrawSpeciesIcons();
+    DexNavDrawCapturedAllSymbols();
+
+    // First slot of the Land section on the main page, of the first shown section on the other
+    if (sDexNavUiDataPtr->page == DEXNAV_PAGE_MAIN || !IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_TOP))
+        sDexNavUiDataPtr->cursorRow = ROW_BOTTOM_FIRST;
+    else
+        sDexNavUiDataPtr->cursorRow = ROW_TOP_FIRST;
+    sDexNavUiDataPtr->cursorCol = 0;
+    UpdateCursorPosition();
+}
+
+static void DexNavMoveCursorRow(s32 delta)
+{
+    do
+    {
+        sDexNavUiDataPtr->cursorRow = (sDexNavUiDataPtr->cursorRow + ROWS_COUNT + delta) % ROWS_COUNT;
+    } while (!IsSectionShown(sDexNavUiDataPtr->page, sDexNavUiDataPtr->cursorRow / DEXNAV_ROWS_PER_SECTION));
+
+    PlaySE(SE_RG_BAG_CURSOR);
+    UpdateCursorPosition();
 }
 
 #define tSpecies            data[2]
@@ -2367,14 +2372,15 @@ static bool8 DexNav_DoGfxSetup(void)
         break;
     case 6:
         DexNav_InitWindows();
-        sDexNavUiDataPtr->cursorRow = ROW_LAND_TOP;
+        sDexNavUiDataPtr->page = DEXNAV_PAGE_MAIN;
+        sDexNavUiDataPtr->cursorRow = ROW_BOTTOM_FIRST;
         sDexNavUiDataPtr->cursorCol = 0;
         sDexNavUiDataPtr->environment = ENCOUNTER_TYPE_LAND;
         gMain.state++;
         break;
     case 7:
-        PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
         DexNavLoadEncounterData();
+        PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
         gMain.state++;
         break;
     case 8:
@@ -2391,9 +2397,12 @@ static bool8 DexNav_DoGfxSetup(void)
         break;
     case 10:
         LoadMonIconPalettes();
+        LoadCompressedSpriteSheetUsingHeap(&sNoDataIconSpriteSheet);
+        LoadCompressedSpriteSheetUsingHeap(&sCapturedAllPokemonSpriteSheet);
         DrawSpeciesIcons();
         CreateSelectionCursor();
-        DexNavLoadCapturedAllSymbols();
+        memset(sDexNavUiDataPtr->capturedSpriteIds, SPRITE_NONE, sizeof(sDexNavUiDataPtr->capturedSpriteIds));
+        DexNavDrawCapturedAllSymbols();
         gMain.state++;
         break;
     case 11:
@@ -2470,81 +2479,31 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(DPAD_UP))
     {
-        if (sDexNavUiDataPtr->cursorRow == ROW_WATER)
-        {
-            // Breezy: without the Hidden row, up from the water row wraps to the last land row
-            sDexNavUiDataPtr->cursorRow = ROW_LAND_BOT;
-        }
-        else
-        {
-            if (sDexNavUiDataPtr->cursorRow == ROW_LAND_TOP && sDexNavUiDataPtr->cursorCol == COL_LAND_MAX)
-                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
-
-            sDexNavUiDataPtr->cursorRow--;
-        }
-
-        PlaySE(SE_RG_BAG_CURSOR);
-        UpdateCursorPosition();
+        DexNavMoveCursorRow(-1);
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
-        if (sDexNavUiDataPtr->cursorRow == ROW_LAND_BOT)
-        {
-            if (sDexNavUiDataPtr->cursorCol > COL_WATER_MAX)
-                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
+        DexNavMoveCursorRow(1);
+    }
+    else if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
+    {
+        s32 delta = JOY_NEW(DPAD_LEFT) ? -1 : 1;
 
-            sDexNavUiDataPtr->cursorRow = ROW_WATER;
-        }
-        else
-        {
-            sDexNavUiDataPtr->cursorRow++;
-        }
-
+        sDexNavUiDataPtr->cursorCol = (sDexNavUiDataPtr->cursorCol + DEXNAV_COLS + delta) % DEXNAV_COLS;
         PlaySE(SE_RG_BAG_CURSOR);
         UpdateCursorPosition();
     }
-    else if (JOY_NEW(DPAD_LEFT))
+    else if (JOY_NEW(SELECT_BUTTON))
     {
-        if (sDexNavUiDataPtr->cursorCol == 0)
+        if (HasExtraPage())
         {
-            switch (sDexNavUiDataPtr->cursorRow)
-            {
-            case ROW_WATER:
-                sDexNavUiDataPtr->cursorCol = COL_WATER_MAX;
-                break;
-            default:
-                sDexNavUiDataPtr->cursorCol = COL_LAND_MAX;
-                break;
-            }
+            PlaySE(SE_SELECT);
+            DexNavSwitchPage();
         }
-        else
-        {
-            sDexNavUiDataPtr->cursorCol--;
-        }
-
-        PlaySE(SE_RG_BAG_CURSOR);
-        UpdateCursorPosition();
     }
-    else if (JOY_NEW(DPAD_RIGHT))
+    else if (sDexNavUiDataPtr->page == DEXNAV_PAGE_EXTRA)
     {
-        switch (sDexNavUiDataPtr->cursorRow)
-        {
-        case ROW_WATER:
-            if (sDexNavUiDataPtr->cursorCol == COL_WATER_MAX)
-                sDexNavUiDataPtr->cursorCol = 0;
-            else
-                sDexNavUiDataPtr->cursorCol++;
-            break;
-        default:
-            if (sDexNavUiDataPtr->cursorCol == COL_LAND_MAX)
-                sDexNavUiDataPtr->cursorCol = 0;
-            else
-                sDexNavUiDataPtr->cursorCol++;
-            break;
-        }
-
-        PlaySE(SE_RG_BAG_CURSOR);
-        UpdateCursorPosition();
+        // View only: R and A do nothing here
     }
     else if (JOY_NEW(R_BUTTON))
     {

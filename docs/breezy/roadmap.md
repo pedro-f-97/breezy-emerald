@@ -59,6 +59,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Easier Fishing | Implemented – Validated | `gameplay.md` |
 | Good Rod Slot Rates | Implemented – Untested | `pokemon.md` |
 | DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules, EV yield in the info panel (`gameplay.md`) |
+| DexNav fishing and honey page | Implemented – Untested | `gameplay.md` |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
 | No Extra Save Confirmation | Implemented – Validated | `gameplay.md` |
 | Continue Screen | Implemented – Validated | `gameplay.md` |
@@ -209,7 +210,7 @@ Untested); no other tree or table yet.
 
 - One `honey_mons` table per map, with the same slots as the grass; each
   tree is placed and each table defined one at a time.
-- Not yet decided: how the species show in the DexNav and the world viewer.
+- Not yet decided: how the species show in the world viewer.
 
 ### Team Aqua and Team Magma Rosters
 

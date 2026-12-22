@@ -146,7 +146,9 @@ Systems written or changed for the project, with their main code.
 - **DexNav**: given with the Pokédex; the info panel is in `src/dexnav.c`
   (held items counted from the same roll the search uses,
   `DexNavPickHeldItem()`; it shows the species' EV yield in place of the
-  search level). No Match Call starts during a search
+  search level). SELECT opens a view-only page with the map's fishing
+  species (only those the current rod level reaches; none without the rod)
+  and honey tree species. No Match Call starts during a search
   (`IsDexNavSearchActive()` in `TryStartMatchCall()`), and Repel and Lure
   steps pause (`UpdateRepelCounter()`).
 - **Ledge landing check**: the player does not jump a ledge when an
