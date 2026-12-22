@@ -161,6 +161,8 @@ Psyducks.
   Badge. New trainers: Twins Tia & Nia and Picnicker Hazel.
 - An Aroma Lady next to the honey tree explains honey trees and gives 3 Honey,
   once.
+- The Team Aqua Grunt who robs the Devon researcher drops TM46 Thief as he
+  runs away.
 
 ## Rustboro Pond
 
@@ -438,7 +440,7 @@ Psyducks.
   with no healing. After the Route 110 rival battle, Steven and the rival wait
   on the Museum 2F: Steven tells of Groudon and Kyogre and says that Kyogre
   must be woken to restore the balance, then both leave separately to look for
-  clues. Scott does not appear. TM46 Thief is not available for now. The
+  clues. Scott does not appear. The
   market decoration stall sells nothing.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the

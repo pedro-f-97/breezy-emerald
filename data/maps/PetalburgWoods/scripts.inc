@@ -87,6 +87,10 @@ PetalburgWoods_EventScript_DevonResearcherPostBattle::
 	removeobject LOCALID_PETALBURG_WOODS_GRUNT
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
+	@ Breezy Emerald: the fleeing Grunt drops TM Thief
+	msgbox PetalburgWoods_Text_GruntDroppedSomething, MSGBOX_DEFAULT
+	giveitem ITEM_TM_THIEF
+	setflag FLAG_RECEIVED_TM_THIEF
 	msgbox PetalburgWoods_Text_ThatWasAwfullyClose, MSGBOX_DEFAULT
 	giveitem ITEM_GREAT_BALL
 	goto_if_eq VAR_RESULT, FALSE, PetalburgWoods_EventScript_BagFull
@@ -366,6 +370,10 @@ PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "these important papers.\p"
 	.string "I know, I'll give you a GREAT BALL as\n"
 	.string "my thanks!$"
+
+PetalburgWoods_Text_GruntDroppedSomething:
+	.string "The GRUNT dropped something\n"
+	.string "while running away!$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
 	.string "Didn't that TEAM AQUA thug say\n"

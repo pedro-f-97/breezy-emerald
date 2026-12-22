@@ -80,6 +80,7 @@ a new one. Details live in the other documents; history lives in git.
 - Fortree City and Route 119: Steven gives the Devon Scope, Wally replaces the
   rival and gives HM02 Fly, the way south is blocked until Winona is beaten,
   and Team Aqua no longer takes over the Weather Institute.
+- TM46 Thief is dropped by the Team Aqua Grunt fleeing in Petalburg Woods.
 - Slateport City has no Team Aqua events and no Scott; the Devon parts are
   delivered to Captain Stern at the Museum entrance, without a fight.
 - Later, at the Oceanic Museum, Steven tells the story of Groudon and Kyogre:

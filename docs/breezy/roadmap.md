@@ -134,7 +134,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Route 110 Rival Battle | Implemented – Untested | `world.md` |
 | Slateport City and Oceanic Museum without Team Aqua and Scott | Implemented – Untested | `world.md` |
 | Steven and the Rival at the Oceanic Museum | Implemented – Untested | `world.md` |
-| TM46 Thief Source | Planned | Lost its Slateport source; new place not yet chosen |
+| TM46 Thief from the Petalburg Woods Grunt | Implemented – Untested | `world.md` |
 | Scott's Match Call Registration after the Battle Dome | Implemented – Untested | `world.md` |
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |
 | Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
