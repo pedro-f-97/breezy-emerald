@@ -209,6 +209,7 @@ In story order:
 | Jagged Pass | Five route trainers with two to five Pokémon each, level with Mt. Chimney; their rematches keep their old levels | 45–46 |
 | Magma Hideout | Sixteen Team Magma Grunts with two or three Pokémon each, rising floor by floor; on the top floor Tabitha with five Pokémon in the Groudon scene (Maxie is not fought) | 42–45, 46–49 |
 | Route 110 | The rival, required, with five Pokémon by Slateport City; fourteen route trainers with one to five Pokémon each, rising from Mauville City to Slateport City, open after the Groudon scene; Youngster Timmy is an exception to the novice rules, with a single optimized Aggron and a TM move; their rematches keep their old levels | 44–47, 47–50 |
+| Route 103 (east) | Eight route trainers (nine people, one double) with two to four Pokémon each, reached from Route 110; their rematches keep their old levels | 44–47 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
 | Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her ace | 42–44, 46–50 |

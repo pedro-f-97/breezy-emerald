@@ -722,13 +722,25 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shroomish
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom
+Level: 44
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Effect Spore
+Adamant Nature
+- Mach Punch
+- Seed Bomb
+- Leech Seed
+- Headbutt
 
-Roselia
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Roserade
+Level: 44
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Natural Cure
+Modest Nature
+- Giga Drain
+- Petal Blizzard
+- Toxic
+- Synthesis
 
 === TRAINER_ROSE_1 ===
 Name: ROSE
@@ -7088,9 +7100,25 @@ Music: Twins
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Skitty @ Oran Berry
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Delcatty @ Sitrus Berry
+Level: 46
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Cute Charm
+Jolly Nature
+- Fake Out
+- Play Rough
+- Double-Edge
+- Sing
+
+Granbull
+Level: 46
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Ability: Intimidate
+Adamant Nature
+- Play Rough
+- Fire Fang
+- Thunder Fang
+- Bite
 
 === TRAINER_COLTON ===
 Name: COLTON
@@ -8268,17 +8296,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magikarp
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whiscash
+Level: 45
+IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+Ability: Oblivious
+Relaxed Nature
+- Earthquake
+- Muddy Water
+- Zen Headbutt
+- Amnesia
 
-Tentacool
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt
+Level: 46
+IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+Ability: Hyper Cutter
+Adamant Nature
+- Crunch
+- Razor Shell
+- Double Hit
+- Protect
 
-Magikarp
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Seaking
+Level: 46
+IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+Ability: Water Veil
+Adamant Nature
+- Waterfall
+- Horn Attack
+- Agility
+- Aqua Ring
 
 === TRAINER_IVAN ===
 Name: IVAN
@@ -11319,13 +11365,45 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Plusle
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mawile
+Level: 45
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+Ability: Intimidate
+Adamant Nature
+- Iron Head
+- Crunch
+- Sucker Punch
+- Fake Tears
 
-Minun
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sableye
+Level: 45
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+Ability: Keen Eye
+Careful Nature
+- Shadow Ball
+- Knock Off
+- Zen Headbutt
+- Fake Out
+
+Lunatone
+Level: 45
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+Ability: Levitate
+Modest Nature
+- Psychic
+- Moonblast
+- Hypnosis
+- Cosmic Power
+
+Solrock
+Level: 45
+IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+Ability: Levitate
+Adamant Nature
+- Stone Edge
+- Zen Headbutt
+- Flare Blitz
+- Morning Sun
 
 === TRAINER_AMY_AND_LIV_2 ===
 Name: AMY & LIV
@@ -17091,9 +17169,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Voltorb
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ampharos
+Level: 45
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Static
+Modest Nature
+- Discharge
+- Power Gem
+- Dragon Pulse
+- Thunder Wave
+
+Kricketune
+Level: 45
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Technician
+Jolly Nature
+- X-Scissor
+- Night Slash
+- Fell Stinger
+- Sing
 
 === TRAINER_RHETT ===
 Name: RHETT
@@ -17104,9 +17198,45 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Makuhita
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Lucario
+Level: 44
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Inner Focus
+Jolly Nature
+- Aura Sphere
+- Bone Rush
+- Metal Claw
+- Quick Attack
+
+Toxicroak
+Level: 44
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Dry Skin
+Adamant Nature
+- Poison Jab
+- Low Kick
+- Sucker Punch
+- Taunt
+
+Conkeldurr
+Level: 45
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Guts
+Brave Nature
+- Hammer Arm
+- Rock Slide
+- Bulk Up
+- Scary Face
+
+Hawlucha
+Level: 45
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ability: Limber
+Jolly Nature
+- Flying Press
+- Aerial Ace
+- Brick Break
+- Encore
 
 === TRAINER_TYRON ===
 Name: TYRON
@@ -18123,9 +18253,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Huntail
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ability: Water Veil
+Adamant Nature
+- Crunch
+- Aqua Tail
+- Ice Fang
+- Sucker Punch
+
+Kingdra
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ability: Sniper
+Modest Nature
+- Dragon Pulse
+- Water Pulse
+- Yawn
+- Smokescreen
+
+Sharpedo
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ability: Rough Skin
+Adamant Nature
+- Liquidation
+- Crunch
+- Aqua Jet
+- Ice Fang
 
 === TRAINER_ISABELLE ===
 Name: ISABELLE
@@ -18136,9 +18292,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gorebyss
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ability: Hydration
+Modest Nature
+- Water Pulse
+- Psychic
+- Draining Kiss
+- Aqua Ring
+
+Lumineon
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Ability: Storm Drain
+Timid Nature
+- Water Pulse
+- Ice Beam
+- Safeguard
+- Aqua Ring
 
 === TRAINER_ANDRES_1 ===
 Name: ANDRES
