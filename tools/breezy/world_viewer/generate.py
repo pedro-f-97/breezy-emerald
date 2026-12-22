@@ -158,6 +158,11 @@ def nice_name(raw):
 
 # ------------------------------------------------------------------ species
 
+# Dex numbers of the base stage of each starter line and of each fossil line.
+STARTERS = {1, 4, 7, 152, 155, 158, 252, 255, 258, 387, 390, 393, 495, 498, 501, 650, 653, 656}
+FOSSILS = {138, 140, 142, 345, 347, 408, 410, 564, 566, 696, 698}
+
+
 def load_species(poke_i):
     dex = parse_enum(poke_i, 'enum NationalDexOrder')
     icon_paths = dict(re.findall(r'(gMonIcon_\w+)\[\]\s*=\s*INCGFX_U8\("([^"]+)"', poke_i))
@@ -180,6 +185,7 @@ def load_species(poke_i):
             'evos': [(e, p.strip(), t) for e, p, t in evos],
             'items': [x for x in (field(body, 'itemCommon'), field(body, 'itemRare')) if x and x != 'ITEM_NONE'],
             'learnset': field(body, 'levelUpLearnset'),
+            'special': bool(re.search(r'\.is(RestrictedLegendary|SubLegendary|Mythical)\s*=\s*(TRUE|1)\b', body)),
             'form': bool(re.search(r'\.is(MegaEvolution|PrimalReversion|UltraBurst|Gigantamax|TeraForm)\s*=\s*TRUE', body)),
         }
     return species
@@ -873,6 +879,15 @@ def main():
             line_base.setdefault(root(d), d)
     line_of = {d: line_base.get(root(d), d) for d in by_dex}
 
+    special = {sp['dex'] for sp in species.values() if sp['special']}
+
+    def category(d):
+        if line_of[d] in STARTERS:
+            return 'starter'
+        if line_of[d] in FOSSILS:
+            return 'fossil'
+        return 'legendary' if d in special else None
+
     item_where = defaultdict(list)
     for loc in locations.values():
         for m in loc['maps']:
@@ -912,6 +927,7 @@ def main():
         'species': {sp['id']: {'name': sp['name'], 'dex': sp['dex']} for sp in species.values()},
         'pokedex': [{'dex': sp['dex'], 'id': sp['id'], 'name': sp['name'], 'icon': n,
                      'line': line_of[sp['dex']],
+                     'category': category(sp['dex']),
                      'status': status.get(sp['dex'], 'missing'), 'where': mon_where.get(sp['dex'], [])}
                     for n, sp in enumerate(dex_list)],
         'items': [{'id': it['id'], 'name': it['name'] or it['id'], 'pocket': it['pocket'].title().replace('_', ' '),

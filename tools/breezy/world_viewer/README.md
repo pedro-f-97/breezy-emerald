@@ -18,7 +18,8 @@ every placed trainer is listed and can be searched by name, class,
 Pokémon or move, or filtered by place.
 
 A third mode, **Missing species**, lists the evolution lines that cannot
-be obtained in any way, one entry per line (its base stage).
+be obtained in any way, one entry per line (its base stage),
+with filters for starters, legendary and mythical species (the game's own flags) and fossils.
 
 The page is generated from the game's own source files, so it always
 shows the state of the commit it was generated from (shown in its
