@@ -118,7 +118,8 @@ a new one. Details live in the other documents; history lives in git.
 
 ## Overworld and Interface
 
-- National Pokédex from the moment the Pokédex is received.
+- National Pokédex from the moment the Pokédex is received, listing only
+  seen Pokémon.
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
 - DexNav and party screens match the summary screen; the DexNav panel

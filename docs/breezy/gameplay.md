@@ -26,7 +26,6 @@ Values that differ from the pokeemerald-expansion defaults.
 | `B_SPRITE_BLEND_LEVEL` (battle.h) | `100` | Strength of the battle sprite tint (new) |
 | `P_CAN_FORGET_HIDDEN_MOVE` (pokemon.h) | `TRUE` | HMs can be replaced |
 | `P_TRADE_EVO_LEVEL` (pokemon.h) | `36` | Trade evolutions also at level 36 (new) |
-| `P_HIDE_UNSEEN_LATER_GEN_ENTRIES` (pokemon.h) | `TRUE` | National Pokédex hides unseen entries after #721 (new) |
 | `P_GEN_7/8/9_POKEMON`, `P_REGIONAL_FORMS`, `P_GIGANTAMAX_FORMS`, `P_TERA_FORMS` (species_enabled.h) | `FALSE` | Generations I–VI only (see `pokemon.md`) |
 | `P_SUMMARY_SCREEN_MOVE_RELEARNER` (summary_screen.h) | `FALSE` | Only the Fallarbor NPC relearns moves |
 | `I_REUSABLE_TMS` (item.h) | `TRUE` | TMs are not consumed |

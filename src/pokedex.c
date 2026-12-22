@@ -2082,7 +2082,7 @@ void CreatePokedexList(u8 dexMode, u8 order)
     u32 vars[3]; //I have no idea why three regular variables are stored in an array, but whatever.
 #define temp_dexCount   vars[0]
 #define temp_isHoennDex vars[1]
-    s32 i, r5, r10;
+    s32 i, r5;
     enum NationalDexOrder temp_dexNum;
 
     sPokedexView->pokemonListCount = 0;
@@ -2111,35 +2111,22 @@ void CreatePokedexList(u8 dexMode, u8 order)
     switch (order)
     {
     case ORDER_NUMERICAL:
-        for (i = 0, r5 = 0, r10 = 0; i < temp_dexCount; i++)
+        for (i = 0, r5 = 0; i < temp_dexCount; i++)
         {
-            if (temp_isHoennDex)
-            {
-                temp_dexNum = RegionalToNationalOrder(i + 1);
-            }
-            else
-            {
-                temp_dexNum = i + 1;
-                if (GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN))
-                    r10 = 1;
-            }
+            temp_dexNum = temp_isHoennDex ? RegionalToNationalOrder(i + 1) : i + 1;
 
             if (ShouldSkipPokedexListEntry(temp_dexNum))
                 continue;
 
-            if (P_HIDE_UNSEEN_LATER_GEN_ENTRIES && !temp_isHoennDex && temp_dexNum > NATIONAL_DEX_VOLCANION
-             && !GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN))
+            // Breezy Emerald: only seen species are listed, without blank entries
+            if (!GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN))
                 continue;
 
-            if (r10 || temp_isHoennDex)
-            {
-                sPokedexView->pokedexList[r5].dexNum = temp_dexNum;
-                sPokedexView->pokedexList[r5].seen = GetSetPokedexFlag(temp_dexNum, FLAG_GET_SEEN);
-                sPokedexView->pokedexList[r5].owned = GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT);
-                if (sPokedexView->pokedexList[r5].seen)
-                    sPokedexView->pokemonListCount = r5 + 1;
-                r5++;
-            }
+            sPokedexView->pokedexList[r5].dexNum = temp_dexNum;
+            sPokedexView->pokedexList[r5].seen = TRUE;
+            sPokedexView->pokedexList[r5].owned = GetSetPokedexFlag(temp_dexNum, FLAG_GET_CAUGHT);
+            r5++;
+            sPokedexView->pokemonListCount = r5;
         }
         break;
     case ORDER_ALPHABETICAL:
