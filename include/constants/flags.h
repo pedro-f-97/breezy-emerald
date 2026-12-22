@@ -1258,8 +1258,8 @@
 #define FLAG_ITEM_ROUTE_111_PLUME_FOSSIL                            0x4AA // Breezy Emerald
 #define FLAG_ITEM_MT_CHIMNEY_PROTECTOR                              0x4AB // Breezy Emerald
 #define FLAG_ITEM_ROUTE_110_WATER_STONE                             0x4AC // Breezy Emerald (was FLAG_UNUSED_0x4AC)
-#define FLAG_UNUSED_0x4AD                                           0x4AD // Unused Flag
-#define FLAG_UNUSED_0x4AE                                           0x4AE // Unused Flag
+#define FLAG_ITEM_ROUTE_110_HYPER_POTION_1                          0x4AD // Breezy Emerald (was FLAG_UNUSED_0x4AD)
+#define FLAG_ITEM_ROUTE_110_HYPER_POTION_2                          0x4AE // Breezy Emerald (was FLAG_UNUSED_0x4AE)
 #define FLAG_UNUSED_0x4AF                                           0x4AF // Unused Flag
 #define FLAG_UNUSED_0x4B0                                           0x4B0 // Unused Flag
 #define FLAG_UNUSED_0x4B1                                           0x4B1 // Unused Flag
