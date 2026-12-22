@@ -973,64 +973,64 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 12,
-                "max_level": 12,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 36,
+                "max_level": 37,
+                "species": "SPECIES_SKUNTANK"
               },
               {
-                "min_level": 12,
-                "max_level": 12,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 36,
+                "max_level": 37,
+                "species": "SPECIES_FEAROW"
               },
               {
-                "min_level": 12,
-                "max_level": 12,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_LINOONE"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 36,
+                "max_level": 38,
+                "species": "SPECIES_ARBOK"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_LINOONE"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 36,
+                "max_level": 37,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 37,
+                "max_level": 38,
+                "species": "SPECIES_ARBOK"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_WEEZING"
               },
               {
-                "min_level": 12,
-                "max_level": 12,
-                "species": "SPECIES_WINGULL"
+                "min_level": 36,
+                "max_level": 37,
+                "species": "SPECIES_SCRAGGY"
               },
               {
-                "min_level": 12,
-                "max_level": 12,
-                "species": "SPECIES_WINGULL"
+                "min_level": 37,
+                "max_level": 38,
+                "species": "SPECIES_SCRAGGY"
               },
               {
-                "min_level": 12,
-                "max_level": 12,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 38,
+                "max_level": 38,
+                "species": "SPECIES_SKUNTANK"
               },
               {
-                "min_level": 13,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
+                "min_level": 38,
+                "max_level": 38,
+                "species": "SPECIES_FEAROW"
               }
             ]
           },
