@@ -1,5 +1,6 @@
 SlateportCity_Harbor_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SlateportCity_Harbor_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SlateportCity_Harbor_OnFrame
 	.byte 0
 
 SlateportCity_Harbor_OnTransition:
@@ -7,7 +8,82 @@ SlateportCity_Harbor_OnTransition:
 	setvar VAR_TEMP_1, 0
 	call_if_eq VAR_SLATEPORT_HARBOR_STATE, 1, SlateportCity_Harbor_EventScript_ReadyAquaEscapeScene
 	call_if_set FLAG_SYS_GAME_CLEAR, SlateportCity_Harbor_EventScript_ShowSSTidal
+	call_if_eq VAR_ROUTE110_RIVAL_STATE, 3, SlateportCity_Harbor_EventScript_ReadyStolenSubmarineScene
 	end
+
+@ Breezy Emerald: Capt. Stern tells the player, Steven and the rival where Team
+@ Aqua took his submarine (state 3, after the scene outside). State 4 ends it.
+SlateportCity_Harbor_EventScript_ReadyStolenSubmarineScene::
+	clearflag FLAG_HIDE_SLATEPORT_CITY_STEVEN_AND_RIVAL
+	clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_CAPTAIN_STERN
+	setobjectmovementtype LOCALID_SLATEPORT_HARBOR_CAPT_STERN, MOVEMENT_TYPE_FACE_RIGHT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, SlateportCity_Harbor_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+SlateportCity_Harbor_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+SlateportCity_Harbor_OnFrame:
+	map_script_2 VAR_ROUTE110_RIVAL_STATE, 3, SlateportCity_Harbor_EventScript_StolenSubmarineScene
+	.2byte 0
+
+SlateportCity_Harbor_EventScript_StolenSubmarineScene::
+	lockall
+	applymovement LOCALID_PLAYER, SlateportCity_Harbor_Movement_PlayerJoinStern
+	waitmovement 0
+	msgbox SlateportCity_Harbor_Text_SternTheyTookIt, MSGBOX_DEFAULT
+	msgbox SlateportCity_Harbor_Text_StevenWhereTo, MSGBOX_DEFAULT
+	msgbox SlateportCity_Harbor_Text_SternLateGrunt, MSGBOX_DEFAULT
+	msgbox SlateportCity_Harbor_Text_RivalAfterKyogre, MSGBOX_DEFAULT
+	msgbox SlateportCity_Harbor_Text_StevenGoInvestigate, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SLATEPORT_HARBOR_RIVAL, SlateportCity_Harbor_Movement_RivalLeave
+	applymovement LOCALID_SLATEPORT_HARBOR_STEVEN, SlateportCity_Harbor_Movement_StevenLeave
+	applymovement LOCALID_PLAYER, SlateportCity_Harbor_Movement_PlayerWatchThemLeave
+	waitmovement 0
+	playse SE_EXIT
+	removeobject LOCALID_SLATEPORT_HARBOR_RIVAL
+	removeobject LOCALID_SLATEPORT_HARBOR_STEVEN
+	setflag FLAG_HIDE_AQUA_HIDEOUT_1F_GRUNT_1_BLOCKING_ENTRANCE
+	setflag FLAG_HIDE_AQUA_HIDEOUT_1F_GRUNT_2_BLOCKING_ENTRANCE
+	setvar VAR_ROUTE110_RIVAL_STATE, 4
+	releaseall
+	end
+
+SlateportCity_Harbor_Movement_PlayerJoinStern:
+	walk_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+SlateportCity_Harbor_Movement_RivalLeave:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	set_invisible
+	step_end
+
+SlateportCity_Harbor_Movement_StevenLeave:
+	delay_16
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	set_invisible
+	step_end
+
+SlateportCity_Harbor_Movement_PlayerWatchThemLeave:
+	delay_16
+	walk_in_place_faster_right
+	step_end
 
 SlateportCity_Harbor_EventScript_ShowSSTidal::
 	clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_SS_TIDAL
@@ -292,6 +368,7 @@ SlateportCity_Harbor_EventScript_CaptStern::
 	goto_if_eq VAR_TEMP_1, 1, SlateportCity_Harbor_EventScript_TradedScanner
 	checkitem ITEM_SCANNER
 	goto_if_eq VAR_RESULT, TRUE, SlateportCity_Harbor_EventScript_AskToTradeScanner
+	goto_if_ge VAR_ROUTE110_RIVAL_STATE, 4, SlateportCity_Harbor_EventScript_WhyStealSubmarine
 	msgbox SlateportCity_Harbor_Text_ThanksToThoseParts, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
@@ -547,3 +624,30 @@ SlateportCity_Harbor_Text_HandedScannerToStern:
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
 	.string "CAPT. STERN: Thanks, {PLAYER}{KUN}!\n"
 	.string "This will help our research a lot!$"
+
+SlateportCity_Harbor_Text_SternTheyTookIt:
+	.string "CAPT. STERN: My submarine!\p"
+	.string "TEAM AQUA took my\n"
+	.string "SUBMARINE EXPLORER 1!$"
+
+SlateportCity_Harbor_Text_StevenWhereTo:
+	.string "STEVEN: Did they say where they were\n"
+	.string "taking it?$"
+
+SlateportCity_Harbor_Text_SternLateGrunt:
+	.string "CAPT. STERN: One of them came\n"
+	.string "running in late…\p"
+	.string "He was shouting that he had to make\n"
+	.string "it in time to go with the others…\p"
+	.string "To their HIDEOUT on ROUTE 108!$"
+
+SlateportCity_Harbor_Text_RivalAfterKyogre:
+	.string "{RIVAL}: A submarine…\n"
+	.string "Are they after KYOGRE, too?$"
+
+SlateportCity_Harbor_Text_StevenGoInvestigate:
+	.string "STEVEN: That's most likely it.\p"
+	.string "{PLAYER}, could you go to ROUTE 108\n"
+	.string "and investigate?\p"
+	.string "Meanwhile, I'll look for more\n"
+	.string "information about KYOGRE.$"

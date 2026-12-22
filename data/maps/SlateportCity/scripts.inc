@@ -1,12 +1,294 @@
 SlateportCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SlateportCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SlateportCity_OnFrame
 	.byte 0
 
 SlateportCity_OnTransition:
 	setvar VAR_SLATEPORT_MUSEUM_1F_STATE, 0
 	call SlateportCity_EventScript_EnterSlateport
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_MovePeopleForSternInterview
+	setflag FLAG_HIDE_SLATEPORT_CITY_SUBMARINE
+	call_if_eq VAR_ROUTE110_RIVAL_STATE, 2, SlateportCity_EventScript_ReadySubmarineScene
 	end
+
+@ Breezy Emerald: on leaving the Museum after Steven's talk (state 2), a late
+@ Team Aqua Grunt runs to the Harbor. Steven and the rival come back, the three
+@ run there and see the submarine leave. The scene goes on inside the Harbor
+@ (state 3).
+SlateportCity_EventScript_ReadySubmarineScene::
+	setflag FLAG_HIDE_MAP_NAME_POPUP
+	@ The submarine appears by itself once the Harbor comes into view
+	clearflag FLAG_HIDE_SLATEPORT_CITY_SUBMARINE
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, SlateportCity_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+SlateportCity_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+SlateportCity_OnFrame:
+	map_script_2 VAR_ROUTE110_RIVAL_STATE, 2, SlateportCity_EventScript_SubmarineScene
+	.2byte 0
+
+SlateportCity_EventScript_SubmarineScene::
+	lockall
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 31, SlateportCity_EventScript_PlayerLeaveRightDoor
+	delay 30
+	playse SE_EXIT
+	addobject LOCALID_SLATEPORT_LATE_GRUNT
+	applymovement LOCALID_SLATEPORT_LATE_GRUNT, SlateportCity_Movement_GruntLeaveMuseum
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	playbgm MUS_ENCOUNTER_AQUA, FALSE
+	msgbox SlateportCity_Text_GruntImLate, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SLATEPORT_LATE_GRUNT, SlateportCity_Movement_GruntRunToHarbor
+	applymovement LOCALID_PLAYER, SlateportCity_Movement_PlayerWatchGrunt
+	waitmovement 0
+	removeobject LOCALID_SLATEPORT_LATE_GRUNT
+	addobject LOCALID_SLATEPORT_STEVEN
+	addobject LOCALID_SLATEPORT_RIVAL
+	applymovement LOCALID_SLATEPORT_STEVEN, SlateportCity_Movement_ComeBackToPlayer
+	applymovement LOCALID_SLATEPORT_RIVAL, SlateportCity_Movement_ComeBackToPlayer
+	waitmovement 0
+	msgbox SlateportCity_Text_StevenLetsSee, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SLATEPORT_STEVEN, SlateportCity_Movement_StevenRunToHarbor
+	applymovement LOCALID_PLAYER, SlateportCity_Movement_PlayerRunToHarbor
+	applymovement LOCALID_SLATEPORT_RIVAL, SlateportCity_Movement_RivalRunToHarbor
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_SLATEPORT_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox SlateportCity_Text_RivalLookAtWater, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SLATEPORT_SUBMARINE, SlateportCity_Movement_SubmarineLeave
+	waitmovement 0
+	removeobject LOCALID_SLATEPORT_SUBMARINE
+	fadedefaultbgm
+	delay 30
+	applymovement LOCALID_SLATEPORT_STEVEN, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox SlateportCity_Text_StevenTooLate, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SLATEPORT_RIVAL, SlateportCity_Movement_RivalEnterHarbor
+	applymovement LOCALID_SLATEPORT_STEVEN, SlateportCity_Movement_StevenEnterHarbor
+	waitmovement 0
+	removeobject LOCALID_SLATEPORT_RIVAL
+	removeobject LOCALID_SLATEPORT_STEVEN
+	applymovement LOCALID_PLAYER, SlateportCity_Movement_PlayerFollowIntoHarbor
+	waitmovement 0
+	setvar VAR_ROUTE110_RIVAL_STATE, 3
+	clearflag FLAG_HIDE_MAP_NAME_POPUP
+	warp MAP_SLATEPORT_CITY_HARBOR, 11, 14
+	waitstate
+	releaseall
+	end
+
+SlateportCity_EventScript_PlayerLeaveRightDoor::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkLeft
+	waitmovement 0
+	return
+
+SlateportCity_Movement_GruntLeaveMuseum:
+	walk_fast_down
+	walk_in_place_faster_left
+	step_end
+
+SlateportCity_Movement_GruntRunToHarbor:
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+SlateportCity_Movement_PlayerWatchGrunt:
+	delay_16
+	walk_in_place_faster_down
+	delay_8
+	walk_in_place_faster_left
+	step_end
+
+SlateportCity_Movement_ComeBackToPlayer:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+SlateportCity_Movement_StevenRunToHarbor:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+SlateportCity_Movement_PlayerRunToHarbor:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+SlateportCity_Movement_RivalRunToHarbor:
+	delay_16
+	delay_8
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+SlateportCity_Movement_SubmarineLeave:
+	walk_right
+	walk_right
+	walk_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+SlateportCity_Movement_RivalEnterHarbor:
+	walk_up
+	walk_up
+	set_invisible
+	step_end
+
+SlateportCity_Movement_StevenEnterHarbor:
+	walk_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	set_invisible
+	step_end
+
+SlateportCity_Movement_PlayerFollowIntoHarbor:
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	set_invisible
+	step_end
 
 SlateportCity_EventScript_EnterSlateport::
 	setflag FLAG_VISITED_SLATEPORT_CITY
@@ -970,3 +1252,23 @@ SlateportCity_Text_ComeBackToTradeBerryPowder:
 	.string "BERRY POWDER for some medicine.\p"
 	.string "I'm always running a bazaar here.\p"
 	.string "Did you know?$"
+
+SlateportCity_Text_GruntImLate:
+	.string "GRUNT: I'm late! I'm so late!\n"
+	.string "Out of my way!$"
+
+SlateportCity_Text_StevenLetsSee:
+	.string "STEVEN: {PLAYER}! That was\n"
+	.string "TEAM AQUA!\p"
+	.string "He ran right past us, straight to\n"
+	.string "the HARBOR.\p"
+	.string "Let's go and see what's going on!$"
+
+SlateportCity_Text_RivalLookAtWater:
+	.string "{RIVAL}: Look! In the water!$"
+
+SlateportCity_Text_StevenTooLate:
+	.string "STEVEN: A submarine…\n"
+	.string "We're too late.\p"
+	.string "Someone inside must have seen\n"
+	.string "what happened. Come on!$"

@@ -4,7 +4,8 @@ SlateportCity_OceanicMuseum_2F_MapScripts::
 	.byte 0
 
 @ Breezy Emerald: after the rival battle on Route 110 (state 1), Steven and the
-@ rival wait here. The scene sets the state to 2.
+@ rival wait here. The scene sets the state to 2, which
+@ starts the submarine scene outside the Museum.
 SlateportCity_OceanicMuseum_2F_OnTransition:
 	call_if_eq VAR_ROUTE110_RIVAL_STATE, 1, SlateportCity_OceanicMuseum_2F_EventScript_ReadyStevenScene
 	end

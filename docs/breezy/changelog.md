@@ -85,7 +85,8 @@ a new one. Details live in the other documents; history lives in git.
   delivered to Captain Stern at the Museum entrance, without a fight, which
   also opens his Scanner trade at the Harbor.
 - Later, at the Oceanic Museum, Steven tells the story of Groudon and Kyogre:
-  Kyogre must be woken to restore the balance.
+  Kyogre must be woken to restore the balance. Team Aqua then steals Captain
+  Stern's submarine and takes it to a hideout on Route 108.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there
