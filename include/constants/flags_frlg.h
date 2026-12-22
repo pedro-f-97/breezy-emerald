@@ -2138,7 +2138,7 @@
 #define FLAG_HIDE_ROUTE_110_BIRCH                                   0
 #define FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA     0
 #define FLAG_HIDE_SOOTOPOLIS_CITY_MAN_1                             0
-#define FLAG_HIDE_SLATEPORT_CITY_CAPTAIN_STERN                      0
+#define FLAG_SUBMARINE_STOLEN_IN_SLATEPORT                          0
 #define FLAG_HIDE_SLATEPORT_CITY_HARBOR_CAPTAIN_STERN               0
 #define FLAG_HIDE_BATTLE_FRONTIER_SUDOWOODO                         0
 #define FLAG_HIDE_ROUTE_111_ROCK_SMASH_TIP_GUY                      0

@@ -2783,11 +2783,15 @@ MatchCall_Text_Steven1::
 	.string "there.$"
 
 MatchCall_Text_Steven2::
-	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
-	.string "I've met a lot of different\n"
-	.string "TRAINERS so far.\p"
-	.string "But you're one of a kind.\n"
-	.string "You're not like anyone else.$"
+	.string "STEVEN: {PLAYER}{KUN}!\n"
+	.string "Any news from ROUTE 108?\p"
+	.string "TEAM AQUA must have hidden that\n"
+	.string "submarine somewhere out there.\p"
+	.string "I'm going through the old records\n"
+	.string "about KYOGRE.\p"
+	.string "I still don't know where it rests,\n"
+	.string "but I won't give up.\p"
+	.string "Be careful out there!$"
 
 MatchCall_Text_Steven3::
 	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
