@@ -137,6 +137,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Steven and the Rival at the Oceanic Museum | Implemented – Untested | `world.md` |
 | Team Aqua Steals the Submarine in Slateport City | Implemented – Untested | `world.md` |
 | Aqua Hideout Entrance on Route 108 | Implemented – Untested | `world.md` |
+| Lilycove City without Team Aqua Grunts | Implemented – Untested | `world.md` |
 | TM46 Thief from the Petalburg Woods Grunt | Implemented – Untested | `world.md` |
 | Scott's Match Call Registration after the Battle Dome | Implemented – Untested | `world.md` |
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |

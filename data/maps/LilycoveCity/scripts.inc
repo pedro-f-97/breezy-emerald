@@ -53,16 +53,7 @@ LilycoveCity_EventScript_Man3::
 	end
 
 LilycoveCity_EventScript_Girl::
-	lock
-	faceplayer
-	goto_if_set FLAG_BADGE07_GET, LilycoveCity_EventScript_GirlAquaGone
-	msgbox LilycoveCity_Text_StrangeCaveInCove, MSGBOX_DEFAULT
-	release
-	end
-
-LilycoveCity_EventScript_GirlAquaGone::
-	msgbox LilycoveCity_Text_GoingToMoveDeleterForHMs, MSGBOX_DEFAULT
-	release
+	msgbox LilycoveCity_Text_GoingToMoveDeleterForHMs, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_RichBoy::
@@ -72,25 +63,25 @@ LilycoveCity_EventScript_RichBoy::
 LilycoveCity_EventScript_Sailor2::
 	lock
 	faceplayer
-	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_Sailor2AquaGone
-	msgbox LilycoveCity_Text_TeamAquaBeenTrainingWailmer, MSGBOX_DEFAULT
+	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_Sailor2WailmerGone
+	msgbox LilycoveCity_Text_WailmerSettledInCove, MSGBOX_DEFAULT
 	release
 	end
 
-LilycoveCity_EventScript_Sailor2AquaGone::
-	msgbox LilycoveCity_Text_SomeonePuntedTeamAquaOut, MSGBOX_DEFAULT
+LilycoveCity_EventScript_Sailor2WailmerGone::
+	msgbox LilycoveCity_Text_WailmerLeftCove, MSGBOX_DEFAULT
 	release
 	end
 
 LilycoveCity_EventScript_Woman2::
 	lock
 	faceplayer
-	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_Woman2AquaGone
+	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_Woman2PokemonBack
 	msgbox LilycoveCity_Text_SomeoneStoleMyPokemon, MSGBOX_DEFAULT
 	release
 	end
 
-LilycoveCity_EventScript_Woman2AquaGone::
+LilycoveCity_EventScript_Woman2PokemonBack::
 	msgbox LilycoveCity_Text_MissingPokemonCameBack, MSGBOX_DEFAULT
 	release
 	end
@@ -108,16 +99,7 @@ LilycoveCity_EventScript_ExpertF::
 	end
 
 LilycoveCity_EventScript_ExpertM2::
-	lock
-	faceplayer
-	goto_if_set FLAG_BADGE07_GET, LilycoveCity_EventScript_ExpertM2AquaGone
-	msgbox LilycoveCity_Text_TeamAquaRenovatedCavern, MSGBOX_DEFAULT
-	release
-	end
-
-LilycoveCity_EventScript_ExpertM2AquaGone::
-	msgbox LilycoveCity_Text_TeamAquaLotGoneForGood, MSGBOX_DEFAULT
-	release
+	msgbox LilycoveCity_Text_SeaBreezeForOldBones, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Sailor1::
@@ -188,40 +170,6 @@ LilycoveCity_EventScript_DepartmentStoreSign::
 
 LilycoveCity_EventScript_MoveDeletersHouseSign::
 	msgbox LilycoveCity_Text_MoveDeletersHouseSign, MSGBOX_SIGN
-	end
-
-LilycoveCity_EventScript_WailmerTrainerGrunt::
-	lockall
-	goto_if_set FLAG_MET_WAILMER_TRAINER, LilycoveCity_EventScript_MetWailmerTrainer
-	msgbox LilycoveCity_Text_WailmerLeapOutOfWater, MSGBOX_DEFAULT
-	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
-	waitmovement 0
-	msgbox LilycoveCity_Text_GetLostMessingUpTraining, MSGBOX_DEFAULT
-	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	setflag FLAG_MET_WAILMER_TRAINER
-	releaseall
-	end
-
-LilycoveCity_EventScript_MetWailmerTrainer::
-	msgbox LilycoveCity_Text_WailmerLeapOutOfWater, MSGBOX_DEFAULT
-	releaseall
-	end
-
-LilycoveCity_EventScript_AquaGrunt1::
-	msgbox LilycoveCity_Text_MovedLootIntoHideoutToday, MSGBOX_NPC
-	end
-
-LilycoveCity_EventScript_AquaGrunt2::
-	msgbox LilycoveCity_Text_ChanceToDoBigThings, MSGBOX_NPC
-	end
-
-LilycoveCity_EventScript_AquaGrunt3::
-	msgbox LilycoveCity_Text_DontGoNearCaveInCove, MSGBOX_NPC
-	end
-
-LilycoveCity_EventScript_AquaGrunt4::
-	msgbox LilycoveCity_Text_IfWorldBecomesOurs, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Rival::
@@ -540,51 +488,12 @@ LilycoveCity_Text_BrendanYouGoingToBattleFrontier:
 	.string "FRONTIER.\p"
 	.string "Well, anyway, hang in there!$"
 
-LilycoveCity_Text_MovedLootIntoHideoutToday:
-	.string "Fufufu…\p"
-	.string "We moved more loot into our secret\n"
-	.string "HIDEOUT today…\p"
-	.string "Wh-who are you?!\n"
-	.string "I was just talking to myself!$"
-
-LilycoveCity_Text_ChanceToDoBigThings:
-	.string "I'm just a GRUNT, so I don't know what\n"
-	.string "the BOSS is thinking…\p"
-	.string "But being on TEAM AQUA, I know I'll get\n"
-	.string "the chance to do big things!\p"
-	.string "Wh-who are you?!\n"
-	.string "I was just talking to myself!$"
-
-LilycoveCity_Text_DontGoNearCaveInCove:
-	.string "Hey, you!\p"
-	.string "Don't go near the cave in the cove!\p"
-	.string "Why? You don't need a reason why!\n"
-	.string "I'm an adult, so you just listen to me!$"
-
-LilycoveCity_Text_IfWorldBecomesOurs:
-	.string "If this whole wide world becomes ours,\n"
-	.string "TEAM AQUA's, it will be a happier\l"
-	.string "place for POKéMON, too.$"
-
-LilycoveCity_Text_WailmerLeapOutOfWater:
-	.string "There! WAILMER!\n"
-	.string "Leap out of the water now!$"
-
-LilycoveCity_Text_GetLostMessingUpTraining:
-	.string "Hunh? What do you want?\p"
-	.string "You're messing up our training,\n"
-	.string "so can you, like, get lost?$"
-
 LilycoveCity_Text_ContestHallInTown:
 	.string "There's a POKéMON CONTEST HALL\n"
 	.string "right in this here town. \p"
 	.string "That means well-raised POKéMON will\n"
 	.string "come from all over the country.\p"
 	.string "My heart swells with excitement!$"
-
-LilycoveCity_Text_StrangeCaveInCove:
-	.string "Have you seen that strange cave in\n"
-	.string "the cove at the edge of town?$"
 
 LilycoveCity_Text_GoingToMoveDeleterForHMs:
 	.string "I'm going to teach my POKéMON some new\n"
@@ -600,25 +509,22 @@ LilycoveCity_Text_ImFromKanto:
 	.string "Could there be rare POKéMON that live\n"
 	.string "only in this area?$"
 
-LilycoveCity_Text_TeamAquaBeenTrainingWailmer:
-	.string "TEAM AQUA's been training their\n"
-	.string "WAILMER in the cove.\p"
+LilycoveCity_Text_WailmerSettledInCove:
+	.string "A bunch of WAILMER has settled in\n"
+	.string "the cove.\p"
 	.string "We SAILORS can't get our boats out\n"
 	.string "to sea with them in the way!$"
 
-LilycoveCity_Text_SomeonePuntedTeamAquaOut:
+LilycoveCity_Text_WailmerLeftCove:
 	.string "Ahoy, did you know?\p"
-	.string "Someone punted TEAM AQUA out of\n"
-	.string "the way for us!\p"
-	.string "That got the WAILMER out of the cove,\n"
+	.string "The WAILMER have left the cove,\n"
 	.string "so we can get our boats out again.$"
 
 LilycoveCity_Text_SomeoneStoleMyPokemon:
 	.string "I was taking a relaxing snooze at the\n"
 	.string "seaside inn to the sound of waves…\p"
 	.string "When someone stole my POKéMON!\p"
-	.string "Who's the abductor?\n"
-	.string "TEAM AQUA? Is it TEAM AQUA?$"
+	.string "Who could have done such a thing?$"
 
 LilycoveCity_Text_MissingPokemonCameBack:
 	.string "My missing POKéMON…\n"
@@ -643,23 +549,11 @@ LilycoveCity_Text_SixtyYearsAgoHusbandProposed:
 	.string "The sea remains as beautiful as ever.\p"
 	.string "Mufufufu mufufufufufu…$"
 
-LilycoveCity_Text_TeamAquaRenovatedCavern:
-	.string "Hm, you know of the peculiar cavern\n"
-	.string "in this cove?\p"
-	.string "That had been a natural formation,\n"
-	.string "but then that TEAM AQUA lot came\l"
-	.string "along and made their renovations.\p"
-	.string "They call themselves\n"
-	.string "the “nature-loving TEAM AQUA”!\p"
-	.string "But what they do and what they say\n"
-	.string "don't match at all!$"
-
-LilycoveCity_Text_TeamAquaLotGoneForGood:
-	.string "That cave in the cove…\p"
-	.string "I didn't notice it right away,\n"
-	.string "but it's completely empty now.\p"
-	.string "That TEAM AQUA lot, they must\n"
-	.string "have gone away for good.$"
+LilycoveCity_Text_SeaBreezeForOldBones:
+	.string "The sea breeze in this cove does\n"
+	.string "wonders for these old bones.\p"
+	.string "At my age, that's worth more than\n"
+	.string "any treasure!$"
 
 LilycoveCity_Text_CitySign:
 	.string "LILYCOVE CITY\p"

@@ -455,6 +455,7 @@ Psyducks.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism
-  Scale.
+  Scale. There are no Team Aqua Grunts in the city; the Wailmer still block
+  the cove until the submarine leaves the Aqua Hideout.
 - **Battle Frontier**: Scott gives a Pearl String (50 wins) and a Big Nugget
   (100 wins) instead of the shields.
