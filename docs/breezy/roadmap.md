@@ -86,6 +86,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: Battle HP Boxes and Tabs | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Battle Status Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Link Battle Vs. Screen | Implemented – Untested | `gameplay.md` |
+| Emerald Style: Birch's Introduction | Implemented – Untested | `gameplay.md` |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
 | "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |

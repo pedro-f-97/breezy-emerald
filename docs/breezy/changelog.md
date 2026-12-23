@@ -166,7 +166,8 @@ a new one. Details live in the other documents; history lives in git.
   popup, with the selected option highlighted; the FRAME option was removed.
 - Cut emerald background and green panels on the Pokédex, DexNav, party,
   summary, Bag, Berry tag, shop, PC, options, Trainer Card,
-  continue screen, naming screen and all the PokéNav screens.
+  continue screen, naming screen, Birch's introduction and all the PokéNav
+  screens.
 - The PokéNav menu shows where you are, your registered Trainers and whether
   one nearby wants a rematch.
 - PC boxes all share one look; the wallpapers were removed.

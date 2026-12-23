@@ -173,6 +173,8 @@ Systems written or changed for the project, with their main code.
 - **Trainer Card**: always green, with its stars in gold instead of a color for
   each star; the back lists every record, also those at zero. A turns the card
   over and B closes it from both sides (`src/trainer_card.c`).
+- **Birch's introduction**: he shows a Zigzagoon instead of Lotad
+  (`src/main_menu.c`).
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the
