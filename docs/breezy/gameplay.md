@@ -144,7 +144,7 @@ Systems written or changed for the project, with their main code.
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
   because the map takes the other backgrounds. Pages drawn on windows (options,
-  Berry tag and PokéNav menus) use `DrawPageBar()`, `DrawPagePanel()`,
+  Berry tag, PokéNav menus and Match Call) use `DrawPageBar()`, `DrawPagePanel()`,
   `DrawPageLabel()` and `DrawPageRow()`.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon

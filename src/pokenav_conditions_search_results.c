@@ -695,6 +695,7 @@ static void CreateSearchResultsList(void)
     template.maxShowed = 8;
     template.fillValue = 2;
     template.fontId = FONT_NORMAL;
+    template.pageWindowId = WINDOW_NONE;
     template.bufferItemFunc = (PokenavListBufferItemFunc)BufferSearchMonListItem;
     template.iconDrawFunc = NULL;
     CreatePokenavList(&sConditionSearchResultBgTemplates[1], &template, 0);

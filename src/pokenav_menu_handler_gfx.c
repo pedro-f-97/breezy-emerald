@@ -365,10 +365,11 @@ static u32 LoopedTask_ReShowDescription(s32 state)
 }
 
 // For selecting a feature option from a menu, e.g. the Map, Match Call, Beauty search, etc.
-// The map keeps the top bar, the other features still have the help bar at the bottom
+// The map and Match Call keep the top bar, the other features still have the help bar at the bottom
 static u32 LoopedTask_OpenPokenavFeature(s32 state)
 {
-    bool32 keepsBar = GetCurrentMenuItemId() == POKENAV_MENUITEM_MAP;
+    u32 item = GetCurrentMenuItemId();
+    bool32 keepsBar = item == POKENAV_MENUITEM_MAP || item == POKENAV_MENUITEM_MATCH_CALL;
 
     switch (state)
     {

@@ -43,6 +43,7 @@ struct PokenavListTemplate
     u8 maxShowed;
     u8 fillValue;
     u8 fontId;
+    u8 pageWindowId; // window under the list, where the highlight is drawn. WINDOW_NONE for the old look
     PokenavListBufferItemFunc bufferItemFunc;
     void (*iconDrawFunc)(u16 windowId, u32 listItemId, u32 baseTile);
 };
@@ -181,6 +182,7 @@ enum
     HELPBAR_CONDITION_MARKINGS,
     HELPBAR_MC_TRAINER_LIST,
     HELPBAR_MC_CALL_MENU,
+    HELPBAR_MC_MESSAGE,
     HELPBAR_MC_CHECK_PAGE,
     HELPBAR_RIBBONS_MON_LIST,
     HELPBAR_RIBBONS_LIST,

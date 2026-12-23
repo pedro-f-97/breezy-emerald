@@ -76,6 +76,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: PC | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Options and Berry Tag | Implemented – Untested | `gameplay.md` |
 | Emerald Style: PokéNav Menus and Map | Implemented – Untested | `gameplay.md` |
+| Emerald Style: Match Call | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Other Screens | Planned | See Plans |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
@@ -195,7 +196,7 @@ Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
 Every screen gets the same top bar, tabs, light panels and green accents over
 an emerald background; the older screens get a new layout. In this order:
 
-1. PokéNav: Match Call, then Condition and Ribbons.
+1. PokéNav: Condition and Ribbons.
 2. Trainer card, save, continue screen, naming and map name popup.
 3. Battle: text box, move menus and HP bars.
 

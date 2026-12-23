@@ -689,6 +689,7 @@ static void CreateRibbonMonsList(void)
     template.maxShowed = 8;
     template.fillValue = 2;
     template.fontId = FONT_NORMAL;
+    template.pageWindowId = WINDOW_NONE;
     template.bufferItemFunc = BufferRibbonMonInfoText;
     template.iconDrawFunc = NULL;
     CreatePokenavList(&sMonRibbonListBgTemplates[1], &template, 0);
