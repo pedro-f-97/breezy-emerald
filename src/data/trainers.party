@@ -3594,9 +3594,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Qwilfish
+Level: 47
+IVs: 9 HP / 16 Atk / 11 Def / 4 SpA / 6 SpD / 10 Spe
+Ability: Poison Point
+Impish Nature
+- Poison Jab
+- Brine
+- Toxic Spikes
+- Minimize
+
+Sharpedo @ Mystic Water
+Level: 48
+IVs: 6 HP / 19 Atk / 5 Def / 11 SpA / 8 SpD / 9 Spe
+Ability: Rough Skin
+Naughty Nature
+- Liquidation
+- Crunch
+- Aqua Jet
+- Swagger
 
 === TRAINER_JEROME ===
 Name: JEROME
@@ -3620,9 +3636,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Drifblim
+Level: 48
+IVs: 20 HP / 6 Atk / 5 Def / 9 SpA / 8 SpD / 11 Spe
+Ability: Aftermath
+Hasty Nature
+- Shadow Ball
+- Gust
+- Minimize
+- Astonish
+
+Jellicent @ Spell Tag
+Level: 48
+IVs: 10 HP / 4 Atk / 9 Def / 16 SpA / 17 SpD / 7 Spe
+Ability: Cursed Body
+Quiet Nature
+- Hex
+- Brine
+- Recover
+- Night Shade
 
 === TRAINER_DAVID ===
 Name: DAVID
@@ -17033,13 +17065,25 @@ Music: Swimmer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Goldeen
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Luvdisc @ Oran Berry
+Level: 47
+IVs: 8 HP / 4 Atk / 6 Def / 15 SpA / 10 SpD / 9 Spe
+Ability: Swift Swim
+Hardy Nature
+- Water Pulse
+- Draining Kiss
+- Charm
+- Aqua Ring
 
-Tentacool
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Corsola
+Level: 47
+IVs: 10 HP / 5 Atk / 15 Def / 7 SpA / 8 SpD / 3 Spe
+Ability: Natural Cure
+Docile Nature
+- Bubble Beam
+- Ancient Power
+- Life Dew
+- Harden
 
 === TRAINER_CHRIS ===
 Name: CHRIS
@@ -18496,9 +18540,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Accelgor
+Level: 47
+IVs: 5 HP / 9 Atk / 7 Def / 16 SpA / 4 SpD / 18 Spe
+Ability: Hydration
+Timid Nature
+- Bug Buzz
+- Giga Drain
+- Swift
+- Recover
+
+Bouffalant @ Sitrus Berry
+Level: 47
+IVs: 19 HP / 10 Atk / 8 Def / 3 SpA / 11 SpD / 5 Spe
+Ability: Reckless
+Relaxed Nature
+- Head Charge
+- Throat Chop
+- Reversal
+- Scary Face
+
+Starmie
+Level: 48
+IVs: 7 HP / 6 Atk / 11 Def / 10 SpA / 9 SpD / 17 Spe
+Ability: Illuminate
+Serious Nature
+- Surf
+- Psychic
+- Rapid Spin
+- Confuse Ray
 
 === TRAINER_CORY_1 ===
 Name: CORY
@@ -18509,17 +18579,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Raticate
+Level: 47
+IVs: 8 HP / 17 Atk / 6 Def / 5 SpA / 9 SpD / 11 Spe
+Ability: Guts
+Bashful Nature
+- Crunch
+- Super Fang
+- Sucker Punch
+- Take Down
 
-Machop
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel @ Oran Berry
+Level: 47
+IVs: 11 HP / 7 Atk / 4 Def / 8 SpA / 18 SpD / 10 Spe
+Ability: Liquid Ooze
+Sassy Nature
+- Surf
+- Poison Jab
+- Hex
+- Supersonic
 
-Tentacool
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp
+Level: 48
+IVs: 16 HP / 18 Atk / 9 Def / 3 SpA / 7 SpD / 6 Spe
+Ability: No Guard
+Brave Nature
+- Dual Chop
+- Strength
+- Knock Off
+- Low Sweep
 
 === TRAINER_CAROLINA ===
 Name: CAROLINA
@@ -18531,17 +18619,35 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Manectric
-Level: 24
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Zoroark @ Focus Sash
+Level: 48
+IVs: 9 HP / 6 Atk / 7 Def / 21 SpA / 5 SpD / 20 Spe
+Ability: Illusion
+Timid Nature
+- Dark Pulse
+- Flamethrower
+- Nasty Plot
+- Night Daze
 
-Swellow
-Level: 24
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Cinccino @ Silk Scarf
+Level: 48
+IVs: 7 HP / 22 Atk / 9 Def / 4 SpA / 6 SpD / 21 Spe
+Ability: Skill Link
+Jolly Nature
+- Tail Slap
+- Rock Blast
+- Bullet Seed
+- Knock Off
 
-Manectric
-Level: 24
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Manectric @ Life Orb
+Level: 49
+IVs: 10 HP / 5 Atk / 8 Def / 22 SpA / 7 SpD / 20 Spe
+Ability: Lightning Rod
+Timid Nature
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Snarl
 
 === TRAINER_ELIJAH ===
 Name: ELIJAH

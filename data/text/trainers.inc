@@ -635,20 +635,6 @@ Route106_Text_KylaPostBattle:
 	.string "Drifting along with the waves…\n"
 	.string "I love it! Why don't you give it a try?$"
 
-Route107_Text_DarrinIntro:
-	.string "Yawn…\p"
-	.string "I must have drifted off to sleep while\n"
-	.string "I was drifting in the waves.$"
-
-Route107_Text_DarrinDefeated:
-	.string "Ahaha, I lost…\n"
-	.string "I'll take a snooze, I think…$"
-
-Route107_Text_DarrinPostBattle:
-	.string "Floating and being rocked by\n"
-	.string "the waves--it's like sleeping in\l"
-	.string "a plush, comfy bed.$"
-
 Route107_Text_TonyIntro:
 	.string "The sea is like my backyard.\n"
 	.string "Let's battle!$"
@@ -680,28 +666,6 @@ Route107_Text_TonyRematchPostBattle:
 	.string "What you learn in battle makes you\n"
 	.string "a stronger TRAINER.\l"
 	.string "The waves taught me that.$"
-
-Route107_Text_DeniseIntro:
-	.string "Do you know a little town called\n"
-	.string "DEWFORD?$"
-
-Route107_Text_DeniseDefeated:
-	.string "I hate this!$"
-
-Route107_Text_DenisePostBattle:
-	.string "A weird saying is getting really\n"
-	.string "trendy at DEWFORD HALL.$"
-
-Route107_Text_BethIntro:
-	.string "Did you want to battle me?\n"
-	.string "Sure, I'll go with you!$"
-
-Route107_Text_BethDefeated:
-	.string "I wasn't good enough for you.$"
-
-Route107_Text_BethPostBattle:
-	.string "I think you're going to keep getting\n"
-	.string "better. I'll go for it, too!$"
 
 Route107_Text_LisaIntro:
 	.string "LISA: We challenge you as a sister\n"
@@ -750,18 +714,6 @@ Route107_Text_CamronPostBattle:
 	.string "to do after this.\p"
 	.string "Am I going to be okay?$"
 
-Route108_Text_JeromeIntro:
-	.string "My dream is to swim the world's seven\n"
-	.string "seas!$"
-
-Route108_Text_JeromeDefeated:
-	.string "I won't be able to swim the seven seas\n"
-	.string "like this…$"
-
-Route108_Text_JeromePostBattle:
-	.string "Playing with marine POKéMON is one of\n"
-	.string "the pleasures of swimming!$"
-
 Route108_Text_MatthewIntro:
 	.string "Ahoy, there! Are you going out to\n"
 	.string "the ABANDONED SHIP, too?$"
@@ -773,30 +725,6 @@ Route108_Text_MatthewDefeated:
 Route108_Text_MatthewPostBattle:
 	.string "Some people even go inside that\n"
 	.string "ABANDONED SHIP.$"
-
-Route108_Text_TaraIntro:
-	.string "My liar of a boyfriend told me that\n"
-	.string "I look great in a bikini…$"
-
-Route108_Text_TaraDefeated:
-	.string "Oh, boo!$"
-
-Route108_Text_TaraPostBattle:
-	.string "Even if it's a lie, I love being told\n"
-	.string "I look great…\l"
-	.string "We girls are so complex…$"
-
-Route108_Text_MissyIntro:
-	.string "I love the sea!\n"
-	.string "I forget all my worries when I swim!$"
-
-Route108_Text_MissyDefeated:
-	.string "When I lose a battle, I get all\n"
-	.string "stressed out!$"
-
-Route108_Text_MissyPostBattle:
-	.string "Work off your stress by swimming!\n"
-	.string "It's so healthy!$"
 
 Route108_Text_CoryIntro:
 	.string "I love WATER-type POKéMON.\n"
