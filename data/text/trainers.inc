@@ -440,6 +440,30 @@ Route104_Text_DarianPostBattle:
 	.string "Hey, MAGIKARP, you sure don't live up\n"
 	.string "to your name, do you?$"
 
+Route104_Text_MeganIntro:
+	.string "I was having a picnic when this big\n"
+	.string "fellow ate all my sandwiches!\p"
+	.string "Now we're best friends!$"
+
+Route104_Text_MeganDefeat:
+	.string "Maybe he ate too much…$"
+
+Route104_Text_MeganPostBattle:
+	.string "There are lots of TAUROS on the\n"
+	.string "other side of PETALBURG CITY.$"
+
+Route104_Text_HugoIntro:
+	.string "My POKéMON are raised with lots of\n"
+	.string "love and plenty of good food!\p"
+	.string "You'll learn a lot by battling them!$"
+
+Route104_Text_HugoDefeat:
+	.string "You raise yours well, too!$"
+
+Route104_Text_HugoPostBattle:
+	.string "Every battle helps POKéMON grow.\n"
+	.string "Even the ones we lose!$"
+
 Route105_Text_FosterIntro:
 	.string "There's supposed to be a mystical\n"
 	.string "rock around here.\l"

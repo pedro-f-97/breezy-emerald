@@ -824,6 +824,16 @@ Route104_EventScript_Darian::
 	msgbox Route104_Text_DarianPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route104_EventScript_Megan::
+	trainerbattle_single TRAINER_MEGAN, Route104_Text_MeganIntro, Route104_Text_MeganDefeat
+	msgbox Route104_Text_MeganPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route104_EventScript_Hugo::
+	trainerbattle_single TRAINER_HUGO, Route104_Text_HugoIntro, Route104_Text_HugoDefeat
+	msgbox Route104_Text_HugoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 Route104_Text_BrineyLivesInSeasideCottage:
 	.string "That seaside cottage is where\n"
 	.string "MR. BRINEY lives.\p"

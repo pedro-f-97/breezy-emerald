@@ -471,35 +471,59 @@ Carvanha
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_GRUNT_MUSEUM_1 ===
-Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
-Gender: Male
-Music: Aqua
+=== TRAINER_MEGAN ===
+Name: MEGAN
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / HP Aware
 
-Carvanha
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tauros
+Level: 7
+IVs: 4 HP / 5 Atk / 2 Def / 1 SpA / 3 SpD / 2 Spe
+Ability: Intimidate
+Lax Nature
+- Tackle
+- Tail Whip
+- Work Up
 
-=== TRAINER_GRUNT_MUSEUM_2 ===
-Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
+=== TRAINER_HUGO ===
+Name: HUGO
+Class: Pkmn Breeder
+Pic: Pokemon Breeder M
 Gender: Male
-Music: Aqua
+Music: Male
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / HP Aware
 
-Zubat
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Happiny
+Level: 6
+IVs: 7 HP / 1 Atk / 3 Def / 2 SpA / 4 SpD / 0 Spe
+Ability: Natural Cure
+Bold Nature
+- Pound
+- Copycat
+- Defense Curl
 
-Carvanha
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dunsparce
+Level: 6
+IVs: 3 HP / 8 Atk / 4 Def / 1 SpA / 2 SpD / 3 Spe
+Ability: Run Away
+Hardy Nature
+- Flail
+- Mud-Slap
+- Defense Curl
+
+Pachirisu
+Level: 7
+IVs: 2 HP / 4 Atk / 3 Def / 5 SpA / 1 SpD / 8 Spe
+Ability: Pickup
+Naive Nature
+- Thunder Shock
+- Quick Attack
+- Growl
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
 Name: GRUNT
@@ -17032,6 +17056,15 @@ Modest Nature
 - Tackle
 - Smokescreen
 - Acid
+
+Shellos
+Level: 7
+IVs: 6 HP / 2 Atk / 4 Def / 7 SpA / 1 SpD / 3 Spe
+Ability: Sticky Hold
+Calm Nature
+- Water Gun
+- Mud-Slap
+- Harden
 
 === TRAINER_HAILEY ===
 Name: HAILEY

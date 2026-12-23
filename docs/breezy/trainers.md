@@ -171,7 +171,7 @@ In story order:
 | Route 103 | Required Youngster, then the rival | 4–5 |
 | Route 102 | Four route trainers | 5–6 |
 | Petalburg City | Wally, required | 7 |
-| Route 104 | Three route trainers | 7–8 |
+| Route 104 | Five route trainers | 6–8 |
 | Petalburg Woods | Route trainers, the Devon scene Grunt, Twins Tia & Nia | 7–9 |
 | Rustboro Pond | Six trainers | 9–10 |
 | Route 116, Rusturf Tunnel | Ten route trainers and three Grunts | 12–14 |
