@@ -1,17 +1,15 @@
-// Title menu screen, shown by the main menu.
+// Title menu screen, shown by the main menu, in the emerald style (see breezy_ui.h).
 // With a saved game it shows the player's mugshot, name, Pokédex and badge
-// counts, the saved location, the play time and the party, above the
-// Continue / New Game / Option buttons. Without one only the New Game and
-// Option buttons are shown. The selected button is
-// highlighted with GPU window 0 while everything else is darkened. The build
-// ID is printed in the bottom right corner.
+// counts, the saved location, the play time and the party, with the Continue
+// option on top and New Game and Option under it. Without one only the New Game
+// and Option buttons are shown. The build ID is printed in the bottom left corner.
 //
-// Graphics from Mudskip's main menu (TeamAquasHideout/pokeemerald, branch
-// main_menu; female variants by mudskipper13), used with credit. See the
-// Credits section of docs/breezy/README.md.
+// Mugshots from Mudskip's main menu (TeamAquasHideout/pokeemerald, branch
+// main_menu), used with credit. See the Credits section of docs/breezy/README.md.
 
 #include "global.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "continue_menu.h"
 #include "decompress.h"
 #include "event_data.h"
@@ -50,39 +48,45 @@ enum ContinueMenuButton
 
 enum ContinueMenuWindow
 {
-    WIN_LOCATION_TIME,
-    WIN_TRAINER_INFO,
-    WIN_BUILD_ID,
+    WIN_BAR,
+    WIN_PAGE,
 };
 
-#define TAG_MUGSHOT     0x5A10
-#define TAG_MON_SLOT    0x5A11
+#define TAG_MUGSHOT             0x5A10
 
-#define MON_SLOT_X      144
-#define MON_SLOT_Y      38
-#define MON_SLOT_GAP    32
+#define BACKGROUND_PALETTE_ID   1
 
-#define DARKEN_LEVEL    7
+// Coordinates on the page
+#define PANEL_X                 1
+#define PANEL_WIDTH             (DISPLAY_WIDTH - 2 * PANEL_X)
+#define BUTTON_HEIGHT           22
+#define SAVE_Y                  2
+#define SAVE_HEIGHT             99
+#define SAVE_BUTTONS_Y          (SAVE_Y + SAVE_HEIGHT + 3)
+#define SAVE_BUTTON_WIDTH       117
+#define NO_SAVE_BUTTON_Y(row)   (2 + (row) * (BUTTON_HEIGHT + 3))
+#define LOCATION_X              84
+#define LOCATION_WIDTH          110
+#define VALUES_RIGHT            231
+#define MUGSHOT_X               4
+#define MUGSHOT_Y               23
+#define MUGSHOT_WIDTH           74
+#define MUGSHOT_HEIGHT          74
+#define INFO_X                  84
+#define INFO_LABEL_WIDTH        41
+#define INFO_RIGHT              150
+#define NAME_Y                  26
+#define INFO_ROW_Y(row)         (46 + (row) * 19)
+#define BUILD_ID_Y              130
 
-// Without a save the buttons move up by this many pixels, to where the
-// Continue panel is; the panel itself ends up below the screen.
-#define NO_SAVE_SCROLL          96
+// Centers of the party icons on the screen
+#define MON_X(slot)             (167 + (slot) % 3 * 27)
+#define MON_Y(slot)             (55 + (slot) / 3 * 34)
 
 struct ContinueMenu
 {
     MainCallback exitCallback;
-    u8 loadState;
     u8 button;
-    u8 mugshotSpriteId;
-    u8 slotSpriteIds[PARTY_SIZE];
-    u8 iconSpriteIds[PARTY_SIZE];
-    u16 bg1Tilemap[0x400];
-    u16 bg2Tilemap[0x400];
-};
-
-struct ButtonArea
-{
-    u8 left, right, top, bottom;
 };
 
 static EWRAM_DATA struct ContinueMenu *sMenu = NULL;
@@ -96,22 +100,6 @@ static void Task_ContinueMenu_WaitFadeIn(u8 taskId);
 static void Task_ContinueMenu_HandleInput(u8 taskId);
 static void Task_ContinueMenu_Exit(u8 taskId);
 
-static const u32 sMainTilesMale[] = INCGFX_U32("graphics/continue_menu/main_tiles.png", ".4bpp.smol");
-static const u32 sMainTilemapMale[] = INCGFX_U32("graphics/continue_menu/main_tiles.bin", ".smolTM");
-static const u16 sMainPalMale[] = INCGFX_U16("graphics/continue_menu/main_tiles.png", ".gbapal");
-static const u32 sMainTilesFemale[] = INCGFX_U32("graphics/continue_menu/main_tiles_fem.png", ".4bpp.smol");
-static const u32 sMainTilemapFemale[] = INCGFX_U32("graphics/continue_menu/main_tiles_fem.bin", ".smolTM");
-static const u16 sMainPalFemale[] = INCGFX_U16("graphics/continue_menu/main_tiles_fem.png", ".gbapal");
-
-static const u32 sScrollTiles[] = INCGFX_U32("graphics/continue_menu/scroll_tiles.png", ".4bpp.smol");
-static const u32 sScrollTilemap[] = INCGFX_U32("graphics/continue_menu/scroll_tiles.bin", ".smolTM");
-static const u16 sScrollPal[] = INCGFX_U16("graphics/continue_menu/scroll_tiles.png", ".gbapal");
-
-static const u32 sMonSlotGfxMale[] = INCGFX_U32("graphics/continue_menu/icon_shadow.png", ".4bpp.smol");
-static const u16 sMonSlotPalMale[] = INCGFX_U16("graphics/continue_menu/icon_shadow.png", ".gbapal");
-static const u32 sMonSlotGfxFemale[] = INCGFX_U32("graphics/continue_menu/icon_shadow_fem.png", ".4bpp.smol");
-static const u16 sMonSlotPalFemale[] = INCGFX_U16("graphics/continue_menu/icon_shadow_fem.png", ".gbapal");
-
 static const u32 sMugshotGfxMale[] = INCGFX_U32("graphics/continue_menu/brendan_mugshot.png", ".4bpp.smol");
 static const u16 sMugshotPalMale[] = INCGFX_U16("graphics/continue_menu/brendan_mugshot.png", ".gbapal");
 static const u32 sMugshotGfxFemale[] = INCGFX_U32("graphics/continue_menu/may_mugshot.png", ".4bpp.smol");
@@ -119,59 +107,17 @@ static const u16 sMugshotPalFemale[] = INCGFX_U16("graphics/continue_menu/may_mu
 
 static const struct BgTemplate sBgTemplates[] =
 {
-    { .bg = 0, .charBaseIndex = 0, .mapBaseIndex = 31, .priority = 0 }, // text
-    { .bg = 1, .charBaseIndex = 3, .mapBaseIndex = 30, .priority = 1 }, // panels and buttons
-    { .bg = 2, .charBaseIndex = 2, .mapBaseIndex = 28, .priority = 2 }, // scrolling pattern
+    { .bg = 0, .charBaseIndex = 0, .mapBaseIndex = 30, .priority = 1 }, // page
+    { .bg = 1, .charBaseIndex = 2, .mapBaseIndex = 31, .priority = 2 }, // background
 };
 
 static const struct WindowTemplate sWindowTemplates[] =
 {
-    [WIN_LOCATION_TIME] =
-    {
-        .bg = 0,
-        .tilemapLeft = 10,
-        .tilemapTop = 1,
-        .width = 18,
-        .height = 2,
-        .paletteNum = 0,
-        .baseBlock = 1,
-    },
-    [WIN_TRAINER_INFO] =
-    {
-        .bg = 0,
-        .tilemapLeft = 8,
-        .tilemapTop = 4,
-        .width = 10,
-        .height = 7,
-        .paletteNum = 0,
-        .baseBlock = 1 + 18 * 2,
-    },
-    [WIN_BUILD_ID] =
-    {
-        .bg = 0,
-        .tilemapLeft = 18,
-        .tilemapTop = 18,
-        .width = 12,
-        .height = 2,
-        .paletteNum = 0,
-        .baseBlock = 1 + 18 * 2 + 10 * 7,
-    },
+    [WIN_BAR] = PAGE_BAR_WINDOW(0, 0),
+    [WIN_PAGE] = PAGE_WINDOW(0, 0),
     DUMMY_WIN_TEMPLATE
 };
 
-// Screen areas (in pixels) of the buttons baked into the panel tilemap.
-static const struct ButtonArea sButtonAreas[BUTTON_COUNT] =
-{
-    [BUTTON_CONTINUE] = { .left = 7,   .right = 233, .top = 7,   .bottom = 89 },
-    [BUTTON_NEW_GAME] = { .left = 7,   .right = 113, .top = 103, .bottom = 122 },
-    [BUTTON_OPTION]   = { .left = 126, .right = 233, .top = 103, .bottom = 122 },
-};
-
-// Text uses the panel palette: transparent background, white text, dark shadow.
-static const u8 sTextColors[] = {TEXT_COLOR_TRANSPARENT, 2, 5};
-
-static const u8 sText_Pokedex[] = _("Pokédex {STR_VAR_1}");
-static const u8 sText_Badges[] = _("Badges {STR_VAR_1}");
 static const u8 sText_BuildId[] = _(BUILD_ID);
 
 static const struct OamData sOam_64x64 =
@@ -181,29 +127,11 @@ static const struct OamData sOam_64x64 =
     .priority = 0,
 };
 
-static const struct OamData sOam_32x32 =
-{
-    .shape = SPRITE_SHAPE(32x32),
-    .size = SPRITE_SIZE(32x32),
-    .priority = 1,
-};
-
 static const struct SpriteTemplate sSpriteTemplate_Mugshot =
 {
     .tileTag = TAG_MUGSHOT,
     .paletteTag = TAG_MUGSHOT,
     .oam = &sOam_64x64,
-    .anims = gDummySpriteAnimTable,
-    .images = NULL,
-    .affineAnims = gDummySpriteAffineAnimTable,
-    .callback = SpriteCallbackDummy,
-};
-
-static const struct SpriteTemplate sSpriteTemplate_MonSlot =
-{
-    .tileTag = TAG_MON_SLOT,
-    .paletteTag = TAG_MON_SLOT,
-    .oam = &sOam_32x32,
     .anims = gDummySpriteAnimTable,
     .images = NULL,
     .affineAnims = gDummySpriteAffineAnimTable,
@@ -239,85 +167,51 @@ static void ResetDisplay(void)
     FreeAllSpritePalettes();
 }
 
-static void LoadBackgrounds(void)
+static void InitBackgrounds(void)
 {
-    bool32 isFemale = (gSaveBlock2Ptr->playerGender != MALE);
-
     ResetBgsAndClearDma3BusyFlags(0);
     InitBgsFromTemplates(0, sBgTemplates, ARRAY_COUNT(sBgTemplates));
-    SetBgTilemapBuffer(1, sMenu->bg1Tilemap);
-    SetBgTilemapBuffer(2, sMenu->bg2Tilemap);
     ChangeBgX(0, 0, BG_COORD_SET);
     ChangeBgY(0, 0, BG_COORD_SET);
     ChangeBgX(1, 0, BG_COORD_SET);
     ChangeBgY(1, 0, BG_COORD_SET);
-    ChangeBgX(2, 0, BG_COORD_SET);
-    ChangeBgY(2, 0, BG_COORD_SET);
-
-    ResetTempTileDataBuffers();
-    DecompressAndCopyTileDataToVram(1, isFemale ? sMainTilesFemale : sMainTilesMale, 0, 0, 0);
-    DecompressAndCopyTileDataToVram(2, sScrollTiles, 0, 0, 0);
-    DecompressDataWithHeaderWram(isFemale ? sMainTilemapFemale : sMainTilemapMale, sMenu->bg1Tilemap);
-    DecompressDataWithHeaderWram(sScrollTilemap, sMenu->bg2Tilemap);
-    if (!sHasSave)
-    {
-        // Bring the two buttons to the top, where the Continue panel is.
-        ChangeBgY(1, NO_SAVE_SCROLL << 8, BG_COORD_SET);
-    }
-    LoadPalette(isFemale ? sMainPalFemale : sMainPalMale, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
-    LoadPalette(sScrollPal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
-}
-
-static void LoadSprites(void)
-{
-    bool32 isFemale = (gSaveBlock2Ptr->playerGender != MALE);
-    struct CompressedSpriteSheet sheet;
-    struct SpritePalette palette;
-
-    sheet.data = isFemale ? sMugshotGfxFemale : sMugshotGfxMale;
-    sheet.size = 64 * 64 / 2;
-    sheet.tag = TAG_MUGSHOT;
-    LoadCompressedSpriteSheet(&sheet);
-    palette.data = isFemale ? sMugshotPalFemale : sMugshotPalMale;
-    palette.tag = TAG_MUGSHOT;
-    LoadSpritePalette(&palette);
-
-    sheet.data = isFemale ? sMonSlotGfxFemale : sMonSlotGfxMale;
-    sheet.size = 32 * 32 / 2;
-    sheet.tag = TAG_MON_SLOT;
-    LoadCompressedSpriteSheet(&sheet);
-    palette.data = isFemale ? sMonSlotPalFemale : sMonSlotPalMale;
-    palette.tag = TAG_MON_SLOT;
-    LoadSpritePalette(&palette);
-
-    LoadMonIconPalettes();
+    LoadEmeraldBackground(1, 0, BACKGROUND_PALETTE_ID);
+    LoadEmeraldPagePalette(0);
+    InitWindows(sWindowTemplates);
+    DeactivateAllTextPrinters();
 }
 
 static void CreateMenuSprites(void)
 {
-    u32 i;
-
-    sMenu->mugshotSpriteId = CreateSprite(&sSpriteTemplate_Mugshot, 48, 56, 0);
-
-    for (i = 0; i < PARTY_SIZE; i++)
+    bool32 isFemale = (gSaveBlock2Ptr->playerGender != MALE);
+    struct CompressedSpriteSheet sheet =
     {
-        s16 x = MON_SLOT_X + MON_SLOT_GAP * (i % 3);
-        s16 y = MON_SLOT_Y + MON_SLOT_GAP * (i / 3);
+        .data = isFemale ? sMugshotGfxFemale : sMugshotGfxMale,
+        .size = 64 * 64 / 2,
+        .tag = TAG_MUGSHOT,
+    };
+    struct SpritePalette palette =
+    {
+        .data = isFemale ? sMugshotPalFemale : sMugshotPalMale,
+        .tag = TAG_MUGSHOT,
+    };
+
+    LoadCompressedSpriteSheet(&sheet);
+    LoadSpritePalette(&palette);
+    // At the bottom of its frame
+    CreateSprite(&sSpriteTemplate_Mugshot, MUGSHOT_X + MUGSHOT_WIDTH / 2, PAGE_TOP + MUGSHOT_Y + MUGSHOT_HEIGHT - 1 - 32, 0);
+
+    LoadMonIconPalettes();
+    for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
+    {
         struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        u32 spriteId = CreateMonIcon(GetMonData(mon, MON_DATA_SPECIES_OR_EGG), SpriteCB_MonIcon,
+                                     MON_X(i), MON_Y(i), 0, GetMonData(mon, MON_DATA_PERSONALITY));
 
-        sMenu->slotSpriteIds[i] = SPRITE_NONE;
-        sMenu->iconSpriteIds[i] = SPRITE_NONE;
-        if (i >= gPartiesCount[B_TRAINER_PLAYER])
-            continue;
-
-        sMenu->slotSpriteIds[i] = CreateSprite(&sSpriteTemplate_MonSlot, x, y, 2);
-        sMenu->iconSpriteIds[i] = CreateMonIcon(GetMonData(mon, MON_DATA_SPECIES_OR_EGG), SpriteCB_MonIcon,
-                                                x, y - 2, 0, GetMonData(mon, MON_DATA_PERSONALITY));
-        gSprites[sMenu->iconSpriteIds[i]].oam.priority = 0;
-
+        gSprites[spriteId].oam.priority = 0;
         // Fainted party members stay still.
         if (!GetMonData(mon, MON_DATA_IS_EGG) && GetMonData(mon, MON_DATA_HP) == 0)
-            gSprites[sMenu->iconSpriteIds[i]].callback = SpriteCallbackDummy;
+            gSprites[spriteId].callback = SpriteCallbackDummy;
     }
 }
 
@@ -333,86 +227,116 @@ static u32 CountBadges(void)
     return count;
 }
 
-static void PrintSaveInfo(void)
+static void PrintRightAligned(const u8 *text, u32 right, u32 y)
 {
-    u8 mapName[32];
-    u8 playTime[16];
-    u8 *ptr;
+    PrintPageText(WIN_PAGE, FONT_NORMAL, text, GetStringRightAlignXOffset(FONT_NORMAL, text, right), y);
+}
 
-    FillWindowPixelBuffer(WIN_LOCATION_TIME, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
-    FillWindowPixelBuffer(WIN_TRAINER_INFO, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
-
-    // Saved location, centred in the left part of the header bar.
-    GetMapName(mapName, GetCurrentRegionMapSectionId(), 0);
-    AddTextPrinterParameterized4(WIN_LOCATION_TIME, FONT_NARROW, GetStringCenterAlignXOffset(FONT_NARROW, mapName, 88),
-                                 1, 0, 0, sTextColors, TEXT_SKIP_DRAW, mapName);
-
-    // Play time, right-aligned in the header bar.
-    ptr = ConvertIntToDecimalStringN(playTime, gSaveBlock2Ptr->playTimeHours, STR_CONV_MODE_LEFT_ALIGN, 3);
-    *ptr++ = CHAR_COLON;
-    ConvertIntToDecimalStringN(ptr, gSaveBlock2Ptr->playTimeMinutes, STR_CONV_MODE_LEADING_ZEROS, 2);
-    AddTextPrinterParameterized4(WIN_LOCATION_TIME, FONT_NORMAL, GetStringRightAlignXOffset(FONT_NORMAL, playTime, 18 * 8 - 4),
-                                 1, 0, 0, sTextColors, TEXT_SKIP_DRAW, playTime);
-
-    AddTextPrinterParameterized4(WIN_TRAINER_INFO, FONT_NORMAL, 16, 2, 0, 0, sTextColors, TEXT_SKIP_DRAW,
-                                 gSaveBlock2Ptr->playerName);
-
-    if (FlagGet(FLAG_SYS_POKEDEX_GET))
+static void DrawButton(u32 button)
+{
+    static const u8 *const sTexts[BUTTON_COUNT] =
     {
-        u32 dexCount = IsNationalPokedexEnabled() ? GetNationalPokedexCount(FLAG_GET_CAUGHT)
-                                                  : GetRegionalPokedexCount(FLAG_GET_CAUGHT);
-        ConvertIntToDecimalStringN(gStringVar1, dexCount, STR_CONV_MODE_LEFT_ALIGN, 4);
-        StringExpandPlaceholders(gStringVar4, sText_Pokedex);
-        AddTextPrinterParameterized4(WIN_TRAINER_INFO, FONT_NORMAL, 16, 18, 0, 0, sTextColors, TEXT_SKIP_DRAW, gStringVar4);
+        [BUTTON_CONTINUE] = COMPOUND_STRING("CONTINUE"),
+        [BUTTON_NEW_GAME] = COMPOUND_STRING("NEW GAME"),
+        [BUTTON_OPTION]   = COMPOUND_STRING("OPTION"),
+    };
+    u32 x = PANEL_X + 3;
+    u32 y = SAVE_Y + 3;
+    u32 width = PANEL_WIDTH - 6;
+
+    if (button != BUTTON_CONTINUE)
+    {
+        u32 column = button - BUTTON_NEW_GAME;
+
+        if (sHasSave)
+        {
+            x += column * (PANEL_WIDTH - SAVE_BUTTON_WIDTH);
+            y = SAVE_BUTTONS_Y + 3;
+            width = SAVE_BUTTON_WIDTH - 6;
+        }
+        else
+        {
+            y = NO_SAVE_BUTTON_Y(column) + 3;
+        }
     }
 
-    ConvertIntToDecimalStringN(gStringVar1, CountBadges(), STR_CONV_MODE_LEFT_ALIGN, 1);
-    StringExpandPlaceholders(gStringVar4, sText_Badges);
-    AddTextPrinterParameterized4(WIN_TRAINER_INFO, FONT_NORMAL, 16, 34, 0, 0, sTextColors, TEXT_SKIP_DRAW, gStringVar4);
+    DrawPageRow(WIN_PAGE, x, y, width, button == sMenu->button);
+    PrintPageText(WIN_PAGE, FONT_NORMAL, sTexts[button], x + 12, y);
+    if (button == BUTTON_CONTINUE)
+    {
+        u8 text[32];
+        u8 *ptr;
+        u32 fontId;
 
-    PutWindowTilemap(WIN_LOCATION_TIME);
-    PutWindowTilemap(WIN_TRAINER_INFO);
-    CopyWindowToVram(WIN_LOCATION_TIME, COPYWIN_FULL);
-    CopyWindowToVram(WIN_TRAINER_INFO, COPYWIN_FULL);
+        // Saved location, centered between the option and the play time
+        GetMapName(text, GetCurrentRegionMapSectionId(), 0);
+        fontId = GetFontIdToFit(text, FONT_NORMAL, 0, LOCATION_WIDTH);
+        PrintPageText(WIN_PAGE, fontId, text, LOCATION_X + GetStringCenterAlignXOffset(fontId, text, LOCATION_WIDTH), y);
+
+        ptr = ConvertIntToDecimalStringN(text, gSaveBlock2Ptr->playTimeHours, STR_CONV_MODE_LEFT_ALIGN, 3);
+        *ptr++ = CHAR_COLON;
+        ConvertIntToDecimalStringN(ptr, gSaveBlock2Ptr->playTimeMinutes, STR_CONV_MODE_LEADING_ZEROS, 2);
+        PrintRightAligned(text, VALUES_RIGHT, y);
+    }
 }
 
-// Build ID, small and right-aligned in the bottom right corner.
-static void PrintBuildId(void)
+static void PrintInfo(u32 row, const u8 *label, u32 number)
 {
-    FillWindowPixelBuffer(WIN_BUILD_ID, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
-    AddTextPrinterParameterized4(WIN_BUILD_ID, FONT_SMALL_NARROW, GetStringRightAlignXOffset(FONT_SMALL_NARROW, sText_BuildId, 12 * 8 - 4),
-                                 4, 0, 0, sTextColors, TEXT_SKIP_DRAW, sText_BuildId);
-    PutWindowTilemap(WIN_BUILD_ID);
-    CopyWindowToVram(WIN_BUILD_ID, COPYWIN_FULL);
+    DrawPageLabel(WIN_PAGE, FONT_NARROW, label, INFO_X, INFO_ROW_Y(row), INFO_LABEL_WIDTH, TRUE);
+    ConvertIntToDecimalStringN(gStringVar1, number, STR_CONV_MODE_LEFT_ALIGN, 4);
+    PrintRightAligned(gStringVar1, INFO_RIGHT, INFO_ROW_Y(row));
 }
 
-static void PrintMenuText(void)
+static void DrawMonFloor(u32 slot)
 {
-    InitWindows(sWindowTemplates);
-    DeactivateAllTextPrinters();
+    static const u8 sHalfWidths[] = {6, 10, 12, 13, 13, 12, 10, 6};
+
+    for (u32 i = 0; i < ARRAY_COUNT(sHalfWidths); i++)
+        FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_SELECTED), MON_X(slot) - sHalfWidths[i],
+                            MON_Y(slot) - PAGE_TOP + 9 + i, sHalfWidths[i] * 2, 1);
+}
+
+static void DrawSaveInfo(void)
+{
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_SELECTED), MUGSHOT_X, MUGSHOT_Y, MUGSHOT_WIDTH, MUGSHOT_HEIGHT);
+    DrawPageTrainerBackground(WIN_PAGE, MUGSHOT_X - 1, MUGSHOT_Y - 1, 8, 28, MUGSHOT_WIDTH - 2, MUGSHOT_HEIGHT - 2);
+
+    PrintPageText(WIN_PAGE, FONT_NORMAL, gSaveBlock2Ptr->playerName, INFO_X, NAME_Y);
+    PrintInfo(0, COMPOUND_STRING("BADGES"), CountBadges());
+    if (FlagGet(FLAG_SYS_POKEDEX_GET))
+        PrintInfo(1, COMPOUND_STRING("POKéDEX"), IsNationalPokedexEnabled() ? GetNationalPokedexCount(FLAG_GET_CAUGHT)
+                                                                            : GetRegionalPokedexCount(FLAG_GET_CAUGHT));
+    for (u32 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
+        DrawMonFloor(i);
+}
+
+static void DrawPage(void)
+{
+    static const u8 sBuildIdColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_EDGE_LIGHT, MENU_COLOR_BAR};
+
+    DrawPageBarWithHelp(WIN_BAR, COMPOUND_STRING("BREEZY EMERALD"), COMPOUND_STRING("{A_BUTTON}OK  {B_BUTTON}BACK"));
+    FillWindowPixelBuffer(WIN_PAGE, PIXEL_FILL(0));
     if (sHasSave)
-        PrintSaveInfo();
-    PrintBuildId();
-}
+    {
+        DrawPagePanel(WIN_PAGE, PANEL_X, SAVE_Y, PANEL_WIDTH, SAVE_HEIGHT);
+        DrawPagePanel(WIN_PAGE, PANEL_X, SAVE_BUTTONS_Y, SAVE_BUTTON_WIDTH, BUTTON_HEIGHT);
+        DrawPagePanel(WIN_PAGE, PANEL_X + PANEL_WIDTH - SAVE_BUTTON_WIDTH, SAVE_BUTTONS_Y, SAVE_BUTTON_WIDTH, BUTTON_HEIGHT);
+        DrawButton(BUTTON_CONTINUE);
+        DrawSaveInfo();
+    }
+    else
+    {
+        DrawPagePanel(WIN_PAGE, PANEL_X, NO_SAVE_BUTTON_Y(0), PANEL_WIDTH, BUTTON_HEIGHT);
+        DrawPagePanel(WIN_PAGE, PANEL_X, NO_SAVE_BUTTON_Y(1), PANEL_WIDTH, BUTTON_HEIGHT);
+    }
+    DrawButton(BUTTON_NEW_GAME);
+    DrawButton(BUTTON_OPTION);
+    AddTextPrinterParameterized4(WIN_PAGE, FONT_SMALL_NARROW, PANEL_X + 3, BUILD_ID_Y, 0, 0, sBuildIdColors, TEXT_SKIP_DRAW, sText_BuildId);
 
-static void HighlightButton(void)
-{
-    const struct ButtonArea *area = &sButtonAreas[sMenu->button];
-    u32 scroll = sHasSave ? 0 : NO_SAVE_SCROLL;
-
-    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(area->left, area->right));
-    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(area->top - scroll, area->bottom - scroll));
-}
-
-static void SetupHighlight(void)
-{
-    // Inside window 0 nothing is darkened; outside it, the text, the panels
-    // and the sprites are darkened. The scrolling pattern is never darkened.
-    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG_ALL | WININ_WIN0_OBJ);
-    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_ALL);
-    SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_EFFECT_DARKEN | BLDCNT_TGT1_BG0 | BLDCNT_TGT1_BG1 | BLDCNT_TGT1_OBJ);
-    SetGpuReg(REG_OFFSET_BLDY, DARKEN_LEVEL);
-    HighlightButton();
+    PutWindowTilemap(WIN_BAR);
+    PutWindowTilemap(WIN_PAGE);
+    CopyWindowToVram(WIN_BAR, COPYWIN_FULL);
+    CopyWindowToVram(WIN_PAGE, COPYWIN_FULL);
 }
 
 static void CB2_SetupContinueMenu(void)
@@ -429,33 +353,23 @@ static void CB2_SetupContinueMenu(void)
         gMain.state++;
         break;
     case 1:
-        LoadBackgrounds();
+        InitBackgrounds();
         gMain.state++;
         break;
     case 2:
-        if (FreeTempTileDataBuffersIfPossible())
-            break;
-        CopyBgTilemapBufferToVram(1);
-        CopyBgTilemapBufferToVram(2);
+        DrawPage();
+        if (sHasSave)
+            CreateMenuSprites();
         gMain.state++;
         break;
     case 3:
-        if (sHasSave)
-        {
-            LoadSprites();
-            CreateMenuSprites();
-        }
-        PrintMenuText();
-        gMain.state++;
-        break;
-    case 4:
-        SetupHighlight();
+        if (IsDma3ManagerBusyWithBgCopy())
+            break;
         BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, sReturningFromOptions ? RGB_BLACK : RGB_WHITEALPHA);
         SetVBlankCallback(VBlankCB_ContinueMenu);
-        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_WIN0_ON);
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         ShowBg(0);
         ShowBg(1);
-        ShowBg(2);
         CreateTask(Task_ContinueMenu_WaitFadeIn, 0);
         SetMainCallback2(CB2_ContinueMenu);
         gMain.state = 0;
@@ -477,9 +391,6 @@ static void VBlankCB_ContinueMenu(void)
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
-    // Scroll the background pattern diagonally.
-    ChangeBgX(2, 64, BG_COORD_ADD);
-    ChangeBgY(2, 64, BG_COORD_ADD);
 }
 
 static void Task_ContinueMenu_WaitFadeIn(u8 taskId)
@@ -538,7 +449,9 @@ static void Task_ContinueMenu_HandleInput(u8 taskId)
     if (sMenu->button != previous)
     {
         PlaySE(SE_SELECT);
-        HighlightButton();
+        DrawButton(previous);
+        DrawButton(sMenu->button);
+        CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
     }
 }
 
@@ -551,19 +464,8 @@ static void Task_ContinueMenu_Exit(u8 taskId)
 
     callback = sMenu->exitCallback;
     SetGpuReg(REG_OFFSET_DISPCNT, 0);
-    SetGpuReg(REG_OFFSET_WIN0H, 0);
-    SetGpuReg(REG_OFFSET_WIN0V, 0);
-    SetGpuReg(REG_OFFSET_WININ, 0);
-    SetGpuReg(REG_OFFSET_WINOUT, 0);
-    SetGpuReg(REG_OFFSET_BLDCNT, 0);
-    SetGpuReg(REG_OFFSET_BLDY, 0);
-    ChangeBgY(1, 0, BG_COORD_SET);
-    ChangeBgX(2, 0, BG_COORD_SET);
-    ChangeBgY(2, 0, BG_COORD_SET);
     SetVBlankCallback(NULL);
     FreeAllWindowBuffers();
-    UnsetBgTilemapBuffer(1);
-    UnsetBgTilemapBuffer(2);
     FreeAllSpritePalettes();
     ResetSpriteData();
     TRY_FREE_AND_SET_NULL(sMenu);

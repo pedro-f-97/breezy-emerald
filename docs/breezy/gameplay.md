@@ -144,7 +144,8 @@ Systems written or changed for the project, with their main code.
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
   because the map takes the other backgrounds. Pages drawn on windows (options,
-  Berry tag, the PokéNav and the Trainer Card) use `DrawPageBar()`, `DrawPagePanel()`,
+  Berry tag, the PokéNav, the Trainer Card and the
+  continue screen) use `DrawPageBar()`, `DrawPagePanel()`,
   `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
   `src/pokenav_mon_page.c`.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
@@ -167,7 +168,7 @@ Systems written or changed for the project, with their main code.
   (`InitMainMenu()`, `src/main_menu.c`). With no save it shows only NEW GAME
   and OPTION, in the same style, at the top; save or clock errors still go through the
   classic menu first. The build ID (short commit hash, `-dirty` with
-  uncommitted changes to tracked files) is printed small in the bottom right
+  uncommitted changes to tracked files) is printed small in the bottom left
   corner of both; the `Makefile` generates `include/build_version.h`.
 - **Quick Pokémon Center healing**: `Common_EventScript_PkmnCenterNurse`
   (`data/scripts/pkmn_center_nurse.inc`).
