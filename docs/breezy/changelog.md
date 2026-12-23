@@ -135,8 +135,8 @@ a new one. Details live in the other documents; history lives in git.
   (Info, Area, Cry, Size).
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
-- DexNav and party screens match the summary screen; the DexNav panel
-  shows EV yield, Hidden Ability and held items with their chances.
+- The DexNav panel shows EV yield, Hidden Ability and held items with their
+  chances.
 - DexNav second page (SELECT) with the area's fishing and honey tree
   Pokémon.
 - HM field moves usable by any party Pokémon that can learn them, and
@@ -161,7 +161,7 @@ a new one. Details live in the other documents; history lives in git.
 - Smaller menu font; the START menu fits on screen.
 - Emerald-cut frame on every window, dialogue box and menu, with the
   selected option highlighted; the FRAME option was removed.
-- Cut emerald background and green panels on the Pokédex and the DexNav.
+- Cut emerald background and green panels on the Pokédex, DexNav, party and summary screens.
 
 ## Tools
 

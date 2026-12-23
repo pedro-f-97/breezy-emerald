@@ -1519,6 +1519,7 @@ extern const u32 gIntroFlygon_Gfx[];
 // party menu graphics
 extern const u32 gPartyMenuBg_Gfx[];
 extern const u32 gPartyMenuBg_Tilemap[];
+extern const u32 gPartyMenuBgNoTitle_Tilemap[];
 extern const u16 gPartyMenuBg_Pal[];
 
 // berry pics

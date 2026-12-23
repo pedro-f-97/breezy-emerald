@@ -26,8 +26,8 @@
 #define BW_SUMMARY_BW_TYPE_ICONS                    TRUE                // use Gen 5 style type icons instead of the default ones.
                                                                         // out of the box the vanilla icons don't fit well, this is mostly a compatibility
                                                                         // option for people who already use custom icons everywhere else
-#define BW_SUMMARY_SCROLLING_BG                     TRUE                // enables scrolling animated background
-#define BW_SUMMARY_BG_BLEND                         TRUE                // enables alpha blending for the main UI (semi-transparency)
+#define BW_SUMMARY_SCROLLING_BG                     FALSE               // enables scrolling animated background
+#define BW_SUMMARY_BG_BLEND                         FALSE               // enables alpha blending for the main UI (semi-transparency)
 #define BW_SUMMARY_MON_IDLE_ANIMS                   TRUE                // loops the mon animations regularly as an "idle" anim
 #define BW_SUMMARY_MON_SHADOWS                      TRUE                // displays a shadow for the mon sprite
 #define BW_SUMMARY_SHOW_TERA_TYPE                   FALSE               // show tera type icons
@@ -41,8 +41,8 @@
 /* Info for users
 
 General tilemap setup
-BG3 - scrolling grid background (or not scrolling if you turned the config off) 
-BG2 - main UI overlayed on scrolling BG
+BG3 - cut emerald background (LoadEmeraldBackground); it does not tile, so do not scroll it
+BG2 - main UI over the background
 BG1 - pop in move effect windows
 BG0 - text windows
 

@@ -9,6 +9,7 @@
 #include "battle_pyramid.h"
 #include "battle_pyramid_bag.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "contest.h"
 #include "data.h"
 #include "decompress.h"
@@ -239,7 +240,6 @@ static bool8 RenderPartyMenuBoxes(void);
 static void InitPartyMenuCursor(void);
 static void CreateButtonHintWindow(bool8);
 static void DrawButtonHint(u32, u32, u32, u32, bool32);
-static void LoadPartyMenuWindowFrame(void);
 static void Task_ExitPartyMenu(u8);
 static void FreePartyPointers(void);
 static void PartyPaletteBufferCopy(u8);
@@ -861,9 +861,11 @@ static bool8 AllocPartyMenuBg(void)
     ScheduleBgCopyTilemapToVram(1);
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
     SetGpuReg(REG_OFFSET_BLDCNT, 0);
+    LoadEmeraldBackground(3, 0, 11);
     ShowBg(0);
     ShowBg(1);
     ShowBg(2);
+    ShowBg(3);
     return TRUE;
 }
 
@@ -881,7 +883,11 @@ static bool8 AllocPartyMenuBgGfx(void)
     case 1:
         if (!IsDma3ManagerBusyWithBgCopy())
         {
-            DecompressDataWithHeaderWram(gPartyMenuBg_Tilemap, sPartyBgTilemapBuffer);
+            // Breezy: only the layouts with the first box lower on the left have room for the title
+            if (gPartyMenu.layout == PARTY_LAYOUT_SINGLE)
+                DecompressDataWithHeaderWram(gPartyMenuBg_Tilemap, sPartyBgTilemapBuffer);
+            else
+                DecompressDataWithHeaderWram(gPartyMenuBgNoTitle_Tilemap, sPartyBgTilemapBuffer);
             sPartyMenuInternal->data[0]++;
         }
         break;
@@ -2234,31 +2240,22 @@ static void LoadPartyMenuWindows(void)
     DeactivateAllTextPrinters();
     for (i = 0; i < PARTY_SIZE; i++)
         FillWindowPixelBuffer(i, PIXEL_FILL(0));
-    LoadPartyMenuWindowFrame();
+    LoadUserWindowBorderGfx(0, 0x4F, BG_PLTT_ID(13));
     LoadPalette(GetOverworldTextboxPalettePtr(), BG_PLTT_ID(14), PLTT_SIZE_4BPP);
     LoadPalette(gStandardMenuPalette, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
-    LoadPalette(sWindowTextColors, BG_PLTT_ID(14) + 1, sizeof(sWindowTextColors));
-    LoadPalette(sWindowTextColors, BG_PLTT_ID(15) + 1, sizeof(sWindowTextColors));
-}
-
-// Breezy: party menu windows use their own frame instead of the player's chosen one
-static void LoadPartyMenuWindowFrame(void)
-{
-    LoadBgTiles(0, sWindowFrame_Gfx, sizeof(sWindowFrame_Gfx), 0x4F);
-    LoadPalette(sWindowFrame_Pal, BG_PLTT_ID(13), PLTT_SIZE_4BPP);
 }
 
 // Breezy: button hints in a panel like the party boxes, in place of the Cancel and Confirm buttons
 // x is the key's left edge and labelX the label's
 static void DrawButtonHint(u32 windowId, u32 x, u32 labelX, u32 y, bool32 start)
 {
-    // Palette 0 of graphics/party_menu/bg.png: 2 text shadow, 3 white, 4 dark pill, 6 panel, 8 text
+    // Palette 0 of graphics/party_menu/bg.png: 2 text shadow, 3 white, 4 green pill, 6 panel, 8 text
     static const u8 sHintTextColor[3] = {TEXT_COLOR_TRANSPARENT, 8, 2};
     static const u8 sStartTextColor[3] = {TEXT_COLOR_TRANSPARENT, 3, 4};
 
     if (start)
     {
-        // START key drawn as a dark pill, like the HP label
+        // START key drawn as a pill, like the HP label
         FillWindowPixelRect(windowId, 4, x, y + 3, BUTTON_HINT_KEY_WIDTH, 9);
         FillWindowPixelRect(windowId, 6, x, y + 3, 1, 1);
         FillWindowPixelRect(windowId, 6, x + BUTTON_HINT_KEY_WIDTH - 1, y + 3, 1, 1);
@@ -2277,7 +2274,8 @@ static void DrawButtonHint(u32 windowId, u32 x, u32 labelX, u32 y, bool32 start)
 
 static void CreateButtonHintWindow(bool8 chooseNumber)
 {
-    u32 windowId, width, x;
+    static const u8 sRingColors[] = {1, 11, 7, 6};
+    u32 windowId, width, x, y, i;
 
     // No hint where B cannot cancel
     if (gPartyMenu.menuType == PARTY_MENU_TYPE_MULTI_SHOWCASE
@@ -2290,22 +2288,24 @@ static void CreateButtonHintWindow(bool8 chooseNumber)
     windowId = AddWindow(&sButtonHintWindowTemplate);
     width = sButtonHintWindowTemplate.width * 8;
     FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
-    FillWindowPixelRect(windowId, 1, 1, 1, width - 2, 30);
-    FillWindowPixelRect(windowId, 6, 2, 2, width - 4, 28);
-    FillWindowPixelRect(windowId, 3, 2, 2, width - 5, 1);
-    FillWindowPixelRect(windowId, 7, width - 3, 2, 1, 28);
-    FillWindowPixelRect(windowId, 7, 2, 28, width - 4, 2);
-    FillWindowPixelRect(windowId, 0, 1, 1, 1, 1);
-    FillWindowPixelRect(windowId, 0, width - 2, 1, 1, 1);
-    FillWindowPixelRect(windowId, 0, 1, 30, 1, 1);
-    FillWindowPixelRect(windowId, 0, width - 2, 30, 1, 1);
+    // Rings in the colors of the window frame, from the outside to the middle, with cut corners
+    for (i = 0; i < ARRAY_COUNT(sRingColors); i++)
+    {
+        for (y = i; y < 30 - i; y++)
+        {
+            s32 inset = 4 + i * 3 / 2 - (s32)min(y, 29 - y);
+
+            inset = max(inset, (s32)i);
+            FillWindowPixelRect(windowId, sRingColors[i], 1 + inset, 1 + y, width - 2 - 2 * inset, 1);
+        }
+    }
 
     if (chooseNumber)
     {
         // Two lines, keys in one column and labels in another, centred as a block
-        x = (width - (BUTTON_HINT_KEY_WIDTH + 3 + GetStringWidth(FONT_SMALL_NARROWER, gMenuText_Confirm, 0))) / 2;
-        DrawButtonHint(windowId, x, x + BUTTON_HINT_KEY_WIDTH + 3, 3, TRUE);
-        DrawButtonHint(windowId, x + (BUTTON_HINT_KEY_WIDTH - 11) / 2, x + BUTTON_HINT_KEY_WIDTH + 3, 17, FALSE);
+        x = (width - (BUTTON_HINT_KEY_WIDTH + 2 + GetStringWidth(FONT_SMALL_NARROWER, gMenuText_Confirm, 0))) / 2;
+        DrawButtonHint(windowId, x, x + BUTTON_HINT_KEY_WIDTH + 2, 3, TRUE);
+        DrawButtonHint(windowId, x + (BUTTON_HINT_KEY_WIDTH - 11) / 2, x + BUTTON_HINT_KEY_WIDTH + 2, 17, FALSE);
     }
     else
     {
@@ -8245,7 +8245,7 @@ static void Task_FirstBattleEnterParty_WaitFadeNormal(u8 taskId)
     if (!gPaletteFade.active)
     {
         LoadUserWindowBorderGfx_(0, 0x58, BG_PLTT_ID(13));
-        LoadPartyMenuWindowFrame();
+        LoadUserWindowBorderGfx(0, 0x4F, BG_PLTT_ID(13));
         if (gPartyMenu.action == PARTY_ACTION_USE_ITEM)
             DisplayPartyMenuStdMessage(PARTY_MSG_USE_ON_WHICH_MON);
         else

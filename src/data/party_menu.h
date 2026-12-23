@@ -27,6 +27,15 @@ static const struct BgTemplate sPartyMenuBgTemplates[] =
         .priority = 0,
         .baseTile = 0
     },
+    { // Breezy: the emerald background
+        .bg = 3,
+        .charBaseIndex = 2,
+        .mapBaseIndex = 27,
+        .screenSize = 0,
+        .paletteMode = 0,
+        .priority = 3,
+        .baseTile = 0
+    },
 };
 
 static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
@@ -143,10 +152,6 @@ static const u8 sPartyMenuSpriteCoords[PARTY_LAYOUT_COUNT][PARTY_SIZE][4 * 2] =
 
 // Used only when both Cancel and Confirm are present
 static const u8 sBButton_Gfx[] = INCGFX_U8("graphics/summary_screen/bw/b_button.png", ".4bpp");
-// Breezy: window frame and text colours in the style of the party boxes
-static const u32 sWindowFrame_Gfx[] = INCGFX_U32("graphics/party_menu/window_frame.png", ".4bpp");
-static const u16 sWindowFrame_Pal[] = INCGFX_U16("graphics/party_menu/window_frame.png", ".gbapal");
-static const u16 sWindowTextColors[] = {RGB(28, 28, 28), RGB(8, 8, 9), RGB(23, 23, 24)}; // background, text, shadow
 
 // Text colors for BG, FG, and Shadow in that order
 static const u8 sFontColorTable[][3] =

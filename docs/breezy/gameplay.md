@@ -89,8 +89,7 @@ Systems written or changed for the project, with their main code.
 - **Party screen**: Cancel and Confirm are no longer cursor positions: the
   cursor wraps, B cancels and, in `PARTY_MENU_TYPE_CHOOSE_NUMBER`, START
   confirms (`Task_HandleChooseMonInput()`, `src/party_menu.c`).
-  `CreateButtonHintWindow()` draws the hints; party menu windows use their
-  own frame (`LoadPartyMenuWindowFrame()`).
+  `CreateButtonHintWindow()` draws the hints.
 - **TM list**: TM01–TM300 (`FOREACH_TM`, `include/constants/tms_hms.h`;
   list in `moves.md`); HM05 is Rock Climb, Flash is TM70 with no badge.
   TM93–TM300 have no item description: `GetItemDescription()`
