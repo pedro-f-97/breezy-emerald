@@ -84,7 +84,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: Save and Map Name Popup | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Battle Text and Menus | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Battle HP Boxes and Tabs | Implemented – Untested | `gameplay.md` |
-| Emerald Style: Battle Status Screen | Planned | See Plans |
+| Emerald Style: Battle Status Screen | Implemented – Untested | `gameplay.md` |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
 | "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |
@@ -197,11 +197,6 @@ battle. Possible pilots (positions not checked): Tiana (Marill) and Allen
 (Meowth) on Route 102, Cindy (Zigzagoon) on Route 104, Winston (Ponyta) on
 Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
 116. Where not yet decided.
-
-### Emerald Style: Battle Status Screen
-
-The battle status screen (L) gets the light panels and green accents of the
-other screens.
 
 ### Rock Climb in the Overworld
 

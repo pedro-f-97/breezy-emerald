@@ -157,6 +157,9 @@ Systems written or changed for the project, with their main code.
 - **HP boxes** (`src/battle_interface.c`): the same box for both sides, with
   the status condition to the left of the HP bar; the day/night tint does not
   change its colors. The type icons are always beside the box.
+- **Battle status screen** (`src/battle_info.c`): the description of the
+  selected effect shows under its row, in a smaller font if it is long.
+  Fainted Pokémon have no card.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon
   with Ribbons). When a registered Trainer on the current map wants a
