@@ -963,7 +963,7 @@ Route104_Text_BrendanPostBattle:
 
 @ Breezy Emerald: Team Aqua blocks the narrow sea at the south of Route 104
 @ (the way to Route 105) with Mr. Briney's stolen boat (row 42 triggers;
-@ FLAG_ROUTE104_AQUA_BLOCKADE_GONE removes it, not set yet)
+@ FLAG_ROUTE104_AQUA_BLOCKADE_GONE removes it, set when the submarine is stolen)
 Route104_EventScript_AquaBlockade::
 	lockall
 	specialvar VAR_RESULT, GetPlayerFacingDirection

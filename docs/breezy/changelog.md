@@ -66,7 +66,7 @@ a new one. Details live in the other documents; history lives in git.
   reacts to each badge; Birch gives the Pokédex, the DexNav and the starting
   Poké Balls.
 - Team Aqua robs Devon before the Rustboro Gym and blocks the sea south of
-  Route 104; Psyducks block surfing on Route 103.
+  Route 104 until it steals the submarine in Slateport City; Psyducks block surfing on Route 103.
 - Petalburg Gym closed until Norman returns after a new Team Aqua event in
   Deep Petalburg Woods; it is the second Gym, with its rooms in a fixed order.
 - Routes 115, 114 and 113 are reached by Surf from Rustboro. Meteor Falls is

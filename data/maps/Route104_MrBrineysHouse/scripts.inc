@@ -35,7 +35,13 @@ Route104_MrBrineysHouse_EventScript_Briney::
 	end
 
 Route104_MrBrineysHouse_EventScript_BoatStolen::
+	goto_if_set FLAG_ROUTE104_AQUA_BLOCKADE_GONE, Route104_MrBrineysHouse_EventScript_BoatTakenAway
 	msgbox Route104_MrBrineysHouse_Text_BoatStolen, MSGBOX_DEFAULT
+	release
+	end
+
+Route104_MrBrineysHouse_EventScript_BoatTakenAway::
+	msgbox Route104_MrBrineysHouse_Text_BoatTakenAway, MSGBOX_DEFAULT
 	release
 	end
 
@@ -188,3 +194,12 @@ Route104_MrBrineysHouse_Text_BoatStolen:
 	.string "MR. BRINEY: TEAM AQUA stole my boat…\p"
 	.string "At least I have my darling PEEKO\n"
 	.string "back, thanks to you!$"
+
+Route104_MrBrineysHouse_Text_BoatTakenAway:
+	.string "MR. BRINEY: My poor boat…\p"
+	.string "TEAM AQUA sailed away with her, and\n"
+	.string "they aren't giving her back.\p"
+	.string "All those years at sea together…\n"
+	.string "I miss her dearly.\p"
+	.string "At least they no longer block the way\n"
+	.string "south, if your POKéMON can SURF.$"

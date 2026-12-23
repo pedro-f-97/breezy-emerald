@@ -150,7 +150,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |
 | Lavaridge Gym Single-Floor Lava Cave | Implemented – Untested | `world.md` |
-| Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 and when the blockade is removed |
+| Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 |
+| Route 104 Blockade Removed after the Submarine Theft | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |
@@ -279,8 +280,7 @@ The path up to Fortree City and Route 119 is done (`world.md`). Approved
 next: Wattson fourth, then Flannery, then Brawly with the Dewford Gym closed
 until an event; higher levels along the way and more Team Aqua and Team
 Magma events. Not yet decided: the place of the other Gyms (Juan; Tate and
-Liza), the Mauville Gym closure, when the Route 104 blockade is removed,
-the events and the levels.
+Liza), the Mauville Gym closure, the events and the levels.
 
 ### Story and Characters Rework
 

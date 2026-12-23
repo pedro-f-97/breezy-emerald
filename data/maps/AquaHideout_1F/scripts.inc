@@ -1,5 +1,19 @@
 AquaHideout_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AquaHideout_1F_OnTransition
 	.byte 0
+
+@ Breezy Emerald: Mr. Briney's stolen boat is moored here once it leaves Route 104
+AquaHideout_1F_OnTransition:
+	call_if_unset FLAG_ROUTE104_AQUA_BLOCKADE_GONE, AquaHideout_1F_EventScript_HideBrineysBoat
+	end
+
+AquaHideout_1F_EventScript_HideBrineysBoat::
+	setflag FLAG_TEMP_2
+	return
+
+AquaHideout_1F_EventScript_BrineysBoat::
+	msgbox AquaHideout_1F_Text_BrineysBoat, MSGBOX_SIGN
+	end
 
 @ The below two entrance guards give hints about what to do to progress the story
 AquaHideout_1F_EventScript_HideoutEntranceGrunt1::
@@ -117,3 +131,6 @@ AquaHideout_1F_Text_Grunt1PostBattle:
 	.string "I took the loss for the TEAM,\n"
 	.string "but I did my job…$"
 
+AquaHideout_1F_Text_BrineysBoat:
+	.string "It's MR. BRINEY's boat!\n"
+	.string "TEAM AQUA is keeping it here.$"

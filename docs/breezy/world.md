@@ -77,8 +77,8 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
     Gym stays closed until it is beaten.
 
 The areas after Mauville City are not reworked yet.
-The way south by sea is closed by the Route 104 blockade and the Route 103
-Psyducks.
+The way south by sea is closed by the Route 103 Psyducks and, until the
+submarine is stolen in Slateport City, the Route 104 blockade.
 
 ## Littleroot Town
 
@@ -141,7 +141,9 @@ Psyducks.
   and a Full Heal. Surf starts and ends on the sand, and the cliff cannot be
   climbed from it. Four Rock Smash rocks on the beach.
 - Team Aqua blockade: Mr. Briney's stolen boat blocks the only channel
-  south to Route 105 and turns the player back. Nothing removes it yet.
+  south to Route 105 and turns the player back, until Team Aqua steals the
+  submarine in Slateport City. The boat is then moored by the steps
+  inside the Aqua Hideout, and Mr. Briney laments its loss.
 - Mr. Briney no longer sails. After Peeko's rescue he gives a Macho Brace.
 
 ## Petalburg Woods
