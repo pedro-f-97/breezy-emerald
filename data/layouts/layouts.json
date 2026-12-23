@@ -258,7 +258,7 @@
       "id": "LAYOUT_ROUTE108",
       "name": "Route108_Layout",
       "width": 60,
-      "height": 20,
+      "height": 25,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Slateport",
       "border_filepath": "data/layouts/Route108/border.bin",

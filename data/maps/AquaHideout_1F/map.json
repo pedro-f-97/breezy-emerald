@@ -60,15 +60,15 @@
       "x": 13,
       "y": 27,
       "elevation": 1,
-      "dest_map": "MAP_LILYCOVE_CITY",
-      "dest_warp_id": "6"
+      "dest_map": "MAP_ROUTE108",
+      "dest_warp_id": "1"
     },
     {
       "x": 14,
       "y": 27,
       "elevation": 1,
-      "dest_map": "MAP_LILYCOVE_CITY",
-      "dest_warp_id": "6"
+      "dest_map": "MAP_ROUTE108",
+      "dest_warp_id": "1"
     },
     {
       "x": 22,
