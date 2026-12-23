@@ -74,6 +74,7 @@ enum WindowIds
     WINDOW_INFO,
     WINDOW_REGISTERED,
     WINDOW_DETAILS,
+    WINDOW_PAGE_TAB,
     WINDOW_COUNT,
 };
 
@@ -238,6 +239,16 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
         .height = 5,
         .paletteNum = 15,
         .baseBlock = 300,
+    },
+    [WINDOW_PAGE_TAB] =
+    {
+        .bg = 0,
+        .tilemapLeft = 7,
+        .tilemapTop = 2,
+        .width = 13,
+        .height = 2,
+        .paletteNum = 1, // gui.pal with a dark color 2
+        .baseBlock = 450,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -1690,6 +1701,9 @@ static bool8 DexNav_LoadGraphics(void)
         break;
     case 2:
         LoadPalette(sDexNavGuiPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+        // The page tab's palette: color 2 draws the letters of the SELECT icon, too light in gui.pal
+        LoadPalette(sDexNavGuiPal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
+        LoadPalette((const u16 *)sDexNavGuiPal + 4, BG_PLTT_ID(1) + 2, PLTT_SIZEOF(1));
         sDexNavUiDataPtr->state++;
         break;
     default:
@@ -1763,9 +1777,9 @@ static void DexNavDrawCapturedAllSymbols(void)
 
     for (section = 0; section < DEXNAV_SECTION_COUNT; section++)
     {
-        // Breezy: next to the section labels of the redesigned GUI
+        // Breezy: inside the section labels of the redesigned GUI, after the text
         if (CapturedAllListedMons(sDexNavUiDataPtr->species[sDexNavUiDataPtr->page][section]))
-            sDexNavUiDataPtr->capturedSpriteIds[section] = CreateSprite(&sCaptureAllMonsSpriteTemplate, 62, section == DEXNAV_SECTION_TOP ? 21 : 73, 0);
+            sDexNavUiDataPtr->capturedSpriteIds[section] = CreateSprite(&sCaptureAllMonsSpriteTemplate, 53, section == DEXNAV_SECTION_TOP ? 21 : 73, 0);
     }
 }
 
@@ -2224,17 +2238,58 @@ static void PrintCurrentSpeciesInfo(void)
 // "A VIEW IV"; the A button icon is part of the background (gui_tiles.png, x 186)
 static const u8 sText_DexNav_SearchPrompt[] = _("SEARCH");
 
-static const u8 sText_DexNav_PagePrompt[] = _("{SELECT_BUTTON}");
+static const u8 sText_DexNav_PageWaterLand[] = _("WATER+LAND");
+static const u8 sText_DexNav_PageFishingHoney[] = _("FISHING+HONEY");
+static const u8 sText_DexNav_PageFishing[] = _("FISHING");
+static const u8 sText_DexNav_PageHoney[] = _("HONEY");
 
-static void PrintPagePrompt(void)
+// Colors of gui.pal
+#define PAGE_TAB_COLOR_WHITE    1
+#define PAGE_TAB_COLOR_SHADOW   4
+#define PAGE_TAB_COLOR_FILL     9
+
+#define PAGE_TAB_RIGHT          101
+#define PAGE_TAB_HEIGHT         10
+#define PAGE_TAB_PADDING        3
+#define PAGE_TAB_TEXT_SHIFT     2 // the glyphs' empty top rows, scrolled away to center the text
+
+static const u8 *GetOtherPageName(void)
 {
-    if (HasExtraPage())
-        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 154 - 32, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_PagePrompt);
+    if (sDexNavUiDataPtr->page == DEXNAV_PAGE_EXTRA)
+        return sText_DexNav_PageWaterLand;
+    if (!IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_BOTTOM))
+        return sText_DexNav_PageFishing;
+    if (!IsSectionShown(DEXNAV_PAGE_EXTRA, DEXNAV_SECTION_TOP))
+        return sText_DexNav_PageHoney;
+    return sText_DexNav_PageFishingHoney;
+}
+
+// SELECT and the name of the other page, as a closed tab to the right of the top section's label
+static void PrintPageTab(void)
+{
+    static const u8 sColors[3] = {TEXT_COLOR_TRANSPARENT, PAGE_TAB_COLOR_WHITE, PAGE_TAB_COLOR_SHADOW};
+    const u8 *name = GetOtherPageName();
+    u32 iconWidth = GetKeypadIconWidth(CHAR_SELECT_BUTTON);
+    u32 width = iconWidth + GetStringWidth(FONT_SMALL, name, 0) + 3 * PAGE_TAB_PADDING;
+    u32 left = PAGE_TAB_RIGHT - width;
+    u32 bottom = PAGE_TAB_HEIGHT + PAGE_TAB_TEXT_SHIFT;
+
+    if (!HasExtraPage())
+        return;
+
+    FillWindowPixelBuffer(WINDOW_PAGE_TAB, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    FillWindowPixelRect(WINDOW_PAGE_TAB, PIXEL_FILL(PAGE_TAB_COLOR_FILL), left + 1, PAGE_TAB_TEXT_SHIFT, width - 2, PAGE_TAB_HEIGHT);
+    FillWindowPixelRect(WINDOW_PAGE_TAB, PIXEL_FILL(PAGE_TAB_COLOR_FILL), left, PAGE_TAB_TEXT_SHIFT + 1, width, PAGE_TAB_HEIGHT - 2);
+    DrawKeypadIcon(WINDOW_PAGE_TAB, CHAR_SELECT_BUTTON, left + PAGE_TAB_PADDING - 1, 0);
+    AddTextPrinterParameterized3(WINDOW_PAGE_TAB, FONT_SMALL, left + iconWidth + 2 * PAGE_TAB_PADDING, 0, sColors, TEXT_SKIP_DRAW, name);
+    FillWindowPixelRect(WINDOW_PAGE_TAB, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, bottom, 13 * TILE_WIDTH, 2 * TILE_HEIGHT - bottom);
+    ScrollWindow(WINDOW_PAGE_TAB, 0, PAGE_TAB_TEXT_SHIFT, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    PutWindowTilemap(WINDOW_PAGE_TAB);
+    CopyWindowToVram(WINDOW_PAGE_TAB, COPYWIN_FULL);
 }
 
 static void PrintSearchPrompt(void)
 {
-    PrintPagePrompt();
     AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 202 - 32, 0, sFontColor_White, 0, sText_DexNav_SearchPrompt);
     CopyWindowToVram(WINDOW_REGISTERED, 3);
 }
@@ -2295,7 +2350,6 @@ static void DexNavSwitchPage(void)
     if (sDexNavUiDataPtr->page == DEXNAV_PAGE_EXTRA)
     {
         FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
-        PrintPagePrompt();
         CopyWindowToVram(WINDOW_REGISTERED, 3);
     }
     else
@@ -2303,6 +2357,7 @@ static void DexNavSwitchPage(void)
         PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
     }
 
+    PrintPageTab();
     DrawSpeciesIcons();
     DexNavDrawCapturedAllSymbols();
 
@@ -2381,6 +2436,7 @@ static bool8 DexNav_DoGfxSetup(void)
     case 7:
         DexNavLoadEncounterData();
         PrintSearchableSpecies(VarGet(DN_VAR_SPECIES) & DEXNAV_MASK_SPECIES);
+        PrintPageTab();
         gMain.state++;
         break;
     case 8:
