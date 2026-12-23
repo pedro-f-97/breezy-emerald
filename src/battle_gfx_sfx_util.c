@@ -48,7 +48,7 @@ static const struct CompressedSpriteSheet sSpriteSheet_SinglesPlayerHealthbox =
 
 static const struct CompressedSpriteSheet sSpriteSheet_SinglesOpponentHealthbox =
 {
-    gHealthboxSinglesOpponentGfx, 0x1000, TAG_HEALTHBOX_OPPONENT1_TILE
+    gHealthboxGfx, 0x800, TAG_HEALTHBOX_OPPONENT1_TILE
 };
 
 static const struct CompressedSpriteSheet sSpriteSheet_SinglesOpponentLargeHealthbox =
@@ -58,19 +58,19 @@ static const struct CompressedSpriteSheet sSpriteSheet_SinglesOpponentLargeHealt
 
 static const struct CompressedSpriteSheet sSpriteSheets_DoublesPlayerHealthbox[2] =
 {
-    {gHealthboxDoublesPlayerGfx, 0x800, TAG_HEALTHBOX_PLAYER1_TILE},
-    {gHealthboxDoublesPlayerGfx, 0x800, TAG_HEALTHBOX_PLAYER2_TILE}
+    {gHealthboxGfx, 0x800, TAG_HEALTHBOX_PLAYER1_TILE},
+    {gHealthboxGfx, 0x800, TAG_HEALTHBOX_PLAYER2_TILE}
 };
 
 static const struct CompressedSpriteSheet sSpriteSheets_DoublesOpponentHealthbox[2] =
 {
-    {gHealthboxDoublesOpponentGfx, 0x800, TAG_HEALTHBOX_OPPONENT1_TILE},
-    {gHealthboxDoublesOpponentGfx, 0x800, TAG_HEALTHBOX_OPPONENT2_TILE}
+    {gHealthboxGfx, 0x800, TAG_HEALTHBOX_OPPONENT1_TILE},
+    {gHealthboxGfx, 0x800, TAG_HEALTHBOX_OPPONENT2_TILE}
 };
 
 static const struct CompressedSpriteSheet sSpriteSheet_SafariHealthbox =
 {
-    gHealthboxSafariGfx, 0x1000, TAG_HEALTHBOX_SAFARI_TILE
+    gHealthboxSafariGfx, 0x800, TAG_HEALTHBOX_SAFARI_TILE
 };
 
 static const struct CompressedSpriteSheet sSpriteSheets_HealthBar[MAX_BATTLERS_COUNT] =
@@ -729,7 +729,7 @@ bool8 BattleLoadAllHealthBoxesGfx(u8 state)
         bool32 healthboxPalLoaded = (IndexOfSpritePaletteTag(sSpritePalettes_HealthBoxHealthBar[0].tag) != 0xFF);
         u32 healthboxPalNum = LoadSpritePalette(&sSpritePalettes_HealthBoxHealthBar[0]);
         if (!healthboxPalLoaded)
-            TimeMixBattleHealthboxPalette(healthboxPalNum);
+            TimeMixBattleShadowColor(healthboxPalNum);
         LoadSpritePalette(&sSpritePalettes_HealthBoxHealthBar[1]);
         CategoryIcons_LoadSpritesGfx();
     }

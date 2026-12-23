@@ -16,8 +16,8 @@ a new one. Details live in the other documents; history lives in git.
   waste fewer turns on stat-lowering moves.
 - Obedience depends on the number of badges.
 - Type icons in battle for species already seen.
-- New battle menus: every move shows its type, PP and effectiveness at the
-  same time.
+- New battle menus and HP boxes; every move shows its type, PP and
+  effectiveness at the same time.
 - Faster battles: shorter message pauses and an instant weather
   indicator.
 - Battles take the day/night tint of the map outside.

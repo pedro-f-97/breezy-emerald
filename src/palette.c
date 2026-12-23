@@ -7,6 +7,8 @@
 #include "menu.h"
 #include "gpu_regs.h"
 #include "task.h"
+#include "battle.h"
+#include "battle_interface.h"
 #include "overworld.h"
 #include "constants/field_weather.h"
 #include "constants/rgb.h"
@@ -1300,20 +1302,17 @@ void TimeMixBattleBgPalette(void)
     LoadPalette(&gPlttBufferFaded[BG_PLTT_ID(2)], BG_PLTT_ID(2), 2 * PLTT_SIZE_4BPP);
 }
 
-// Darkens the healthbox shadow (and optionally its edges) to match the time of day.
+// Darkens the shadow under the opponents, which uses the healthbox palette, to match the time of day.
 // Must only be called once per load of the healthbox palette, as the result is written back to the unfaded buffer.
-void TimeMixBattleHealthboxPalette(u32 paletteNum)
+void TimeMixBattleShadowColor(u32 paletteNum)
 {
     if (!B_APPLY_DNS_TO_BACKGROUND || !MapHasNaturalLight(gMapHeader.mapType) || paletteNum >= 16)
         return;
 
-    BlendPalette(OBJ_PLTT_ID(paletteNum) + 6, 1, gTimeOfDayBlend[gTimeOfDay].coeff, RGB(5, 5, 5));
-    CpuCopy16(&gPlttBufferFaded[OBJ_PLTT_ID(paletteNum) + 6], &gPlttBufferUnfaded[OBJ_PLTT_ID(paletteNum) + 6], PLTT_SIZEOF(1));
-    if (B_BLEND_UI_EDGES)
-    {
-        BlendPalette(OBJ_PLTT_ID(paletteNum) + 5, 1, gTimeOfDayBlend[gTimeOfDay].coeff, RGB(10, 10, 10));
-        CpuCopy16(&gPlttBufferFaded[OBJ_PLTT_ID(paletteNum) + 5], &gPlttBufferUnfaded[OBJ_PLTT_ID(paletteNum) + 5], PLTT_SIZEOF(1));
-    }
+    u32 color = OBJ_PLTT_ID(paletteNum) + HEALTHBOX_COLOR_MON_SHADOW;
+
+    BlendPalette(color, 1, gTimeOfDayBlend[gTimeOfDay].coeff, RGB(5, 5, 5));
+    CpuCopy16(&gPlttBufferFaded[color], &gPlttBufferUnfaded[color], PLTT_SIZEOF(1));
 }
 
 // Must only be called on a freshly loaded palette, as the result is written back to the unfaded buffer.

@@ -114,7 +114,7 @@ void TintPalette_GrayScale2(u16 *palette, u32 count);
 void TintPalette_SepiaTone(u16 *palette, u32 count);
 void TintPalette_CustomTone(u16 *palette, u32 count, u16 rTone, u16 gTone, u16 bTone);
 void TimeMixBattleBgPalette(void);
-void TimeMixBattleHealthboxPalette(u32 paletteNum);
+void TimeMixBattleShadowColor(u32 paletteNum);
 void TimeMixBattleSpritePalette(u16 paletteOffset);
 bool32 IsBlendPalettesGraduallyTaskActive(u8 id);
 void DestroyBlendPalettesGraduallyTask(void);

@@ -22,7 +22,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `B_WAIT_TIME_MULTIPLIER` (battle.h) | `8` | Battle message pauses halved |
 | `B_INSTANT_WEATHER_INDICATORS` (battle.h) | `TRUE` | Weather indicator does not slide in |
 | `B_SHOW_TYPES` (battle.h) | `SHOW_TYPES_SEEN` | Type icons in battle for seen species |
-| `B_APPLY_DNS_TO_BACKGROUND`, `B_APPLY_DNS_TO_SPRITES`, `B_BLEND_UI_EDGES` (battle.h) | `TRUE` | Day/night tint in battles on maps with natural light (new) |
+| `B_APPLY_DNS_TO_BACKGROUND`, `B_APPLY_DNS_TO_SPRITES` (battle.h) | `TRUE` | Day/night tint in battles on maps with natural light (new) |
 | `B_SPRITE_BLEND_LEVEL` (battle.h) | `100` | Strength of the battle sprite tint (new) |
 | `P_CAN_FORGET_HIDDEN_MOVE` (pokemon.h) | `TRUE` | HMs can be replaced |
 | `P_TRADE_EVO_LEVEL` (pokemon.h) | `36` | Trade evolutions also at level 36 (new) |
@@ -154,6 +154,9 @@ Systems written or changed for the project, with their main code.
   buttons, and each move shows its type color, PP and, for damaging moves, the
   effectiveness mark, which follows the chosen target in double battles. The
   referee of Arena-style battles speaks in the normal text box.
+- **HP boxes** (`src/battle_interface.c`): the same box for both sides, with
+  the status condition to the left of the HP bar; the day/night tint does not
+  change its colors. The type icons are always beside the box.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon
   with Ribbons). When a registered Trainer on the current map wants a

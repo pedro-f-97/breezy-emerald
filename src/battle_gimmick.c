@@ -372,31 +372,23 @@ void UpdateIndicatorLevelData(u32 healthboxId, u32 level)
     gSprites[GetIndicatorSpriteId(healthboxId)].tLevelXDelta = xDelta;
 }
 
-static const s8 sIndicatorPositions[][2] =
-{
-    [B_POSITION_PLAYER_LEFT] = {49, -9},
-    [B_POSITION_OPPONENT_LEFT] = {40, -9},
-    [B_POSITION_PLAYER_RIGHT] = {48, -9},
-    [B_POSITION_OPPONENT_RIGHT] = {40, -9},
-};
+// Position relative to the healthbox, before the level
+#define INDICATOR_X 54
+#define INDICATOR_Y -10
 
 void CreateIndicatorSprite(enum BattlerId battler)
 {
-    enum BattlerPosition position;
     u32 spriteId;
-    s16 xHealthbox = 0, x = 0, y = 0;
+    s16 xHealthbox = 0, y = 0;
 
-    position = GetBattlerPosition(battler);
     GetBattlerHealthboxCoords(battler, &xHealthbox, &y);
-
-    x = sIndicatorPositions[position][0];
-    y += sIndicatorPositions[position][1];
+    y += INDICATOR_Y;
 
     LoadSpriteSheet(&sBattler_GimmickSpritesheets[battler]);
     spriteId = CreateSprite(&(sSpriteTemplate_BattlerIndicators[battler]), 0, y, 0);
     gBattleStruct->gimmick.indicatorSpriteId[battler] = spriteId;
     gSprites[spriteId].tBattler = battler;
-    gSprites[spriteId].tPosX = x;
+    gSprites[spriteId].tPosX = INDICATOR_X;
     gSprites[spriteId].invisible = FALSE;
 }
 

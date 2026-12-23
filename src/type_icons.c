@@ -26,6 +26,7 @@ static void SetTypeIconXY(s32*, s32*, u32, bool32, u32);
 
 static void CreateSpriteAndSetTypeSpriteAttributes(enum Type, u32 x, u32 y, u32, enum BattlerId, bool32);
 static bool32 ShouldFlipTypeIcon(bool32, u32, enum Type);
+static bool32 IsTypeIconOnRightSide(bool32, u32);
 
 static void SpriteCB_TypeIcon(struct Sprite*);
 static void DestroyTypeIcon(struct Sprite*);
@@ -39,21 +40,21 @@ const struct Coords16 sTypeIconPositions[][2] =
 {
     [B_POSITION_PLAYER_LEFT] =
     {
-        [FALSE] = {221, 86},
-        [TRUE] = {144, 71},
+        [FALSE] = {138, 86},
+        [TRUE] = {138, 69},
     },
     [B_POSITION_OPPONENT_LEFT] =
     {
-        [FALSE] = {20, 26},
-        [TRUE] = {97, 14},
+        [FALSE] = {15, 26},
+        [TRUE] = {107, 19},
     },
     [B_POSITION_PLAYER_RIGHT] =
     {
-        [TRUE] = {156, 96},
+        [TRUE] = {134, 97},
     },
     [B_POSITION_OPPONENT_RIGHT] =
     {
-        [TRUE] = {85, 39},
+        [TRUE] = {103, 46},
     },
 };
 
@@ -410,11 +411,16 @@ static void CreateSpriteAndSetTypeSpriteAttributes(enum Type type, u32 x, u32 y,
     StartSpriteAnim(sprite, type);
 }
 
+// The icons come out of the left side of the healthbox, except for the opponents of a double battle, whose
+// healthboxes touch the left edge of the screen.
+static bool32 IsTypeIconOnRightSide(bool32 useDoubleBattleCoords, u32 position)
+{
+    return useDoubleBattleCoords && GetBattlerSide(GetBattlerAtPosition(position)) == B_SIDE_OPPONENT;
+}
+
 static bool32 ShouldFlipTypeIcon(bool32 useDoubleBattleCoords, u32 position, enum Type typeId)
 {
-    enum BattleSide side = (useDoubleBattleCoords) ? B_SIDE_OPPONENT : B_SIDE_PLAYER;
-
-    if (GetBattlerSide(GetBattlerAtPosition(position)) != side)
+    if (!IsTypeIconOnRightSide(useDoubleBattleCoords, position))
         return FALSE;
 
     return !gTypesInfo[typeId].isSpecialCaseType;
@@ -509,52 +515,17 @@ static bool32 ShouldHideTypeIcon(enum BattlerId battlerId)
 
 static s32 GetTypeIconHideMovement(bool32 useDoubleBattleCoords, u32 position)
 {
-    if (useDoubleBattleCoords)
-    {
-        if (position == B_POSITION_PLAYER_LEFT || position == B_POSITION_PLAYER_RIGHT)
-            return 1;
-        else
-            return -1;
-    }
-
-    if (position == B_POSITION_PLAYER_LEFT)
-        return -1;
-    else
-        return 1;
+    return IsTypeIconOnRightSide(useDoubleBattleCoords, position) ? -1 : 1;
 }
 
 static s32 GetTypeIconSlideMovement(bool32 useDoubleBattleCoords, u32 position, s32 xPos)
 {
-    if (useDoubleBattleCoords)
-    {
-        switch (position)
-        {
-        case B_POSITION_PLAYER_LEFT:
-        case B_POSITION_PLAYER_RIGHT:
-            if (xPos > sTypeIconPositions[position][useDoubleBattleCoords].x - 10)
-                return -1;
-            break;
-        default:
-        case B_POSITION_OPPONENT_LEFT:
-        case B_POSITION_OPPONENT_RIGHT:
-            if (xPos < sTypeIconPositions[position][useDoubleBattleCoords].x + 10)
-                return 1;
-            break;
-        }
-        return 0;
-    }
+    s32 startX = sTypeIconPositions[position][useDoubleBattleCoords].x;
 
-    if (position == B_POSITION_PLAYER_LEFT)
-    {
-        if (xPos < sTypeIconPositions[position][useDoubleBattleCoords].x + 10)
-            return 1;
-    }
-    else
-    {
-        if (xPos > sTypeIconPositions[position][useDoubleBattleCoords].x - 10)
-            return -1;
-    }
-    return 0;
+    if (IsTypeIconOnRightSide(useDoubleBattleCoords, position))
+        return (xPos < startX + 10) ? 1 : 0;
+
+    return (xPos > startX - 10) ? -1 : 0;
 }
 
 static s32 GetTypeIconBounceMovement(s32 originalY, u32 position)
