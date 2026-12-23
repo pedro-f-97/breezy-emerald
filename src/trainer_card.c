@@ -5,7 +5,6 @@
 #include "decompress.h"
 #include "easy_chat.h"
 #include "event_data.h"
-#include "frontier_pass.h"
 #include "gpu_regs.h"
 #include "international_string_util.h"
 #include "link.h"
@@ -118,7 +117,6 @@ struct TrainerCardData
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 cardType;
     u8 language;
-    u16 blendColor;
     MainCallback callback2;
     struct TrainerCard trainerCard;
 };
@@ -325,8 +323,8 @@ static void Task_TrainerCard(u8 taskId)
             LoadWirelessStatusIndicatorSpriteGfx();
             CreateWirelessStatusIndicatorSprite(DISPLAY_WIDTH - 10, DISPLAY_HEIGHT - 10);
         }
-        BlendPalettes(PALETTES_ALL, 16, sData->blendColor);
-        BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, sData->blendColor);
+        BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
         SetVBlankCallback(VblankCb_TrainerCard);
         InitGpuRegs();
         sData->mainState++;
@@ -363,7 +361,7 @@ static void Task_TrainerCard(u8 taskId)
             }
             else
             {
-                BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, sData->blendColor);
+                BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
                 sData->mainState = STATE_CLOSE_CARD;
             }
         }
@@ -386,7 +384,7 @@ static void Task_TrainerCard(u8 taskId)
     case STATE_CLOSE_CARD_LINK:
         if (!gReceivedRemoteLinkPlayers)
         {
-            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, sData->blendColor);
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
             sData->mainState = STATE_CLOSE_CARD;
         }
         break;
@@ -415,8 +413,7 @@ static void CB2_InitTrainerCard(void)
         gMain.state++;
         break;
     case 2:
-        if (!sData->blendColor)
-            DmaClear16(3, (void *)PLTT, PLTT_SIZE);
+        DmaClear16(3, (void *)PLTT, PLTT_SIZE);
         gMain.state++;
         break;
     case 3:
@@ -1071,11 +1068,6 @@ void ShowPlayerTrainerCard(void (*callback)(void))
 {
     sData = AllocZeroed(sizeof(*sData));
     sData->callback2 = callback;
-    if (callback == CB2_ReshowFrontierPass)
-        sData->blendColor = RGB_WHITE;
-    else
-        sData->blendColor = RGB_BLACK;
-
     if (InUnionRoom() == TRUE)
         sData->isLink = TRUE;
     else

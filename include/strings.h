@@ -1652,24 +1652,13 @@ extern const u8 gText_WonContestsWFriends[];
 extern const u8 gText_BattlePtsWon[];
 
 // Frontier Pass
-extern const u8 gText_SymbolsEarned[];
 extern const u8 gText_BattleRecord[];
 extern const u8 gText_BattlePoints[];
 extern const u8 gText_ThereIsNoBattleRecord[];
 extern const u8 gText_CheckFrontierMap[];
 extern const u8 gText_CheckTrainerCard[];
 extern const u8 gText_ViewRecordedBattle[];
-extern const u8 gText_PutAwayFrontierPass[];
 extern const u8 gText_CurrentBattlePoints[];
-extern const u8 gText_CollectedSymbols[];
-extern const u8 gText_BattleTowerAbilitySymbol[];
-extern const u8 gText_BattleDomeTacticsSymbol[];
-extern const u8 gText_BattlePalaceSpiritsSymbol[];
-extern const u8 gText_BattleArenaGutsSymbol[];
-extern const u8 gText_BattleFactoryKnowledgeSymbol[];
-extern const u8 gText_BattlePikeLuckSymbol[];
-extern const u8 gText_BattlePyramidBraveSymbol[];
-extern const u8 gText_EmptyString7[];
 extern const u8 gText_BattleTower3[];
 extern const u8 gText_BattleDome2[];
 extern const u8 gText_BattlePalace2[];

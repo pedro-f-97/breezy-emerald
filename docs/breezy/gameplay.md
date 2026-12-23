@@ -144,7 +144,7 @@ Systems written or changed for the project, with their main code.
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
   because the map takes the other backgrounds. Pages drawn on windows (options,
-  Berry tag, the PokéNav, the Trainer Card, the
+  Berry tag, the PokéNav, the Trainer Card, the Frontier Pass, the
   continue screen and the naming screen) use `DrawPageBar()`, `DrawPagePanel()`,
   `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
   `src/pokenav_mon_page.c`. The save window and the map name popup draw the
@@ -175,6 +175,8 @@ Systems written or changed for the project, with their main code.
   over and B closes it from both sides (`src/trainer_card.c`).
 - **Birch's introduction**: he shows a Zigzagoon instead of Lotad
   (`src/main_menu.c`).
+- **Frontier Pass** (`src/frontier_pass.c`): the D-pad moves between its areas,
+  with no pointer. The map also shows the Symbol of the selected facility.
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the
