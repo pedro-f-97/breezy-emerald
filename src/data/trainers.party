@@ -1321,13 +1321,25 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Azurill
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Cherrim
+Level: 46
+IVs: 9 HP / 5 Atk / 7 Def / 14 SpA / 4 SpD / 8 Spe
+Ability: Flower Gift
+Docile Nature
+- Petal Blizzard
+- Sunny Day
+- Leech Seed
+- Helping Hand
 
-Azurill
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Azumarill @ Oran Berry
+Level: 46
+IVs: 15 HP / 7 Atk / 6 Def / 10 SpA / 8 SpD / 2 Spe
+Ability: Thick Fat
+Quirky Nature
+- Bubble Beam
+- Play Rough
+- Charm
+- Rollout
 
 === TRAINER_AUSTINA ===
 Name: AUSTINA
@@ -1338,9 +1350,15 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Alomomola
+Level: 47
+IVs: 14 HP / 5 Atk / 9 Def / 7 SpA / 10 SpD / 3 Spe
+Ability: Healer
+Bashful Nature
+- Brine
+- Aqua Jet
+- Wish
+- Soak
 
 === TRAINER_GWEN ===
 Name: GWEN
@@ -1432,13 +1450,15 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 13
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Linoone
+Level: 47
+IVs: 6 HP / 14 Atk / 8 Def / 3 SpA / 10 SpD / 9 Spe
+Ability: Pickup
+Lax Nature
+- Slash
+- Covet
 - Sand Attack
-- Headbutt
-- Tail Whip
-- Surf
+- Rest
 
 === TRAINER_SIMON ===
 Name: SIMON
@@ -3613,13 +3633,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Barbaracle
+Level: 47
+IVs: 9 HP / 18 Atk / 7 Def / 5 SpA / 6 SpD / 11 Spe
+Ability: Sniper
+Impish Nature
+- Razor Shell
+- Slash
+- Ancient Power
+- Hone Claws
 
-Carvanha
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Poliwrath @ Persim Berry
+Level: 48
+IVs: 11 HP / 19 Atk / 10 Def / 4 SpA / 9 SpD / 6 Spe
+Ability: Damp
+Brave Nature
+- Dynamic Punch
+- Body Slam
+- Bubble Beam
+- Belly Drum
 
 === TRAINER_SPENCER ===
 Name: SPENCER
@@ -8594,13 +8626,45 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wailmer
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Relicanth
+Level: 47
+IVs: 9 HP / 11 Atk / 17 Def / 4 SpA / 7 SpD / 6 Spe
+Ability: Rock Head
+Careful Nature
+- Ancient Power
+- Aqua Tail
+- Take Down
+- Yawn
 
-Tentacruel
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Omastar
+Level: 47
+IVs: 7 HP / 9 Atk / 18 Def / 11 SpA / 5 SpD / 6 Spe
+Ability: Shell Armor
+Lonely Nature
+- Brine
+- Ancient Power
+- Crunch
+- Protect
+
+Dragalge
+Level: 48
+IVs: 6 HP / 8 Atk / 10 Def / 15 SpA / 11 SpD / 5 Spe
+Ability: Poison Point
+Naive Nature
+- Dragon Pulse
+- Poison Tail
+- Water Pulse
+- Smokescreen
+
+Carracosta @ Hard Stone
+Level: 48
+IVs: 15 HP / 19 Atk / 10 Def / 5 SpA / 7 SpD / 3 Spe
+Ability: Solid Rock
+Brave Nature
+- Rock Slide
+- Aqua Jet
+- Crunch
+- Curse
 
 === TRAINER_ELLIOT_2 ===
 Name: ELLIOT
@@ -10716,17 +10780,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Goldeen
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Walrein
+Level: 47
+IVs: 10 HP / 6 Atk / 9 Def / 7 SpA / 18 SpD / 4 Spe
+Ability: Thick Fat
+Gentle Nature
+- Aurora Beam
+- Brine
+- Body Slam
+- Encore
 
-Wingull
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Cloyster
+Level: 47
+IVs: 5 HP / 9 Atk / 19 Def / 10 SpA / 3 SpD / 8 Spe
+Ability: Shell Armor
+Bold Nature
+- Icicle Crash
+- Razor Shell
+- Protect
+- Supersonic
 
-Goldeen
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lapras @ Never-Melt Ice
+Level: 48
+IVs: 18 HP / 7 Atk / 6 Def / 16 SpA / 9 SpD / 5 Spe
+Ability: Shell Armor
+Mild Nature
+- Ice Beam
+- Brine
+- Sing
+- Mist
 
 === TRAINER_JENNY_1 ===
 Name: JENNY
@@ -11625,13 +11707,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Gastrodon @ Sitrus Berry
+Level: 46
+IVs: 19 HP / 4 Atk / 9 Def / 18 SpA / 8 SpD / 6 Spe
+Ability: Storm Drain
+Modest Nature
+- Muddy Water
+- Earth Power
+- Ancient Power
+- Recover
 
-Machop
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Mantine
+Level: 46
+IVs: 8 HP / 3 Atk / 10 Def / 17 SpA / 20 SpD / 7 Spe
+Ability: Water Absorb
+Calm Nature
+- Air Slash
+- Bubble Beam
+- Roost
+- Supersonic
+
+Throh @ Black Belt
+Level: 47
+IVs: 11 HP / 21 Atk / 8 Def / 2 SpA / 9 SpD / 6 Spe
+Ability: Guts
+Adamant Nature
+- Storm Throw
+- Circle Throw
+- Revenge
+- Bulk Up
 
 === TRAINER_EDMOND ===
 Name: EDMOND
@@ -16673,21 +16777,25 @@ Music: Girl
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Dustox
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Gust
-- Psybeam
-- Toxic
-- Protect
+Meowstic-F @ Sitrus Berry
+Level: 48
+IVs: 8 HP / 5 Atk / 6 Def / 18 SpA / 11 SpD / 9 Spe
+Ability: Infiltrator
+Quiet Nature
+- Psyshock
+- Charge Beam
+- Magical Leaf
+- Fake Out
 
-Beautifly
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Gust
-- Mega Drain
-- Attract
-- Stun Spore
+Meowstic-M @ Twisted Spoon
+Level: 48
+IVs: 17 HP / 10 Atk / 7 Def / 8 SpA / 5 SpD / 11 Spe
+Ability: Keen Eye
+Hasty Nature
+- Psyshock
+- Sucker Punch
+- Light Screen
+- Helping Hand
 
 === TRAINER_JOHN_AND_JAY_1 ===
 Name: JOHN & JAY
@@ -18444,13 +18552,35 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Skarmory
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Staraptor
+Level: 47
+IVs: 7 HP / 20 Atk / 5 Def / 4 SpA / 8 SpD / 19 Spe
+Ability: Intimidate
+Jolly Nature
+- Close Combat
+- Aerial Ace
+- Quick Attack
+- Whirlwind
 
-Skarmory
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Honchkrow @ Black Glasses
+Level: 47
+IVs: 10 HP / 21 Atk / 5 Def / 9 SpA / 4 SpD / 8 Spe
+Ability: Super Luck
+Adamant Nature
+- Night Slash
+- Sucker Punch
+- Wing Attack
+- Haze
+
+Skarmory @ Sitrus Berry
+Level: 48
+IVs: 18 HP / 8 Atk / 22 Def / 3 SpA / 9 SpD / 7 Spe
+Ability: Sturdy
+Impish Nature
+- Drill Peck
+- Steel Wing
+- Spikes
+- Iron Defense
 
 === TRAINER_CELIA ===
 Name: CELIA

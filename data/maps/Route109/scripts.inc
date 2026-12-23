@@ -390,8 +390,7 @@ Route109_EventScript_Huey::
 	end
 
 Route109_EventScript_Edmond::
-	trainerbattle_single TRAINER_EDMOND, Route109_Text_EdmondIntro, Route109_Text_EdmondDefeated
-	msgbox Route109_Text_EdmondPostBattle, MSGBOX_AUTOCLOSE
+	msgbox Route109_Text_Edmond, MSGBOX_NPC
 	end
 
 Route109_EventScript_Ricky::
@@ -441,11 +440,6 @@ Route109_EventScript_Austina::
 	msgbox Route109_Text_AustinaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route109_EventScript_Gwen::
-	trainerbattle_single TRAINER_GWEN, Route109_Text_GwenIntro, Route109_Text_GwenDefeated
-	msgbox Route109_Text_GwenPostBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route109_EventScript_Carter::
 	trainerbattle_single TRAINER_CARTER, Route109_Text_CarterIntro, Route109_Text_CarterDefeated
 	msgbox Route109_Text_CarterPostBattle, MSGBOX_AUTOCLOSE
@@ -462,13 +456,11 @@ Route109_EventScript_Mel::
 	end
 
 Route109_EventScript_Chandler::
-	trainerbattle_single TRAINER_CHANDLER, Route109_Text_ChandlerIntro, Route109_Text_ChandlerDefeated
-	msgbox Route109_Text_ChandlerPostBattle, MSGBOX_AUTOCLOSE
+	msgbox Route109_Text_Chandler, MSGBOX_NPC
 	end
 
 Route109_EventScript_Hailey::
-	trainerbattle_single TRAINER_HAILEY, Route109_Text_HaileyIntro, Route109_Text_HaileyDefeated
-	msgbox Route109_Text_HaileyPostBattle, MSGBOX_AUTOCLOSE
+	msgbox Route109_Text_Hailey, MSGBOX_NPC
 	end
 
 Route109_EventScript_Elijah::
@@ -538,6 +530,21 @@ Route109_Text_WereGoingToMakeBigCastle:
 	.string "And then we're going to be a king and\n"
 	.string "queen.\p"
 	.string "We'll let you be a servant.$"
+
+Route109_Text_Edmond:
+	.string "Urrrrppp…\n"
+	.string "I'm seasick as a dog!\p"
+	.string "I'm a SAILOR, but…$"
+
+Route109_Text_Chandler:
+	.string "Tadaah! See?\n"
+	.string "My inner tube's round!$"
+
+Route109_Text_Hailey:
+	.string "I can't swim, so I'm pretending\n"
+	.string "to swim.\p"
+	.string "When I learn how to swim, I think\n"
+	.string "my POKéMON will become tougher.$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
 	.string "The water around these parts is clean.\p"
