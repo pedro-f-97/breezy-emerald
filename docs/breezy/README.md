@@ -24,13 +24,9 @@ Third-party resources used by Breezy Emerald, besides pokeemerald-expansion
 (see the repository `README.md` and `CREDITS.md`):
 
 - **Mudskip's main menu** (Team Aqua's Hideout, `TeamAquasHideout/pokeemerald`,
-  branch `main_menu`) — continue screen graphics (`graphics/continue_menu/`):
-  panels and buttons, scrolling background, party slot shadows and the
-  Brendan and May mugshots. In that repository the graphics were added by
-  TeamAquasHideout, and the female variants (`main_tiles_fem`,
-  `icon_shadow_fem`) by mudskipper13. The individual artist of each image
-  is not recorded there. The code is an original implementation. See
-  "Continue screen" in `gameplay.md`.
+  branch `main_menu`) — the Brendan and May mugshots of the continue screen
+  (`graphics/continue_menu/`). In that repository they were added by
+  TeamAquasHideout; the individual artist is not recorded there.
 - **RavePossum's "BW Summary Screen"** (Team Aqua's Hideout feature branch
   list, `ravepossum/pokeemerald-expansion`, branch
   `bw_summary_screen_expansion`) — the Generation V style summary screen

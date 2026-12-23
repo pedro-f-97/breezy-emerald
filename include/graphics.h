@@ -1652,29 +1652,6 @@ extern const u16 gBerryPalette_Kee[];
 extern const u16 gBerryPalette_Maranga[];
 
 //PokéNav
-extern const u16 gPokenavCondition_Pal[];
-extern const u32 gPokenavCondition_Gfx[];
-extern const u32 gPokenavCondition_Tilemap[];
-extern const u16 gPokenavOptions_Tilemap[];
-extern const u16 gPokenavLeftHeader_Pal[];
-extern const u16 gPokenavHeader_Pal[];
-extern const u32 gPokenavHeader_Gfx[];
-extern const u32 gPokenavHeader_Tilemap[];
-extern const u32 gPokenavLeftHeaderHoennMap_Gfx[];
-extern const u32 gPokenavLeftHeaderMainMenu_Gfx[];
-extern const u32 gPokenavLeftHeaderCondition_Gfx[];
-extern const u32 gPokenavLeftHeaderRibbons_Gfx[];
-extern const u32 gPokenavLeftHeaderMatchCall_Gfx[];
-extern const u32 gPokenavLeftHeaderParty_Gfx[];
-extern const u32 gPokenavLeftHeaderSearch_Gfx[];
-extern const u32 gPokenavLeftHeaderCool_Gfx[];
-extern const u32 gPokenavLeftHeaderBeauty_Gfx[];
-extern const u32 gPokenavLeftHeaderCute_Gfx[];
-extern const u32 gPokenavLeftHeaderSmart_Gfx[];
-extern const u32 gPokenavLeftHeaderTough_Gfx[];
-extern const u16 gPokenavRibbonsSummaryBg_Pal[];
-extern const u32 gPokenavRibbonsSummaryBg_Gfx[];
-extern const u32 gPokenavRibbonsSummaryBg_Tilemap[];
 
 extern const u32 gSummaryScreen_Gfx[];
 extern const u16 gSummaryScreen_Pal[];
@@ -1711,23 +1688,6 @@ extern const u16 gBattleInterface_BallDisplayPal[];
 extern const u8 gHealthboxElementsGfxTable[][32];
 
 extern const u16 gNamingScreenMenu_Pal[6][16];
-extern const u32 gNamingScreenMenu_Gfx[];
-extern const u32 gNamingScreenBackground_Tilemap[];
-extern const u32 gNamingScreenKeyboardUpper_Tilemap[];
-extern const u32 gNamingScreenKeyboardLower_Tilemap[];
-extern const u32 gNamingScreenKeyboardSymbols_Tilemap[];
-extern const u32 gNamingScreenPageSwapFrame_Gfx[];
-extern const u32 gNamingScreenBackButton_Gfx[];
-extern const u32 gNamingScreenOKButton_Gfx[];
-extern const u32 gNamingScreenPageSwapButton_Gfx[];
-extern const u32 gNamingScreenPageSwapUpper_Gfx[];
-extern const u32 gNamingScreenPageSwapLower_Gfx[];
-extern const u32 gNamingScreenPageSwapOthers_Gfx[];
-extern const u32 gNamingScreenCursor_Gfx[];
-extern const u32 gNamingScreenCursorSquished_Gfx[];
-extern const u32 gNamingScreenCursorFilled_Gfx[];
-extern const u32 gNamingScreenInputArrow_Gfx[];
-extern const u32 gNamingScreenUnderscore_Gfx[];
 
 extern const u32 gPokeblockFeedBg_Tilemap[];
 
@@ -1787,7 +1747,6 @@ extern const u32 gBattleArenaJudgmentSymbolsGfx[];
 extern const u16 gBattleArenaJudgmentSymbolsPalette[];
 
 extern const u16 gBattleWindowTextPalette[];
-extern const u16 gBattleInfoTextPalette[];
 
 extern const u16 gContest2Pal[];
 
@@ -2920,7 +2879,6 @@ extern const u16 gPokedexAreaScreenAreaUnknown_Pal[];
 
 // Pokémon Storage System
 extern const u32 gStorageSystemMenu_Gfx[];
-extern const u16 gStorageSystemPartyMenu_Pal[];
 extern const u32 gStorageSystemPartyMenu_Tilemap[];
 extern const u32 gWallpaperIcon_Plusle[];
 extern const u32 gWallpaperIcon_Cross[];
@@ -2985,18 +2943,6 @@ extern const u16 gContestResultsTitle_Tough_Tilemap[];
 extern const u16 gContestResultsTitle_Tilemap[];
 
 // Trainer Card.
-extern const u16 gHoennTrainerCardGreen_Pal[];
-extern const u32 gHoennTrainerCard_Gfx[];
-extern const u16 gKantoTrainerCardBlue_Pal[];
-extern const u32 gKantoTrainerCard_Gfx[];
-extern const u32 gKantoTrainerCardBg_Tilemap[];
-extern const u32 gHoennTrainerCardBack_Tilemap[];
-extern const u32 gKantoTrainerCardBack_Tilemap[];
-extern const u32 gHoennTrainerCardFront_Tilemap[];
-extern const u32 gKantoTrainerCardFront_Tilemap[];
-extern const u32 gHoennTrainerCardFrontLink_Tilemap[];
-extern const u32 gKantoTrainerCardFrontLink_Tilemap[];
-extern const u32 gHoennTrainerCardBg_Tilemap[];
 
 // Frontier Pass
 extern const u32 gFrontierPassBg_Gfx[];
