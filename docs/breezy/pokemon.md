@@ -40,8 +40,8 @@ The rules for choosing species, levels and zones are in
 - **Feebas** is fished with the Good Rod (3%) in Meteor Falls and on the
   Route 119 river; the Route 119 Feebas tiles are disabled
   (`WE_FEEBAS_SPOTS = FALSE`). Meteor Falls fishing has no Goldeen.
-- **Surfing**: slot rates 60/30/5/4/1. Surf comes after Norman's Gym, so
-  the early sea levels rise along the path to Slateport City.
+- **Surfing**: slot rates 60/30/5/4/1. Levels depend on when
+  each coast is reached (see the curve below).
 - **Rock Smash** tables are for a later visit: Rock Smash works in the
   field only with the Dynamo Badge.
 
@@ -56,7 +56,8 @@ Route 112 (25–28, reached early from the north of Route 111), Desert and
 Desert Passage (25–28), Rocky Canyon (27–30), Route 119 (30–33), Route 118 (31–34), Route 117 (31–34), Mauville City (33–36),
 New Mauville (33–37), Fiery Path (26–28, entered from the south after
 Mauville City), Magma Hideout (37–40, one table for every floor), Jagged Pass (38–41).
-Early surfing: Lv. 15–21.
+Surfing: Lv. 15–21 on the early coasts; Lv. 37–40 on Route 109 and in
+Slateport City.
 
 ### Species notes
 
