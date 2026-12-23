@@ -2,6 +2,7 @@
 #include "battle_main.h"
 #include "battle_script_commands.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "data.h"
 #include "decompress.h"
 #include "event_data.h"
@@ -1998,9 +1999,9 @@ static const u16 sBreezyDexPal[] = INCGFX_U16("graphics/dexnav/gui.pal", ".gbapa
 // Palette of the text windows
 static const u16 sBreezyDexTextPal[16] =
 {
-    RGB(0, 0, 0),    RGB(31, 31, 31), RGB(11, 12, 12), RGB(10, 10, 10),
-    RGB(23, 23, 23), RGB(23, 26, 30), RGB(9, 18, 23),  RGB(28, 28, 28),
-    RGB(28, 1, 1),   RGB(1, 1, 1),
+    RGB(0, 0, 0),    RGB(31, 31, 31), RGB(0, 8, 7),   RGB(6, 10, 9),
+    RGB(21, 27, 24), RGB(22, 30, 25), RGB(5, 21, 15), RGB(31, 31, 31),
+    RGB(28, 1, 1),   RGB(1, 9, 7),
 };
 
 static const u8 sBreezyDexWhite[] = {0, 1, 2};
@@ -2009,7 +2010,8 @@ static const u8 sBreezyDexDark[] = {0, 3, 4};
 static const struct BgTemplate sBreezyDexBgTemplates[] =
 {
     {.bg = 0, .charBaseIndex = 0, .mapBaseIndex = 31, .priority = 0},
-    {.bg = 1, .charBaseIndex = 3, .mapBaseIndex = 30, .priority = 3},
+    {.bg = 1, .charBaseIndex = 3, .mapBaseIndex = 30, .priority = 2},
+    {.bg = 2, .charBaseIndex = 2, .mapBaseIndex = 29, .priority = 3},
 };
 
 static const struct WindowTemplate sBreezyDexWindows[] =
@@ -2272,6 +2274,7 @@ static bool8 LoadBreezyDexListPage(u8 page)
         ResetPaletteFade();
         LoadPalette(sBreezyDexPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
         LoadPalette(sBreezyDexTextPal, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+        LoadEmeraldBackground(2, 0, 12);
         InitWindows(sBreezyDexWindows);
         DeactivateAllTextPrinters();
         gMain.state = 1;
@@ -2311,6 +2314,7 @@ static bool8 LoadBreezyDexListPage(u8 page)
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_0 | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
         ShowBg(0);
         ShowBg(1);
+        ShowBg(2);
         gMain.state++;
         break;
     case 5:
@@ -2357,8 +2361,11 @@ static void BreezyDexDrawMenu(u32 cursor)
     u32 count = sPokedexView->isSearchResults ? 5 : 4;
 
     FillWindowPixelBuffer(BDEX_WIN_MENU, PIXEL_FILL(0));
-    FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(2), 0, 0, 96, count * 16 + 8);
-    FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(7), 1, 1, 94, count * 16 + 6);
+    // Dark outline, green frame and light inside, like the panels in the background
+    FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(9), 1, 0, 94, count * 16 + 8);
+    FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(9), 0, 1, 96, count * 16 + 6);
+    FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(6), 1, 1, 94, count * 16 + 6);
+    FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(7), 2, 2, 92, count * 16 + 4);
     FillWindowPixelRect(BDEX_WIN_MENU, PIXEL_FILL(5), 2, 4 + cursor * 16, 92, 16);
     for (i = 0; i < count; i++)
     {
@@ -2447,7 +2454,12 @@ static void BreezyDexOpenMenu(u8 taskId)
 
 #undef tMenuPos
 
-static const u32 sBreezyPagesTiles[] = INCGFX_U32("graphics/pokedex/breezy_pages_tiles.png", ".4bpp.smol");
+// The emerald background is drawn into the tiles of these pages, as they use all four BGs.
+// The tabs' tiles come first, in the same order, in all of them
+static const u32 sBreezyInfoTiles[] = INCGFX_U32("graphics/pokedex/breezy_info_tiles.png", ".4bpp.smol");
+static const u32 sBreezyCryTiles[] = INCGFX_U32("graphics/pokedex/breezy_cry_tiles.png", ".4bpp.smol");
+static const u32 sBreezySizeTiles[] = INCGFX_U32("graphics/pokedex/breezy_size_tiles.png", ".4bpp.smol");
+static const u16 sBreezyPagePal[] = INCGFX_U16("graphics/breezy_ui/emerald_page.pal", ".gbapal");
 static const u32 sBreezyTabsTilemap[] = INCGFX_U32("graphics/pokedex/breezy_tabs.bin", ".smolTM");
 static const u32 sBreezyInfoTilemap[] = INCGFX_U32("graphics/pokedex/breezy_info.bin", ".smolTM");
 static const u32 sBreezyCryTilemap[] = INCGFX_U32("graphics/pokedex/breezy_cry.bin", ".smolTM");
@@ -2460,27 +2472,30 @@ static const u16 sBreezySearchPanelTilemap[] = INCBIN_U16("graphics/pokedex/bree
 // Text of the entry, cry and size screens: 15 = dark text, 3 = its shadow
 static const u16 sBreezyPageTextPal[16] =
 {
-    [1] = RGB(31, 31, 31), [2] = RGB(11, 12, 12), [3] = RGB(23, 23, 23),
-    [4] = RGB(10, 10, 10), [15] = RGB(10, 10, 10),
+    [1] = RGB(31, 31, 31), [2] = RGB(0, 8, 7), [3] = RGB(25, 28, 26),
+    [4] = RGB(6, 10, 9), [15] = RGB(6, 10, 9),
 };
 
 static const u8 sBreezyPageDark[] = {0, 15, 3};
 
-static void BreezyDexLoadPageBg(const u32 *tilemap)
+static void BreezyDexLoadPageBg(const u32 *tiles, const u32 *tilemap)
 {
-    DecompressAndLoadBgGfxUsingHeap(3, sBreezyPagesTiles, 0, 0, 0);
+    DecompressAndLoadBgGfxUsingHeap(3, tiles, 0, 0, 0);
     CopyToBgTilemapBuffer(3, tilemap, 0, 0);
 }
 
 static void BreezyDexLoadPagePalettes(void)
 {
-    u16 grey = RGB(11, 12, 12);
+    static const u16 sTab[] = {RGB(2, 15, 11), RGB(5, 21, 15)};     // fill and edge
+    static const u16 sButtonRed = RGB(28, 1, 1);
 
-    LoadPalette(sBreezyDexPal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
-    LoadPalette(sBreezyDexPal, BG_PLTT_ID(2), PLTT_SIZE_4BPP);      // active tab (green)
-    LoadPalette(sBreezyDexPal, BG_PLTT_ID(4), PLTT_SIZE_4BPP);      // other tabs
-    LoadPalette(&grey, BG_PLTT_ID(4) + 13, sizeof(grey));
-    LoadPalette(sBreezyDexPal, BG_PLTT_ID(5), PLTT_SIZE_4BPP);      // cry screen's A button
+    LoadPalette(sBreezyPagePal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
+    LoadPalette(sBreezyPagePal, BG_PLTT_ID(2), PLTT_SIZE_4BPP);     // active tab (bright green)
+    LoadPalette(&sButtonRed, BG_PLTT_ID(2) + 12, sizeof(sButtonRed));
+    LoadPalette(sBreezyPagePal, BG_PLTT_ID(4), PLTT_SIZE_4BPP);     // other tabs
+    LoadPalette(&sButtonRed, BG_PLTT_ID(4) + 12, sizeof(sButtonRed));
+    LoadPalette(sTab, BG_PLTT_ID(4) + 13, sizeof(sTab));
+    LoadPalette(sBreezyPagePal, BG_PLTT_ID(5), PLTT_SIZE_4BPP);     // cry screen's A button
     LoadPalette(sBreezyPageTextPal, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
 }
 
@@ -2507,15 +2522,17 @@ static void BreezyDexLoadSearchGfx(void)
     // field, frame and pill colours of each of those palettes
     static const u16 sColors[][3] =
     {
-        {RGB(23, 26, 30), RGB(9, 18, 23),  RGB(14, 22, 9)},
-        {RGB(28, 28, 28), RGB(25, 25, 25), RGB(11, 12, 12)},
-        {RGB(25, 25, 25), RGB(23, 23, 23), RGB(18, 18, 19)},
+        {RGB(22, 30, 25), RGB(1, 9, 7),   RGB(7, 23, 13)},
+        {RGB(31, 31, 31), RGB(1, 9, 7),   RGB(2, 15, 11)},
+        {RGB(20, 26, 23), RGB(10, 19, 15), RGB(12, 19, 16)},
     };
     static const u8 sPalettes[] = {0, 1, 3};
-    static const u16 sShadow = RGB(23, 23, 23);
-    static const u16 sDark = RGB(10, 10, 10);
+    static const u16 sShadow = RGB(24, 28, 26);
+    static const u16 sDark = RGB(6, 10, 9);
+    static const u16 sBarLight = RGB(2, 15, 11);
     u32 i;
 
+    LoadEmeraldBackground(0, 128, 12);
     DecompressAndLoadBgGfxUsingHeap(3, sBreezySearchTiles, 0, 0, 0);
     CopyToBgTilemapBuffer(3, IsNationalPokedexEnabled() ? sBreezySearchNationalTilemap : sBreezySearchHoennTilemap, BG_SCREEN_SIZE, 0);
     for (i = 0; i < ARRAY_COUNT(sPalettes); i++)
@@ -2526,10 +2543,28 @@ static void BreezyDexLoadSearchGfx(void)
         LoadPalette(&sColors[i][0], palette + 10, sizeof(u16));
         LoadPalette(&sColors[i][1], palette + 12, sizeof(u16));
         LoadPalette(&sColors[i][2], palette + 14, sizeof(u16));
+        LoadPalette(&sBarLight, palette + 11, sizeof(u16));
         LoadPalette(&sShadow, palette + 2, sizeof(u16));
         LoadPalette(&sDark, palette + 15, sizeof(u16));
     }
 }
+
+// BG 0, unused in the original, holds the background
+static const struct BgTemplate sBreezySearchBgTemplates[] =
+{
+    {.bg = 0, .charBaseIndex = 0, .mapBaseIndex = 12, .priority = 3},
+    {.bg = 1, .charBaseIndex = 0, .mapBaseIndex = 13, .priority = 0},
+    {.bg = 2, .charBaseIndex = 2, .mapBaseIndex = 14, .priority = 1},
+    {.bg = 3, .charBaseIndex = 0, .mapBaseIndex = 15, .priority = 2},
+};
+
+// The scroll arrows: 11 = fill, 15 = outline
+static const u16 sBreezySearchArrowPal[16] = {[11] = RGB(7, 23, 13), [15] = RGB(1, 9, 7)};
+static const struct SpritePalette sBreezySearchSpritePalette[] =
+{
+    {sBreezySearchArrowPal, TAG_DEX_INTERFACE},
+    {0}
+};
 
 // The box with the options of a search parameter, at the top right
 static void BreezyDexDrawSearchPanel(bool32 erase)
@@ -3862,7 +3897,7 @@ void Task_LoadInfoScreen(u8 taskId)
         PutWindowTilemap(WIN_INFO);
         if (BREEZY_POKEDEX_LIST)
         {
-            BreezyDexLoadPageBg(sBreezyInfoTilemap);
+            BreezyDexLoadPageBg(sBreezyInfoTiles, sBreezyInfoTilemap);
         }
         else
         {
@@ -4217,7 +4252,7 @@ void Task_LoadCryScreen(u8 taskId)
     case 1:
         if (BREEZY_POKEDEX_LIST)
         {
-            BreezyDexLoadPageBg(sBreezyCryTilemap);
+            BreezyDexLoadPageBg(sBreezyCryTiles, sBreezyCryTilemap);
         }
         else
         {
@@ -4397,7 +4432,9 @@ static void LoadPlayArrowPalette(bool8 cryPlaying)
 
     u16 color;
 
-    if (cryPlaying)
+    if (BREEZY_POKEDEX_LIST)
+        color = cryPlaying ? RGB(11, 28, 16) : RGB(7, 23, 13);
+    else if (cryPlaying)
         color = RGB(18, 28, 0);
     else
         color = RGB(15, 21, 0);
@@ -4428,7 +4465,7 @@ void Task_LoadSizeScreen(u8 taskId)
     case 1:
         if (BREEZY_POKEDEX_LIST)
         {
-            BreezyDexLoadPageBg(sBreezySizeTilemap);
+            BreezyDexLoadPageBg(sBreezySizeTiles, sBreezySizeTilemap);
         }
         else
         {
@@ -4716,7 +4753,7 @@ static void Task_DisplayCaughtMonDexPage(u8 taskId)
         PutWindowTilemap(WIN_INFO);
         if (BREEZY_POKEDEX_LIST)
         {
-            BreezyDexLoadPageBg(sBreezyInfoTilemap);
+            BreezyDexLoadPageBg(sBreezyInfoTiles, sBreezyInfoTilemap);
         }
         else
         {
@@ -4900,7 +4937,7 @@ static void BreezyDexPrintMonInfo(enum NationalDexOrder dexNum, u32 number, bool
     }
 
     BreezyDexPrint(WIN_INFO, 16, 95, sBreezyDexWhite, COMPOUND_STRING("POKéDEX ENTRY"));
-    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 12, 108, 0, 0, sBreezyPageDark, TEXT_SKIP_DRAW, description);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 12, 107, 0, 0, sBreezyPageDark, TEXT_SKIP_DRAW, description);
 }
 
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
@@ -5830,7 +5867,7 @@ static void Task_LoadSearchMenu(u8 taskId)
             sPokedexView->currentPage = PAGE_SEARCH;
             ResetOtherVideoRegisters(0);
             ResetBgsAndClearDma3BusyFlags(0);
-            InitBgsFromTemplates(0, sSearchMenu_BgTemplate, ARRAY_COUNT(sSearchMenu_BgTemplate));
+            InitBgsFromTemplates(0, BREEZY_POKEDEX_LIST ? sBreezySearchBgTemplates : sSearchMenu_BgTemplate, ARRAY_COUNT(sSearchMenu_BgTemplate));
             SetBgTilemapBuffer(3, AllocZeroed(BG_SCREEN_SIZE));
             SetBgTilemapBuffer(2, AllocZeroed(BG_SCREEN_SIZE));
             SetBgTilemapBuffer(1, AllocZeroed(BG_SCREEN_SIZE));
@@ -5857,7 +5894,7 @@ static void Task_LoadSearchMenu(u8 taskId)
         break;
     case 1:
         LoadCompressedSpriteSheet(sInterfaceSpriteSheet);
-        LoadSpritePalettes(sInterfaceSpritePalette);
+        LoadSpritePalettes(BREEZY_POKEDEX_LIST ? sBreezySearchSpritePalette : sInterfaceSpritePalette);
         CreateSearchParameterScrollArrows(taskId);
         for (i = 0; i < NUM_TASK_DATA; i++)
             gTasks[taskId].data[i] = 0;
@@ -5879,7 +5916,10 @@ static void Task_LoadSearchMenu(u8 taskId)
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
         SetGpuReg(REG_OFFSET_BLDY, 0);
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
-        HideBg(0);
+        if (BREEZY_POKEDEX_LIST)
+            ShowBg(0);
+        else
+            HideBg(0);
         ShowBg(1);
         ShowBg(2);
         ShowBg(3);

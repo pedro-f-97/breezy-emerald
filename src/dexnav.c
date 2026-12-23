@@ -2,6 +2,7 @@
 #include "battle_main.h"
 #include "battle_setup.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "data.h"
 #include "daycare.h"
 #include "decompress.h"
@@ -191,7 +192,7 @@ static const u32 sHiddenMonIconGfx[] = INCGFX_U32("graphics/dexnav/hidden.png", 
 
 // strings
 static const u8 sText_DexNav_NoInfo[] = _("--------");
-static const u8 sText_DexNav_PressRToRegister[] = _("R TO REGISTER!");
+static const u8 sText_DexNav_PressRToRegister[] = _("REGISTER");
 static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
 static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
 static const u8 sText_ThreeQmarks[] = _("???");
@@ -223,9 +224,9 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
     [WINDOW_REGISTERED] =
     {
         .bg = 0,
-        .tilemapLeft = 4,
+        .tilemapLeft = 0,
         .tilemapTop = 0,
-        .width = 26,
+        .width = 30,
         .height = 2,
         .paletteNum = 15,
         .baseBlock = 200,
@@ -324,7 +325,7 @@ static const struct OamData sSelectionCursorOam =
     .matrixNum = 0,
     .size = SPRITE_SIZE(32x32),
     .tileNum = 0,
-    .priority = 0, // above BG layers
+    .priority = 1, // the same as the icons
     .paletteNum = 12,
     .affineParam = 0
 };
@@ -1631,7 +1632,7 @@ static u8 GetEncounterLevelFromMapData(enum Species species, enum EncounterType 
 ///////////
 /// GUI ///
 ///////////
-static const struct BgTemplate sDexNavMenuBgTemplates[2] =
+static const struct BgTemplate sDexNavMenuBgTemplates[] =
 {
     {
         .bg = 0,
@@ -1644,6 +1645,12 @@ static const struct BgTemplate sDexNavMenuBgTemplates[2] =
         .charBaseIndex = 3,
         .mapBaseIndex = 30,
         .priority = 1
+    },
+    {
+        .bg = 2,
+        .charBaseIndex = 1,
+        .mapBaseIndex = 29,
+        .priority = 2
     }
 };
 
@@ -1680,6 +1687,7 @@ static bool8 DexNav_InitBgs(void)
     SetGpuReg(REG_OFFSET_BLDCNT , 0);
     ShowBg(0);
     ShowBg(1);
+    ShowBg(2);
     return TRUE;
 }
 
@@ -1688,6 +1696,7 @@ static bool8 DexNav_LoadGraphics(void)
     switch (sDexNavUiDataPtr->state)
     {
     case 0:
+        LoadEmeraldBackground(2, 0, 2);
         ResetTempTileDataBuffers();
         DecompressAndCopyTileDataToVram(1, sDexNavGuiTiles, 0, 0, 0);
         sDexNavUiDataPtr->state++;
@@ -1750,7 +1759,7 @@ static void CreateSelectionCursor(void)
 
     LoadPalette(sSelectionCursorPal, OBJ_PLTT_ID(sSelectionCursorOam.paletteNum), PLTT_SIZE_4BPP);
 
-    spriteId = CreateSprite(&sSelectionCursorSpriteTemplate, 12, 32, 0);
+    spriteId = CreateSprite(&sSelectionCursorSpriteTemplate, 12, 32, 0xFF); // Breezy: a highlight behind the icons
     //gSprites[spriteId].data[1] = -1;
 
     sDexNavUiDataPtr->cursorSpriteId = spriteId;
@@ -2234,8 +2243,14 @@ static void PrintCurrentSpeciesInfo(void)
     PutWindowTilemap(WINDOW_DETAILS);
 }
 
-// Breezy Emerald: the A button prompt replaces the map name, in the style of the summary screen's
-// "A VIEW IV"; the A button icon is part of the background (gui_tiles.png, x 186)
+// Breezy Emerald: the top bar has the title and the R and A button prompts, whose icons are part of
+// the background (gui_tiles.png), in the same places as the Pokédex's
+#define TITLE_X                 8
+#define REGISTER_PROMPT_X       92
+#define REGISTER_PROMPT_WIDTH   94
+#define SEARCH_PROMPT_X         204
+
+static const u8 sText_DexNav_Title[] = _("DEXNAV");
 static const u8 sText_DexNav_SearchPrompt[] = _("SEARCH");
 
 static const u8 sText_DexNav_PageWaterLand[] = _("WATER+LAND");
@@ -2288,28 +2303,30 @@ static void PrintPageTab(void)
     CopyWindowToVram(WINDOW_PAGE_TAB, COPYWIN_FULL);
 }
 
-static void PrintSearchPrompt(void)
+static void PrintTitle(void)
 {
-    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 202 - 32, 0, sFontColor_White, 0, sText_DexNav_SearchPrompt);
-    CopyWindowToVram(WINDOW_REGISTERED, 3);
+    FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, TITLE_X, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_Title);
 }
 
 static void PrintSearchableSpecies(enum Species species)
 {
-    FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    PrintTitle();
     PutWindowTilemap(WINDOW_REGISTERED);
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_PressRToRegister);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, REGISTER_PROMPT_X, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_PressRToRegister);
     }
     else
     {
         StringCopy(gStringVar1, GetSpeciesName(species));
         StringExpandPlaceholders(gStringVar4, sText_DexNav_SearchForRegisteredSpecies);
-        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, GetFontIdToFit(gStringVar4, FONT_SMALL, 0, REGISTER_PROMPT_WIDTH),
+                                     REGISTER_PROMPT_X, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
     }
 
-    PrintSearchPrompt();
+    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, SEARCH_PROMPT_X, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_SearchPrompt);
+    CopyWindowToVram(WINDOW_REGISTERED, COPYWIN_FULL);
 }
 
 static void CreateTypeIconSprites(void)
@@ -2349,8 +2366,8 @@ static void DexNavSwitchPage(void)
     // The extra page is view only: no registering and no search
     if (sDexNavUiDataPtr->page == DEXNAV_PAGE_EXTRA)
     {
-        FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
-        CopyWindowToVram(WINDOW_REGISTERED, 3);
+        PrintTitle();
+        CopyWindowToVram(WINDOW_REGISTERED, COPYWIN_GFX);
     }
     else
     {

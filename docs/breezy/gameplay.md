@@ -137,7 +137,8 @@ Systems written or changed for the project, with their main code.
   bar behind the selected option when the window's palette has
   `MENU_HIGHLIGHT_COLOR` (`include/menu.h`). The windows and text use light
   backgrounds and dark green text; other colors only where they carry
-  information.
+  information. Menu screens draw the cut emerald background with
+  `LoadEmeraldBackground()` (`src/breezy_ui.c`).
 - **Smaller menu font**: `MENU_FONT` and `MENU_FONT_NARROW`
   (`include/menu.h`); START menu rows 14 pixels (`START_MENU_ROW_HEIGHT`).
 - **Continue screen**: `src/continue_menu.c`, used when the save is valid

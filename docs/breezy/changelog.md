@@ -161,6 +161,7 @@ a new one. Details live in the other documents; history lives in git.
 - Smaller menu font; the START menu fits on screen.
 - Emerald-cut frame on every window, dialogue box and menu, with the
   selected option highlighted; the FRAME option was removed.
+- Cut emerald background and green panels on the Pokédex and the DexNav.
 
 ## Tools
 
