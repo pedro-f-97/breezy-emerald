@@ -103,7 +103,7 @@
 #define FLAG_HIDE_MAGMA_HIDEOUT_1F_LEAVING_GRUNT    0x47 // Breezy Emerald: the Grunt leaving the Magma Hideout after the Groudon scene (was FLAG_UNUSED_0x047)
 #define FLAG_GROUDON_DROUGHT    0x48 // Breezy Emerald: Groudon is awake; outdoor maps have a drought instead of their normal weather (was FLAG_UNUSED_0x048)
 #define FLAG_PETALBURG_WOODS_HONEY_GIVEN    0x49 // Breezy Emerald: the Aroma Lady in Petalburg Woods has given the Honey (was FLAG_UNUSED_0x049)
-#define FLAG_UNUSED_0x04A    0x4A // Unused Flag
+#define FLAG_RECEIVED_WALDA_RARE_CANDY    0x4A // Breezy Emerald: Walda's father in Rustboro City has given the Rare Candy (was FLAG_UNUSED_0x04A)
 #define FLAG_UNUSED_0x04B    0x4B // Unused Flag
 #define FLAG_UNUSED_0x04C    0x4C // Unused Flag
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag

@@ -163,6 +163,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |
 | Access to Event-Only Areas | Planned | See Plans |
+| Rare Candy from Walda's Father | Implemented – Untested | `world.md` |
 | Day Care in Rustboro City | Implemented – Untested | `world.md` |
 
 ## Plans

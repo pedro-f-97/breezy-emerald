@@ -195,6 +195,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   double battles.
 - The rival waits at the south exit after the Stone Badge: required, no
   Yes/No question.
+- Walda's father: any funny phrase makes Walda laugh, and he gives a Rare
+  Candy once instead of box wallpapers.
 - Scott's Battle Dome challenge: after the rival, Scott and Tucker block the
   south exit. Three battles against Tucker; before each, the player sees his
   two Pokémon and picks one or two. A loss heals the party without a

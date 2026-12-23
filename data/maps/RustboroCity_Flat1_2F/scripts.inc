@@ -5,6 +5,7 @@ RustboroCity_Flat1_2F_EventScript_WaldasDad::
 	lock
 	faceplayer
 	specialvar VAR_RESULT, TryBufferWaldaPhrase
+	goto_if_set FLAG_RECEIVED_WALDA_RARE_CANDY, RustboroCity_Flat1_2F_EventScript_WaldasDadAlreadyThanked
 	goto_if_eq VAR_RESULT, FALSE, RustboroCity_Flat1_2F_EventScript_WaldasDadFirstPhrase
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_Flat1_2F_EventScript_WaldasDadNewPhrase
 
@@ -12,10 +13,7 @@ RustboroCity_Flat1_2F_EventScript_GivePhrase::
 	special DoWaldaNamingScreen
 	goto_if_eq VAR_0x8004, 1, RustboroCity_Flat1_2F_EventScript_CancelGivePhrase
 	goto_if_eq VAR_0x8004, 2, RustboroCity_Flat1_2F_EventScript_CancelGiveFirstPhrase
-	specialvar VAR_RESULT, TryGetWallpaperWithWaldaPhrase
-	goto_if_eq VAR_RESULT, TRUE, RustboroCity_Flat1_2F_EventScript_WaldaLikesPhrase
-	goto_if_eq VAR_RESULT, FALSE, RustboroCity_Flat1_2F_EventScript_WaldaDoesntLikePhrase
-	end
+	goto RustboroCity_Flat1_2F_EventScript_WaldaLikesPhrase @ Breezy Emerald: WALDA likes any new phrase
 
 RustboroCity_Flat1_2F_EventScript_WaldasDadFirstPhrase::
 	msgbox RustboroCity_Flat1_2F_Text_HelloDoYouKnowFunnyPhrase, MSGBOX_YESNO
@@ -52,14 +50,15 @@ RustboroCity_Flat1_2F_EventScript_WaldaLikesPhrase::
 	msgbox RustboroCity_Flat1_2F_Text_OhShesLaughing, MSGBOX_DEFAULT
 	applymovement LOCALID_WALDAS_DAD, Common_Movement_FacePlayer
 	waitmovement 0
-	msgbox RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper, MSGBOX_DEFAULT
+	msgbox RustboroCity_Flat1_2F_Text_ThankYouTakeThis, MSGBOX_DEFAULT
+	giveitem ITEM_RARE_CANDY @ Breezy Emerald: replaces the box wallpapers
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_WALDA_RARE_CANDY
 	release
 	end
 
-RustboroCity_Flat1_2F_EventScript_WaldaDoesntLikePhrase::
-	msgbox RustboroCity_Flat1_2F_Text_LetsGiveItATry, MSGBOX_DEFAULT
-	call RustboroCity_Flat1_2F_EventScript_WaldasDadFaceWalda
-	msgbox RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll, MSGBOX_DEFAULT
+RustboroCity_Flat1_2F_EventScript_WaldasDadAlreadyThanked::
+	msgbox RustboroCity_Flat1_2F_Text_WaldaLaughsEveryTime, MSGBOX_DEFAULT
 	release
 	end
 
@@ -123,16 +122,6 @@ RustboroCity_Flat1_2F_Text_OhShesLaughing:
 	.string "Oh, yes! She's laughing!\n"
 	.string "Oh, I am as delighted as she!$"
 
-RustboroCity_Flat1_2F_Text_LetsGiveItATry:
-	.string "Ah, I see.\n"
-	.string "Well, let's give it a try, shall we?$"
-
-RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll:
-	.string "{STR_VAR_1}.\n"
-	.string "{STR_VAR_1}.\p"
-	.string "Hmmm… She's not smiling at all.\n"
-	.string "Maybe WALDA is one serious child…$"
-
 RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase:
 	.string "Oh, so you don't know any good words.\n"
 	.string "I'd better think for myself, then.\p"
@@ -153,22 +142,17 @@ RustboroCity_Flat1_2F_Text_OhYouDontKnowAny:
 	.string "Anyways, if you have a good suggestion,\n"
 	.string "don't hesitate in telling me, okay?$"
 
-RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper:
+RustboroCity_Flat1_2F_Text_ThankYouTakeThis:
 	.string "Thank you!\p"
 	.string "Thanks to you, my darling WALDA\n"
 	.string "laughed for me!\p"
-	.string "Actually, I may not look all that\n"
-	.string "special, but I'm one of DEVON\l"
-	.string "CORPORATION's top researchers.\p"
-	.string "So, how about I do something in return\n"
-	.string "for you?\p"
-	.string "I know, I'll add some new wallpaper\n"
-	.string "patterns for the BOXES in the PC\l"
-	.string "POKéMON Storage System.\p"
-	.string "In the wallpaper pattern menu,\n"
-	.string "select “FRIENDS.”\p"
-	.string "That will give you access to the new\n"
-	.string "wallpaper patterns.$"
+	.string "Please, take this. It's sweet, but\n"
+	.string "WALDA is still too little for it.$"
+
+RustboroCity_Flat1_2F_Text_WaldaLaughsEveryTime:
+	.string "“{STR_VAR_1}”!\p"
+	.string "It works every time! WALDA laughs and\n"
+	.string "laughs. I can't thank you enough!$"
 
 RustboroCity_Flat1_2F_Text_ItsAPokemonPlushDoll:
 	.string "It's a POKéMON plush DOLL!$"
