@@ -20,6 +20,7 @@
 #include "battle_gimmick.h"
 #include "berry.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "data.h"
 #include "debug.h"
 #include "decompress.h"
@@ -1950,7 +1951,9 @@ void CB2_InitEndLinkBattle(void)
         ResetSpriteData();
         ResetTasks();
         DrawBattleEntryBackground();
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_BG2 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
+        LoadEmeraldBackground(3, 0, 2);
+        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG_ALL | WININ_WIN0_OBJ | WININ_WIN0_CLR);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
         FreeAllSpritePalettes();
         gReservedSpritePaletteCount = MAX_BATTLERS_COUNT;
         SetVBlankCallback(VBlankCB_Battle);
@@ -1987,6 +1990,7 @@ static void EndLinkBattleInSteps(void)
         ShowBg(0);
         ShowBg(1);
         ShowBg(2);
+        ShowBg(3);
         gBattleCommunication[1] = 0xFF;
         gBattleCommunication[MULTIUSE_STATE]++;
         break;

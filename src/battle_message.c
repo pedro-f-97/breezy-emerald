@@ -1696,7 +1696,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] =
         .y = 1,
         .speed = 0,
         .color.foreground = 1,
-        .color.shadow = 6,
+        .color.shadow = 9,
     },
     [B_WIN_VS_OUTCOME_LEFT] = {
         .fillValue = PIXEL_FILL(0),
@@ -1705,7 +1705,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] =
         .y = 1,
         .speed = 0,
         .color.foreground = 1,
-        .color.shadow = 6,
+        .color.shadow = 9,
     },
     [B_WIN_VS_OUTCOME_RIGHT] = {
         .fillValue = PIXEL_FILL(0x0),
@@ -1714,7 +1714,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] =
         .y = 1,
         .speed = 0,
         .color.foreground = 1,
-        .color.shadow = 6,
+        .color.shadow = 9,
     },
     [B_CATCH_OR_NOT] = {
         .fillValue = PIXEL_FILL(MENU_COLOR_PANEL),

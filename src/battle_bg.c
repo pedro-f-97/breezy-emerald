@@ -89,6 +89,8 @@ static const union AffineAnimCmd *const sVsLetterAffineAnimTable[] =
 
 #define TAG_VS_LETTERS 10000
 
+static const u16 sVsLetterColors[] = {RGB(1, 9, 7), RGB_WHITE}; // shadow, letter
+
 static const struct SpriteTemplate sVsLetter_V_SpriteTemplate =
 {
     .tileTag = TAG_VS_LETTERS,
@@ -948,19 +950,19 @@ void InitLinkBattleVsScreen(u8 taskId)
                 {
                 case 0:
                     BattlePutTextOnWindow(name, B_WIN_VS_MULTI_PLAYER_1);
-                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 1, 2, 4);
+                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 1, 3, 4);
                     break;
                 case 1:
                     BattlePutTextOnWindow(name, B_WIN_VS_MULTI_PLAYER_2);
-                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 2, 2, 4);
+                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 2, 3, 4);
                     break;
                 case 2:
                     BattlePutTextOnWindow(name, B_WIN_VS_MULTI_PLAYER_3);
-                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 1, 2, 8);
+                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 1, 3, 8);
                     break;
                 case 3:
                     BattlePutTextOnWindow(name, B_WIN_VS_MULTI_PLAYER_4);
-                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 2, 2, 8);
+                    DrawLinkBattleParticipantPokeballs(taskId, linkPlayer->id, 2, 3, 8);
                     break;
                 }
             }
@@ -980,14 +982,14 @@ void InitLinkBattleVsScreen(u8 taskId)
             name = gLinkPlayers[opponentId].name;
             BattlePutTextOnWindow(name, B_WIN_VS_OPPONENT);
 
-            DrawLinkBattleParticipantPokeballs(taskId, playerId, 1, 2, 7);
-            DrawLinkBattleParticipantPokeballs(taskId, opponentId, 2, 2, 7);
+            DrawLinkBattleParticipantPokeballs(taskId, playerId, 1, 2, 6);
+            DrawLinkBattleParticipantPokeballs(taskId, opponentId, 2, 2, 6);
         }
         gTasks[taskId].data[0]++;
         break;
     case 1:
         palId = AllocSpritePalette(TAG_VS_LETTERS);
-        gPlttBufferUnfaded[OBJ_PLTT_ID(palId) + 15] = gPlttBufferFaded[OBJ_PLTT_ID(palId) + 15] = RGB_WHITE;
+        LoadPalette(sVsLetterColors, OBJ_PLTT_ID(palId) + 14, sizeof(sVsLetterColors));
         gBattleStruct->linkBattleVsSpriteId_V = CreateSprite(&sVsLetter_V_SpriteTemplate, 111, 80, 0);
         gBattleStruct->linkBattleVsSpriteId_S = CreateSprite(&sVsLetter_S_SpriteTemplate, 129, 80, 0);
         gSprites[gBattleStruct->linkBattleVsSpriteId_V].invisible = TRUE;
@@ -1036,6 +1038,9 @@ void InitLinkBattleVsScreen(u8 taskId)
     }
 }
 
+// The battle background, behind the Vs. screen, is not shown until the end of it
+static const u16 sVsBackdropColor = RGB(7, 22, 16);
+
 void DrawBattleEntryBackground(void)
 {
     if (HasAnyBattleFlags(BATTLE_TYPE_LINK))
@@ -1043,6 +1048,7 @@ void DrawBattleEntryBackground(void)
         DecompressDataWithHeaderVram(gBattleVSFrame_Gfx, (void *)(BG_CHAR_ADDR(1)));
         DecompressDataWithHeaderVram(gVsLettersGfx, (void *)OBJ_VRAM0);
         LoadPalette(gBattleVSFrame_Pal, BG_PLTT_ID(6), PLTT_SIZE_4BPP);
+        LoadPalette(&sVsBackdropColor, BG_PLTT_ID(0), sizeof(sVsBackdropColor));
         SetBgAttribute(1, BG_ATTR_SCREENSIZE, 1);
         SetGpuReg(REG_OFFSET_BG1CNT, 0x5C04);
         CopyToBgTilemapBuffer(1, gBattleVSFrame_Tilemap, 0, 0);

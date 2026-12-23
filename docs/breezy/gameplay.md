@@ -160,6 +160,9 @@ Systems written or changed for the project, with their main code.
 - **Battle status screen** (`src/battle_info.c`): the description of the
   selected effect shows under its row, in a smaller font if it is long.
   Fainted Pokémon have no card.
+- **Vs. screen of link battles** (`src/battle_bg.c`): the Poké Balls are red
+  for healthy Pokémon, yellow for Eggs and Pokémon with a status condition, and
+  gray for fainted ones.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon
   with Ribbons). When a registered Trainer on the current map wants a

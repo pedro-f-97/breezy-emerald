@@ -6,7 +6,9 @@
 #include "battle_setup.h"
 #include "bg.h"
 #include "gpu_regs.h"
+#include "graphics.h"
 #include "main.h"
+#include "palette.h"
 #include "scanline_effect.h"
 #include "task.h"
 #include "test_runner.h"
@@ -484,6 +486,7 @@ static void BattleIntroSlideLink(u8 taskId)
         }
         break;
     case 4:
+        LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), sizeof(u16)); // the backdrop color of the Vs. screen
         BattleIntroSlideEnd(taskId);
         break;
     }
