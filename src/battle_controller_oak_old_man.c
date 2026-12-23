@@ -3,6 +3,7 @@
 #include "battle_anim.h"
 #include "battle_controllers.h"
 #include "battle_interface.h"
+#include "battle_menu.h"
 #include "battle_message.h"
 #include "bg.h"
 #include "item.h"
@@ -179,7 +180,7 @@ static void HandleInputChooseAction(enum BattlerId battler)
             PlaySE(SE_SELECT);
             ActionSelectionDestroyCursorAt(gActionSelectionCursor[battler]);
             gActionSelectionCursor[battler] ^= 1;
-            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
+            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler]);
         }
     }
     else if (JOY_NEW(DPAD_RIGHT))
@@ -189,7 +190,7 @@ static void HandleInputChooseAction(enum BattlerId battler)
             PlaySE(SE_SELECT);
             ActionSelectionDestroyCursorAt(gActionSelectionCursor[battler]);
             gActionSelectionCursor[battler] ^= 1;
-            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
+            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler]);
         }
     }
     else if (JOY_NEW(DPAD_UP))
@@ -199,7 +200,7 @@ static void HandleInputChooseAction(enum BattlerId battler)
             PlaySE(SE_SELECT);
             ActionSelectionDestroyCursorAt(gActionSelectionCursor[battler]);
             gActionSelectionCursor[battler] ^= 2;
-            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
+            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler]);
         }
     }
     else if (JOY_NEW(DPAD_DOWN))
@@ -209,7 +210,7 @@ static void HandleInputChooseAction(enum BattlerId battler)
             PlaySE(SE_SELECT);
             ActionSelectionDestroyCursorAt(gActionSelectionCursor[battler]);
             gActionSelectionCursor[battler] ^= 2;
-            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
+            ActionSelectionCreateCursorAt(gActionSelectionCursor[battler]);
         }
     }
     else if (JOY_NEW(B_BUTTON))
@@ -253,7 +254,7 @@ static void SimulateInputChooseAction(enum BattlerId battler)
             // Move cursor to BAG
             PlaySE(SE_SELECT);
             ActionSelectionDestroyCursorAt(0);
-            ActionSelectionCreateCursorAt(1, 0);
+            ActionSelectionCreateCursorAt(1);
             gBattleStruct->simulatedInputState2 = 64;
             ++gBattleStruct->simulatedInputState0;
         }
@@ -771,14 +772,9 @@ static void HandleChooseActionAfterDma3(enum BattlerId battler)
 
 static void OakOldManHandleChooseAction(enum BattlerId battler)
 {
-    s32 i;
-
     gBattlerControllerFuncs[battler] = HandleChooseActionAfterDma3;
     BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
-    BattlePutTextOnWindow(gText_BattleMenu, B_WIN_ACTION_MENU);
-    for (i = 0; i < MAX_MON_MOVES; ++i)
-        ActionSelectionDestroyCursorAt((u8)i);
-    ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
+    DrawActionMenu(gActionSelectionCursor[battler]);
     if (HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
     {
         PREPARE_MON_NICK_BUFFER(gBattleTextBuff1, battler, gBattlerPartyIndexes[battler]);

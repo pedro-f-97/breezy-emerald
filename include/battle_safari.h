@@ -1,7 +1,6 @@
 #ifndef GUARD_BATTLE_SAFARI_H
 #define GUARD_BATTLE_SAFARI_H
 
-const u8 *GetSafariControllerMenu(void);
 const u8 *GetSafariControllerActions(void);
 u32 GetInitialSafariCatchFactor(void);
 void HandleAction_WatchesCarefully(void);

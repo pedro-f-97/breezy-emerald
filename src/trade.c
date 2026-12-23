@@ -3,6 +3,7 @@
 #include "battle_anim.h"
 #include "battle_interface.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "cable_club.h"
 #include "data.h"
 #include "daycare.h"
@@ -2910,7 +2911,7 @@ void InitTradeSequenceBgGpuRegs(void)
 
 void LinkTradeDrawWindow(void)
 {
-    FillWindowPixelBuffer(0, PIXEL_FILL(15));
+    FillWindowPixelBuffer(0, PIXEL_FILL(MENU_COLOR_PANEL));
     PutWindowTilemap(0);
     CopyWindowToVram(0, COPYWIN_FULL);
 }
@@ -2998,7 +2999,7 @@ static void CB2_InitInGameTrade(void)
         break;
     case 8:
         LoadTradeMonPic(&gParties[B_TRAINER_OPPONENT_A][0], 3);
-        FillWindowPixelBuffer(0, PIXEL_FILL(15));
+        FillWindowPixelBuffer(0, PIXEL_FILL(MENU_COLOR_PANEL));
         PutWindowTilemap(0);
         CopyWindowToVram(0, COPYWIN_FULL);
         gMain.state++;
@@ -3461,7 +3462,7 @@ static bool8 DoTradeAnim_Cable(void)
         if (!gPaletteFade.active)
         {
             SetTradeSequenceBgGpuRegs(4);
-            FillWindowPixelBuffer(0, PIXEL_FILL(15));
+            FillWindowPixelBuffer(0, PIXEL_FILL(MENU_COLOR_PANEL));
             CopyWindowToVram(0, COPYWIN_FULL);
             sTradeAnim->state++;
         }
@@ -3935,7 +3936,7 @@ static bool8 DoTradeAnim_Wireless(void)
         if (!gPaletteFade.active)
         {
             SetTradeSequenceBgGpuRegs(4);
-            FillWindowPixelBuffer(0, PIXEL_FILL(15));
+            FillWindowPixelBuffer(0, PIXEL_FILL(MENU_COLOR_PANEL));
             CopyWindowToVram(0, COPYWIN_FULL);
             sTradeAnim->state++;
         }
@@ -4820,10 +4821,10 @@ void LoadTradeAnimGfx(void)
 
 void DrawTextOnTradeWindow(u8 windowId, const u8 *str, u8 speed)
 {
-    FillWindowPixelBuffer(windowId, PIXEL_FILL(15));
-    sTradeAnim->textColors[0] = TEXT_DYNAMIC_COLOR_6;
-    sTradeAnim->textColors[1] = TEXT_COLOR_WHITE;
-    sTradeAnim->textColors[2] = TEXT_COLOR_GREEN;
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(MENU_COLOR_PANEL));
+    sTradeAnim->textColors[0] = MENU_COLOR_PANEL;
+    sTradeAnim->textColors[1] = MENU_COLOR_TEXT;
+    sTradeAnim->textColors[2] = MENU_COLOR_SHADOW;
     AddTextPrinterParameterized4(windowId, FONT_NORMAL, 0, 2, 0, 0, sTradeAnim->textColors, speed, str);
     CopyWindowToVram(windowId, COPYWIN_FULL);
 }

@@ -7,6 +7,7 @@
 #include "battle_setup.h"
 #include "battle_environment.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "data.h"
 #include "decompress.h"
 #include "gpu_regs.h"
@@ -166,106 +167,34 @@ static const struct WindowTemplate sStandardBattleWindowTemplates[] =
         .bg = 0,
         .tilemapLeft = 1,
         .tilemapTop = 35,
-        .width = 14,
+        .width = 12,
         .height = 4,
         .paletteNum = 0,
-        .baseBlock = 0x01c0,
+        .baseBlock = 0x01ca,
     },
     [B_WIN_ACTION_MENU] = {
         .bg = 0,
-        .tilemapLeft = 17,
-        .tilemapTop = 35,
-        .width = 12,
-        .height = 4,
-        .paletteNum = 5,
-        .baseBlock = 0x0190,
+        .tilemapLeft = 13,
+        .tilemapTop = 34,
+        .width = 17,
+        .height = 6,
+        .paletteNum = 0,
+        .baseBlock = 0x0164,
     },
-    [B_WIN_MOVE_NAME_1] = {
+    [B_WIN_MOVE_MENU] = {
         .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 55,
-        .width = 16,    //for z move names
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0300,
-    },
-    [B_WIN_MOVE_NAME_2] = {
-        .bg = 0,
-        .tilemapLeft = 11,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0318,
-    },
-    [B_WIN_MOVE_NAME_3] = {
-        .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 57,
-        .width = 16,    //for z effect descriptions
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0328,
-    },
-    [B_WIN_MOVE_NAME_4] = {
-        .bg = 0,
-        .tilemapLeft = 11,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0340,
-    },
-    [B_WIN_PP] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 55,
-        .width = 4,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0290,
-    },
-    [B_WIN_DUMMY] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 57,
-        .width = 0,
-        .height = 0,
-        .paletteNum = 5,
-        .baseBlock = 0x0298,
-    },
-    [B_WIN_PP_REMAINING] = {
-        .bg = 0,
-        .tilemapLeft = 25,
-        .tilemapTop = 55,
-        .width = 4,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0298,
-    },
-    [B_WIN_MOVE_TYPE] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x02a0,
-    },
-    [B_WIN_SWITCH_PROMPT] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 4,
-        .paletteNum = 5,
-        .baseBlock = 0x02b0,
+        .tilemapLeft = 0,
+        .tilemapTop = 54,
+        .width = DISPLAY_TILE_WIDTH,
+        .height = 6,
+        .paletteNum = 0,
+        .baseBlock = 0x029c,
     },
     [B_WIN_YESNO] = {
         .bg = 0,
-        .tilemapLeft = 26,
+        .tilemapLeft = 25,
         .tilemapTop = 9,
-        .width = 3,
+        .width = 4,
         .height = 4,
         .paletteNum = 5,
         .baseBlock = 0x0100,
@@ -273,7 +202,7 @@ static const struct WindowTemplate sStandardBattleWindowTemplates[] =
     [B_WIN_LEVEL_UP_BOX] = {
         .bg = 1,
         .tilemapLeft = 19,
-        .tilemapTop = 8,
+        .tilemapTop = 2,
         .width = 10,
         .height = 11,
         .paletteNum = 5,
@@ -281,8 +210,8 @@ static const struct WindowTemplate sStandardBattleWindowTemplates[] =
     },
     [B_WIN_LEVEL_UP_BANNER] = {
         .bg = 2,
-        .tilemapLeft = 18,
-        .tilemapTop = 0,
+        .tilemapLeft = 5,
+        .tilemapTop = 1,
         .width = 12,
         .height = 3,
         .paletteNum = 6,
@@ -380,9 +309,9 @@ static const struct WindowTemplate sStandardBattleWindowTemplates[] =
     },
     [B_CATCH_OR_NOT] = {
         .bg = 0,
-        .tilemapLeft = 21,
+        .tilemapLeft = 20,
         .tilemapTop = 9,
-        .width = 8,
+        .width = 9,
         .height = 4,
         .paletteNum = 5,
         .baseBlock = 0x03BC,
@@ -405,106 +334,34 @@ static const struct WindowTemplate sKantoTutorialBattleWindowTemplates[] =
         .bg = 0,
         .tilemapLeft = 1,
         .tilemapTop = 35,
-        .width = 14,
+        .width = 12,
         .height = 4,
         .paletteNum = 0,
-        .baseBlock = 0x01c0,
+        .baseBlock = 0x01ca,
     },
     [B_WIN_ACTION_MENU] = {
         .bg = 0,
-        .tilemapLeft = 17,
-        .tilemapTop = 35,
-        .width = 12,
-        .height = 4,
-        .paletteNum = 5,
-        .baseBlock = 0x0190,
+        .tilemapLeft = 13,
+        .tilemapTop = 34,
+        .width = 17,
+        .height = 6,
+        .paletteNum = 0,
+        .baseBlock = 0x0164,
     },
-    [B_WIN_MOVE_NAME_1] = {
+    [B_WIN_MOVE_MENU] = {
         .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 55,
-        .width = 16,    //for z move names
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0300,
-    },
-    [B_WIN_MOVE_NAME_2] = {
-        .bg = 0,
-        .tilemapLeft = 11,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0318,
-    },
-    [B_WIN_MOVE_NAME_3] = {
-        .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 57,
-        .width = 16,    //for z effect descriptions
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0328,
-    },
-    [B_WIN_MOVE_NAME_4] = {
-        .bg = 0,
-        .tilemapLeft = 11,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0340,
-    },
-    [B_WIN_PP] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 55,
-        .width = 4,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0290,
-    },
-    [B_WIN_DUMMY] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 57,
-        .width = 0,
-        .height = 0,
-        .paletteNum = 5,
-        .baseBlock = 0x0298,
-    },
-    [B_WIN_PP_REMAINING] = {
-        .bg = 0,
-        .tilemapLeft = 25,
-        .tilemapTop = 55,
-        .width = 4,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0298,
-    },
-    [B_WIN_MOVE_TYPE] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x02a0,
-    },
-    [B_WIN_SWITCH_PROMPT] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 4,
-        .paletteNum = 5,
-        .baseBlock = 0x02b0,
+        .tilemapLeft = 0,
+        .tilemapTop = 54,
+        .width = DISPLAY_TILE_WIDTH,
+        .height = 6,
+        .paletteNum = 0,
+        .baseBlock = 0x029c,
     },
     [B_WIN_YESNO] = {
         .bg = 0,
-        .tilemapLeft = 26,
+        .tilemapLeft = 25,
         .tilemapTop = 9,
-        .width = 3,
+        .width = 4,
         .height = 4,
         .paletteNum = 5,
         .baseBlock = 0x0100,
@@ -512,7 +369,7 @@ static const struct WindowTemplate sKantoTutorialBattleWindowTemplates[] =
     [B_WIN_LEVEL_UP_BOX] = {
         .bg = 1,
         .tilemapLeft = 19,
-        .tilemapTop = 8,
+        .tilemapTop = 2,
         .width = 10,
         .height = 11,
         .paletteNum = 5,
@@ -520,8 +377,8 @@ static const struct WindowTemplate sKantoTutorialBattleWindowTemplates[] =
     },
     [B_WIN_LEVEL_UP_BANNER] = {
         .bg = 2,
-        .tilemapLeft = 18,
-        .tilemapTop = 0,
+        .tilemapLeft = 5,
+        .tilemapTop = 1,
         .width = 12,
         .height = 3,
         .paletteNum = 6,
@@ -644,106 +501,34 @@ static const struct WindowTemplate sBattleArenaWindowTemplates[] =
         .bg = 0,
         .tilemapLeft = 1,
         .tilemapTop = 35,
-        .width = 14,
+        .width = 12,
         .height = 4,
         .paletteNum = 0,
-        .baseBlock = 0x01c0,
+        .baseBlock = 0x01ca,
     },
     [B_WIN_ACTION_MENU] = {
         .bg = 0,
-        .tilemapLeft = 17,
-        .tilemapTop = 35,
-        .width = 12,
-        .height = 4,
-        .paletteNum = 5,
-        .baseBlock = 0x0190,
+        .tilemapLeft = 13,
+        .tilemapTop = 34,
+        .width = 17,
+        .height = 6,
+        .paletteNum = 0,
+        .baseBlock = 0x0164,
     },
-    [B_WIN_MOVE_NAME_1] = {
+    [B_WIN_MOVE_MENU] = {
         .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0300,
-    },
-    [B_WIN_MOVE_NAME_2] = {
-        .bg = 0,
-        .tilemapLeft = 11,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0310,
-    },
-    [B_WIN_MOVE_NAME_3] = {
-        .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0320,
-    },
-    [B_WIN_MOVE_NAME_4] = {
-        .bg = 0,
-        .tilemapLeft = 11,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0330,
-    },
-    [B_WIN_PP] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 55,
-        .width = 4,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0290,
-    },
-    [B_WIN_DUMMY] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 57,
-        .width = 0,
-        .height = 0,
-        .paletteNum = 5,
-        .baseBlock = 0x0298,
-    },
-    [B_WIN_PP_REMAINING] = {
-        .bg = 0,
-        .tilemapLeft = 25,
-        .tilemapTop = 55,
-        .width = 4,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x0298,
-    },
-    [B_WIN_MOVE_TYPE] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 57,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 5,
-        .baseBlock = 0x02a0,
-    },
-    [B_WIN_SWITCH_PROMPT] = {
-        .bg = 0,
-        .tilemapLeft = 21,
-        .tilemapTop = 55,
-        .width = 8,
-        .height = 4,
-        .paletteNum = 5,
-        .baseBlock = 0x02b0,
+        .tilemapLeft = 0,
+        .tilemapTop = 54,
+        .width = DISPLAY_TILE_WIDTH,
+        .height = 6,
+        .paletteNum = 0,
+        .baseBlock = 0x029c,
     },
     [B_WIN_YESNO] = {
         .bg = 0,
-        .tilemapLeft = 26,
+        .tilemapLeft = 25,
         .tilemapTop = 9,
-        .width = 3,
+        .width = 4,
         .height = 4,
         .paletteNum = 5,
         .baseBlock = 0x0100,
@@ -751,7 +536,7 @@ static const struct WindowTemplate sBattleArenaWindowTemplates[] =
     [B_WIN_LEVEL_UP_BOX] = {
         .bg = 1,
         .tilemapLeft = 19,
-        .tilemapTop = 8,
+        .tilemapTop = 2,
         .width = 10,
         .height = 11,
         .paletteNum = 5,
@@ -759,8 +544,8 @@ static const struct WindowTemplate sBattleArenaWindowTemplates[] =
     },
     [B_WIN_LEVEL_UP_BANNER] = {
         .bg = 2,
-        .tilemapLeft = 18,
-        .tilemapTop = 0,
+        .tilemapLeft = 5,
+        .tilemapTop = 1,
         .width = 12,
         .height = 3,
         .paletteNum = 6,
@@ -828,15 +613,6 @@ static const struct WindowTemplate sBattleArenaWindowTemplates[] =
         .height = 2,
         .paletteNum = 5,
         .baseBlock = 0x0148,
-    },
-    [ARENA_WIN_JUDGMENT_TEXT] = {
-        .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 15,
-        .width = 26,
-        .height = 4,
-        .paletteNum = 7,
-        .baseBlock = 0x0090,
     },
     [B_WIN_MOVE_DESCRIPTION] = {
         .bg = 0,
@@ -969,16 +745,17 @@ void InitBattleBgsVideo(void)
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON | DISPCNT_WIN0_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
 }
 
+// For the windows over the battle, with the colors of MENU_COLOR_*
+static const u16 sBattleWindowPalette[] = INCGFX_U16("graphics/battle_interface/window.pal", ".gbapal");
+
 void LoadBattleMenuWindowGfx(void)
 {
-    LoadUserWindowBorderGfx(2, 0x12, BG_PLTT_ID(1));
-    LoadUserWindowBorderGfx(2, 0x22, BG_PLTT_ID(1));
-    LoadPalette(gBattleWindowTextPalette, BG_PLTT_ID(5), PLTT_SIZE_4BPP);
+    LoadUserWindowBorderGfx(B_WIN_ACTION_MENU, 0x22, BG_PLTT_ID(1));
+    LoadPalette(sBattleWindowPalette, BG_PLTT_ID(5), PLTT_SIZE_4BPP);
 
-    if (IsArenaStyleBattle() || HasAnyBattleFlags(BATTLE_TYPE_POKEDUDE)
+    if (HasAnyBattleFlags(BATTLE_TYPE_POKEDUDE)
     || (IS_FRLG && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE)))
     {
-        // Load graphics for the Battle Arena referee's mid-battle messages.
         Menu_LoadStdPalAt(BG_PLTT_ID(7));
         LoadMessageBoxGfx(0, 0x30, BG_PLTT_ID(7));
         gPlttBufferUnfaded[BG_PLTT_ID(7) + 6] = 0;
@@ -996,7 +773,7 @@ void LoadBattleTextboxAndBackground(void)
     DecompressDataWithHeaderVram(gBattleTextboxTiles, (void *)(BG_CHAR_ADDR(0)));
     CopyToBgTilemapBuffer(0, gBattleTextboxTilemap, 0, 0);
     CopyBgTilemapBufferToVram(0);
-    LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
+    LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
     LoadBattleMenuWindowGfx();
     if (B_TERRAIN_BG_CHANGE == TRUE)
         DrawTerrainTypeBattleBackground();
@@ -1336,7 +1113,7 @@ bool8 LoadChosenBattleElement(u8 caseId)
         CopyBgTilemapBufferToVram(0);
         break;
     case 2:
-        LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
+        LoadPalette(gBattleTextboxPalette, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
         break;
     case 3:
         DecompressDataWithHeaderVram(gBattleEnvironmentInfo[GetBattleEnvironmentOverride()].background.tileset, (void *)(BG_CHAR_ADDR(2)));

@@ -10,6 +10,8 @@
 
 // Arguments for 'xStart, yStart, xEnd, yEnd' in HandleBattleWindow
 #define YESNOBOX_X_Y 24, 8, 29, 13
+#define LEVEL_UP_BOX_X_Y 18, 1, 29, 13
+#define MOVE_DESCRIPTION_X_Y 0, 46, 19, 53
 
 struct StatFractions
 {

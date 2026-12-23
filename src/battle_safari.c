@@ -6,16 +6,6 @@
 
 #include "constants/songs.h"
 
-static const u8 *const sSafariControllerMenuString[] = {
-    [SAFARI_ACTIONS_RSE] = gText_SafariZoneMenu,
-    [SAFARI_ACTIONS_FRLG] = gText_SafariZoneMenuFrlg,
-};
-
-const u8 *GetSafariControllerMenu(void)
-{
-    return sSafariControllerMenuString[GetSafariActions()];
-}
-
 static const u8 sSafariControllerActions[][4] = {
     [SAFARI_ACTIONS_RSE] = {
         B_ACTION_SAFARI_BALL,

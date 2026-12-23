@@ -1,6 +1,7 @@
 #include "global.h"
 #include "battle.h"
 #include "battle_hold_effects.h"
+#include "battle_menu.h"
 #include "battle_message.h"
 #include "battle_anim.h"
 #include "battle_anim_scripts.h"
@@ -31,6 +32,7 @@
 #include "money.h"
 #include "malloc.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "safari_zone.h"
 #include "string_util.h"
 #include "pokemon_icon.h"
@@ -325,7 +327,7 @@ enum GiveCaughtMonStates
     GIVECAUGHTMON_GIVE_AND_SHOW_MSG,
 };
 
-#define LEVEL_UP_BANNER_START 416
+#define LEVEL_UP_BANNER_START 312
 #define LEVEL_UP_BANNER_END   512
 
 #define TAG_LVLUP_BANNER_MON_ICON 55130
@@ -3957,7 +3959,7 @@ static void Cmd_drawlvlupbox(void)
         SetBgAttribute(1, BG_ATTR_PRIORITY, 0);
         ShowBg(0);
         ShowBg(1);
-        HandleBattleWindow(18, 7, 29, 19, WINDOW_BG1);
+        HandleBattleWindow(LEVEL_UP_BOX_X_Y, WINDOW_BG1);
         gBattleScripting.drawlvlupboxState = 4;
         break;
     case 4:
@@ -3991,7 +3993,7 @@ static void Cmd_drawlvlupbox(void)
         {
             // Close level up box
             PlaySE(SE_SELECT);
-            HandleBattleWindow(18, 7, 29, 19, WINDOW_BG1 | WINDOW_CLEAR);
+            HandleBattleWindow(LEVEL_UP_BOX_X_Y, WINDOW_BG1 | WINDOW_CLEAR);
             gBattleScripting.drawlvlupboxState++;
         }
         break;
@@ -4028,7 +4030,7 @@ static void DrawLevelUpWindow1(void)
     u16 currStats[NUM_STATS];
 
     GetMonLevelUpWindowStats(&gParties[B_TRAINER_PLAYER][gBattleStruct->expGetterMonId], currStats);
-    DrawLevelUpWindowPg1(B_WIN_LEVEL_UP_BOX, gBattleResources->beforeLvlUp->stats, currStats, TEXT_DYNAMIC_COLOR_5, TEXT_DYNAMIC_COLOR_4, TEXT_DYNAMIC_COLOR_6);
+    DrawLevelUpWindowPg1(B_WIN_LEVEL_UP_BOX, gBattleResources->beforeLvlUp->stats, currStats, MENU_COLOR_PANEL, MENU_COLOR_TEXT, MENU_COLOR_SHADOW);
 }
 
 static void DrawLevelUpWindow2(void)
@@ -4036,7 +4038,7 @@ static void DrawLevelUpWindow2(void)
     u16 currStats[NUM_STATS];
 
     GetMonLevelUpWindowStats(&gParties[B_TRAINER_PLAYER][gBattleStruct->expGetterMonId], currStats);
-    DrawLevelUpWindowPg2(B_WIN_LEVEL_UP_BOX, currStats, TEXT_DYNAMIC_COLOR_5, TEXT_DYNAMIC_COLOR_4, TEXT_DYNAMIC_COLOR_6);
+    DrawLevelUpWindowPg2(B_WIN_LEVEL_UP_BOX, currStats, MENU_COLOR_PANEL, MENU_COLOR_TEXT, MENU_COLOR_SHADOW);
 }
 
 static void InitLevelUpBanner(void)
@@ -4063,7 +4065,7 @@ static bool8 SlideInLevelUpBanner(void)
     if (gBattle_BG2_X == LEVEL_UP_BANNER_START)
         DrawLevelUpBannerText();
 
-    gBattle_BG2_X += 8;
+    gBattle_BG2_X += 16;
     if (gBattle_BG2_X >= LEVEL_UP_BANNER_END)
         gBattle_BG2_X = LEVEL_UP_BANNER_END;
 
@@ -4092,8 +4094,8 @@ static void DrawLevelUpBannerText(void)
     printerTemplate.letterSpacing = 0;
     printerTemplate.lineSpacing = 0;
     printerTemplate.color.background = TEXT_COLOR_TRANSPARENT;
-    printerTemplate.color.foreground = TEXT_COLOR_WHITE;
-    printerTemplate.color.shadow = TEXT_COLOR_DARK_GRAY;
+    printerTemplate.color.foreground = MENU_COLOR_TEXT;
+    printerTemplate.color.shadow = MENU_COLOR_SHADOW;
     printerTemplate.color.accent = TEXT_COLOR_TRANSPARENT;
 
     AddTextPrinter(&printerTemplate, TEXT_SKIP_DRAW, NULL);
@@ -4136,10 +4138,10 @@ static bool8 SlideOutLevelUpBanner(void)
     if (gBattle_BG2_X == LEVEL_UP_BANNER_START)
         return FALSE;
 
-    if (gBattle_BG2_X - 16 < LEVEL_UP_BANNER_START)
+    if (gBattle_BG2_X - 24 < LEVEL_UP_BANNER_START)
         gBattle_BG2_X = LEVEL_UP_BANNER_START;
     else
-        gBattle_BG2_X -= 16;
+        gBattle_BG2_X -= 24;
 
     return (gBattle_BG2_X != LEVEL_UP_BANNER_START);
 }
@@ -4167,7 +4169,7 @@ static void PutMonIconOnLvlUpBanner(void)
     LoadSpriteSheetCompressedFast(&iconSheet);
     LoadSpritePalette(&iconPalSheet);
 
-    spriteId = CreateSprite(&sSpriteTemplate_MonIconOnLvlUpBanner, 256, 10, 0);
+    spriteId = CreateSprite(&sSpriteTemplate_MonIconOnLvlUpBanner, 256, 18, 0);
     gSprites[spriteId].sDestroy = FALSE;
     gSprites[spriteId].sXOffset = gBattle_BG2_X;
 }
@@ -6188,22 +6190,12 @@ void HandleBattleWindow(u8 xStart, u8 yStart, u8 xEnd, u8 yEnd, u8 flags)
 
 void BattleCreateYesNoCursorAt(u8 cursorPosition)
 {
-    u16 src[2];
-    src[0] = 1;
-    src[1] = 2;
-
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 0x19, 9 + (2 * cursorPosition), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    DrawBattleOptionCursor(B_WIN_YESNO, cursorPosition);
 }
 
 void BattleDestroyYesNoCursorAt(u8 cursorPosition)
 {
-    u16 src[2];
-    src[0] = 0x1016;
-    src[1] = 0x1016;
-
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 0x19, 9 + (2 * cursorPosition), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    ClearBattleOptionCursor(B_WIN_YESNO, cursorPosition);
 }
 
 static void Cmd_trygivecaughtmonnick(void)
@@ -7968,32 +7960,18 @@ void BS_ForfeitYesNoBox(void)
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
 
-void BS_DrawArenaRefTextBox(void)
-{
-    NATIVE_ARGS();
-    DrawArenaRefereeTextBox();
-    gBattlescriptCurrInstr = cmd->nextInstr;
-}
-
-void BS_EraseArenaRefTextBox(void)
-{
-    NATIVE_ARGS();
-    EraseArenaRefereeTextBox();
-    gBattlescriptCurrInstr = cmd->nextInstr;
-}
-
 void BS_ArenaJudgmentString(void)
 {
     NATIVE_ARGS(u8 id);
     BattleStringExpandPlaceholdersToDisplayedString(gRefereeStringsTable[cmd->id]);
-    BattlePutTextOnWindow(gDisplayedStringBattle, ARENA_WIN_JUDGMENT_TEXT);
+    BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_MSG);
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
 
 void BS_ArenaWaitMessage(void)
 {
     NATIVE_ARGS();
-    if (IsTextPrinterActiveOnWindow(ARENA_WIN_JUDGMENT_TEXT))
+    if (IsTextPrinterActiveOnWindow(B_WIN_MSG))
         return;
     gBattlescriptCurrInstr = cmd->nextInstr;
 }
@@ -9007,22 +8985,12 @@ void BS_HandleFailedVictoryCatch(void)
 
 static void BattleCreateCatchOrNotCursorAt(u32 cursorPosition)
 {
-    u16 src[2];
-    src[0] = 1;
-    src[1] = 2;
-
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 0x14, 9 + (2 * cursorPosition), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    DrawBattleOptionCursor(B_CATCH_OR_NOT, cursorPosition);
 }
 
 static void BattleDestroyCatchOrNotCursorAt(u32 cursorPosition)
 {
-    u16 src[2];
-    src[0] = 0x1016;
-    src[1] = 0x1016;
-
-    CopyToBgTilemapBufferRect_ChangePalette(0, src, 0x14, 9 + (2 * cursorPosition), 1, 2, 0x11);
-    CopyBgTilemapBufferToVram(0);
+    ClearBattleOptionCursor(B_CATCH_OR_NOT, cursorPosition);
 }
 
 #define CATCH_OR_NOT_X_Y 19, 8, 29, 13

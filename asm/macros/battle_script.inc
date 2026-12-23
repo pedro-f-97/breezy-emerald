@@ -1314,14 +1314,6 @@
 	callnative BS_ForfeitYesNoBox
 	.endm
 
-	.macro drawarenareftextbox
-	callnative BS_DrawArenaRefTextBox
-	.endm
-
-	.macro erasearenareftextbox
-	callnative BS_EraseArenaRefTextBox
-	.endm
-
 	.macro arenajudgmentstring id:req
 	callnative BS_ArenaJudgmentString
 	.byte \id

@@ -150,6 +150,10 @@ Systems written or changed for the project, with their main code.
   `src/pokenav_mon_page.c`. The save window and the map name popup draw the
   frame inside of the window (`DrawFramedWindow()`, `src/text_window.c`); the
   popup looks the same in every map.
+- **Battle menus** (`src/battle_menu.c`): the actions and the moves are
+  buttons, and each move shows its type color, PP and, for damaging moves, the
+  effectiveness mark, which follows the chosen target in double battles. The
+  referee of Arena-style battles speaks in the normal text box.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon
   with Ribbons). When a registered Trainer on the current map wants a

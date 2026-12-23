@@ -21,6 +21,7 @@
 #include "dma3.h"
 #include "gpu_regs.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "m4a.h"
 #include "window.h"
 #include "graphics.h"
@@ -883,10 +884,10 @@ static void CreateEggShardSprite(u8 x, u8 y, s16 velocityX, s16 velocityY, s16 a
 
 static void EggHatchPrintMessage(u8 windowId, u8 *string, u8 x, u8 y, u8 speed)
 {
-    FillWindowPixelBuffer(windowId, PIXEL_FILL(15));
-    sEggHatchData->textColor[0] = 0;
-    sEggHatchData->textColor[1] = 5;
-    sEggHatchData->textColor[2] = 6;
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(MENU_COLOR_PANEL));
+    sEggHatchData->textColor[0] = TEXT_COLOR_TRANSPARENT;
+    sEggHatchData->textColor[1] = MENU_COLOR_TEXT;
+    sEggHatchData->textColor[2] = MENU_COLOR_SHADOW;
     AddTextPrinterParameterized4(windowId, FONT_NORMAL, x, y, 0, 0, sEggHatchData->textColor, speed, string);
 }
 

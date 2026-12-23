@@ -82,7 +82,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: Continue Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Naming Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Save and Map Name Popup | Implemented – Untested | `gameplay.md` |
-| Emerald Style: Battle | Planned | See Plans |
+| Emerald Style: Battle Text and Menus | Implemented – Untested | `gameplay.md` |
+| Emerald Style: Battle HP Boxes and Status | Planned | See Plans |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
 | "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |
@@ -196,10 +197,10 @@ battle. Possible pilots (positions not checked): Tiana (Marill) and Allen
 Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
 116. Where not yet decided.
 
-### Emerald Style: Battle
+### Emerald Style: Battle HP Boxes and Status
 
-The text box, the move menus and the HP bars get the light panels and green
-accents of the other screens.
+The HP boxes, the L and R tabs and the battle status screen get the light
+panels and green accents of the other screens.
 
 ### Rock Climb in the Overworld
 
