@@ -4,8 +4,6 @@
 extern const struct CompressedSpriteSheet gBagMaleSpriteSheet;
 extern const struct CompressedSpriteSheet gBagFemaleSpriteSheet;
 extern const struct SpritePalette gBagPaletteTable;
-extern const struct CompressedSpriteSheet gBerryCheckCircleSpriteSheet;
-extern const struct SpritePalette gBerryCheckCirclePaletteTable;
 
 void RemoveBagSprite(u8 id);
 void AddBagVisualSprite(u8 bagPocketId);
@@ -28,7 +26,5 @@ void DestroyBerryIconSprite(u32 spriteId, u32 berryId, bool32 freePal);
 void DestroyBerryIconSpritePtr(struct Sprite *sprite, u32 berryId, bool32 freePal);
 
 void FreeBerryIconSpritePalette(u32 berryId); // Unused atm, because it's also handled by DestroyBerryIconSprite. Leaving it as it is, because it may still be useful in some custom cases.
-
-u8 CreateBerryFlavorCircleSprite(s16 x);
 
 #endif // GUARD_ITEM_MENU_ICONS_H

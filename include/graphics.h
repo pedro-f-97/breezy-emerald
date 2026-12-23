@@ -302,12 +302,6 @@ extern const u32 gPokedexSearchMenuHoenn_Tilemap[];
 extern const u32 gPokedexSearchMenuNational_Tilemap[];
 extern const u16 gPokedexSearchMenu_Pal[];
 
-// berry tag screen
-extern const u32 gBerryCheck_Gfx[];
-extern const u16 gBerryCheck_Pal[];
-extern const u32 gBerryTag_Gfx[];
-extern const u32 gBerryTag_Tilemap[];
-
 // rayquaza scene gfx
 extern const u32 gRaySceneDuoFight_Groudon_Gfx[];
 extern const u32 gRaySceneDuoFight_GroudonShoulder_Gfx[];
@@ -1475,7 +1469,6 @@ extern const u8 gBagMenuHMIcon_Gfx[];
 extern const u32 gBagMaleTiles[];
 extern const u32 gBagFemaleTiles[];
 extern const u16 gBagPalette[];
-extern const u32 gBerryCheckCircle_Gfx[];
 
 //intro graphics
 extern const u32 gIntroSparkle_Gfx[];

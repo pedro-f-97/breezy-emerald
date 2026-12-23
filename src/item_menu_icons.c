@@ -19,7 +19,6 @@ enum {
     TAG_ITEM_ICON,
     TAG_ITEM_ICON_ALT,
 };
-#define TAG_BERRY_CHECK_CIRCLE_GFX 10000
 #define TAG_BERRY_PIC_PAL 30020
 
 // this file's functions
@@ -232,52 +231,6 @@ static const struct SpriteTemplate sBerryPicRotatingSpriteTemplate =
     .oam = &sBerryPicRotatingOamData,
     .anims = sBerryPicSpriteAnimTable,
     .affineAnims = sBerryPicRotatingAnimCmds,
-};
-
-const struct CompressedSpriteSheet gBerryCheckCircleSpriteSheet =
-{
-    gBerryCheckCircle_Gfx, 0x800, TAG_BERRY_CHECK_CIRCLE_GFX
-};
-
-const struct SpritePalette gBerryCheckCirclePaletteTable =
-{
-    gBerryCheck_Pal, TAG_BERRY_CHECK_CIRCLE_GFX
-};
-
-static const struct OamData sBerryCheckCircleOamData =
-{
-    .y = 0,
-    .affineMode = ST_OAM_AFFINE_OFF,
-    .objMode = ST_OAM_OBJ_NORMAL,
-    .mosaic = FALSE,
-    .bpp = ST_OAM_4BPP,
-    .shape = SPRITE_SHAPE(64x64),
-    .x = 0,
-    .matrixNum = 0,
-    .size = SPRITE_SIZE(64x64),
-    .tileNum = 0,
-    .priority = 1,
-    .paletteNum = 0,
-    .affineParam = 0
-};
-
-static const union AnimCmd sSpriteAnim_BerryCheckCircle[] =
-{
-    ANIMCMD_FRAME(0, 0),
-    ANIMCMD_END
-};
-
-static const union AnimCmd *const sBerryCheckCircleSpriteAnimTable[] =
-{
-    sSpriteAnim_BerryCheckCircle
-};
-
-static const struct SpriteTemplate sBerryCheckCircleSpriteTemplate =
-{
-    .tileTag = TAG_BERRY_CHECK_CIRCLE_GFX,
-    .paletteTag = TAG_BERRY_CHECK_CIRCLE_GFX,
-    .oam = &sBerryCheckCircleOamData,
-    .anims = sBerryCheckCircleSpriteAnimTable,
 };
 
 // code
@@ -512,9 +465,4 @@ void DestroyBerryIconSpritePtr(struct Sprite *sprite, u32 berryId, bool32 freePa
 void FreeBerryIconSpritePalette(u32 berryId)
 {
     FreeSpritePaletteByTag(TAG_BERRY_PIC_PAL + berryId);
-}
-
-u8 CreateBerryFlavorCircleSprite(s16 x)
-{
-    return CreateSprite(&sBerryCheckCircleSpriteTemplate, x, 116, 0);
 }

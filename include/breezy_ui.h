@@ -15,20 +15,57 @@
 
 enum {
     MENU_COLOR_PANEL = 1,
-    MENU_COLOR_SHADOW = 3,
+    MENU_COLOR_TEXT,
+    MENU_COLOR_SHADOW,
     MENU_COLOR_EDGE_LIGHT,
     MENU_COLOR_EDGE,
     MENU_COLOR_BAR,
     MENU_COLOR_BAR_SHADOW,
     MENU_COLOR_LABEL,
     MENU_COLOR_OUTLINE,
-    MENU_COLOR_DIMMED = 12,
+    MENU_COLOR_SELECTED, // MENU_HIGHLIGHT_COLOR
+    MENU_COLOR_PALE,
+    MENU_COLOR_DIMMED,
+    MENU_COLOR_INACTIVE, // the last two are only loaded by LoadEmeraldPagePalette
+    MENU_COLOR_INACTIVE_SHADOW,
 };
+
+// A page drawn pixel by pixel on two windows: the top bar and everything under it.
+// Coordinates are those of the page window
+#define PAGE_TOP          16
+#define PAGE_LINE_HEIGHT  16
+#define PAGE_BAR_TILE     1
+#define PAGE_BASE_TILE    (PAGE_BAR_TILE + DISPLAY_TILE_WIDTH * 2)
+
+#define PAGE_BAR_WINDOW(bgId, palette)          \
+{                                               \
+    .bg = bgId,                                 \
+    .width = DISPLAY_TILE_WIDTH,                \
+    .height = 2,                                \
+    .paletteNum = palette,                      \
+    .baseBlock = PAGE_BAR_TILE,                 \
+}
+
+#define PAGE_WINDOW(bgId, palette)              \
+{                                               \
+    .bg = bgId,                                 \
+    .tilemapTop = 2,                            \
+    .width = DISPLAY_TILE_WIDTH,                \
+    .height = DISPLAY_TILE_HEIGHT - 2,          \
+    .paletteNum = palette,                      \
+    .baseBlock = PAGE_BASE_TILE,                \
+}
 
 void LoadEmeraldBackground(u32 bg, u32 baseTile, u32 paletteNum);
 void DrawItemScreen(void);
 void HighlightItemScreenRow(u32 listWindowId, u32 row);
 void FillItemScreenBar(u32 windowId);
 void FillItemScreenDescription(u32 windowId);
+void LoadEmeraldPagePalette(u32 paletteNum);
+void DrawPageBar(u32 windowId, const u8 *title);
+void DrawPagePanel(u32 windowId, u32 x, u32 y, u32 width, u32 height);
+void PrintPageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y);
+void DrawPageLabel(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y, u32 width, bool32 active);
+void PrintInactivePageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y, u32 shadow);
 
 #endif // GUARD_BREEZY_UI_H

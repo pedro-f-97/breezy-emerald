@@ -5,7 +5,9 @@
 #include "graphics.h"
 #include "menu.h"
 #include "palette.h"
+#include "text.h"
 #include "window.h"
+#include "constants/rgb.h"
 
 // Breezy Emerald: graphics shared by the menu screens
 
@@ -75,4 +77,79 @@ void FillItemScreenDescription(u32 windowId)
     FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_EDGE_LIGHT), 2, 0, 1, 48);
     FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_EDGE), 109, 0, 1, 48);
     FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_PANEL), 3, 0, 106, 48);
+}
+
+void LoadEmeraldPagePalette(u32 paletteNum)
+{
+    static const u16 sInactiveColors[] = {RGB(14, 19, 17), RGB(19, 27, 22)};
+
+    LoadPalette(gShopMenu_Pal, BG_PLTT_ID(paletteNum), PLTT_SIZE_4BPP);
+    LoadPalette(sInactiveColors, BG_PLTT_ID(paletteNum) + MENU_COLOR_INACTIVE, sizeof(sInactiveColors));
+}
+
+void DrawPageBar(u32 windowId, const u8 *title)
+{
+    static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_PANEL, MENU_COLOR_BAR_SHADOW};
+
+    FillItemScreenBar(windowId);
+    AddTextPrinterParameterized4(windowId, FONT_NORMAL, 6, 0, 0, 0, sColors, TEXT_SKIP_DRAW, title);
+}
+
+// A light panel with a thin frame and cut corners
+void DrawPagePanel(u32 windowId, u32 x, u32 y, u32 width, u32 height)
+{
+    u32 right = x + width - 1;
+    u32 bottom = y + height - 1;
+
+    // Inside
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_PANEL), x + 2, y + 2, width - 4, height - 4);
+
+    // Sides, with the light from the top left
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_OUTLINE), x + 3, y, width - 6, 1);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_OUTLINE), x + 3, bottom, width - 6, 1);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_OUTLINE), x, y + 3, 1, height - 6);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_OUTLINE), right, y + 3, 1, height - 6);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_EDGE_LIGHT), x + 3, y + 1, width - 6, 1);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_EDGE_LIGHT), x + 1, y + 3, 1, height - 6);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_EDGE), x + 3, bottom - 1, width - 6, 1);
+    FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_EDGE), right - 1, y + 3, 1, height - 6);
+
+    // Corners
+    for (u32 i = 0; i < 4; i++)
+    {
+        bool32 isRight = i & 1;
+        bool32 isBottom = i & 2;
+        u32 edge = (isRight && isBottom) ? PIXEL_FILL(MENU_COLOR_EDGE) : PIXEL_FILL(MENU_COLOR_EDGE_LIGHT);
+
+        FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_OUTLINE), isRight ? right - 2 : x + 2, isBottom ? bottom - 1 : y + 1, 1, 1);
+        FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_OUTLINE), isRight ? right - 1 : x + 1, isBottom ? bottom - 2 : y + 2, 1, 1);
+        FillWindowPixelRect(windowId, edge, isRight ? right - 2 : x + 2, isBottom ? bottom - 2 : y + 2, 1, 1);
+    }
+}
+
+void PrintPageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y)
+{
+    static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_TEXT, MENU_COLOR_SHADOW};
+
+    AddTextPrinterParameterized4(windowId, fontId, x, y, 0, 0, sColors, TEXT_SKIP_DRAW, text);
+}
+
+void PrintInactivePageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y, u32 shadow)
+{
+    const u8 colors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_INACTIVE, shadow};
+
+    AddTextPrinterParameterized4(windowId, fontId, x, y, 0, 0, colors, TEXT_SKIP_DRAW, text);
+}
+
+// Centered text on a green block, pale if not active. y is the top of the text, one pixel above the block
+void DrawPageLabel(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y, u32 width, bool32 active)
+{
+    static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_PANEL, MENU_COLOR_OUTLINE};
+    u32 textX = x + (width + 1 - GetStringWidth(fontId, text, 0)) / 2;
+
+    FillWindowPixelRect(windowId, active ? PIXEL_FILL(MENU_COLOR_LABEL) : PIXEL_FILL(MENU_COLOR_PALE), x, y + 1, width, 13);
+    if (active)
+        AddTextPrinterParameterized4(windowId, fontId, textX, y, 0, 0, sColors, TEXT_SKIP_DRAW, text);
+    else
+        PrintInactivePageText(windowId, fontId, text, textX, y, MENU_COLOR_PALE);
 }

@@ -131,7 +131,8 @@ Systems written or changed for the project, with their main code.
 - **Options**: AUTO-RUN replaces SOUND (sound always stereo) and FIELD
   MOVES (AUTO/ASK) replaces BATTLE STYLE; spare bits `optionsAutoRun` and
   `optionsFieldMovesAsk` in SaveBlock2. Text speed offers only FAST and
-  INSTANT, INSTANT by default (`src/option_menu.c`, `src/new_game.c`).
+  INSTANT, INSTANT by default (`src/option_menu.c`, `src/new_game.c`). The
+  screen describes the selected option.
 - **Emerald style**: every window has the same frame
   (`graphics/text_window/1.png`; `message_box.png` for dialogue) and the
   FRAME option was removed. Menus built with `src/menu.c` draw a highlight
@@ -142,7 +143,8 @@ Systems written or changed for the project, with their main code.
   information. Menu screens draw the cut emerald background with
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
-  because the map takes the other backgrounds.
+  because the map takes the other backgrounds. Pages drawn on windows (options
+  and Berry tag) use `DrawPageBar()`, `DrawPagePanel()` and `DrawPageLabel()`.
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the

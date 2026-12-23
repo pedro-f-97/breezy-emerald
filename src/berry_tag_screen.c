@@ -1,7 +1,6 @@
 #include "global.h"
 #include "berry_tag_screen.h"
 #include "berry.h"
-#include "decompress.h"
 #include "event_object_movement.h"
 #include "item_menu.h"
 #include "item.h"
@@ -17,36 +16,36 @@
 #include "sound.h"
 #include "sprite.h"
 #include "string_util.h"
-#include "strings.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "malloc.h"
 #include "scanline_effect.h"
 #include "gpu_regs.h"
-#include "graphics.h"
 #include "item_menu_icons.h"
-#include "decompress.h"
-#include "international_string_util.h"
 #include "constants/items.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
-// There are 4 windows used in berry tag screen.
 enum
 {
-    WIN_BERRY_NAME,
-    WIN_SIZE_FIRM,
-    WIN_DESC,
-    WIN_BERRY_TAG
+    WIN_BAR,
+    WIN_PAGE
 };
+
+#define PALETTE_PAGE       15
+#define PALETTE_BG         2
+#define BERRY_X            40
+#define BERRY_Y            58
+#define DATA_X             86
+#define DATA_Y             (22 - PAGE_TOP)
+#define DATA_ROW_HEIGHT    19
+#define DESCRIPTION_Y      (123 - PAGE_TOP)
 
 struct BerryTagScreenStruct
 {
-    u16 tilemapBuffers[3][0x400];
     u16 berryId;
     u16 currentSpriteBerryId;
     u8 berrySpriteId;
-    u8 flavorCircleIds[FLAVOR_COUNT];
-    u16 gfxState;
 };
 
 // EWRAM vars
@@ -55,90 +54,31 @@ static EWRAM_DATA struct BerryTagScreenStruct *sBerryTag = NULL;
 // const rom data
 static const struct BgTemplate sBackgroundTemplates[] =
 {
-  {
-      .bg = 0,
-      .charBaseIndex = 0,
-      .mapBaseIndex = 31,
-      .screenSize = 0,
-      .paletteMode = 0,
-      .priority = 0,
-      .baseTile = 0
-  },
-  {
-      .bg = 1,
-      .charBaseIndex = 0,
-      .mapBaseIndex = 30,
-      .screenSize = 0,
-      .paletteMode = 0,
-      .priority = 1,
-      .baseTile = 0
-  },
-  {
-      .bg = 2,
-      .charBaseIndex = 0,
-      .mapBaseIndex = 29,
-      .screenSize = 0,
-      .paletteMode = 0,
-      .priority = 2,
-      .baseTile = 0
-  },
-  {
-      .bg = 3,
-      .charBaseIndex = 0,
-      .mapBaseIndex = 28,
-      .screenSize = 0,
-      .paletteMode = 0,
-      .priority = 3,
-      .baseTile = 0
-  }
-};
-
-static const u16 sFontPalette[] = INCGFX_U16("graphics/bag/berry_tag_screen.pal", ".gbapal");
-
-static const u8 sTextColors[2][3] =
-{
-    {0, 2, 3},
-    {15, 14, 13}
+    {
+        .bg = 0,
+        .charBaseIndex = 0,
+        .mapBaseIndex = 31,
+        .priority = 0,
+    },
+    {
+        .bg = 1,
+        .charBaseIndex = 0,
+        .mapBaseIndex = 28,
+        .screenSize = 2, // twice as tall, to slide the page out of the screen
+        .priority = 1,
+    },
+    {
+        .bg = 3,
+        .charBaseIndex = 2,
+        .mapBaseIndex = 30,
+        .priority = 3,
+    }
 };
 
 static const struct WindowTemplate sWindowTemplates[] =
 {
-    [WIN_BERRY_NAME] = {
-        .bg = 1,
-        .tilemapLeft = 11,
-        .tilemapTop = 4,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = 69,
-    },
-    [WIN_SIZE_FIRM] = {
-        .bg = 1,
-        .tilemapLeft = 11,
-        .tilemapTop = 7,
-        .width = 18,
-        .height = 4,
-        .paletteNum = 15,
-        .baseBlock = 85,
-    },
-    [WIN_DESC] = {
-        .bg = 1,
-        .tilemapLeft = 4,
-        .tilemapTop = 14,
-        .width = 25,
-        .height = 4,
-        .paletteNum = 15,
-        .baseBlock = 157,
-    },
-    [WIN_BERRY_TAG] = {
-        .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 0,
-        .width = 8,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = 257,
-    },
+    [WIN_BAR] = PAGE_BAR_WINDOW(0, PALETTE_PAGE),
+    [WIN_PAGE] = PAGE_WINDOW(1, PALETTE_PAGE),
     DUMMY_WIN_TEMPLATE
 };
 
@@ -152,34 +92,27 @@ static const u8 *const sBerryFirmnessStrings[] =
     [BERRY_FIRMNESS_SUPER_HARD] = COMPOUND_STRING("Super hard")
 };
 
+static const u8 *const sFlavorNames[FLAVOR_COUNT] =
+{
+    [FLAVOR_SPICY]  = COMPOUND_STRING("SPICY"),
+    [FLAVOR_DRY]    = COMPOUND_STRING("DRY"),
+    [FLAVOR_SWEET]  = COMPOUND_STRING("SWEET"),
+    [FLAVOR_BITTER] = COMPOUND_STRING("BITTER"),
+    [FLAVOR_SOUR]   = COMPOUND_STRING("SOUR"),
+};
+
 // this file's functions
 static void CB2_InitBerryTagScreen(void);
 static void HandleInitBackgrounds(void);
-static void HandleInitWindows(void);
-static void AddBerryTagTextToBg0(void);
-static void PrintAllBerryData(void);
+static void DrawBerryPage(void);
+static void DrawBerryData(void);
 static void CreateBerrySprite(void);
-static void CreateFlavorCircleSprites(void);
-static void SetFlavorCirclesVisiblity(void);
-static void PrintBerryNumberAndName(void);
-static void PrintBerrySize(void);
-static void PrintBerryFirmness(void);
-static void PrintBerryDescription1(void);
-static void PrintBerryDescription2(void);
 static bool8 InitBerryTagScreen(void);
-static bool8 LoadBerryTagGfx(void);
 static void Task_HandleInput(u8 taskId);
 static void Task_CloseBerryTagScreen(u8 taskId);
 static void Task_DisplayAnotherBerry(u8 taskId);
 static void TryChangeDisplayedBerry(u8 taskId, s8 toMove);
 static void HandleBagCursorPositionChange(s8 toMove);
-
-static const u8 sText_SizeSlash[] = _("SIZE /");
-static const u8 sText_FirmSlash[] = _("FIRM /");
-static const u8 sText_Var1DotVar2[] = _("{STR_VAR_1}.{STR_VAR_2}”");
-static const u8 sText_NumberVar1Var2[] = _("{NO}{STR_VAR_1} {STR_VAR_2}");
-static const u8 sText_BerryTag[] = _("BERRY TAG");
-static const u8 sText_ThreeMarks[] = _("???");
 
 // code
 void DoBerryTagScreen(void)
@@ -252,43 +185,35 @@ static bool8 InitBerryTagScreen(void)
         break;
     case 6:
         HandleInitBackgrounds();
-        sBerryTag->gfxState = 0;
         gMain.state++;
         break;
     case 7:
-        if (LoadBerryTagGfx())
-            gMain.state++;
+        InitWindows(sWindowTemplates);
+        DeactivateAllTextPrinters();
+        DrawPageBar(WIN_BAR, COMPOUND_STRING("BERRY TAG"));
+        PutWindowTilemap(WIN_BAR);
+        CopyWindowToVram(WIN_BAR, COPYWIN_FULL);
+        gMain.state++;
         break;
     case 8:
-        HandleInitWindows();
+        DrawBerryPage();
+        PutWindowTilemap(WIN_PAGE);
+        CopyWindowToVram(WIN_PAGE, COPYWIN_FULL);
         gMain.state++;
         break;
     case 9:
-        AddBerryTagTextToBg0();
-        gMain.state++;
-        break;
-    case 10:
-        PrintAllBerryData();
-        gMain.state++;
-        break;
-    case 11:
         CreateBerrySprite();
         gMain.state++;
         break;
-    case 12:
-        CreateFlavorCircleSprites();
-        SetFlavorCirclesVisiblity();
-        gMain.state++;
-        break;
-    case 13:
+    case 10:
         CreateTask(Task_HandleInput, 0);
         gMain.state++;
         break;
-    case 14:
+    case 11:
         BlendPalettes(PALETTES_ALL, 0x10, RGB_BLACK);
         gMain.state++;
         break;
-    case 15:
+    case 12:
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0x10, 0, RGB_BLACK);
         gPaletteFade.bufferTransferDisabled = 0;
         gMain.state++;
@@ -306,221 +231,120 @@ static void HandleInitBackgrounds(void)
 {
     ResetBgsAndClearDma3BusyFlags(0);
     InitBgsFromTemplates(0, sBackgroundTemplates, ARRAY_COUNT(sBackgroundTemplates));
-    SetBgTilemapBuffer(2, sBerryTag->tilemapBuffers[0]);
-    SetBgTilemapBuffer(3, sBerryTag->tilemapBuffers[1]);
     ResetAllBgsCoordinates();
-    ScheduleBgCopyTilemapToVram(2);
-    ScheduleBgCopyTilemapToVram(3);
+    LoadEmeraldBackground(3, 0, PALETTE_BG);
+    LoadEmeraldPagePalette(PALETTE_PAGE);
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
     SetGpuReg(REG_OFFSET_BLDCNT, 0);
     ShowBg(0);
     ShowBg(1);
-    ShowBg(2);
     ShowBg(3);
 }
 
-#define BG_TILE 0x42
-
-static bool8 LoadBerryTagGfx(void)
+static bool32 HasBerryAt(s32 offset)
 {
-    u16 i;
+    u32 position = gBagPosition.scrollPosition[POCKET_BERRIES] + gBagPosition.cursorPosition[POCKET_BERRIES] + offset;
 
-    switch (sBerryTag->gfxState)
+    return position < NUM_BERRIES && GetBagItemId(POCKET_BERRIES, position) != ITEM_NONE;
+}
+
+static void DrawBerryArrow(u32 y, bool32 up, bool32 visible)
+{
+    for (u32 i = 0; i < 4; i++)
+        FillWindowPixelRect(WIN_PAGE, visible ? PIXEL_FILL(MENU_COLOR_LABEL) : PIXEL_FILL(MENU_COLOR_PANEL), BERRY_X - i, up ? y + i : y + 3 - i, i * 2 + 1, 1);
+}
+
+static const u8 *GetBerrySizeString(const struct BerryInfo *berryInfo)
+{
+    u32 inches, fraction;
+
+    if (berryInfo->size == 0)
+        return COMPOUND_STRING("???");
+
+    inches = 1000 * berryInfo->size / 254;
+    if (inches % 10 > 4)
+        inches += 10;
+    fraction = (inches % 100) / 10;
+    inches /= 100;
+
+    ConvertIntToDecimalStringN(gStringVar1, inches, STR_CONV_MODE_LEFT_ALIGN, 2);
+    ConvertIntToDecimalStringN(gStringVar2, fraction, STR_CONV_MODE_LEFT_ALIGN, 2);
+    StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("{STR_VAR_1}.{STR_VAR_2}”"));
+    return gStringVar4;
+}
+
+static void DrawBerryPage(void)
+{
+    static const u8 *const sLabels[] =
     {
-    case 0:
-        ResetTempTileDataBuffers();
-        DecompressAndCopyTileDataToVram(2, gBerryCheck_Gfx, 0, 0, 0);
-        sBerryTag->gfxState++;
-        break;
-    case 1:
-        if (FreeTempTileDataBuffersIfPossible() != TRUE)
-        {
-            DecompressDataWithHeaderWram(gBerryTag_Gfx, sBerryTag->tilemapBuffers[0]);
-            sBerryTag->gfxState++;
-        }
-        break;
-    case 2:
-        DecompressDataWithHeaderWram(gBerryTag_Tilemap, sBerryTag->tilemapBuffers[2]);
-        sBerryTag->gfxState++;
-        break;
-    case 3:
-        // Palette of the bg tiles changes depending on the player's gender
-        if (gSaveBlock2Ptr->playerGender == MALE)
-        {
-            for (i = 0; i < ARRAY_COUNT(sBerryTag->tilemapBuffers[1]); i++)
-                sBerryTag->tilemapBuffers[1][i] = (4 << 12) | BG_TILE;
-        }
-        else
-        {
-            for (i = 0; i < ARRAY_COUNT(sBerryTag->tilemapBuffers[1]); i++)
-                sBerryTag->tilemapBuffers[1][i] = (5 << 12) | BG_TILE;
-        }
-        sBerryTag->gfxState++;
-        break;
-    case 4:
-        LoadPalette(gBerryCheck_Pal, BG_PLTT_ID(0), 6 * PLTT_SIZE_4BPP);
-        sBerryTag->gfxState++;
-        break;
-    case 5:
-        LoadCompressedSpriteSheet(&gBerryCheckCircleSpriteSheet);
-        sBerryTag->gfxState++;
-        break;
-    default:
-        LoadSpritePalette(&gBerryCheckCirclePaletteTable);
-        return TRUE; // done
+        COMPOUND_STRING("NAME"),
+        COMPOUND_STRING("{NO}"),
+        COMPOUND_STRING("SIZE"),
+        COMPOUND_STRING("FIRM"),
+    };
+
+    FillWindowPixelBuffer(WIN_PAGE, PIXEL_FILL(0));
+    DrawPagePanel(WIN_PAGE, 1, 18 - PAGE_TOP, 78, 81);
+    DrawPagePanel(WIN_PAGE, 81, 18 - PAGE_TOP, 158, 81);
+    DrawPagePanel(WIN_PAGE, 1, 101 - PAGE_TOP, 238, 20);
+    DrawPagePanel(WIN_PAGE, 1, DESCRIPTION_Y, 238, 36);
+
+    for (u32 i = 0; i < ARRAY_COUNT(sLabels); i++)
+    {
+        DrawPageLabel(WIN_PAGE, FONT_NARROW, sLabels[i], DATA_X, DATA_Y + i * DATA_ROW_HEIGHT, 39, TRUE);
+        if (i != 0)
+            FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_PALE), DATA_X - 1, DATA_Y + i * DATA_ROW_HEIGHT - 3, 150, 1);
     }
-
-    return FALSE;
+    DrawBerryData();
 }
 
-static void HandleInitWindows(void)
+static void PrintBerryValue(u32 row, const u8 *value)
 {
-    u16 i;
+    u32 y = DATA_Y + row * DATA_ROW_HEIGHT;
 
-    InitWindows(sWindowTemplates);
-    DeactivateAllTextPrinters();
-    LoadPalette(sFontPalette, BG_PLTT_ID(15), sizeof(sFontPalette));
-    for (i = 0; i < ARRAY_COUNT(sWindowTemplates) - 1; i++)
-        PutWindowTilemap(i);
-    ScheduleBgCopyTilemapToVram(0);
-    ScheduleBgCopyTilemapToVram(1);
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_PANEL), DATA_X + 46, y, 100, PAGE_LINE_HEIGHT);
+    PrintPageText(WIN_PAGE, FONT_NORMAL, value, DATA_X + 46, y);
 }
 
-static void PrintTextInBerryTagScreen(u8 windowId, const u8 *text, u8 x, u8 y, s32 speed, u8 colorStructId)
-{
-    AddTextPrinterParameterized4(windowId, FONT_NORMAL, x, y, 0, 0, sTextColors[colorStructId], speed, text);
-}
-
-static void AddBerryTagTextToBg0(void)
-{
-    memcpy(GetBgTilemapBuffer(0), sBerryTag->tilemapBuffers[2], sizeof(sBerryTag->tilemapBuffers[2]));
-    FillWindowPixelBuffer(WIN_BERRY_TAG, PIXEL_FILL(15));
-    PrintTextInBerryTagScreen(WIN_BERRY_TAG, sText_BerryTag, GetStringCenterAlignXOffset(FONT_NORMAL, sText_BerryTag, 0x40), 1, 0, 1);
-    PutWindowTilemap(WIN_BERRY_TAG);
-    ScheduleBgCopyTilemapToVram(0);
-}
-
-static void PrintAllBerryData(void)
-{
-    PrintBerryNumberAndName();
-    PrintBerrySize();
-    PrintBerryFirmness();
-    PrintBerryDescription1();
-    PrintBerryDescription2();
-}
-
-static void PrintBerryNumberAndName(void)
+// What changes from one Berry to another
+static void DrawBerryData(void)
 {
     const struct BerryInfo *berryInfo = GetBerryInfo(sBerryTag->berryId);
+    const u8 flavors[FLAVOR_COUNT] =
+    {
+        [FLAVOR_SPICY]  = berryInfo->spicy,
+        [FLAVOR_DRY]    = berryInfo->dry,
+        [FLAVOR_SWEET]  = berryInfo->sweet,
+        [FLAVOR_BITTER] = berryInfo->bitter,
+        [FLAVOR_SOUR]   = berryInfo->sour,
+    };
+
+    DrawBerryArrow(22 - PAGE_TOP, TRUE, HasBerryAt(-1));
+    DrawBerryArrow(91 - PAGE_TOP, FALSE, HasBerryAt(1));
+
+    PrintBerryValue(0, berryInfo->name);
     ConvertIntToDecimalStringN(gStringVar1, sBerryTag->berryId, STR_CONV_MODE_LEADING_ZEROS, 2);
-    StringCopy(gStringVar2, berryInfo->name);
-    StringExpandPlaceholders(gStringVar4, sText_NumberVar1Var2);
-    PrintTextInBerryTagScreen(WIN_BERRY_NAME, gStringVar4, 0, 1, 0, 0);
-}
+    PrintBerryValue(1, gStringVar1);
+    PrintBerryValue(2, GetBerrySizeString(berryInfo));
+    PrintBerryValue(3, sBerryFirmnessStrings[berryInfo->firmness]);
 
-static void PrintBerrySize(void)
-{
-    const struct BerryInfo *berryInfo = GetBerryInfo(sBerryTag->berryId);
-    AddTextPrinterParameterized(WIN_SIZE_FIRM, FONT_NORMAL, sText_SizeSlash, 0, 1, TEXT_SKIP_DRAW, NULL);
-    if (berryInfo->size != 0)
-    {
-        u32 inches, fraction;
+    for (u32 i = 0; i < FLAVOR_COUNT; i++)
+        DrawPageLabel(WIN_PAGE, FONT_NARROW, sFlavorNames[i], 6 + i * 46, 103 - PAGE_TOP, 44, flavors[i] != 0);
 
-        inches = 1000 * berryInfo->size / 254;
-        if (inches % 10 > 4)
-            inches += 10;
-        fraction = (inches % 100) / 10;
-        inches /= 100;
-
-        ConvertIntToDecimalStringN(gStringVar1, inches, STR_CONV_MODE_LEFT_ALIGN, 2);
-        ConvertIntToDecimalStringN(gStringVar2, fraction, STR_CONV_MODE_LEFT_ALIGN, 2);
-        StringExpandPlaceholders(gStringVar4, sText_Var1DotVar2);
-        AddTextPrinterParameterized(WIN_SIZE_FIRM, FONT_NORMAL, gStringVar4, 0x28, 1, 0, NULL);
-    }
-    else
-    {
-        AddTextPrinterParameterized(WIN_SIZE_FIRM, FONT_NORMAL, sText_ThreeMarks, 0x28, 1, 0, NULL);
-    }
-}
-
-static void PrintBerryFirmness(void)
-{
-    const struct BerryInfo *berryInfo = GetBerryInfo(sBerryTag->berryId);
-    AddTextPrinterParameterized(WIN_SIZE_FIRM, FONT_NORMAL, sText_FirmSlash, 0, 0x11, TEXT_SKIP_DRAW, NULL);
-    if (berryInfo->firmness != BERRY_FIRMNESS_UNKNOWN)
-        AddTextPrinterParameterized(WIN_SIZE_FIRM, FONT_NORMAL, sBerryFirmnessStrings[berryInfo->firmness], 0x28, 0x11, 0, NULL);
-    else
-        AddTextPrinterParameterized(WIN_SIZE_FIRM, FONT_NORMAL, sText_ThreeMarks, 0x28, 0x11, 0, NULL);
-}
-
-static void PrintBerryDescription1(void)
-{
-    const struct BerryInfo *berryInfo = GetBerryInfo(sBerryTag->berryId);
-    AddTextPrinterParameterized(WIN_DESC, FONT_NORMAL, berryInfo->description1, 0, 1, 0, NULL);
-}
-
-static void PrintBerryDescription2(void)
-{
-    const struct BerryInfo *berryInfo = GetBerryInfo(sBerryTag->berryId);
-    AddTextPrinterParameterized(WIN_DESC, FONT_NORMAL, berryInfo->description2, 0, 0x11, 0, NULL);
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_PANEL), 4, DESCRIPTION_Y + 2, 232, 31);
+    PrintPageText(WIN_PAGE, FONT_NORMAL, berryInfo->description1, 7, DESCRIPTION_Y + 1);
+    PrintPageText(WIN_PAGE, FONT_NORMAL, berryInfo->description2, 7, DESCRIPTION_Y + 1 + PAGE_LINE_HEIGHT);
 }
 
 static void CreateBerrySprite(void)
 {
     sBerryTag->currentSpriteBerryId = sBerryTag->berryId;
-    sBerryTag->berrySpriteId = CreateBerryTagSprite(sBerryTag->currentSpriteBerryId, 56, 64);
+    sBerryTag->berrySpriteId = CreateBerryTagSprite(sBerryTag->currentSpriteBerryId, BERRY_X, BERRY_Y);
 }
 
 static void DestroyBerrySprite(void)
 {
     DestroyBerryIconSprite(sBerryTag->berrySpriteId, sBerryTag->currentSpriteBerryId, TRUE);
-}
-
-static void CreateFlavorCircleSprites(void)
-{
-    sBerryTag->flavorCircleIds[FLAVOR_SPICY] = CreateBerryFlavorCircleSprite(64);
-    sBerryTag->flavorCircleIds[FLAVOR_DRY] = CreateBerryFlavorCircleSprite(104);
-    sBerryTag->flavorCircleIds[FLAVOR_SWEET] = CreateBerryFlavorCircleSprite(144);
-    sBerryTag->flavorCircleIds[FLAVOR_BITTER] = CreateBerryFlavorCircleSprite(184);
-    sBerryTag->flavorCircleIds[FLAVOR_SOUR] = CreateBerryFlavorCircleSprite(224);
-}
-
-static void SetFlavorCirclesVisiblity(void)
-{
-    const struct BerryInfo *berryInfo = GetBerryInfo(sBerryTag->berryId);
-
-    if (berryInfo->spicy)
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_SPICY]].invisible = FALSE;
-    else
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_SPICY]].invisible = TRUE;
-
-    if (berryInfo->dry)
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_DRY]].invisible = FALSE;
-    else
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_DRY]].invisible = TRUE;
-
-    if (berryInfo->sweet)
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_SWEET]].invisible = FALSE;
-    else
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_SWEET]].invisible = TRUE;
-
-    if (berryInfo->bitter)
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_BITTER]].invisible = FALSE;
-    else
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_BITTER]].invisible = TRUE;
-
-    if (berryInfo->sour)
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_SOUR]].invisible = FALSE;
-    else
-        gSprites[sBerryTag->flavorCircleIds[FLAVOR_SOUR]].invisible = TRUE;
-}
-
-static void DestroyFlavorCircleSprites(void)
-{
-    u16 i;
-
-    for (i = 0; i < FLAVOR_COUNT; i++)
-        DestroySprite(&gSprites[sBerryTag->flavorCircleIds[i]]);
 }
 
 static void PrepareToCloseBerryTagScreen(u8 taskId)
@@ -535,7 +359,6 @@ static void Task_CloseBerryTagScreen(u8 taskId)
     if (!gPaletteFade.active)
     {
         DestroyBerrySprite();
-        DestroyFlavorCircleSprites();
         Free(sBerryTag);
         FreeAllWindowBuffers();
         SetMainCallback2(CB2_ReturnToBagMenuPocket);
@@ -557,22 +380,19 @@ static void Task_HandleInput(u8 taskId)
     }
 }
 
-#define tBerryY data[0]
-#define tBgOp   data[1]
+#define tOffset    data[0]
+#define tDirection data[1]
+#define tRedrawn   data[2]
 
 static void TryChangeDisplayedBerry(u8 taskId, s8 toMove)
 {
     s16 *data = gTasks[taskId].data;
-    s16 currPocketPosition = gBagPosition.scrollPosition[POCKET_BERRIES] + gBagPosition.cursorPosition[POCKET_BERRIES];
-    u32 newPocketPosition = currPocketPosition + toMove;
-    if (newPocketPosition < NUM_BERRIES && GetBagItemId(POCKET_BERRIES, newPocketPosition) != ITEM_NONE)
-    {
-        if (toMove < 0)
-            tBgOp = BG_COORD_SUB;
-        else
-            tBgOp = BG_COORD_ADD;
 
-        tBerryY = 0;
+    if (HasBerryAt(toMove))
+    {
+        tOffset = 0;
+        tDirection = toMove;
+        tRedrawn = FALSE;
         PlaySE(SE_SELECT);
         HandleBagCursorPositionChange(toMove);
         gTasks[taskId].func = Task_DisplayAnotherBerry;
@@ -601,103 +421,36 @@ static void HandleBagCursorPositionChange(s8 toMove)
     sBerryTag->berryId = ItemIdToBerryType(GetBagItemId(POCKET_BERRIES, *scrollPos + *cursorPos));
 }
 
-#define DISPLAY_SPEED 16
+#define DISPLAY_SPEED 24
+#define PAGE_HEIGHT   (DISPLAY_HEIGHT - PAGE_TOP) // hides the whole page, a multiple of the speed
 
+// Slides the page out of the screen, draws the other Berry on it and slides it in from the other side
 static void Task_DisplayAnotherBerry(u8 taskId)
 {
-    u16 i;
-    s16 y;
     s16 *data = gTasks[taskId].data;
-    tBerryY += DISPLAY_SPEED;
-    tBerryY &= 0xFF;
 
-    if (tBgOp == BG_COORD_ADD)
+    if (IsDma3ManagerBusyWithBgCopy())
+        return;
+
+    // Sprites are drawn one frame later than the background, which moves here to where the Berry is now
+    ChangeBgY(1, tOffset * 256, BG_COORD_SET);
+    if (tRedrawn && tOffset == 0)
     {
-        switch (tBerryY)
-        {
-        case 3 * DISPLAY_SPEED:
-            FillWindowPixelBuffer(WIN_BERRY_NAME, PIXEL_FILL(0));
-            break;
-        case 4 * DISPLAY_SPEED:
-            PrintBerryNumberAndName();
-            break;
-        case 5 * DISPLAY_SPEED:
-            DestroyBerrySprite();
-            CreateBerrySprite();
-            break;
-        case 6 * DISPLAY_SPEED:
-            FillWindowPixelBuffer(WIN_SIZE_FIRM, PIXEL_FILL(0));
-            break;
-        case 7 * DISPLAY_SPEED:
-            PrintBerrySize();
-            break;
-        case 8 * DISPLAY_SPEED:
-            PrintBerryFirmness();
-            break;
-        case 9 * DISPLAY_SPEED:
-            SetFlavorCirclesVisiblity();
-            break;
-        case 10 * DISPLAY_SPEED:
-            FillWindowPixelBuffer(WIN_DESC, PIXEL_FILL(0));
-            break;
-        case 11 * DISPLAY_SPEED:
-            PrintBerryDescription1();
-            break;
-        case 12 * DISPLAY_SPEED:
-            PrintBerryDescription2();
-            break;
-        }
-    }
-    else // BG_COORD_SUB
-    {
-        switch (tBerryY)
-        {
-        case 3 * DISPLAY_SPEED:
-            FillWindowPixelBuffer(WIN_DESC, PIXEL_FILL(0));
-            break;
-        case 4 * DISPLAY_SPEED:
-            PrintBerryDescription2();
-            break;
-        case 5 * DISPLAY_SPEED:
-            PrintBerryDescription1();
-            break;
-        case 6 * DISPLAY_SPEED:
-            SetFlavorCirclesVisiblity();
-            break;
-        case 7 * DISPLAY_SPEED:
-            FillWindowPixelBuffer(WIN_SIZE_FIRM, PIXEL_FILL(0));
-            break;
-        case 8 * DISPLAY_SPEED:
-            PrintBerryFirmness();
-            break;
-        case 9 * DISPLAY_SPEED:
-            PrintBerrySize();
-            break;
-        case 10 * DISPLAY_SPEED:
-            DestroyBerrySprite();
-            CreateBerrySprite();
-            break;
-        case 11 * DISPLAY_SPEED:
-            FillWindowPixelBuffer(WIN_BERRY_NAME, PIXEL_FILL(0));
-            break;
-        case 12 * DISPLAY_SPEED:
-            PrintBerryNumberAndName();
-            break;
-        }
-    }
-
-    if (tBgOp == BG_COORD_ADD)
-        y = -tBerryY;
-    else
-        y = tBerryY;
-
-    gSprites[sBerryTag->berrySpriteId].y2 = y;
-    for (i = 0; i < FLAVOR_COUNT; i++)
-        gSprites[sBerryTag->flavorCircleIds[i]].y2 = y;
-
-    ChangeBgY(1, 0x1000, tBgOp);
-    ChangeBgY(2, 0x1000, tBgOp);
-
-    if (tBerryY == 0)
         gTasks[taskId].func = Task_HandleInput;
+        return;
+    }
+
+    tOffset += tDirection * DISPLAY_SPEED;
+    if (!tRedrawn && abs(tOffset) > PAGE_HEIGHT)
+    {
+        tRedrawn = TRUE;
+        tOffset = -tDirection * PAGE_HEIGHT;
+        DestroyBerrySprite();
+        CreateBerrySprite();
+        DrawBerryData();
+        CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
+    }
+
+    gSprites[sBerryTag->berrySpriteId].y2 = -tOffset;
+    gSprites[sBerryTag->berrySpriteId].invisible = (tOffset > BERRY_Y + 32); // above the screen it would wrap around
 }

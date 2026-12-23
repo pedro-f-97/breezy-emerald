@@ -1,27 +1,17 @@
 #include "global.h"
 #include "option_menu.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "gpu_regs.h"
-#include "international_string_util.h"
 #include "main.h"
 #include "menu.h"
 #include "palette.h"
 #include "scanline_effect.h"
 #include "sprite.h"
-#include "strings.h"
 #include "task.h"
 #include "text.h"
-#include "text_window.h"
 #include "window.h"
-#include "gba/m4a_internal.h"
 #include "constants/rgb.h"
-
-#define tMenuSelection data[0]
-#define tTextSpeed data[1]
-#define tBattleSceneOff data[2]
-#define tFieldMovesAsk data[3] // Breezy Emerald: replaces tBattleStyle
-#define tAutoRun data[4]
-#define tButtonMode data[5]
 
 enum
 {
@@ -36,111 +26,96 @@ enum
 
 enum
 {
-    WIN_HEADER,
-    WIN_OPTIONS
+    WIN_BAR,
+    WIN_PAGE
 };
 
-#define YPOS_TEXTSPEED    (MENUITEM_TEXTSPEED * 16)
-#define YPOS_BATTLESCENE  (MENUITEM_BATTLESCENE * 16)
-#define YPOS_FIELDMOVES   (MENUITEM_FIELDMOVES * 16)
-#define YPOS_AUTORUN      (MENUITEM_AUTORUN * 16)
-#define YPOS_BUTTONMODE   (MENUITEM_BUTTONMODE * 16)
+#define tMenuSelection data[0]
+#define tChoices       (&data[1]) // the choice of each option, in the order of the menu
+
+#define MAX_CHOICES        3
+#define PALETTE_PAGE       15
+#define PALETTE_BG         2
+#define OPTIONS_Y          (21 - PAGE_TOP)
+#define CHOICES_X          102
+#define CHOICES_WIDTH      132
+#define DESCRIPTION_Y      (123 - PAGE_TOP)
 
 static void Task_OptionMenuFadeIn(u8 taskId);
 static void Task_OptionMenuProcessInput(u8 taskId);
 static void Task_OptionMenuSave(u8 taskId);
 static void Task_OptionMenuFadeOut(u8 taskId);
-static void HighlightOptionMenuItem(u8 selection);
-static u8 TextSpeed_ProcessInput(u8 selection);
-static void TextSpeed_DrawChoices(u8 selection);
-static u8 BattleScene_ProcessInput(u8 selection);
-static void BattleScene_DrawChoices(u8 selection);
-static u8 FieldMoves_ProcessInput(u8 selection);
-static void FieldMoves_DrawChoices(u8 selection);
-static u8 AutoRun_ProcessInput(u8 selection);
-static void AutoRun_DrawChoices(u8 selection);
-static u8 ButtonMode_ProcessInput(u8 selection);
-static void ButtonMode_DrawChoices(u8 selection);
-static void DrawHeaderText(void);
-static void DrawOptionMenuTexts(void);
-static void DrawBgWindowFrames(void);
+static void DrawOption(u32 item, u32 choice, bool32 selected);
+static void DrawDescription(u32 item);
 
-EWRAM_DATA static bool8 sArrowPressed = FALSE;
-
-static const u8 gText_Option[]             = _("OPTION");
-// Breezy Emerald: the text speed option only offers FAST and INSTANT (SLOW and MID removed)
-static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}FAST");
-static const u8 gText_TextSpeedInstant[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}INSTANT");
-static const u8 gText_BattleSceneOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ON");
-static const u8 gText_BattleSceneOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}OFF");
-static const u8 gText_FieldMovesAuto[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}AUTO");
-static const u8 gText_FieldMovesAsk[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ASK");
-static const u8 gText_AutoRunOff[]         = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}OFF");
-static const u8 gText_AutoRunOn[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ON");
-static const u8 gText_ButtonTypeNormal[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}NORMAL");
-static const u8 gText_ButtonTypeLR[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}LR");
-static const u8 gText_ButtonTypeLEqualsA[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A");
-
-static const u16 sOptionMenuText_Pal[] = INCGFX_U16("graphics/interface/option_menu_text.pal", ".gbapal");
-// note: this is only used in the Japanese release
-static const u8 sEqualSignGfx[] = INCGFX_U8("graphics/interface/option_menu_equals_sign.png", ".4bpp");
-
-static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
+struct Option
 {
-    [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("TEXT SPEED"),
-    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("BATTLE SCENE"),
-    [MENUITEM_FIELDMOVES]  = COMPOUND_STRING("FIELD MOVES"),
-    [MENUITEM_AUTORUN]     = COMPOUND_STRING("AUTO-RUN"),
-    [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("BUTTON MODE"),
-    [MENUITEM_CANCEL]      = COMPOUND_STRING("CANCEL"),
+    const u8 *name;
+    const u8 *description;
+    const u8 *choices[MAX_CHOICES];
+};
+
+static const struct Option sOptions[MENUITEM_COUNT] =
+{
+    [MENUITEM_TEXTSPEED] =
+    {
+        .name = COMPOUND_STRING("TEXT SPEED"),
+        .description = COMPOUND_STRING("How fast the text of messages appears."),
+        .choices = {COMPOUND_STRING("FAST"), COMPOUND_STRING("INSTANT")}, // Breezy Emerald: SLOW and MID removed
+    },
+    [MENUITEM_BATTLESCENE] =
+    {
+        .name = COMPOUND_STRING("BATTLE SCENE"),
+        .description = COMPOUND_STRING("Show or skip the animations of moves\nin battle."),
+        .choices = {COMPOUND_STRING("ON"), COMPOUND_STRING("OFF")},
+    },
+    [MENUITEM_FIELDMOVES] =
+    {
+        .name = COMPOUND_STRING("FIELD MOVES"),
+        .description = COMPOUND_STRING("Use HM moves at once, or ask first.\nDive always asks."),
+        .choices = {COMPOUND_STRING("AUTO"), COMPOUND_STRING("ASK")},
+    },
+    [MENUITEM_AUTORUN] =
+    {
+        .name = COMPOUND_STRING("AUTO-RUN"),
+        .description = COMPOUND_STRING("Run without holding the B Button.\nHold it to walk."),
+        .choices = {COMPOUND_STRING("OFF"), COMPOUND_STRING("ON")},
+    },
+    [MENUITEM_BUTTONMODE] =
+    {
+        .name = COMPOUND_STRING("BUTTON MODE"),
+        .description = COMPOUND_STRING("LR: L and R also change pages.\nL=A: L also works as the A Button."),
+        .choices = {COMPOUND_STRING("NORMAL"), COMPOUND_STRING("LR"), COMPOUND_STRING("L=A")},
+    },
+    [MENUITEM_CANCEL] =
+    {
+        .name = COMPOUND_STRING("CANCEL"),
+        .description = COMPOUND_STRING("Save the options and go back."),
+    },
 };
 
 static const struct WindowTemplate sOptionMenuWinTemplates[] =
 {
-    [WIN_HEADER] = {
-        .bg = 1,
-        .tilemapLeft = 2,
-        .tilemapTop = 1,
-        .width = 26,
-        .height = 2,
-        .paletteNum = 1,
-        .baseBlock = 2
-    },
-    [WIN_OPTIONS] = {
-        .bg = 0,
-        .tilemapLeft = 2,
-        .tilemapTop = 5,
-        .width = 26,
-        .height = 14,
-        .paletteNum = 1,
-        .baseBlock = 0x36
-    },
+    [WIN_BAR] = PAGE_BAR_WINDOW(0, PALETTE_PAGE),
+    [WIN_PAGE] = PAGE_WINDOW(0, PALETTE_PAGE),
     DUMMY_WIN_TEMPLATE
 };
 
 static const struct BgTemplate sOptionMenuBgTemplates[] =
 {
     {
-        .bg = 1,
-        .charBaseIndex = 1,
-        .mapBaseIndex = 30,
-        .screenSize = 0,
-        .paletteMode = 0,
+        .bg = 0,
+        .charBaseIndex = 0,
+        .mapBaseIndex = 31,
         .priority = 0,
-        .baseTile = 0
     },
     {
-        .bg = 0,
-        .charBaseIndex = 1,
-        .mapBaseIndex = 31,
-        .screenSize = 0,
-        .paletteMode = 0,
-        .priority = 1,
-        .baseTile = 0
+        .bg = 3,
+        .charBaseIndex = 2,
+        .mapBaseIndex = 30,
+        .priority = 3,
     }
 };
-
-static const u16 sOptionMenuBg_Pal[] = {RGB(17, 18, 31)};
 
 static void MainCB2(void)
 {
@@ -175,24 +150,12 @@ void CB2_InitOptionMenu(void)
         InitBgsFromTemplates(0, sOptionMenuBgTemplates, ARRAY_COUNT(sOptionMenuBgTemplates));
         ChangeBgX(0, 0, BG_COORD_SET);
         ChangeBgY(0, 0, BG_COORD_SET);
-        ChangeBgX(1, 0, BG_COORD_SET);
-        ChangeBgY(1, 0, BG_COORD_SET);
-        ChangeBgX(2, 0, BG_COORD_SET);
-        ChangeBgY(2, 0, BG_COORD_SET);
         ChangeBgX(3, 0, BG_COORD_SET);
         ChangeBgY(3, 0, BG_COORD_SET);
         InitWindows(sOptionMenuWinTemplates);
         DeactivateAllTextPrinters();
-        SetGpuReg(REG_OFFSET_WIN0H, 0);
-        SetGpuReg(REG_OFFSET_WIN0V, 0);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_CLR);
-        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG0 | BLDCNT_EFFECT_DARKEN);
-        SetGpuReg(REG_OFFSET_BLDALPHA, 0);
-        SetGpuReg(REG_OFFSET_BLDY, 4);
-        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
-        ShowBg(0);
-        ShowBg(1);
+        SetGpuReg(REG_OFFSET_BLDCNT, 0);
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
         gMain.state++;
         break;
     case 2:
@@ -203,60 +166,42 @@ void CB2_InitOptionMenu(void)
         gMain.state++;
         break;
     case 3:
-        LoadBgTiles(1, GetWindowFrameTilesPal()->tiles, 0x120, 0x1A2);
+        LoadEmeraldBackground(3, 0, PALETTE_BG);
+        LoadEmeraldPagePalette(PALETTE_PAGE);
         gMain.state++;
         break;
     case 4:
-        LoadPalette(sOptionMenuBg_Pal, BG_PLTT_ID(0), sizeof(sOptionMenuBg_Pal));
-        LoadPalette(GetWindowFrameTilesPal()->pal, BG_PLTT_ID(7), PLTT_SIZE_4BPP);
+        DrawPageBar(WIN_BAR, COMPOUND_STRING("OPTION"));
+        FillWindowPixelBuffer(WIN_PAGE, PIXEL_FILL(0));
+        DrawPagePanel(WIN_PAGE, 1, 18 - PAGE_TOP, 238, 103);
+        DrawPagePanel(WIN_PAGE, 1, DESCRIPTION_Y, 238, 36);
         gMain.state++;
         break;
     case 5:
-        LoadPalette(sOptionMenuText_Pal, BG_PLTT_ID(1), sizeof(sOptionMenuText_Pal));
-        gMain.state++;
-        break;
-    case 6:
-        PutWindowTilemap(WIN_HEADER);
-        DrawHeaderText();
-        gMain.state++;
-        break;
-    case 7:
-        gMain.state++;
-        break;
-    case 8:
-        PutWindowTilemap(WIN_OPTIONS);
-        DrawOptionMenuTexts();
-        gMain.state++;
-        [[fallthrough]];
-    case 9:
-        DrawBgWindowFrames();
-        gMain.state++;
-        break;
-    case 10:
     {
-        u8 taskId = CreateTask(Task_OptionMenuFadeIn, 0);
+        s16 *data = gTasks[CreateTask(Task_OptionMenuFadeIn, 0)].data;
 
-        gTasks[taskId].tMenuSelection = 0;
-        gTasks[taskId].tTextSpeed = gSaveBlock2Ptr->optionsTextSpeed;
-        if (gTasks[taskId].tTextSpeed != OPTIONS_TEXT_SPEED_INSTANT) // Breezy Emerald: SLOW and MID are shown and saved as FAST
-            gTasks[taskId].tTextSpeed = OPTIONS_TEXT_SPEED_FAST;
-        gTasks[taskId].tBattleSceneOff = gSaveBlock2Ptr->optionsBattleSceneOff;
-        gTasks[taskId].tFieldMovesAsk = gSaveBlock2Ptr->optionsFieldMovesAsk;
-        gTasks[taskId].tAutoRun = gSaveBlock2Ptr->optionsAutoRun;
-        gTasks[taskId].tButtonMode = gSaveBlock2Ptr->optionsButtonMode;
+        tMenuSelection = 0;
+        tChoices[MENUITEM_TEXTSPEED] = (gSaveBlock2Ptr->optionsTextSpeed == OPTIONS_TEXT_SPEED_INSTANT); // Breezy Emerald: SLOW and MID are shown and saved as FAST
+        tChoices[MENUITEM_BATTLESCENE] = gSaveBlock2Ptr->optionsBattleSceneOff;
+        tChoices[MENUITEM_FIELDMOVES] = gSaveBlock2Ptr->optionsFieldMovesAsk;
+        tChoices[MENUITEM_AUTORUN] = gSaveBlock2Ptr->optionsAutoRun;
+        tChoices[MENUITEM_BUTTONMODE] = gSaveBlock2Ptr->optionsButtonMode;
 
-        TextSpeed_DrawChoices(gTasks[taskId].tTextSpeed);
-        BattleScene_DrawChoices(gTasks[taskId].tBattleSceneOff);
-        FieldMoves_DrawChoices(gTasks[taskId].tFieldMovesAsk);
-        AutoRun_DrawChoices(gTasks[taskId].tAutoRun);
-        ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
-        HighlightOptionMenuItem(gTasks[taskId].tMenuSelection);
+        for (u32 i = 0; i < MENUITEM_COUNT; i++)
+            DrawOption(i, tChoices[i], i == tMenuSelection);
+        DrawDescription(tMenuSelection);
 
-        CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
+        PutWindowTilemap(WIN_BAR);
+        PutWindowTilemap(WIN_PAGE);
+        CopyWindowToVram(WIN_BAR, COPYWIN_GFX);
+        CopyWindowToVram(WIN_PAGE, COPYWIN_FULL);
+        ShowBg(0);
+        ShowBg(3);
         gMain.state++;
         break;
     }
-    case 11:
+    case 6:
         BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
         SetVBlankCallback(VBlankCB);
         SetMainCallback2(MainCB2);
@@ -270,93 +215,50 @@ static void Task_OptionMenuFadeIn(u8 taskId)
         gTasks[taskId].func = Task_OptionMenuProcessInput;
 }
 
+static u32 CountChoices(u32 item)
+{
+    u32 count = 0;
+
+    while (count < MAX_CHOICES && sOptions[item].choices[count] != NULL)
+        count++;
+    return count;
+}
+
 static void Task_OptionMenuProcessInput(u8 taskId)
 {
-    if (JOY_NEW(A_BUTTON))
-    {
-        if (gTasks[taskId].tMenuSelection == MENUITEM_CANCEL)
-            gTasks[taskId].func = Task_OptionMenuSave;
-    }
-    else if (JOY_NEW(B_BUTTON))
+    s16 *data = gTasks[taskId].data;
+    u32 previous = tMenuSelection;
+    u32 numChoices = CountChoices(previous);
+
+    if (JOY_NEW(B_BUTTON) || (JOY_NEW(A_BUTTON) && previous == MENUITEM_CANCEL))
     {
         gTasks[taskId].func = Task_OptionMenuSave;
     }
-    else if (JOY_NEW(DPAD_UP))
+    else if (JOY_NEW(DPAD_UP | DPAD_DOWN))
     {
-        if (gTasks[taskId].tMenuSelection > 0)
-            gTasks[taskId].tMenuSelection--;
-        else
-            gTasks[taskId].tMenuSelection = MENUITEM_CANCEL;
-        HighlightOptionMenuItem(gTasks[taskId].tMenuSelection);
+        tMenuSelection = (previous + (JOY_NEW(DPAD_UP) ? MENUITEM_COUNT - 1 : 1)) % MENUITEM_COUNT;
+        DrawOption(previous, tChoices[previous], FALSE);
+        DrawOption(tMenuSelection, tChoices[tMenuSelection], TRUE);
+        DrawDescription(tMenuSelection);
+        CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
     }
-    else if (JOY_NEW(DPAD_DOWN))
+    else if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT) && numChoices != 0)
     {
-        if (gTasks[taskId].tMenuSelection < MENUITEM_CANCEL)
-            gTasks[taskId].tMenuSelection++;
-        else
-            gTasks[taskId].tMenuSelection = 0;
-        HighlightOptionMenuItem(gTasks[taskId].tMenuSelection);
-    }
-    else
-    {
-        u8 previousOption;
-
-        switch (gTasks[taskId].tMenuSelection)
-        {
-        case MENUITEM_TEXTSPEED:
-            previousOption = gTasks[taskId].tTextSpeed;
-            gTasks[taskId].tTextSpeed = TextSpeed_ProcessInput(gTasks[taskId].tTextSpeed);
-
-            if (previousOption != gTasks[taskId].tTextSpeed)
-                TextSpeed_DrawChoices(gTasks[taskId].tTextSpeed);
-            break;
-        case MENUITEM_BATTLESCENE:
-            previousOption = gTasks[taskId].tBattleSceneOff;
-            gTasks[taskId].tBattleSceneOff = BattleScene_ProcessInput(gTasks[taskId].tBattleSceneOff);
-
-            if (previousOption != gTasks[taskId].tBattleSceneOff)
-                BattleScene_DrawChoices(gTasks[taskId].tBattleSceneOff);
-            break;
-        case MENUITEM_FIELDMOVES:
-            previousOption = gTasks[taskId].tFieldMovesAsk;
-            gTasks[taskId].tFieldMovesAsk = FieldMoves_ProcessInput(gTasks[taskId].tFieldMovesAsk);
-
-            if (previousOption != gTasks[taskId].tFieldMovesAsk)
-                FieldMoves_DrawChoices(gTasks[taskId].tFieldMovesAsk);
-            break;
-        case MENUITEM_AUTORUN:
-            previousOption = gTasks[taskId].tAutoRun;
-            gTasks[taskId].tAutoRun = AutoRun_ProcessInput(gTasks[taskId].tAutoRun);
-
-            if (previousOption != gTasks[taskId].tAutoRun)
-                AutoRun_DrawChoices(gTasks[taskId].tAutoRun);
-            break;
-        case MENUITEM_BUTTONMODE:
-            previousOption = gTasks[taskId].tButtonMode;
-            gTasks[taskId].tButtonMode = ButtonMode_ProcessInput(gTasks[taskId].tButtonMode);
-
-            if (previousOption != gTasks[taskId].tButtonMode)
-                ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
-            break;
-        default:
-            return;
-        }
-
-        if (sArrowPressed)
-        {
-            sArrowPressed = FALSE;
-            CopyWindowToVram(WIN_OPTIONS, COPYWIN_GFX);
-        }
+        tChoices[previous] = (tChoices[previous] + (JOY_NEW(DPAD_LEFT) ? numChoices - 1 : 1)) % numChoices;
+        DrawOption(previous, tChoices[previous], TRUE);
+        CopyWindowToVram(WIN_PAGE, COPYWIN_GFX);
     }
 }
 
 static void Task_OptionMenuSave(u8 taskId)
 {
-    gSaveBlock2Ptr->optionsTextSpeed = gTasks[taskId].tTextSpeed;
-    gSaveBlock2Ptr->optionsBattleSceneOff = gTasks[taskId].tBattleSceneOff;
-    gSaveBlock2Ptr->optionsFieldMovesAsk = gTasks[taskId].tFieldMovesAsk;
-    gSaveBlock2Ptr->optionsAutoRun = gTasks[taskId].tAutoRun;
-    gSaveBlock2Ptr->optionsButtonMode = gTasks[taskId].tButtonMode;
+    s16 *data = gTasks[taskId].data;
+
+    gSaveBlock2Ptr->optionsTextSpeed = tChoices[MENUITEM_TEXTSPEED] ? OPTIONS_TEXT_SPEED_INSTANT : OPTIONS_TEXT_SPEED_FAST;
+    gSaveBlock2Ptr->optionsBattleSceneOff = tChoices[MENUITEM_BATTLESCENE];
+    gSaveBlock2Ptr->optionsFieldMovesAsk = tChoices[MENUITEM_FIELDMOVES];
+    gSaveBlock2Ptr->optionsAutoRun = tChoices[MENUITEM_AUTORUN];
+    gSaveBlock2Ptr->optionsButtonMode = tChoices[MENUITEM_BUTTONMODE];
 
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
     gTasks[taskId].func = Task_OptionMenuFadeOut;
@@ -372,212 +274,35 @@ static void Task_OptionMenuFadeOut(u8 taskId)
     }
 }
 
-static void HighlightOptionMenuItem(u8 index)
+static void DrawOption(u32 item, u32 choice, bool32 selected)
 {
-    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(16, DISPLAY_WIDTH - 16));
-    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(index * 16 + 40, index * 16 + 56));
-}
+    u32 y = OPTIONS_Y + item * PAGE_LINE_HEIGHT;
+    u32 numChoices = CountChoices(item);
 
-static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style)
-{
-    u8 dst[16];
-    u16 i;
-
-    for (i = 0; *text != EOS && i < ARRAY_COUNT(dst) - 1; i++)
-        dst[i] = *(text++);
-
-    if (style != 0)
+    FillWindowPixelRect(WIN_PAGE, selected ? PIXEL_FILL(MENU_COLOR_SELECTED) : PIXEL_FILL(MENU_COLOR_PANEL), 4, y, 232, PAGE_LINE_HEIGHT);
+    if (selected)
     {
-        dst[2] = TEXT_COLOR_RED;
-        dst[5] = TEXT_COLOR_LIGHT_RED;
+        for (u32 i = 0; i < 5; i++)
+            FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_TEXT), 7 + i, y + 3 + i, 1, 9 - i * 2);
     }
+    PrintPageText(WIN_PAGE, FONT_NORMAL, sOptions[item].name, 15, y);
 
-    dst[i] = EOS;
-    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, dst, x, y + 1, TEXT_SKIP_DRAW, NULL);
-}
-
-static u8 TextSpeed_ProcessInput(u8 selection)
-{
-    // Breezy Emerald: toggles between FAST and INSTANT
-    if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
+    for (u32 i = 0; i < numChoices; i++)
     {
-        if (selection == OPTIONS_TEXT_SPEED_INSTANT)
-            selection = OPTIONS_TEXT_SPEED_FAST;
+        const u8 *text = sOptions[item].choices[i];
+        u32 width = CHOICES_WIDTH / numChoices;
+        u32 x = CHOICES_X + i * width;
+
+        if (i == choice)
+            DrawPageLabel(WIN_PAGE, FONT_NORMAL, text, x, y, width - 2, TRUE);
         else
-            selection = OPTIONS_TEXT_SPEED_INSTANT;
-
-        sArrowPressed = TRUE;
+            PrintInactivePageText(WIN_PAGE, FONT_NORMAL, text, x + (width - 1 - GetStringWidth(FONT_NORMAL, text, 0)) / 2, y,
+                                  selected ? MENU_COLOR_INACTIVE_SHADOW : MENU_COLOR_PALE);
     }
-    return selection;
 }
 
-static void TextSpeed_DrawChoices(u8 selection)
+static void DrawDescription(u32 item)
 {
-    bool8 instant = (selection == OPTIONS_TEXT_SPEED_INSTANT);
-
-    // Breezy Emerald: FAST on the left, INSTANT on the right
-    DrawOptionMenuChoice(gText_TextSpeedFast, 104, YPOS_TEXTSPEED, !instant);
-    DrawOptionMenuChoice(gText_TextSpeedInstant, GetStringRightAlignXOffset(FONT_NORMAL, gText_TextSpeedInstant, 198), YPOS_TEXTSPEED, instant);
-}
-
-static u8 BattleScene_ProcessInput(u8 selection)
-{
-    if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
-    {
-        selection ^= 1;
-        sArrowPressed = TRUE;
-    }
-
-    return selection;
-}
-
-static void BattleScene_DrawChoices(u8 selection)
-{
-    u8 styles[2];
-
-    styles[0] = 0;
-    styles[1] = 0;
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(gText_BattleSceneOn, 104, YPOS_BATTLESCENE, styles[0]);
-    DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(FONT_NORMAL, gText_BattleSceneOff, 198), YPOS_BATTLESCENE, styles[1]);
-}
-
-// Breezy Emerald: FIELD MOVES option (AUTO/ASK) in place of BATTLE STYLE
-static u8 FieldMoves_ProcessInput(u8 selection)
-{
-    if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
-    {
-        selection ^= 1;
-        sArrowPressed = TRUE;
-    }
-
-    return selection;
-}
-
-static void FieldMoves_DrawChoices(u8 selection)
-{
-    DrawOptionMenuChoice(gText_FieldMovesAuto, 104, YPOS_FIELDMOVES, selection == FALSE);
-    DrawOptionMenuChoice(gText_FieldMovesAsk, GetStringRightAlignXOffset(FONT_NORMAL, gText_FieldMovesAsk, 198), YPOS_FIELDMOVES, selection == TRUE);
-}
-
-static u8 AutoRun_ProcessInput(u8 selection)
-{
-    if (JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
-    {
-        selection ^= 1;
-        sArrowPressed = TRUE;
-    }
-
-    return selection;
-}
-
-static void AutoRun_DrawChoices(u8 selection)
-{
-    u8 styles[2];
-
-    styles[0] = 0;
-    styles[1] = 0;
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(gText_AutoRunOff, 104, YPOS_AUTORUN, styles[0]);
-    DrawOptionMenuChoice(gText_AutoRunOn, GetStringRightAlignXOffset(FONT_NORMAL, gText_AutoRunOn, 198), YPOS_AUTORUN, styles[1]);
-}
-
-static u8 ButtonMode_ProcessInput(u8 selection)
-{
-    if (JOY_NEW(DPAD_RIGHT))
-    {
-        if (selection <= 1)
-            selection++;
-        else
-            selection = 0;
-
-        sArrowPressed = TRUE;
-    }
-    if (JOY_NEW(DPAD_LEFT))
-    {
-        if (selection != 0)
-            selection--;
-        else
-            selection = 2;
-
-        sArrowPressed = TRUE;
-    }
-    return selection;
-}
-
-static void ButtonMode_DrawChoices(u8 selection)
-{
-    s32 widthNormal, widthLR, widthLA, xLR;
-    u8 styles[3];
-
-    styles[0] = 0;
-    styles[1] = 0;
-    styles[2] = 0;
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(gText_ButtonTypeNormal, 104, YPOS_BUTTONMODE, styles[0]);
-
-    widthNormal = GetStringWidth(FONT_NORMAL, gText_ButtonTypeNormal, 0);
-    widthLR = GetStringWidth(FONT_NORMAL, gText_ButtonTypeLR, 0);
-    widthLA = GetStringWidth(FONT_NORMAL, gText_ButtonTypeLEqualsA, 0);
-
-    widthLR -= 94;
-    xLR = (widthNormal - widthLR - widthLA) / 2 + 104;
-    DrawOptionMenuChoice(gText_ButtonTypeLR, xLR, YPOS_BUTTONMODE, styles[1]);
-
-    DrawOptionMenuChoice(gText_ButtonTypeLEqualsA, GetStringRightAlignXOffset(FONT_NORMAL, gText_ButtonTypeLEqualsA, 198), YPOS_BUTTONMODE, styles[2]);
-}
-
-static void DrawHeaderText(void)
-{
-    FillWindowPixelBuffer(WIN_HEADER, PIXEL_FILL(1));
-    AddTextPrinterParameterized(WIN_HEADER, FONT_NORMAL, gText_Option, 8, 1, TEXT_SKIP_DRAW, NULL);
-    CopyWindowToVram(WIN_HEADER, COPYWIN_FULL);
-}
-
-static void DrawOptionMenuTexts(void)
-{
-    u8 i;
-
-    FillWindowPixelBuffer(WIN_OPTIONS, PIXEL_FILL(1));
-    for (i = 0; i < MENUITEM_COUNT; i++)
-        AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, sOptionMenuItemsNames[i], 8, (i * 16) + 1, TEXT_SKIP_DRAW, NULL);
-    CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
-}
-
-#define TILE_TOP_CORNER_L 0x1A2
-#define TILE_TOP_EDGE     0x1A3
-#define TILE_TOP_CORNER_R 0x1A4
-#define TILE_LEFT_EDGE    0x1A5
-#define TILE_RIGHT_EDGE   0x1A7
-#define TILE_BOT_CORNER_L 0x1A8
-#define TILE_BOT_EDGE     0x1A9
-#define TILE_BOT_CORNER_R 0x1AA
-
-static void DrawBgWindowFrames(void)
-{
-    //                     bg, tile,              x, y, width, height, palNum
-    // Draw title window frame
-    FillBgTilemapBufferRect(1, TILE_TOP_CORNER_L,  1,  0,  1,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_TOP_EDGE,      2,  0, 27,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_TOP_CORNER_R, 28,  0,  1,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_LEFT_EDGE,     1,  1,  1,  2,  7);
-    FillBgTilemapBufferRect(1, TILE_RIGHT_EDGE,   28,  1,  1,  2,  7);
-    FillBgTilemapBufferRect(1, TILE_BOT_CORNER_L,  1,  3,  1,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_BOT_EDGE,      2,  3, 27,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_BOT_CORNER_R, 28,  3,  1,  1,  7);
-
-    // Draw options list window frame
-    FillBgTilemapBufferRect(1, TILE_TOP_CORNER_L,  1,  4,  1,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_TOP_EDGE,      2,  4, 26,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_TOP_CORNER_R, 28,  4,  1,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_LEFT_EDGE,     1,  5,  1, 18,  7);
-    FillBgTilemapBufferRect(1, TILE_RIGHT_EDGE,   28,  5,  1, 18,  7);
-    FillBgTilemapBufferRect(1, TILE_BOT_CORNER_L,  1, 19,  1,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_BOT_EDGE,      2, 19, 26,  1,  7);
-    FillBgTilemapBufferRect(1, TILE_BOT_CORNER_R, 28, 19,  1,  1,  7);
-
-    CopyBgTilemapBufferToVram(1);
+    FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_PANEL), 4, DESCRIPTION_Y + 3, 232, 30);
+    PrintPageText(WIN_PAGE, FONT_NORMAL, sOptions[item].description, 7, DESCRIPTION_Y + 1);
 }
