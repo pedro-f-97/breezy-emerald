@@ -1,11 +1,14 @@
 #include "global.h"
 #include "constants/songs.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "decoration.h"
 #include "event_scripts.h"
 #include "event_object_movement.h"
+#include "field_camera.h"
 #include "field_screen_effect.h"
 #include "field_weather.h"
+#include "graphics.h"
 #include "international_string_util.h"
 #include "item.h"
 #include "item_icon.h"
@@ -56,7 +59,6 @@ enum {
 enum {
     ITEMPC_WIN_LIST,
     ITEMPC_WIN_MESSAGE,
-    ITEMPC_WIN_ICON,
     ITEMPC_WIN_TITLE,
     ITEMPC_WIN_QUANTITY,
     ITEMPC_WIN_YESNO,
@@ -239,7 +241,7 @@ static const struct ListMenuTemplate sListMenuTemplate_ItemStorage =
     .header_X = 0,
     .item_X = 8,
     .cursor_X = 0,
-    .upText_Y = 9,
+    .upText_Y = 0,
     .cursorPal = 2,
     .fillValue = 1,
     .cursorShadowPal = 3,
@@ -248,68 +250,61 @@ static const struct ListMenuTemplate sListMenuTemplate_ItemStorage =
     .scrollMultiple = LIST_NO_MULTIPLE_SCROLL,
     .fontId = FONT_NARROW,
     .cursorKind = CURSOR_BLACK_ARROW,
-    .textNarrowWidth = 74,
+    .textNarrowWidth = 76,
 };
 
 static const struct WindowTemplate sWindowTemplates_ItemStorage[ITEMPC_WIN_COUNT] =
 {
     [ITEMPC_WIN_LIST] = {
         .bg = 0,
-        .tilemapLeft = 16,
-        .tilemapTop = 1,
-        .width = 13,
-        .height = 18,
+        .tilemapLeft = 15,
+        .tilemapTop = 3,
+        .width = 14,
+        .height = 16,
         .paletteNum = 15,
         .baseBlock = 0x0001
     },
     [ITEMPC_WIN_MESSAGE] = {
         .bg = 0,
-        .tilemapLeft = 1,
+        .tilemapLeft = 0,
         .tilemapTop = 13,
-        .width = 13,
+        .width = 14,
         .height = 6,
         .paletteNum = 15,
-        .baseBlock = 0x00EB
-    },
-    [ITEMPC_WIN_ICON] = {
-        .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 8,
-        .width = 3,
-        .height = 3,
-        .paletteNum = 15,
-        .baseBlock = 0x0153
+        .baseBlock = 0x00E1
     },
     [ITEMPC_WIN_TITLE] = {
         .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 1,
-        .width = 13,
+        .tilemapLeft = 0,
+        .tilemapTop = 0,
+        .width = 11,
         .height = 2,
         .paletteNum = 15,
-        .baseBlock = 0x0139
+        .baseBlock = 0x0135
     },
     [ITEMPC_WIN_QUANTITY] = {
         .bg = 0,
-        .tilemapLeft = 8,
-        .tilemapTop = 9,
+        .tilemapLeft = 6,
+        .tilemapTop = 8,
         .width = 6,
         .height = 2,
         .paletteNum = 15,
-        .baseBlock = 0x015C
+        .baseBlock = 0x014B
     },
     [ITEMPC_WIN_YESNO] = {
         .bg = 0,
-        .tilemapLeft = 9,
-        .tilemapTop = 7,
+        .tilemapLeft = 7,
+        .tilemapTop = 6,
         .width = 5,
         .height = 4,
         .paletteNum = 15,
-        .baseBlock = 0x0168
+        .baseBlock = 0x0157
     }
 };
 
-static const u8 sSwapArrowTextColors[] = {TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY, TEXT_COLOR_DARK_GRAY};
+static const u8 sSwapArrowTextColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_DIMMED, MENU_COLOR_SHADOW};
+static const u8 sTitleTextColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_PANEL, MENU_COLOR_BAR_SHADOW};
+static const u8 sListTextColors[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_LIGHT_GRAY};
 
 void NewGameInitPCItems(void)
 {
@@ -614,18 +609,23 @@ static u8 ItemStorage_AddWindow(u8 i)
     if (*windowIdLoc == WINDOW_NONE)
     {
         *windowIdLoc = AddWindow(&sWindowTemplates_ItemStorage[i]);
-        DrawStdFrameWithCustomTileAndPalette(*windowIdLoc, FALSE, 0x214, 0xE);
+        if (i > ITEMPC_WIN_LIST_END)
+            DrawStdFrameWithCustomTileAndPalette(*windowIdLoc, FALSE, 0x214, 0xE);
+        else
+            PutWindowTilemap(*windowIdLoc);
         ScheduleBgCopyTilemapToVram(0);
     }
     return *windowIdLoc;
 }
 
+// The windows with a frame are over the map, which is seen again without them
 static void ItemStorage_RemoveWindow(u8 i)
 {
     u8 *windowIdLoc = &sItemStorageMenu->windowIds[i];
     if (*windowIdLoc != WINDOW_NONE)
     {
-        ClearStdWindowAndFrameToTransparent(*windowIdLoc, FALSE);
+        if (i > ITEMPC_WIN_LIST_END)
+            ClearStdWindowAndFrameToTransparent(*windowIdLoc, FALSE);
         ClearWindowTilemap(*windowIdLoc);
         ScheduleBgCopyTilemapToVram(0);
         RemoveWindow(*windowIdLoc);
@@ -676,6 +676,7 @@ static void ItemStorage_MoveCursor(s32 id, bool8 onInit, struct ListMenu *list)
             ItemStorage_DrawItemIcon(ITEM_LIST_END);
         ItemStorage_PrintDescription(id);
     }
+    HighlightItemScreenRow(sItemStorageMenu->windowIds[ITEMPC_WIN_LIST], list->selectedRow);
 }
 
 static void ItemStorage_PrintMenuItem(u8 windowId, u32 id, u8 yOffset)
@@ -691,7 +692,7 @@ static void ItemStorage_PrintMenuItem(u8 windowId, u32 id, u8 yOffset)
         }
         ConvertIntToDecimalStringN(gStringVar1, gSaveBlock1Ptr->pcItems[id].quantity, STR_CONV_MODE_RIGHT_ALIGN, 3);
         StringExpandPlaceholders(gStringVar4, gText_xVar1);
-        AddTextPrinterParameterized(windowId, FONT_NARROW, gStringVar4, GetStringRightAlignXOffset(FONT_NARROW, gStringVar4, 104), yOffset, TEXT_SKIP_DRAW, NULL);
+        AddTextPrinterParameterized4(windowId, FONT_NARROW, GetStringRightAlignXOffset(FONT_NARROW, gStringVar4, 112), yOffset, 0, 0, sListTextColors, TEXT_SKIP_DRAW, gStringVar4);
     }
 }
 
@@ -706,14 +707,14 @@ static void ItemStorage_PrintDescription(s32 id)
     else
         description = gText_GoBackPrevMenu;
 
-    FillWindowPixelBuffer(windowId, PIXEL_FILL(1));
-    AddTextPrinterParameterized(windowId, FONT_NORMAL, description, 0, 1, 0, NULL);
+    FillItemScreenDescription(windowId);
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, description, DESCRIPTION_TEXT_X, 0, 0, NULL);
 }
 
 static void ItemStorage_AddScrollIndicator(void)
 {
     if (gPlayerPCItemPageInfo.scrollIndicatorTaskId == TASK_NONE)
-        gPlayerPCItemPageInfo.scrollIndicatorTaskId = AddScrollIndicatorArrowPairParameterized(SCROLL_ARROW_UP, 176, 12, 148,
+        gPlayerPCItemPageInfo.scrollIndicatorTaskId = AddScrollIndicatorArrowPairParameterized(SCROLL_ARROW_UP, 176, 24, 156,
                                                                                                 gPlayerPCItemPageInfo.count - gPlayerPCItemPageInfo.pageItems,
                                                                                                 TAG_SCROLL_ARROW,
                                                                                                 TAG_SCROLL_ARROW,
@@ -757,8 +758,8 @@ static void ItemStorage_DrawItemIcon(enum Item itemId)
         {
             *spriteIdLoc = spriteId;
             gSprites[spriteId].oam.priority = 0;
-            gSprites[spriteId].x2 = 24;
-            gSprites[spriteId].y2 = 80;
+            gSprites[spriteId].x2 = 25;
+            gSprites[spriteId].y2 = 82;
         }
     }
 }
@@ -790,19 +791,26 @@ static void ItemStorage_CreateListMenu(u8 taskId)
 {
     s16 *data;
     bool32 toss;
-    u32 i, x;
+    u32 i;
     const u8 *text;
 
     data = gTasks[taskId].data;
+    DecompressAndLoadBgGfxUsingHeap(0, gShopMenu_Gfx, 0, ITEM_SCREEN_BASE_TILE, 0);
+    LoadPalette(gShopMenu_Pal, BG_PLTT_ID(ITEM_SCREEN_PALETTE_ID), PLTT_SIZE_4BPP);
+    DrawItemScreen();
     for (i = 0; i <= ITEMPC_WIN_LIST_END; i++)
         ItemStorage_AddWindow(i);
+
+    // Center the player in the frame of the map
+    SetCameraPanningCallback(NULL);
+    SetCameraPanning(64, 13);
+
     toss = tInTossMenu;
     text = sText_TossItem;
     if (!toss)
         text = sText_WithdrawItem;
-    x = GetStringCenterAlignXOffset(FONT_NORMAL, text, 104);
-    AddTextPrinterParameterized(sItemStorageMenu->windowIds[ITEMPC_WIN_TITLE], FONT_NORMAL, text, x, 1, 0, NULL);
-    CopyWindowToVram(sItemStorageMenu->windowIds[ITEMPC_WIN_ICON], COPYWIN_GFX);
+    FillItemScreenBar(sItemStorageMenu->windowIds[ITEMPC_WIN_TITLE]);
+    AddTextPrinterParameterized4(sItemStorageMenu->windowIds[ITEMPC_WIN_TITLE], FONT_NORMAL, 6, 0, 0, 0, sTitleTextColors, 0, text);
     ItemStorage_CompactList();
     ItemStorage_CompactCursor();
     ItemStorage_RefreshListMenu();
@@ -815,9 +823,9 @@ static void ItemStorage_CreateListMenu(u8 taskId)
 static void ItemStorage_PrintMessage(const u8 *string)
 {
     u8 windowId = sItemStorageMenu->windowIds[ITEMPC_WIN_MESSAGE];
-    FillWindowPixelBuffer(windowId, PIXEL_FILL(1));
+    FillItemScreenDescription(windowId);
     StringExpandPlaceholders(gStringVar4, string);
-    AddTextPrinterParameterized(windowId, FONT_NORMAL, gStringVar4, 0, 1, 0, NULL);
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, gStringVar4, DESCRIPTION_TEXT_X, 0, 0, NULL);
 }
 
 // Process input while on the item storage's item list
@@ -878,6 +886,8 @@ static void ItemStorage_ExitItemList(u8 taskId)
     DestroyListMenuTask(tListTaskId, NULL, NULL);
     DestroySwapLineSprites(sItemStorageMenu->swapLineSpriteIds, SWAP_LINE_LENGTH);
     ItemStorage_Free();
+    FillBgTilemapBufferRect(0, 0, 0, 0, 32, 32, 0);
+    InstallCameraPanAheadCallback();
     gTasks[taskId].func = ItemStorage_ReturnToMenuSelect;
 }
 
@@ -949,7 +959,7 @@ static void ItemStorage_FinishItemSwap(u8 taskId, bool8 canceled)
 
 static void ItemStorage_UpdateSwapLinePos(u8 y)
 {
-    UpdateSwapLineSpritesPos(sItemStorageMenu->swapLineSpriteIds, SWAP_LINE_LENGTH, 128, (y+1) * 16);
+    UpdateSwapLineSpritesPos(sItemStorageMenu->swapLineSpriteIds, SWAP_LINE_LENGTH, 120, y * 16 + 24);
 }
 
 static void ItemStorage_PrintItemQuantity(u8 windowId, u16 value, u32 mode, u8 x, u8 y, u8 n)
@@ -979,7 +989,7 @@ static void ItemStorage_DoItemAction(u8 taskId)
 
         // Withdrawing multiple items, show "how many" message
         end = CopyItemNameHandlePlural(gSaveBlock1Ptr->pcItems[pos].itemId, gStringVar1, 2);
-        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, WindowWidthPx(ITEMPC_WIN_MESSAGE) - 6);
+        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, DESCRIPTION_TEXT_WIDTH);
         ItemStorage_PrintMessage(sText_WithdrawHowManyItems);
     }
     else
@@ -993,7 +1003,7 @@ static void ItemStorage_DoItemAction(u8 taskId)
 
         // Tossing multiple items, show "how many" message
         end = CopyItemNameHandlePlural(gSaveBlock1Ptr->pcItems[pos].itemId, gStringVar1, 2);
-        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, WindowWidthPx(ITEMPC_WIN_MESSAGE) - 6);
+        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, DESCRIPTION_TEXT_WIDTH);
         ItemStorage_PrintMessage(gText_TossHowManyVar1s);
     }
 
@@ -1043,7 +1053,7 @@ static void ItemStorage_DoItemWithdraw(u8 taskId)
     {
         // Item withdrawn
         u8 *end = CopyItemNameHandlePlural(gSaveBlock1Ptr->pcItems[pos].itemId, gStringVar1, tQuantity);
-        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, WindowWidthPx(ITEMPC_WIN_MESSAGE) - 6);
+        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, DESCRIPTION_TEXT_WIDTH);
         ConvertIntToDecimalStringN(gStringVar2, tQuantity, STR_CONV_MODE_LEFT_ALIGN, 3);
         ItemStorage_PrintMessage(sText_WithdrawXItems);
         gTasks[taskId].func = ItemStorage_HandleRemoveItem;
@@ -1066,7 +1076,7 @@ static void ItemStorage_DoItemToss(u8 taskId)
     {
         // Show toss confirmation prompt
         u8 *end = CopyItemNameHandlePlural(gSaveBlock1Ptr->pcItems[pos].itemId, gStringVar1, tQuantity);
-        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, WindowWidthPx(ITEMPC_WIN_MESSAGE) - 6);
+        WrapFontIdToFit(gStringVar1, end, FONT_NORMAL, DESCRIPTION_TEXT_WIDTH);
         ConvertIntToDecimalStringN(gStringVar2, tQuantity, STR_CONV_MODE_LEFT_ALIGN, 3);
         ItemStorage_PrintMessage(gText_ConfirmTossItems);
         CreateYesNoMenuWithCallbacks(taskId, &sWindowTemplates_ItemStorage[ITEMPC_WIN_YESNO], 1, 0, 1, 0x214, 0xE, &ItemTossYesNoFuncs);

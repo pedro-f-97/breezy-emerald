@@ -1,5 +1,6 @@
 #include "global.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "data.h"
 #include "decompress.h"
 #include "decoration.h"
@@ -45,28 +46,9 @@
 #define TAG_SCROLL_ARROW   2100
 #define TAG_ITEM_ICON_BASE 9110 // immune to time blending
 
-#define MAX_ITEMS_SHOWN 8
+#define MAX_ITEMS_SHOWN ITEM_SCREEN_ROWS
 
-// Breezy: graphics/shop/menu.png and its palette, which has the colors of the standard menu palette
-// used by the text, so the windows and the emerald screen share it
-#define SHOP_MENU_PALETTE_ID    15
-#define SHOP_MENU_BASE_TILE     0x222
-#define TILE_LIST_EDGES          1 // left and right edges of a panel, then those of the selected row
-#define TILE_LIST_EDGES_SELECTED 3
-#define TILE_PANEL               5
-#define TILE_AROUND_PANELS       6
-#define TILE_MAP_COVER           0x3E3 // the tiles above, on the map's BGs
-enum {
-    MENU_COLOR_PANEL = 1,
-    MENU_COLOR_SHADOW = 3,
-    MENU_COLOR_EDGE_LIGHT,
-    MENU_COLOR_EDGE,
-    MENU_COLOR_BAR,
-    MENU_COLOR_BAR_SHADOW,
-    MENU_COLOR_LABEL,
-    MENU_COLOR_OUTLINE,
-    MENU_COLOR_DIMMED = 12,
-};
+#define TILE_MAP_COVER 0x3E3 // Breezy: the first tiles of the item screen, on the map's BGs
 
 enum {
     WIN_BUY_SELL_QUIT,
@@ -118,7 +100,7 @@ struct MartInfo
 
 struct ShopData
 {
-    u16 tilemapBuffers[4][0x400];
+    u16 tilemapBuffers[3][0x400];
     u32 totalCost;
     u16 itemsShowed;
     u16 selectedRow;
@@ -157,7 +139,6 @@ static void BuyMenuRemoveItemIcon(enum Item, u8);
 static void BuyMenuPrint(u8 windowId, const u8 *text, u8 x, u8 y, s8 speed, u8 colorSet);
 static void BuyMenuDrawMapGraphics(void);
 static void BuyMenuDrawScreen(void);
-static void BuyMenuHighlightRow(u32);
 static void BuyMenuPrintMoney(void);
 static void BuyMenuPrintQuantityInBag(u32);
 static void BuyMenuCollectObjectEventData(void);
@@ -630,19 +611,6 @@ static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, enum Item item, u
     menuItem->id = item;
 }
 
-static void BuyMenuHighlightRow(u32 row)
-{
-    HighlightWindowRow(WIN_ITEM_LIST, row * 16, 16);
-    for (u32 i = 0; i < MAX_ITEMS_SHOWN; i++)
-    {
-        u32 tile = SHOP_MENU_BASE_TILE + (i == row ? TILE_LIST_EDGES_SELECTED : TILE_LIST_EDGES);
-
-        FillBgTilemapBufferRect(0, tile, 14, 3 + i * 2, 1, 2, SHOP_MENU_PALETTE_ID);
-        FillBgTilemapBufferRect(0, tile + 1, 29, 3 + i * 2, 1, 2, SHOP_MENU_PALETTE_ID);
-    }
-    ScheduleBgCopyTilemapToVram(0);
-}
-
 static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, struct ListMenu *list)
 {
     const u8 *description;
@@ -668,15 +636,10 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
         description = gText_QuitShopping;
     }
 
-    // The window covers the panel from side to side
-    FillWindowPixelBuffer(WIN_ITEM_DESCRIPTION, PIXEL_FILL(MENU_COLOR_EDGE));
-    FillWindowPixelRect(WIN_ITEM_DESCRIPTION, PIXEL_FILL(MENU_COLOR_OUTLINE), 1, 0, 110, 48);
-    FillWindowPixelRect(WIN_ITEM_DESCRIPTION, PIXEL_FILL(MENU_COLOR_EDGE_LIGHT), 2, 0, 1, 48);
-    FillWindowPixelRect(WIN_ITEM_DESCRIPTION, PIXEL_FILL(MENU_COLOR_EDGE), 109, 0, 1, 48);
-    FillWindowPixelRect(WIN_ITEM_DESCRIPTION, PIXEL_FILL(MENU_COLOR_PANEL), 3, 0, 106, 48);
-    BuyMenuPrint(WIN_ITEM_DESCRIPTION, description, 5, 0, 0, COLORID_NORMAL);
+    FillItemScreenDescription(WIN_ITEM_DESCRIPTION);
+    BuyMenuPrint(WIN_ITEM_DESCRIPTION, description, DESCRIPTION_TEXT_X, 0, 0, COLORID_NORMAL);
     BuyMenuPrintQuantityInBag(item);
-    BuyMenuHighlightRow(list->selectedRow);
+    HighlightItemScreenRow(WIN_ITEM_LIST, list->selectedRow);
 }
 
 static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
@@ -783,9 +746,9 @@ static void BuyMenuInitBgs(void)
 {
     ResetBgsAndClearDma3BusyFlags(0);
     InitBgsFromTemplates(0, sShopBuyMenuBgTemplates, ARRAY_COUNT(sShopBuyMenuBgTemplates));
-    SetBgTilemapBuffer(1, sShopData->tilemapBuffers[1]);
-    SetBgTilemapBuffer(2, sShopData->tilemapBuffers[3]);
-    SetBgTilemapBuffer(3, sShopData->tilemapBuffers[2]);
+    SetBgTilemapBuffer(1, sShopData->tilemapBuffers[0]);
+    SetBgTilemapBuffer(2, sShopData->tilemapBuffers[2]);
+    SetBgTilemapBuffer(3, sShopData->tilemapBuffers[1]);
     SetGpuReg(REG_OFFSET_BG0HOFS, 0);
     SetGpuReg(REG_OFFSET_BG0VOFS, 0);
     SetGpuReg(REG_OFFSET_BG1HOFS, 0);
@@ -804,10 +767,9 @@ static void BuyMenuInitBgs(void)
 
 static void BuyMenuDecompressBgGraphics(void)
 {
-    DecompressAndCopyTileDataToVram(0, gShopMenu_Gfx, 0, SHOP_MENU_BASE_TILE, 0);
-    DecompressDataWithHeaderWram(gShopMenu_Tilemap, sShopData->tilemapBuffers[0]);
+    DecompressAndCopyTileDataToVram(0, gShopMenu_Gfx, 0, ITEM_SCREEN_BASE_TILE, 0);
     DecompressAndCopyTileDataToVram(1, gShopMenu_Gfx, (TILE_AROUND_PANELS + 1) * TILE_SIZE_4BPP, TILE_MAP_COVER, 0);
-    LoadPalette(gShopMenu_Pal, BG_PLTT_ID(SHOP_MENU_PALETTE_ID), PLTT_SIZE_4BPP);
+    LoadPalette(gShopMenu_Pal, BG_PLTT_ID(ITEM_SCREEN_PALETTE_ID), PLTT_SIZE_4BPP);
 }
 
 static void BuyMenuInitWindows(void)
@@ -842,29 +804,18 @@ static void BuyMenuDrawGraphics(void)
 // The emerald screen and the windows that are always on it, without any message or menu over them
 static void BuyMenuDrawScreen(void)
 {
-    u16 *dest = GetBgTilemapBuffer(0);
-    const u16 *src = sShopData->tilemapBuffers[0];
-
-    // Tile 0 shows the map
-    for (u32 i = 0; i < BG_SCREEN_SIZE / sizeof(u16); i++)
-        dest[i] = (src[i] == 0) ? 0 : src[i] + (SHOP_MENU_BASE_TILE | (SHOP_MENU_PALETTE_ID << 12));
-
+    DrawItemScreen();
     PutWindowTilemap(WIN_MONEY);
     PutWindowTilemap(WIN_ITEM_LIST);
     PutWindowTilemap(WIN_ITEM_DESCRIPTION);
     if (sMartInfo.martType == MART_TYPE_NORMAL)
         PutWindowTilemap(WIN_QUANTITY_IN_BAG);
-    BuyMenuHighlightRow(sShopData->selectedRow);
+    HighlightItemScreenRow(WIN_ITEM_LIST, sShopData->selectedRow);
 }
 
 static void BuyMenuPrintMoney(void)
 {
-    // The window covers part of the top bar
-    FillWindowPixelBuffer(WIN_MONEY, PIXEL_FILL(MENU_COLOR_BAR));
-    FillWindowPixelRect(WIN_MONEY, PIXEL_FILL(MENU_COLOR_EDGE_LIGHT), 0, 0, 80, 1);
-    FillWindowPixelRect(WIN_MONEY, PIXEL_FILL(MENU_COLOR_EDGE), 0, 1, 80, 1);
-    FillWindowPixelRect(WIN_MONEY, PIXEL_FILL(MENU_COLOR_BAR_SHADOW), 0, 14, 80, 1);
-    FillWindowPixelRect(WIN_MONEY, PIXEL_FILL(MENU_COLOR_OUTLINE), 0, 15, 80, 1);
+    FillItemScreenBar(WIN_MONEY);
     ConvertIntToDecimalStringN(gStringVar1, GetMoney(&gSaveBlock1Ptr->money), STR_CONV_MODE_LEFT_ALIGN, MAX_MONEY_DIGITS);
     StringExpandPlaceholders(gStringVar4, gText_PokedollarVar1);
     BuyMenuPrint(WIN_MONEY, gStringVar4, GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 75), 0, 0, COLORID_BAR);
@@ -929,14 +880,14 @@ static void BuyMenuDrawMapBg(void)
 
     // The map only shows in its frame. The rest of its BG repeats the panels, which show around the
     // message boxes and in their cut corners
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_AROUND_PANELS, 0, 0, 30, 2, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES, 14, 2, 1, 17, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_PANEL, 15, 2, 14, 17, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES + 1, 29, 2, 1, 17, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES, 0, 12, 1, 7, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_PANEL, 1, 12, 12, 7, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES + 1, 13, 12, 1, 7, SHOP_MENU_PALETTE_ID);
-    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_AROUND_PANELS, 0, 19, 30, 1, SHOP_MENU_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_AROUND_PANELS, 0, 0, 30, 2, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES, 14, 2, 1, 17, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_PANEL, 15, 2, 14, 17, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES + 1, 29, 2, 1, 17, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES, 0, 12, 1, 7, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_PANEL, 1, 12, 12, 7, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_LIST_EDGES + 1, 13, 12, 1, 7, ITEM_SCREEN_PALETTE_ID);
+    FillBgTilemapBufferRect(1, TILE_MAP_COVER + TILE_AROUND_PANELS, 0, 19, 30, 1, ITEM_SCREEN_PALETTE_ID);
 }
 
 static void BuyMenuDrawMapMetatile(s16 x, s16 y, const u16 *src, u8 metatileLayerType)
@@ -947,16 +898,16 @@ static void BuyMenuDrawMapMetatile(s16 x, s16 y, const u16 *src, u8 metatileLaye
     switch (metatileLayerType)
     {
     case METATILE_LAYER_TYPE_NORMAL:
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src);
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src + 4);
+        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
+        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[0], offset1, offset2, src + 4);
         break;
     case METATILE_LAYER_TYPE_COVERED:
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[3], offset1, offset2, src + 4);
+        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src);
+        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src + 4);
         break;
     case METATILE_LAYER_TYPE_SPLIT:
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[2], offset1, offset2, src);
-        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src + 4);
+        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[1], offset1, offset2, src);
+        BuyMenuDrawMapMetatileLayer(sShopData->tilemapBuffers[0], offset1, offset2, src + 4);
         break;
     }
 }

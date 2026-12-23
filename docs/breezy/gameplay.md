@@ -140,10 +140,13 @@ Systems written or changed for the project, with their main code.
   window can use `HighlightWindowRow()`. The windows and text use light
   backgrounds and dark green text; other colors only where they carry
   information. Menu screens draw the cut emerald background with
-  `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop, whose own
-  tilemap includes it because the map takes the other backgrounds.
+  `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
+  item storage: they share a screen that includes it (`DrawItemScreen()`),
+  because the map takes the other backgrounds.
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
+- **PC boxes**: every box looks the same and WALLPAPER was removed from the
+  box menu (`src/pokemon_storage_system.c`); the save still has its fields.
 - **Smaller menu font**: `MENU_FONT` and `MENU_FONT_NARROW`
   (`include/menu.h`); START menu rows 14 pixels (`START_MENU_ROW_HEIGHT`).
 - **Continue screen**: `src/continue_menu.c`, used when the save is valid

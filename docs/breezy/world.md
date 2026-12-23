@@ -8,7 +8,8 @@ ground items, gifts and shop stock, are shown in the world viewer.
 
 ## Hoenn-Wide Rules
 
-- **Unchanged**: Contests, the PC, Fly and Teleport.
+- **Unchanged**: Contests, the PC (except its look and the box
+  wallpapers), Fly and Teleport.
 - **No Secret Bases**: Secret Power is only a battle move and every entrance
   was removed from the maps. Only DOLLS and CUSHIONS can be placed, in the
   player's room; other decorations are no longer sold or given, except the

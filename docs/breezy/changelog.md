@@ -162,7 +162,8 @@ a new one. Details live in the other documents; history lives in git.
 - Smaller menu font; the START menu fits on screen.
 - Emerald-cut frame on every window, dialogue box and menu, with the
   selected option highlighted; the FRAME option was removed.
-- Cut emerald background and green panels on the Pokédex, DexNav, party, summary, Bag and shop screens.
+- Cut emerald background and green panels on the Pokédex, DexNav, party, summary, Bag, shop and PC screens.
+- PC boxes all share one look; the wallpapers were removed.
 
 ## Tools
 
