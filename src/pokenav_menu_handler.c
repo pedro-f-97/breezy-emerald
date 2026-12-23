@@ -10,7 +10,6 @@ struct Pokenav_Menu
     u16 menuType;
     s16 cursorPos;
     u16 currMenuItem;
-    u16 helpBarIndex;
     u32 menuId;
     u32 (*callback)(struct Pokenav_Menu *);
 };
@@ -118,7 +117,6 @@ bool32 PokenavCallback_Init_MainMenuCursorOnMap(void)
     menu->menuType = GetPokenavMainMenuType();
     menu->cursorPos = POKENAV_MENUITEM_MAP;
     menu->currMenuItem = POKENAV_MENUITEM_MAP;
-    menu->helpBarIndex = HELPBAR_NONE;
     SetMenuInputHandler(menu);
     return TRUE;
 }
@@ -132,7 +130,6 @@ bool32 PokenavCallback_Init_MainMenuCursorOnMatchCall(void)
     menu->menuType = GetPokenavMainMenuType();
     menu->cursorPos = POKENAV_MENUITEM_MATCH_CALL;
     menu->currMenuItem = POKENAV_MENUITEM_MATCH_CALL;
-    menu->helpBarIndex = HELPBAR_NONE;
     SetMenuInputHandler(menu);
     return TRUE;
 }
@@ -159,7 +156,6 @@ bool32 PokenavCallback_Init_ConditionMenu(void)
     menu->menuType = POKENAV_MENU_TYPE_CONDITION;
     menu->cursorPos = 0;   //party
     menu->currMenuItem = POKENAV_MENUITEM_CONDITION_PARTY;
-    menu->helpBarIndex = HELPBAR_NONE;
     SetMenuInputHandler(menu);
     return TRUE;
 }
@@ -173,7 +169,6 @@ bool32 PokenavCallback_Init_ConditionSearchMenu(void)
     menu->menuType = POKENAV_MENU_TYPE_CONDITION_SEARCH;
     menu->cursorPos = GetSelectedConditionSearch();
     menu->currMenuItem = menu->cursorPos + POKENAV_MENUITEM_CONDITION_SEARCH_COOL;
-    menu->helpBarIndex = HELPBAR_NONE;
     SetMenuInputHandler(menu);
     return TRUE;
 }
@@ -234,7 +229,6 @@ static u32 HandleMainMenuInput(struct Pokenav_Menu *menu)
         switch (sMenuItems[menu->menuType][menu->cursorPos])
         {
         case POKENAV_MENUITEM_MAP:
-            menu->helpBarIndex = gSaveBlock2Ptr->regionMapZoom ? HELPBAR_MAP_ZOOMED_IN : HELPBAR_MAP_ZOOMED_OUT;
             SetMenuIdAndCB(menu, POKENAV_REGION_MAP);
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
         case POKENAV_MENUITEM_CONDITION:
@@ -244,13 +238,11 @@ static u32 HandleMainMenuInput(struct Pokenav_Menu *menu)
             menu->callback = HandleConditionMenuInput;
             return POKENAV_MENU_FUNC_OPEN_CONDITION;
         case POKENAV_MENUITEM_MATCH_CALL:
-            menu->helpBarIndex = HELPBAR_MC_TRAINER_LIST;
             SetMenuIdAndCB(menu, POKENAV_MATCH_CALL);
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
         case POKENAV_MENUITEM_RIBBONS:
             if (CanViewRibbonsMenu())
             {
-                menu->helpBarIndex = HELPBAR_RIBBONS_MON_LIST;
                 SetMenuIdAndCB(menu, POKENAV_RIBBONS_MON_LIST);
                 return POKENAV_MENU_FUNC_OPEN_FEATURE;
             }
@@ -280,7 +272,6 @@ static u32 HandleMainMenuInputTutorial(struct Pokenav_Menu *menu)
     {
         if (sMenuItems[menu->menuType][menu->cursorPos] == POKENAV_MENUITEM_MATCH_CALL)
         {
-            menu->helpBarIndex = HELPBAR_MC_TRAINER_LIST;
             SetMenuIdAndCB(menu, POKENAV_MATCH_CALL);
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
         }
@@ -316,7 +307,6 @@ static u32 HandleMainMenuInputEndTutorial(struct Pokenav_Menu *menu)
         }
         else if (menuItem == POKENAV_MENUITEM_MATCH_CALL)
         {
-            menu->helpBarIndex = HELPBAR_MC_TRAINER_LIST;
             SetMenuIdAndCB(menu, POKENAV_MATCH_CALL);
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
         }
@@ -367,7 +357,6 @@ static u32 HandleConditionMenuInput(struct Pokenav_Menu *menu)
             menu->callback = HandleConditionSearchMenuInput;
             return POKENAV_MENU_FUNC_OPEN_CONDITION_SEARCH;
         case POKENAV_MENUITEM_CONDITION_PARTY:
-            menu->helpBarIndex = 0;
             SetMenuIdAndCB(menu, POKENAV_CONDITION_GRAPH_PARTY);
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
         case POKENAV_MENUITEM_CONDITION_CANCEL:
@@ -407,7 +396,6 @@ static u32 HandleConditionSearchMenuInput(struct Pokenav_Menu *menu)
         {
             SetSelectedConditionSearch(menuItem - POKENAV_MENUITEM_CONDITION_SEARCH_COOL);
             SetMenuIdAndCB(menu, POKENAV_CONDITION_SEARCH_RESULTS);
-            menu->helpBarIndex = HELPBAR_CONDITION_MON_LIST;
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
         }
         else
@@ -527,10 +515,4 @@ u32 GetPokenavMenuItem(u32 cursorPos)
 u32 GetPokenavMenuItemCount(void)
 {
     return sLastCursorPositions[GetPokenavMenuType()] + 1;
-}
-
-u16 GetHelpBarTextId(void)
-{
-    struct Pokenav_Menu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU_HANDLER);
-    return menu->helpBarIndex;
 }

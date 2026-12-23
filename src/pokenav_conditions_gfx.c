@@ -1,10 +1,12 @@
 #include "global.h"
 #include "bg.h"
+#include "breezy_ui.h"
+#include "contest.h"
 #include "window.h"
-#include "pokenav.h"
 #include "decompress.h"
 #include "gpu_regs.h"
 #include "graphics.h"
+#include "international_string_util.h"
 #include "menu.h"
 #include "menu_specialized.h"
 #include "mon_markings.h"
@@ -14,6 +16,7 @@
 #include "string_util.h"
 #include "strings.h"
 #include "text.h"
+#include "constants/rgb.h"
 
 static u32 LoopedTask_TransitionMons(s32);
 static u32 LoopedTask_ExitConditionGraphMenu(s32);
@@ -26,85 +29,44 @@ static u8 sInitialLoadId; // Never read
 
 const u16 gConditionGraphData_Pal[] = INCGFX_U16("graphics/pokenav/condition/graph_data.pal", ".gbapal");
 const u16 gConditionText_Pal[] = INCGFX_U16("graphics/pokenav/condition/text.pal", ".gbapal");
-static const u32 sConditionGraphData_Gfx[] = INCGFX_U32("graphics/pokenav/condition/graph_data.png", ".4bpp.smol");
-static const u32 sConditionGraphData_Tilemap[] = INCGFX_U32("graphics/pokenav/condition/graph_data.bin", ".smolTM");
+static const u8 sGraphPanel_Gfx[] = INCGFX_U8("graphics/pokenav/condition/graph_panel.png", ".4bpp");
+static const u16 sGraphPanel_Pal[] = INCGFX_U16("graphics/pokenav/condition/graph_panel.png", ".gbapal");
 static const u16 sMonMarkings_Pal[] = INCGFX_U16("graphics/pokenav/condition/mon_markings.pal", ".gbapal");
 
-static const u8 gText_Number2[] = _("No. ");
+// Breezy Emerald: the panels, on the page. The search has the panel of the number at the top left, the party has the
+// balls in the panel of the information. The graph is a BG with one color that only shows inside the windows
+#define GRAPH_PALETTE_ID      2 // the page, with the colors of the conditions and the graph instead of the ones without use
+#define GRAPH_COLOR           MENU_COLOR_BAR_SHADOW
 
-static const struct BgTemplate sMenuBgTemplates[3] =
-{
-    {
-        .bg = 1,
-        .charBaseIndex = 1,
-        .mapBaseIndex = 0x1F,
-        .screenSize = 0,
-        .paletteMode = 0,
-        .priority = 1,
-        .baseTile = 0
-    },
-    {
-        .bg = 2,
-        .charBaseIndex = 3,
-        .mapBaseIndex = 0x1D,
-        .screenSize = 0,
-        .paletteMode = 0,
-        .priority = 2,
-        .baseTile = 0
-    },
-    {
-        .bg = 3,
-        .charBaseIndex = 2,
-        .mapBaseIndex = 0x1E,
-        .screenSize = 0,
-        .paletteMode = 0,
-        .priority = 3,
-        .baseTile = 0
-    }
-};
+#define PARTY_PICTURE_Y       2
+#define PARTY_PICTURE_HEIGHT  81
+#define PARTY_INFO_Y          85
+#define PARTY_INFO_HEIGHT     58
+#define PARTY_SPRITE_Y        (MON_PAGE_SPRITE_Y - 13)
+#define PARTY_BALLS_X         10
+#define PARTY_BALLS_Y         (PAGE_TOP + PARTY_INFO_Y + 46)
+#define PARTY_BALLS_DISTANCE  12
+#define PARTY_CANCEL_X        79
 
-static const struct WindowTemplate sMonNameGenderWindowTemplate =
-{
-    .bg = 1,
-    .tilemapLeft = 13,
-    .tilemapTop = 1,
-    .width = 13,
-    .height = 4,
-    .paletteNum = 15,
-    .baseBlock = 2
-};
+#define INFO_X                (MON_PAGE_LEFT_X + 6)
+#define INFO_WIDTH            (MON_PAGE_LEFT_WIDTH - 10)
 
-static const struct WindowTemplate sListIndexWindowTemplate =
-{
-    .bg = 1,
-    .tilemapLeft = 1,
-    .tilemapTop = 6,
-    .width = 7,
-    .height = 2,
-    .paletteNum = 15,
-    .baseBlock = 0x36
-};
+#define GRAPH_WIDTH           128
+#define GRAPH_HEIGHT          112
+#define GRAPH_CENTER_X        167
+#define GRAPH_X               (GRAPH_CENTER_X - 63)
+#define GRAPH_Y               16
 
-static const struct WindowTemplate sUnusedWindowTemplate1 =
+static const struct {
+    u8 x; // of the center
+    u8 y;
+} sConditionNamePositions[CONTEST_CATEGORIES_COUNT] =
 {
-    .bg = 1,
-    .tilemapLeft = 1,
-    .tilemapTop = 0x1C,
-    .width = 5,
-    .height = 2,
-    .paletteNum = 15,
-    .baseBlock = 0x44
-};
-
-static const struct WindowTemplate sUnusedWindowTemplate2 =
-{
-    .bg = 1,
-    .tilemapLeft = 13,
-    .tilemapTop = 0x1C,
-    .width = 3,
-    .height = 2,
-    .paletteNum = 15,
-    .baseBlock = 0x44
+    [CONTEST_CATEGORY_COOL]   = {GRAPH_CENTER_X, 16},
+    [CONTEST_CATEGORY_BEAUTY] = {GRAPH_CENTER_X + 48, 56},
+    [CONTEST_CATEGORY_CUTE]   = {GRAPH_CENTER_X + 26, 108},
+    [CONTEST_CATEGORY_SMART]  = {GRAPH_CENTER_X - 26, 108},
+    [CONTEST_CATEGORY_TOUGH]  = {GRAPH_CENTER_X - 48, 56},
 };
 
 static const LoopedTask sLoopedTaskFuncs[] =
@@ -123,24 +85,18 @@ typedef u8 ALIGNED(4) TilemapBuffer[BG_SCREEN_SIZE];
 struct Pokenav_ConditionMenuGfx
 {
     u32 loopedTaskId;
-    TilemapBuffer tilemapBuffers[3];
-    u8 filler[2];
-    u8 partyPokeballSpriteIds[PARTY_SIZE + 1];
+    TilemapBuffer tilemapBuffers[2];
+    u8 partyPokeballSpriteIds[PARTY_SIZE];
     u32 (*callback)(void);
     s16 monTransitionX;
     u8 monPicSpriteId;
     u16 monPalIndex;
     u16 monGfxTileStart;
     void *monGfxPtr;
-    u8 nameGenderWindowId;
-    u8 listIndexWindowId;
-    u8 unusedWindowId1;
-    u8 unusedWindowId2;
+    u8 pageWindowId;
     struct MonMarkingsMenu marksMenu;
     struct Sprite *monMarksSprite;
     struct Sprite *conditionSparkleSprites[MAX_CONDITION_SPARKLES];
-    u8 windowModeState;
-    u8 filler2[0xFA3];
 };
 
 extern s8 GetConditionGraphMenuCurrentLoadIndex(void); // This function's declaration here is s8 vs. u8 in pokenav_conditions.c
@@ -149,8 +105,8 @@ static u32 LoopedTask_OpenConditionGraphMenu(s32);
 static u32 GetConditionGraphMenuLoopedTaskActive(void);
 static void CreateConditionMonPic(u8);
 static void CreateMonMarkingsOrPokeballIndicators(void);
-static void CopyUnusedConditionWindowsToVram(void);
-static bool32 UpdateConditionGraphMenuWindows(u8, u16, bool8);
+static void DrawConditionPage(struct Pokenav_ConditionMenuGfx *);
+static void DrawConditionMonInfo(struct Pokenav_ConditionMenuGfx *, bool32);
 static void VBlankCB_PokenavConditionGraph(void);
 static void DoConditionGraphEnterTransition(void);
 static void DoConditionGraphExitTransition(void);
@@ -167,7 +123,6 @@ bool32 OpenConditionGraphMenu(void)
     menu->monPicSpriteId = SPRITE_NONE;
     menu->loopedTaskId = CreateLoopedTask(LoopedTask_OpenConditionGraphMenu, 1);
     menu->callback = GetConditionGraphMenuLoopedTaskActive;
-    menu->windowModeState = 0;
     return TRUE;
 }
 
@@ -201,131 +156,56 @@ static u32 LoopedTask_OpenConditionGraphMenu(s32 state)
             return LT_PAUSE;
         return LT_INC_AND_PAUSE;
     case 1:
-        InitBgTemplates(sMenuBgTemplates, ARRAY_COUNT(sMenuBgTemplates));
-        ChangeBgX(1, 0, BG_COORD_SET);
-        ChangeBgY(1, 0, BG_COORD_SET);
-        ChangeBgX(2, 0, BG_COORD_SET);
-        ChangeBgY(2, 0, BG_COORD_SET);
-        ChangeBgX(3, 0, BG_COORD_SET);
-        ChangeBgY(3, 0, BG_COORD_SET);
-        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_BG0_ON | DISPCNT_BG3_ON);
-        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG2 | BLDCNT_EFFECT_BLEND | BLDCNT_TGT2_BG3);
-        SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(11, 4));
-        DecompressAndCopyTileDataToVram(3, gPokenavCondition_Gfx, 0, 0, 0);
-        return LT_INC_AND_PAUSE;
-    case 2:
-        if (FreeTempTileDataBuffersIfPossible())
-            return LT_PAUSE;
-        DecompressAndCopyTileDataToVram(2, sConditionGraphData_Gfx, 0, 0, 0);
-        return LT_INC_AND_PAUSE;
-    case 3:
-         if (FreeTempTileDataBuffersIfPossible())
-            return LT_PAUSE;
-
-        DecompressDataWithHeaderVram(gPokenavCondition_Tilemap, menu->tilemapBuffers[0]);
-        SetBgTilemapBuffer(3, menu->tilemapBuffers[0]);
-        if (IsConditionMenuSearchMode() == TRUE)
-            CopyToBgTilemapBufferRect(3, gPokenavOptions_Tilemap, 0, 5, 9, 4);
-
-        CopyBgTilemapBufferToVram(3);
-        CopyPaletteIntoBufferUnfaded(gPokenavCondition_Pal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
-        CopyPaletteIntoBufferUnfaded(gConditionText_Pal, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_BG0_ON);
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG2 | BLDCNT_EFFECT_BLEND | BLDCNT_TGT2_BG1);
+        SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(13, 3));
+        menu->pageWindowId = InitMonPage(menu->tilemapBuffers[0]);
         menu->monTransitionX = -80;
         return LT_INC_AND_PAUSE;
-    case 4:
-        if (FreeTempTileDataBuffersIfPossible())
-            return LT_PAUSE;
-
-        DecompressDataWithHeaderVram(sConditionGraphData_Tilemap, menu->tilemapBuffers[2]);
-        SetBgTilemapBuffer(2, menu->tilemapBuffers[2]);
+    case 2:
+        DrawConditionPage(menu);
+        return LT_INC_AND_PAUSE;
+    case 3:
+        BgDmaFill(2, PIXEL_FILL(GRAPH_COLOR), MON_PAGE_OVERLAY_TILE, 1);
+        SetBgTilemapBuffer(2, menu->tilemapBuffers[1]);
+        FillBgTilemapBufferRect(2, MON_PAGE_OVERLAY_TILE, 0, 0, 32, 32, GRAPH_PALETTE_ID);
         CopyBgTilemapBufferToVram(2);
-        CopyPaletteIntoBufferUnfaded(gConditionGraphData_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+        GetConditionGraphPtr()->offsetX = GRAPH_CENTER_X - CONDITION_GRAPH_CENTER_X;
         ConditionGraph_InitWindow(2);
+        FadeToBlackExceptPrimary();
         return LT_INC_AND_PAUSE;
-    case 5:
-        BgDmaFill(1, 0, 0, 1);
-        BgDmaFill(1, 17, 1, 1);
-        CpuFill32(0, menu->tilemapBuffers[1], BG_SCREEN_SIZE);
-        SetBgTilemapBuffer(1, menu->tilemapBuffers[1]);
-        return LT_INC_AND_PAUSE;
-    case 6:
-        if (FreeTempTileDataBuffersIfPossible())
+    case 4:
+        if (IsDma3ManagerBusyWithBgCopy())
             return LT_PAUSE;
-
-        menu->nameGenderWindowId = AddWindow(&sMonNameGenderWindowTemplate);
-        if (IsConditionMenuSearchMode() == TRUE)
-        {
-            menu->listIndexWindowId = AddWindow(&sListIndexWindowTemplate);
-            menu->unusedWindowId1 = AddWindow(&sUnusedWindowTemplate1);
-            menu->unusedWindowId2 = AddWindow(&sUnusedWindowTemplate2);
-        }
-        DeactivateAllTextPrinters();
-        return LT_INC_AND_PAUSE;
-    case 7:
         CreateConditionMonPic(0);
         return LT_INC_AND_PAUSE;
-    case 8:
+    case 5:
         CreateMonMarkingsOrPokeballIndicators();
         return LT_INC_AND_PAUSE;
-    case 9:
-        if (IsConditionMenuSearchMode() == TRUE)
-            CopyUnusedConditionWindowsToVram();
-        return LT_INC_AND_PAUSE;
-    case 10:
-        UpdateConditionGraphMenuWindows(0, GetConditionGraphMenuCurrentLoadIndex(), TRUE);
-        return LT_INC_AND_PAUSE;
-    case 11:
-        UpdateConditionGraphMenuWindows(1, GetConditionGraphMenuCurrentLoadIndex(), TRUE);
-        return LT_INC_AND_PAUSE;
-    case 12:
-        UpdateConditionGraphMenuWindows(2, GetConditionGraphMenuCurrentLoadIndex(), TRUE);
-        return LT_INC_AND_PAUSE;
-    case 13:
-        if (UpdateConditionGraphMenuWindows(3, GetConditionGraphMenuCurrentLoadIndex(), TRUE) != TRUE)
-            return LT_PAUSE;
-        PutWindowTilemap(menu->nameGenderWindowId);
-        if (IsConditionMenuSearchMode() == TRUE)
-        {
-            PutWindowTilemap(menu->listIndexWindowId);
-            PutWindowTilemap(menu->unusedWindowId1);
-            PutWindowTilemap(menu->unusedWindowId2);
-        }
-        return LT_INC_AND_PAUSE;
-    case 14:
+    case 6:
         ShowBg(1);
         HideBg(2);
         ShowBg(3);
-        if (IsConditionMenuSearchMode() == TRUE)
-            PrintHelpBarText(HELPBAR_CONDITION_MON_STATUS);
-        return LT_INC_AND_PAUSE;
-    case 15:
+        DrawPokenavBar(COMPOUND_STRING("CONDITION"), IsConditionMenuSearchMode() ? HELPBAR_CONDITION_MON_STATUS : HELPBAR_CONDITION_PARTY);
         PokenavFadeScreen(POKENAV_FADE_FROM_BLACK);
-        if (!IsConditionMenuSearchMode())
-        {
-            LoadLeftHeaderGfxForIndex(POKENAV_GFX_PARTY_MENU);
-            ShowLeftHeaderGfx(POKENAV_GFX_CONDITION_MENU, TRUE, FALSE);
-            ShowLeftHeaderGfx(POKENAV_GFX_PARTY_MENU, TRUE, FALSE);
-        }
         return LT_INC_AND_PAUSE;
-    case 16:
+    case 7:
         if (IsPaletteFadeActive())
-            return LT_PAUSE;
-        if (!IsConditionMenuSearchMode() && AreLeftHeaderSpritesMoving())
             return LT_PAUSE;
         SetVBlankCallback_(VBlankCB_PokenavConditionGraph);
         return LT_INC_AND_PAUSE;
-    case 17:
+    case 8:
         DoConditionGraphEnterTransition();
         ConditionGraph_InitResetScanline(GetConditionGraphPtr());
         return LT_INC_AND_PAUSE;
-    case 18:
+    case 9:
         if (ConditionGraph_ResetScanline(GetConditionGraphPtr()))
             return LT_PAUSE;
         return LT_INC_AND_PAUSE;
-    case 19:
+    case 10:
         ToggleGraphData(TRUE);
         return LT_INC_AND_PAUSE;
-    case 20:
+    case 11:
         if (!ConditionMenu_UpdateMonEnter(GetConditionGraphPtr(), &menu->monTransitionX))
         {
             ResetConditionSparkleSprites(menu->conditionSparkleSprites);
@@ -357,11 +237,9 @@ static u32 LoopedTask_ExitConditionGraphMenu(s32 state)
         return LT_INC_AND_CONTINUE;
     case 2:
         PokenavFadeScreen(POKENAV_FADE_TO_BLACK);
-        if (!IsConditionMenuSearchMode())
-            SlideMenuHeaderDown();
         return LT_INC_AND_PAUSE;
     case 3:
-        if (IsPaletteFadeActive() || MainMenuLoopedTaskIsBusy())
+        if (IsPaletteFadeActive())
             return LT_PAUSE;
         FreeConditionSparkles(menu->conditionSparkleSprites);
         HideBg(1);
@@ -401,19 +279,9 @@ static u32 LoopedTask_TransitionMons(s32 state)
         }
         return LT_PAUSE;
     case 5:
-        UpdateConditionGraphMenuWindows(0, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
+        DrawConditionMonInfo(menu, TRUE);
         return LT_INC_AND_CONTINUE;
     case 6:
-        UpdateConditionGraphMenuWindows(1, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
-        return LT_INC_AND_CONTINUE;
-    case 7:
-        UpdateConditionGraphMenuWindows(2, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
-        return LT_INC_AND_CONTINUE;
-    case 8:
-        if (UpdateConditionGraphMenuWindows(3, GetConditionGraphMenuCurrentLoadIndex(), FALSE) == TRUE)
-            return LT_INC_AND_CONTINUE;
-        return LT_PAUSE;
-    case 9:
         graph = GetConditionGraphPtr();
         if (!ConditionMenu_UpdateMonEnter(graph, &menu->monTransitionX))
         {
@@ -449,19 +317,9 @@ static u32 LoopedTask_MoveCursorNoTransition(s32 state)
         CreateConditionMonPic(GetConditionGraphMenuCurrentLoadIndex());
         return LT_INC_AND_CONTINUE;
     case 4:
-        UpdateConditionGraphMenuWindows(0, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
+        DrawConditionMonInfo(menu, TRUE);
         return LT_INC_AND_CONTINUE;
     case 5:
-        UpdateConditionGraphMenuWindows(1, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
-        return LT_INC_AND_CONTINUE;
-    case 6:
-        UpdateConditionGraphMenuWindows(2, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
-        return LT_INC_AND_CONTINUE;
-    case 7:
-        if (UpdateConditionGraphMenuWindows(3, GetConditionGraphMenuCurrentLoadIndex(), FALSE) == TRUE)
-            return LT_INC_AND_CONTINUE;
-        return LT_PAUSE;
-    case 8:
         if (!ConditionMenu_UpdateMonEnter(GetConditionGraphPtr(), &menu->monTransitionX))
         {
             ResetConditionSparkleSprites(menu->conditionSparkleSprites);
@@ -495,18 +353,8 @@ static u32 LoopedTask_SlideMonOut(s32 state)
             return LT_INC_AND_CONTINUE;
         return LT_PAUSE;
     case 4:
-        UpdateConditionGraphMenuWindows(0, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
+        DrawConditionMonInfo(menu, TRUE);
         return LT_INC_AND_CONTINUE;
-    case 5:
-        UpdateConditionGraphMenuWindows(1, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
-        return LT_INC_AND_CONTINUE;
-    case 6:
-        UpdateConditionGraphMenuWindows(2, GetConditionGraphMenuCurrentLoadIndex(), FALSE);
-        return LT_INC_AND_CONTINUE;
-    case 7:
-        if (UpdateConditionGraphMenuWindows(3, GetConditionGraphMenuCurrentLoadIndex(), FALSE) == TRUE)
-            return LT_INC_AND_CONTINUE;
-        return LT_PAUSE;
     }
 
     return LT_FINISH;
@@ -514,129 +362,97 @@ static u32 LoopedTask_SlideMonOut(s32 state)
 
 static u32 LoopedTask_OpenMonMarkingsWindow(s32 state)
 {
-    switch (state)
-    {
-    case 0:
-        OpenMonMarkingsMenu(TryGetMonMarkId(), 176, 32);
-        return LT_INC_AND_CONTINUE;
-    case 1:
-        PrintHelpBarText(HELPBAR_CONDITION_MARKINGS);
-        return LT_INC_AND_CONTINUE;
-    case 2:
-        if (WaitForHelpBar() == TRUE)
-            return LT_PAUSE;
-        return LT_INC_AND_CONTINUE;
-    }
-
+    OpenMonMarkingsMenu(TryGetMonMarkId(), 176, 32);
+    DrawPokenavBar(COMPOUND_STRING("CONDITION"), HELPBAR_CONDITION_MARKINGS);
     return LT_FINISH;
 }
 
 static u32 LoopedTask_CloseMonMarkingsWindow(s32 state)
 {
-    switch (state)
-    {
-    case 0:
-        FreeMonMarkingsMenu();
-        return LT_INC_AND_CONTINUE;
-    case 1:
-        PrintHelpBarText(HELPBAR_CONDITION_MON_STATUS);
-        return LT_INC_AND_CONTINUE;
-    case 2:
-        if (WaitForHelpBar() == TRUE)
-            return LT_PAUSE;
-        return LT_INC_AND_CONTINUE;
-    }
-
+    FreeMonMarkingsMenu();
+    DrawPokenavBar(COMPOUND_STRING("CONDITION"), HELPBAR_CONDITION_MON_STATUS);
     return LT_FINISH;
 }
 
-static u8 UNUSED *UnusedPrintNumberString(u8 *dst, u16 num)
+static void DrawConditionPage(struct Pokenav_ConditionMenuGfx *menu)
 {
-    u8 *txtPtr = ConvertIntToDecimalStringN(dst, num, STR_CONV_MODE_RIGHT_ALIGN, 4);
-    txtPtr = StringCopy(txtPtr, gText_Number2);
+    static const u16 sGraphColor = RGB(7, 23, 13);
 
-    return txtPtr;
+    LoadEmeraldPagePalette(GRAPH_PALETTE_ID);
+    LoadPalette(&sGraphPanel_Pal[MENU_COLOR_SELECTED], BG_PLTT_ID(GRAPH_PALETTE_ID) + MENU_COLOR_SELECTED, PLTT_SIZEOF(16 - MENU_COLOR_SELECTED));
+    LoadPalette(&sGraphColor, BG_PLTT_ID(GRAPH_PALETTE_ID) + GRAPH_COLOR, sizeof(sGraphColor));
+    DrawPagePanel(menu->pageWindowId, LIST_PANEL_X, LIST_PANEL_Y, LIST_PANEL_WIDTH, LIST_PANEL_HEIGHT);
+    BlitBitmapRectToWindow(menu->pageWindowId, sGraphPanel_Gfx, 0, 0, GRAPH_WIDTH, GRAPH_HEIGHT, GRAPH_X, GRAPH_Y, GRAPH_WIDTH, GRAPH_HEIGHT);
+    for (u32 i = 0; i < CONTEST_CATEGORIES_COUNT; i++)
+    {
+        const u8 *name = gContestCategoryInfo[i].name;
+        u32 width = GetStringWidth(FONT_NARROW, name, 0);
+
+        PrintPageText(menu->pageWindowId, FONT_NARROW, name, sConditionNamePositions[i].x - width / 2, sConditionNamePositions[i].y);
+    }
+
+    if (IsConditionMenuSearchMode())
+    {
+        DrawMonPagePicture(menu->pageWindowId, MON_PAGE_PICTURE_Y, MON_PAGE_PICTURE_HEIGHT);
+        DrawPagePanel(menu->pageWindowId, MON_PAGE_LEFT_X, MON_PAGE_INFO_Y, MON_PAGE_LEFT_WIDTH, MON_PAGE_INFO_HEIGHT);
+    }
+    else
+    {
+        DrawMonPagePicture(menu->pageWindowId, PARTY_PICTURE_Y, PARTY_PICTURE_HEIGHT);
+        DrawPagePanel(menu->pageWindowId, MON_PAGE_LEFT_X, PARTY_INFO_Y, MON_PAGE_LEFT_WIDTH, PARTY_INFO_HEIGHT);
+    }
+    DrawConditionMonInfo(menu, FALSE);
+
+    PutWindowRectTilemapOverridePalette(menu->pageWindowId, LIST_PANEL_X / 8, 0, DISPLAY_TILE_WIDTH - LIST_PANEL_X / 8, DISPLAY_TILE_HEIGHT - PAGE_TOP / 8, GRAPH_PALETTE_ID);
+    CopyWindowToVram(menu->pageWindowId, COPYWIN_FULL);
 }
 
-static bool32 UpdateConditionGraphMenuWindows(u8 mode, u16 bufferIndex, bool8 winMode)
+static void PrintConditionMonName(struct Pokenav_ConditionMenuGfx *menu, const u8 *name, u32 y)
 {
-    u8 text[32];
-    const u8 *str;
-    struct Pokenav_ConditionMenuGfx *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU_GFX);
+    PrintPageText(menu->pageWindowId, GetFontIdToFit(name, FONT_NORMAL, 0, INFO_WIDTH), name, INFO_X, y);
+}
 
-    switch (mode)
+static void DrawConditionMonInfo(struct Pokenav_ConditionMenuGfx *menu, bool32 copyToVram)
+{
+    u32 id = GetConditionGraphMenuCurrentLoadIndex();
+    u32 windowId = menu->pageWindowId;
+    u32 y;
+
+    if (IsConditionMenuSearchMode())
     {
-    case 0:
-        FillWindowPixelBuffer(menu->nameGenderWindowId, 0);
-        if (IsConditionMenuSearchMode() == TRUE)
-            FillWindowPixelBuffer(menu->listIndexWindowId, 0);
-        break;
-    case 1:
-        if (GetConditionGraphCurrentListIndex() != GetMonListCount() - 1 || IsConditionMenuSearchMode() == TRUE)
-        {
-            str = GetConditionMonNameText(bufferIndex);
-            AddTextPrinterParameterized(menu->nameGenderWindowId, FONT_NORMAL, str, 0, 1, 0, NULL);
-        }
-        break;
-    case 2:
-        if (IsConditionMenuSearchMode() == TRUE)
-        {
-            u32 i = 0;
-            str = GetConditionMonLocationText(bufferIndex);
-            AddTextPrinterParameterized(menu->nameGenderWindowId, FONT_NORMAL, str, 0, 17, 0, NULL);
-            text[i++] = EXT_CTRL_CODE_BEGIN;
-            text[i++] = EXT_CTRL_CODE_BACKGROUND;
-            text[i++] = TEXT_COLOR_TRANSPARENT;
-            text[i++] = EXT_CTRL_CODE_BEGIN;
-            text[i++] = EXT_CTRL_CODE_TEXT_COLORS;
-            text[i++] = TEXT_COLOR_BLUE;
-            text[i++] = TEXT_COLOR_LIGHT_BLUE;
-            text[i++] = TEXT_COLOR_TRANSPARENT;
-            StringCopy(&text[i], gText_Number2);
-            AddTextPrinterParameterized(menu->listIndexWindowId, FONT_NORMAL, text, 4, 1, 0, NULL);
-            ConvertIntToDecimalStringN(&text[i], GetConditionMonDataBuffer(), STR_CONV_MODE_RIGHT_ALIGN, 4);
-            AddTextPrinterParameterized(menu->listIndexWindowId, FONT_NORMAL, text, 28, 1, 0, NULL);
-        }
-        break;
-    case 3:
-        switch (menu->windowModeState)
-        {
-        case 0:
-            if (winMode)
-                CopyWindowToVram(menu->nameGenderWindowId, COPYWIN_FULL);
-            else
-                CopyWindowToVram(menu->nameGenderWindowId, COPYWIN_GFX);
+        u8 text[8];
 
-            if (IsConditionMenuSearchMode() == TRUE)
-            {
-                menu->windowModeState++;
-                return FALSE;
-            }
-            else
-            {
-                menu->windowModeState = 0;
-                return TRUE;
-            }
-        case 1:
-            if (winMode)
-                CopyWindowToVram(menu->listIndexWindowId, COPYWIN_FULL);
-            else
-                CopyWindowToVram(menu->listIndexWindowId, COPYWIN_GFX);
+        ConvertIntToDecimalStringN(StringCopy(text, COMPOUND_STRING("No. ")), GetConditionMonDataBuffer(), STR_CONV_MODE_LEFT_ALIGN, 3);
+        DrawMonPageNumber(windowId, gContestCategoryInfo[GetSelectedConditionSearch()].name, text);
+        y = MON_PAGE_INFO_Y;
+        FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_PANEL), MON_PAGE_LEFT_X + 3, y + 2, MON_PAGE_LEFT_WIDTH - 6, MON_PAGE_INFO_HEIGHT - 4);
+        PrintConditionMonName(menu, GetConditionMonNameText(id), y + 2);
+        PrintPageText(windowId, FONT_NORMAL, GetConditionMonLevelText(id), INFO_X, y + 15);
+        PrintPageText(windowId, FONT_NARROW, GetConditionMonLocationText(id), INFO_X, y + 28);
+        if (copyToVram)
+            CopyMonPageNumberToVram(windowId);
+    }
+    else
+    {
+        bool32 isCancel = GetConditionGraphCurrentListIndex() == GetMonListCount() - 1;
 
-            menu->windowModeState = 0;
-            return TRUE;
+        y = PARTY_INFO_Y;
+        FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_PANEL), MON_PAGE_LEFT_X + 3, y + 2, MON_PAGE_LEFT_WIDTH - 6, PARTY_INFO_HEIGHT - 4);
+        PrintConditionMonName(menu, isCancel ? COMPOUND_STRING("CANCEL") : GetConditionMonNameText(id), y + 4);
+        PrintPageText(windowId, FONT_NORMAL, GetConditionMonLevelText(id), INFO_X, y + 19);
+        if (isCancel)
+        {
+            DrawPageLabel(windowId, FONT_NORMAL, COMPOUND_STRING("×"), PARTY_CANCEL_X, y + 38, 11, TRUE);
+        }
+        else
+        {
+            FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_PALE), PARTY_CANCEL_X, y + 39, 11, 13);
+            PrintPageText(windowId, FONT_NORMAL, COMPOUND_STRING("×"), PARTY_CANCEL_X + 3, y + 38);
         }
     }
 
-    return FALSE;
-}
-
-static void CopyUnusedConditionWindowsToVram(void)
-{
-    struct Pokenav_ConditionMenuGfx *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU_GFX);
-
-    CopyWindowToVram(menu->unusedWindowId1, COPYWIN_FULL);
-    CopyWindowToVram(menu->unusedWindowId2, COPYWIN_FULL);
+    if (copyToVram)
+        CopyWindowRectToVram(windowId, COPYWIN_GFX, 0, y / 8, LIST_PANEL_X / 8, DISPLAY_TILE_HEIGHT - PAGE_TOP / 8 - y / 8);
 }
 
 static void SpriteCB_PartyPokeball(struct Sprite *sprite)
@@ -645,14 +461,6 @@ static void SpriteCB_PartyPokeball(struct Sprite *sprite)
         StartSpriteAnim(sprite, CONDITION_ICON_SELECTED);
     else
         StartSpriteAnim(sprite, CONDITION_ICON_UNSELECTED);
-}
-
-void HighlightCurrentPartyIndexPokeball(struct Sprite *sprite)
-{
-    if (GetConditionGraphCurrentListIndex() == GetMonListCount() - 1)
-        sprite->oam.paletteNum = IndexOfSpritePaletteTag(TAG_CONDITION_BALL);
-    else
-        sprite->oam.paletteNum = IndexOfSpritePaletteTag(TAG_CONDITION_CANCEL);
 }
 
 void MonMarkingsCallback(struct Sprite *sprite)
@@ -679,9 +487,9 @@ static void CreateMonMarkingsOrPokeballIndicators(void)
         InitMonMarkingsMenu(&menu->marksMenu);
         BufferMonMarkingsMenuTiles();
         sprite = CreateMonMarkingAllCombosSprite(TAG_CONDITION_MON_MARKINGS, TAG_CONDITION_MON_MARKINGS, sMonMarkings_Pal);
-        sprite->oam.priority = 3;
-        sprite->x = 192;
-        sprite->y = 32;
+        sprite->oam.priority = 1;
+        sprite->x = MON_PAGE_LEFT_X + MON_PAGE_LEFT_WIDTH - 19;
+        sprite->y = PAGE_TOP + MON_PAGE_INFO_Y + 23;
         sprite->callback = MonMarkingsCallback;
         menu->monMarksSprite = sprite;
         PokenavFillPalette(IndexOfSpritePaletteTag(TAG_CONDITION_MON_MARKINGS), 0);
@@ -695,7 +503,7 @@ static void CreateMonMarkingsOrPokeballIndicators(void)
         // Add icons for occupied slots
         for (i = 0; i < GetMonListCount() - 1; i++)
         {
-            spriteId = CreateSpriteUnchecked(&sprTemplate, 226, (i * 20) + 8, 0);
+            spriteId = CreateSpriteUnchecked(&sprTemplate, PARTY_BALLS_X + i * PARTY_BALLS_DISTANCE, PARTY_BALLS_Y, 0);
             if (spriteId != MAX_SPRITES)
             {
                 menu->partyPokeballSpriteIds[i] = spriteId;
@@ -713,7 +521,7 @@ static void CreateMonMarkingsOrPokeballIndicators(void)
         sprTemplate.callback = SpriteCallbackDummy;
         for (; i < PARTY_SIZE; i++)
         {
-            spriteId = CreateSpriteUnchecked(&sprTemplate, 230, (i * 20) + 8, 0);
+            spriteId = CreateSpriteUnchecked(&sprTemplate, PARTY_BALLS_X + 4 + i * PARTY_BALLS_DISTANCE, PARTY_BALLS_Y + 4, 0);
             if (spriteId != MAX_SPRITES)
             {
                 menu->partyPokeballSpriteIds[i] = spriteId;
@@ -723,21 +531,6 @@ static void CreateMonMarkingsOrPokeballIndicators(void)
             {
                 menu->partyPokeballSpriteIds[i] = SPRITE_NONE;
             }
-        }
-
-        // Add cancel icon
-        sprTemplate.tileTag = TAG_CONDITION_CANCEL;
-        sprTemplate.callback = HighlightCurrentPartyIndexPokeball;
-        spriteId = CreateSpriteUnchecked(&sprTemplate, 222, (i * 20) + 8, 0);
-        if (spriteId != MAX_SPRITES)
-        {
-            menu->partyPokeballSpriteIds[i] = spriteId;
-            gSprites[spriteId].oam.shape = SPRITE_SHAPE(32x16);
-            gSprites[spriteId].oam.size = SPRITE_SIZE(32x16);
-        }
-        else
-        {
-            menu->partyPokeballSpriteIds[i] = SPRITE_NONE;
         }
     }
 
@@ -761,7 +554,7 @@ static void FreeConditionMenuGfx(struct Pokenav_ConditionMenuGfx *menu)
     }
     else
     {
-        for (i = 0; i < PARTY_SIZE + 1; i++)
+        for (i = 0; i < PARTY_SIZE; i++)
             DestroySprite(&gSprites[menu->partyPokeballSpriteIds[i]]);
 
         FreeSpriteTilesByTag(TAG_CONDITION_BALL);
@@ -783,28 +576,20 @@ void FreeConditionGraphMenuSubstruct2(void)
 {
     struct Pokenav_ConditionMenuGfx *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU_GFX);
 
-    RemoveWindow(menu->nameGenderWindowId);
-    if (IsConditionMenuSearchMode() == TRUE)
-    {
-        RemoveWindow(menu->listIndexWindowId);
-        RemoveWindow(menu->unusedWindowId1);
-        RemoveWindow(menu->unusedWindowId2);
-    }
-    else
-    {
-        SetLeftHeaderSpritesInvisibility();
-    }
+    RemoveWindow(menu->pageWindowId);
 
+    SetExitVBlank();
+    ScanlineEffect_Stop();
+    SetGpuReg(REG_OFFSET_BLDCNT, 0);
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_BG0_ON | DISPCNT_OBJ_1D_MAP);
     FreeConditionMenuGfx(menu);
-    SetExitVBlank();
     FreePokenavSubstruct(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU_GFX);
 }
 
 void MonPicGfxSpriteCallback(struct Sprite *sprite)
 {
     struct Pokenav_ConditionMenuGfx *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU_GFX);
-    sprite->x = menu->monTransitionX + 38;
+    sprite->x = menu->monTransitionX + MON_PAGE_SPRITE_X;
 }
 
 static void CreateConditionMonPic(u8 id)
@@ -822,7 +607,7 @@ static void CreateConditionMonPic(u8 id)
         sprPal.data = GetConditionMonPal(id);
         menu->monPalIndex = LoadSpritePalette(&sprPal);
         menu->monGfxTileStart = LoadSpriteSheet(&sprSheet);
-        spriteId = CreateSpriteUnchecked(&sprTemplate, 38, 104, 0);
+        spriteId = CreateSpriteUnchecked(&sprTemplate, MON_PAGE_SPRITE_X, IsConditionMenuSearchMode() ? MON_PAGE_SPRITE_Y : PARTY_SPRITE_Y, 0);
         menu->monPicSpriteId = spriteId;
         if (spriteId == MAX_SPRITES)
         {

@@ -31,6 +31,32 @@ struct PokenavListItem
 
 typedef void (*PokenavListBufferItemFunc)(struct PokenavListItem *, u8 *);
 
+// The panel of a list, on the right of a page. The list is on a BG over the page
+#define LIST_PANEL_X      96
+#define LIST_PANEL_Y      2
+#define LIST_PANEL_WIDTH  143
+#define LIST_PANEL_HEIGHT 141
+#define LIST_TILE_X       13
+#define LIST_TILE_Y       3
+#define LIST_TILE_WIDTH   17
+#define LIST_ROWS         8
+#define LIST_SCROLL_X     (4 << 8)
+
+// The pages of Condition and Ribbons
+#define MON_PAGE_BG_COUNT      3
+#define MON_PAGE_PALETTE_ID    1
+#define MON_PAGE_OVERLAY_TILE  402 // on BG 2, after the background
+#define MON_PAGE_LEFT_X        1
+#define MON_PAGE_LEFT_WIDTH    93
+#define MON_PAGE_NUMBER_Y      2
+#define MON_PAGE_NUMBER_HEIGHT 20
+#define MON_PAGE_PICTURE_Y     24
+#define MON_PAGE_PICTURE_HEIGHT 71
+#define MON_PAGE_INFO_Y        97
+#define MON_PAGE_INFO_HEIGHT   46
+#define MON_PAGE_SPRITE_X      47
+#define MON_PAGE_SPRITE_Y      77
+
 struct PokenavListTemplate
 {
     struct PokenavListItem *list;
@@ -43,7 +69,7 @@ struct PokenavListTemplate
     u8 maxShowed;
     u8 fillValue;
     u8 fontId;
-    u8 pageWindowId; // window under the list, where the highlight is drawn. WINDOW_NONE for the old look
+    u8 pageWindowId; // window under the list, where the highlight is drawn
     PokenavListBufferItemFunc bufferItemFunc;
     void (*iconDrawFunc)(u16 windowId, u32 listItemId, u32 baseTile);
 };
@@ -93,26 +119,6 @@ enum
     POKENAV_SUBSTRUCT_MON_LIST,
     POKENAV_SUBSTRUCT_COUNT,
 };
-
-enum
-{
-    POKENAV_GFX_MAIN_MENU,
-    POKENAV_GFX_CONDITION_MENU,
-    POKENAV_GFX_RIBBONS_MENU,
-    POKENAV_GFX_MATCH_CALL_MENU,
-    POKENAV_GFX_MAP_MENU_ZOOMED_OUT,
-    POKENAV_GFX_MAP_MENU_ZOOMED_IN,
-    POKENAV_GFX_PARTY_MENU,
-    POKENAV_GFX_SEARCH_MENU,
-    POKENAV_GFX_COOL_MENU,
-    POKENAV_GFX_BEAUTY_MENU,
-    POKENAV_GFX_CUTE_MENU,
-    POKENAV_GFX_SMART_MENU,
-    POKENAV_GFX_TOUGH_MENU,
-    POKENAV_GFX_MENUS_END,
-};
-
-#define POKENAV_GFX_SUBMENUS_START POKENAV_GFX_PARTY_MENU
 
 #define POKENAV_MENU_IDS_START 100000
 enum
@@ -170,7 +176,6 @@ enum
 
 enum
 {
-    HELPBAR_NONE,
     HELPBAR_MAIN_MENU,
     HELPBAR_SUBMENU,
     HELPBAR_MAP_ZOOMED_OUT,
@@ -178,6 +183,7 @@ enum
     HELPBAR_MAP_ZOOMED_OUT_CANFLY,
     HELPBAR_MAP_ZOOMED_IN_CANFLY,
     HELPBAR_CONDITION_MON_LIST,
+    HELPBAR_CONDITION_PARTY,
     HELPBAR_CONDITION_MON_STATUS,
     HELPBAR_CONDITION_MARKINGS,
     HELPBAR_MC_TRAINER_LIST,
@@ -349,6 +355,18 @@ bool32 PokenavList_IsTaskActive(void);
 void PrintCheckPageInfo(s16 delta);
 u32 PokenavList_GetTopIndex(void);
 void PokenavList_ReshowListFromCheckPage(void);
+void DrawPokenavListPanel(u32 windowId);
+void ShowPokenavListInsidePanelOnly(void);
+
+// pokenav_mon_page.c
+u32 InitMonPage(u8 *tilemapBuffer);
+void DrawMonPageNumber(u32 windowId, const u8 *label, const u8 *number);
+void DrawMonPagePosition(u32 windowId, u32 position, u32 count);
+void CopyMonPageNumberToVram(u32 windowId);
+void DrawMonPagePicture(u32 windowId, u32 y, u32 height);
+u8 *CopyMonPageLevel(u8 *dest, u32 gender, u32 level);
+u8 *BufferMonPageListItem(u8 *dest, const struct PokenavMonListItem *item, u32 genderX);
+extern const struct BgTemplate gMonPageBgTemplates[];
 
 // pokenav_match_call_data.c
 bool32 MatchCall_HasCheckPage(u32 idx);
@@ -367,24 +385,15 @@ bool32 InitPokenavMainMenu(void);
 void CopyPaletteIntoBufferUnfaded(const u16 *palette, u32 bufferOffset, u32 size);
 void RunMainMenuLoopedTask(u32 state);
 u32 IsActiveMenuLoopTaskActive(void);
-void LoadLeftHeaderGfxForIndex(u32 menuGfxId);
-void ShowLeftHeaderGfx(u32 menuGfxId, bool32 isMain, bool32 isOnRightSide);
 void PokenavFadeScreen(s32 fadeType);
-bool32 AreLeftHeaderSpritesMoving(void);
 void InitBgTemplates(const struct BgTemplate *templates, int count);
 bool32 IsPaletteFadeActive(void);
 void DrawPokenavBar(const u8 *title, u32 helpTextId);
-void PrintHelpBarText(u32 textId);
 bool32 WaitForHelpBar(void);
-void SlideMenuHeaderDown(void);
-bool32 MainMenuLoopedTaskIsBusy(void);
-void SetLeftHeaderSpritesInvisibility(void);
 void PokenavCopyPalette(const u16 *src, const u16 *dest, int size, int a3, int a4, u16 *palette);
 void FadeToBlackExceptPrimary(void);
 struct Sprite *GetSpinningPokenavSprite(void);
 void HideSpinningPokenavSprite(void);
-void HideMainOrSubMenuLeftHeader(u32 id, bool32 onRightSide);
-void SlideMenuHeaderUp(void);
 void PokenavFillPalette(u32 palIndex, u16 fillValue);
 u32 PokenavMainMenuLoopedTaskIsActive(void);
 bool32 WaitForPokenavShutdownFade(void);
@@ -404,7 +413,6 @@ int GetPokenavCursorPos(void);
 int GetCurrentMenuItemId(void);
 u32 GetPokenavMenuItem(u32 cursorPos);
 u32 GetPokenavMenuItemCount(void);
-u16 GetHelpBarTextId(void);
 
 // pokenav_menu_handler_gfx.c
 bool32 OpenPokenavMenuInitial(void);
@@ -465,6 +473,7 @@ u8 GetNumConditionMonSparkles(void);
 bool32 LoadNextConditionMenuMonData(u8 mode);
 u8 TryGetMonMarkId(void);
 u8 *GetConditionMonNameText(u8 loadId);
+u8 *GetConditionMonLevelText(u8 loadId);
 u8 *GetConditionMonLocationText(u8 loadId);
 u16 GetConditionMonDataBuffer(void);
 void *GetConditionMonPicGfx(u8 loadId);

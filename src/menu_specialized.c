@@ -190,6 +190,7 @@ void ConditionGraph_Init(struct ConditionGraph *graph)
 
     graph->needsDraw = FALSE;
     graph->updateCounter = 0;
+    graph->offsetX = 0;
 }
 
 // Fills the newPositions array with incremental positions between
@@ -261,6 +262,13 @@ bool8 ConditionGraph_ResetScanline(struct ConditionGraph *graph)
     }
 }
 
+static u32 GetScanlineWindow(struct ConditionGraph *graph, u16 *scanline)
+{
+    if (scanline[1] == 0)
+        return 0;
+    return WIN_RANGE(scanline[0] + graph->offsetX, scanline[1] + graph->offsetX);
+}
+
 void ConditionGraph_Draw(struct ConditionGraph *graph)
 {
     u16 i;
@@ -275,10 +283,10 @@ void ConditionGraph_Draw(struct ConditionGraph *graph)
     {
         // Draw right half
         gScanlineEffectRegBuffers[1][(i + CONDITION_GRAPH_TOP_Y - 1) * 2 + 0] = // double assignment
-        gScanlineEffectRegBuffers[0][(i + CONDITION_GRAPH_TOP_Y - 1) * 2 + 0] = (graph->scanlineRight[i][0] << 8) | (graph->scanlineRight[i][1]);
+        gScanlineEffectRegBuffers[0][(i + CONDITION_GRAPH_TOP_Y - 1) * 2 + 0] = GetScanlineWindow(graph, graph->scanlineRight[i]);
         // Draw left half
         gScanlineEffectRegBuffers[1][(i + CONDITION_GRAPH_TOP_Y - 1) * 2 + 1] = // double assignment
-        gScanlineEffectRegBuffers[0][(i + CONDITION_GRAPH_TOP_Y - 1) * 2 + 1] = (graph->scanlineLeft[i][0] << 8) | (graph->scanlineLeft[i][1]);
+        gScanlineEffectRegBuffers[0][(i + CONDITION_GRAPH_TOP_Y - 1) * 2 + 1] = GetScanlineWindow(graph, graph->scanlineLeft[i]);
     }
 
     graph->needsDraw = FALSE;

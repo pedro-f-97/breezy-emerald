@@ -5,6 +5,8 @@
 #include "graphics.h"
 #include "menu.h"
 #include "palette.h"
+#include "pokemon.h"
+#include "string_util.h"
 #include "text.h"
 #include "window.h"
 #include "constants/rgb.h"
@@ -85,6 +87,26 @@ void LoadEmeraldPagePalette(u32 paletteNum)
 
     LoadPalette(gShopMenu_Pal, BG_PLTT_ID(paletteNum), PLTT_SIZE_4BPP);
     LoadPalette(sInactiveColors, BG_PLTT_ID(paletteNum) + MENU_COLOR_INACTIVE, sizeof(sInactiveColors));
+}
+
+void LoadPageGenderColors(u32 paletteNum)
+{
+    static const u16 sGenderColors[] = {RGB(7, 17, 28), RGB(28, 10, 11)};
+
+    LoadPalette(sGenderColors, BG_PLTT_ID(paletteNum) + MENU_COLOR_MALE, sizeof(sGenderColors));
+}
+
+// Adds the gender symbol to a text of PrintPageText, with its color. Nothing if it has no gender
+u8 *CopyPageGenderSymbol(u8 *dest, u32 gender)
+{
+    static const u8 sText_Male[] = _("{COLOR DYNAMIC_COLOR3}♂{COLOR DARK_GRAY}");
+    static const u8 sText_Female[] = _("{COLOR DYNAMIC_COLOR4}♀{COLOR DARK_GRAY}");
+
+    if (gender == MON_MALE)
+        return StringCopy(dest, sText_Male);
+    if (gender == MON_FEMALE)
+        return StringCopy(dest, sText_Female);
+    return dest;
 }
 
 void DrawPageBar(u32 windowId, const u8 *title)

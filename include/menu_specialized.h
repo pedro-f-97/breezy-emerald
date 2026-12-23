@@ -77,6 +77,7 @@ struct ConditionGraph
     /*0x352*/ u16 updateCounter;
     /*0x354*/ bool8 needsDraw;
     /*0x355*/ u8 scanlineResetState;
+    /*0x356*/ u8 offsetX; // Breezy Emerald: moves the graph to the right on the screen
 };
 
 // Condition graph

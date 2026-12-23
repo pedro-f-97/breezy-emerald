@@ -52,13 +52,6 @@
 #define TRAINER_BG_HEIGHT      120
 #define OPTIONS_Y              (INFO_Y + 5)
 #define OPTION_HEIGHT          18
-#define LIST_X                 96
-#define LIST_WIDTH             143
-#define LIST_TILE_X            13
-#define LIST_TILE_Y            3
-#define LIST_ROWS              8
-#define LIST_TILE_WIDTH        17 // the last column has the Poké Ball icons
-#define LIST_SCROLL_X          (4 << 8)
 
 struct Pokenav_MatchCallGfx
 {
@@ -92,7 +85,6 @@ static void UpdateMatchCallInfoBox(struct Pokenav_MatchCallGfx *);
 static void PrintMatchCallLocation(struct Pokenav_MatchCallGfx *, int);
 static void AllocMatchCallSprites(void);
 static void SetPokeballIconsFlashing(bool32);
-static void ShowListInsidePanelOnly(void);
 static void PrintMatchCallSelectionOptions(struct Pokenav_MatchCallGfx *);
 static void DrawMatchCallOption(struct Pokenav_MatchCallGfx *, u32);
 static bool32 IsDma3ManagerBusyWithBgCopy1(struct Pokenav_MatchCallGfx *);
@@ -313,7 +305,7 @@ static u32 LoopedTask_OpenMatchCall(s32 state)
         if (IsDma3ManagerBusyWithBgCopy())
             return LT_PAUSE;
 
-        ShowListInsidePanelOnly();
+        ShowPokenavListInsidePanelOnly();
         ShowBg(1);
         ShowBg(2);
         ShowBg(3);
@@ -881,16 +873,6 @@ void ClearRematchPokeballIcon(u16 windowId, u32 tileOffset)
     SetPokeballIcon(windowId, tileOffset, FALSE);
 }
 
-// The rows above and under the visible ones hold old text and are only shown by the scrolling
-static void ShowListInsidePanelOnly(void)
-{
-    SetGpuReg(REG_OFFSET_WIN0H, WIN_RANGE(LIST_X + 2, LIST_X + LIST_WIDTH - 2));
-    SetGpuReg(REG_OFFSET_WIN0V, WIN_RANGE(LIST_TILE_Y * 8, (LIST_TILE_Y + LIST_ROWS * 2) * 8));
-    SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG_ALL | WININ_WIN0_OBJ | WININ_WIN0_CLR);
-    SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_BG3 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
-    SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
-}
-
 static void DrawMatchCallPage(struct Pokenav_MatchCallGfx *gfx)
 {
     CpuFill16(0, gfx->pageTilemapBuffer, sizeof(gfx->pageTilemapBuffer));
@@ -900,7 +882,7 @@ static void DrawMatchCallPage(struct Pokenav_MatchCallGfx *gfx)
     PutWindowTilemap(gfx->pageWindowId);
     DrawPagePanel(gfx->pageWindowId, LEFT_X, LOCATION_Y, LEFT_WIDTH, LOCATION_HEIGHT);
     DrawPagePanel(gfx->pageWindowId, LEFT_X, INFO_Y, LEFT_WIDTH, INFO_HEIGHT);
-    DrawPagePanel(gfx->pageWindowId, LIST_X, LOCATION_Y, LIST_WIDTH, INFO_Y + INFO_HEIGHT - LOCATION_Y);
+    DrawPokenavListPanel(gfx->pageWindowId);
     CopyWindowToVram(gfx->pageWindowId, COPYWIN_FULL);
 }
 

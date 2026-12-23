@@ -24,8 +24,9 @@ struct Pokenav_ConditionMenu
     s16 toLoadListIndex;
     u32 (*callback)(struct Pokenav_ConditionMenu *);
     u8 fill2[0x18];
-    u8 locationText[CONDITION_MONS_LOADED][24];
-    u8 nameText[CONDITION_MONS_LOADED][64];
+    u8 locationText[CONDITION_MONS_LOADED][BOX_NAME_LENGTH + 1];
+    u8 nameText[CONDITION_MONS_LOADED][POKEMON_NAME_BUFFER_SIZE];
+    u8 levelText[CONDITION_MONS_LOADED][16];
     struct ConditionGraph graph;
     u8 numSparkles[CONDITION_MONS_LOADED];
     u8 monMarks[CONDITION_MONS_LOADED];
@@ -43,7 +44,7 @@ static u32 GetConditionReturnCallback(struct Pokenav_ConditionMenu *);
 static u32 OpenMarkingsMenu(struct Pokenav_ConditionMenu *);
 static u8 ConditionGraphHandleDpadInput(struct Pokenav_ConditionMenu *);
 static u8 SwitchConditionSummaryIndex(bool8);
-static void CopyMonNameGenderLocation(s16, u8);
+static void CopyMonNameLevelLocation(s16, u8);
 static void GetMonConditionGraphData(s16, u8);
 static void ConditionGraphDrawMonPic(s16, u8);
 
@@ -241,7 +242,7 @@ bool32 LoadConditionGraphMenuGfx(void)
     switch (menu->state)
     {
     case 0:
-        CopyMonNameGenderLocation(monListPtr->currIndex, 0);
+        CopyMonNameLevelLocation(monListPtr->currIndex, 0);
         break;
     case 1:
         GetMonConditionGraphData(monListPtr->currIndex, 0);
@@ -270,7 +271,7 @@ bool32 LoadConditionGraphMenuGfx(void)
         var = monListPtr->currIndex + 1;
         if (var >= monListPtr->listCount)
             var = 0;
-        CopyMonNameGenderLocation(var, 1);
+        CopyMonNameLevelLocation(var, 1);
         break;
     case 5:
         var = monListPtr->currIndex + 1;
@@ -285,7 +286,7 @@ bool32 LoadConditionGraphMenuGfx(void)
         ConditionGraphDrawMonPic(var, 1);
         break;
     case 7:
-        CopyMonNameGenderLocation((monListPtr->currIndex - 1 >= 0) ? monListPtr->currIndex - 1 : monListPtr->listCount - 1, 2);
+        CopyMonNameLevelLocation((monListPtr->currIndex - 1 >= 0) ? monListPtr->currIndex - 1 : monListPtr->listCount - 1, 2);
         break;
     case 8:
         GetMonConditionGraphData((monListPtr->currIndex - 1 >= 0) ? monListPtr->currIndex - 1 : monListPtr->listCount - 1, 2);
@@ -307,7 +308,7 @@ bool32 LoadNextConditionMenuMonData(u8 mode)
     switch (mode)
     {
     case CONDITION_LOAD_MON_INFO:
-        CopyMonNameGenderLocation(menu->toLoadListIndex, menu->toLoadId);
+        CopyMonNameLevelLocation(menu->toLoadListIndex, menu->toLoadId);
         break;
     case CONDITION_LOAD_GRAPH:
         GetMonConditionGraphData(menu->toLoadListIndex, menu->toLoadId);
@@ -320,147 +321,52 @@ bool32 LoadNextConditionMenuMonData(u8 mode)
     return FALSE;
 }
 
-u8 *CopyStringLeftAlignedToConditionData(u8 *dst, const u8 *src, s16 n)
+// The texts of the CANCEL of the party stay empty
+static void CopyMonNameLevelLocation(s16 listId, u8 loadId)
 {
-    while (*src != EOS)
-        *dst++ = *src++, n--;
-
-    while (n-- > 0)
-        *dst++ = CHAR_SPACE;
-
-    *dst = EOS;
-    return dst;
-}
-
-static u8 *CopyConditionMonNameGender(u8 *str, u16 listId, bool8 skipPadding)
-{
-    u16 boxId, monId, gender, level, lvlDigits;
+    u32 boxId, monId, gender, level;
     enum Species species;
-    struct BoxPokemon *boxMon;
-    u8 *txtPtr, *str_;
-    struct PokenavMonList *monListPtr = GetSubstructPtr(POKENAV_SUBSTRUCT_MON_LIST);
-
-    boxId = monListPtr->monData[listId].boxId;
-    monId = monListPtr->monData[listId].monId;
-    *(str++) = EXT_CTRL_CODE_BEGIN;
-    *(str++) = EXT_CTRL_CODE_BACKGROUND;
-    *(str++) = TEXT_COLOR_TRANSPARENT;
-    *(str++) = EXT_CTRL_CODE_BEGIN;
-    *(str++) = EXT_CTRL_CODE_TEXT_COLORS;
-    *(str++) = TEXT_COLOR_BLUE;
-    *(str++) = TEXT_COLOR_LIGHT_BLUE;
-    *(str++) = TEXT_COLOR_TRANSPARENT;
-
-    if (GetBoxOrPartyMonData(boxId, monId, MON_DATA_IS_EGG, NULL))
-        return StringCopyPadded(str, gText_EggNickname, CHAR_SPACE, POKEMON_NAME_LENGTH + 2);
-
-    GetBoxOrPartyMonData(boxId, monId, MON_DATA_NICKNAME, str);
-    StringGet_Nickname(str);
-    species = GetBoxOrPartyMonData(boxId, monId, MON_DATA_SPECIES, NULL);
-    if (boxId == TOTAL_BOXES_COUNT)
-    {
-        level = GetMonData(&gParties[B_TRAINER_PLAYER][monId], MON_DATA_LEVEL);
-        gender = GetMonGender(&gParties[B_TRAINER_PLAYER][monId]);
-    }
-    else
-    {
-        boxMon = GetBoxedMonPtr(boxId, monId);
-        gender = GetBoxMonGender(boxMon);
-        level = GetLevelFromBoxMonExp(boxMon);
-    }
-
-    if ((species == SPECIES_NIDORAN_F || species == SPECIES_NIDORAN_M) && !StringCompare(str, GetSpeciesName(species)))
-        gender = MON_GENDERLESS;
-
-    str_ = str; // For some reason, a variable is needed to match.
-    while (*str_ != EOS)
-        (str_++);
-
-    str_ = WrapFontIdToFit(str, str_, FONT_NORMAL, 57);
-
-    *(str_++) = EXT_CTRL_CODE_BEGIN;
-    *(str_++) = EXT_CTRL_CODE_SKIP;
-    *(str_++) = 60;
-    switch (gender)
-    {
-    default:
-        *(str_++) = CHAR_SPACER; // Genderless
-        break;
-    case MON_MALE:
-        *(str_++) = EXT_CTRL_CODE_BEGIN;
-        *(str_++) = EXT_CTRL_CODE_TEXT_COLORS;
-        *(str_++) = TEXT_COLOR_RED;
-        *(str_++) = TEXT_COLOR_LIGHT_RED;
-        *(str_++) = TEXT_COLOR_TRANSPARENT;
-        *(str_++) = CHAR_MALE;
-        break;
-    case MON_FEMALE:
-        *(str_++) = EXT_CTRL_CODE_BEGIN;
-        *(str_++) = EXT_CTRL_CODE_TEXT_COLORS;
-        *(str_++) = TEXT_COLOR_GREEN;
-        *(str_++) = TEXT_COLOR_LIGHT_GREEN;
-        *(str_++) = TEXT_COLOR_TRANSPARENT;
-        *(str_++) = CHAR_FEMALE;
-        break;
-    }
-
-    *(str_++) = EXT_CTRL_CODE_BEGIN;
-    *(str_++) = EXT_CTRL_CODE_TEXT_COLORS;
-    *(str_++) = TEXT_COLOR_BLUE;
-    *(str_++) = TEXT_COLOR_LIGHT_BLUE;
-    *(str_++) = TEXT_COLOR_TRANSPARENT;
-    *(str_++) = CHAR_SLASH;
-    *(str_++) = CHAR_EXTRA_SYMBOL;
-    *(str_++) = CHAR_LV_2;
-    txtPtr = str_;
-    str_ = ConvertIntToDecimalStringN(str_, level, STR_CONV_MODE_LEFT_ALIGN, 3);
-    lvlDigits = str_ - txtPtr;
-    *(str_++) = CHAR_SPACE;
-    if (!skipPadding)
-    {
-        lvlDigits = 3 - lvlDigits;
-        while (lvlDigits-- != 0)
-            *(str_++) = CHAR_SPACE;
-    }
-
-    *str_ = EOS;
-    return str_;
-}
-
-static void CopyMonNameGenderLocation(s16 listId, u8 loadId)
-{
-    u16 boxId;
+    u8 *name;
     struct Pokenav_ConditionMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU);
     struct PokenavMonList *monListPtr = GetSubstructPtr(POKENAV_SUBSTRUCT_MON_LIST);
 
-    if (listId != (IsConditionMenuSearchMode() ? monListPtr->listCount : monListPtr->listCount - 1))
+    name = menu->nameText[loadId];
+    name[0] = EOS;
+    menu->levelText[loadId][0] = EOS;
+    menu->locationText[loadId][0] = EOS;
+    if (listId == (IsConditionMenuSearchMode() ? monListPtr->listCount : monListPtr->listCount - 1))
+        return;
+
+    boxId = monListPtr->monData[listId].boxId;
+    monId = monListPtr->monData[listId].monId;
+    if (boxId == TOTAL_BOXES_COUNT)
+        StringCopy(menu->locationText[loadId], gText_InParty);
+    else
+        StringCopy(menu->locationText[loadId], GetBoxNamePtr(boxId));
+
+    if (GetBoxOrPartyMonData(boxId, monId, MON_DATA_IS_EGG, NULL))
     {
-        u16 i = 0;
-        CopyConditionMonNameGender(menu->nameText[loadId], listId, FALSE);
-        boxId = monListPtr->monData[listId].boxId;
-        menu->locationText[loadId][i++] = EXT_CTRL_CODE_BEGIN;
-        menu->locationText[loadId][i++] = EXT_CTRL_CODE_BACKGROUND;
-        menu->locationText[loadId][i++] = TEXT_COLOR_TRANSPARENT;
-        menu->locationText[loadId][i++] = EXT_CTRL_CODE_BEGIN;
-        menu->locationText[loadId][i++] = EXT_CTRL_CODE_TEXT_COLORS;
-        menu->locationText[loadId][i++] = TEXT_COLOR_BLUE;
-        menu->locationText[loadId][i++] = TEXT_COLOR_LIGHT_BLUE;
-        menu->locationText[loadId][i++] = TEXT_COLOR_TRANSPARENT;
-        if (boxId == TOTAL_BOXES_COUNT)
-            CopyStringLeftAlignedToConditionData(&menu->locationText[loadId][i], gText_InParty, BOX_NAME_LENGTH);
-        else
-            CopyStringLeftAlignedToConditionData(&menu->locationText[loadId][i], GetBoxNamePtr(boxId), BOX_NAME_LENGTH);
+        StringCopy(name, gText_EggNickname);
+        return;
+    }
+
+    GetBoxOrPartyMonData(boxId, monId, MON_DATA_NICKNAME, name);
+    StringGet_Nickname(name);
+    if (boxId == TOTAL_BOXES_COUNT)
+    {
+        gender = GetMonGender(&gParties[B_TRAINER_PLAYER][monId]);
+        level = GetMonData(&gParties[B_TRAINER_PLAYER][monId], MON_DATA_LEVEL);
     }
     else
     {
-        for (u16 i = 0; i < POKEMON_NAME_LENGTH + 2; i++)
-            menu->nameText[loadId][i] = CHAR_SPACE;
-        menu->nameText[loadId][POKEMON_NAME_LENGTH + 2] = EOS;
-
-        for (u16 i = 0; i < BOX_NAME_LENGTH; i++)
-            menu->locationText[loadId][i] = CHAR_SPACE;
-        menu->locationText[loadId][BOX_NAME_LENGTH] = EOS;
+        gender = GetBoxMonGender(GetBoxedMonPtr(boxId, monId));
+        level = GetLevelFromBoxMonExp(GetBoxedMonPtr(boxId, monId));
     }
+    // The name of a Nidoran already has the symbol
+    species = GetBoxOrPartyMonData(boxId, monId, MON_DATA_SPECIES, NULL);
+    if ((species == SPECIES_NIDORAN_F || species == SPECIES_NIDORAN_M) && !StringCompare(name, GetSpeciesName(species)))
+        gender = MON_GENDERLESS;
+    CopyMonPageLevel(menu->levelText[loadId], gender, level);
 }
 
 static void InitPartyConditionListParameters(void)
@@ -585,6 +491,12 @@ u8 *GetConditionMonNameText(u8 loadId)
 {
     struct Pokenav_ConditionMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU);
     return menu->nameText[loadId];
+}
+
+u8 *GetConditionMonLevelText(u8 loadId)
+{
+    struct Pokenav_ConditionMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_CONDITION_GRAPH_MENU);
+    return menu->levelText[loadId];
 }
 
 u8 *GetConditionMonLocationText(u8 loadId)

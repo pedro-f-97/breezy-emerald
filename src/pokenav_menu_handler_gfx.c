@@ -365,30 +365,16 @@ static u32 LoopedTask_ReShowDescription(s32 state)
 }
 
 // For selecting a feature option from a menu, e.g. the Map, Match Call, Beauty search, etc.
-// The map and Match Call keep the top bar, the other features still have the help bar at the bottom
 static u32 LoopedTask_OpenPokenavFeature(s32 state)
 {
-    u32 item = GetCurrentMenuItemId();
-    bool32 keepsBar = item == POKENAV_MENUITEM_MAP || item == POKENAV_MENUITEM_MATCH_CALL;
-
     switch (state)
     {
     case 0:
         PlaySE(SE_SELECT);
-        if (!keepsBar)
-            PrintHelpBarText(GetHelpBarTextId());
-        if (GetPokenavMenuType() >= POKENAV_MENU_TYPE_CONDITION)
-            LoadLeftHeaderGfxForIndex(POKENAV_GFX_CONDITION_MENU); // the condition pages only show it
-        return LT_INC_AND_PAUSE;
-    case 1:
-        if (WaitForHelpBar())
-            return LT_PAUSE;
-        if (!keepsBar)
-            SlideMenuHeaderUp();
         PokenavFadeScreen(POKENAV_FADE_TO_BLACK);
         return LT_INC_AND_PAUSE;
-    case 2:
-        if (IsPaletteFadeActive() || (!keepsBar && MainMenuLoopedTaskIsBusy()))
+    case 1:
+        if (IsPaletteFadeActive())
             return LT_PAUSE;
         HideBg(1);
         HideBg(3);

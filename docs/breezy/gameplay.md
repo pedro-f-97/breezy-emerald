@@ -144,13 +144,16 @@ Systems written or changed for the project, with their main code.
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
   because the map takes the other backgrounds. Pages drawn on windows (options,
-  Berry tag, PokéNav menus and Match Call) use `DrawPageBar()`, `DrawPagePanel()`,
-  `DrawPageLabel()` and `DrawPageRow()`.
+  Berry tag and the PokéNav) use `DrawPageBar()`, `DrawPagePanel()`,
+  `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
+  `src/pokenav_mon_page.c`.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon
   with Ribbons). When a registered Trainer on the current map wants a
   rematch, MATCH CALL has a "!", in place of the blue light
   (`src/pokenav_menu_handler_gfx.c`).
+- **Ribbons page**: the selected Ribbon's description always shows, also before
+  pressing A (`src/pokenav_ribbons_summary.c`).
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the

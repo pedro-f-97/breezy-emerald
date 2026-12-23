@@ -30,6 +30,10 @@ enum {
     MENU_COLOR_INACTIVE_SHADOW,
 };
 
+// Loaded by LoadPageGenderColors, for pages without dimmed or inactive text
+#define MENU_COLOR_MALE    MENU_COLOR_DIMMED
+#define MENU_COLOR_FEMALE  MENU_COLOR_INACTIVE
+
 // A page drawn pixel by pixel on two windows: the top bar and everything under it.
 // Coordinates are those of the page window
 #define PAGE_TOP          16
@@ -62,6 +66,8 @@ void HighlightItemScreenRow(u32 listWindowId, u32 row);
 void FillItemScreenBar(u32 windowId);
 void FillItemScreenDescription(u32 windowId);
 void LoadEmeraldPagePalette(u32 paletteNum);
+void LoadPageGenderColors(u32 paletteNum);
+u8 *CopyPageGenderSymbol(u8 *dest, u32 gender);
 void DrawPageBar(u32 windowId, const u8 *title);
 void DrawPagePanel(u32 windowId, u32 x, u32 y, u32 width, u32 height);
 void DrawPageRow(u32 windowId, u32 x, u32 y, u32 width, bool32 selected);
