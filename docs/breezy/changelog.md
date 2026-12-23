@@ -116,6 +116,7 @@ a new one. Details live in the other documents; history lives in git.
 - Escape Rope is consumable.
 - Poké Marts sell by badge count, with special items per city.
 - The Slateport City market sells evolution stones.
+- The Seashore House has no battles and gives its Soda Pops for free.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500
   and is the only way to relearn moves.
 - New Medicine Bag pocket; larger, auto-sorted pockets.

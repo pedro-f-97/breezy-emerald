@@ -121,6 +121,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Route 103 Required Youngster | Implemented – Untested | `trainers.md` |
 | Route 104 Grass Trainers | Implemented – Untested | `trainers.md` |
 | Petalburg Woods Cut Path Trainers | Implemented – Untested | `trainers.md` |
+| Seashore House without Battles | Implemented – Untested | `world.md` |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
 | Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers, Matt, Archie and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
 | Gym Leader Rematches per Badge | Planned | See Plans |

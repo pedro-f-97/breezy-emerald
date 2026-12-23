@@ -553,7 +553,7 @@ Route109_Text_ZigzagoonCry:
 
 Route109_Text_SeashoreHouseSign:
 	.string "SEASHORE HOUSE\p"
-	.string "“May hot battles rage on hot sands!\n"
+	.string "“Ice-cold SODA POP on hot sands!\n"
 	.string "The place for hot TRAINERS!”$"
 
 Route109_Text_TrainerTipsSign:

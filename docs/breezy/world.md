@@ -452,6 +452,8 @@ Psyducks.
 - **Route 108**: extended to the north; the entrance of the Aqua Hideout is
   here, on a rock island in the east reached by surfing, instead of in the
   Lilycove City cove.
+- **Route 109**: the Seashore House has no battles; its owner gives the six
+  Soda Pops at the first visit and then sells them.
 - **Lilycove City**: Department Store 3F's right counter is empty (X items);
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism
