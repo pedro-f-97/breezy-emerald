@@ -56,8 +56,8 @@ Route 112 (25–28, reached early from the north of Route 111), Desert and
 Desert Passage (25–28), Rocky Canyon (27–30), Route 119 (30–33), Route 118 (31–34), Route 117 (31–34), Mauville City (33–36),
 New Mauville (33–37), Fiery Path (26–28, entered from the south after
 Mauville City), Magma Hideout (37–40, one table for every floor), Jagged Pass (38–41).
-Surfing: Lv. 15–21 on the early coasts; Lv. 37–41 on Routes 107 to 109
-and in Slateport City.
+Surfing: Lv. 15–21 on the early coasts; Lv. 37–41 from Route 106 and
+Dewford Town to Route 109 and Slateport City.
 
 ### Species notes
 

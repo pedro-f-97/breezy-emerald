@@ -4613,29 +4613,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_WINGULL"
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MANTINE"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_SHARPEDO"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_SHARPEDO"
               }
             ]
           },
@@ -4650,47 +4650,47 @@
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_FINNEON"
+                "species": "SPECIES_KRABBY"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_REMORAID"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_CLAUNCHER"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_STARYU"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_KINGLER"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_OCTILLERY"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_STARMIE"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_STARMIE"
               }
             ]
           }
@@ -10324,29 +10324,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_WINGULL"
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MANTINE"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MANTINE"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_MANTINE"
               }
             ]
           },
@@ -10356,52 +10356,52 @@
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_KRABBY"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 25,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 25,
-                "max_level": 35,
                 "species": "SPECIES_TENTACOOL"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_REMORAID"
+              },
+              {
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_STARYU"
+              },
+              {
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_DRATINI"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_KINGLER"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_OCTILLERY"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_STARMIE"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_CORSOLA"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_DRAGONAIR"
               }
             ]
           }
