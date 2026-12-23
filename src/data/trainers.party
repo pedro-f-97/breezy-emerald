@@ -994,21 +994,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 25
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Shuckle
+Level: 48
+IVs: 15 HP / 5 Atk / 11 Def / 3 SpA / 10 SpD / 2 Spe
+Ability: Sturdy
+Gentle Nature
+- Rock Slide
+- Bug Bite
+- Rollout
+- Rest
 
-Sandslash
-Level: 25
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Carbink @ Hard Stone
+Level: 48
+IVs: 10 HP / 4 Atk / 16 Def / 11 SpA / 7 SpD / 6 Spe
+Ability: Clear Body
+Hardy Nature
+- Power Gem
+- Smack Down
+- Light Screen
+- Harden
+
+Bronzong @ Sitrus Berry
+Level: 49
+IVs: 18 HP / 11 Atk / 9 Def / 7 SpA / 14 SpD / 2 Spe
+Ability: Heatproof
+Sassy Nature
+- Gyro Ball
+- Extrasensory
+- Confuse Ray
+- Block
 
 === TRAINER_DUSTY_2 ===
 Name: DUSTY
@@ -3543,9 +3557,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bibarel @ Oran Berry
+Level: 48
+IVs: 14 HP / 11 Atk / 8 Def / 3 SpA / 9 SpD / 6 Spe
+Ability: Unaware
+Brave Nature
+- Crunch
+- Aqua Jet
+- Super Fang
+- Take Down
+
+Simipour
+Level: 48
+IVs: 8 HP / 10 Atk / 6 Def / 17 SpA / 5 SpD / 9 Spe
+Ability: Gluttony
+Naive Nature
+- Scald
+- Lick
+- Fury Swipes
+- Leer
 
 === TRAINER_DOUGLAS ===
 Name: DOUGLAS
@@ -8488,17 +8518,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magikarp
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados
+Level: 48
+IVs: 11 HP / 15 Atk / 6 Def / 4 SpA / 9 SpD / 7 Spe
+Ability: Intimidate
+Lax Nature
+- Waterfall
+- Bite
+- Thrash
+- Scary Face
 
-Tentacool
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Quagsire @ Oran Berry
+Level: 48
+IVs: 17 HP / 8 Atk / 10 Def / 5 SpA / 7 SpD / 3 Spe
+Ability: Damp
+Relaxed Nature
+- Aqua Tail
+- Mud Shot
+- Yawn
+- Slam
 
-Magikarp
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Octillery
+Level: 48
+IVs: 9 HP / 7 Atk / 5 Def / 18 SpA / 6 SpD / 4 Spe
+Ability: Suction Cups
+Quirky Nature
+- Octazooka
+- Psybeam
+- Rock Blast
+- Bubble Beam
 
 === TRAINER_NED ===
 Name: NED
@@ -10739,9 +10787,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wailmer
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Clawitzer @ Mystic Water
+Level: 48
+IVs: 9 HP / 4 Atk / 10 Def / 19 SpA / 8 SpD / 14 Spe
+Ability: Mega Launcher
+Modest Nature
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Aqua Jet
+
+Milotic
+Level: 49
+IVs: 11 HP / 6 Atk / 8 Def / 10 SpA / 14 SpD / 5 Spe
+Ability: Cute Charm
+Docile Nature
+- Surf
+- Disarming Voice
+- Twister
+- Attract
 
 === TRAINER_DENISE ===
 Name: DENISE
@@ -18506,13 +18570,25 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandshrew
-Level: 25
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Cofagrigus @ Spell Tag
+Level: 48
+IVs: 10 HP / 3 Atk / 17 Def / 11 SpA / 8 SpD / 5 Spe
+Ability: Mummy
+Bold Nature
+- Shadow Ball
+- Will O Wisp
+- Night Shade
+- Mean Look
 
-Sandshrew
-Level: 25
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Malamar
+Level: 48
+IVs: 9 HP / 16 Atk / 7 Def / 5 SpA / 10 SpD / 6 Spe
+Ability: Suction Cups
+Quirky Nature
+- Night Slash
+- Psycho Cut
+- Swagger
+- Wrap
 
 === TRAINER_JOSUE ===
 Name: JOSUE
@@ -18523,13 +18599,25 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Taillow
-Level: 25
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Noctowl @ Sitrus Berry
+Level: 48
+IVs: 16 HP / 5 Atk / 8 Def / 10 SpA / 11 SpD / 7 Spe
+Ability: Keen Eye
+Calm Nature
+- Air Slash
+- Extrasensory
+- Hypnosis
+- Take Down
 
-Wingull
-Level: 25
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Xatu @ Sharp Beak
+Level: 48
+IVs: 7 HP / 9 Atk / 4 Def / 15 SpA / 6 SpD / 11 Spe
+Ability: Early Bird
+Rash Nature
+- Psychic
+- Air Slash
+- Confuse Ray
+- Night Shade
 
 === TRAINER_CAMRON ===
 Name: CAMRON
