@@ -350,13 +350,9 @@ void InitBgTemplates(const struct BgTemplate *templates, int count)
 
 void DrawPokenavBar(const u8 *title, u32 helpTextId)
 {
-    static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_PANEL, MENU_COLOR_BAR_SHADOW};
     struct Pokenav_MainMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
-    const u8 *help = sHelpBarTexts[helpTextId];
-    u32 x = DISPLAY_WIDTH - 6 - GetStringWidth(FONT_NARROW, help, 0);
 
-    DrawPageBar(menu->barWindowId, title);
-    AddTextPrinterParameterized4(menu->barWindowId, FONT_NARROW, x, 0, 0, 0, sColors, TEXT_SKIP_DRAW, help);
+    DrawPageBarWithHelp(menu->barWindowId, title, sHelpBarTexts[helpTextId]);
     CopyWindowToVram(menu->barWindowId, COPYWIN_FULL);
 }
 

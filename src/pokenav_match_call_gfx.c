@@ -48,8 +48,6 @@
 #define INFO_HEIGHT            119
 #define INFO_LABEL_X           (LEFT_X + 4)
 #define INFO_LABEL_WIDTH       (LEFT_WIDTH - 8)
-#define TRAINER_BG_WIDTH       96
-#define TRAINER_BG_HEIGHT      120
 #define OPTIONS_Y              (INFO_Y + 5)
 #define OPTION_HEIGHT          18
 
@@ -126,7 +124,6 @@ static u32 ShowCheckPageDown(s32);
 static u32 ExitCheckPage(s32);
 static u32 ExitMatchCall(s32);
 
-static const u8 sTrainerBackground_Gfx[] = INCGFX_U8("graphics/pokenav/match_call/trainer_bg.png", ".4bpp");
 static const u16 sPokeball_Pal[] = INCGFX_U16("graphics/pokenav/match_call/pokeball.pal", ".gbapal");
 static const u32 sPokeball_Gfx[] = INCGFX_U32("graphics/pokenav/match_call/pokeball.png", ".4bpp.smol");
 
@@ -961,8 +958,7 @@ static bool32 IsDma3ManagerBusyWithBgCopy1(struct Pokenav_MatchCallGfx *gfx)
 
 static void UpdateWindowsToShowCheckPage(struct Pokenav_MatchCallGfx *gfx)
 {
-    BlitBitmapRectToWindow(gfx->pageWindowId, sTrainerBackground_Gfx, 0, 0, TRAINER_BG_WIDTH, TRAINER_BG_HEIGHT,
-                           LEFT_X + 2, INFO_Y + 2, LEFT_WIDTH - 4, INFO_HEIGHT - 4);
+    DrawPageTrainerBackground(gfx->pageWindowId, LEFT_X, INFO_Y, 0, 0, LEFT_WIDTH - 4, INFO_HEIGHT - 4);
     CopyWindowToVram(gfx->pageWindowId, COPYWIN_GFX);
 }
 

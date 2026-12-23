@@ -144,7 +144,7 @@ Systems written or changed for the project, with their main code.
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
   because the map takes the other backgrounds. Pages drawn on windows (options,
-  Berry tag and the PokéNav) use `DrawPageBar()`, `DrawPagePanel()`,
+  Berry tag, the PokéNav and the Trainer Card) use `DrawPageBar()`, `DrawPagePanel()`,
   `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
   `src/pokenav_mon_page.c`.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
@@ -154,6 +154,9 @@ Systems written or changed for the project, with their main code.
   (`src/pokenav_menu_handler_gfx.c`).
 - **Ribbons page**: the selected Ribbon's description always shows, also before
   pressing A (`src/pokenav_ribbons_summary.c`).
+- **Trainer Card**: always green, with its stars in gold instead of a color for
+  each star; the back lists every record, also those at zero. A turns the card
+  over and B closes it from both sides (`src/trainer_card.c`).
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the

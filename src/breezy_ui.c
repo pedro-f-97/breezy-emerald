@@ -16,6 +16,7 @@
 static const u32 sEmeraldBgTiles[] = INCGFX_U32("graphics/breezy_ui/emerald_bg.png", ".4bpp.smol");
 static const u32 sEmeraldBgTilemap[] = INCGFX_U32("graphics/breezy_ui/emerald_bg.bin", ".smolTM");
 static const u16 sEmeraldBgPal[] = INCGFX_U16("graphics/breezy_ui/emerald_bg.png", ".gbapal");
+static const u8 sTrainerBackground_Gfx[] = INCGFX_U8("graphics/breezy_ui/trainer_bg.png", ".4bpp");
 
 // Draws the background on a BG of its own, already initialized and without a tilemap buffer.
 // Writes directly to VRAM, so call it while the screen is not shown. Needs 306 tiles from baseTile.
@@ -115,6 +116,26 @@ void DrawPageBar(u32 windowId, const u8 *title)
 
     FillItemScreenBar(windowId);
     AddTextPrinterParameterized4(windowId, FONT_NORMAL, 6, 0, 0, 0, sColors, TEXT_SKIP_DRAW, title);
+}
+
+// With the controls of the page on the right
+void DrawPageBarWithHelp(u32 windowId, const u8 *title, const u8 *help)
+{
+    static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_PANEL, MENU_COLOR_BAR_SHADOW};
+    u32 x = DISPLAY_WIDTH - 6 - GetStringWidth(FONT_NARROW, help, 0);
+
+    DrawPageBar(windowId, title);
+    AddTextPrinterParameterized4(windowId, FONT_NARROW, x, 0, 0, 0, sColors, TEXT_SKIP_DRAW, help);
+}
+
+// The background of the picture of a Trainer, with a floor under it, inside of the panel at x, y.
+// The image is 89x115 pixels; srcX and srcY cut its left and top
+void DrawPageTrainerBackground(u32 windowId, u32 x, u32 y, u32 srcX, u32 srcY, u32 width, u32 height)
+{
+    // The first and last rows are shorter, for the corners of the panel
+    BlitBitmapRectToWindow(windowId, sTrainerBackground_Gfx, srcX + 1, srcY, 96, 120, x + 3, y + 2, width - 2, 1);
+    BlitBitmapRectToWindow(windowId, sTrainerBackground_Gfx, srcX, srcY + 1, 96, 120, x + 2, y + 3, width, height - 2);
+    BlitBitmapRectToWindow(windowId, sTrainerBackground_Gfx, srcX + 1, srcY + height - 1, 96, 120, x + 3, y + height + 1, width - 2, 1);
 }
 
 // A light panel with a thin frame and cut corners

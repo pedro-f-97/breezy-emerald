@@ -69,6 +69,8 @@ void LoadEmeraldPagePalette(u32 paletteNum);
 void LoadPageGenderColors(u32 paletteNum);
 u8 *CopyPageGenderSymbol(u8 *dest, u32 gender);
 void DrawPageBar(u32 windowId, const u8 *title);
+void DrawPageBarWithHelp(u32 windowId, const u8 *title, const u8 *help);
+void DrawPageTrainerBackground(u32 windowId, u32 x, u32 y, u32 srcX, u32 srcY, u32 width, u32 height);
 void DrawPagePanel(u32 windowId, u32 x, u32 y, u32 width, u32 height);
 void DrawPageRow(u32 windowId, u32 x, u32 y, u32 width, bool32 selected);
 void PrintPageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y);
