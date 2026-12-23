@@ -692,6 +692,29 @@ static void RecolorMenuOption(u32 left, u32 top, u32 width, u32 height, u32 from
     }
 }
 
+// Moves the highlight bar of a scrolling list to one of its rows, over the whole width of the window.
+// The window needs an opaque background and MENU_HIGHLIGHT_COLOR in its palette.
+void HighlightWindowRow(u32 windowId, u32 top, u32 height)
+{
+    u32 width = GetWindowAttribute(windowId, WINDOW_WIDTH);
+    u32 numWords = width * GetWindowAttribute(windowId, WINDOW_HEIGHT) * TILE_HEIGHT;
+    u32 *tiles = (u32 *)GetWindowAttribute(windowId, WINDOW_TILE_DATA);
+
+    for (u32 i = 0; i < numWords; i++) // eight pixels at a time
+    {
+        u32 y = i / (width * TILE_HEIGHT) * TILE_HEIGHT + i % TILE_HEIGHT;
+        bool32 selected = (y >= top && y < top + height);
+        u32 from = selected ? TEXT_COLOR_WHITE : MENU_HIGHLIGHT_COLOR;
+        u32 other = tiles[i] ^ (from * 0x11111111); // the pixels to change are 0
+        u32 mask;
+
+        other |= other >> 1;
+        other |= other >> 2;
+        mask = (~other & 0x11111111) * 0xF;
+        tiles[i] ^= mask & ((TEXT_COLOR_WHITE ^ MENU_HIGHLIGHT_COLOR) * 0x11111111u);
+    }
+}
+
 static bool32 MenuHasHighlight(void)
 {
     u32 palette = GetWindowAttribute(sMenu.windowId, WINDOW_PALETTE_NUM);

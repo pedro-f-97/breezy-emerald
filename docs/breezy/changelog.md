@@ -116,6 +116,7 @@ a new one. Details live in the other documents; history lives in git.
 - One Bike with Mach and Acro modes, switched with L.
 - Escape Rope is consumable.
 - Poké Marts sell by badge count, with special items per city.
+- Shops always show how many of an item are in the Bag.
 - The Slateport City market sells evolution stones.
 - The Seashore House has no battles and gives its Soda Pops for free.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500
@@ -161,7 +162,7 @@ a new one. Details live in the other documents; history lives in git.
 - Smaller menu font; the START menu fits on screen.
 - Emerald-cut frame on every window, dialogue box and menu, with the
   selected option highlighted; the FRAME option was removed.
-- Cut emerald background and green panels on the Pokédex, DexNav, party, summary and Bag screens.
+- Cut emerald background and green panels on the Pokédex, DexNav, party, summary, Bag and shop screens.
 
 ## Tools
 

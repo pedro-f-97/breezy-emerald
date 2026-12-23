@@ -136,10 +136,14 @@ Systems written or changed for the project, with their main code.
   (`graphics/text_window/1.png`; `message_box.png` for dialogue) and the
   FRAME option was removed. Menus built with `src/menu.c` draw a highlight
   bar behind the selected option when the window's palette has
-  `MENU_HIGHLIGHT_COLOR` (`include/menu.h`). The windows and text use light
+  `MENU_HIGHLIGHT_COLOR` (`include/menu.h`); scrolling lists with an opaque
+  window can use `HighlightWindowRow()`. The windows and text use light
   backgrounds and dark green text; other colors only where they carry
   information. Menu screens draw the cut emerald background with
-  `LoadEmeraldBackground()` (`src/breezy_ui.c`).
+  `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop, whose own
+  tilemap includes it because the map takes the other backgrounds.
+- **Shop screen**: the quantity in the Bag always shows, except for
+  decorations (`src/shop.c`).
 - **Smaller menu font**: `MENU_FONT` and `MENU_FONT_NARROW`
   (`include/menu.h`); START menu rows 14 pixels (`START_MENU_ROW_HEIGHT`).
 - **Continue screen**: `src/continue_menu.c`, used when the save is valid
