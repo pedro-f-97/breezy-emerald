@@ -4,11 +4,17 @@ AbandonedShip_CaptainsOffice_MapScripts::
 AbandonedShip_CaptainsOffice_EventScript_CaptSternAide::
 	lock
 	faceplayer
+	goto_if_unset FLAG_HIDE_ABANDONED_SHIP_TEAM_AQUA, AbandonedShip_CaptainsOffice_EventScript_TeamAquaBargedIn
 	goto_if_set FLAG_EXCHANGED_SCANNER, AbandonedShip_CaptainsOffice_EventScript_ThisIsSSCactus
 	checkitem ITEM_SCANNER
 	goto_if_eq VAR_RESULT, TRUE, AbandonedShip_CaptainsOffice_EventScript_CanYouDeliverScanner
 	goto_if_set FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER, AbandonedShip_CaptainsOffice_EventScript_ThisIsSSCactus
 	msgbox AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner, MSGBOX_DEFAULT
+	release
+	end
+
+AbandonedShip_CaptainsOffice_EventScript_TeamAquaBargedIn::
+	msgbox AbandonedShip_CaptainsOffice_Text_TeamAquaBargedIn, MSGBOX_DEFAULT
 	release
 	end
 
@@ -21,6 +27,16 @@ AbandonedShip_CaptainsOffice_EventScript_ThisIsSSCactus::
 	msgbox AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus, MSGBOX_DEFAULT
 	release
 	end
+
+AbandonedShip_CaptainsOffice_Text_TeamAquaBargedIn:
+	.string "I'm investigating this ship on behalf\n"
+	.string "of CAPT. STERN, but TEAM AQUA barged\l"
+	.string "in and is turning it upside down!\p"
+	.string "The FRILLISH and JELLICENT living\n"
+	.string "below deck fled out to sea.\l"
+	.string "I've never seen them so furious!\p"
+	.string "I'm sure they would come home if\n"
+	.string "those thugs left…$"
 
 AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner:
 	.string "I'm investigating this ship on behalf\n"

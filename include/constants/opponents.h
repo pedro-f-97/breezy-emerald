@@ -70,7 +70,7 @@
 #define TRAINER_LOLA_5                       63
 #define TRAINER_RICKY_1                      64
 #define TRAINER_SIMON                        65
-#define TRAINER_CHARLIE                      66
+#define TRAINER_GRUNT_ABANDONED_SHIP_1 66 // Breezy Emerald: former TRAINER_CHARLIE
 #define TRAINER_RICKY_2                      67
 #define TRAINER_RICKY_3                      68
 #define TRAINER_RICKY_4                      69
@@ -155,7 +155,7 @@
 #define TRAINER_STEVE_3                     148
 #define TRAINER_STEVE_4                     149
 #define TRAINER_STEVE_5                     150
-#define TRAINER_LUIS                        151
+#define TRAINER_MATT_ABANDONED_SHIP 151 // Breezy Emerald: former TRAINER_LUIS
 #define TRAINER_DOMINIK                     152
 #define TRAINER_DOUGLAS                     153
 #define TRAINER_DARRIN                      154
@@ -379,7 +379,7 @@
 #define TRAINER_MARIA_4                     372
 #define TRAINER_MARIA_5                     373
 #define TRAINER_CAMDEN                      374
-#define TRAINER_DEMETRIUS                   375
+#define TRAINER_GRUNT_ABANDONED_SHIP_2 375 // Breezy Emerald: former TRAINER_DEMETRIUS
 #define TRAINER_ISAIAH_1                    376
 #define TRAINER_PABLO_1                     377
 #define TRAINER_CHASE                       378
@@ -422,7 +422,7 @@
 #define TRAINER_YASU                        415
 #define TRAINER_TAKASHI                     416
 #define TRAINER_DIANNE                      417
-#define TRAINER_JANI                        418
+#define TRAINER_GRUNT_ABANDONED_SHIP_3 418 // Breezy Emerald: former TRAINER_JANI
 #define TRAINER_LAO_1                       419
 #define TRAINER_LUNG                        420
 #define TRAINER_LAO_2                       421
@@ -500,7 +500,7 @@
 #define TRAINER_DWAYNE                      493
 #define TRAINER_PHILLIP                     494
 #define TRAINER_LEONARD                     495
-#define TRAINER_DUNCAN                      496
+#define TRAINER_GRUNT_ABANDONED_SHIP_5 496 // Breezy Emerald: former TRAINER_DUNCAN
 #define TRAINER_ERNEST_2                    497
 #define TRAINER_ERNEST_3                    498
 #define TRAINER_ERNEST_4                    499
@@ -551,7 +551,7 @@
 #define TRAINER_ISAAC_5                     544
 #define TRAINER_LYDIA_1                     545
 #define TRAINER_HALLE                       546
-#define TRAINER_GARRISON                    547
+#define TRAINER_GRUNT_ABANDONED_SHIP_4 547 // Breezy Emerald: former TRAINER_GARRISON
 #define TRAINER_LYDIA_2                     548
 #define TRAINER_LYDIA_3                     549
 #define TRAINER_LYDIA_4                     550

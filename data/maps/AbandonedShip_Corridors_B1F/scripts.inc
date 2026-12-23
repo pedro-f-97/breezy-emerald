@@ -1,7 +1,12 @@
 AbandonedShip_Corridors_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AbandonedShip_Corridors_B1F_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, AbandonedShip_Corridors_B1F_OnResume
 	map_script MAP_SCRIPT_ON_LOAD, AbandonedShip_Corridors_B1F_OnLoad
 	.byte 0
+
+AbandonedShip_Corridors_B1F_OnTransition:
+	call_if_unset FLAG_HIDE_ABANDONED_SHIP_TEAM_AQUA, AbandonedShip_EventScript_HideVisitors
+	end
 
 AbandonedShip_Corridors_B1F_OnResume:
 	setdivewarp MAP_ABANDONED_SHIP_UNDERWATER1, 5, 4
@@ -48,24 +53,10 @@ AbandonedShip_Corridors_B1F_EventScript_DoorIsUnlocked::
 	releaseall
 	end
 
-AbandonedShip_Corridors_B1F_EventScript_Duncan::
-	trainerbattle_single TRAINER_DUNCAN, AbandonedShip_Corridors_B1F_Text_DuncanIntro, AbandonedShip_Corridors_B1F_Text_DuncanDefeat
-	msgbox AbandonedShip_Corridors_B1F_Text_DuncanPostBattle, MSGBOX_AUTOCLOSE
+AbandonedShip_Corridors_B1F_EventScript_Grunt5::
+	trainerbattle_single TRAINER_GRUNT_ABANDONED_SHIP_5, AbandonedShip_Corridors_B1F_Text_Grunt5Intro, AbandonedShip_Corridors_B1F_Text_Grunt5Defeat
+	msgbox AbandonedShip_Corridors_B1F_Text_Grunt5PostBattle, MSGBOX_AUTOCLOSE
 	end
-
-AbandonedShip_Corridors_B1F_Text_DuncanIntro:
-	.string "When we go out to sea, we SAILORS\n"
-	.string "always bring our POKéMON.\l"
-	.string "How about a quick battle?$"
-
-AbandonedShip_Corridors_B1F_Text_DuncanDefeat:
-	.string "Whoops, I'm sunk!$"
-
-AbandonedShip_Corridors_B1F_Text_DuncanPostBattle:
-	.string "The ship's bottom has sunk into the\n"
-	.string "depths.\p"
-	.string "If a POKéMON knew how to go underwater,\n"
-	.string "we might make some progress…$"
 
 AbandonedShip_Corridors_B1F_Text_YayItsAShip:
 	.string "Yay!\n"
@@ -84,3 +75,16 @@ AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
 AbandonedShip_Text_TheDoorIsOpen:
 	.string "The door is open.$"
 
+AbandonedShip_Corridors_B1F_Text_Grunt5Intro:
+	.string "This door won't budge!\n"
+	.string "I'll take it out on you!$"
+
+AbandonedShip_Corridors_B1F_Text_Grunt5Defeat:
+	.string "I can't open doors, and I can't\n"
+	.string "win battles…$"
+
+AbandonedShip_Corridors_B1F_Text_Grunt5PostBattle:
+	.string "MATT is in the flooded cabin across\n"
+	.string "the hall.\p"
+	.string "That's where all those FRILLISH and\n"
+	.string "JELLICENT were nesting.$"

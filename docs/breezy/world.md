@@ -452,6 +452,12 @@ Psyducks.
 - **Route 108**: extended to the north; the entrance of the Aqua Hideout is
   here, on a rock island in the east reached by surfing, instead of in the
   Lilycove City cove.
+- **Abandoned Ship**: Team Aqua is searching it for the Blue Orb and has
+  scared the Frillish and Jellicent out to sea. Five Grunts are optional;
+  Matt is in the flooded cabin of B1F, reached without Dive. Once beaten
+  (a loss can be retried), he escapes with the Blue Orb and all of Team Aqua
+  leaves; only then do the visitors appear. Its trainers from base Emerald
+  are gone, with their rematches and Match Call entries.
 - **Route 109**: the Seashore House has no battles; its owner gives the six
   Soda Pops at the first visit and then sells them. Some of the beach's
   trainers no longer battle.

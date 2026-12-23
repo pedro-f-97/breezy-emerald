@@ -139,6 +139,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Steven and the Rival at the Oceanic Museum | Implemented – Untested | `world.md` |
 | Team Aqua Steals the Submarine in Slateport City | Implemented – Untested | `world.md` |
 | Aqua Hideout Entrance on Route 108 | Implemented – Untested | `world.md` |
+| Team Aqua in the Abandoned Ship | Implemented – Untested | `world.md` |
 | Lilycove City without Team Aqua Grunts | Implemented – Untested | `world.md` |
 | TM46 Thief from the Petalburg Woods Grunt | Implemented – Untested | `world.md` |
 | Scott's Match Call Registration after the Battle Dome | Implemented – Untested | `world.md` |
@@ -295,6 +296,8 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
    Primal Reversion. Groudon's awakening and its drought are done (`world.md`).
+   Still to adapt: the Mt. Pyre and Seafloor Cavern scenes, since Maxie
+   already has the Red Orb and Team Aqua the Blue Orb.
 3. **Two arcs**: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys
    arc caused by it, inspired by the Delta Episode (Zinnia has no sprite in
    the project). **Guest legendaries**: at some points a legendary joins the

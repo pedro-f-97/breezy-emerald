@@ -108,7 +108,7 @@
 #define FLAG_UNUSED_0x04C    0x4C // Unused Flag
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag
 #define FLAG_UNUSED_0x04E    0x4E // Unused Flag
-#define FLAG_UNUSED_0x04F    0x4F // Unused Flag
+#define FLAG_HIDE_ABANDONED_SHIP_TEAM_AQUA    0x4F // Breezy Emerald: Team Aqua in the Abandoned Ship until Matt is beaten and escapes with the Blue Orb (was FLAG_UNUSED_0x04F)
 
 // Scripts
 #define FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL  0x50

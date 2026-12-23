@@ -1491,18 +1491,34 @@ Marill
 Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CHARLIE ===
-Name: CHARLIE
-Class: Tuber M
-Pic: Tuber M
+=== TRAINER_GRUNT_ABANDONED_SHIP_1 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
 Gender: Male
-Music: Girl
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Qwilfish
+Level: 47
+IVs: 11 HP / 17 Atk / 8 Def / 4 SpA / 7 SpD / 6 Spe
+Ability: Poison Point
+Impish Nature
+- Poison Jab
+- Brine
+- Toxic Spikes
+- Pin Missile
+
+Octillery @ Mystic Water
+Level: 47
+IVs: 8 HP / 6 Atk / 5 Def / 19 SpA / 10 SpD / 7 Spe
+Ability: Sniper
+Mild Nature
+- Octazooka
+- Psybeam
+- Aurora Beam
+- Focus Energy
 
 === TRAINER_RICKY_2 ===
 Name: RICKY
@@ -3535,18 +3551,69 @@ Rhydon
 Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-=== TRAINER_LUIS ===
-Name: LUIS
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_MATT_ABANDONED_SHIP ===
+Name: MATT
+Class: Aqua Admin
+Pic: Aqua Admin M
 Gender: Male
-Music: Swimmer
+Music: Aqua
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Carvanha
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Damp Rock
+Level: 49
+IVs: 21 HP / 4 Atk / 12 Def / 25 SpA / 9 SpD / 13 Spe
+EVs: 60 HP / 30 Def / 110 SpA / 20 SpD / 20 Spe
+Ability: Drizzle
+Modest Nature
+- Surf
+- Hurricane
+- Tailwind
+- Roost
+
+Tentacruel @ Black Sludge
+Level: 49
+IVs: 24 HP / 6 Atk / 9 Def / 13 SpA / 26 SpD / 11 Spe
+EVs: 80 HP / 20 Atk / 30 Def / 20 SpA / 100 SpD
+Ability: Rain Dish
+Calm Nature
+- Surf
+- Sludge Bomb
+- Giga Drain
+- Confuse Ray
+
+Crawdaunt @ Black Glasses
+Level: 50
+IVs: 20 HP / 27 Atk / 12 Def / 4 SpA / 7 SpD / 10 Spe
+EVs: 70 HP / 120 Atk / 30 Def / 10 SpD / 20 Spe
+Ability: Adaptability
+Adamant Nature
+- Razor Shell
+- Night Slash
+- Aqua Jet
+- Taunt
+
+Gyarados @ Sitrus Berry
+Level: 50
+IVs: 13 HP / 26 Atk / 10 Def / 5 SpA / 9 SpD / 22 Spe
+EVs: 40 HP / 100 Atk / 20 Def / 20 SpD / 80 Spe
+Ability: Intimidate
+Adamant Nature
+- Waterfall
+- Crunch
+- Ice Fang
+- Dragon Dance
+
+Sharpedo @ Life Orb
+Level: 51
+IVs: 12 HP / 31 Atk / 9 Def / 11 SpA / 8 SpD / 31 Spe
+EVs: 60 HP / 150 Atk / 20 Def / 20 SpD / 100 Spe
+Ability: Speed Boost
+Adamant Nature
+- Liquidation
+- Crunch
+- Psychic Fangs
+- Protect
 
 === TRAINER_DOMINIK ===
 Name: DOMINIK
@@ -9363,22 +9430,44 @@ Staryu
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_DEMETRIUS ===
-Name: DEMETRIUS
-Class: Youngster
-Pic: Youngster
-Gender: Male
-Music: Male
+=== TRAINER_GRUNT_ABANDONED_SHIP_2 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt F
+Gender: Female
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zigzagoon
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mantine
+Level: 47
+IVs: 10 HP / 5 Atk / 7 Def / 8 SpA / 18 SpD / 11 Spe
+Ability: Water Absorb
+Careful Nature
+- Air Slash
+- Bubble Beam
+- Supersonic
+- Headbutt
 
-Electrike
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowbro @ Oran Berry
+Level: 47
+IVs: 20 HP / 7 Atk / 11 Def / 9 SpA / 6 SpD / 2 Spe
+Ability: Own Tempo
+Relaxed Nature
+- Surf
+- Zen Headbutt
+- Yawn
+- Disable
+
+Lanturn
+Level: 48
+IVs: 16 HP / 4 Atk / 6 Def / 17 SpA / 9 SpD / 8 Spe
+Ability: Volt Absorb
+Quiet Nature
+- Discharge
+- Bubble Beam
+- Confuse Ray
+- Thunder Wave
 
 === TRAINER_ISAIAH_1 ===
 Name: ISAIAH
@@ -10163,18 +10252,24 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunderbolt
 - Earthquake
 
-=== TRAINER_JANI ===
-Name: JANI
-Class: Tuber F
-Pic: Tuber F
-Gender: Female
-Music: Girl
+=== TRAINER_GRUNT_ABANDONED_SHIP_3 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wailord @ Sitrus Berry
+Level: 48
+IVs: 19 HP / 14 Atk / 6 Def / 7 SpA / 5 SpD / 3 Spe
+Ability: Water Veil
+Brave Nature
+- Body Slam
+- Brine
+- Heavy Slam
+- Noble Roar
 
 === TRAINER_LAO_1 ===
 Name: LAO
@@ -11922,22 +12017,34 @@ Machoke
 Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_DUNCAN ===
-Name: DUNCAN
-Class: Sailor
-Pic: Sailor
+=== TRAINER_GRUNT_ABANDONED_SHIP_5 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
 Gender: Male
-Music: Male
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Spheal
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dewgong
+Level: 48
+IVs: 17 HP / 9 Atk / 10 Def / 6 SpA / 11 SpD / 4 Spe
+Ability: Thick Fat
+Lonely Nature
+- Aqua Jet
+- Aurora Beam
+- Take Down
+- Encore
 
-Machoke
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowking @ Sitrus Berry
+Level: 48
+IVs: 10 HP / 3 Atk / 8 Def / 15 SpA / 20 SpD / 5 Spe
+Ability: Oblivious
+Calm Nature
+- Surf
+- Psychic
+- Swagger
+- Disable
 
 === TRAINER_ERNEST_2 ===
 Name: ERNEST
@@ -13363,18 +13470,24 @@ Absol
 Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_GARRISON ===
-Name: GARRISON
-Class: Ruin Maniac
-Pic: Ruin Maniac
-Gender: Male
-Music: Hiker
+=== TRAINER_GRUNT_ABANDONED_SHIP_4 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt F
+Gender: Female
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sandslash
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starmie @ Twisted Spoon
+Level: 48
+IVs: 6 HP / 5 Atk / 9 Def / 16 SpA / 8 SpD / 18 Spe
+Ability: Natural Cure
+Hasty Nature
+- Psychic
+- Surf
+- Power Gem
+- Confuse Ray
 
 === TRAINER_LYDIA_2 ===
 Name: LYDIA
