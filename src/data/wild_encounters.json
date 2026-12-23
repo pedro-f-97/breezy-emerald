@@ -1022,29 +1022,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_LUMINEON"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
+                "min_level": 37,
+                "max_level": 39,
+                "species": "SPECIES_QWILFISH"
+              },
+              {
+                "min_level": 37,
+                "max_level": 39,
                 "species": "SPECIES_SKRELP"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_GYARADOS"
               },
               {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
-              },
-              {
-                "min_level": 16,
-                "max_level": 19,
-                "species": "SPECIES_MANTYKE"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_GYARADOS"
               }
             ]
           },
@@ -1054,22 +1054,22 @@
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
+                "species": "SPECIES_TENTACOOL"
+              },
+              {
+                "min_level": 25,
+                "max_level": 35,
                 "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 25,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_LUVDISC"
               },
               {
                 "min_level": 25,
@@ -1084,22 +1084,22 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_QWILFISH"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_HORSEA"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_HORSEA"
               }
             ]
           }
