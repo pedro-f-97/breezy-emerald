@@ -90,11 +90,17 @@ void LoadEmeraldPagePalette(u32 paletteNum)
     LoadPalette(sInactiveColors, BG_PLTT_ID(paletteNum) + MENU_COLOR_INACTIVE, sizeof(sInactiveColors));
 }
 
+static const u16 sGenderColors[] = {RGB(7, 17, 28), RGB(28, 10, 11)};
+
 void LoadPageGenderColors(u32 paletteNum)
 {
-    static const u16 sGenderColors[] = {RGB(7, 17, 28), RGB(28, 10, 11)};
-
     LoadPalette(sGenderColors, BG_PLTT_ID(paletteNum) + MENU_COLOR_MALE, sizeof(sGenderColors));
+}
+
+// For a page with a single gender and inactive text, which keeps its color
+void LoadPageGenderColor(u32 paletteNum, u32 gender)
+{
+    LoadPalette(&sGenderColors[gender == MON_FEMALE], BG_PLTT_ID(paletteNum) + MENU_COLOR_DIMMED, sizeof(u16));
 }
 
 // Adds the gender symbol to a text of PrintPageText, with its color. Nothing if it has no gender

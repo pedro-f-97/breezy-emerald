@@ -80,6 +80,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: Condition and Ribbons | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Trainer Card | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Continue Screen | Implemented – Untested | `gameplay.md` |
+| Emerald Style: Naming Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Other Screens | Planned | See Plans |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
@@ -199,7 +200,7 @@ Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
 Every screen gets the same top bar, tabs, light panels and green accents over
 an emerald background; the older screens get a new layout. In this order:
 
-1. Naming, save and map name popup.
+1. Save and map name popup.
 2. Battle: text box, move menus and HP bars.
 
 ### Rock Climb in the Overworld

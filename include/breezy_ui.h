@@ -67,6 +67,7 @@ void FillItemScreenBar(u32 windowId);
 void FillItemScreenDescription(u32 windowId);
 void LoadEmeraldPagePalette(u32 paletteNum);
 void LoadPageGenderColors(u32 paletteNum);
+void LoadPageGenderColor(u32 paletteNum, u32 gender);
 u8 *CopyPageGenderSymbol(u8 *dest, u32 gender);
 void DrawPageBar(u32 windowId, const u8 *title);
 void DrawPageBarWithHelp(u32 windowId, const u8 *title, const u8 *help);
