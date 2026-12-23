@@ -2464,6 +2464,8 @@ static const u16 sBreezyPageTextPal[16] =
     [4] = RGB(10, 10, 10), [15] = RGB(10, 10, 10),
 };
 
+static const u8 sBreezyPageDark[] = {0, 15, 3};
+
 static void BreezyDexLoadPageBg(const u32 *tilemap)
 {
     DecompressAndLoadBgGfxUsingHeap(3, sBreezyPagesTiles, 0, 0, 0);
@@ -3602,6 +3604,8 @@ static void SpriteCB_SeenOwnInfo(struct Sprite *sprite)
         DestroySprite(sprite);
 }
 
+#define MON_SLIDE_SPEED 6
+
 void SpriteCB_MoveMonForInfoScreen(struct Sprite *sprite)
 {
     sprite->oam.priority = 0;
@@ -3613,15 +3617,16 @@ void SpriteCB_MoveMonForInfoScreen(struct Sprite *sprite)
         if (TryMoveMonForInfoScreen_HGSS(sprite))
             return;
 
+        // Breezy Emerald: MON_SLIDE_SPEED pixels per frame instead of 1
         if (sprite->x > MON_PAGE_X)
-            sprite->x--;
-        if (sprite->x < MON_PAGE_X)
-            sprite->x++;
+            sprite->x = max(sprite->x - MON_SLIDE_SPEED, MON_PAGE_X);
+        else if (sprite->x < MON_PAGE_X)
+            sprite->x = min(sprite->x + MON_SLIDE_SPEED, MON_PAGE_X);
 
         if (sprite->y > MON_PAGE_Y)
-            sprite->y--;
-        if (sprite->y < MON_PAGE_Y)
-            sprite->y++;
+            sprite->y = max(sprite->y - MON_SLIDE_SPEED, MON_PAGE_Y);
+        else if (sprite->y < MON_PAGE_Y)
+            sprite->y = min(sprite->y + MON_SLIDE_SPEED, MON_PAGE_Y);
     }
     else
     {
@@ -4859,7 +4864,7 @@ static void BreezyDexPrintMonInfo(enum NationalDexOrder dexNum, u32 number, bool
         CopyMonCategoryText(species, category);
     else
         StringCopy(category, gText_5MarksPokemon);
-    BreezyDexPrint(WIN_INFO, 100, 29, sBreezyDexDark, category);
+    BreezyDexPrint(WIN_INFO, 100, 29, sBreezyPageDark, category);
 
     if (owned)
     {
@@ -4872,10 +4877,10 @@ static void BreezyDexPrintMonInfo(enum NationalDexOrder dexNum, u32 number, bool
         heightString = GetUnknownMonHeightString();
         weightString = GetUnknownMonWeightString();
     }
-    BreezyDexPrint(WIN_INFO, 100, 42, sBreezyDexDark, sText_HTHeight);
-    BreezyDexPrint(WIN_INFO, 114, 42, sBreezyDexDark, heightString);
-    BreezyDexPrint(WIN_INFO, 162, 42, sBreezyDexDark, sText_WTWeight);
-    BreezyDexPrint(WIN_INFO, 178, 42, sBreezyDexDark, weightString);
+    BreezyDexPrint(WIN_INFO, 100, 42, sBreezyPageDark, sText_HTHeight);
+    BreezyDexPrint(WIN_INFO, 114, 42, sBreezyPageDark, heightString);
+    BreezyDexPrint(WIN_INFO, 162, 42, sBreezyPageDark, sText_WTWeight);
+    BreezyDexPrint(WIN_INFO, 178, 42, sBreezyPageDark, weightString);
     Free(heightString);
     Free(weightString);
 
@@ -4895,7 +4900,7 @@ static void BreezyDexPrintMonInfo(enum NationalDexOrder dexNum, u32 number, bool
     }
 
     BreezyDexPrint(WIN_INFO, 16, 95, sBreezyDexWhite, COMPOUND_STRING("POKéDEX ENTRY"));
-    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 12, 108, 0, 0, sBreezyDexDark, TEXT_SKIP_DRAW, description);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 12, 108, 0, 0, sBreezyPageDark, TEXT_SKIP_DRAW, description);
 }
 
 // u32 value is re-used, but passed as a bool that's TRUE if national dex is enabled
