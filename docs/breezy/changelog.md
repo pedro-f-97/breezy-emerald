@@ -148,6 +148,7 @@ a new one. Details live in the other documents; history lives in git.
 - Easier fishing with higher bite chances.
 - Generation IV overworld poison.
 - Time-of-day wild encounters; no wall clock setting.
+- Wild Pokémon also appear on the floors of the Abandoned Ship.
 - Honey trees: spread Honey on one for a wild battle (so far only in
   Petalburg Woods and Route 117); an Aroma Lady in Petalburg Woods explains
   them and gives 3 Honey.

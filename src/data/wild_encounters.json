@@ -3961,32 +3961,97 @@
         {
           "map": "MAP_ABANDONED_SHIP_ROOMS_B1F",
           "base_label": "gAbandonedShip_Rooms_B1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          },
           "water_mons": {
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_FRILLISH"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 38,
+                "max_level": 40,
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 38,
+                "max_level": 40,
                 "species": "SPECIES_TENTACRUEL"
               }
             ]
@@ -3997,22 +4062,17 @@
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_TENTACOOL"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FRILLISH"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 25,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FRILLISH"
               },
               {
                 "min_level": 25,
@@ -4020,14 +4080,9 @@
                 "species": "SPECIES_TENTACOOL"
               },
               {
-                "min_level": 30,
-                "max_level": 50,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 30,
-                "max_level": 50,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_SKRELP"
               },
               {
                 "min_level": 30,
@@ -4037,12 +4092,505 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_TENTACRUEL"
+                "species": "SPECIES_FRILLISH"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_TENTACRUEL"
+                "species": "SPECIES_BINACLE"
+              },
+              {
+                "min_level": 30,
+                "max_level": 50,
+                "species": "SPECIES_SKRELP"
+              },
+              {
+                "min_level": 30,
+                "max_level": 50,
+                "species": "SPECIES_SKRELP"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_CORRIDORS_1F",
+          "base_label": "gAbandonedShip_Corridors_1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_ROOMS_1F",
+          "base_label": "gAbandonedShip_Rooms_1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_ROOMS2_1F",
+          "base_label": "gAbandonedShip_Rooms2_1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_CORRIDORS_B1F",
+          "base_label": "gAbandonedShip_Corridors_B1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_ROOM_B1F",
+          "base_label": "gAbandonedShip_Room_B1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_ROOMS2_B1F",
+          "base_label": "gAbandonedShip_Rooms2_B1F",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_DOUBLADE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+          "base_label": "gAbandonedShip_HiddenFloorRooms",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GENGAR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GENGAR"
               }
             ]
           }
@@ -7637,32 +8185,97 @@
         {
           "map": "MAP_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS",
           "base_label": "gAbandonedShip_HiddenFloorCorridors",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_DRIFBLIM"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_MALAMAR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_DOUBLADE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SABLEYE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GENGAR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GENGAR"
+              }
+            ]
+          },
           "water_mons": {
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 38,
+                "max_level": 39,
+                "species": "SPECIES_FRILLISH"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 40,
+                "max_level": 42,
                 "species": "SPECIES_TENTACRUEL"
               }
             ]
@@ -7673,22 +8286,17 @@
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_TENTACOOL"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FRILLISH"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 25,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FRILLISH"
               },
               {
                 "min_level": 25,
@@ -7696,14 +8304,9 @@
                 "species": "SPECIES_TENTACOOL"
               },
               {
-                "min_level": 30,
-                "max_level": 50,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 30,
-                "max_level": 50,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_SKRELP"
               },
               {
                 "min_level": 30,
@@ -7713,12 +8316,22 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_TENTACRUEL"
+                "species": "SPECIES_FRILLISH"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_TENTACRUEL"
+                "species": "SPECIES_BINACLE"
+              },
+              {
+                "min_level": 30,
+                "max_level": 50,
+                "species": "SPECIES_SKRELP"
+              },
+              {
+                "min_level": 30,
+                "max_level": 50,
+                "species": "SPECIES_SKRELP"
               }
             ]
           }
