@@ -64,6 +64,7 @@ void FillItemScreenDescription(u32 windowId);
 void LoadEmeraldPagePalette(u32 paletteNum);
 void DrawPageBar(u32 windowId, const u8 *title);
 void DrawPagePanel(u32 windowId, u32 x, u32 y, u32 width, u32 height);
+void DrawPageRow(u32 windowId, u32 x, u32 y, u32 width, bool32 selected);
 void PrintPageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y);
 void DrawPageLabel(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y, u32 width, bool32 active);
 void PrintInactivePageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y, u32 shadow);

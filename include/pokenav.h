@@ -170,6 +170,8 @@ enum
 enum
 {
     HELPBAR_NONE,
+    HELPBAR_MAIN_MENU,
+    HELPBAR_SUBMENU,
     HELPBAR_MAP_ZOOMED_OUT,
     HELPBAR_MAP_ZOOMED_IN,
     HELPBAR_MAP_ZOOMED_OUT_CANFLY,
@@ -324,6 +326,7 @@ bool32 IsLoopedTaskActive(u32 taskId);
 void SetPokenavMode(u16 mode);
 u32 GetPokenavMode(void);
 bool32 CanViewRibbonsMenu(void);
+u32 GetNumMonsWithRibbons(void);
 void SetPokenavVBlankCallback(void);
 void SetVBlankCallback_(IntrCallback callback);
 
@@ -368,6 +371,7 @@ void PokenavFadeScreen(s32 fadeType);
 bool32 AreLeftHeaderSpritesMoving(void);
 void InitBgTemplates(const struct BgTemplate *templates, int count);
 bool32 IsPaletteFadeActive(void);
+void DrawPokenavBar(const u8 *title, u32 helpTextId);
 void PrintHelpBarText(u32 textId);
 bool32 WaitForHelpBar(void);
 void SlideMenuHeaderDown(void);
@@ -377,7 +381,6 @@ void PokenavCopyPalette(const u16 *src, const u16 *dest, int size, int a3, int a
 void FadeToBlackExceptPrimary(void);
 struct Sprite *GetSpinningPokenavSprite(void);
 void HideSpinningPokenavSprite(void);
-void UpdateRegionMapRightHeaderTiles(u32 menuGfxId);
 void HideMainOrSubMenuLeftHeader(u32 id, bool32 onRightSide);
 void SlideMenuHeaderUp(void);
 void PokenavFillPalette(u32 palIndex, u16 fillValue);
@@ -397,6 +400,8 @@ void FreeMenuHandlerSubstruct1(void);
 int GetPokenavMenuType(void);
 int GetPokenavCursorPos(void);
 int GetCurrentMenuItemId(void);
+u32 GetPokenavMenuItem(u32 cursorPos);
+u32 GetPokenavMenuItemCount(void);
 u16 GetHelpBarTextId(void);
 
 // pokenav_menu_handler_gfx.c
@@ -405,10 +410,10 @@ bool32 OpenPokenavMenuNotInitial(void);
 void CreateMenuHandlerLoopedTask(s32 ltIdx);
 bool32 IsMenuHandlerLoopedTaskActive(void);
 void FreeMenuHandlerSubstruct2(void);
-void ResetBldCnt_(void);
 
 // pokenav_match_call_list.c
 bool32 PokenavCallback_Init_MatchCall(void);
+u32 CountRegisteredMatchCalls(void);
 u32 GetMatchCallCallback(void);
 void FreeMatchCallSubstruct1(void);
 int IsMatchCallListInitFinished(void);

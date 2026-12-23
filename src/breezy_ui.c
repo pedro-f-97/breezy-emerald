@@ -127,6 +127,17 @@ void DrawPagePanel(u32 windowId, u32 x, u32 y, u32 width, u32 height)
     }
 }
 
+// The background of a row of a list, with a highlight bar and an arrow if selected
+void DrawPageRow(u32 windowId, u32 x, u32 y, u32 width, bool32 selected)
+{
+    FillWindowPixelRect(windowId, selected ? PIXEL_FILL(MENU_COLOR_SELECTED) : PIXEL_FILL(MENU_COLOR_PANEL), x, y, width, PAGE_LINE_HEIGHT);
+    if (selected)
+    {
+        for (u32 i = 0; i < 5; i++)
+            FillWindowPixelRect(windowId, PIXEL_FILL(MENU_COLOR_TEXT), x + 3 + i, y + 3 + i, 1, 9 - i * 2);
+    }
+}
+
 void PrintPageText(u32 windowId, u32 fontId, const u8 *text, u32 x, u32 y)
 {
     static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_TEXT, MENU_COLOR_SHADOW};

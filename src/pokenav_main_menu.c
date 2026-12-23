@@ -5,6 +5,7 @@
 #include "constants/rgb.h"
 #include "palette.h"
 #include "bg.h"
+#include "breezy_ui.h"
 #include "window.h"
 #include "strings.h"
 #include "graphics.h"
@@ -13,12 +14,17 @@
 #include "menu.h"
 #include "dma3.h"
 
+// The top bar has the title and the controls of a page. It scrolls out of view, for the help bar at the bottom
+// to show, on the pages that use the left headers
+#define BAR_PALETTE_ID 14
+
 struct Pokenav_MainMenu
 {
     void (*loopTask)(u32);
     u32 (*isLoopTaskActiveFunc)(void);
     u32 currentTaskId;
     u32 helpBarWindowId;
+    u32 barWindowId;
     u32 palettes;
     struct Sprite *spinningPokenav;
     struct Sprite *leftHeaderSprites[2];
@@ -51,12 +57,10 @@ static void InitHelpBar(void);
 static u32 LoopedTask_SlideMenuHeaderUp(s32);
 static u32 LoopedTask_SlideMenuHeaderDown(s32);
 static void DrawHelpBar(u32);
-static void SpriteCB_SpinningPokenav(struct Sprite *);
 static u32 LoopedTask_InitPokenavMenu(s32);
 
 static const u16 sSpinningPokenav_Pal[] = INCGFX_U16("graphics/pokenav/nav_icon.png", ".gbapal");
 static const u32 sSpinningPokenav_Gfx[] = INCGFX_U32("graphics/pokenav/nav_icon.png", ".4bpp.smol");
-static const u32 sBlueLightCopy[] = INCGFX_U32("graphics/pokenav/blue_light.png", ".4bpp.smol"); // Unused copy of sMatchCallBlueLightTiles
 
 const struct BgTemplate gPokenavMainMenuBgTemplates[] =
 {
@@ -82,16 +86,27 @@ static const struct WindowTemplate sHelpBarWindowTemplate[] =
         .paletteNum = 0,
         .baseBlock = 0x36,
     },
+    {
+        .bg = 0,
+        .tilemapLeft = 0,
+        .tilemapTop = 0,
+        .width = DISPLAY_TILE_WIDTH,
+        .height = 2,
+        .paletteNum = BAR_PALETTE_ID,
+        .baseBlock = 0x56,
+    },
     DUMMY_WIN_TEMPLATE
 };
 
 static const u8 *const sHelpBarTexts[HELPBAR_COUNT] =
 {
     [HELPBAR_NONE]                  = COMPOUND_STRING("{CLEAR 0x80}"),
-    [HELPBAR_MAP_ZOOMED_OUT]        = COMPOUND_STRING("{A_BUTTON}ZOOM {B_BUTTON}CANCEL"),
-    [HELPBAR_MAP_ZOOMED_IN]         = COMPOUND_STRING("{A_BUTTON}FULL {B_BUTTON}CANCEL"),
-    [HELPBAR_MAP_ZOOMED_OUT_CANFLY] = COMPOUND_STRING("{A_BUTTON}ZOOM {B_BUTTON}CANCEL {R_BUTTON}FLY"),
-    [HELPBAR_MAP_ZOOMED_IN_CANFLY]  = COMPOUND_STRING("{A_BUTTON}FULL {B_BUTTON}CANCEL {R_BUTTON}FLY"),
+    [HELPBAR_MAIN_MENU]             = COMPOUND_STRING("{A_BUTTON}OK  {B_BUTTON}EXIT"),
+    [HELPBAR_SUBMENU]               = COMPOUND_STRING("{A_BUTTON}OK  {B_BUTTON}BACK"),
+    [HELPBAR_MAP_ZOOMED_OUT]        = COMPOUND_STRING("{A_BUTTON}ZOOM  {B_BUTTON}BACK"),
+    [HELPBAR_MAP_ZOOMED_IN]         = COMPOUND_STRING("{A_BUTTON}FULL  {B_BUTTON}BACK"),
+    [HELPBAR_MAP_ZOOMED_OUT_CANFLY] = COMPOUND_STRING("{R_BUTTON}FLY  {A_BUTTON}ZOOM  {B_BUTTON}BACK"),
+    [HELPBAR_MAP_ZOOMED_IN_CANFLY]  = COMPOUND_STRING("{R_BUTTON}FLY  {A_BUTTON}FULL  {B_BUTTON}BACK"),
     [HELPBAR_CONDITION_MON_LIST]    = COMPOUND_STRING("{A_BUTTON}CONDITION {B_BUTTON}CANCEL"),
     [HELPBAR_CONDITION_MON_STATUS]  = COMPOUND_STRING("{A_BUTTON}MARKINGS {B_BUTTON}CANCEL"),
     [HELPBAR_CONDITION_MARKINGS]    = COMPOUND_STRING("{A_BUTTON}SELECT MARK {B_BUTTON}CANCEL"),
@@ -237,7 +252,6 @@ static const struct SpriteTemplate sSpinningPokenavSpriteTemplate =
     .paletteTag = 0,
     .oam = &sSpinningPokenavSpriteOam,
     .anims = sSpinningPokenavAnimTable,
-    .callback = SpriteCB_SpinningPokenav
 };
 
 static const struct OamData sOamData_LeftHeader =
@@ -306,7 +320,6 @@ u32 PokenavMainMenuLoopedTaskIsActive(void)
 void ShutdownPokenav(void)
 {
     PlaySE(SE_POKENAV_OFF);
-    ResetBldCnt_();
     BeginNormalPaletteFade(PALETTES_ALL, -1, 0, 16, RGB_BLACK);
 }
 
@@ -342,6 +355,8 @@ static u32 LoopedTask_InitPokenavMenu(s32 state)
         DecompressAndCopyTileDataToVram(0, &gPokenavHeader_Gfx, 0, 0, 0);
         SetBgTilemapBuffer(0, menu->tilemapBuffer);
         CopyToBgTilemapBuffer(0, &gPokenavHeader_Tilemap, 0, 0);
+        FillBgTilemapBufferRect_Palette0(0, 0, 0, 0, 32, 5); // the top bar is a window
+        CopyPaletteIntoBufferUnfaded(gShopMenu_Pal, BG_PLTT_ID(BAR_PALETTE_ID), PLTT_SIZE_4BPP);
         CopyPaletteIntoBufferUnfaded(gPokenavHeader_Pal, BG_PLTT_ID(0), PLTT_SIZE_4BPP);
         CopyBgTilemapBufferToVram(0);
         return LT_INC_AND_PAUSE;
@@ -524,10 +539,10 @@ bool32 IsPaletteFadeActive(void)
     return gPaletteFade.active;
 }
 
-// Excludes the first obj and bg palettes
+// Excludes the first obj and bg palettes, and that of the top bar
 void FadeToBlackExceptPrimary(void)
 {
-    BlendPalettes(PALETTES_ALL & ~(1 << 16 | 1), 16, RGB_BLACK);
+    BlendPalettes(PALETTES_ALL & ~(1 << 16 | 1 << BAR_PALETTE_ID | 1), 16, RGB_BLACK);
 }
 
 void InitBgTemplates(const struct BgTemplate *templates, int count)
@@ -547,6 +562,20 @@ static void InitHelpBar(void)
     DrawHelpBar(menu->helpBarWindowId);
     PutWindowTilemap(menu->helpBarWindowId);
     CopyWindowToVram(menu->helpBarWindowId, COPYWIN_FULL);
+    menu->barWindowId = 1;
+    PutWindowTilemap(menu->barWindowId);
+}
+
+void DrawPokenavBar(const u8 *title, u32 helpTextId)
+{
+    static const u8 sColors[] = {TEXT_COLOR_TRANSPARENT, MENU_COLOR_PANEL, MENU_COLOR_BAR_SHADOW};
+    struct Pokenav_MainMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
+    const u8 *help = sHelpBarTexts[helpTextId];
+    u32 x = DISPLAY_WIDTH - 6 - GetStringWidth(FONT_NARROW, help, 0);
+
+    DrawPageBar(menu->barWindowId, title);
+    AddTextPrinterParameterized4(menu->barWindowId, FONT_NARROW, x, 0, 0, 0, sColors, TEXT_SKIP_DRAW, help);
+    CopyWindowToVram(menu->barWindowId, COPYWIN_FULL);
 }
 
 void PrintHelpBarText(u32 textId)
@@ -578,9 +607,10 @@ static void InitPokenavMainMenuResources(void)
         LoadCompressedSpriteSheet(&sSpinningPokenavSpriteSheet[i]);
 
     Pokenav_AllocAndLoadPalettes(sSpinningNavgearPalettes);
-    menu->palettes = ~1 & ~(0x10000 << IndexOfSpritePaletteTag(0));
-    spriteId = CreateSprite(&sSpinningPokenavSpriteTemplate, 220, 12, 0);
+    menu->palettes = ~1 & ~(1 << BAR_PALETTE_ID) & ~(0x10000 << IndexOfSpritePaletteTag(0));
+    spriteId = CreateSprite(&sSpinningPokenavSpriteTemplate, 0, 0, 0);
     menu->spinningPokenav = &gSprites[spriteId];
+    menu->spinningPokenav->invisible = TRUE; // only shown during a call
 }
 
 static void CleanupPokenavMainMenuResources(void)
@@ -592,17 +622,11 @@ static void CleanupPokenavMainMenuResources(void)
     FreeSpritePaletteByTag(0);
 }
 
-static void SpriteCB_SpinningPokenav(struct Sprite *sprite)
-{
-    // If the background starts scrolling, follow it.
-    sprite->y2 = (GetBgY(0) / 256u) * -1;
-}
-
 struct Sprite *GetSpinningPokenavSprite(void)
 {
     struct Pokenav_MainMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
 
-    menu->spinningPokenav->callback = SpriteCallbackDummy;
+    menu->spinningPokenav->invisible = FALSE;
     return menu->spinningPokenav;
 }
 
@@ -610,13 +634,7 @@ void HideSpinningPokenavSprite(void)
 {
     struct Pokenav_MainMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
 
-    // Move sprite so it's no longer visible
-    menu->spinningPokenav->x = 220;
-    menu->spinningPokenav->y = 12;
-    menu->spinningPokenav->callback = SpriteCB_SpinningPokenav;
-    menu->spinningPokenav->invisible = FALSE;
-    menu->spinningPokenav->oam.priority = 0;
-    menu->spinningPokenav->subpriority = 0;
+    menu->spinningPokenav->invisible = TRUE;
 }
 
 static void CreateLeftHeaderSprites(void)
@@ -651,16 +669,6 @@ void LoadLeftHeaderGfxForIndex(u32 menuGfxId)
         LoadLeftHeaderGfxForMenu(menuGfxId);
     else
         LoadLeftHeaderGfxForSubMenu(menuGfxId - POKENAV_GFX_SUBMENUS_START);
-}
-
-void UpdateRegionMapRightHeaderTiles(u32 menuGfxId)
-{
-    struct Pokenav_MainMenu *menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
-
-    if (menuGfxId == POKENAV_GFX_MAP_MENU_ZOOMED_OUT)
-        menu->leftHeaderSprites[1]->oam.tileNum = GetSpriteTileStartByTag(2) + 32;
-    else
-        menu->leftHeaderSprites[1]->oam.tileNum = GetSpriteTileStartByTag(2) + 64;
 }
 
 static void LoadLeftHeaderGfxForMenu(u32 menuGfxId)

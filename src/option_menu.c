@@ -279,12 +279,7 @@ static void DrawOption(u32 item, u32 choice, bool32 selected)
     u32 y = OPTIONS_Y + item * PAGE_LINE_HEIGHT;
     u32 numChoices = CountChoices(item);
 
-    FillWindowPixelRect(WIN_PAGE, selected ? PIXEL_FILL(MENU_COLOR_SELECTED) : PIXEL_FILL(MENU_COLOR_PANEL), 4, y, 232, PAGE_LINE_HEIGHT);
-    if (selected)
-    {
-        for (u32 i = 0; i < 5; i++)
-            FillWindowPixelRect(WIN_PAGE, PIXEL_FILL(MENU_COLOR_TEXT), 7 + i, y + 3 + i, 1, 9 - i * 2);
-    }
+    DrawPageRow(WIN_PAGE, 4, y, 232, selected);
     PrintPageText(WIN_PAGE, FONT_NORMAL, sOptions[item].name, 15, y);
 
     for (u32 i = 0; i < numChoices; i++)

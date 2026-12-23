@@ -260,6 +260,25 @@ static u32 LoopedTask_BuildMatchCallList(s32 taskState)
     return LT_FINISH;
 }
 
+// Same entries as the list built by LoopedTask_BuildMatchCallList
+u32 CountRegisteredMatchCalls(void)
+{
+    u32 count = 0;
+
+    for (u32 i = 0; i < MC_HEADER_COUNT; i++)
+    {
+        if (MatchCall_GetEnabled(i))
+            count++;
+    }
+    for (u32 i = 0; i < REMATCH_TABLE_ENTRIES; i++)
+    {
+        if (!MatchCall_HasRematchId(i) && IsRematchEntryRegistered(i))
+            count++;
+    }
+
+    return count;
+}
+
 bool32 IsRematchEntryRegistered(int rematchIndex)
 {
     if (rematchIndex < REMATCH_TABLE_ENTRIES)

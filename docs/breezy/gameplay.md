@@ -143,8 +143,14 @@ Systems written or changed for the project, with their main code.
   information. Menu screens draw the cut emerald background with
   `LoadEmeraldBackground()` (`src/breezy_ui.c`), except the shop and the PC's
   item storage: they share a screen that includes it (`DrawItemScreen()`),
-  because the map takes the other backgrounds. Pages drawn on windows (options
-  and Berry tag) use `DrawPageBar()`, `DrawPagePanel()` and `DrawPageLabel()`.
+  because the map takes the other backgrounds. Pages drawn on windows (options,
+  Berry tag and PokéNav menus) use `DrawPageBar()`, `DrawPagePanel()`,
+  `DrawPageLabel()` and `DrawPageRow()`.
+- **PokéNav menus**: a panel shows a fact about the selected option (current
+  place, best condition of the first Pokémon, registered Trainers, Pokémon
+  with Ribbons). When a registered Trainer on the current map wants a
+  rematch, MATCH CALL has a "!", in place of the blue light
+  (`src/pokenav_menu_handler_gfx.c`).
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the

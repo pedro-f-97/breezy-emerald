@@ -20,7 +20,7 @@ struct PokenavResources
     u32 currentMenuIndex;
     u16 mode;
     u16 conditionSearchId;
-    bool32 hasAnyRibbons;
+    u32 numMonsWithRibbons;
     void *substructPtrs[POKENAV_SUBSTRUCT_COUNT];
 };
 
@@ -38,7 +38,7 @@ struct PokenavCallbacks
 static u32 GetCurrentMenuCB(void);
 static u32 IsActiveMenuLoopTaskActive_(void);
 static bool32 SetActivePokenavMenu(u32);
-static bool32 AnyMonHasRibbon(void);
+static u32 CountMonsWithRibbons(void);
 static void InitPokenavResources(struct PokenavResources *);
 static void InitKeys_(void);
 static void FreePokenavResources(void);
@@ -381,13 +381,14 @@ static void InitPokenavResources(struct PokenavResources *resources)
 
     resources->mode = POKENAV_MODE_NORMAL;
     resources->currentMenuIndex = 0;
-    resources->hasAnyRibbons = AnyMonHasRibbon();
+    resources->numMonsWithRibbons = CountMonsWithRibbons();
     resources->currentMenuCb1 = NULL;
 }
 
-static bool32 AnyMonHasRibbon(void)
+static u32 CountMonsWithRibbons(void)
 {
     int i, j;
+    u32 count = 0;
 
     for (i = 0; i < PARTY_SIZE; i++)
     {
@@ -395,7 +396,7 @@ static bool32 AnyMonHasRibbon(void)
             && !GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SANITY_IS_EGG)
             && GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_RIBBON_COUNT) != 0)
         {
-            return TRUE;
+            count++;
         }
     }
 
@@ -406,12 +407,12 @@ static bool32 AnyMonHasRibbon(void)
             if (CheckBoxMonSanityAt(j, i)
                 && GetBoxMonDataAt(j, i, MON_DATA_RIBBON_COUNT) != 0)
             {
-                return TRUE;
+                count++;
             }
         }
     }
 
-    return FALSE;
+    return count;
 }
 
 static void CB2_Pokenav(void)
@@ -587,5 +588,10 @@ u32 GetSelectedConditionSearch(void)
 
 bool32 CanViewRibbonsMenu(void)
 {
-    return gPokenavResources->hasAnyRibbons;
+    return gPokenavResources->numMonsWithRibbons != 0;
+}
+
+u32 GetNumMonsWithRibbons(void)
+{
+    return gPokenavResources->numMonsWithRibbons;
 }
