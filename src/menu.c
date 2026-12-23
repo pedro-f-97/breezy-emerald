@@ -418,7 +418,7 @@ u8 AddMapNamePopUpWindow(void)
         if (OW_POPUP_GENERATION == GEN_5)
             sMapNamePopupWindowId = AddWindowParameterized(0, 0, 0, 30, 3, 14, 0x107);
         else
-            sMapNamePopupWindowId = AddWindowParameterized(0, 1, 1, 10, 3, 14, 0x107);
+            sMapNamePopupWindowId = AddWindowParameterized(0, 0, 0, 16, 4, STD_WINDOW_PALETTE_NUM, 0x21D);
     }
     return sMapNamePopupWindowId;
 }
@@ -1895,19 +1895,12 @@ void BlitMenuInfoIcon(u8 windowId, u8 iconId, u16 x, u16 y)
     BlitBitmapRectToWindow(windowId, &gMenuInfoElements_Gfx[sMenuInfoIcons[iconId].offset * 32], 0, 0, 128, 128, x, y, sMenuInfoIcons[iconId].width, sMenuInfoIcons[iconId].height);
 }
 
-void BufferSaveMenuText(u8 textId, u8 *dest, u8 color)
+void BufferSaveMenuText(u8 textId, u8 *dest)
 {
     s32 curFlag;
     s32 flagCount;
     u8 *endOfString;
     u8 *string = dest;
-
-    *(string++) = EXT_CTRL_CODE_BEGIN;
-    *(string++) = EXT_CTRL_CODE_COLOR;
-    *(string++) = color;
-    *(string++) = EXT_CTRL_CODE_BEGIN;
-    *(string++) = EXT_CTRL_CODE_SHADOW;
-    *(string++) = color + 1;
 
     switch (textId)
     {

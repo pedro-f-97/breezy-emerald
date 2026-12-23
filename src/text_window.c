@@ -146,6 +146,25 @@ void LoadUserWindowBorderGfxOnBg(u8 bg, u16 destOffset, u8 palOffset)
     LoadPalette(sWindowFrame.pal, palOffset, PLTT_SIZE_4BPP);
 }
 
+// Draws the frame inside of the window, for text and colors that go up to it.
+// In pixels, with a size of whole tiles
+void DrawFramedWindow(u32 windowId, u32 x, u32 y, u32 width, u32 height)
+{
+    LoadPalette(sWindowFrame.pal, BG_PLTT_ID(GetWindowAttribute(windowId, WINDOW_PALETTE_NUM)), PLTT_SIZE_4BPP);
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(0));
+    for (u32 tileY = 0; tileY < height; tileY += TILE_HEIGHT)
+    {
+        u32 srcY = (tileY == 0) ? 0 : (tileY == height - TILE_HEIGHT) ? 16 : 8;
+
+        for (u32 tileX = 0; tileX < width; tileX += TILE_WIDTH)
+        {
+            u32 srcX = (tileX == 0) ? 0 : (tileX == width - TILE_WIDTH) ? 16 : 8;
+
+            BlitBitmapRectToWindow(windowId, sWindowFrame.tiles, srcX, srcY, 24, 24, x + tileX, y + tileY, TILE_WIDTH, TILE_HEIGHT);
+        }
+    }
+}
+
 void LoadDexNavWindowGfx(u8 windowId, u16 destOffset, u8 palOffset)
 {
     LoadBgTiles(GetWindowAttribute(windowId, WINDOW_BG), sDexNavWindowFrame.tiles, 0x120, destOffset);

@@ -237,13 +237,16 @@ static const struct WindowTemplate sWindowTemplates_LinkBattleSave[] =
 
 static const struct WindowTemplate sSaveInfoWindowTemplate = {
     .bg = 0,
-    .tilemapLeft = 1,
-    .tilemapTop = 1,
-    .width = 14,
+    .tilemapLeft = 0,
+    .tilemapTop = 0,
+    .width = 17,
     .height = 10,
-    .paletteNum = 15,
+    .paletteNum = STD_WINDOW_PALETTE_NUM,
     .baseBlock = 8
 };
+
+#define SAVE_INFO_TEXT_LEFT  10
+#define SAVE_INFO_TEXT_RIGHT 126
 
 // Local functions
 static void BuildStartMenuActions(void);
@@ -1379,70 +1382,50 @@ static void Task_SaveAfterLinkBattle(u8 taskId)
     }
 }
 
+static void PrintSaveInfoRow(u32 y, const u8 *label, u32 textId)
+{
+    static const u8 sLabelColors[] = {TEXT_COLOR_TRANSPARENT, FRAME_COLOR_TEXT, FRAME_COLOR_TEXT_SHADOW};
+    static const u8 sValueColors[] = {TEXT_COLOR_TRANSPARENT, FRAME_COLOR_GREEN, FRAME_COLOR_GREEN_SHADOW};
+
+    AddTextPrinterParameterized4(sSaveInfoWindowId, FONT_NORMAL, SAVE_INFO_TEXT_LEFT, y, 0, 0, sLabelColors, TEXT_SKIP_DRAW, label);
+    BufferSaveMenuText(textId, gStringVar4);
+    AddTextPrinterParameterized4(sSaveInfoWindowId, FONT_NORMAL, GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, SAVE_INFO_TEXT_RIGHT),
+                                 y, 0, 0, sValueColors, TEXT_SKIP_DRAW, gStringVar4);
+}
+
 static void ShowSaveInfoWindow(void)
 {
+    static const u8 sHeaderColors[] = {TEXT_COLOR_TRANSPARENT, FRAME_COLOR_WHITE, FRAME_COLOR_OUTLINE};
     struct WindowTemplate saveInfoWindow = sSaveInfoWindowTemplate;
-    enum Gender gender;
-    u8 color;
-    u32 xOffset;
-    u32 yOffset;
+    u32 timeX, fontId;
 
     if (!FlagGet(FLAG_SYS_POKEDEX_GET))
-    {
         saveInfoWindow.height -= 2;
-    }
 
     sSaveInfoWindowId = AddWindow(&saveInfoWindow);
-    DrawStdWindowFrame(sSaveInfoWindowId, FALSE);
+    DrawFramedWindow(sSaveInfoWindowId, 0, 0, saveInfoWindow.width * TILE_WIDTH, saveInfoWindow.height * TILE_HEIGHT);
 
-    gender = gSaveBlock2Ptr->playerGender;
-    color = TEXT_COLOR_RED;  // Red when female, blue when male.
+    // The place and the play time, on a green bar
+    FillWindowPixelRect(sSaveInfoWindowId, PIXEL_FILL(FRAME_COLOR_GREEN), 6, 6, 124, 15);
+    BufferSaveMenuText(SAVE_MENU_PLAY_TIME, gStringVar4);
+    timeX = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, SAVE_INFO_TEXT_RIGHT);
+    AddTextPrinterParameterized4(sSaveInfoWindowId, FONT_NORMAL, timeX, 6, 0, 0, sHeaderColors, TEXT_SKIP_DRAW, gStringVar4);
+    BufferSaveMenuText(SAVE_MENU_LOCATION, gStringVar4);
+    fontId = GetFontIdToFit(gStringVar4, FONT_NORMAL, 0, timeX - SAVE_INFO_TEXT_LEFT - 4);
+    AddTextPrinterParameterized4(sSaveInfoWindowId, fontId, SAVE_INFO_TEXT_LEFT, 6, 0, 0, sHeaderColors, TEXT_SKIP_DRAW, gStringVar4);
 
-    if (gender == MALE)
-        color = TEXT_COLOR_BLUE;
+    PrintSaveInfoRow(23, gText_SavingPlayer, SAVE_MENU_NAME);
+    PrintSaveInfoRow(39, gText_SavingBadges, SAVE_MENU_BADGES);
+    if (FlagGet(FLAG_SYS_POKEDEX_GET))
+        PrintSaveInfoRow(55, gText_SavingPokedex, SAVE_MENU_CAUGHT);
 
-    // Print region name
-    yOffset = 1;
-    BufferSaveMenuText(SAVE_MENU_LOCATION, gStringVar4, TEXT_COLOR_GREEN);
-    AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gStringVar4, 0, yOffset, TEXT_SKIP_DRAW, NULL);
-
-    // Print player name
-    yOffset += 16;
-    AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gText_SavingPlayer, 0, yOffset, TEXT_SKIP_DRAW, NULL);
-    BufferSaveMenuText(SAVE_MENU_NAME, gStringVar4, color);
-    xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 0x70);
-    PrintPlayerNameOnWindow(sSaveInfoWindowId, gStringVar4, xOffset, yOffset);
-
-    // Print badge count
-    yOffset += 16;
-    AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gText_SavingBadges, 0, yOffset, TEXT_SKIP_DRAW, NULL);
-    BufferSaveMenuText(SAVE_MENU_BADGES, gStringVar4, color);
-    xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 0x70);
-    AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gStringVar4, xOffset, yOffset, TEXT_SKIP_DRAW, NULL);
-
-    if (FlagGet(FLAG_SYS_POKEDEX_GET) == TRUE)
-    {
-        // Print Pokédex count
-        yOffset += 16;
-        AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gText_SavingPokedex, 0, yOffset, TEXT_SKIP_DRAW, NULL);
-        BufferSaveMenuText(SAVE_MENU_CAUGHT, gStringVar4, color);
-        xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 0x70);
-        AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gStringVar4, xOffset, yOffset, TEXT_SKIP_DRAW, NULL);
-    }
-
-    // Print play time
-    yOffset += 16;
-    AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gText_SavingTime, 0, yOffset, TEXT_SKIP_DRAW, NULL);
-    BufferSaveMenuText(SAVE_MENU_PLAY_TIME, gStringVar4, color);
-    xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 0x70);
-    AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gStringVar4, xOffset, yOffset, TEXT_SKIP_DRAW, NULL);
-
+    PutWindowTilemap(sSaveInfoWindowId);
     CopyWindowToVram(sSaveInfoWindowId, COPYWIN_GFX);
 }
 
 static void RemoveSaveInfoWindow(void)
 {
-    ClearStdWindowAndFrame(sSaveInfoWindowId, FALSE);
+    ClearWindowTilemap(sSaveInfoWindowId);
     RemoveWindow(sSaveInfoWindowId);
 }
 

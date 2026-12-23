@@ -147,7 +147,9 @@ Systems written or changed for the project, with their main code.
   Berry tag, the PokéNav, the Trainer Card, the
   continue screen and the naming screen) use `DrawPageBar()`, `DrawPagePanel()`,
   `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
-  `src/pokenav_mon_page.c`.
+  `src/pokenav_mon_page.c`. The save window and the map name popup draw the
+  frame inside of the window (`DrawFramedWindow()`, `src/text_window.c`); the
+  popup looks the same in every map.
 - **PokéNav menus**: a panel shows a fact about the selected option (current
   place, best condition of the first Pokémon, registered Trainers, Pokémon
   with Ribbons). When a registered Trainer on the current map wants a
