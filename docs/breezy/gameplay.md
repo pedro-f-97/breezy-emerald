@@ -109,7 +109,9 @@ Systems written or changed for the project, with their main code.
   Berries 70, Key Items 50 (`enum BagCounts`). `POCKET_MEDICINE` has a case
   in `data/scripts/obtain_item.inc` (`STDSTRING_MEDICINE`). Items, Medicine
   and Poké Balls are auto-sorted (`UpdatePocketItemList()`,
-  `src/item_menu.c`).
+  `src/item_menu.c`). Each pocket has a tab in the top bar
+  (`DrawPocketTabs()`); only the current one shows when the pocket cannot be
+  changed. The Battle Pyramid's Bag shares its tiles and highlight bar.
 - **Registered item list**: up to 10 key items with SELECT + L/R shortcuts
   (`src/registered_items.c`; saved in SaveBlock3).
 - **Single Bike**: `ITEM_BICYCLE`; L switches modes (`TrySwitchBikeMode()`,

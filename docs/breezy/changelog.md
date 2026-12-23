@@ -120,7 +120,7 @@ a new one. Details live in the other documents; history lives in git.
 - The Seashore House has no battles and gives its Soda Pops for free.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500
   and is the only way to relearn moves.
-- New Medicine Bag pocket; larger, auto-sorted pockets.
+- New Medicine Bag pocket; larger, auto-sorted pockets, each with a tab at the top of the Bag.
 - Up to 10 registered key items, with SELECT + L/R shortcuts.
 - Items with no use in Hoenn removed: Mail, Gems, Mints, Z, Tera and
   Dynamax items, non-Emerald Poké Balls and others.
@@ -161,7 +161,7 @@ a new one. Details live in the other documents; history lives in git.
 - Smaller menu font; the START menu fits on screen.
 - Emerald-cut frame on every window, dialogue box and menu, with the
   selected option highlighted; the FRAME option was removed.
-- Cut emerald background and green panels on the Pokédex, DexNav, party and summary screens.
+- Cut emerald background and green panels on the Pokédex, DexNav, party, summary and Bag screens.
 
 ## Tools
 

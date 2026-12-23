@@ -49,7 +49,6 @@ enum BagSortOptions
 #define ITEMMENU_SWAP_LINE_LENGTH 8  // Swap line is 8 sprites long
 enum {
     ITEMMENUSPRITE_BAG,
-    ITEMMENUSPRITE_BALL,
     ITEMMENUSPRITE_ITEM,
     ITEMMENUSPRITE_ITEM_ALT, // Need two when selecting new item
     ITEMMENUSPRITE_SWAP_LINE,
@@ -61,7 +60,6 @@ struct BagPosition
     MainCallback exitCallback;
     u8 location;
     u8 pocket;
-    u16 pocketSwitchArrowPos;
     u16 cursorPosition[POCKETS_COUNT];
     u16 scrollPosition[POCKETS_COUNT];
 };
@@ -81,7 +79,6 @@ struct BagMenu
     u8 hideCloseBagText:1;
     u8 unused1[2];
     u8 pocketScrollArrowsTask;
-    u8 pocketSwitchArrowsTask;
     const u8 *contextMenuItemsPtr;
     u8 contextMenuItemsBuffer[4];
     u8 contextMenuNumItems;
@@ -89,7 +86,6 @@ struct BagMenu
     u16 numShownItems[POCKETS_COUNT];
     s16 graphicsLoadState;
     u8 unused2[14];
-    u8 ALIGNED(4) pocketNameBuffer[32][32];
     u8 unused3[4];
 };
 
@@ -122,5 +118,6 @@ void DisplayItemMessageOnField(u8 taskId, const u8 *string, TaskFunc callback);
 void CloseItemMessage(u8 taskId);
 void CB2_ChooseBall(void);
 void SortItemsInBag(struct BagPocket *pocket, enum BagSortOptions type);
+void HighlightBagListRow(u32 row);
 
 #endif //GUARD_ITEM_MENU_H
