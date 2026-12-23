@@ -748,9 +748,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Breloom
 Level: 44
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 8 HP / 17 Atk / 10 Def / 3 SpA / 6 SpD / 9 Spe
 Ability: Effect Spore
-Adamant Nature
+Relaxed Nature
 - Mach Punch
 - Seed Bomb
 - Leech Seed
@@ -758,7 +758,7 @@ Adamant Nature
 
 Roserade
 Level: 44
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 10 HP / 5 Atk / 7 Def / 16 SpA / 15 SpD / 4 Spe
 Ability: Natural Cure
 Modest Nature
 - Giga Drain
@@ -7158,9 +7158,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Delcatty @ Sitrus Berry
 Level: 46
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 16 HP / 8 Atk / 9 Def / 4 SpA / 10 SpD / 6 Spe
 Ability: Cute Charm
-Jolly Nature
+Naive Nature
 - Fake Out
 - Play Rough
 - Double-Edge
@@ -7168,9 +7168,9 @@ Jolly Nature
 
 Granbull
 Level: 46
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 11 HP / 19 Atk / 5 Def / 8 SpA / 7 SpD / 3 Spe
 Ability: Intimidate
-Adamant Nature
+Brave Nature
 - Play Rough
 - Fire Fang
 - Thunder Fang
@@ -8354,7 +8354,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Whiscash
 Level: 45
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+IVs: 20 HP / 11 Atk / 6 Def / 9 SpA / 5 SpD / 4 Spe
 Ability: Oblivious
 Relaxed Nature
 - Earthquake
@@ -8364,9 +8364,9 @@ Relaxed Nature
 
 Crawdaunt
 Level: 46
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+IVs: 7 HP / 18 Atk / 10 Def / 6 SpA / 4 SpD / 8 Spe
 Ability: Hyper Cutter
-Adamant Nature
+Hardy Nature
 - Crunch
 - Razor Shell
 - Double Hit
@@ -8374,9 +8374,9 @@ Adamant Nature
 
 Seaking
 Level: 46
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+IVs: 9 HP / 6 Atk / 5 Def / 10 SpA / 17 SpD / 11 Spe
 Ability: Water Veil
-Adamant Nature
+Lax Nature
 - Waterfall
 - Horn Attack
 - Agility
@@ -11473,9 +11473,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Mawile
 Level: 45
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 5 HP / 14 Atk / 9 Def / 7 SpA / 8 SpD / 3 Spe
 Ability: Intimidate
-Adamant Nature
+Hardy Nature
 - Iron Head
 - Crunch
 - Sucker Punch
@@ -11483,9 +11483,9 @@ Adamant Nature
 
 Sableye
 Level: 45
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 10 HP / 7 Atk / 4 Def / 6 SpA / 15 SpD / 8 Spe
 Ability: Keen Eye
-Careful Nature
+Bashful Nature
 - Shadow Ball
 - Knock Off
 - Zen Headbutt
@@ -11493,9 +11493,9 @@ Careful Nature
 
 Lunatone
 Level: 45
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 8 HP / 3 Atk / 14 Def / 10 SpA / 6 SpD / 5 Spe
 Ability: Levitate
-Modest Nature
+Docile Nature
 - Psychic
 - Moonblast
 - Hypnosis
@@ -11503,9 +11503,9 @@ Modest Nature
 
 Solrock
 Level: 45
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+IVs: 7 HP / 15 Atk / 6 Def / 9 SpA / 3 SpD / 10 Spe
 Ability: Levitate
-Adamant Nature
+Serious Nature
 - Stone Edge
 - Zen Headbutt
 - Flare Blitz
@@ -17312,9 +17312,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Ampharos
 Level: 45
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 9 HP / 7 Atk / 11 Def / 17 SpA / 5 SpD / 6 Spe
 Ability: Static
-Modest Nature
+Quiet Nature
 - Discharge
 - Power Gem
 - Dragon Pulse
@@ -17322,9 +17322,9 @@ Modest Nature
 
 Kricketune
 Level: 45
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 6 HP / 10 Atk / 4 Def / 8 SpA / 9 SpD / 16 Spe
 Ability: Technician
-Jolly Nature
+Quirky Nature
 - X-Scissor
 - Night Slash
 - Fell Stinger
@@ -17341,7 +17341,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Lucario
 Level: 44
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 9 HP / 20 Atk / 6 Def / 11 SpA / 4 SpD / 17 Spe
 Ability: Inner Focus
 Jolly Nature
 - Aura Sphere
@@ -17351,7 +17351,7 @@ Jolly Nature
 
 Toxicroak
 Level: 44
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 8 HP / 21 Atk / 7 Def / 5 SpA / 10 SpD / 6 Spe
 Ability: Dry Skin
 Adamant Nature
 - Poison Jab
@@ -17361,7 +17361,7 @@ Adamant Nature
 
 Conkeldurr
 Level: 45
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 19 HP / 20 Atk / 9 Def / 3 SpA / 6 SpD / 5 Spe
 Ability: Guts
 Brave Nature
 - Hammer Arm
@@ -17371,7 +17371,7 @@ Brave Nature
 
 Hawlucha
 Level: 45
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+IVs: 5 HP / 18 Atk / 8 Def / 4 SpA / 7 SpD / 21 Spe
 Ability: Limber
 Jolly Nature
 - Flying Press
@@ -18396,7 +18396,7 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Huntail
 Level: 46
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 10 HP / 20 Atk / 11 Def / 7 SpA / 4 SpD / 6 Spe
 Ability: Water Veil
 Adamant Nature
 - Crunch
@@ -18406,7 +18406,7 @@ Adamant Nature
 
 Kingdra
 Level: 46
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 18 HP / 6 Atk / 5 Def / 21 SpA / 9 SpD / 8 Spe
 Ability: Sniper
 Modest Nature
 - Dragon Pulse
@@ -18416,7 +18416,7 @@ Modest Nature
 
 Sharpedo
 Level: 47
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 4 HP / 22 Atk / 7 Def / 9 SpA / 5 SpD / 19 Spe
 Ability: Rough Skin
 Adamant Nature
 - Liquidation
@@ -18435,9 +18435,9 @@ AI: Basic Trainer / Assumptions / HP Aware
 
 Gorebyss
 Level: 46
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 7 HP / 4 Atk / 18 Def / 16 SpA / 10 SpD / 9 Spe
 Ability: Hydration
-Modest Nature
+Bold Nature
 - Water Pulse
 - Psychic
 - Draining Kiss
@@ -18445,11 +18445,11 @@ Modest Nature
 
 Lumineon
 Level: 47
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+IVs: 11 HP / 5 Atk / 8 Def / 6 SpA / 15 SpD / 10 Spe
 Ability: Storm Drain
 Timid Nature
 - Water Pulse
-- Ice Beam
+- Gust
 - Safeguard
 - Aqua Ring
 
