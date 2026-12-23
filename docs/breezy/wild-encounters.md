@@ -19,6 +19,8 @@ single species are in `pokemon.md`; the day and night periods are in
 - **Habitat**: each zone has a defined, thematic habitat, and its species
   fit it, while keeping variety inside the theme.
 - **Repetition**: avoid reusing a species across different habitat themes, so that as many distinct species as possible remain available. Reuse is acceptable—and expected—between zones that share the same thematic habitat: for example, coastal zones may keep the same core species with only small local differences. No fixed maximum is set; repetition should be justified by habitat similarity rather than convenience.
+- **Kept for Dive**: the Chinchou line, Clamperl and Relicanth appear only
+  underwater, not when surfing or fishing.
 - **Table size**: no fixed template; each table is built for its zone.
 - **Generation III species** have slight priority, ideally in a different
   place from vanilla Emerald, so that the game feels fresh to players who

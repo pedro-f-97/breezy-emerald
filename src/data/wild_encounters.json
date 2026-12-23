@@ -4754,7 +4754,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_CHINCHOU"
+                "species": "SPECIES_WAILMER"
               },
               {
                 "min_level": 30,
@@ -4803,17 +4803,17 @@
               {
                 "min_level": 38,
                 "max_level": 40,
-                "species": "SPECIES_LANTURN"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
                 "min_level": 38,
                 "max_level": 40,
-                "species": "SPECIES_LANTURN"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
                 "min_level": 38,
                 "max_level": 40,
-                "species": "SPECIES_LANTURN"
+                "species": "SPECIES_TENTACRUEL"
               }
             ]
           },
@@ -4833,7 +4833,7 @@
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_CHINCHOU"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
@@ -4853,7 +4853,7 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_LANTURN"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
                 "min_level": 30,
@@ -4863,12 +4863,12 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_RELICANTH"
+                "species": "SPECIES_HORSEA"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_RELICANTH"
+                "species": "SPECIES_HORSEA"
               }
             ]
           }
