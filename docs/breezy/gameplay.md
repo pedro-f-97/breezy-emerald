@@ -90,8 +90,7 @@ Systems written or changed for the project, with their main code.
   cursor wraps, B cancels and, in `PARTY_MENU_TYPE_CHOOSE_NUMBER`, START
   confirms (`Task_HandleChooseMonInput()`, `src/party_menu.c`).
   `CreateButtonHintWindow()` draws the hints; party menu windows use their
-  own frame (`LoadPartyMenuWindowFrame()`), not the one chosen in the
-  options.
+  own frame (`LoadPartyMenuWindowFrame()`).
 - **TM list**: TM01–TM300 (`FOREACH_TM`, `include/constants/tms_hms.h`;
   list in `moves.md`); HM05 is Rock Climb, Flash is TM70 with no badge.
   TM93–TM300 have no item description: `GetItemDescription()`
@@ -132,6 +131,13 @@ Systems written or changed for the project, with their main code.
   MOVES (AUTO/ASK) replaces BATTLE STYLE; spare bits `optionsAutoRun` and
   `optionsFieldMovesAsk` in SaveBlock2. Text speed offers only FAST and
   INSTANT, INSTANT by default (`src/option_menu.c`, `src/new_game.c`).
+- **Emerald style**: every window has the same frame
+  (`graphics/text_window/1.png`; `message_box.png` for dialogue) and the
+  FRAME option was removed. Menus built with `src/menu.c` draw a highlight
+  bar behind the selected option when the window's palette has
+  `MENU_HIGHLIGHT_COLOR` (`include/menu.h`). The windows and text use light
+  backgrounds and dark green text; other colors only where they carry
+  information.
 - **Smaller menu font**: `MENU_FONT` and `MENU_FONT_NARROW`
   (`include/menu.h`); START menu rows 14 pixels (`START_MENU_ROW_HEIGHT`).
 - **Continue screen**: `src/continue_menu.c`, used when the save is valid

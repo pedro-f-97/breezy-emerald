@@ -669,14 +669,59 @@ static u8 UNUSED InitMenuDefaultCursorHeight(u8 windowId, u8 fontId, u8 left, u8
     return InitMenuNormal(windowId, fontId, left, top, cursorHeight, numChoices, initialCursorPos);
 }
 
+// Breezy Emerald: the selected option has a highlight bar behind it. The option's text is already
+// drawn, so the bar swaps the background color of its row for MENU_HIGHLIGHT_COLOR and back.
+// Only windows whose palette has the highlight color get one.
+static void RecolorMenuOption(u32 left, u32 top, u32 width, u32 height, u32 from, u32 to)
+{
+    u32 windowWidth = GetWindowAttribute(sMenu.windowId, WINDOW_WIDTH) * TILE_WIDTH;
+    u32 windowHeight = GetWindowAttribute(sMenu.windowId, WINDOW_HEIGHT) * TILE_HEIGHT;
+    u8 *tiles = (u8 *)GetWindowAttribute(sMenu.windowId, WINDOW_TILE_DATA);
+
+    for (u32 y = top; y < min(top + height, windowHeight); y++)
+    {
+        for (u32 x = left; x < min(left + width, windowWidth); x++)
+        {
+            u8 *pixels = &tiles[(y / TILE_HEIGHT * windowWidth / TILE_WIDTH + x / TILE_WIDTH) * TILE_SIZE_4BPP
+                              + y % TILE_HEIGHT * 4 + x % TILE_WIDTH / 2];
+            u32 shift = (x % 2) * 4;
+
+            if (((*pixels >> shift) & 0xF) == from)
+                *pixels = (*pixels & ~(0xF << shift)) | (to << shift);
+        }
+    }
+}
+
+static bool32 MenuHasHighlight(void)
+{
+    u32 palette = GetWindowAttribute(sMenu.windowId, WINDOW_PALETTE_NUM);
+
+    return gPlttBufferUnfaded[BG_PLTT_ID(palette) + MENU_HIGHLIGHT_COLOR] == gStandardMenuPalette[MENU_HIGHLIGHT_COLOR];
+}
+
+static void ClearMenuHighlight(u32 left, u32 top, u32 width, u32 height)
+{
+    if (MenuHasHighlight())
+        RecolorMenuOption(left, top, width, height, MENU_HIGHLIGHT_COLOR, TEXT_COLOR_WHITE);
+}
+
+static void DrawMenuHighlight(u32 left, u32 top, u32 width, u32 height)
+{
+    if (MenuHasHighlight())
+        RecolorMenuOption(left, top, width, height, TEXT_COLOR_WHITE, MENU_HIGHLIGHT_COLOR);
+    CopyWindowToVram(sMenu.windowId, COPYWIN_GFX);
+}
+
 void RedrawMenuCursor(u8 oldPos, u8 newPos)
 {
     u8 width, height;
 
     width = GetMenuCursorDimensionByFont(sMenu.fontId, 0);
     height = GetMenuCursorDimensionByFont(sMenu.fontId, 1);
+    ClearMenuHighlight(sMenu.left, sMenu.optionHeight * oldPos + sMenu.top, DISPLAY_WIDTH, sMenu.optionHeight);
     FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(1), sMenu.left, sMenu.optionHeight * oldPos + sMenu.top, width, height);
-    AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, sMenu.left, sMenu.optionHeight * newPos + sMenu.top, 0, 0);
+    AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, sMenu.left, sMenu.optionHeight * newPos + sMenu.top, TEXT_SKIP_DRAW, 0);
+    DrawMenuHighlight(sMenu.left, sMenu.optionHeight * newPos + sMenu.top, DISPLAY_WIDTH, sMenu.optionHeight);
 }
 
 u8 Menu_MoveCursor(s8 cursorDelta)
@@ -997,7 +1042,7 @@ void PrintMenuActionGrid(u8 windowId, u8 fontId, u8 left, u8 top, u8 optionWidth
         {
             printer.currentChar = menuActions[actionIds[(horizontalCount * i) + j]].text;
             printer.x = (optionWidth * j) + left;
-            printer.y = (GetFontAttribute(fontId, FONTATTR_MAX_LETTER_HEIGHT) * i) + top;
+            printer.y = (16 * i) + top; // Breezy Emerald: same row height as InitMenuActionGrid, not the font's
             printer.currentX = printer.x;
             printer.currentY = printer.y;
             AddTextPrinter(&printer, TEXT_SKIP_DRAW, NULL);
@@ -1054,11 +1099,13 @@ static void MoveMenuGridCursor(u8 oldCursorPos, u8 newCursorPos)
 
     u8 xPos = (oldCursorPos % sMenu.columns) * sMenu.optionWidth + sMenu.left;
     u8 yPos = (oldCursorPos / sMenu.columns) * sMenu.optionHeight + sMenu.top;
+    ClearMenuHighlight(xPos, yPos, sMenu.optionWidth, sMenu.optionHeight);
     FillWindowPixelRect(sMenu.windowId, PIXEL_FILL(1), xPos, yPos, cursorWidth, cursorHeight);
 
     xPos = (newCursorPos % sMenu.columns) * sMenu.optionWidth + sMenu.left;
     yPos = (newCursorPos / sMenu.columns) * sMenu.optionHeight + sMenu.top;
-    AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, xPos, yPos, 0, 0);
+    AddTextPrinterParameterized(sMenu.windowId, sMenu.fontId, gText_SelectorArrow3, xPos, yPos, TEXT_SKIP_DRAW, 0);
+    DrawMenuHighlight(xPos, yPos, sMenu.optionWidth, sMenu.optionHeight);
 }
 
 u8 ChangeMenuGridCursorPosition(s8 deltaX, s8 deltaY)

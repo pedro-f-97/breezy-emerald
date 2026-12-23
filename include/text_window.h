@@ -1,8 +1,6 @@
 #ifndef GUARD_TEXT_WINDOW_H
 #define GUARD_TEXT_WINDOW_H
 
-#define WINDOW_FRAMES_COUNT 20
-
 struct TilesPal
 {
     const u8 *tiles;
@@ -12,11 +10,10 @@ struct TilesPal
 extern const u8 gTextWindowFrame1_Gfx[];
 extern const u16 gTextWindowFrame1_Pal[];
 
-const struct TilesPal *GetWindowFrameTilesPal(u8 id);
+const struct TilesPal *GetWindowFrameTilesPal(void);
 void LoadMessageBoxGfx(u8 windowId, u16 destOffset, u8 palOffset);
 void LoadStdWindowGfx(u8 windowId, u16 tileStart, u8 palette);
 void LoadSignBoxGfx(u8 windowId, u16 destOffset, u8 palOffset);
-void LoadWindowGfx(u8 windowId, u8 frameId, u16 destOffset, u8 palOffset);
 void LoadUserWindowBorderGfx(u8 windowId, u16 destOffset, u8 palOffset);
 void LoadUserWindowBorderGfx_(u8 windowId, u16 destOffset, u8 palOffset);
 void LoadUserWindowBorderGfxOnBg(u8 bg, u16 destOffset, u8 palOffset);

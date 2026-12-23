@@ -159,6 +159,8 @@ a new one. Details live in the other documents; history lives in git.
 - Pokémon Center nurses heal without asking.
 - No second confirmation when saving over your own file.
 - Smaller menu font; the START menu fits on screen.
+- Emerald-cut frame on every window, dialogue box and menu, with the
+  selected option highlighted; the FRAME option was removed.
 
 ## Tools
 

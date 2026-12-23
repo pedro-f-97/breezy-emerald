@@ -8,7 +8,8 @@
 #define DLG_WINDOW_PALETTE_NUM 15
 #define DLG_WINDOW_BASE_TILE_NUM 0x200
 #define STD_WINDOW_PALETTE_NUM 14
-#define STD_WINDOW_PALETTE_SIZE PLTT_SIZEOF(10)
+#define STD_WINDOW_PALETTE_SIZE PLTT_SIZEOF(11)
+#define MENU_HIGHLIGHT_COLOR 10 // Breezy Emerald: color behind the selected option, in std_menu.pal and message_box.png
 #define STD_WINDOW_BASE_TILE_NUM 0x214
 
 #define MENU_NOTHING_CHOSEN -2

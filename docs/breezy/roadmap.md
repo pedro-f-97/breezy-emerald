@@ -68,6 +68,8 @@ Design principles are in the repository's `AGENTS.md`.
 | BW-Style Summary Screen | Implemented – Validated | `gameplay.md` |
 | Party Screen Redesign | Implemented – Validated | `gameplay.md` |
 | Smaller Menu Font | Implemented – Validated | `gameplay.md` |
+| Emerald Style: Windows, Dialogue and START Menu | Implemented – Untested | `gameplay.md` |
+| Emerald Style: Other Screens | Planned | See Plans |
 | Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
 | "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |
@@ -179,6 +181,19 @@ battle. Possible pilots (positions not checked): Tiana (Marill) and Allen
 (Meowth) on Route 102, Cindy (Zigzagoon) on Route 104, Winston (Ponyta) on
 Rustboro Pond, Dawson (Eevee), Sarah (Swirlix) and Clark (Onix) on Route
 116. Where not yet decided.
+
+### Emerald Style: Other Screens
+
+Every screen gets the same top bar, tabs, light panels and green accents over
+an emerald background; the older screens get a new layout. In this order:
+
+1. Pokédex, DexNav, party and summary.
+2. Bag, shop, PC and options.
+3. PokéNav.
+4. Trainer card, save, continue screen, naming and map name popup.
+5. Battle: text box, move menus and HP bars.
+
+The background design is still to be confirmed in the game.
 
 ### Rock Climb in the Overworld
 

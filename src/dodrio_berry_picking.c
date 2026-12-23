@@ -4422,10 +4422,10 @@ static void ResetBerryAndStatusBarSprites(void)
     SetStatusBarInvisibility(FALSE);
 }
 
-static void LoadWindowFrameGfx(u8 frameId)
+static void LoadWindowFrameGfx(void)
 {
-    LoadBgTiles(BG_INTERFACE, GetWindowFrameTilesPal(frameId)->tiles, 0x120, 1);
-    LoadPalette(GetWindowFrameTilesPal(frameId)->pal, BG_PLTT_ID(10), PLTT_SIZE_4BPP);
+    LoadBgTiles(BG_INTERFACE, GetWindowFrameTilesPal()->tiles, 0x120, 1);
+    LoadPalette(GetWindowFrameTilesPal()->pal, BG_PLTT_ID(10), PLTT_SIZE_4BPP);
 }
 
 static void LoadUserWindowFrameGfx(void)
@@ -4599,7 +4599,7 @@ static void LoadGfx(void)
         sGfx->state++;
         break;
     case 4:
-        LoadWindowFrameGfx(gSaveBlock2Ptr->optionsWindowFrameType);
+        LoadWindowFrameGfx();
         LoadUserWindowFrameGfx();
         sGfx->state++;
         break;
