@@ -110,6 +110,7 @@ DeepPetalburgWoods_EventScript_AdminsScene::
 	waitmovement 0
 	msgbox DeepPetalburgWoods_Text_NormanIntroduction, MSGBOX_DEFAULT
 	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
 	msgbox DeepPetalburgWoods_Text_NormanTakesMatt, MSGBOX_DEFAULT
@@ -291,7 +292,9 @@ DeepPetalburgWoods_Text_NormanIntroduction:
 	.string "I've been following TEAM AQUA\n"
 	.string "through these woods for days.\p"
 	.string "You fought your way here on your\n"
-	.string "own? Impressive.$"
+	.string "own? Impressive.\p"
+	.string "Let me heal your POKéMON first.\n"
+	.string "You'll need them at their best!$"
 
 DeepPetalburgWoods_Text_NormanTakesMatt:
 	.string "NORMAN: You, the big one!\n"

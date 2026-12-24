@@ -221,10 +221,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - New map, entered only from Petalburg Woods: darker, with fog and a pond
   with a diving spot (Surf and Dive). Escape Rope works here.
 - Event: five Team Aqua Grunts (two required) guard the way to the pond,
-  where Matt and Shelly search for the Blue Orb. Norman arrives and faces
-  Matt; the player battles Shelly (a loss can be retried). Then Team Aqua
-  leaves, the Combee swarm calms down, and Norman gives 2 Super Potions and 2 Ethers and returns to
-  his Gym.
+  where Matt and Shelly search for the Blue Orb. Norman arrives, heals the
+  party and faces Matt; the player battles Shelly (a loss can be retried,
+  without another heal). Then Team Aqua leaves, the Combee swarm calms down,
+  and Norman gives 2 Super Potions and 2 Ethers and returns to his Gym.
 - After the event, Bug Catchers Liam and Rory, Fisherman Miles and Hex Maniac
   Selene appear.
 - Items: Silver Powder, Super Potion, Escape Rope.
