@@ -88,7 +88,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   moved from the big city; the first TV news reports the Team Magma and
   Team Aqua attacks.
 - Birch gives the Pokédex (with the DexNav) and 5 Poké Balls with the
-  starter, in the same scene.
+  starter, in the same scene, and explains the DexNav.
 - Beginner pack: the first time the player leaves town after the lab, Mom
   gives the Running Shoes, the PokéNav (with Match Call) and an Exp. Share,
   and registers herself.

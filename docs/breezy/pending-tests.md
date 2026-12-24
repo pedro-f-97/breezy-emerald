@@ -91,6 +91,7 @@ Apply these to each area below; the area lists only what is specific to it.
 
 ## Story and areas, in game order
 
+- [ ] **Birch explains the DexNav** (new game) — after the Pokédex and before the Poké Balls; the texts fit the box.
 - [ ] **Route 103 Youngster** (new game) — walking north from Oldale always starts his battle before the rival; after a loss the battle can be retried; after a win he stays and does not battle again.
 - [ ] **Petalburg Birch call** (new game) — on entering Petalburg City for the first time the PokéNav rings, Birch speaks and is registered once; the Wally battle that follows is unchanged; Route 110 has no Birch scene.
 - [ ] **Petalburg Miltank trade** — the man trades a Tauros for a Miltank (MOOMOO, Moomoo Milk) once, refusing wrong offers.

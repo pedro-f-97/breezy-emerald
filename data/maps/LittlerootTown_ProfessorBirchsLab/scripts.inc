@@ -128,6 +128,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GivePokedexWithStarter::
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_TakeThisPokedex, MSGBOX_DEFAULT
 	call LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex, MSGBOX_DEFAULT
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_ExplainDexNav, MSGBOX_DEFAULT
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_TakeThesePokeBalls, MSGBOX_DEFAULT
 	giveitem ITEM_POKE_BALL, 5
 	goto LittlerootTown_ProfessorBirchsLab_EventScript_GoSeeRival
@@ -700,6 +701,16 @@ LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
 	.string "and records its data in the POKéDEX,\l"
 	.string "why, {RIVAL} looks for me while I'm out\l"
 	.string "doing fieldwork, and shows me.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_ExplainDexNav:
+	.string "PROF. BIRCH: I've also added my\n"
+	.string "favorite tool to it: the DEXNAV!\p"
+	.string "Open it from the menu to see which\n"
+	.string "POKéMON live around you.\p"
+	.string "Once you've seen one, the DEXNAV can\n"
+	.string "help you track it down again.\p"
+	.string "Don't run when you get close, though!\n"
+	.string "They scare easily.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_TakeThesePokeBalls:
 	.string "PROF. BIRCH: Take these POKé BALLS,\n"

@@ -68,8 +68,8 @@ a new one. Details live in the other documents; history lives in git.
 ## Story and World
 
 - New opening without the player's father: Mom gives a beginner pack and
-  reacts to each badge; Birch gives the Pokédex, the DexNav and the starting
-  Poké Balls.
+  reacts to each badge; Birch gives the Pokédex and the starting Poké Balls
+  and explains the DexNav.
 - Team Aqua robs Devon before the Rustboro Gym and blocks the sea south of
   Route 104 until it steals the submarine in Slateport City; Psyducks block surfing on Route 103.
 - Petalburg Gym closed until Norman returns after a new Team Aqua event in
