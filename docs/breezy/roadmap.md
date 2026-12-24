@@ -140,13 +140,13 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym, Route 110, the east of Route 103 and Routes 105 to 109 (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym, Route 110, the east of Route 103, Routes 105 to 109, the Abandoned Ship and the Aqua Hideout (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Route 103 Required Youngster | Implemented – Untested | `trainers.md` |
 | Route 104 Grass Trainers | Implemented – Untested | `trainers.md` |
 | Petalburg Woods Cut Path Trainers | Implemented – Untested | `trainers.md` |
 | Seashore House without Battles | Implemented – Untested | `world.md` |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
-| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers, Matt, Archie and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
+| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers, Shelly in the Seafloor Cavern, Archie and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
@@ -163,6 +163,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Team Aqua Steals the Submarine in Slateport City | Implemented – Untested | `world.md` |
 | Aqua Hideout Entrance on Route 108 | Implemented – Untested | `world.md` |
 | Team Aqua in the Abandoned Ship | Implemented – Untested | `world.md` |
+| Team Aqua and Shelly in the Aqua Hideout | Implemented – Untested | `world.md`, `trainers.md` |
 | Lilycove City without Team Aqua Grunts | Implemented – Untested | `world.md` |
 | TM46 Thief from the Petalburg Woods Grunt | Implemented – Untested | `world.md` |
 | Scott's Match Call Registration after the Battle Dome | Implemented – Untested | `world.md` |

@@ -151,9 +151,25 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Qwilfish
+Level: 48
+IVs: 9 HP / 16 Atk / 10 Def / 5 SpA / 7 SpD / 3 Spe
+Ability: Swift Swim
+Lax Nature
+- Poison Jab
+- Aqua Tail
+- Spikes
+- Toxic
+
+Pelipper @ Oran Berry
+Level: 48
+IVs: 14 HP / 4 Atk / 18 Def / 9 SpA / 6 SpD / 8 Spe
+Ability: Rain Dish
+Bold Nature
+- Air Slash
+- Water Pulse
+- Roost
+- Supersonic
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
 Name: GRUNT
@@ -164,13 +180,25 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn
+Level: 48
+IVs: 11 HP / 6 Atk / 5 Def / 15 SpA / 8 SpD / 9 Spe
+Ability: Illuminate
+Modest Nature
+- Discharge
+- Bubble Beam
+- Thunder Wave
+- Take Down
 
-Carvanha
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Octillery @ Cheri Berry
+Level: 48
+IVs: 5 HP / 10 Atk / 7 Def / 18 SpA / 4 SpD / 2 Spe
+Ability: Suction Cups
+Rash Nature
+- Hydro Pump
+- Ice Beam
+- Bullet Seed
+- Psybeam
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_3 ===
 Name: GRUNT
@@ -181,9 +209,35 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dewgong
+Level: 48
+IVs: 10 HP / 8 Atk / 6 Def / 7 SpA / 19 SpD / 5 Spe
+Ability: Hydration
+Careful Nature
+- Aqua Jet
+- Aurora Beam
+- Dive
+- Icy Wind
+
+Mantine
+Level: 48
+IVs: 6 HP / 3 Atk / 9 Def / 14 SpA / 11 SpD / 16 Spe
+Ability: Swift Swim
+Hardy Nature
+- Air Slash
+- Hydro Pump
+- Agility
+- Headbutt
+
+Tentacruel
+Level: 48
+IVs: 8 HP / 15 Atk / 4 Def / 6 SpA / 17 SpD / 7 Spe
+Ability: Clear Body
+Sassy Nature
+- Poison Jab
+- Surf
+- Hex
+- Supersonic
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
 Name: GRUNT
@@ -194,9 +248,35 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wailord @ Chesto Berry
+Level: 49
+IVs: 20 HP / 7 Atk / 5 Def / 11 SpA / 3 SpD / 8 Spe
+Ability: Oblivious
+Quiet Nature
+- Hydro Pump
+- Body Slam
+- Bounce
+- Rest
+
+Qwilfish
+Level: 49
+IVs: 6 HP / 17 Atk / 9 Def / 2 SpA / 5 SpD / 15 Spe
+Ability: Poison Point
+Hasty Nature
+- Aqua Tail
+- Fell Stinger
+- Pin Missile
+- Toxic Spikes
+
+Sharpedo
+Level: 49
+IVs: 8 HP / 19 Atk / 6 Def / 10 SpA / 7 SpD / 11 Spe
+Ability: Rough Skin
+Adamant Nature
+- Crunch
+- Aqua Jet
+- Poison Fang
+- Swagger
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_1 ===
 Name: GRUNT
@@ -603,9 +683,15 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowking
+Level: 49
+IVs: 18 HP / 5 Atk / 9 Def / 20 SpA / 10 SpD / 6 Spe
+Ability: Own Tempo
+Quiet Nature
+- Psychic
+- Surf
+- Yawn
+- Slack Off
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_6 ===
 Name: GRUNT
@@ -616,9 +702,35 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowbro
+Level: 49
+IVs: 15 HP / 8 Atk / 19 Def / 10 SpA / 5 SpD / 4 Spe
+Ability: Oblivious
+Relaxed Nature
+- Yawn
+- Psychic
+- Water Pulse
+- Amnesia
+
+Lanturn
+Level: 49
+IVs: 17 HP / 5 Atk / 7 Def / 8 SpA / 14 SpD / 10 Spe
+Ability: Volt Absorb
+Calm Nature
+- Confuse Ray
+- Electro Ball
+- Bubble Beam
+- Eerie Impulse
+
+Tentacruel @ Sitrus Berry
+Level: 49
+IVs: 9 HP / 6 Atk / 16 Def / 3 SpA / 11 SpD / 7 Spe
+Ability: Liquid Ooze
+Bold Nature
+- Wrap
+- Supersonic
+- Surf
+- Hex
 
 === TRAINER_FREDRICK ===
 Name: FREDRICK
@@ -637,23 +749,69 @@ Machoke
 Level: 30
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-=== TRAINER_MATT ===
-Name: MATT
+=== TRAINER_SHELLY_AQUA_HIDEOUT ===
+Name: SHELLY
 Class: Aqua Admin
-Pic: Aqua Admin M
-Gender: Male
+Pic: Aqua Admin F
+Gender: Female
 Music: Aqua
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Mightyena
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Mantine @ Wacan Berry
+Level: 50
+IVs: 13 HP / 5 Atk / 10 Def / 25 SpA / 22 SpD / 9 Spe
+EVs: 70 HP / 40 Def / 90 SpA / 20 SpD / 20 Spe
+Ability: Water Absorb
+Modest Nature
+- Air Slash
+- Scald
+- Ice Beam
+- Roost
 
-Golbat
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Sharpedo @ Focus Sash
+Level: 50
+IVs: 10 HP / 26 Atk / 7 Def / 4 SpA / 9 SpD / 23 Spe
+EVs: 30 HP / 100 Atk / 20 Def / 10 SpD / 80 Spe
+Ability: Speed Boost
+Jolly Nature
+- Liquidation
+- Crunch
+- Ice Fang
+- Poison Jab
+
+Cloyster @ Never-Melt Ice
+Level: 51
+IVs: 12 HP / 27 Atk / 20 Def / 6 SpA / 8 SpD / 11 Spe
+EVs: 40 HP / 110 Atk / 50 Def / 20 SpD / 40 Spe
+Ability: Skill Link
+Adamant Nature
+- Icicle Spear
+- Razor Shell
+- Rock Blast
+- Spikes
+
+Lapras @ Sitrus Berry
+Level: 51
+IVs: 23 HP / 7 Atk / 11 Def / 26 SpA / 10 SpD / 6 Spe
+EVs: 80 HP / 40 Def / 100 SpA / 30 SpD / 10 Spe
+Ability: Shell Armor
+Modest Nature
+- Ice Beam
+- Surf
+- Thunderbolt
+- Confuse Ray
+
+Jellicent @ Leftovers
+Level: 52
+IVs: 31 HP / 5 Atk / 14 Def / 12 SpA / 31 SpD / 10 Spe
+EVs: 110 HP / 60 Def / 50 SpA / 120 SpD / 10 Spe
+Ability: Cursed Body
+Calm Nature
+- Scald
+- Hex
+- Will-O-Wisp
+- Recover
 
 === TRAINER_ZANDER ===
 Name: ZANDER
@@ -4498,13 +4656,25 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sharpedo
+Level: 48
+IVs: 7 HP / 18 Atk / 3 Def / 9 SpA / 5 SpD / 14 Spe
+Ability: Rough Skin
+Naughty Nature
+- Crunch
+- Liquidation
+- Ice Fang
+- Scary Face
 
-Zubat
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt
+Level: 48
+IVs: 11 HP / 17 Atk / 8 Def / 5 SpA / 4 SpD / 9 Spe
+Ability: Hyper Cutter
+Lonely Nature
+- Night Slash
+- Razor Shell
+- Swords Dance
+- Knock Off
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
 Name: GRUNT
@@ -4515,9 +4685,25 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starmie
+Level: 49
+IVs: 4 HP / 7 Atk / 8 Def / 19 SpA / 6 SpD / 14 Spe
+Ability: Natural Cure
+Modest Nature
+- Hydro Pump
+- Psychic
+- Power Gem
+- Recover
+
+Octillery
+Level: 49
+IVs: 10 HP / 9 Atk / 4 Def / 16 SpA / 8 SpD / 5 Spe
+Ability: Sniper
+Hardy Nature
+- Ice Beam
+- Octazooka
+- Bullet Seed
+- Lock-On
 
 === TRAINER_SHAWN ===
 Name: SHAWN

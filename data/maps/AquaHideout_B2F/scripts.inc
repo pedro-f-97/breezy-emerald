@@ -3,16 +3,16 @@ AquaHideout_B2F_MapScripts::
 	.byte 0
 
 AquaHideout_B2F_OnTransition:
-	call_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_PreventMattNoticing
+	call_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_PreventShellyNoticing
 	end
 
-AquaHideout_B2F_EventScript_PreventMattNoticing::
+AquaHideout_B2F_EventScript_PreventShellyNoticing::
 	setvar VAR_TEMP_1, 1
 	return
 
-AquaHideout_B2F_EventScript_MattNoticePlayer::
+AquaHideout_B2F_EventScript_ShellyNoticePlayer::
 	lockall
-	setvar VAR_0x8008, LOCALID_AQUA_HIDEOUT_MATT
+	setvar VAR_0x8008, LOCALID_AQUA_HIDEOUT_SHELLY
 	playse SE_PIN
 	applymovement VAR_0x8008, Common_Movement_ExclamationMark
 	waitmovement 0
@@ -22,14 +22,14 @@ AquaHideout_B2F_EventScript_MattNoticePlayer::
 	releaseall
 	end
 
-AquaHideout_B2F_EventScript_Matt::
-	trainerbattle_single TRAINER_MATT, AquaHideout_B2F_Text_MattIntro, AquaHideout_B2F_Text_MattDefeat, AquaHideout_B2F_EventScript_SubmarineEscape
-	msgbox AquaHideout_B2F_Text_MattPostBattle, MSGBOX_DEFAULT
+AquaHideout_B2F_EventScript_Shelly::
+	trainerbattle_single TRAINER_SHELLY_AQUA_HIDEOUT, AquaHideout_B2F_Text_ShellyIntro, AquaHideout_B2F_Text_ShellyDefeat, AquaHideout_B2F_EventScript_SubmarineEscape
+	msgbox AquaHideout_B2F_Text_ShellyPostBattle, MSGBOX_DEFAULT
 	release
 	end
 
 AquaHideout_B2F_EventScript_SubmarineEscape::
-	setvar VAR_0x8008, LOCALID_AQUA_HIDEOUT_MATT
+	setvar VAR_0x8008, LOCALID_AQUA_HIDEOUT_SHELLY
 	setvar VAR_0x8009, LOCALID_AQUA_HIDEOUT_SUBMARINE
 	applymovement VAR_0x8008, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
@@ -45,7 +45,7 @@ AquaHideout_B2F_EventScript_SubmarineEscape::
 	delay 20
 	applymovement VAR_0x8008, Common_Movement_FacePlayer
 	waitmovement 0
-	msgbox AquaHideout_B2F_Text_MattPostBattle, MSGBOX_DEFAULT
+	msgbox AquaHideout_B2F_Text_ShellyPostBattle, MSGBOX_DEFAULT
 	setflag FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE
 	release
 	end
@@ -85,34 +85,28 @@ AquaHideout_B2F_EventScript_Grunt8::
 	msgbox AquaHideout_B2F_Text_Grunt8PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-AquaHideout_B2F_Text_MattIntro:
-	.string "Hehehe…\p"
-	.string "Got here already, did you?\n"
-	.string "We underestimated you!\p"
-	.string "But this is it!\p"
-	.string "I'm a cut above the GRUNTS you've seen\n"
-	.string "so far.\p"
-	.string "I'm not stalling for time.\n"
-	.string "I'm going to pulverize you!$"
+AquaHideout_B2F_Text_ShellyIntro:
+	.string "SHELLY: Ahahaha… Look who it is!\n"
+	.string "The kid from the woods!\p"
+	.string "I lost to you, and then the COMBEE\n"
+	.string "chased me all the way out.\p"
+	.string "Do you know how long I've waited to\n"
+	.string "pay you back?\p"
+	.string "My FRILLISH isn't so little anymore.\n"
+	.string "Come and see!$"
 
-AquaHideout_B2F_Text_MattDefeat:
-	.string "Hehehe…\n"
-	.string "So, I lost, too…$"
+AquaHideout_B2F_Text_ShellyDefeat:
+	.string "Ahahaha… Twice?\n"
+	.string "How annoying!$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
-	.string "Hehehe!\p"
-	.string "While I was toying with you, our BOSS\n"
-	.string "got through his preparations!$"
+	.string "SHELLY: Ahahaha! You won, kid,\n"
+	.string "but I bought our BOSS all the time\l"
+	.string "he needed!$"
 
-AquaHideout_B2F_Text_MattPostBattle:
-	.string "Hehehe!\p"
-	.string "Our BOSS has already gone on his way to\n"
-	.string "some cave under the sea!\p"
-	.string "If you're going to give chase, you'd\n"
-	.string "better search the big, wide sea beyond\l"
-	.string "LILYCOVE.\p"
-	.string "But will you find it then?\n"
-	.string "Hehehe!$"
+AquaHideout_B2F_Text_ShellyPostBattle:
+	.string "SHELLY: Our BOSS is on his way to\n"
+	.string "a cave under the sea!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
 	.string "Wahahah, I grew weary of waiting!\n"
