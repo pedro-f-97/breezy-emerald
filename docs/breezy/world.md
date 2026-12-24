@@ -274,7 +274,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 ## Route 114
 
 - Wally's second battle: after Tabitha, Wally stands at the stairs below the
-  Meteor Falls exit, in sight of it so the player can heal first. The stairs
+  Meteor Falls exit, in sight of it, and heals the party before the battle. The stairs
   are the only way out of the exit area, so the battle is required. After a
   loss he stays and the battle starts again; beaten, he leaves up the stairs.
 - Former Secret Base entrances replaced.

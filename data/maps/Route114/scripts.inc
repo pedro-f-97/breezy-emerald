@@ -228,6 +228,9 @@ Route114_EventScript_Wally::
 
 Route114_EventScript_BattleWally::
 	msgbox Route114_Text_WallyIntro, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	msgbox Route114_Text_WallyLetsBattle, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_WALLY_ROUTE_114, Route114_Text_WallyDefeated
 	msgbox Route114_Text_WallyPostBattle, MSGBOX_DEFAULT
 	closemessage
@@ -266,7 +269,13 @@ Route114_Text_WallyIntro:
 	.string "VERDANTURF TOWN.\p"
 	.string "I even caught new POKéMON,\n"
 	.string "and we've all grown so much stronger!\p"
-	.string "This time I'm ready.\n"
+	.string "You just came through METEOR FALLS?\n"
+	.string "That cave goes on forever!\p"
+	.string "Let me look after your POKéMON.\n"
+	.string "I want to see them at their best!$"
+
+Route114_Text_WallyLetsBattle:
+	.string "WALLY: This time I'm ready.\n"
 	.string "Let's battle, {PLAYER}!$"
 
 Route114_Text_WallyDefeated:
