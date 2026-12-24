@@ -25,7 +25,7 @@ ground items, gifts and shop stock, are shown in the world viewer.
 - **Poké Marts**: the city Marts share one common stock that unlocks with the
   number of badges, plus each city's own special items. The badge requirement
   also applies in Lilycove Department Store 2F, the Battle Frontier Mart.
-  Honey is sold in Petalburg, Rustboro and Fortree.
+  Honey (¥100) is sold in Petalburg, Rustboro and Fortree.
 - **Move Tutors** charge ¥250 per move and can teach any number of times.
 - **TM tutors** in the Pokémon Centers of Rustboro, Mauville, Dewford and
   Sootopolis (`moves.md`). They stand behind a counter on the west side and

@@ -1851,7 +1851,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Honey"),
         .pluralName = ITEM_PLURAL_NAME("Honey"),
     #if I_PRICE >= GEN_8
-        .price = 900,
+        .price = 100, // Breezy Emerald: 900 in Gen 8
     #elif I_PRICE == GEN_7
         .price = 300,
     #else
