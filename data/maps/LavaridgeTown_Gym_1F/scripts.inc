@@ -137,8 +137,8 @@ LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
 	.string "Her passion for POKéMON burns stronger\n"
 	.string "and hotter than a volcano.\p"
 	.string "Don't get too close to her--you'll burn!\n"
-	.string "Hose her down with water and then\l"
-	.string "go for it!$"
+	.string "Around her, even water turns to steam,\l"
+	.string "so keep your cool and go for it!$"
 
 LavaridgeTown_Gym_1F_Text_GymGuidePostVictory:
 	.string "Yow! That was a scorching-hot battle!$"

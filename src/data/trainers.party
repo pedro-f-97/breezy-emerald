@@ -6471,16 +6471,16 @@ Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Camerupt @ Sitrus Berry
+Ninetales @ Sitrus Berry
 Level: 46
-IVs: 24 HP / 5 Atk / 6 Def / 23 SpA / 7 SpD / 4 Spe
-EVs: 50 SpA / 40 HP / 20 Spe / 20 Atk / 10 SpD
-Ability: Magma Armor
-Modest Nature
-- Eruption
-- Earth Power
-- Rock Slide
-- Amnesia
+IVs: 22 HP / 4 Atk / 7 Def / 23 SpA / 9 SpD / 21 Spe
+EVs: 50 SpA / 40 Spe / 30 HP / 10 Def / 10 SpD
+Ability: Drought
+Timid Nature
+- Flamethrower
+- Solar Beam
+- Psyshock
+- Quick Attack
 
 Charizard @ Charcoal
 Level: 46
@@ -6502,7 +6502,7 @@ Adamant Nature
 - Flare Blitz
 - Extreme Speed
 - Crunch
-- Reversal
+- Wild Charge
 
 Pyroar
 Level: 47
@@ -6522,9 +6522,9 @@ EVs: 70 SpA / 50 HP / 30 Spe / 30 SpD / 20 Def
 Ability: Drought
 Quiet Nature
 - Overheat
-- Body Slam
+- Solar Beam
 - Iron Defense
-- Protect
+- Body Press
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN
