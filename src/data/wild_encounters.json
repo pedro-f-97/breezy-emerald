@@ -399,7 +399,7 @@
               {
                 "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_CHATOT"
+                "species": "SPECIES_SPEAROW"
               },
               {
                 "min_level": 3,
@@ -553,7 +553,7 @@
               {
                 "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_CHATOT"
+                "species": "SPECIES_SPEAROW"
               },
               {
                 "min_level": 3,
@@ -5544,7 +5544,7 @@
               {
                 "min_level": 18,
                 "max_level": 20,
-                "species": "SPECIES_NATU"
+                "species": "SPECIES_CHATOT"
               },
               {
                 "min_level": 18,
