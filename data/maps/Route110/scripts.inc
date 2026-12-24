@@ -1,5 +1,6 @@
 Route110_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route110_OnResume
+	map_script MAP_SCRIPT_ON_LOAD, Route110_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, Route110_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, Route110_OnFrame
 	.byte 0
@@ -8,10 +9,13 @@ Route110_OnResume:
 	special UpdateCyclingRoadState
 	end
 
+Route110_OnLoad:
+	call_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, Route110_EventScript_OpenRoad
+	end
+
 Route110_OnTransition:
 	call Route110_EventScript_SetRivalGfx
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
-	call_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, Route110_EventScript_OpenRoad
 	end
 
 Route110_EventScript_OpenRoad::
@@ -169,14 +173,14 @@ Route110_EventScript_RoadGuard::
 	end
 
 Route110_EventScript_RoadClosedTrigger::
-	lockall
 	goto_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, Route110_EventScript_RoadClosedTriggerDone
+	lockall
 	msgbox Route110_Text_RoadClosed, MSGBOX_DEFAULT
 	closemessage
 	applymovement OBJ_EVENT_ID_PLAYER, Route110_Movement_RoadClosedBack
 	waitmovement 0
-Route110_EventScript_RoadClosedTriggerDone::
 	releaseall
+Route110_EventScript_RoadClosedTriggerDone::
 	end
 
 Route110_Movement_RoadClosedBack:
