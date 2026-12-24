@@ -59,7 +59,8 @@ a new one. Details live in the other documents; history lives in git.
   their own species lines.
 - Required battles against the rival in Rustboro City and on Route 111
   (which gives the Go-Goggles), and against Wally in Petalburg City and on
-  Routes 114 and 119, and against the rival again on Route 110.
+  Routes 114 and 119, and against the rival again on Route 110. Wally also
+  battles in Lavaridge Town after Flannery, for HM04 Strength.
 - Scott's challenges: a Battle Dome series and a Battle Palace battle in
   Rustboro City, and a Battle Arena battle in Fortree City after Winona.
 
@@ -115,6 +116,7 @@ a new one. Details live in the other documents; history lives in git.
   reusable. Tutors in the Rustboro, Mauville, Dewford and Sootopolis Pokémon
   Centers teach most of them, in four groups of rising price.
 - Rock Climb is HM05, given by Scott in Dewford Town; Flash is TM70.
+- Wanda's boyfriend gives a Muscle Band instead of HM04 Strength.
 - One Fishing Rod, upgraded with the Good Bait and Super Bait.
 - One Bike with Mach and Acro modes, switched with L.
 - Escape Rope is consumable.

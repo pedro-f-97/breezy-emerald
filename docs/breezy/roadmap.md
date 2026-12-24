@@ -172,6 +172,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |
 | Lavaridge Gym Single-Floor Lava Cave | Implemented – Untested | `world.md` |
+| Wally in Lavaridge Town (HM04 Strength) | Implemented – Untested | `world.md` |
 | Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 |
 | Route 104 Blockade Removed after the Submarine Theft | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
@@ -331,7 +332,7 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
 4. **Not yet defined**: the dozen remaining lines that treat the player as
    Norman's child (e.g. Wally's house, Oldale Town); whether the Trick House
    puzzle that needs the Balance Badge (now the second badge) should change;
-   Wally's other appearances (beyond Petalburg City and Routes 114 and 119), Scott's trainer list and
+   Wally's other appearances (beyond Petalburg City, Routes 114 and 119 and Lavaridge Town), Scott's trainer list and
    Gyms, how the weather effects work, which legendaries join as guests and
    how the guest is implemented.
 

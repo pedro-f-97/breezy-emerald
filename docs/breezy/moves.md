@@ -25,6 +25,7 @@ hand.
 
 | HM | Base Emerald | Breezy Emerald | Source | Badge for field use |
 |---|---|---|---|---|
+| HM04 | Strength | Strength | Wally, Lavaridge Town, after Flannery | Heat Badge |
 | HM05 | Flash | Rock Climb | Scott, Dewford Town, after Brawly | Knuckle Badge |
 
 Flash is now TM70 and works in the field without a badge. The other HMs are

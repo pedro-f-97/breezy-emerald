@@ -35,7 +35,21 @@ VerdanturfTown_WandasHouse_EventScript_WallysUncleEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_EventScript_WandasBoyfriend::
-	msgbox VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_unset FLAG_RECEIVED_MUSCLE_BAND, VerdanturfTown_WandasHouse_EventScript_GiveMuscleBand
+	msgbox VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay, MSGBOX_DEFAULT
+	release
+	end
+
+@ Breezy Emerald: only if the player could not take it in the Rusturf Tunnel
+VerdanturfTown_WandasHouse_EventScript_GiveMuscleBand::
+	msgbox VerdanturfTown_WandasHouse_Text_TakeMuscleBand, MSGBOX_DEFAULT
+	giveitem ITEM_MUSCLE_BAND
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_MUSCLE_BAND
+	msgbox VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay, MSGBOX_DEFAULT
+	release
 	end
 
 VerdanturfTown_WandasHouse_EventScript_Wanda::
@@ -137,6 +151,10 @@ VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
 	.string "He'll be just fine.\p"
 	.string "I know my little cousin, and he has\n"
 	.string "POKéMON with him, too.$"
+
+VerdanturfTown_WandasHouse_Text_TakeMuscleBand:
+	.string "Hey, it's you! I kept something for\n"
+	.string "you, for breaking that boulder.$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
 	.string "Thanks to you, I can see my girlfriend\n"

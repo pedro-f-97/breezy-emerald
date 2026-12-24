@@ -63,7 +63,7 @@
 #define TRAINER_GABBY_AND_TY_6               56
 #define TRAINER_LOLA_1                       57
 #define TRAINER_AUSTINA                      58
-#define TRAINER_GWEN                         59
+#define TRAINER_WALLY_LAVARIDGE              59 // Breezy Emerald
 #define TRAINER_LOLA_2                       60
 #define TRAINER_LOLA_3                       61
 #define TRAINER_LOLA_4                       62

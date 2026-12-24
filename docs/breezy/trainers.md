@@ -217,3 +217,4 @@ In story order:
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
 | Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her ace | 42–44, 46–50 |
+| Lavaridge Town | Wally, after Flannery, five Pokémon | 47–51 |

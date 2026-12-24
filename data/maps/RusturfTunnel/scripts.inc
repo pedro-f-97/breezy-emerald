@@ -53,11 +53,11 @@ RusturfTunnel_EventScript_ClearTunnelScene::
 	call_if_eq VAR_TEMP_1, 2, RusturfTunnel_EventScript_FaceWandasBoyfriend2
 	call_if_eq VAR_TEMP_1, 3, RusturfTunnel_EventScript_FaceWandasBoyfriend3
 	call RusturfTunnel_EventScript_WandasBoyfriendNotice
-	msgbox RusturfTunnel_Text_YouShatteredBoulderTakeHM, MSGBOX_DEFAULT
+	msgbox RusturfTunnel_Text_YouShatteredBoulderTakeThis, MSGBOX_DEFAULT
 	call_if_between VAR_TEMP_1, 2, 3, RusturfTunnel_EventScript_WandasBoyfriendApproachPlayer
-	giveitem ITEM_HM_STRENGTH
-	setflag FLAG_RECEIVED_HM_STRENGTH
-	msgbox RusturfTunnel_Text_ExplainStrength, MSGBOX_DEFAULT
+	giveitem ITEM_MUSCLE_BAND
+	call_if_eq VAR_RESULT, FALSE, RusturfTunnel_EventScript_NoRoomForMuscleBand
+	call_if_eq VAR_RESULT, TRUE, RusturfTunnel_EventScript_ReceivedMuscleBand
 	closemessage
 	call_if_eq VAR_TEMP_1, 1, RusturfTunnel_EventScript_BoyfriendApproachWanda1
 	call_if_eq VAR_TEMP_1, 2, RusturfTunnel_EventScript_BoyfriendApproachWanda2
@@ -69,6 +69,16 @@ RusturfTunnel_EventScript_ClearTunnelScene::
 	call RusturfTunnel_EventScript_SetRusturfTunnelOpen
 	releaseall
 	end
+
+RusturfTunnel_EventScript_ReceivedMuscleBand::
+	setflag FLAG_RECEIVED_MUSCLE_BAND
+	msgbox RusturfTunnel_Text_ExplainMuscleBand, MSGBOX_DEFAULT
+	return
+
+@ He gives it later in Wanda's house
+RusturfTunnel_EventScript_NoRoomForMuscleBand::
+	msgbox RusturfTunnel_Text_NoRoomForMuscleBand, MSGBOX_DEFAULT
+	return
 
 RusturfTunnel_EventScript_BoyfriendApproachWanda1::
 	applymovement LOCALID_PLAYER, RusturfTunnel_Movement_PlayerWatchBoyfriend1
@@ -491,17 +501,22 @@ RusturfTunnel_Text_ToGetToVerdanturf:
 	.string "you need to go to DEWFORD, then pass\l"
 	.string "through SLATEPORT and MAUVILLE…$"
 
-RusturfTunnel_Text_YouShatteredBoulderTakeHM:
+RusturfTunnel_Text_YouShatteredBoulderTakeThis:
 	.string "Wow! You shattered that boulder\n"
 	.string "blocking the way.\p"
 	.string "To show you how much I appreciate it,\n"
-	.string "I'd like you to have this HM.$"
+	.string "I'd like you to have this.$"
 
-RusturfTunnel_Text_ExplainStrength:
-	.string "That HM contains STRENGTH.\p"
-	.string "If a muscular POKéMON were to learn\n"
-	.string "that, it would be able to move even\l"
-	.string "large boulders.$"
+RusturfTunnel_Text_ExplainMuscleBand:
+	.string "That's a MUSCLE BAND.\p"
+	.string "I wore one every day I spent digging.\n"
+	.string "If a POKéMON holds it, its physical\l"
+	.string "moves hit harder.$"
+
+RusturfTunnel_Text_NoRoomForMuscleBand:
+	.string "Oh, your BAG is full…\p"
+	.string "I'll keep it for you. Come and see me\n"
+	.string "at WANDA's house in VERDANTURF.$"
 
 RusturfTunnel_Text_WandaReunion:
 	.string "WANDA!\n"

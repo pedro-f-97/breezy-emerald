@@ -987,8 +987,8 @@
 #define FLAG_HIDE_MT_CHIMNEY_TEAM_AQUA                              0x39E
 #define FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA                             0x39F
 #define FLAG_HIDE_FALLARBOR_HOUSE_PROF_COZMO                        0x3A0
-#define FLAG_HIDE_LAVARIDGE_TOWN_RIVAL                              0x3A1
-#define FLAG_HIDE_LAVARIDGE_TOWN_RIVAL_ON_BIKE                      0x3A2
+#define FLAG_HIDE_LAVARIDGE_TOWN_WALLY                              0x3A1 // Breezy Emerald: Wally after Flannery (was FLAG_HIDE_LAVARIDGE_TOWN_RIVAL)
+#define FLAG_RECEIVED_MUSCLE_BAND                                   0x3A2 // Breezy Emerald: Wanda's boyfriend (was FLAG_HIDE_LAVARIDGE_TOWN_RIVAL_ON_BIKE)
 #define FLAG_HIDE_RUSTURF_TUNNEL_ROCK_1                             0x3A3
 #define FLAG_HIDE_RUSTURF_TUNNEL_ROCK_2                             0x3A4
 #define FLAG_HIDE_FORTREE_CITY_HOUSE_4_WINGULL                      0x3A5
