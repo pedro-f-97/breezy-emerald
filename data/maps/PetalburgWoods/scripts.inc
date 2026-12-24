@@ -669,7 +669,7 @@ PetalburgWoods_Text_TiaAndNiaNotEnoughMons:
 
 PetalburgWoods_Text_TiaAndNiaPostBattle:
 	.string "TIA: We caught PLUSLE and MINUN\n"
-	.string "on ROUTE 101, one each!\p"
+	.string "on ROUTE 116, one each!\p"
 	.string "NIA: They always cheer each other\n"
 	.string "on, just like us!$"
 
