@@ -16,6 +16,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `B_NO_BAG_AGAINST_TRAINERS` (battle.h) | `TRUE` | No Bag in trainer battles (new; skipped in test builds) |
 | `B_NO_TRAINER_ITEMS` (battle.h) | `TRUE` | Trainers never use bag items; `Items:` lines ignored (new; skipped in test builds) |
 | `B_FORCE_SET_STYLE` (battle.h) | `TRUE` | Set battle style always (new) |
+| `B_AFFECTION_MECHANICS` (battle.h) | `FALSE` | High friendship gives no battle bonus and no extra experience |
 | `B_DYNAMAX_ENABLED`, `B_TERA_ENABLED` (battle.h) | `FALSE` | Nobody can Dynamax or Terastallize, AI included (new) |
 | `B_OVERWORLD_FOG` (battle.h) | `GEN_3` | Map fog has no battle effect |
 | `B_OVERWORLD_WEATHER_OVERRIDE` (battle.h) | `GEN_8` | Moves and abilities can replace the map's weather in battle for their normal duration |

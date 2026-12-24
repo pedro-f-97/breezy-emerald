@@ -21,6 +21,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Hidden Abilities | Implemented – Validated | Only through the DexNav (8%, caught species); no other source, by decision (`gameplay.md`) |
 | Fixed Starter Nature and IVs | Implemented – Untested | `pokemon.md` |
 | Obedience by Badge Count | Implemented – Untested | `gameplay.md` |
+| No Friendship Bonuses in Battle | Implemented – Untested | `gameplay.md` |
 | Mandatory Set Battle Style | Implemented – Validated | `gameplay.md` |
 | No Item Use in Trainer Battles | Implemented – Validated | `gameplay.md` |
 | Overworld Fog Without Battle Effect | Implemented – Validated | `gameplay.md` |

@@ -31,6 +31,7 @@ Apply these to each area below; the area lists only what is specific to it.
 - [ ] **Battle Arena style battles** (Scott's Arena challenge in Fortree City) — the battle is one-on-one in the chosen order; switching is refused and moves, items and abilities that switch fail; after three turns the referee judges (Mind, Skill, Body) and the loser faints; no Frontier experience or end-of-battle rules apply and the game continues normally afterwards.
 - [ ] **Experience against two trainers** — every Pokémon of both trainers gives experience (Rustboro Gym doubles). The test runner cannot cover this.
 - [ ] **Obedience** — after the Stone and Balance Badges the limit is level 30: a Pokémon above it may disobey, one at or below obeys.
+- [ ] **No friendship bonuses** — a Pokémon with maximum friendship lands critical hits at the normal rate, and never holds on, dodges or cures itself "so you wouldn't feel sad"; friendship evolutions still work.
 
 ## Pokémon scope and evolution
 

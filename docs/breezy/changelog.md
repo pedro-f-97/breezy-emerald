@@ -15,6 +15,7 @@ a new one. Details live in the other documents; history lives in git.
 - Four trainer AI levels, from route trainers to the Elite Four; trainers
   waste fewer turns on stat-lowering moves.
 - Obedience depends on the number of badges.
+- Friendship gives no advantage in battle.
 - Type icons in battle for species already seen.
 - New battle menus, HP boxes and status screen; every move shows its type,
   PP and effectiveness at the same time.
