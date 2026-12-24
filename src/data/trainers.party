@@ -18562,18 +18562,18 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Gliscor
+Torkoal @ Heat Rock
 Level: 46
-IVs: 14 HP / 24 Atk / 12 Def / 5 SpA / 8 SpD / 25 Spe
-EVs: 90 Atk / 70 Spe / 60 SpA / 20 SpD / 10 HP
-Ability: Hyper Cutter
-Jolly Nature
-- Acrobatics
-- Knock Off
-- Night Slash
-- Poison Jab
+IVs: 25 HP / 6 Atk / 24 Def / 23 SpA / 8 SpD / 5 Spe
+EVs: 100 SpA / 70 HP / 60 Atk / 20 Def / 20 Spe
+Ability: Drought
+Bold Nature
+- Solar Beam
+- Flamethrower
+- Body Slam
+- Iron Defense
 
-Excadrill
+Excadrill @ Soft Sand
 Level: 47
 IVs: 20 HP / 25 Atk / 9 Def / 4 SpA / 7 SpD / 24 Spe
 EVs: 90 Atk / 70 Spe / 50 SpD / 30 HP / 20 SpA
@@ -18582,28 +18582,28 @@ Adamant Nature
 - Drill Run
 - Rock Slide
 - Swords Dance
-- Crush Claw
+- Iron Head
 
-Torkoal
+Gliscor @ Yache Berry
 Level: 47
-IVs: 25 HP / 6 Atk / 24 Def / 23 SpA / 8 SpD / 5 Spe
-EVs: 100 SpA / 70 HP / 60 Atk / 20 Def / 20 Spe
-Ability: Drought
-Bold Nature
-- Lava Plume
-- Flamethrower
-- Body Slam
-- Iron Defense
+IVs: 14 HP / 24 Atk / 12 Def / 5 SpA / 8 SpD / 25 Spe
+EVs: 90 Atk / 70 Spe / 60 SpA / 20 SpD / 10 HP
+Ability: Hyper Cutter
+Jolly Nature
+- Acrobatics
+- Knock Off
+- Thunder Fang
+- Poison Jab
 
-Golurk
+Golurk @ Passho Berry
 Level: 48
 IVs: 24 HP / 25 Atk / 23 Def / 5 SpA / 9 SpD / 6 Spe
 EVs: 90 Atk / 70 HP / 50 SpD / 30 Def / 20 SpA
 Ability: Iron Fist
 Adamant Nature
 - Shadow Punch
-- Phantom Force
-- Mega Punch
+- Thunder Punch
+- Ice Punch
 - High Horsepower
 
 Camerupt @ Sitrus Berry
