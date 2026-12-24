@@ -99,7 +99,7 @@ static const struct
     { ITEM_REPEL,        1 },
     { ITEM_ESCAPE_ROPE,  1 },
     { ITEM_LURE,         1 },
-    { ITEM_REVIVE,       3 },
+    { ITEM_REVIVE,       2 },
     { ITEM_SUPER_REPEL,  3 },
     { ITEM_SUPER_LURE,   3 },
     { ITEM_ETHER,        3 },
