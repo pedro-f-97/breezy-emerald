@@ -114,6 +114,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Fortree decoration shop (`world.md`) |
 | Evolution Stones at the Slateport Market | Implemented – Untested | `world.md` |
 | Evolution Item Availability | Planned | See Plans |
+| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit (e.g. Yache, Passho), which the player cannot get yet. Open: the maps and which Berries grow in each |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
 | Beginner Pack, False Swipe and Macho Brace | Implemented – Validated | Mom's pack, Mr. Stone's False Swipe, Mr. Briney's Macho Brace (`world.md`) |
 | Great Balls from Mr. Stone | Implemented – Untested | `world.md` |
