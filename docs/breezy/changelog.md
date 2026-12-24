@@ -138,6 +138,7 @@ a new one. Details live in the other documents; history lives in git.
   (Info, Area, Cry, Size).
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
+- Egg moves from the DexNav no longer replace the Pokémon's only attack.
 - The DexNav panel shows EV yield, Hidden Ability and held items with their
   chances.
 - DexNav second page (SELECT) with the area's fishing and honey tree

@@ -59,6 +59,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Easier Fishing | Implemented – Validated | `gameplay.md` |
 | Good Rod Slot Rates | Implemented – Untested | `pokemon.md` |
 | DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules, EV yield in the info panel (`gameplay.md`) |
+| DexNav egg move slot | Implemented – Untested | `gameplay.md` |
 | DexNav fishing and honey page | Implemented – Untested | `gameplay.md` |
 | Pokédex in the DexNav style | Implemented – Untested | `gameplay.md` |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |

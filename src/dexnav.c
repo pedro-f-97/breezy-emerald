@@ -92,6 +92,7 @@ struct DexNavSearch
 {
     enum Species species;
     enum Move moves[MAX_MON_MOVES];
+    u8 shownMoveSlot; // Breezy Emerald: the egg move's slot, or 0 without one
     enum Item heldItem;
     u8 abilityNum;
     u8 potential;
@@ -149,7 +150,7 @@ static void Task_DexNavMain(u8 taskId);
 static void PrintCurrentSpeciesInfo(void);
 // SEARCH
 static bool8 TryStartHiddenMonFieldEffect(enum EncounterType environment, u8 xSize, u8 ySize, bool8 smallScan);
-static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst);
+static u32 DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst);
 static enum Item DexNavGenerateHeldItem(enum Species species, u8 searchLevel);
 static enum Item DexNavPickHeldItem(enum Species species, u8 searchLevel, u32 randVal);
 static u8 DexNavGetAbilityNum(enum Species species, u8 searchLevel);
@@ -506,12 +507,12 @@ static void AddSearchWindowText(enum Species species, u8 proximity, u8 searchLev
         PlaySE(SE_POKENAV_ON);
         // move
 #if USE_DEXNAV_SEARCH_LEVELS == TRUE
-        if (searchLevel > 1 && sDexNavSearchDataPtr->moves[0])
+        if (searchLevel > 1 && sDexNavSearchDataPtr->moves[sDexNavSearchDataPtr->shownMoveSlot])
 #else
-        if (sDexNavSearchDataPtr->moves[0])
+        if (sDexNavSearchDataPtr->moves[sDexNavSearchDataPtr->shownMoveSlot])
 #endif
         {
-            StringCopy(gStringVar1, GetMoveName(sDexNavSearchDataPtr->moves[0]));
+            StringCopy(gStringVar1, GetMoveName(sDexNavSearchDataPtr->moves[sDexNavSearchDataPtr->shownMoveSlot]));
             StringExpandPlaceholders(gStringVar4, sText_EggMove);
             AddTextPrinterParameterized3(windowId, FONT_SMALL, WINDOW_MOVE_NAME_X, 0, sSearchFontColor, TEXT_SKIP_DRAW, gStringVar4);
         }
@@ -840,7 +841,7 @@ static void SetUpDexNavSearch(void)
     sDexNavSearchDataPtr->exclamationSpriteId = MAX_SPRITES;
     sDexNavSearchDataPtr->searchLevel = searchLevel;
 
-    DexNavGenerateMoveset(species, searchLevel, sDexNavSearchDataPtr->monLevel, &sDexNavSearchDataPtr->moves[0]);
+    sDexNavSearchDataPtr->shownMoveSlot = DexNavGenerateMoveset(species, searchLevel, sDexNavSearchDataPtr->monLevel, &sDexNavSearchDataPtr->moves[0]);
     sDexNavSearchDataPtr->heldItem = DexNavGenerateHeldItem(species, searchLevel);
     sDexNavSearchDataPtr->abilityNum = DexNavGetAbilityNum(species, searchLevel);
     sDexNavSearchDataPtr->potential = DexNavGeneratePotential(searchLevel);
@@ -1303,13 +1304,32 @@ static enum Move GetRandomEggMove(enum Species species, const u16 *knownMoves)
     return MOVE_NONE;
 }
 
-static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst)
+// Breezy Emerald: the egg move takes an empty slot; with four moves it replaces the
+// oldest one, or the next if the oldest is the only move that deals damage.
+static u32 GetEggMoveSlot(const u16 *moves)
+{
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (moves[i] == MOVE_NONE)
+            return i;
+    }
+
+    for (u32 i = 1; i < MAX_MON_MOVES; i++)
+    {
+        if (GetMoveCategory(moves[i]) != DAMAGE_CATEGORY_STATUS)
+            return 0;
+    }
+    return GetMoveCategory(moves[0]) == DAMAGE_CATEGORY_STATUS ? 0 : 1;
+}
+
+// Returns the slot of the move that the search window shows
+static u32 DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encounterLevel, u16 *moveDst)
 {
     bool8 genMove = FALSE;
     u16 randVal = Random() % 100;
     u16 i;
 
-    // see if first move slot should be an egg move
+    // see if the Pokémon should know an egg move
     if (searchLevel < 5)
     {
         if (SEARCHLEVEL0_MOVECHANCE != 0 && randVal < SEARCHLEVEL0_MOVECHANCE)
@@ -1348,13 +1368,18 @@ static void DexNavGenerateMoveset(enum Species species, u8 searchLevel, u8 encou
     for (i = 0; i < MAX_MON_MOVES; i++)
         moveDst[i] = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_MOVE1 + i);
 
-    // set first move slot to a random egg move if search level is good enough
+    // add a random egg move if search level is good enough
     if (genMove)
     {
         enum Move eggMove = GetRandomEggMove(GetEggSpecies(species), moveDst);
         if (eggMove != MOVE_NONE)
-            moveDst[0] = eggMove;
+        {
+            u32 slot = GetEggMoveSlot(moveDst);
+            moveDst[slot] = eggMove;
+            return slot;
+        }
     }
+    return 0;
 }
 
 static enum Item DexNavGenerateHeldItem(enum Species species, u8 searchLevel)
