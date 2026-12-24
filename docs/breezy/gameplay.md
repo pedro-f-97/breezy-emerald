@@ -62,6 +62,10 @@ Systems written or changed for the project, with their main code.
 
 - **Obedience by badge count**: 10 + 10 per badge owned, all obey with
   eight (`GetAttackerObedienceForAction()`, `src/battle_util.c`).
+- **Berries taken in battle**: a Berry that a Trainer steals or knocks off
+  returns after the battle, like any other item; an eaten one does not
+  (`TryRestoreHeldItems()`, `src/battle_util.c`). The player keeps an
+  item stolen by a Pokémon that held none.
 - **AI use of stat-lowering moves**: no bonus when the stat is already
   lowered or the AI can KO in one or two hits (`IncreaseStatDownScore`,
   `src/battle_ai_util.c`).

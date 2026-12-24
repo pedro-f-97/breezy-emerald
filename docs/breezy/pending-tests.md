@@ -32,6 +32,7 @@ Apply these to each area below; the area lists only what is specific to it.
 - [ ] **Experience against two trainers** — every Pokémon of both trainers gives experience (Rustboro Gym doubles). The test runner cannot cover this.
 - [ ] **Obedience** — after the Stone and Balance Badges the limit is level 30: a Pokémon above it may disobey, one at or below obeys.
 - [ ] **No friendship bonuses** — a Pokémon with maximum friendship lands critical hits at the normal rate, and never holds on, dodges or cures itself "so you wouldn't feel sad"; friendship evolutions still work.
+- [ ] **Berries taken by Trainers** — a Berry stolen or knocked off by a Trainer is back after a win and after a loss; an eaten one is not; an item the player steals with an empty-handed Pokémon is kept.
 
 ## Pokémon scope and evolution
 

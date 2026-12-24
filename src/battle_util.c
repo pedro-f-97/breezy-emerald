@@ -9419,7 +9419,8 @@ void TryRestoreHeldItems(void)
             if (originaItem == ITEM_NONE)
                 continue;
 
-            if (GetItemPocket(originaItem) == POCKET_BERRIES)
+            // Breezy Emerald: a stolen or knocked off Berry comes back, an eaten one does not
+            if (GetItemPocket(originaItem) == POCKET_BERRIES && !lostItem->stolen)
                 continue;
 
             SetMonData(&gParties[trainer][i], MON_DATA_HELD_ITEM, &originaItem);
