@@ -4307,9 +4307,28 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 13
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Primeape
+Level: 47
+IVs: 9 HP / 24 Atk / 7 Def / 5 SpA / 10 SpD / 23 Spe
+EVs: 70 Atk / 60 Spe / 30 HP / 20 SpD / 10 Def
+Ability: Defiant
+Jolly Nature
+- Close Combat
+- Rage Fist
+- Assurance
+- Thrash
+
+Sawk @ Cheri Berry
+Level: 47
+IVs: 10 HP / 25 Atk / 8 Def / 4 SpA / 9 SpD / 22 Spe
+EVs: 80 Atk / 50 Spe / 40 HP / 20 Def / 10 SpD
+Ability: Inner Focus
+Adamant Nature
+- Brick Break
+- Retaliate
+- Low Sweep
+- Bulk Up
+
 
 === TRAINER_HITOSHI ===
 Name: HITOSHI
@@ -6558,29 +6577,61 @@ Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Machop
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Karate Chop
-- Low Kick
-- Seismic Toss
+Hitmontop @ White Herb
+Level: 50
+IVs: 26 HP / 25 Atk / 10 Def / 5 SpA / 9 SpD / 11 Spe
+EVs: 100 Atk / 90 HP / 30 Def / 20 SpD / 20 Spe
+Ability: Intimidate
+Adamant Nature
+- Fake Out
+- Close Combat
+- Stone Edge
+- Sucker Punch
+
+Poliwrath @ Sitrus Berry
+Level: 51
+IVs: 25 HP / 26 Atk / 9 Def / 7 SpA / 11 SpD / 10 Spe
+EVs: 100 HP / 90 Atk / 30 SpD / 20 Def / 20 Spe
+Ability: Water Absorb
+Adamant Nature
+- Waterfall
+- Drain Punch
+- Ice Punch
 - Bulk Up
 
-Meditite
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Focus Punch
-- Light Screen
-- Reflect
+Scrafty @ Roseli Berry
+Level: 51
+IVs: 27 HP / 24 Atk / 11 Def / 6 SpA / 10 SpD / 8 Spe
+EVs: 100 HP / 80 Atk / 40 Spe / 30 SpD / 10 Def
+Ability: Shed Skin
+Adamant Nature
+- Crunch
+- Drain Punch
+- Poison Jab
+- Dragon Dance
+
+Mienshao @ Life Orb
+Level: 52
+IVs: 9 HP / 26 Atk / 8 Def / 11 SpA / 10 SpD / 27 Spe
+EVs: 110 Atk / 100 Spe / 20 HP / 20 Def / 10 SpD
+Ability: Regenerator
+Jolly Nature
+- Close Combat
+- U-turn
+- Stone Edge
+- Knock Off
+
+Hariyama @ Leftovers
+Level: 53
+IVs: 31 HP / 31 Atk / 24 Def / 5 SpA / 25 SpD / 8 Spe
+EVs: 120 Atk / 90 HP / 70 SpD / 60 Def / 10 Spe
+Ability: Thick Fat
+Adamant Nature
+- Fake Out
+- Close Combat
+- Heavy Slam
 - Bulk Up
 
-Makuhita @ Sitrus Berry
-Level: 19
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Arm Thrust
-- Vital Throw
-- Reversal
-- Bulk Up
 
 === TRAINER_WATTSON_1 ===
 Name: WATTSON
@@ -10725,9 +10776,50 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 13
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Mienfoo
+Level: 46
+IVs: 9 HP / 23 Atk / 8 Def / 5 SpA / 10 SpD / 24 Spe
+EVs: 80 Atk / 60 Spe / 30 HP / 20 Def / 10 SpD
+Ability: Regenerator
+Jolly Nature
+- Fake Out
+- Drain Punch
+- U-turn
+- Force Palm
+
+Heracross
+Level: 47
+IVs: 10 HP / 24 Atk / 9 Def / 4 SpA / 8 SpD / 22 Spe
+EVs: 80 Atk / 50 Spe / 40 HP / 20 SpD / 10 Def
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Throat Chop
+- Pin Missile
+- Aerial Ace
+
+Breloom @ Sitrus Berry
+Level: 47
+IVs: 23 HP / 24 Atk / 10 Def / 7 SpA / 9 SpD / 8 Spe
+EVs: 80 Atk / 60 HP / 30 Spe / 20 Def / 10 SpD
+Ability: Effect Spore
+Adamant Nature
+- Seed Bomb
+- Force Palm
+- Mach Punch
+- Leech Seed
+
+Lucario
+Level: 48
+IVs: 8 HP / 10 Atk / 9 Def / 25 SpA / 7 SpD / 24 Spe
+EVs: 90 SpA / 60 Spe / 20 HP / 20 Def / 10 Atk / 10 SpD
+Ability: Inner Focus
+Timid Nature
+- Aura Sphere
+- Metal Claw
+- Bone Rush
+- Force Palm
+
 
 === TRAINER_LAURA ===
 Name: LAURA
@@ -10738,9 +10830,28 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 13
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Medicham
+Level: 47
+IVs: 22 HP / 24 Atk / 9 Def / 6 SpA / 10 SpD / 8 Spe
+EVs: 80 Atk / 50 HP / 40 Spe / 20 SpD / 10 Def
+Ability: Telepathy
+Adamant Nature
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Recover
+
+Hawlucha @ Sitrus Berry
+Level: 47
+IVs: 8 HP / 23 Atk / 10 Def / 4 SpA / 9 SpD / 24 Spe
+EVs: 80 Atk / 60 Spe / 20 HP / 20 SpD / 10 Def
+Ability: Limber
+Jolly Nature
+- Flying Press
+- Aerial Ace
+- Swords Dance
+- Roost
+
 
 === TRAINER_CYNDY_1 ===
 Name: CYNDY
@@ -14350,9 +14461,39 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 13
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Throh
+Level: 46
+IVs: 24 HP / 22 Atk / 10 Def / 5 SpA / 9 SpD / 7 Spe
+EVs: 80 HP / 60 Atk / 30 Def / 20 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Storm Throw
+- Circle Throw
+- Bulk Up
+- Revenge
+
+Machamp @ Sitrus Berry
+Level: 47
+IVs: 23 HP / 24 Atk / 8 Def / 4 SpA / 10 SpD / 9 Spe
+EVs: 90 Atk / 60 HP / 20 Def / 20 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Vital Throw
+- Knock Off
+- Strength
+- Bulk Up
+
+Pangoro
+Level: 48
+IVs: 22 HP / 25 Atk / 9 Def / 7 SpA / 8 SpD / 5 Spe
+EVs: 80 Atk / 70 HP / 30 SpD / 10 Def / 10 Spe
+Ability: Iron Fist
+Brave Nature
+- Night Slash
+- Vital Throw
+- Bullet Punch
+- Body Slam
+
 
 === TRAINER_LILITH ===
 Name: LILITH
@@ -14363,9 +14504,28 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 13
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Toxicroak @ Black Sludge
+Level: 47
+IVs: 10 HP / 24 Atk / 7 Def / 9 SpA / 8 SpD / 22 Spe
+EVs: 80 Atk / 60 Spe / 30 HP / 20 SpD / 10 Def
+Ability: Poison Touch
+Adamant Nature
+- Poison Jab
+- Sucker Punch
+- Low Kick
+- Fake Out
+
+Gallade
+Level: 48
+IVs: 8 HP / 25 Atk / 9 Def / 6 SpA / 10 SpD / 23 Spe
+EVs: 80 Atk / 50 Spe / 30 SpD / 20 HP / 20 Def
+Ability: Sharpness
+Jolly Nature
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Leaf Blade
+
 
 === TRAINER_CRISTIAN ===
 Name: CRISTIAN
@@ -14376,9 +14536,39 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Makuhita
-Level: 13
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Hitmonlee
+Level: 47
+IVs: 7 HP / 24 Atk / 9 Def / 5 SpA / 10 SpD / 22 Spe
+EVs: 90 Atk / 60 Spe / 20 HP / 20 SpD / 10 Def
+Ability: Reckless
+Jolly Nature
+- High Jump Kick
+- Blaze Kick
+- Sucker Punch
+- Mega Kick
+
+Hitmonchan @ Oran Berry
+Level: 48
+IVs: 9 HP / 25 Atk / 10 Def / 4 SpA / 8 SpD / 23 Spe
+EVs: 80 Atk / 50 Spe / 40 HP / 20 Def / 10 SpD
+Ability: Iron Fist
+Adamant Nature
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+- Mach Punch
+
+Conkeldurr
+Level: 48
+IVs: 24 HP / 23 Atk / 10 Def / 6 SpA / 9 SpD / 5 Spe
+EVs: 80 Atk / 70 HP / 30 Def / 20 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Hammer Arm
+- Stone Edge
+- Mach Punch
+- Bulk Up
+
 
 === TRAINER_SYLVIA ===
 Name: SYLVIA
