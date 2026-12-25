@@ -41,7 +41,7 @@ FortreeCity_EventScript_Boy::
 	end
 
 FortreeCity_EventScript_GameboyKid::
-	msgbox FortreeCity_Text_PokemonThatEvolveWhenTraded, MSGBOX_NPC
+	msgbox FortreeCity_Text_PokemonEvolveWithoutTrading, MSGBOX_NPC
 	end
 
 FortreeCity_EventScript_CitySign::
@@ -126,9 +126,12 @@ FortreeCity_Text_BugPokemonComeThroughWindow:
 	.string "through windows.\l"
 	.string "It can be really startling.$"
 
-FortreeCity_Text_PokemonThatEvolveWhenTraded:
-	.string "There are POKéMON that evolve when\n"
-	.string "you trade them! That's what I heard.$"
+FortreeCity_Text_PokemonEvolveWithoutTrading:
+	.string "Everyone says you have to trade some\n"
+	.string "POKéMON to make them evolve.\p"
+	.string "That's not true!\p"
+	.string "Some just need more training, and some\n"
+	.string "just need the right item!$"
 
 FortreeCity_Text_SomethingUnseeable:
 	.string "Something unseeable is in the way.$"
