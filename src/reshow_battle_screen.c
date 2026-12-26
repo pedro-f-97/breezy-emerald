@@ -44,6 +44,10 @@ void ReshowBattleScreenAfterMenu(void)
     // running (B_ANIMATE_MON_AFTER_KO) never lowered this counter, and the next
     // waitanimation would wait for it forever.
     gBattleStruct->battlerKOAnimsRunning = 0;
+    // The same goes for an ability pop-up that was still on screen: its sprites are
+    // gone, and the next waitabilitypopup or destroyitempopup would wait forever.
+    for (enum BattlerId battler = 0; battler < MAX_BATTLERS_COUNT; battler++)
+        gBattleStruct->battlerState[battler].activeAbilityPopUps = FALSE;
     SetMainCallback2(CB2_ReshowBattleScreenAfterMenu);
 }
 

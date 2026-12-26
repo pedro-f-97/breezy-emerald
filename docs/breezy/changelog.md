@@ -27,6 +27,8 @@ a new one. Details live in the other documents; history lives in git.
 - Weather moves and abilities can replace the map's weather in battle.
 - Fixed a freeze on the first move after choosing a new Pokémon when
   one of yours fainted.
+- Fixed a freeze after opening the Bag or the Pokémon menu while an ability
+  pop-up was on screen.
 - Fixed Pokémon of the second trainer in battles against two trainers
   sometimes giving no experience.
 

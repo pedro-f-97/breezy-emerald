@@ -257,6 +257,8 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
 - **Battle freeze after replacing a fainted Pokémon**:
   `ReshowBattleScreenAfterMenu()` (`src/reshow_battle_screen.c`) resets
   `battlerKOAnimsRunning`.
+- **Battle freeze after opening a menu during an ability pop-up**: the same
+  function clears `activeAbilityPopUps`.
 - **No experience from the second trainer in two-trainer battles**:
   `givenExpMons` (`include/battle.h`) has one entry per trainer and is
   indexed by `GetBattlerTrainer()`. Regression test in `test/battle/exp.c`
