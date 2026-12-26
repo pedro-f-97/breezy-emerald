@@ -62,7 +62,7 @@ DewfordTown_EventScript_Woman::
 DewfordTown_EventScript_Scott::
 	lock
 	faceplayer
-	msgbox DewfordTown_Text_ScottTwoGymsDown, MSGBOX_DEFAULT
+	msgbox DewfordTown_Text_ScottKeepWinning, MSGBOX_DEFAULT
 	giveitem ITEM_HM_ROCK_CLIMB
 	goto_if_eq VAR_RESULT, FALSE, DewfordTown_EventScript_ScottBagFull
 	msgbox DewfordTown_Text_ScottExplainRockClimb, MSGBOX_DEFAULT
@@ -747,13 +747,13 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "“{STR_VAR_1}” is the\n"
 	.string "definition of “in” right now.$"
 
-DewfordTown_Text_ScottTwoGymsDown:
+DewfordTown_Text_ScottKeepWinning:
 	.string "SCOTT: Hey there, {PLAYER}{KUN}!\p"
 	.string "I caught the end of your match\n"
 	.string "with BRAWLY. That was something!\p"
-	.string "Two GYMS down already…\n"
-	.string "TUCKER was right about you.\p"
-	.string "Then you're ready for this.$"
+	.string "First TUCKER, then SPENSER and\n"
+	.string "GRETA, and still you keep winning.\p"
+	.string "Here, I've been saving this for you!$"
 
 DewfordTown_Text_ScottExplainRockClimb:
 	.string "That HM lets a POKéMON scale\n"
