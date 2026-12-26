@@ -96,7 +96,6 @@ static const struct
 {
     { ITEM_GREAT_BALL,   1 },
     { ITEM_SUPER_POTION, 1 },
-    { ITEM_REPEL,        1 },
     { ITEM_ESCAPE_ROPE,  1 },
     { ITEM_LURE,         1 },
     { ITEM_REVIVE,       2 },
