@@ -4,7 +4,13 @@ NewMauville_Entrance_MapScripts::
 
 NewMauville_Entrance_OnTransition:
 	setflag FLAG_LANDMARK_NEW_MAUVILLE
+	call_if_defeated TRAINER_GRUNT_NEW_MAUVILLE_1, NewMauville_Entrance_EventScript_MoveGruntAside
 	end
+
+@ Breezy Emerald: once beaten, the Grunt no longer stands in front of the door.
+NewMauville_Entrance_EventScript_MoveGruntAside::
+	setobjectxyperm LOCALID_NEW_MAUVILLE_GRUNT_1, 5, 2
+	return
 
 NewMauville_Entrance_EventScript_Grunt::
 	trainerbattle_single TRAINER_GRUNT_NEW_MAUVILLE_1, NewMauville_Entrance_Text_GruntIntro, NewMauville_Entrance_Text_GruntDefeat
