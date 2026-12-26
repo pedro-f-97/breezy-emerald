@@ -136,7 +136,8 @@
     "Underwater_Route125",
     "RustboroPond",
     "Desert",
-    "DesertCanyon"
+    "DesertCanyon",
+    "Route135"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -158,7 +159,9 @@
     "DewfordTown_PokemonCenter_2F",
     "DewfordTown_Gym",
     "DewfordTown_Hall",
-    "DewfordTown_House2"
+    "DewfordTown_House2",
+    "DewfordTown_Mart",
+    "Route135_House"
   ],
   "gMapGroup_IndoorLavaridge": [
     "LavaridgeTown_HerbShop",

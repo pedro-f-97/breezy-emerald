@@ -429,7 +429,12 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City. After
   Brawly, Scott gives HM05 Rock Climb outside the Gym; Brawly's badge line
-  names Rock Climb.
+  names Rock Climb. The town has a Poké Mart with the common stock and no
+  special items. To the south, Route 135 leads west into the centre of the
+  island (still being built); its soil grows two Passho Berry trees and an
+  Occa Berry tree, planted from the start of a new game. In the house beside
+  them, an old woman gives two random Berries once a day, only those that
+  halve a super-effective hit (Occa to Babiri, and Roseli).
 - **Verdanturf Town**: has no Battle Tent.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: There is no Game Corner and no Coin Case; the gray house

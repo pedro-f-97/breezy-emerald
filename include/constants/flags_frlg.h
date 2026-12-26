@@ -2672,7 +2672,7 @@
 #define FLAG_DAILY_FLOWER_SHOP_RECEIVED_BERRY       0
 #define FLAG_DAILY_BERRY_MASTERS_WIFE               0
 #define FLAG_DAILY_SOOTOPOLIS_RECEIVED_BERRY        0
-#define FLAG_UNUSED_0x933                           0
+#define FLAG_DAILY_ROUTE_135_RECEIVED_BERRY         0
 #define FLAG_DAILY_APPRENTICE_LEAVES                0
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)

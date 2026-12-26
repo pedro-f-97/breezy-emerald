@@ -2025,6 +2025,144 @@
           }
         },
         {
+          "map": "MAP_ROUTE135",
+          "base_label": "gRoute135",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_SIMISAGE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_SIMISEAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_SIMIPOUR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SIMIPOUR"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_AUDINO"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_DARMANITAN"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_AUDINO"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_DARMANITAN"
+              },
+              {
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_AUDINO"
+              },
+              {
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_DARMANITAN"
+              },
+              {
+                "min_level": 41,
+                "max_level": 41,
+                "species": "SPECIES_LUCARIO"
+              },
+              {
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_LUCARIO"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ROUTE135",
+          "base_label": "gRoute135_Night",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_SIMISAGE"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_SIMISEAR"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_SIMIPOUR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SIMIPOUR"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_ZOROARK"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_DARMANITAN"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_ZOROARK"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_DARMANITAN"
+              },
+              {
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_ZOROARK"
+              },
+              {
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_DARMANITAN"
+              },
+              {
+                "min_level": 41,
+                "max_level": 41,
+                "species": "SPECIES_LUCARIO"
+              },
+              {
+                "min_level": 42,
+                "max_level": 42,
+                "species": "SPECIES_LUCARIO"
+              }
+            ]
+          }
+        },
+        {
           "map": "MAP_ROUTE112",
           "base_label": "gRoute112",
           "land_mons": {

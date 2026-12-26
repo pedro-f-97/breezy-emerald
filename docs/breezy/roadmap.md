@@ -117,7 +117,9 @@ Design principles are in the repository's `AGENTS.md`.
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Fortree decoration shop (`world.md`) |
 | Evolution Stones at the Slateport Market | Implemented – Untested | `world.md` |
 | Evolution Item Availability | Planned | See Plans |
-| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit (e.g. Yache, Passho), which the player cannot get yet. Open: the maps and which Berries grow in each |
+| Route 135 Berry Trees (Passho, Occa) | Implemented – Untested | `world.md` |
+| Route 135 House: Daily Damage-Reducing Berries | Implemented – Untested | `world.md` |
+| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit (e.g. Yache), which the player cannot get yet; Route 135 has the first (Passho and Occa). Open: the other maps and which Berries grow in each |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
 | Beginner Pack, False Swipe and Macho Brace | Implemented – Validated | Mom's pack, Mr. Stone's False Swipe, Mr. Briney's Macho Brace (`world.md`) |
 | Great Balls from Mr. Stone | Implemented – Untested | `world.md` |
@@ -143,7 +145,7 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym, Route 110, the east of Route 103, Routes 105 to 109, the Dewford Gym, the Abandoned Ship and the Aqua Hideout (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym, Route 110, the east of Route 103, Routes 105 to 109, Route 135, the Dewford Gym, the Abandoned Ship and the Aqua Hideout (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Route 103 Required Youngster | Implemented – Untested | `trainers.md` |
 | Route 104 Grass Trainers | Implemented – Untested | `trainers.md` |
 | Petalburg Woods Cut Path Trainers | Implemented – Untested | `trainers.md` |
@@ -173,6 +175,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |
 | Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
+| Route 135 (centre of Dewford Island, south of Dewford Town) | In Progress | Map created and linked to Dewford Town; grass encounters with a night table; four trainers (`trainers.md`); open: its design and its region map section (it uses Dewford Town's for now) |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |

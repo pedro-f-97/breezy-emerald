@@ -398,6 +398,9 @@ static void SetCutGrassMetatile(s16 x, s16 y)
     case METATILE_General_TallGrass_TreeUp:
         MapGridSetMetatileIdAt(x, y, METATILE_General_Grass_TreeUp);
         break;
+    case METATILE_Dewford_TallGrass_Sand:
+        MapGridSetMetatileIdAt(x, y, METATILE_General_Sand);
+        break;
     }
 }
 

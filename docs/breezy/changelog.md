@@ -55,7 +55,7 @@ a new one. Details live in the other documents; history lives in git.
 ## Trainers
 
 - Route trainers reworked from Route 102 to Route 119, Route 118 and Route 117, the Desert, the
-  Rocky Canyon, Route 112, Mt. Chimney, Jagged Pass, Route 110, the east of Route 103 and Routes 105 to 109, with new teams, movesets and abilities; new trainers in
+  Rocky Canyon, Route 112, Mt. Chimney, Jagged Pass, Route 110, the east of Route 103, Routes 105 to 109 and the new Route 135, with new teams, movesets and abilities; new trainers in
   several areas, including Team Magma in Meteor Falls and the Magma Hideout.
 - New teams and higher levels for Roxanne, Norman (second Gym, seven required
   trainers), Winona, Wattson, Flannery, Brawly and the Gym trainers; Team Aqua
@@ -83,7 +83,8 @@ a new one. Details live in the other documents; history lives in git.
   available early.
 - New maps: Deep Petalburg Woods, Rustboro Pond, the Desert (its own map east
   of Route 111) and, still being built, the Desert Passage and the Rocky
-  Canyon, which lead to Route 119.
+  Canyon, which lead to Route 119, and Route 135 in the centre of Dewford
+  Island.
 - Fortree City and Route 119: Steven gives the Devon Scope, Wally replaces the
   rival and gives HM02 Fly, the way south is blocked until Winona is beaten,
   and Team Aqua no longer takes over the Weather Institute.
@@ -125,6 +126,9 @@ a new one. Details live in the other documents; history lives in git.
 - One Bike with Mach and Acro modes, switched with L.
 - Escape Rope is consumable.
 - Poké Marts sell by badge count, with special items per city.
+- Dewford Town has a Poké Mart.
+- An old woman on Route 135 gives two Berries that halve a super-effective
+  hit once a day.
 - Shops always show how many of an item are in the Bag.
 - The Slateport City market sells evolution stones.
 - The Seashore House has no battles and gives its Soda Pops for free.

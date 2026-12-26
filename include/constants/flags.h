@@ -1260,10 +1260,10 @@
 #define FLAG_ITEM_ROUTE_110_WATER_STONE                             0x4AC // Breezy Emerald (was FLAG_UNUSED_0x4AC)
 #define FLAG_ITEM_ROUTE_110_HYPER_POTION_1                          0x4AD // Breezy Emerald (was FLAG_UNUSED_0x4AD)
 #define FLAG_ITEM_ROUTE_110_HYPER_POTION_2                          0x4AE // Breezy Emerald (was FLAG_UNUSED_0x4AE)
-#define FLAG_UNUSED_0x4AF                                           0x4AF // Unused Flag
-#define FLAG_UNUSED_0x4B0                                           0x4B0 // Unused Flag
-#define FLAG_UNUSED_0x4B1                                           0x4B1 // Unused Flag
-#define FLAG_UNUSED_0x4B2                                           0x4B2 // Unused Flag
+#define FLAG_ITEM_ROUTE_135_HYPER_POTION                            0x4AF // Breezy Emerald (was FLAG_UNUSED_0x4AF)
+#define FLAG_ITEM_ROUTE_135_ULTRA_BALL                              0x4B0 // Breezy Emerald (was FLAG_UNUSED_0x4B0)
+#define FLAG_ITEM_ROUTE_135_FULL_HEAL                               0x4B1 // Breezy Emerald (was FLAG_UNUSED_0x4B1)
+#define FLAG_ITEM_ROUTE_135_RAZOR_FANG                              0x4B2 // Breezy Emerald (was FLAG_UNUSED_0x4B2)
 #define FLAG_UNUSED_0x4B3                                           0x4B3 // Unused Flag
 #define FLAG_UNUSED_0x4B4                                           0x4B4 // Unused Flag
 #define FLAG_UNUSED_0x4B5                                           0x4B5 // Unused Flag
@@ -1600,7 +1600,7 @@
 #define FLAG_DAILY_FLOWER_SHOP_RECEIVED_BERRY       (DAILY_FLAGS_START + 0x10)
 #define FLAG_DAILY_BERRY_MASTERS_WIFE               (DAILY_FLAGS_START + 0x11)
 #define FLAG_DAILY_SOOTOPOLIS_RECEIVED_BERRY        (DAILY_FLAGS_START + 0x12)
-#define FLAG_UNUSED_0x933                           (DAILY_FLAGS_START + 0x13) // Unused Flag
+#define FLAG_DAILY_ROUTE_135_RECEIVED_BERRY         (DAILY_FLAGS_START + 0x13) // Breezy Emerald
 #define FLAG_DAILY_APPRENTICE_LEAVES                (DAILY_FLAGS_START + 0x14)
 
 #define FLAG_UNUSED_0x935                           (DAILY_FLAGS_START + 0x15) // Unused Flag

@@ -142,6 +142,9 @@ enum __attribute__((__packed__)) Flavor
 #define BERRY_TREE_ROUTE_123_PECHA    87
 #define BERRY_TREE_ROUTE_123_SITRUS   88
 #define BERRY_TREE_ROUTE_123_RAWST    89
+#define BERRY_TREE_ROUTE_135_PASSHO_1 90
+#define BERRY_TREE_ROUTE_135_OCCA     91
+#define BERRY_TREE_ROUTE_135_PASSHO_2 92
 
 // Remainder are unused
 
