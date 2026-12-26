@@ -672,11 +672,11 @@ static u8 UNUSED InitMenuDefaultCursorHeight(u8 windowId, u8 fontId, u8 left, u8
 // Breezy Emerald: the selected option has a highlight bar behind it. The option's text is already
 // drawn, so the bar swaps the background color of its row for MENU_HIGHLIGHT_COLOR and back.
 // Only windows whose palette has the highlight color get one.
-static void RecolorMenuOption(u32 left, u32 top, u32 width, u32 height, u32 from, u32 to)
+void RecolorWindowRect(u32 windowId, u32 left, u32 top, u32 width, u32 height, u32 from, u32 to)
 {
-    u32 windowWidth = GetWindowAttribute(sMenu.windowId, WINDOW_WIDTH) * TILE_WIDTH;
-    u32 windowHeight = GetWindowAttribute(sMenu.windowId, WINDOW_HEIGHT) * TILE_HEIGHT;
-    u8 *tiles = (u8 *)GetWindowAttribute(sMenu.windowId, WINDOW_TILE_DATA);
+    u32 windowWidth = GetWindowAttribute(windowId, WINDOW_WIDTH) * TILE_WIDTH;
+    u32 windowHeight = GetWindowAttribute(windowId, WINDOW_HEIGHT) * TILE_HEIGHT;
+    u8 *tiles = (u8 *)GetWindowAttribute(windowId, WINDOW_TILE_DATA);
 
     for (u32 y = top; y < min(top + height, windowHeight); y++)
     {
@@ -725,13 +725,13 @@ static bool32 MenuHasHighlight(void)
 static void ClearMenuHighlight(u32 left, u32 top, u32 width, u32 height)
 {
     if (MenuHasHighlight())
-        RecolorMenuOption(left, top, width, height, MENU_HIGHLIGHT_COLOR, TEXT_COLOR_WHITE);
+        RecolorWindowRect(sMenu.windowId, left, top, width, height, MENU_HIGHLIGHT_COLOR, TEXT_COLOR_WHITE);
 }
 
 static void DrawMenuHighlight(u32 left, u32 top, u32 width, u32 height)
 {
     if (MenuHasHighlight())
-        RecolorMenuOption(left, top, width, height, TEXT_COLOR_WHITE, MENU_HIGHLIGHT_COLOR);
+        RecolorWindowRect(sMenu.windowId, left, top, width, height, TEXT_COLOR_WHITE, MENU_HIGHLIGHT_COLOR);
     CopyWindowToVram(sMenu.windowId, COPYWIN_GFX);
 }
 

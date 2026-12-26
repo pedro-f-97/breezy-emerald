@@ -45,33 +45,39 @@ struct EasyChatScreen
     /*0x3C*/ u16 currentPhrase[9];
 };
 
+// The bar behind the selected option
+struct EasyChatHighlight
+{
+    u8 windowId;
+    u8 x;
+    u8 y;
+    u8 width;
+    u8 color; // 0 if there is none
+};
+
 struct EasyChatScreenControl
 {
     u16 funcState;
     u16 windowId;
+    u16 footerWindowId;
+    u16 sideWindowId;
     u16 currentFuncId;
     u8 curWindowAnimState;
     u8 destWindowAnimState;
     s8 windowAnimStateDir;
-    u8 modeWindowState;
     bool8 fourFooterOptions; // Never read (template is used directly instead)
     u8 phrasePrintBuffer[193];
     u8 wordSelectPrintBuffer[514];
     u16 scrollOffset;
     int scrollDest;
     int scrollSpeed;
-    struct Sprite *mainCursorSprite;
-    struct Sprite *rectangleCursorSpriteRight;
-    struct Sprite *rectangleCursorSpriteLeft;
-    struct Sprite *wordSelectCursorSprite;
-    struct Sprite *buttonWindowSprite;
-    struct Sprite *modeWindowSprite;
+    struct EasyChatHighlight mainHighlight;  // phrase and footer
+    struct EasyChatHighlight lowerHighlight; // keyboard, buttons and word select
     struct Sprite *scrollIndicatorUpSprite;
     struct Sprite *scrollIndicatorDownSprite;
     struct Sprite *startButtonSprite;
     struct Sprite *selectButtonSprite;
     u16 bg1TilemapBuffer[BG_SCREEN_SIZE / 2];
-    u16 bg3TilemapBuffer[BG_SCREEN_SIZE / 2];
 };
 
 struct EasyChatPhraseFrameDimensions

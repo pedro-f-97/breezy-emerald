@@ -150,8 +150,8 @@ Systems written or changed for the project, with their main code.
   item storage: they share a screen that includes it (`DrawItemScreen()`),
   because the map takes the other backgrounds. Pages drawn on windows (options,
   Berry tag, the PokéNav, the Trainer Card, the Frontier Pass, the
-  continue screen and the naming screen) use `DrawPageBar()`, `DrawPagePanel()`,
-  `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
+  continue screen, the naming screen and the word selection screen) use
+  `DrawPageBar()`, `DrawPagePanel()`, `DrawPageLabel()` and `DrawPageRow()`; the Condition and Ribbons pages share
   `src/pokenav_mon_page.c`. The save window and the map name popup draw the
   frame inside of the window (`DrawFramedWindow()`, `src/text_window.c`); the
   popup looks the same in every map.

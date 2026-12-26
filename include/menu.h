@@ -11,6 +11,7 @@
 #define STD_WINDOW_PALETTE_SIZE PLTT_SIZEOF(11)
 #define MENU_HIGHLIGHT_COLOR 10 // Breezy Emerald: color behind the selected option, in std_menu.pal and message_box.png
 
+void RecolorWindowRect(u32 windowId, u32 left, u32 top, u32 width, u32 height, u32 from, u32 to);
 void HighlightWindowRow(u32 windowId, u32 top, u32 height);
 #define STD_WINDOW_BASE_TILE_NUM 0x214
 

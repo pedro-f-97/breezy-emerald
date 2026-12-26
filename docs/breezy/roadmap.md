@@ -85,6 +85,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: Trainer Card | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Continue Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Naming Screen | Implemented – Untested | `gameplay.md` |
+| Emerald Style: Word Selection Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Save and Map Name Popup | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Battle Text and Menus | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Battle HP Boxes and Tabs | Implemented – Untested | `gameplay.md` |
