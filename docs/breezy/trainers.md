@@ -212,6 +212,7 @@ In story order:
 | Route 103 (east) | Eight route trainers (nine people, one double) with two to four Pokémon each, reached from Route 110; their rematches keep their old levels | 44–47 |
 | Route 109 | Nine battles with one to four Pokémon each: three on the beach by Slateport City, then six at sea, reached with Surf; the rematches of Lola and Ricky keep their old levels | 46–47, 47–48 |
 | Routes 105 and 106 | Six battles with two or three Pokémon each, about half as many as in base Emerald; the rematches of Andres and Elliot keep their old levels | 48–49 |
+| Route 135 | Four route trainers with two or three Pokémon each, level with the Dewford Gym trainers: two novices with the route's wild species, a Hiker with the Granite Cave lines and a Dragon Tamer with the island's dragons | 46–48 |
 | Dewford Gym | Six trainers with two to four Pokémon each, all Fighting types, then Brawly with five | 46–48, 50–53 |
 | Routes 107 and 108 | Six battles with two or three Pokémon each, half as many as in base Emerald; the rematches of Tony and Cory keep their old levels | 47–49 |
 | Abandoned Ship | Five Team Aqua Grunts with one to three Pokémon each, two of them side by side, then Matt with five and Drizzle on his Pelipper | 47–48, 49–51 |

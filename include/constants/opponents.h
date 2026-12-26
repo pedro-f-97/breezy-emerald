@@ -157,10 +157,10 @@
 #define TRAINER_STEVE_5                     150
 #define TRAINER_MATT_ABANDONED_SHIP 151 // Breezy Emerald: former TRAINER_LUIS
 #define TRAINER_DOMINIK                     152
-#define TRAINER_DOUGLAS                     153
-#define TRAINER_DARRIN                      154
+#define TRAINER_SOLANA                      153
+#define TRAINER_TOMAS                       154
 #define TRAINER_TONY_1                      155
-#define TRAINER_JEROME                      156
+#define TRAINER_ROCCO                       156
 #define TRAINER_MATTHEW                     157
 #define TRAINER_DAVID                       158
 #define TRAINER_SPENCER                     159
@@ -445,7 +445,7 @@
 #define TRAINER_MADELINE_3                  438
 #define TRAINER_MADELINE_4                  439
 #define TRAINER_MADELINE_5                  440
-#define TRAINER_BEVERLY                     441
+#define TRAINER_DUNCAN                      441
 #define TRAINER_IMANI                       442
 #define TRAINER_KYLA                        443
 #define TRAINER_DENISE                      444

@@ -3853,43 +3853,63 @@ Naive Nature
 - Fury Swipes
 - Leer
 
-=== TRAINER_DOUGLAS ===
-Name: DOUGLAS
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
-Music: Swimmer
+=== TRAINER_SOLANA ===
+Name: SOLANA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Girl
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Simisage
+Level: 46
+IVs: 6 HP / 14 Atk / 4 Def / 3 SpA / 7 SpD / 12 Spe
+Ability: Gluttony
+Quirky Nature
+- Seed Bomb
+- Fury Swipes
+- Lick
+- Leer
 
-Tentacool
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Audino @ Oran Berry
+Level: 46
+IVs: 14 HP / 5 Atk / 9 Def / 2 SpA / 13 SpD / 4 Spe
+Ability: Healer
+Gentle Nature
+- Take Down
+- Double Slap
+- Refresh
+- Simple Beam
 
-=== TRAINER_DARRIN ===
-Name: DARRIN
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_TOMAS ===
+Name: TOMAS
+Class: Camper
+Pic: Camper
 Gender: Male
-Music: Swimmer
+Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Simisear
+Level: 46
+IVs: 5 HP / 7 Atk / 3 Def / 14 SpA / 6 SpD / 13 Spe
+Ability: Gluttony
+Hasty Nature
+- Flame Burst
+- Fury Swipes
+- Lick
+- Leer
 
-Wingull
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Tentacool
-Level: 24
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Darmanitan
+Level: 47
+IVs: 12 HP / 14 Atk / 6 Def / 1 SpA / 5 SpD / 8 Spe
+Ability: Sheer Force
+Hardy Nature
+- Fire Punch
+- Headbutt
+- Thrash
+- Taunt
 
 === TRAINER_TONY_1 ===
 Name: TONY
@@ -3920,18 +3940,44 @@ Naughty Nature
 - Aqua Jet
 - Swagger
 
-=== TRAINER_JEROME ===
-Name: JEROME
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_ROCCO ===
+Name: ROCCO
+Class: Hiker
+Pic: Hiker
 Gender: Male
-Music: Swimmer
+Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacruel
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem @ Hard Stone
+Level: 47
+IVs: 18 HP / 16 Atk / 9 Def / 4 SpA / 8 SpD / 3 Spe
+Ability: Sturdy
+Impish Nature
+- Earthquake
+- Rock Throw
+- Explosion
+- Defense Curl
+
+Probopass @ Sitrus Berry
+Level: 47
+IVs: 9 HP / 5 Atk / 17 Def / 8 SpA / 18 SpD / 2 Spe
+Ability: Magnet Pull
+Relaxed Nature
+- Rock Slide
+- Magnet Bomb
+- Thunder Wave
+- Iron Defense
+
+Aggron
+Level: 48
+IVs: 16 HP / 18 Atk / 10 Def / 3 SpA / 7 SpD / 6 Spe
+Ability: Rock Head
+Brave Nature
+- Iron Head
+- Take Down
+- Roar
+- Protect
 
 === TRAINER_MATTHEW ===
 Name: MATTHEW
@@ -11191,22 +11237,44 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Earthquake
 - Sunny Day
 
-=== TRAINER_BEVERLY ===
-Name: BEVERLY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+=== TRAINER_DUNCAN ===
+Name: DUNCAN
+Class: Dragon Tamer
+Pic: Dragon Tamer
+Gender: Male
+Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shelgon @ Rocky Helmet
+Level: 47
+IVs: 22 HP / 20 Atk / 22 Def / 5 SpA / 11 SpD / 9 Spe
+Ability: Rock Head
+Impish Nature
+- Dragon Claw
+- Rock Slide
+- Fire Fang
+- Protect
 
-Wailmer
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dragonair @ Weakness Policy
+Level: 47
+IVs: 19 HP / 22 Atk / 8 Def / 6 SpA / 10 SpD / 21 Spe
+Ability: Marvel Scale
+Adamant Nature
+- Dragon Dance
+- Scale Shot
+- Extreme Speed
+- Iron Head
+
+Kingdra @ Life Orb
+Level: 48
+IVs: 11 HP / 4 Atk / 9 Def / 22 SpA / 10 SpD / 20 Spe
+Ability: Sniper
+Modest Nature
+- Surf
+- Dragon Pulse
+- Ice Beam
+- Agility
 
 === TRAINER_IMANI ===
 Name: IMANI
