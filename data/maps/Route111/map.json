@@ -515,8 +515,9 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_ROUTE111_DESERT_ROCK_1",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 39,
+      "x": 38,
       "y": 57,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -528,6 +529,7 @@
       "flag": "FLAG_TEMP_14"
     },
     {
+      "local_id": "LOCALID_ROUTE111_DESERT_ROCK_2",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
       "x": 38,
       "y": 58,
@@ -541,6 +543,7 @@
       "flag": "FLAG_TEMP_15"
     },
     {
+      "local_id": "LOCALID_ROUTE111_DESERT_ROCK_3",
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
       "x": 38,
       "y": 60,

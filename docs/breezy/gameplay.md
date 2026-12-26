@@ -311,6 +311,10 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
   tree is drawn on the top layer with palette 3 over the original green
   tiles, so the tree behind and the shadow stay green. Its eight tiles are
   `0x1A`, `0x1F`, `0x2A`, `0x2C`, `0x2D`, `0x3A`, `0x3C` and `0x3D`.
+- **Objects at a map connection**: the game only creates the objects of the
+  map the player is on. An object that blocks a passage must not stand on
+  the first tile past the border, and the other map needs a `clone` object
+  to show it (Desert south opening).
 - **Night palettes**: a `.pla` change alone does not rebuild the palette:
   touch the `.pal` file or do a clean build.
 - **Unobtainable on purpose**: never give a source to the Mega Stones of
