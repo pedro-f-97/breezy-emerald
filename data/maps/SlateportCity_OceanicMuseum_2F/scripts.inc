@@ -283,8 +283,9 @@ SlateportCity_OceanicMuseum_2F_Text_RivalSplitUp:
 
 SlateportCity_OceanicMuseum_2F_Text_StevenOldRecords:
 	.string "STEVEN: Agreed.\p"
-	.string "I'll look through the old records.\n"
-	.string "Call me if you find anything.$"
+	.string "I'll look through the old records.\p"
+	.string "{PLAYER}, try the sailors at the\n"
+	.string "HARBOR. They know the sea well.$"
 
 SlateportCity_OceanicMuseum_2F_Text_RivalAskAround:
 	.string "{RIVAL}: I'll ask around too.\n"
