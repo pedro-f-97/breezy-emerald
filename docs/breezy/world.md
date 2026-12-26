@@ -312,10 +312,11 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   after a loss. No rival in Lavaridge Town after Flannery.
 - The Desert is a new map, no longer part of Route 111, entered through two
   openings on Route 111's east edge (the south one blocked by Rock Smash
-  rocks). Without the Go-Goggles the sandstorm pushes the player back. It
-  keeps the old desert's trainers, items, Mirage Tower and Desert Ruins, always
-  has a sandstorm with the desert music, and is drawn as a route on the region
-  map. Five Rock Smash rocks on the sand can give a Shuckle.
+  rocks that stay broken once smashed). Without the Go-Goggles the sandstorm
+  pushes the player back. It keeps the old desert's trainers, items, Mirage
+  Tower and Desert Ruins, always has a sandstorm with the desert music, and
+  is drawn as a route on the region map. Five Rock Smash rocks on the sand
+  can give a Shuckle.
 - Mirage Tower 4F has only the Root Fossil; taking it still collapses the
   tower.
 

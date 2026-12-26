@@ -104,9 +104,9 @@
 #define FLAG_GROUDON_DROUGHT    0x48 // Breezy Emerald: Groudon is awake; outdoor maps have a drought instead of their normal weather (was FLAG_UNUSED_0x048)
 #define FLAG_PETALBURG_WOODS_HONEY_GIVEN    0x49 // Breezy Emerald: the Aroma Lady in Petalburg Woods has given the Honey (was FLAG_UNUSED_0x049)
 #define FLAG_RECEIVED_WALDA_RARE_CANDY    0x4A // Breezy Emerald: Walda's father in Rustboro City has given the Rare Candy (was FLAG_UNUSED_0x04A)
-#define FLAG_UNUSED_0x04B    0x4B // Unused Flag
-#define FLAG_UNUSED_0x04C    0x4C // Unused Flag
-#define FLAG_UNUSED_0x04D    0x4D // Unused Flag
+#define FLAG_HIDE_ROUTE_111_DESERT_ROCK_1    0x4B // Breezy Emerald: Rock Smash rock 1 at the Desert's south opening, broken for good (was FLAG_UNUSED_0x04B)
+#define FLAG_HIDE_ROUTE_111_DESERT_ROCK_2    0x4C // Breezy Emerald: Rock Smash rock 2 at the Desert's south opening, broken for good (was FLAG_UNUSED_0x04C)
+#define FLAG_HIDE_ROUTE_111_DESERT_ROCK_3    0x4D // Breezy Emerald: Rock Smash rock 3 at the Desert's south opening, broken for good (was FLAG_UNUSED_0x04D)
 #define FLAG_UNUSED_0x04E    0x4E // Unused Flag
 #define FLAG_HIDE_ABANDONED_SHIP_TEAM_AQUA    0x4F // Breezy Emerald: Team Aqua in the Abandoned Ship until Matt is beaten and escapes with the Blue Orb (was FLAG_UNUSED_0x04F)
 
