@@ -319,11 +319,11 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   can give a Shuckle.
 - Mirage Tower 4F has only the Root Fossil; taking it still collapses the
   tower.
-- **Desert Oasis** (new, In Progress): a small area through an opening in the
+- **Desert Oasis** (new): a small area through an opening in the
   south of the Desert's east side, with its own name, shown on the Desert's
   region map tile (no Fly point). Clear weather, a pond, palm trees, tall
-  grass on sand and a ledge reached with Rock Climb, with a Rare Candy. No
-  wild Pokémon yet.
+  grass on sand and a ledge reached with Rock Climb, with a Rare Candy. Its
+  own wild Pokémon in the grass and the pond.
 
 ## Desert Passage and Rocky Canyon
 

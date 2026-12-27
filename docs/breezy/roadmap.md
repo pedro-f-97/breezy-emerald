@@ -177,7 +177,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Groudon's Drought on Outdoor Maps | Implemented – Untested | `world.md` |
 | Rustboro Pond (Route 104 north as its own map) | Implemented – Validated | `world.md` |
 | Route 135 (centre of Dewford Island, south of Dewford Town) | In Progress | Map created and linked to Dewford Town; grass encounters with a night table; four trainers (`trainers.md`); its own name and region map cell, west of Dewford Town; open: its design |
-| Desert Oasis | In Progress | Map created and linked to the Desert (`world.md`); open: its wild encounters |
+| Desert Oasis | Implemented – Untested | `world.md` |
 | Route 101, 102, 103 (west), 104 beach and Petalburg City Map Changes | Implemented – Validated | `world.md` |
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |

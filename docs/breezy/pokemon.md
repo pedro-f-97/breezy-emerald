@@ -52,8 +52,8 @@ Petalburg Woods (5–7), Rustboro Pond (6–8), Rustboro City (7–9),
 Route 116 (8–11), Rusturf Tunnel (9–12), Deep Petalburg Woods (13–16),
 Route 115 (17–20), Meteor Falls entrance room (18–21), Route 114 (20–24),
 Desert Underpass (21–25, entered from Fallarbor Town), Route 113 (22–26),
-Route 112 (25–28, reached early from the north of Route 111), Desert and
-Desert Passage (25–28), Rocky Canyon (27–30), Route 119 (30–33), Route 118 (31–34), Route 117 (31–34), Mauville City (33–36),
+Route 112 (25–28, reached early from the north of Route 111), Desert, Desert
+Oasis and Desert Passage (25–28), Rocky Canyon (27–30), Route 119 (30–33), Route 118 (31–34), Route 117 (31–34), Mauville City (33–36),
 New Mauville (33–37), Fiery Path (26–28, entered from the south after
 Mauville City), Magma Hideout (37–40, one table for every floor), Jagged Pass (38–41),
 Granite Cave (38–40, rising by floor to 40–42; the same levels with Rock
