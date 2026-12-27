@@ -1560,7 +1560,7 @@ Ability: Natural Cure
 Timid Nature
 - Giga Drain
 - Sludge Bomb
-- Toxic Spikes
+- Magical Leaf
 - Synthesis
 
 Lopunny
@@ -1580,7 +1580,7 @@ IVs: 9 HP / 6 Atk / 12 Def / 25 SpA / 22 SpD / 26 Spe
 EVs: 30 HP / 20 Def / 100 SpA / 20 SpD / 80 Spe
 Ability: Levitate
 Timid Nature
-- Hex
+- Shadow Ball
 - Mystical Fire
 - Power Gem
 - Pain Split
@@ -13062,7 +13062,7 @@ Ability: Natural Cure
 Timid Nature
 - Giga Drain
 - Toxic
-- Toxic Spikes
+- Magical Leaf
 - Synthesis
 
 Lopunny
