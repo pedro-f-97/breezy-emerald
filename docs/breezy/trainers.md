@@ -206,16 +206,16 @@ In story order:
 | Route 112 (south) | Four route trainers, reached after the Rock Smash rocks of Route 111; the first Trent battle only, his rematches keep their old levels | 44–45 |
 | Mt. Chimney | Five route trainers with two to five Pokémon each, a little above Route 112 (south); their rematches keep their old levels | 46–47 |
 | Jagged Pass | Five route trainers with two to five Pokémon each, level with Mt. Chimney; their rematches keep their old levels | 45–46 |
-| Magma Hideout | Sixteen Team Magma Grunts with two or three Pokémon each, rising floor by floor; on the top floor Tabitha with five Pokémon in the Groudon scene (Maxie is not fought) | 42–45, 46–49 |
-| Route 110 | The rival, required, with five Pokémon by Slateport City; fourteen route trainers with one to five Pokémon each, rising from Mauville City to Slateport City, open after the Groudon scene; Youngster Timmy is an exception to the novice rules, with a single optimized Aggron and a TM move; their rematches keep their old levels | 44–47, 47–50 |
-| Route 103 (east) | Eight route trainers (nine people, one double) with two to four Pokémon each, reached from Route 110; their rematches keep their old levels | 44–47 |
-| Route 109 | Nine battles with one to four Pokémon each: three on the beach by Slateport City, then six at sea, reached with Surf; the rematches of Lola and Ricky keep their old levels | 46–47, 47–48 |
-| Routes 105 and 106 | Six battles with two or three Pokémon each, about half as many as in base Emerald; the rematches of Andres and Elliot keep their old levels | 48–49 |
-| Route 135 | Four route trainers with two or three Pokémon each, level with the Dewford Gym trainers: two novices with the route's wild species, a Hiker with the Granite Cave lines and a Dragon Tamer with the island's dragons | 46–48 |
-| Dewford Gym | Six trainers with two to four Pokémon each, all Fighting types, then Brawly with five | 46–48, 50–53 |
-| Routes 107 and 108 | Six battles with two to four Pokémon each, half as many as in base Emerald; the rematches of Tony and Cory keep their old levels | 47–49 |
-| Abandoned Ship | Five Team Aqua Grunts with one to three Pokémon each, two of them side by side, then Matt with five and Drizzle on his Pelipper | 47–48, 49–51 |
-| Aqua Hideout | Eight Team Aqua Grunts with one to three Pokémon each, two pairs of them side by side, then Shelly with five | 48–49, 50–52 |
+| Magma Hideout | Sixteen Team Magma Grunts with two or three Pokémon each, rising floor by floor; on the top floor Tabitha with five Pokémon in the Groudon scene (Maxie is not fought) | 45–48, 49–52 |
+| Route 110 | The rival, required, with five Pokémon by Slateport City; fourteen route trainers with one to five Pokémon each, rising from Mauville City to Slateport City, open after the Groudon scene; Youngster Timmy is an exception to the novice rules, with a single optimized Aggron and a TM move; their rematches keep their old levels | 47–50, 50–53 |
+| Route 103 (east) | Eight route trainers (nine people, one double) with two to four Pokémon each, reached from Route 110; their rematches keep their old levels | 49–52 |
+| Route 109 | Nine battles with one to four Pokémon each: three on the beach by Slateport City, then six at sea, reached with Surf; the rematches of Lola and Ricky keep their old levels | 51–52, 52–53 |
+| Routes 105 and 106 | Six battles with two or three Pokémon each, about half as many as in base Emerald; the rematches of Andres and Elliot keep their old levels | 53–54 |
+| Route 135 | Four route trainers with two or three Pokémon each, level with the Dewford Gym trainers: two novices with the route's wild species, a Hiker with the Granite Cave lines and a Dragon Tamer with the island's dragons | 49–53 |
+| Dewford Gym | Six trainers with two to four Pokémon each, all Fighting types, then Brawly with five | 49–53, 55–58 |
+| Routes 107 and 108 | Six battles with two to four Pokémon each, half as many as in base Emerald; the rematches of Tony and Cory keep their old levels | 53–55 |
+| Abandoned Ship | Five Team Aqua Grunts with one to three Pokémon each, two of them side by side, then Matt with five and Drizzle on his Pelipper | 53–54, 55–57 |
+| Aqua Hideout | Eight Team Aqua Grunts with one to three Pokémon each, two pairs of them side by side, then Shelly with five | 54–55, 56–58 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
 | Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her Ninetales and her ace | 42–44, 46–50 |
