@@ -113,7 +113,8 @@ a new one. Details live in the other documents; history lives in git.
   Fallarbor Town. Team Magma holds New Mauville and the Gym stays closed
   until they are beaten; Wattson gives TM Thunderbolt afterwards.
 - A new required rival battle in Mauville City, after the Gym.
-- The sea currents of Routes 132 to 134 are gone.
+- The sea currents of Routes 132 to 134 are gone; Wailmer close the way from
+  Slateport City until Team Aqua leaves its hideout.
 - Route 110 is closed south of Mauville City for a bicycle race until Groudon
   awakens in the Magma Hideout.
 - Night lighting, Match Call from the start, visible hidden items; Secret

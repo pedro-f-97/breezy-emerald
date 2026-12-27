@@ -51,3 +51,16 @@ Route134_EventScript_Kelvin::
 	msgbox Route134_Text_KelvinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ Breezy Emerald: a pod of Wailmer closes the way from Slateport City until
+@ Team Aqua's submarine leaves the Aqua Hideout
+Route134_EventScript_Wailmer::
+	lock
+	playmoncry SPECIES_WAILMER, CRY_MODE_NORMAL
+	msgbox Route134_Text_Wailmer, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route134_Text_Wailmer:
+	.string "A pod of WAILMER is packed tightly\n"
+	.string "across the sea. There's no way through!$"

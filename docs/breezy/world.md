@@ -465,6 +465,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   Mossdeep City to Dewford Town.
 - **Routes 132, 133 and 134**: the sea currents were removed, so the way
   between Slateport City and Pacifidlog Town can be surfed in both directions.
+  A pod of Wailmer blocks Route 134 from Slateport City until the submarine
+  leaves the Aqua Hideout.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:

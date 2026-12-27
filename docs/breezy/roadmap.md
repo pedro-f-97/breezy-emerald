@@ -189,6 +189,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 |
 | Route 104 Blockade Removed after the Submarine Theft | Implemented – Untested | `world.md` |
 | Routes 132 to 134 without Sea Currents | Implemented – Untested | `world.md` |
+| Wailmer Blockade on Route 134 | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |
