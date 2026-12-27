@@ -1,5 +1,11 @@
 Route115_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route115_OnTransition
 	.byte 0
+
+@ Breezy Emerald: the Pokémon in the Rustboro City Day Care yard are visible from here
+Route115_OnTransition:
+	call RustboroCity_EventScript_SetUpDaycareMons
+	end
 
 Route115_EventScript_Woman::
 	msgbox Route115_Text_NeverKnowWhenCavePokemonWillAppear, MSGBOX_NPC

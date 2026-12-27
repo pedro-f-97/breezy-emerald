@@ -8,6 +8,11 @@ RustboroCity_OnTransition:
 	setflag FLAG_VISITED_RUSTBORO_CITY
 	call Common_EventScript_SetupRivalGfxId
 	call RustboroCity_EventScript_TryMoveDayCareMan
+	call RustboroCity_EventScript_SetUpDaycareMons
+	end
+
+@ Breezy Emerald: also called by Route 115, which shows clones of these Pokémon
+RustboroCity_EventScript_SetUpDaycareMons::
 	@ set flags for OW daycare mons (VAR_OBJ_GFX_ID_0 is the rival's)
 	setflag FLAG_TEMP_1
 	setflag FLAG_TEMP_2
@@ -15,7 +20,7 @@ RustboroCity_OnTransition:
 	switch VAR_RESULT
 	case 2, RustboroCity_EventScript_ShowDaycareMon1
 	case 1, RustboroCity_EventScript_ShowDaycareMon0
-	end
+	return
 
 RustboroCity_EventScript_ShowDaycareMon1:
 	@ set pokemon movement type based on compatibility
@@ -27,7 +32,7 @@ RustboroCity_EventScript_ShowDaycareMon1:
 	clearflag FLAG_TEMP_2
 RustboroCity_EventScript_ShowDaycareMon0:
 	clearflag FLAG_TEMP_1
-	end
+	return
 
 RustboroCity_EventScript_DaycareMonIncompatible: @ mons never face each other
 	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_FACE_DOWN_UP_AND_LEFT
