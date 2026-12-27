@@ -1111,9 +1111,9 @@
 #define FLAG_ITEM_RUSTURF_TUNNEL_POKE_BALL                          0x418
 #define FLAG_ITEM_RUSTURF_TUNNEL_MAX_ETHER                          0x419
 #define FLAG_ITEM_GRANITE_CAVE_1F_ESCAPE_ROPE                       0x41A
-#define FLAG_ITEM_GRANITE_CAVE_B1F_POKE_BALL                        0x41B
+#define FLAG_ITEM_GRANITE_CAVE_B1F_STAR_PIECE                       0x41B
 #define FLAG_ITEM_MT_PYRE_5F_LAX_INCENSE                            0x41C
-#define FLAG_ITEM_GRANITE_CAVE_B2F_REPEL                            0x41D
+#define FLAG_ITEM_GRANITE_CAVE_B2F_MAX_REPEL                        0x41D
 #define FLAG_ITEM_GRANITE_CAVE_B2F_RARE_CANDY                       0x41E
 #define FLAG_ITEM_PETALBURG_WOODS_HONEY                             0x41F
 #define FLAG_ITEM_PETALBURG_WOODS_GREAT_BALL                        0x420
@@ -1264,7 +1264,7 @@
 #define FLAG_ITEM_ROUTE_135_ULTRA_BALL                              0x4B0 // Breezy Emerald (was FLAG_UNUSED_0x4B0)
 #define FLAG_ITEM_ROUTE_135_FULL_HEAL                               0x4B1 // Breezy Emerald (was FLAG_UNUSED_0x4B1)
 #define FLAG_ITEM_ROUTE_135_RAZOR_FANG                              0x4B2 // Breezy Emerald (was FLAG_UNUSED_0x4B2)
-#define FLAG_UNUSED_0x4B3                                           0x4B3 // Unused Flag
+#define FLAG_ITEM_GRANITE_CAVE_STEVENS_ROOM_METAL_COAT              0x4B3 // Breezy Emerald (was FLAG_UNUSED_0x4B3)
 #define FLAG_UNUSED_0x4B4                                           0x4B4 // Unused Flag
 #define FLAG_UNUSED_0x4B5                                           0x4B5 // Unused Flag
 #define FLAG_UNUSED_0x4B6                                           0x4B6 // Unused Flag

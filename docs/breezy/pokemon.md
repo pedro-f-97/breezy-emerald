@@ -165,7 +165,7 @@ the same, with their time of day: Chansey (Oval Stone, day), Weavile
 | Item | Evolution | Hoenn sources |
 |---|---|---|
 | King's Rock | Politoed, Slowking | Mossdeep City boy (one-time gift); Battle Frontier Exchange Service Corner (64 BP); wild Hariyama, Victory Road (5%) |
-| Metal Coat | Steelix, Scizor | Wild only: Magnemite and Magneton, New Mauville; Skarmory, Route 113 (5%) |
+| Metal Coat | Steelix, Scizor | Item on the ground at the end of Granite Cave; wild Magnemite and Magneton, New Mauville; Skarmory, Route 113; Bronzor and Bronzong, Granite Cave (5%) |
 | Deep Sea Tooth | Huntail | Captain Stern, Slateport Harbor (one-time choice with the Scale); wild Carvanha and Sharpedo (5%) |
 | Deep Sea Scale | Gorebyss | Captain Stern (same choice); wild Chinchou and Relicanth, underwater Routes 124/126 (5%) |
 | Dragon Scale | Kingdra | Held by Horsea "SEASOR", the Pacifidlog Town in-game trade; wild Horsea (5%) |

@@ -2351,9 +2351,9 @@
 #define FLAG_ITEM_RUSTURF_TUNNEL_POKE_BALL                          0
 #define FLAG_ITEM_RUSTURF_TUNNEL_MAX_ETHER                          0
 #define FLAG_ITEM_GRANITE_CAVE_1F_ESCAPE_ROPE                       0
-#define FLAG_ITEM_GRANITE_CAVE_B1F_POKE_BALL                        0
+#define FLAG_ITEM_GRANITE_CAVE_B1F_STAR_PIECE                       0
 #define FLAG_ITEM_MT_PYRE_5F_LAX_INCENSE                            0
-#define FLAG_ITEM_GRANITE_CAVE_B2F_REPEL                            0
+#define FLAG_ITEM_GRANITE_CAVE_B2F_MAX_REPEL                        0
 #define FLAG_ITEM_GRANITE_CAVE_B2F_RARE_CANDY                       0
 #define FLAG_ITEM_PETALBURG_WOODS_HONEY                             0
 #define FLAG_ITEM_PETALBURG_WOODS_GREAT_BALL                        0
