@@ -183,6 +183,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Rustboro Gym Layout Redesign | Implemented – Validated | `world.md` |
 | Petalburg Gym Sequential Rooms | Implemented – Validated | `world.md` |
 | Petalburg Gym Single Centred Doors | Implemented – Untested | `world.md` |
+| Wally's Father Gives Surf outside the Petalburg Gym | Implemented – Untested | `world.md` |
 | Lavaridge Gym Single-Floor Lava Cave | Implemented – Untested | `world.md` |
 | Wally in Lavaridge Town (HM04 Strength) | Implemented – Untested | `world.md` |
 | Early Surf Blockers (Routes 103 and 104) | Implemented – Validated | Psyducks and the Soothing Tea on Route 103; Team Aqua blockade on Route 104 (`world.md`). Open: when the player reaches Route 110 |

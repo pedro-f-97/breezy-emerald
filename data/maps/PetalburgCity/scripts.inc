@@ -8,7 +8,7 @@ PetalburgCity_OnTransition:
 	call_if_eq VAR_PETALBURG_CITY_STATE, 0, PetalburgCity_EventScript_MoveWallyToWestEntrance
 	call_if_unset FLAG_NORMAN_RETURNED, PetalburgCity_EventScript_MoveGymBoyToGymDoor
 	call_if_set FLAG_NORMAN_RETURNED, PetalburgCity_EventScript_ReadyGymAfterNormanReturned
-	call_if_eq VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_EventScript_DisableMapNameAndMusic
+	call_if_eq VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_EventScript_MoveWallysDadToGym
 	call_if_eq VAR_PETALBURG_GYM_STATE, 8, PetalburgCity_EventScript_SetGymDoorsUnlocked
 	end
 
@@ -33,9 +33,10 @@ PetalburgCity_EventScript_ReadyGymAfterNormanReturned::
 	call Common_EventScript_ReadyPetalburgGymForBattle
 	return
 
-PetalburgCity_EventScript_DisableMapNameAndMusic::
-	setflag FLAG_HIDE_MAP_NAME_POPUP
-	savebgm MUS_FOLLOW_ME
+@ Breezy Emerald: Wally's father walks up to the player leaving the Gym
+PetalburgCity_EventScript_MoveWallysDadToGym::
+	setobjectxyperm LOCALID_PETALBURG_WALLYS_DAD, 15, 11
+	setobjectmovementtype LOCALID_PETALBURG_WALLYS_DAD, MOVEMENT_TYPE_FACE_UP
 	return
 
 PetalburgCity_EventScript_SetGymDoorsUnlocked::
@@ -44,7 +45,7 @@ PetalburgCity_EventScript_SetGymDoorsUnlocked::
 
 PetalburgCity_OnFrame:
 	map_script_2 VAR_REGISTER_BIRCH_STATE, 0, PetalburgCity_EventScript_BirchCall
-	map_script_2 VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_EventScript_WalkToWallyHouse
+	map_script_2 VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_EventScript_WallysDadGivesSurf
 	.2byte 0
 
 @ Breezy Emerald: Prof. Birch calls on the first arrival and is registered
@@ -63,28 +64,25 @@ PetalburgCity_EventScript_BirchCall::
 	releaseall
 	end
 
-PetalburgCity_EventScript_WalkToWallyHouse::
+PetalburgCity_EventScript_WallysDadGivesSurf::
 	lockall
-	setflag FLAG_HIDE_MAP_NAME_POPUP
-	applymovement LOCALID_PETALBURG_WALLYS_DAD, PetalburgCity_Movement_WalkToWallyHouseWallysDad
-	applymovement LOCALID_PLAYER, PetalburgCity_Movement_WalkToWallyHousePlayer
+	playse SE_PIN
+	applymovement LOCALID_PETALBURG_WALLYS_DAD, Common_Movement_ExclamationMark
 	waitmovement 0
-	setvar VAR_0x8004, 7
-	setvar VAR_0x8005, 5
-	opendoor VAR_0x8004, VAR_0x8005
-	waitdooranim
-	applymovement LOCALID_PETALBURG_WALLYS_DAD, PetalburgCity_Movement_WalkInsideHouseWallysDad
-	applymovement LOCALID_PLAYER, PetalburgCity_Movement_WalkInsideHousePlayer
+	applymovement LOCALID_PETALBURG_WALLYS_DAD, Common_Movement_Delay48
 	waitmovement 0
+	applymovement LOCALID_PETALBURG_WALLYS_DAD, PetalburgCity_Movement_WallysDadApproachPlayer
+	waitmovement 0
+	msgbox PetalburgCity_Text_WallyIsADifferentBoy, MSGBOX_DEFAULT
+	giveitem ITEM_HM_SURF
+	setflag FLAG_RECEIVED_HM_SURF
+	msgbox PetalburgCity_Text_WallyWouldBeGlad, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PETALBURG_WALLYS_DAD, PetalburgCity_Movement_WallysDadLeave
+	waitmovement 0
+	removeobject LOCALID_PETALBURG_WALLYS_DAD
 	setflag FLAG_HIDE_PETALBURG_CITY_WALLYS_DAD
-	hideobjectat LOCALID_PLAYER, MAP_PETALBURG_CITY
-	closedoor VAR_0x8004, VAR_0x8005
-	waitdooranim
-	clearflag FLAG_HIDE_MAP_NAME_POPUP
-	fadedefaultbgm
-	clearflag FLAG_DONT_TRANSITION_MUSIC
-	warp MAP_PETALBURG_CITY_WALLYS_HOUSE, 2, 4
-	waitstate
+	setvar VAR_PETALBURG_CITY_STATE, 5
 	releaseall
 	end
 
@@ -128,33 +126,11 @@ PetalburgCity_EventScript_WallysMom::
 	msgbox PetalburgCity_Text_WhereIsWally, MSGBOX_NPC
 	end
 
-PetalburgCity_Movement_WalkToWallyHousePlayer:
-	delay_8
-	walk_down
-	walk_down
-	walk_down
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_up
-	walk_up
-	walk_up
-	walk_up
+PetalburgCity_Movement_WallysDadApproachPlayer:
 	walk_up
 	step_end
 
-PetalburgCity_Movement_WalkInsideHousePlayer:
-	walk_up
-	walk_up
-	step_end
-
-PetalburgCity_Movement_WalkToWallyHouseWallysDad:
-	delay_8
+PetalburgCity_Movement_WallysDadLeave:
 	walk_down
 	walk_down
 	walk_left
@@ -165,17 +141,7 @@ PetalburgCity_Movement_WalkToWallyHouseWallysDad:
 	walk_left
 	walk_left
 	walk_left
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	walk_up
-	step_end
-
-PetalburgCity_Movement_WalkInsideHouseWallysDad:
-	walk_up
-	set_invisible
+	walk_left
 	step_end
 
 PetalburgCity_EventScript_GymSign::
@@ -724,3 +690,18 @@ PetalburgCity_Text_BirchPokenavCall:
 	.string "while you're out in the field.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
+
+PetalburgCity_Text_WallyIsADifferentBoy:
+	.string "{PLAYER}! I'm so glad I caught you.\p"
+	.string "Ever since he battled you, WALLY has\n"
+	.string "been a different boy.\p"
+	.string "He trains every day, and he says he\n"
+	.string "wants to be a TRAINER like you.\p"
+	.string "I've never seen him so full of life.\n"
+	.string "You inspired him, and I couldn't be\l"
+	.string "happier.\p"
+	.string "I'd like you to have this.$"
+
+PetalburgCity_Text_WallyWouldBeGlad:
+	.string "WALLY would be so happy to know you\n"
+	.string "have it. Take care, {PLAYER}!$"

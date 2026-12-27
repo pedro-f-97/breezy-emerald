@@ -1,30 +1,5 @@
 PetalburgCity_WallysHouse_MapScripts::
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, PetalburgCity_WallysHouse_OnFrame
-	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, PetalburgCity_WallysHouse_OnWarp
 	.byte 0
-
-PetalburgCity_WallysHouse_OnWarp:
-	map_script_2 VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_WallysHouse_EventScript_PlayerWallysDadFaceEachOther
-	.2byte 0
-
-PetalburgCity_WallysHouse_EventScript_PlayerWallysDadFaceEachOther::
-	turnobject LOCALID_PLAYER, DIR_EAST
-	turnobject LOCALID_WALLYS_HOUSE_WALLYS_DAD, DIR_WEST
-	end
-
-PetalburgCity_WallysHouse_OnFrame:
-	map_script_2 VAR_PETALBURG_CITY_STATE, 4, PetalburgCity_WallysHouse_EventScript_GiveHMSurf
-	.2byte 0
-
-PetalburgCity_WallysHouse_EventScript_GiveHMSurf::
-	lockall
-	msgbox PetalburgCity_WallysHouse_Text_PleaseExcuseUs, MSGBOX_DEFAULT
-	giveitem ITEM_HM_SURF
-	setflag FLAG_RECEIVED_HM_SURF
-	msgbox PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces, MSGBOX_DEFAULT
-	setvar VAR_PETALBURG_CITY_STATE, 5
-	releaseall
-	end
 
 PetalburgCity_WallysHouse_EventScript_WallysDad::
 	lock
@@ -83,24 +58,6 @@ PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally:
 
 PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:
 	.string "I wonder how our WALLY is doing?$"
-
-PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
-	.string "{PLAYER}{KUN}! Please forgive us for\n"
-	.string "borrowing you like this.\p"
-	.string "NORMAN told us what happened in the\n"
-	.string "woods. You and your POKéMON stood up\l"
-	.string "to TEAM AQUA.\p"
-	.string "WALLY has been getting stronger, too.\n"
-	.string "I think meeting a friend like you\l"
-	.string "helped.\p"
-	.string "This isn't a bribe or anything, but\n"
-	.string "I'd really like you to have this.$"
-
-PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "A POKéMON that knows SURF can carry\n"
-	.string "you across the water by itself.\p"
-	.string "There's a lot of sea out there to\n"
-	.string "explore. Enjoy it!$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
 	.string "WALLY's coming home soon.\n"

@@ -240,7 +240,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - All seven rooms are required, in order. Each has a single door, in the
   middle of the wall (no door choice), and door signs no longer name the room.
 - Norman and his Gym no longer treat the player as his child.
-- After the battle: TM42 Facade, then Wally's father gives HM03 Surf.
+- After the battle: TM42 Facade. The player walks out, and at the Gym door
+  Wally's father thanks them for inspiring Wally and gives HM03 Surf. He no
+  longer interrupts in the Gym or takes the player to his house.
   Wattson's flags move to his own Gym victory.
 
 ## Route 115
