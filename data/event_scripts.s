@@ -199,6 +199,7 @@ gStdScripts_End::
 	.include "data/maps/Underwater_DesertPassage_B1F/scripts.inc"
 	.include "data/maps/DesertCanyon/scripts.inc"
 	.include "data/maps/Route135/scripts.inc"
+	.include "data/maps/DesertOasis/scripts.inc"
 	.include "data/maps/LittlerootTown_BrendansHouse_1F/scripts.inc"
 	.include "data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc"
 	.include "data/maps/LittlerootTown_MaysHouse_1F/scripts.inc"

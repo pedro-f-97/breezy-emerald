@@ -9433,6 +9433,17 @@
       "border_filepath": "data/layouts/Route135/border.bin",
       "blockdata_filepath": "data/layouts/Route135/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DESERT_OASIS",
+      "name": "DesertOasis_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/DesertOasis/border.bin",
+      "blockdata_filepath": "data/layouts/DesertOasis/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

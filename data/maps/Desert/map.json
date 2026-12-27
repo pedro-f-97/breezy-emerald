@@ -18,6 +18,11 @@
       "map": "MAP_ROUTE111",
       "offset": -35,
       "direction": "left"
+    },
+    {
+      "map": "MAP_DESERT_OASIS",
+      "offset": 41,
+      "direction": "right"
     }
   ],
   "object_events": [

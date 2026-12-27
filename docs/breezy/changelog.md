@@ -84,7 +84,7 @@ a new one. Details live in the other documents; history lives in git.
   available early.
 - New maps: Deep Petalburg Woods, Rustboro Pond, the Desert (its own map east
   of Route 111) and, still being built, the Desert Passage and the Rocky
-  Canyon, which lead to Route 119, and Route 135 in the centre of Dewford
+  Canyon, which lead to Route 119, the Desert Oasis beside the Desert, and Route 135 in the centre of Dewford
   Island.
 - Fortree City and Route 119: Steven gives the Devon Scope, Wally replaces the
   rival and gives HM02 Fly, the way south is blocked until Winona is beaten,

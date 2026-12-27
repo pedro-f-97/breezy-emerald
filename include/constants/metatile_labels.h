@@ -366,6 +366,7 @@
 #define METATILE_Mart_CounterMid_Top     0x2BF
 
 // gTileset_Mauville
+#define METATILE_Mauville_TallGrass_Sand   0x2D3
 #define METATILE_Mauville_DeepSand_BottomMid  0x259
 #define METATILE_Mauville_DeepSand_Center     0x251
 #define METATILE_Mauville_Door                0x2AC
