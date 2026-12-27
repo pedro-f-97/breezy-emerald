@@ -60,8 +60,10 @@ still run.
 
 Systems written or changed for the project, with their main code.
 
-- **Obedience by badge count**: 10 + 10 per badge owned, all obey with
-  eight (`GetAttackerObedienceForAction()`, `src/battle_util.c`).
+- **Obedience by badge count**: only Pokémon from another Trainer can
+  disobey (`B_OBEDIENCE_MECHANICS` is `GEN_7`); their limit is 10 + 10 per
+  badge owned, and all obey with eight (`GetAttackerObedienceForAction()`,
+  `src/battle_util.c`).
 - **Berries taken in battle**: a Berry that a Trainer steals or knocks off
   returns after the battle, like any other item; an eaten one does not
   (`TryRestoreHeldItems()`, `src/battle_util.c`). The player keeps an

@@ -14,7 +14,8 @@ a new one. Details live in the other documents; history lives in git.
   no items.
 - Four trainer AI levels, from route trainers to the Elite Four; trainers
   waste fewer turns on stat-lowering moves.
-- Obedience depends on the number of badges.
+- Caught Pokémon always obey; only those from another Trainer are limited,
+  by the number of badges.
 - Friendship gives no advantage in battle.
 - Berries that Trainers steal or knock off return after the battle.
 - Type icons in battle for species already seen.
