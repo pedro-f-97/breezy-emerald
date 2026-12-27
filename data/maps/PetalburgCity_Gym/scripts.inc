@@ -513,14 +513,11 @@ PetalburgCity_Gym_EventScript_ExitGymWithWallysDadWest::
 	waitmovement 0
 	return
 
-@ Breezy Emerald: mirrored, Wally's father uses the right door, the only entrance
-@ to the Leader's room since the rooms became sequential
 PetalburgCity_Gym_Movement_WallysDadExitNorth:
 	walk_down
 	walk_down
-	walk_right
-	walk_right
 	walk_down
+	walk_left
 	walk_down
 	walk_in_place_faster_up
 	delay_8
@@ -531,9 +528,8 @@ PetalburgCity_Gym_Movement_WallysDadExitNorth:
 PetalburgCity_Gym_Movement_WallysDadExitWest:
 	walk_down
 	walk_down
-	walk_right
-	walk_right
 	walk_down
+	walk_left
 	walk_down
 	walk_in_place_faster_up
 	delay_8
@@ -545,9 +541,6 @@ PetalburgCity_Gym_Movement_WallysDadExitEast:
 	walk_down
 	walk_down
 	walk_right
-	walk_right
-	walk_right
-	walk_right
 	walk_down
 	walk_down
 	walk_in_place_faster_up
@@ -558,10 +551,9 @@ PetalburgCity_Gym_Movement_WallysDadExitEast:
 
 PetalburgCity_Gym_Movement_PlayerExitWithWallysDadNorth:
 	delay_16
+	walk_right
 	walk_down
 	walk_down
-	walk_right
-	walk_right
 	walk_down
 	walk_down
 	step_end
@@ -570,7 +562,6 @@ PetalburgCity_Gym_Movement_PlayerExitWithWallysDadWest:
 	delay_16
 	walk_down
 	walk_down
-	walk_right
 	walk_down
 	walk_down
 	walk_down
@@ -581,7 +572,6 @@ PetalburgCity_Gym_Movement_PlayerExitWithWallysDadEast:
 	walk_down
 	walk_down
 	walk_down
-	walk_right
 	walk_right
 	walk_right
 	walk_down
@@ -599,8 +589,7 @@ PetalburgCity_Gym_Movement_WallysDadEnterGym:
 	step_end
 
 PetalburgCity_Gym_Movement_WallysDadApproachPlayerNorth:
-	walk_left
-	walk_left
+	walk_right
 	walk_up
 	walk_up
 	walk_up
@@ -608,19 +597,15 @@ PetalburgCity_Gym_Movement_WallysDadApproachPlayerNorth:
 	step_end
 
 PetalburgCity_Gym_Movement_WallysDadApproachPlayerWest:
-	walk_left
-	walk_left
+	walk_right
 	walk_up
 	walk_up
 	walk_up
 	step_end
 
 PetalburgCity_Gym_Movement_WallysDadApproachPlayerEast:
-	walk_left
-	walk_left
 	walk_up
 	walk_up
-	walk_left
 	walk_left
 	walk_up
 	step_end
@@ -736,60 +721,32 @@ PetalburgCity_Gym_EventScript_NoAmountOfTrainingIsEnough::
 	end
 
 @ The rooms are sequential: Speed, Accuracy, Confusion, Defense, Recovery,
-@ Strength, One-Hit KO, then the Gym Leader's room. Rooms with two doors
-@ have one decoy door that warps back to the room entrance.
+@ Strength, One-Hit KO, then the Gym Leader's room.
 @ VAR_0x8008 and VAR_0x8009 below are the x and y coordinates of the warp
-@ Lobby, left: leads to the Speed Room
-PetalburgCity_Gym_EventScript_LobbyLeftDoor::
-	lockall
-	goto_if_lt VAR_PETALBURG_GYM_STATE, 6, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 7
-	setvar VAR_0x8009, 85
-	goto PetalburgCity_Gym_EventScript_AskEnterRoom
-	end
-
-@ Lobby, right: decoy, back to the Gym entrance
-PetalburgCity_Gym_EventScript_LobbyRightDoor::
+@ Lobby: leads to the Speed Room
+PetalburgCity_Gym_EventScript_LobbyDoor::
 	lockall
 	goto_if_lt VAR_PETALBURG_GYM_STATE, 6, PetalburgCity_Gym_EventScript_DoorLocked
 	setvar VAR_0x8008, 4
-	setvar VAR_0x8009, 111
-	goto PetalburgCity_Gym_EventScript_AskEnterRoom
-	end
-
-@ Speed Room, left: decoy, back to the room entrance
-PetalburgCity_Gym_EventScript_SpeedRoomLeftDoor::
-	lockall
-	goto_if_not_defeated TRAINER_RANDALL, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 7
 	setvar VAR_0x8009, 85
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
 
-@ Speed Room, right: leads to the Accuracy Room
-PetalburgCity_Gym_EventScript_SpeedRoomRightDoor::
+@ Speed Room: leads to the Accuracy Room
+PetalburgCity_Gym_EventScript_SpeedRoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_RANDALL, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 1
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 98
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
 
-@ Accuracy Room, left: leads to the Confusion Room
-PetalburgCity_Gym_EventScript_AccuracyRoomLeftDoor::
+@ Accuracy Room: leads to the Confusion Room
+PetalburgCity_Gym_EventScript_AccuracyRoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_MARY, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 7
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 46
-	goto PetalburgCity_Gym_EventScript_AskEnterRoom
-	end
-
-@ Accuracy Room, right: decoy, back to the room entrance
-PetalburgCity_Gym_EventScript_AccuracyRoomRightDoor::
-	lockall
-	goto_if_not_defeated TRAINER_MARY, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 1
-	setvar VAR_0x8009, 98
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
 
@@ -797,25 +754,16 @@ PetalburgCity_Gym_EventScript_AccuracyRoomRightDoor::
 PetalburgCity_Gym_EventScript_ConfusionRoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_PARKER, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 1
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 59
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
 
-@ Defense Room, left: decoy, back to the room entrance
-PetalburgCity_Gym_EventScript_DefenseRoomLeftDoor::
+@ Defense Room: leads to the Recovery Room
+PetalburgCity_Gym_EventScript_DefenseRoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_ALEXIA, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 1
-	setvar VAR_0x8009, 59
-	goto PetalburgCity_Gym_EventScript_AskEnterRoom
-	end
-
-@ Defense Room, right: leads to the Recovery Room
-PetalburgCity_Gym_EventScript_DefenseRoomRightDoor::
-	lockall
-	goto_if_not_defeated TRAINER_ALEXIA, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 1
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 72
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
@@ -824,7 +772,7 @@ PetalburgCity_Gym_EventScript_DefenseRoomRightDoor::
 PetalburgCity_Gym_EventScript_RecoveryRoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_GEORGE, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 7
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 20
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
@@ -833,7 +781,7 @@ PetalburgCity_Gym_EventScript_RecoveryRoomDoor::
 PetalburgCity_Gym_EventScript_StrengthRoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_JODY, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 1
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 33
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
@@ -842,7 +790,7 @@ PetalburgCity_Gym_EventScript_StrengthRoomDoor::
 PetalburgCity_Gym_EventScript_OHKORoomDoor::
 	lockall
 	goto_if_not_defeated TRAINER_BERKE, PetalburgCity_Gym_EventScript_DoorLocked
-	setvar VAR_0x8008, 7
+	setvar VAR_0x8008, 4
 	setvar VAR_0x8009, 7
 	goto PetalburgCity_Gym_EventScript_AskEnterRoom
 	end
@@ -1048,43 +996,43 @@ PetalburgCity_Gym_EventScript_OpenOHKORoomDoors::
 	return
 
 PetalburgCity_Gym_EventScript_SetEntranceRoomDoorMetatiles::
-	setmetatile 6, 85, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 7, 85, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 85, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 85, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetSpeedRoomDoorMetatiles::
-	setmetatile 1, 98, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 2, 98, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 98, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 98, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetAccuracyRoomDoorMetatiles::
-	setmetatile 6, 46, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 7, 46, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 46, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 46, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetConfusionRoomDoorMetatiles::
-	setmetatile 1, 59, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 2, 59, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 59, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 59, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetDefenseRoomDoorMetatiles::
-	setmetatile 1, 72, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 2, 72, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 72, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 72, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetRecoveryRoomDoorMetatiles::
-	setmetatile 6, 20, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 7, 20, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 20, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 20, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetStrengthRoomDoorMetatiles::
-	setmetatile 1, 33, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 2, 33, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 33, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 33, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SetOHKORoomDoorMetatiles::
-	setmetatile 6, 7, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
-	setmetatile 7, 7, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
+	setmetatile 4, 7, METATILE_PetalburgGym_RoomEntrance_Left, FALSE
+	setmetatile 5, 7, METATILE_PetalburgGym_RoomEntrance_Right, FALSE
 	return
 
 PetalburgCity_Gym_EventScript_SlideOpenRoomDoors::

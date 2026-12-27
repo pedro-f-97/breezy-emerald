@@ -237,8 +237,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   badges. It still gives the Balance Badge, so Surf works with it; obedience
   counts badges, not which ones. Mom's Amulet Coin and the Trick House
   puzzle that needs the Balance Badge come with it.
-- All seven rooms are required, in order. Rooms with two doors have a decoy
-  that sends the player back, and door signs no longer name the room.
+- All seven rooms are required, in order. Each has a single door, in the
+  middle of the wall (no door choice), and door signs no longer name the room.
 - Norman and his Gym no longer treat the player as his child.
 - After the battle: TM42 Facade, then Wally's father gives HM03 Surf.
   Wattson's flags move to his own Gym victory.
