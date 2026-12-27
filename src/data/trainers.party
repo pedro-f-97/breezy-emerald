@@ -6573,15 +6573,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Geodude
+Cranidos
 Level: 15
-IVs: 6 HP / 15 Atk / 13 Def / 3 SpA / 5 SpD / 2 Spe
-Ability: Sturdy
+IVs: 5 HP / 15 Atk / 4 Def / 3 SpA / 7 SpD / 13 Spe
+Ability: Mold Breaker
 Adamant Nature
+- Headbutt
 - Rock Tomb
-- Bulldoze
-- Rock Polish
-- Defense Curl
+- Rock Smash
+- Focus Energy
 
 Dwebble
 Level: 16
@@ -6593,15 +6593,15 @@ Impish Nature
 - Withdraw
 - Sand Attack
 
-Cranidos
+Lileep
 Level: 16
-IVs: 5 HP / 15 Atk / 4 Def / 3 SpA / 7 SpD / 13 Spe
-Ability: Mold Breaker
-Adamant Nature
-- Headbutt
-- Rock Tomb
-- Rock Smash
-- Focus Energy
+IVs: 6 HP / 3 Atk / 13 Def / 15 SpA / 5 SpD / 2 Spe
+Ability: Suction Cups
+Modest Nature
+- Ancient Power
+- Acid
+- Confuse Ray
+- Ingrain
 
 Nosepass @ Oran Berry
 Level: 18
