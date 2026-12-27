@@ -154,13 +154,12 @@ Rules, checked whenever levels change:
 
 - **Zone order**: the average level of a zone is never more than 1 below
   the previous zone's, except optional or side areas.
-- **Trainers against wild**: from Route 116 on, the average of a route's
-  trainers is at least 12% above the average of its grass table,
-  weighted by slot rates (about +3 at level 25, +4 at 33, +5 at 40), so
-  the gap grows with the levels.
-- **Gyms**: a Leader's average is about 10% above the average of the
-  Gym's trainers, and above every route before that Gym. The Gym's
-  trainers vary in team size.
+- **Reference**: the player's expected team level, that of an evenly
+  levelled team that beat the trainers before the zone.
+- **Route trainers**: a route's average is between 3 below and 1 above the
+  expected level.
+- **Gyms**: a Leader's average is up to 2 above the expected level, and above
+  every route before that Gym. The Gym's trainers vary in team size.
 - **Rematches**: never weaker than the first battle.
 - **Evolutions**: see "Building teams"; wild tables follow it too.
 
@@ -179,15 +178,15 @@ In story order:
 | Roxanne | Four Pokémon | 15–18 |
 | Rustboro rival | Three Pokémon, starter evolved | 16–18 |
 | Scott's Battle Dome | Tucker, three battles | 15–17 |
-| Petalburg Woods (Cut area) | Picnicker Hazel, Aroma Lady Flora, Cooltrainer Nico, the Deep Woods opening Grunt | 17–18 |
-| Deep Petalburg Woods | Five Grunts, then Shelly | 17–19, 22 |
-| Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 18–20 |
-| Petalburg Gym | Seven trainers, then Norman | 20–21, 22–25 |
-| Scott's Battle Palace | Spenser | 22–25 |
-| Route 115 | South trainers, then the north forest | 23–24, 24–26 |
-| Meteor Falls | Three Team Magma Grunts, then Tabitha | 25–27, 28–30 |
-| Route 114 | Wally, required, four Pokémon | 28–29 |
-| Route 114 | South trainers, then the centre and north | 26–27, 26–28 |
+| Petalburg Woods (Cut area) | Picnicker Hazel, Aroma Lady Flora, Cooltrainer Nico, the Deep Woods opening Grunt | 16–17 |
+| Deep Petalburg Woods | Five Grunts, then Shelly | 16–18, 20 |
+| Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 17–19 |
+| Petalburg Gym | Seven trainers, then Norman | 19–20, 20–23 |
+| Scott's Battle Palace | Spenser | 22–24 |
+| Route 115 | South trainers, then the north forest | 21–24, 22–24 |
+| Meteor Falls | Three Team Magma Grunts, then Tabitha | 23–25, 26–28 |
+| Route 114 | Wally, required, four Pokémon | 27–28 |
+| Route 114 | South trainers, then the centre and north | 25–26, 25–28 |
 | Route 113 | Ten route trainers | 27–29 |
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
 | Route 112 (north) | Kindler Bryant, Aroma Lady Shayla | 29–30 |
