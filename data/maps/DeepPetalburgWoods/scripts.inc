@@ -69,7 +69,7 @@ DeepPetalburgWoods_EventScript_Grunt5::
 	msgbox DeepPetalburgWoods_Text_Grunt5PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-@ Matt and Shelly search the far side of the pond. The two triggers below them bring
+@ Matt and Shelly search the far side of the pond. The three triggers below them bring
 @ the player in front of Shelly; Norman then walks in from the south, off-screen, and
 @ challenges Matt (their battle is not shown) while the player battles Shelly.
 DeepPetalburgWoods_EventScript_AdminsTrigger0::
@@ -81,6 +81,12 @@ DeepPetalburgWoods_EventScript_AdminsTrigger0::
 DeepPetalburgWoods_EventScript_AdminsTrigger1::
 	lockall
 	applymovement LOCALID_PLAYER, DeepPetalburgWoods_Movement_PlayerToAdmins1
+	waitmovement 0
+	goto DeepPetalburgWoods_EventScript_AdminsScene
+
+DeepPetalburgWoods_EventScript_AdminsTrigger2::
+	lockall
+	applymovement LOCALID_PLAYER, DeepPetalburgWoods_Movement_PlayerToAdmins2
 	waitmovement 0
 	goto DeepPetalburgWoods_EventScript_AdminsScene
 
@@ -181,6 +187,15 @@ DeepPetalburgWoods_Movement_PlayerToAdmins1:
 	walk_up
 	walk_left
 	walk_up
+	walk_left
+	face_up
+	step_end
+
+DeepPetalburgWoods_Movement_PlayerToAdmins2:
+	walk_up
+	walk_left
+	walk_up
+	walk_left
 	walk_left
 	face_up
 	step_end

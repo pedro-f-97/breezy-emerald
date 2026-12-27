@@ -263,6 +263,15 @@
       "var": "VAR_DEEP_PETALBURG_WOODS_STATE",
       "var_value": "0",
       "script": "DeepPetalburgWoods_EventScript_AdminsTrigger1"
+    },
+    {
+      "type": "trigger",
+      "x": 37,
+      "y": 23,
+      "elevation": 3,
+      "var": "VAR_DEEP_PETALBURG_WOODS_STATE",
+      "var_value": "0",
+      "script": "DeepPetalburgWoods_EventScript_AdminsTrigger2"
     }
   ],
   "bg_events": []
