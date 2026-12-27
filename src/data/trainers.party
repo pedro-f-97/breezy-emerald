@@ -6915,16 +6915,16 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Tauros
+Girafarig @ Sitrus Berry
 Level: 20
-IVs: 8 HP / 18 Atk / 5 Def / 3 SpA / 7 SpD / 19 Spe
-EVs: 20 Atk / 15 Spe / 10 HP / 10 SpD / 5 Def
-Ability: Intimidate
-Jolly Nature
-- Horn Attack
-- Payback
-- Rock Tomb
-- Work Up
+IVs: 10 HP / 4 Atk / 6 Def / 18 SpA / 8 SpD / 17 Spe
+EVs: 10 HP / 5 Def / 20 SpA / 10 SpD / 15 Spe
+Ability: Sap Sipper
+Modest Nature
+- Psybeam
+- Stomp
+- Assurance
+- Thunder Wave
 
 Miltank
 Level: 21
@@ -6937,27 +6937,38 @@ Adamant Nature
 - Defense Curl
 - Rock Tomb
 
-Linoone @ Sitrus Berry
+Diggersby
 Level: 21
-IVs: 6 HP / 19 Atk / 4 Def / 3 SpA / 8 SpD / 17 Spe
-EVs: 20 Atk / 15 Spe / 10 Def / 10 SpD / 5 HP
-Ability: Gluttony
+IVs: 15 HP / 19 Atk / 7 Def / 2 SpA / 9 SpD / 12 Spe
+EVs: 15 HP / 20 Atk / 10 Def / 5 SpD / 10 Spe
+Ability: Cheek Pouch
 Adamant Nature
-- Slash
-- Headbutt
-- Hone Claws
-- Pin Missile
+- Mud Shot
+- Double Kick
+- Quick Attack
+- Rock Tomb
 
-Munchlax @ Sitrus Berry
+Swellow
 Level: 22
-IVs: 19 HP / 7 Atk / 5 Def / 1 SpA / 18 SpD / 3 Spe
-EVs: 20 HP / 15 SpD / 10 Spe / 10 Def / 5 Atk
-Ability: Thick Fat
-Careful Nature
+IVs: 9 HP / 18 Atk / 5 Def / 4 SpA / 7 SpD / 20 Spe
+EVs: 10 HP / 20 Atk / 5 Def / 10 SpD / 15 Spe
+Ability: Guts
+Jolly Nature
+- Aerial Ace
 - Facade
-- Bite
-- Stockpile
-- Swallow
+- Quick Attack
+- Focus Energy
+
+Bibarel @ Sitrus Berry
+Level: 22
+IVs: 18 HP / 16 Atk / 10 Def / 3 SpA / 11 SpD / 5 Spe
+EVs: 20 HP / 15 Atk / 10 Def / 10 SpD / 5 Spe
+Ability: Unaware
+Adamant Nature
+- Aqua Jet
+- Headbutt
+- Crunch
+- Taunt
 
 Vigoroth @ Silk Scarf
 Level: 23
