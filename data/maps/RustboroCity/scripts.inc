@@ -811,6 +811,38 @@ RustboroCity_EventScript_RivalTrigger7::
 	waitmovement 0
 	goto RustboroCity_EventScript_RivalEncounter
 
+RustboroCity_EventScript_RivalTrigger8::
+	lockall
+	call RustboroCity_EventScript_PlayRivalMusic
+	applymovement LOCALID_RUSTBORO_RIVAL, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_RUSTBORO_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_RUSTBORO_RIVAL, Common_Movement_Delay48
+	waitmovement 0
+	applymovement LOCALID_RUSTBORO_RIVAL, RustboroCity_Movement_RivalApproachPlayer8
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	goto RustboroCity_EventScript_RivalEncounter
+
+RustboroCity_EventScript_RivalTrigger9::
+	lockall
+	call RustboroCity_EventScript_PlayRivalMusic
+	applymovement LOCALID_RUSTBORO_RIVAL, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_RUSTBORO_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_RUSTBORO_RIVAL, Common_Movement_Delay48
+	waitmovement 0
+	applymovement LOCALID_RUSTBORO_RIVAL, RustboroCity_Movement_RivalApproachPlayer9
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	goto RustboroCity_EventScript_RivalEncounter
+
 RustboroCity_EventScript_RivalEncounter::
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, RustboroCity_EventScript_MayEncounter
@@ -1337,6 +1369,26 @@ RustboroCity_Movement_RivalApproachPlayer6:
 
 RustboroCity_Movement_RivalApproachPlayer7:
 	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	step_end
+
+RustboroCity_Movement_RivalApproachPlayer8:
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	face_down
+	step_end
+
+RustboroCity_Movement_RivalApproachPlayer9:
+	walk_down
+	walk_right
 	walk_right
 	walk_right
 	walk_right

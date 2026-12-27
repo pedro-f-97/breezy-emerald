@@ -565,6 +565,32 @@
       "trainer_sight_or_berry_tree_id": "VAR_TEMP_B",
       "script": "NULL",
       "flag": "FLAG_TEMP_2"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 18,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_PKMN_CENTER_SIGN",
+      "script": "NULL",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LIGHT_SPRITE",
+      "x": 18,
+      "y": 45,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_POKE_MART_SIGN",
+      "script": "NULL",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -834,6 +860,15 @@
     },
     {
       "type": "trigger",
+      "x": 11,
+      "y": 53,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "7",
+      "script": "RustboroCity_EventScript_RivalTrigger8"
+    },
+    {
+      "type": "trigger",
       "x": 12,
       "y": 53,
       "elevation": 3,
@@ -906,6 +941,24 @@
     },
     {
       "type": "trigger",
+      "x": 20,
+      "y": 53,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_CITY_STATE",
+      "var_value": "7",
+      "script": "RustboroCity_EventScript_RivalTrigger9"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 57,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_SCOTT_CHALLENGE_STATE",
+      "var_value": "1",
+      "script": "RustboroCity_EventScript_ScottChallengeTrigger"
+    },
+    {
+      "type": "trigger",
       "x": 12,
       "y": 57,
       "elevation": 3,
@@ -970,6 +1023,15 @@
     {
       "type": "trigger",
       "x": 19,
+      "y": 57,
+      "elevation": 3,
+      "var": "VAR_RUSTBORO_SCOTT_CHALLENGE_STATE",
+      "var_value": "1",
+      "script": "RustboroCity_EventScript_ScottChallengeTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
       "y": 57,
       "elevation": 3,
       "var": "VAR_RUSTBORO_SCOTT_CHALLENGE_STATE",
