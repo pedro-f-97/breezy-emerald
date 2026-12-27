@@ -17742,7 +17742,7 @@ Level: 47
 IVs: 8 HP / 4 Atk / 6 Def / 15 SpA / 10 SpD / 9 Spe
 Ability: Swift Swim
 Hardy Nature
-- Water Pulse
+- Hydro Pump
 - Draining Kiss
 - Charm
 - Aqua Ring
@@ -17752,10 +17752,30 @@ Level: 47
 IVs: 10 HP / 5 Atk / 15 Def / 7 SpA / 8 SpD / 3 Spe
 Ability: Natural Cure
 Docile Nature
+- Power Gem
+- Earth Power
 - Bubble Beam
-- Ancient Power
 - Life Dew
-- Harden
+
+Alomomola
+Level: 47
+IVs: 16 HP / 8 Atk / 9 Def / 5 SpA / 10 SpD / 4 Spe
+Ability: Healer
+Calm Nature
+- Brine
+- Aqua Jet
+- Wish
+- Helping Hand
+
+Lumineon
+Level: 48
+IVs: 7 HP / 9 Atk / 6 Def / 13 SpA / 11 SpD / 14 Spe
+Ability: Storm Drain
+Quirky Nature
+- Water Pulse
+- U-turn
+- Gust
+- Attract
 
 === TRAINER_CHRIS ===
 Name: CHRIS

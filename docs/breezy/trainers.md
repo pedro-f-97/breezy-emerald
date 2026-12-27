@@ -214,7 +214,7 @@ In story order:
 | Routes 105 and 106 | Six battles with two or three Pokémon each, about half as many as in base Emerald; the rematches of Andres and Elliot keep their old levels | 48–49 |
 | Route 135 | Four route trainers with two or three Pokémon each, level with the Dewford Gym trainers: two novices with the route's wild species, a Hiker with the Granite Cave lines and a Dragon Tamer with the island's dragons | 46–48 |
 | Dewford Gym | Six trainers with two to four Pokémon each, all Fighting types, then Brawly with five | 46–48, 50–53 |
-| Routes 107 and 108 | Six battles with two or three Pokémon each, half as many as in base Emerald; the rematches of Tony and Cory keep their old levels | 47–49 |
+| Routes 107 and 108 | Six battles with two to four Pokémon each, half as many as in base Emerald; the rematches of Tony and Cory keep their old levels | 47–49 |
 | Abandoned Ship | Five Team Aqua Grunts with one to three Pokémon each, two of them side by side, then Matt with five and Drizzle on his Pelipper | 47–48, 49–51 |
 | Aqua Hideout | Eight Team Aqua Grunts with one to three Pokémon each, two pairs of them side by side, then Shelly with five | 48–49, 50–52 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
