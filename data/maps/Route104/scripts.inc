@@ -320,7 +320,7 @@ Route104_EventScript_ArriveInDewford::
 	showobjectat LOCALID_PLAYER, MAP_DEWFORD_TOWN
 	applymovement LOCALID_PLAYER, Route104_Movement_PlayerMoveForBriney
 	waitmovement 0
-	setobjectxyperm LOCALID_DEWFORD_BRINEY, 12, 8
+	setobjectxyperm LOCALID_DEWFORD_BRINEY, 11, 8
 	addobject LOCALID_DEWFORD_BRINEY
 	setobjectsubpriority LOCALID_DEWFORD_BRINEY, MAP_DEWFORD_TOWN, 0
 	clearflag FLAG_HIDE_MR_BRINEY_DEWFORD_TOWN
@@ -724,7 +724,6 @@ Route104_Movement_SailToDewford:
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
-	walk_right
 	walk_right
 	walk_down
 	walk_down

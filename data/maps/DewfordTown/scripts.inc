@@ -168,7 +168,6 @@ DewfordTown_Movement_SailToPetalburg:
 	walk_up
 	walk_up
 	walk_left
-	walk_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
@@ -345,6 +344,7 @@ DewfordTown_Movement_SailToPetalburg:
 	step_end
 
 DewfordTown_Movement_SailToSlateport:
+	walk_right
 	walk_right
 	walk_fast_right
 	walk_fast_right
