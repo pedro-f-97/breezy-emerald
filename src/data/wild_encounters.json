@@ -2091,6 +2091,71 @@
                 "species": "SPECIES_LUCARIO"
               }
             ]
+          },
+          "honey_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_TROPIUS"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_LEDIAN"
+              },
+              {
+                "min_level": 39,
+                "max_level": 40,
+                "species": "SPECIES_AMBIPOM"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_AMBIPOM"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_ESCAVALIER"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_ACCELGOR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_URSARING"
+              },
+              {
+                "min_level": 40,
+                "max_level": 42,
+                "species": "SPECIES_MUNCHLAX"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_TROPIUS"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_ESCAVALIER"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_AMBIPOM"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_LEDIAN"
+              }
+            ]
           }
         },
         {
