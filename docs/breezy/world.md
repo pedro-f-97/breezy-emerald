@@ -479,7 +479,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   source in Hoenn, so not the Sun and Moon Stones.
 - **Route 108**: extended to the north; the entrance of the Aqua Hideout is
   here, on a rock island in the east reached by surfing, instead of in the
-  Lilycove City cove.
+  Lilycove City cove. Until Matt is beaten in the Abandoned Ship, three Wailord
+  attacked by the Frillish and Jellicent from the ship block the way between
+  west and east and the hideout, so the ship is only reached from Dewford Town.
 - **Abandoned Ship**: Team Aqua is searching it for the Blue Orb and has
   scared the Frillish and Jellicent out to sea. Five Grunts are optional;
   Matt is in the flooded cabin of B1F, reached without Dive. Once beaten

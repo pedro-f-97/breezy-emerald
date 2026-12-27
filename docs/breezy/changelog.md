@@ -97,6 +97,7 @@ a new one. Details live in the other documents; history lives in git.
   Kyogre must be woken to restore the balance. Team Aqua then steals Captain
   Stern's submarine and takes it to a hideout on Route 108.
 - Team Aqua searches the Abandoned Ship and Matt escapes with the Blue Orb.
+  Until then, Frillish and Jellicent attacking three Wailord block Route 108.
 - Shelly guards the stolen submarine in the Aqua Hideout.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.

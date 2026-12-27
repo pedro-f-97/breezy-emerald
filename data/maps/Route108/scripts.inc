@@ -31,3 +31,40 @@ Route108_EventScript_CoryRematch::
 	trainerbattle_rematch TRAINER_CORY_1, Route108_Text_CoryRematchIntro, Route108_Text_CoryRematchDefeated
 	msgbox Route108_Text_CoryRematchPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Breezy Emerald: Frillish and Jellicent driven out of the Abandoned Ship attack
+@ three Wailord, closing the route and the way to the Aqua Hideout until Matt is
+@ beaten in the ship (FLAG_HIDE_ABANDONED_SHIP_TEAM_AQUA)
+Route108_EventScript_Wailord::
+	lock
+	playmoncry SPECIES_WAILORD, CRY_MODE_NORMAL
+	msgbox Route108_Text_Wailord, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route108_EventScript_Frillish::
+	lock
+	playmoncry SPECIES_FRILLISH, CRY_MODE_NORMAL
+	msgbox Route108_Text_FrillishJellicent, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route108_EventScript_Jellicent::
+	lock
+	playmoncry SPECIES_JELLICENT, CRY_MODE_NORMAL
+	msgbox Route108_Text_FrillishJellicent, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route108_Text_Wailord:
+	.string "WAILORD is surrounded!\n"
+	.string "It can't move an inch…$"
+
+Route108_Text_FrillishJellicent:
+	.string "It's furious! It won't stop\n"
+	.string "attacking the WAILORD!\p"
+	.string "They must have been driven out of\n"
+	.string "the old ship to the west…$"
