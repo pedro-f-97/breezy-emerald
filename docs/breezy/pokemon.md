@@ -172,9 +172,10 @@ the same, with their time of day: Chansey (Oval Stone, day), Weavile
 | Electirizer | Electivire | Wild Electabuzz, New Mauville (5%) |
 | Magmarizer | Magmortar | Wild Magby, Fiery Path; Magmar, Magma Hideout (5%) |
 | Fire, Water, Thunder, Leaf, Shiny, Dusk, Dawn, Ice Stones | Many | Slateport City market, unlimited |
+| Razor Fang | Gliscor | Item on the ground on Route 135, reached with Rock Climb |
 | Protector | Rhyperior | Item on the ground in Mt. Chimney |
 | Prism Scale | Milotic | Lilycove Museum 2F curator, after all five contest paintings are on display |
-| Up-Grade, Dubious Disc, Reaper Cloth, Sachet, Whipped Dream, Razor Claw, Razor Fang, Oval Stone, Leader's Crest, Black Augurite | — | **Not obtainable** |
+| Up-Grade, Dubious Disc, Reaper Cloth, Sachet, Whipped Dream, Razor Claw, Oval Stone, Leader's Crest, Black Augurite | — | **Not obtainable** |
 
 A wild Pokémon holds its `itemRare` item 5% of the time (20% with a lead
 Pokémon whose ability boosts held items, such as Compound Eyes).
