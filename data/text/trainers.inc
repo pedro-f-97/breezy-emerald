@@ -1645,6 +1645,19 @@ Route113_Text_WyattPostBattle:
 	.string "Aren't you just the coolest?\n"
 	.string "Humph!$"
 
+Route113_Text_ReginaldIntro:
+	.string "I came to buy the finest glass\n"
+	.string "in HOENN.\p"
+	.string "While I wait, let me show you what\n"
+	.string "else money can buy!$"
+
+Route113_Text_ReginaldDefeat:
+	.string "But they were so expensive!$"
+
+Route113_Text_ReginaldPostBattle:
+	.string "Fine, take your winnings.\n"
+	.string "I'll just ask Father for more.$"
+
 Route114_Text_LennyIntro:
 	.string "Yodelayhihoo!\p"
 	.string "… …\p"

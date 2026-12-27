@@ -495,7 +495,7 @@
 #define TRAINER_AMY_AND_LIV_5               488
 #define TRAINER_AMY_AND_LIV_6               489
 #define TRAINER_HUEY                        490
-#define TRAINER_EDMOND                      491
+#define TRAINER_REGINALD                    491 // Breezy Emerald: reuses the unused TRAINER_EDMOND entry
 #define TRAINER_ERNEST_1                    492
 #define TRAINER_DWAYNE                      493
 #define TRAINER_PHILLIP                     494

@@ -12344,18 +12344,64 @@ Adamant Nature
 - Revenge
 - Bulk Up
 
-=== TRAINER_EDMOND ===
-Name: EDMOND
-Class: Sailor
-Pic: Sailor
+=== TRAINER_REGINALD ===
+Name: REGINALD
+Class: Rich Boy
+Pic: Rich Boy
 Gender: Male
-Music: Male
+Music: Rich
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Porygon
+Level: 28
+IVs: 5 HP / 3 Atk / 6 Def / 12 SpA / 7 SpD / 4 Spe
+Ability: Trace
+Modest Nature
+- Psybeam
+- Thunder Shock
+- Tackle
+- Conversion
+
+Lapras @ Sitrus Berry
+Level: 28
+IVs: 12 HP / 4 Atk / 5 Def / 6 SpA / 11 SpD / 2 Spe
+Ability: Shell Armor
+Calm Nature
+- Ice Shard
+- Sing
+- Confuse Ray
+- Life Dew
+
+Nidoking
+Level: 29
+IVs: 6 HP / 12 Atk / 7 Def / 2 SpA / 3 SpD / 10 Spe
+Ability: Poison Point
+Adamant Nature
+- Poison Jab
+- Horn Attack
+- Double Kick
+- Focus Energy
+
+Druddigon
+Level: 29
+IVs: 7 HP / 11 Atk / 12 Def / 5 SpA / 4 SpD / 3 Spe
+Ability: Rough Skin
+Adamant Nature
+- Slash
+- Dragon Tail
+- Metal Claw
+- Bite
+
+Arcanine @ Nugget
+Level: 30
+IVs: 4 HP / 13 Atk / 6 Def / 7 SpA / 2 SpD / 12 Spe
+Ability: Intimidate
+Jolly Nature
+- Flame Wheel
+- Crunch
+- Take Down
+- Howl
 
 === TRAINER_ERNEST_1 ===
 Name: ERNEST

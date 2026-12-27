@@ -132,6 +132,11 @@ Route113_EventScript_Wyatt::
 	msgbox Route113_Text_WyattPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route113_EventScript_Reginald::
+	trainerbattle_single TRAINER_REGINALD, Route113_Text_ReginaldIntro, Route113_Text_ReginaldDefeat
+	msgbox Route113_Text_ReginaldPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 Route113_Text_AshCanBeFashionedIntoGlass:
 	.string "Wahahaha! Today's technology is a\n"
 	.string "wondrous thing!\p"

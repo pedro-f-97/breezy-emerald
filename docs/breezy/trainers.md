@@ -187,7 +187,7 @@ In story order:
 | Meteor Falls | Three Team Magma Grunts, then Tabitha | 23–25, 26–28 |
 | Route 114 | Wally, required, four Pokémon | 27–28 |
 | Route 114 | South trainers, then the centre and north | 25–26, 25–28 |
-| Route 113 | Ten route trainers | 27–29 |
+| Route 113 | Ten route trainers, and an optional Rich Boy by the Glass Workshop with five Pokémon | 27–29, 28–30 |
 | Route 111 (north) | Six route trainers, the rival (required before the desert) | 28–30, 29–31 |
 | Route 112 (north) | Kindler Bryant, Aroma Lady Shayla | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
