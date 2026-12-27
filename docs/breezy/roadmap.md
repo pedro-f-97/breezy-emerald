@@ -308,7 +308,7 @@ progress.
 
 ### Fishing Rods Relocation
 
-Whether the Route 118 and Mossdeep City fishermen (rod levels 2 and 3) move
+Whether the Route 118 fisherman (rod level 2) moves
 is not yet decided.
 
 ### Story Order After Route 119

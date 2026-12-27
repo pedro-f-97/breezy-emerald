@@ -459,9 +459,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   City. The rival's required battle is at the south end, by the way into
   Slateport City; afterwards the rival sends the player to meet Steven at the
   Museum.
-- **Route 118 and Mossdeep City**: the Good Rod and Super Rod fishermen fix a
+- **Route 118 and Dewford Town**: the Good Rod and Super Rod fishermen fix a
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
-  the rod first if the player has none.
+  the rod first if the player has none. The Super Rod fisherman moved from
+  Mossdeep City to Dewford Town.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:
