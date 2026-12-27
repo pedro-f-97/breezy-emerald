@@ -13037,7 +13037,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pidgeotto
-Level: 29
+Level: 30
 IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
 EVs: 15 SpA / 10 Spe / 5 HP / 5 Atk / 5 Def
 Ability: Keen Eye
@@ -13047,19 +13047,19 @@ Naive Nature
 - Quick Attack
 - Feather Dance
 
-Whirlipede
-Level: 29
-IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 15 Def / 10 HP / 5 Spe / 5 Atk / 5 SpA
+Scolipede
+Level: 31
+IVs: 17 HP / 20 Atk / 12 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 10 HP / 15 Atk / 5 Def / 5 SpD / 5 Spe
 Ability: Poison Point
-Impish Nature
+Naughty Nature
 - Venoshock
 - Bug Bite
-- Toxic Spikes
-- Iron Defense
+- Rock Tomb
+- Screech
 
 Clauncher
-Level: 30
+Level: 31
 IVs: 18 HP / 6 Atk / 9 Def / 20 SpA / 7 SpD / 5 Spe
 EVs: 15 SpA / 10 HP / 5 Def / 5 Atk / 5 SpD
 Ability: Mega Launcher
@@ -13069,8 +13069,19 @@ Modest Nature
 - Smack Down
 - Vise Grip
 
+Heracross
+Level: 32
+IVs: 11 HP / 22 Atk / 9 Def / 3 SpA / 8 SpD / 18 Spe
+EVs: 5 HP / 20 Atk / 5 Def / 5 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Horn Attack
+- Aerial Ace
+- Rock Tomb
+
 Grovyle @ Sitrus Berry
-Level: 31
+Level: 33
 IVs: 9 HP / 22 Atk / 6 Def / 26 SpA / 5 SpD / 27 Spe
 EVs: 40 SpA / 30 Spe / 10 HP / 10 Atk / 10 SpD
 Ability: Overgrow
@@ -13167,7 +13178,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pidgeotto
-Level: 29
+Level: 30
 IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
 EVs: 15 SpA / 10 Spe / 5 Def / 5 HP / 5 Atk
 Ability: Keen Eye
@@ -13177,19 +13188,19 @@ Naive Nature
 - Quick Attack
 - Feather Dance
 
-Whirlipede
-Level: 29
-IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 15 Def / 10 HP / 5 SpA / 5 SpD / 5 Atk
+Scolipede
+Level: 31
+IVs: 17 HP / 20 Atk / 12 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 10 HP / 15 Atk / 5 Def / 5 SpD / 5 Spe
 Ability: Poison Point
-Impish Nature
+Naughty Nature
 - Venoshock
 - Bug Bite
-- Toxic Spikes
-- Iron Defense
+- Rock Tomb
+- Screech
 
 Floatzel
-Level: 29
+Level: 31
 IVs: 8 HP / 20 Atk / 6 Def / 5 SpA / 7 SpD / 19 Spe
 EVs: 15 Atk / 10 Spe / 5 Def / 5 HP / 5 SpD
 Ability: Swift Swim
@@ -13199,8 +13210,19 @@ Adamant Nature
 - Ice Fang
 - Crunch
 
+Heracross
+Level: 32
+IVs: 11 HP / 22 Atk / 9 Def / 3 SpA / 8 SpD / 18 Spe
+EVs: 5 HP / 20 Atk / 5 Def / 5 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Horn Attack
+- Aerial Ace
+- Rock Tomb
+
 Combusken @ Sitrus Berry
-Level: 31
+Level: 33
 IVs: 10 HP / 24 Atk / 7 Def / 27 SpA / 6 SpD / 26 Spe
 EVs: 40 SpA / 30 Atk / 10 HP / 10 Def / 10 SpD
 Ability: Blaze
@@ -13275,7 +13297,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pidgeotto
-Level: 29
+Level: 30
 IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
 EVs: 15 SpA / 10 Spe / 5 Def / 5 Atk / 5 SpD
 Ability: Keen Eye
@@ -13285,30 +13307,41 @@ Naive Nature
 - Quick Attack
 - Feather Dance
 
-Whirlipede
-Level: 29
-IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 15 Def / 10 HP / 5 SpA / 5 Atk / 5 SpD
+Scolipede
+Level: 31
+IVs: 17 HP / 20 Atk / 12 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 10 HP / 15 Atk / 5 Def / 5 SpD / 5 Spe
 Ability: Poison Point
-Impish Nature
+Naughty Nature
 - Venoshock
 - Bug Bite
-- Toxic Spikes
-- Iron Defense
+- Rock Tomb
+- Screech
 
-Houndour
-Level: 29
+Houndoom
+Level: 31
 IVs: 7 HP / 11 Atk / 5 Def / 20 SpA / 6 SpD / 18 Spe
-EVs: 15 SpA / 10 Spe / 5 Def / 5 HP / 5 Atk
+EVs: 5 HP / 5 Atk / 5 Def / 15 SpA / 10 Spe
 Ability: Flash Fire
 Naive Nature
 - Incinerate
 - Fire Fang
 - Bite
-- Howl
+- Thunder Fang
+
+Heracross
+Level: 32
+IVs: 11 HP / 22 Atk / 9 Def / 3 SpA / 8 SpD / 18 Spe
+EVs: 5 HP / 20 Atk / 5 Def / 5 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Horn Attack
+- Aerial Ace
+- Rock Tomb
 
 Marshtomp @ Sitrus Berry
-Level: 31
+Level: 33
 IVs: 27 HP / 9 Atk / 12 Def / 26 SpA / 7 SpD / 6 Spe
 EVs: 40 SpA / 30 HP / 10 SpD / 10 Spe / 10 Atk
 Ability: Torrent
@@ -13370,7 +13403,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pidgeotto
-Level: 29
+Level: 30
 IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
 EVs: 15 SpA / 10 Spe / 5 Atk / 5 SpD / 5 HP
 Ability: Keen Eye
@@ -13380,19 +13413,19 @@ Naive Nature
 - Quick Attack
 - Feather Dance
 
-Whirlipede
-Level: 29
-IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 15 Def / 10 HP / 5 Atk / 5 SpD / 5 SpA
+Scolipede
+Level: 31
+IVs: 17 HP / 20 Atk / 12 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 10 HP / 15 Atk / 5 Def / 5 SpD / 5 Spe
 Ability: Poison Point
-Impish Nature
+Naughty Nature
 - Venoshock
 - Bug Bite
-- Toxic Spikes
-- Iron Defense
+- Rock Tomb
+- Screech
 
 Clauncher
-Level: 30
+Level: 31
 IVs: 18 HP / 6 Atk / 9 Def / 20 SpA / 7 SpD / 5 Spe
 EVs: 15 SpA / 10 HP / 5 Atk / 5 SpD / 5 Spe
 Ability: Mega Launcher
@@ -13402,8 +13435,19 @@ Modest Nature
 - Smack Down
 - Vise Grip
 
+Heracross
+Level: 32
+IVs: 11 HP / 22 Atk / 9 Def / 3 SpA / 8 SpD / 18 Spe
+EVs: 5 HP / 20 Atk / 5 Def / 5 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Horn Attack
+- Aerial Ace
+- Rock Tomb
+
 Grovyle @ Sitrus Berry
-Level: 31
+Level: 33
 IVs: 9 HP / 22 Atk / 6 Def / 26 SpA / 5 SpD / 27 Spe
 EVs: 40 SpA / 30 Spe / 10 HP / 10 SpD / 10 Atk
 Ability: Overgrow
@@ -13465,7 +13509,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pidgeotto
-Level: 29
+Level: 30
 IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
 EVs: 15 SpA / 10 Spe / 5 Def / 5 HP / 5 SpD
 Ability: Keen Eye
@@ -13475,19 +13519,19 @@ Naive Nature
 - Quick Attack
 - Feather Dance
 
-Whirlipede
-Level: 29
-IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 15 Def / 10 HP / 5 Atk / 5 SpD / 5 Spe
+Scolipede
+Level: 31
+IVs: 17 HP / 20 Atk / 12 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 10 HP / 15 Atk / 5 Def / 5 SpD / 5 Spe
 Ability: Poison Point
-Impish Nature
+Naughty Nature
 - Venoshock
 - Bug Bite
-- Toxic Spikes
-- Iron Defense
+- Rock Tomb
+- Screech
 
 Floatzel
-Level: 29
+Level: 31
 IVs: 8 HP / 20 Atk / 6 Def / 5 SpA / 7 SpD / 19 Spe
 EVs: 15 Atk / 10 Spe / 5 Def / 5 HP / 5 SpD
 Ability: Swift Swim
@@ -13497,8 +13541,19 @@ Adamant Nature
 - Ice Fang
 - Crunch
 
+Heracross
+Level: 32
+IVs: 11 HP / 22 Atk / 9 Def / 3 SpA / 8 SpD / 18 Spe
+EVs: 5 HP / 20 Atk / 5 Def / 5 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Horn Attack
+- Aerial Ace
+- Rock Tomb
+
 Combusken @ Sitrus Berry
-Level: 31
+Level: 33
 IVs: 10 HP / 24 Atk / 7 Def / 27 SpA / 6 SpD / 26 Spe
 EVs: 40 SpA / 30 Atk / 10 Def / 10 SpD / 10 Spe
 Ability: Blaze
@@ -13560,7 +13615,7 @@ Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Pidgeotto
-Level: 29
+Level: 30
 IVs: 9 HP / 12 Atk / 7 Def / 19 SpA / 6 SpD / 20 Spe
 EVs: 15 SpA / 10 Spe / 5 Atk / 5 HP / 5 SpD
 Ability: Keen Eye
@@ -13570,30 +13625,41 @@ Naive Nature
 - Quick Attack
 - Feather Dance
 
-Whirlipede
-Level: 29
-IVs: 17 HP / 12 Atk / 20 Def / 4 SpA / 8 SpD / 6 Spe
-EVs: 15 Def / 10 HP / 5 SpA / 5 SpD / 5 Atk
+Scolipede
+Level: 31
+IVs: 17 HP / 20 Atk / 12 Def / 4 SpA / 8 SpD / 6 Spe
+EVs: 10 HP / 15 Atk / 5 Def / 5 SpD / 5 Spe
 Ability: Poison Point
-Impish Nature
+Naughty Nature
 - Venoshock
 - Bug Bite
-- Toxic Spikes
-- Iron Defense
+- Rock Tomb
+- Screech
 
-Houndour
-Level: 29
+Houndoom
+Level: 31
 IVs: 7 HP / 11 Atk / 5 Def / 20 SpA / 6 SpD / 18 Spe
-EVs: 15 SpA / 10 Spe / 5 Atk / 5 Def / 5 HP
+EVs: 5 HP / 5 Atk / 5 Def / 15 SpA / 10 Spe
 Ability: Flash Fire
 Naive Nature
 - Incinerate
 - Fire Fang
 - Bite
-- Howl
+- Thunder Fang
+
+Heracross
+Level: 32
+IVs: 11 HP / 22 Atk / 9 Def / 3 SpA / 8 SpD / 18 Spe
+EVs: 5 HP / 20 Atk / 5 Def / 5 SpD / 10 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Horn Attack
+- Aerial Ace
+- Rock Tomb
 
 Marshtomp @ Sitrus Berry
-Level: 31
+Level: 33
 IVs: 27 HP / 9 Atk / 12 Def / 26 SpA / 7 SpD / 6 Spe
 EVs: 40 SpA / 30 HP / 10 Def / 10 Spe / 10 Atk
 Ability: Torrent
