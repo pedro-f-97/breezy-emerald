@@ -6753,6 +6753,17 @@ Adamant Nature
 - Poison Jab
 - Dragon Dance
 
+Toxicroak @ Black Sludge
+Level: 57
+Ability: Dry Skin
+Adamant Nature
+IVs: 27 HP / 24 Atk / 11 Def / 6 SpA / 10 SpD / 8 Spe
+EVs: 100 HP / 80 Atk / 40 Spe / 30 SpD / 10 Def
+- Drain Punch
+- Poison Jab
+- Sucker Punch
+- Ice Punch
+
 Mienshao @ Life Orb
 Level: 57
 IVs: 9 HP / 26 Atk / 8 Def / 11 SpA / 10 SpD / 27 Spe
@@ -11021,9 +11032,9 @@ EVs: 90 SpA / 60 Spe / 20 HP / 20 Def / 10 Atk / 10 SpD
 Ability: Inner Focus
 Timid Nature
 - Aura Sphere
-- Metal Claw
-- Bone Rush
-- Force Palm
+- Flash Cannon
+- Dark Pulse
+- Dragon Pulse
 
 
 === TRAINER_LAURA ===
@@ -11039,7 +11050,7 @@ Medicham
 Level: 52
 IVs: 22 HP / 24 Atk / 9 Def / 6 SpA / 10 SpD / 8 Spe
 EVs: 80 Atk / 50 HP / 40 Spe / 20 SpD / 10 Def
-Ability: Telepathy
+Ability: Pure Power
 Adamant Nature
 - High Jump Kick
 - Zen Headbutt
@@ -11056,6 +11067,17 @@ Jolly Nature
 - Aerial Ace
 - Swords Dance
 - Roost
+
+Poliwrath
+Level: 52
+Ability: Water Absorb
+Adamant Nature
+IVs: 22 HP / 24 Atk / 9 Def / 6 SpA / 10 SpD / 8 Spe
+EVs: 80 Atk / 50 HP / 40 Spe / 20 SpD / 10 Def
+- Waterfall
+- Brick Break
+- Bulldoze
+- Body Slam
 
 
 === TRAINER_CYNDY_1 ===
@@ -15029,6 +15051,17 @@ Brave Nature
 - Bullet Punch
 - Body Slam
 
+Hariyama
+Level: 52
+Ability: Guts
+Adamant Nature
+IVs: 24 HP / 22 Atk / 10 Def / 5 SpA / 9 SpD / 7 Spe
+EVs: 80 HP / 60 Atk / 30 Def / 20 SpD / 10 Spe
+- Fake Out
+- Force Palm
+- Knock Off
+- Rock Slide
+
 
 === TRAINER_LILITH ===
 Name: LILITH
@@ -15060,6 +15093,17 @@ Jolly Nature
 - Psycho Cut
 - Night Slash
 - Leaf Blade
+
+Scrafty
+Level: 53
+Ability: Moxie
+Adamant Nature
+IVs: 10 HP / 24 Atk / 7 Def / 9 SpA / 8 SpD / 22 Spe
+EVs: 80 Atk / 60 Spe / 30 HP / 20 SpD / 10 Def
+- High Jump Kick
+- Crunch
+- Poison Jab
+- Scary Face
 
 
 === TRAINER_CRISTIAN ===
@@ -15103,6 +15147,17 @@ Adamant Nature
 - Stone Edge
 - Mach Punch
 - Bulk Up
+
+Hitmontop
+Level: 53
+Ability: Technician
+Jolly Nature
+IVs: 7 HP / 24 Atk / 9 Def / 5 SpA / 10 SpD / 22 Spe
+EVs: 90 Atk / 60 Spe / 20 HP / 20 SpD / 10 Def
+- Triple Kick
+- Quick Attack
+- Sucker Punch
+- Dig
 
 
 === TRAINER_SYLVIA ===
