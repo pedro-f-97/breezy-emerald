@@ -7,11 +7,17 @@ RustboroCity_MapScripts::
 RustboroCity_OnTransition:
 	setflag FLAG_VISITED_RUSTBORO_CITY
 	call Common_EventScript_SetupRivalGfxId
+	call_if_set FLAG_DEFEATED_RIVAL_RUSTBORO, RustboroCity_EventScript_HideRival
 	call RustboroCity_EventScript_TryMoveDayCareMan
 	setvar VAR_0x8008, LOCALID_DAYCARE_MON_0
 	setvar VAR_0x8009, LOCALID_DAYCARE_MON_1
 	call RustboroCity_EventScript_SetUpDaycareMons
 	end
+
+@ Breezy Emerald: the rival does not stay in the city after being defeated.
+RustboroCity_EventScript_HideRival:
+	setflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+	return
 
 @ Breezy Emerald: also called by Route 115, which shows clones of these Pokémon.
 @ VAR_0x8008 and VAR_0x8009 hold their local IDs in the current map.
@@ -886,6 +892,15 @@ RustboroCity_EventScript_BattleMay::
 
 RustboroCity_EventScript_MayBrineyHint::
 	msgbox RustboroCity_Text_MayMrBrineyHint, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_RivalLeaves
+	end
+
+@ Breezy Emerald: the rival leaves during a short fade after the last words.
+RustboroCity_EventScript_RivalLeaves::
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTBORO_RIVAL
+	fadescreen FADE_FROM_BLACK
 	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
 	releaseall
 	end
@@ -957,8 +972,7 @@ RustboroCity_EventScript_BattleBrendan::
 
 RustboroCity_EventScript_BrendanBrineyHint::
 	msgbox RustboroCity_Text_BrendanMrBrineyHint, MSGBOX_DEFAULT
-	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
-	releaseall
+	goto RustboroCity_EventScript_RivalLeaves
 	end
 
 RustboroCity_EventScript_BattleBrendanTreecko::

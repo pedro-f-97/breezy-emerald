@@ -194,7 +194,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - Gym: one corridor, five required trainers (two added); two pairs are
   double battles.
 - The rival waits at the south exit after the Stone Badge: required, no
-  Yes/No question.
+  Yes/No question; the rival leaves after being defeated.
 - Walda's father: any funny phrase makes Walda laugh, and he gives a Rare
   Candy once instead of box wallpapers.
 - Scott's Battle Dome challenge: after the rival, Scott and Tucker block the
