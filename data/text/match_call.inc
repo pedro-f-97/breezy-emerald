@@ -2805,12 +2805,10 @@ MatchCall_Text_Steven3::
 	.string "adventure's significance changes.$"
 
 MatchCall_Text_Steven4::
-	.string "STEVEN: Hello?\n"
-	.string "{PLAYER}{KUN}?\p"
-	.string "I'm involved in a spot of trouble\n"
-	.string "at the SPACE CENTER.\p"
-	.string "I'm sorry, but I can't talk now.\n"
-	.string "Bye!$"
+	.string "STEVEN: {PLAYER}{KUN}!\n"
+	.string "Any sign of the submarine?\p"
+	.string "It was reported on ROUTE 134,\n"
+	.string "east of SLATEPORT CITY.$"
 
 MatchCall_Text_Steven5::
 	.string "STEVEN: Oh!\n"

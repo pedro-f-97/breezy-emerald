@@ -47,6 +47,8 @@ AquaHideout_B2F_EventScript_SubmarineEscape::
 	waitmovement 0
 	msgbox AquaHideout_B2F_Text_ShellyPostBattle, MSGBOX_DEFAULT
 	setflag FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE
+	@ Breezy Emerald: starts the step count for Steven's call about Route 134
+	setvar VAR_STEVEN_AQUA_CALL_STEP_COUNTER, 1
 	release
 	end
 
@@ -150,3 +152,27 @@ AquaHideout_B2F_Text_Grunt8Defeat:
 AquaHideout_B2F_Text_Grunt8PostBattle:
 	.string "I'll have to learn about how I can\n"
 	.string "battle more effectively…$"
+
+@ Breezy Emerald: run from the field once the submarine has had time to arrive
+AquaHideout_B2F_EventScript_StevenPokenavCall::
+	lockall
+	pokenavcall AquaHideout_B2F_Text_StevenPokenavCall
+	waitmessage
+	setvar VAR_STEVEN_AQUA_CALL_STEP_COUNTER, 0
+	releaseall
+	end
+
+AquaHideout_B2F_Text_StevenPokenavCall:
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "STEVEN: {PLAYER}{KUN}!\n"
+	.string "I have news for you.\p"
+	.string "There are reports of TEAM AQUA's\n"
+	.string "submarine passing through ROUTE 134.\p"
+	.string "That's the sea route east of\n"
+	.string "SLATEPORT CITY.\p"
+	.string "I'll be searching for it, too.\n"
+	.string "Go and see what you can find.\p"
+	.string "Be careful!\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"

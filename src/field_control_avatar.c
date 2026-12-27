@@ -929,6 +929,11 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
             ScriptContext_SetupScript(Route119_EventScript_ScottWonAtFortreeGymCall);
             return TRUE;
         }
+        if (ShouldDoStevenAquaCall() == TRUE)
+        {
+            ScriptContext_SetupScript(AquaHideout_B2F_EventScript_StevenPokenavCall);
+            return TRUE;
+        }
         if (ShouldDoScottBattleFrontierCall() == TRUE)
         {
             ScriptContext_SetupScript(LittlerootTown_ProfessorBirchsLab_EventScript_ScottAboardSSTidalCall);

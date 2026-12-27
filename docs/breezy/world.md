@@ -496,7 +496,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   leaves; only then do the visitors appear. Its trainers from base Emerald
   are gone, with their rematches and Match Call entries.
 - **Aqua Hideout**: Shelly, not Matt, guards the submarine and wants revenge for
-  the Deep Petalburg Woods.
+  the Deep Petalburg Woods. A while after the submarine leaves, Steven
+  calls: it was reported on Route 134.
 - **Route 109**: the Seashore House has no battles; its owner gives the six
   Soda Pops at the first visit and then sells them. Some of the beach's
   trainers no longer battle.

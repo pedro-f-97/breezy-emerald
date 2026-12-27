@@ -451,6 +451,27 @@ bool32 ShouldDoScottFortreeCall(void)
     return TRUE;
 }
 
+// Breezy Emerald: Steven calls some outdoor steps after Team Aqua's submarine
+// leaves the Aqua Hideout. The counter is 0 while no call is pending.
+bool32 ShouldDoStevenAquaCall(void)
+{
+    u16 *steps = GetVarPointer(VAR_STEVEN_AQUA_CALL_STEP_COUNTER);
+
+    if (*steps == 0)
+        return FALSE;
+
+    switch (gMapHeader.mapType)
+    {
+    case MAP_TYPE_TOWN:
+    case MAP_TYPE_CITY:
+    case MAP_TYPE_ROUTE:
+    case MAP_TYPE_OCEAN_ROUTE:
+        return ++(*steps) > 100;
+    default:
+        return FALSE;
+    }
+}
+
 bool32 ShouldDoScottBattleFrontierCall(void)
 {
     if (FlagGet(FLAG_SCOTT_CALL_BATTLE_FRONTIER))
