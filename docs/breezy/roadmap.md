@@ -163,6 +163,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Team Magma in New Mauville (Mauville Gym closed until it is beaten) | Implemented – Untested | `world.md` |
 | Route 110 Closed for a Bicycle Race (until Groudon awakens) | Implemented – Untested | `world.md` |
 | Route 110 Rival Battle | Implemented – Untested | `world.md` |
+| Mauville City Rival Battle | Implemented – Untested | `world.md` |
 | Slateport City and Oceanic Museum without Team Aqua and Scott | Implemented – Untested | `world.md` |
 | Steven and the Rival at the Oceanic Museum | Implemented – Untested | `world.md` |
 | Team Aqua Steals the Submarine in Slateport City | Implemented – Untested | `world.md` |

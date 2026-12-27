@@ -424,6 +424,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - After she is beaten the player learns the Red Orb is already at Mt.
   Chimney, and Team Magma leaves. Wattson gives TM Thunderbolt, switches the
   generator off and returns to his Gym.
+- The rival's battle after Wattson (required): the rival, who has just won
+  the Dynamo Badge too, runs up outside the Gym, heals the party and battles.
+  After a loss the player wakes up in Mauville City, where the rival waits by
+  the Pokémon Center; the battle can be refused and taken later.
 
 ## Other Changes
 

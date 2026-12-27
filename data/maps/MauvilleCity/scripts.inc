@@ -1,5 +1,6 @@
 MauvilleCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MauvilleCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, MauvilleCity_OnFrame
 	.byte 0
 
 MauvilleCity_OnTransition:
@@ -9,7 +10,245 @@ MauvilleCity_OnTransition:
 	setflag FLAG_SYS_TV_START
 	clearflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
 	setvar VAR_MAUVILLE_GYM_STATE, 0
+	setflag FLAG_HIDE_MAUVILLE_CITY_RIVAL
+	call_if_set FLAG_DEFEATED_MAUVILLE_GYM, MauvilleCity_EventScript_SetUpRival
 	end
+
+MauvilleCity_OnFrame:
+	map_script_2 VAR_TEMP_1, 1, MauvilleCity_EventScript_RivalOutsideGym
+	map_script_2 VAR_TEMP_1, 2, MauvilleCity_EventScript_RivalOutsidePokemonCenter
+	.2byte 0
+
+@ Breezy Emerald: after Wattson, the rival runs up to the player outside the Gym,
+@ heals the party and battles. After a loss, or if the player comes back to the city
+@ without having met them, they wait by the Pokemon Center.
+@ VAR_MAUVILLE_CITY_STATE: 0 not met, 1 battled but not beaten, 2 the player asked
+@ for more time (the rival no longer stops the player), 3 beaten.
+MauvilleCity_EventScript_SetUpRival::
+	goto_if_eq VAR_MAUVILLE_CITY_STATE, 3, MauvilleCity_EventScript_SetUpRivalEnd
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, MauvilleCity_EventScript_SetRivalGfxMay
+	call_if_eq VAR_RESULT, FEMALE, MauvilleCity_EventScript_SetRivalGfxBrendan
+	getplayerxy VAR_TEMP_2, VAR_TEMP_3
+	goto_if_ne VAR_MAUVILLE_CITY_STATE, 0, MauvilleCity_EventScript_SetUpRivalWaiting
+	goto_if_ne VAR_TEMP_2, 8, MauvilleCity_EventScript_SetUpRivalWaiting
+	goto_if_gt VAR_TEMP_3, 6, MauvilleCity_EventScript_SetUpRivalWaiting
+	setvar VAR_TEMP_1, 1
+	return
+
+MauvilleCity_EventScript_SetUpRivalWaiting::
+	clearflag FLAG_HIDE_MAUVILLE_CITY_RIVAL
+	goto_if_eq VAR_MAUVILLE_CITY_STATE, 2, MauvilleCity_EventScript_SetUpRivalEnd
+	goto_if_ne VAR_TEMP_2, 22, MauvilleCity_EventScript_SetUpRivalEnd
+	goto_if_lt VAR_TEMP_3, 5, MauvilleCity_EventScript_SetUpRivalEnd
+	goto_if_gt VAR_TEMP_3, 6, MauvilleCity_EventScript_SetUpRivalEnd
+	setvar VAR_TEMP_1, 2
+MauvilleCity_EventScript_SetUpRivalEnd::
+	return
+
+MauvilleCity_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+MauvilleCity_EventScript_SetRivalGfxBrendan::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+MauvilleCity_EventScript_RivalOutsideGym::
+	lockall
+	setvar VAR_TEMP_1, 0
+	setobjectxyperm LOCALID_MAUVILLE_RIVAL, 16, 8
+	addobject LOCALID_MAUVILLE_RIVAL
+	call MauvilleCity_EventScript_PlayRivalMusic
+	delay 30
+	applymovement LOCALID_MAUVILLE_RIVAL, MauvilleCity_Movement_RivalRunToPlayer
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	goto MauvilleCity_EventScript_RivalFirstBattle
+	end
+
+MauvilleCity_EventScript_RivalOutsidePokemonCenter::
+	lockall
+	setvar VAR_TEMP_1, 0
+	call MauvilleCity_EventScript_PlayRivalMusic
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	goto MauvilleCity_EventScript_RivalChallenge
+	end
+
+MauvilleCity_EventScript_Rival::
+	lockall
+	faceplayer
+	call MauvilleCity_EventScript_PlayRivalMusic
+	goto MauvilleCity_EventScript_RivalChallenge
+	end
+
+MauvilleCity_EventScript_PlayRivalMusic::
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, MauvilleCity_EventScript_PlayBrendanMusic
+	playbgm MUS_ENCOUNTER_MAY, TRUE
+	return
+
+MauvilleCity_EventScript_PlayBrendanMusic::
+	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	return
+
+MauvilleCity_EventScript_RivalChallenge::
+	goto_if_eq VAR_MAUVILLE_CITY_STATE, 0, MauvilleCity_EventScript_RivalFirstBattle
+	msgbox MauvilleCity_Text_RivalReady, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_EventScript_RivalWaits
+	msgbox MauvilleCity_Text_RivalLetMeHeal, MSGBOX_DEFAULT
+	goto MauvilleCity_EventScript_RivalHealAndBattle
+	end
+
+MauvilleCity_EventScript_RivalWaits::
+	setvar VAR_MAUVILLE_CITY_STATE, 2
+	msgbox MauvilleCity_Text_RivalIllWait, MSGBOX_DEFAULT
+	closemessage
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+MauvilleCity_EventScript_RivalFirstBattle::
+	msgbox MauvilleCity_Text_RivalIntro, MSGBOX_DEFAULT
+	goto MauvilleCity_EventScript_RivalHealAndBattle
+	end
+
+MauvilleCity_EventScript_RivalHealAndBattle::
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	msgbox MauvilleCity_Text_RivalHereICome, MSGBOX_DEFAULT
+	@ A loss always brings the player back to this city
+	setrespawn HEAL_LOCATION_MAUVILLE_CITY
+	setvar VAR_MAUVILLE_CITY_STATE, 1
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, MauvilleCity_EventScript_BrendanBattle
+	goto MauvilleCity_EventScript_MayBattle
+	end
+
+MauvilleCity_EventScript_MayBattle::
+	switch VAR_STARTER_MON
+	case 0, MauvilleCity_EventScript_MayBattleTreecko
+	case 1, MauvilleCity_EventScript_MayBattleTorchic
+	case 2, MauvilleCity_EventScript_MayBattleMudkip
+	end
+
+MauvilleCity_EventScript_MayBattleTreecko::
+	trainerbattle_no_intro TRAINER_MAY_MAUVILLE_TREECKO, MauvilleCity_Text_RivalDefeat
+	goto MauvilleCity_EventScript_RivalLeaves
+	end
+
+MauvilleCity_EventScript_MayBattleTorchic::
+	trainerbattle_no_intro TRAINER_MAY_MAUVILLE_TORCHIC, MauvilleCity_Text_RivalDefeat
+	goto MauvilleCity_EventScript_RivalLeaves
+	end
+
+MauvilleCity_EventScript_MayBattleMudkip::
+	trainerbattle_no_intro TRAINER_MAY_MAUVILLE_MUDKIP, MauvilleCity_Text_RivalDefeat
+	goto MauvilleCity_EventScript_RivalLeaves
+	end
+
+MauvilleCity_EventScript_BrendanBattle::
+	switch VAR_STARTER_MON
+	case 0, MauvilleCity_EventScript_BrendanBattleTreecko
+	case 1, MauvilleCity_EventScript_BrendanBattleTorchic
+	case 2, MauvilleCity_EventScript_BrendanBattleMudkip
+	end
+
+MauvilleCity_EventScript_BrendanBattleTreecko::
+	trainerbattle_no_intro TRAINER_BRENDAN_MAUVILLE_TREECKO, MauvilleCity_Text_RivalDefeat
+	goto MauvilleCity_EventScript_RivalLeaves
+	end
+
+MauvilleCity_EventScript_BrendanBattleTorchic::
+	trainerbattle_no_intro TRAINER_BRENDAN_MAUVILLE_TORCHIC, MauvilleCity_Text_RivalDefeat
+	goto MauvilleCity_EventScript_RivalLeaves
+	end
+
+MauvilleCity_EventScript_BrendanBattleMudkip::
+	trainerbattle_no_intro TRAINER_BRENDAN_MAUVILLE_MUDKIP, MauvilleCity_Text_RivalDefeat
+	goto MauvilleCity_EventScript_RivalLeaves
+	end
+
+MauvilleCity_EventScript_RivalLeaves::
+	msgbox MauvilleCity_Text_RivalFarewell, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_MAUVILLE_CITY_STATE, 3
+	getplayerxy VAR_TEMP_2, VAR_TEMP_3
+	goto_if_eq VAR_TEMP_2, 8, MauvilleCity_EventScript_RivalWalksOff
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MAUVILLE_RIVAL
+	fadescreen FADE_FROM_BLACK
+	goto MauvilleCity_EventScript_RivalGone
+	end
+
+MauvilleCity_EventScript_RivalWalksOff::
+	applymovement LOCALID_MAUVILLE_RIVAL, MauvilleCity_Movement_RivalLeave
+	waitmovement 0
+	removeobject LOCALID_MAUVILLE_RIVAL
+MauvilleCity_EventScript_RivalGone::
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+MauvilleCity_Movement_RivalRunToPlayer:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	step_end
+
+MauvilleCity_Movement_RivalLeave:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+MauvilleCity_Text_RivalIntro:
+	.string "{RIVAL}: {PLAYER}! You beat\n"
+	.string "WATTSON, too?\p"
+	.string "I got my DYNAMO BADGE just\n"
+	.string "before you did.\p"
+	.string "Let's see which of us has grown\n"
+	.string "more since the desert!\p"
+	.string "Here, I'll heal your team first.$"
+
+MauvilleCity_Text_RivalReady:
+	.string "{RIVAL}: {PLAYER}! Are you ready\n"
+	.string "for our battle now?$"
+
+MauvilleCity_Text_RivalLetMeHeal:
+	.string "{RIVAL}: Great! First, I'll heal\n"
+	.string "your team.$"
+
+MauvilleCity_Text_RivalIllWait:
+	.string "{RIVAL}: Okay. I'll be right here\n"
+	.string "when you're ready.$"
+
+MauvilleCity_Text_RivalHereICome:
+	.string "{RIVAL}: There! Now we're both at\n"
+	.string "our best. Here I come!$"
+
+MauvilleCity_Text_RivalDefeat:
+	.string "You're still ahead of me…$"
+
+MauvilleCity_Text_RivalFarewell:
+	.string "{RIVAL}: Next time, I won't lose.\p"
+	.string "Don't fall behind, {PLAYER}!$"
 
 MauvilleCity_EventScript_Boy::
 	goto_if_set FLAG_HIDE_MAUVILLE_CITY_GYM_GUARD, MauvilleCity_EventScript_BoyNormal

@@ -1683,22 +1683,69 @@ Lax Nature
 - Sand Attack
 - Rest
 
-=== TRAINER_SIMON ===
-Name: SIMON
-Class: Tuber M
-Pic: Tuber M
-Gender: Male
-Music: Girl
+=== TRAINER_MAY_MAUVILLE_TREECKO ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Azurill
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot
+Level: 44
+IVs: 10 HP / 10 Atk / 6 Def / 22 SpA / 8 SpD / 23 Spe
+EVs: 20 HP / 10 Atk / 10 Def / 50 SpA / 45 Spe
+Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Roost
 
-Marill
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Scolipede
+Level: 43
+IVs: 13 HP / 22 Atk / 11 Def / 4 SpA / 8 SpD / 14 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Poison Point
+Naughty Nature
+- Venoshock
+- Bug Bite
+- Rock Tomb
+- Screech
+
+Floatzel
+Level: 44
+IVs: 8 HP / 22 Atk / 8 Def / 6 SpA / 9 SpD / 22 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Water Veil
+Jolly Nature
+- Liquidation
+- Aqua Jet
+- Crunch
+- Ice Fang
+
+Heracross
+Level: 44
+IVs: 18 HP / 24 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 20 HP / 65 Atk / 10 Def / 10 SpD / 45 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Pin Missile
+- Aerial Ace
+- Rock Tomb
+
+Blaziken @ Sitrus Berry
+Level: 46
+IVs: 16 HP / 28 Atk / 8 Def / 24 SpA / 8 SpD / 28 Spe
+EVs: 15 HP / 85 Atk / 5 Def / 50 SpA / 5 SpD / 65 Spe
+Ability: Blaze
+Naive Nature
+- Blaze Kick
+- Brick Break
+- Bulk Up
+- Quick Attack
 
 === TRAINER_GRUNT_ABANDONED_SHIP_1 ===
 Name: GRUNT
@@ -8949,18 +8996,69 @@ Quirky Nature
 - Rock Blast
 - Bubble Beam
 
-=== TRAINER_NED ===
-Name: NED
-Class: Fisherman
-Pic: Fisherman
-Gender: Male
-Music: Hiker
+=== TRAINER_MAY_MAUVILLE_TORCHIC ===
+Name: MAY
+Class: Rival
+Pic: May
+Gender: Female
+Music: Female
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Tentacool
-Level: 11
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Pidgeot
+Level: 44
+IVs: 10 HP / 10 Atk / 6 Def / 22 SpA / 8 SpD / 23 Spe
+EVs: 20 HP / 10 Atk / 5 Def / 50 SpA / 45 Spe
+Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Roost
+
+Scolipede
+Level: 43
+IVs: 13 HP / 22 Atk / 11 Def / 4 SpA / 8 SpD / 14 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Poison Point
+Naughty Nature
+- Venoshock
+- Bug Bite
+- Rock Tomb
+- Screech
+
+Houndoom
+Level: 44
+IVs: 8 HP / 7 Atk / 6 Def / 22 SpA / 8 SpD / 22 Spe
+EVs: 20 HP / 10 Def / 60 SpA / 5 SpD / 45 Spe
+Ability: Flash Fire
+Timid Nature
+- Flamethrower
+- Dark Pulse
+- Smog
+- Nasty Plot
+
+Heracross
+Level: 44
+IVs: 18 HP / 24 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 20 HP / 65 Atk / 10 Def / 10 SpD / 45 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Pin Missile
+- Aerial Ace
+- Rock Tomb
+
+Swampert @ Sitrus Berry
+Level: 46
+IVs: 29 HP / 20 Atk / 17 Def / 16 SpA / 8 SpD / 8 Spe
+EVs: 80 HP / 80 Atk / 20 Def / 20 SpA / 15 SpD / 10 Spe
+Ability: Torrent
+Adamant Nature
+- Waterfall
+- Mud Shot
+- Rock Slide
+- Protect
 
 === TRAINER_DALE ===
 Name: DALE
@@ -11276,18 +11374,69 @@ Modest Nature
 - Ice Beam
 - Agility
 
-=== TRAINER_IMANI ===
-Name: IMANI
-Class: Swimmer F
-Pic: Swimmer F
+=== TRAINER_MAY_MAUVILLE_MUDKIP ===
+Name: MAY
+Class: Rival
+Pic: May
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot
+Level: 44
+IVs: 10 HP / 10 Atk / 6 Def / 22 SpA / 8 SpD / 23 Spe
+EVs: 20 HP / 10 Atk / 5 Def / 50 SpA / 45 Spe
+Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Roost
+
+Scolipede
+Level: 43
+IVs: 13 HP / 22 Atk / 11 Def / 4 SpA / 8 SpD / 14 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Poison Point
+Naughty Nature
+- Venoshock
+- Bug Bite
+- Rock Tomb
+- Screech
+
+Clawitzer
+Level: 44
+IVs: 20 HP / 6 Atk / 10 Def / 24 SpA / 8 SpD / 6 Spe
+EVs: 45 HP / 10 Atk / 15 Def / 70 SpA / 10 SpD
+Ability: Mega Launcher
+Modest Nature
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Aqua Jet
+
+Heracross
+Level: 44
+IVs: 18 HP / 24 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 20 HP / 65 Atk / 10 Def / 10 SpD / 45 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Pin Missile
+- Aerial Ace
+- Rock Tomb
+
+Sceptile @ Sitrus Berry
+Level: 46
+IVs: 15 HP / 16 Atk / 8 Def / 28 SpA / 8 SpD / 29 Spe
+EVs: 30 HP / 5 Atk / 5 Def / 90 SpA / 20 SpD / 75 Spe
+Ability: Overgrow
+Naive Nature
+- Giga Drain
+- Dragon Pulse
+- Quick Attack
+- Detect
 
 === TRAINER_KYLA ===
 Name: KYLA
@@ -11318,52 +11467,197 @@ Docile Nature
 - Twister
 - Attract
 
-=== TRAINER_DENISE ===
-Name: DENISE
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+=== TRAINER_BRENDAN_MAUVILLE_TREECKO ===
+Name: BRENDAN
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Wingull
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot
+Level: 44
+IVs: 10 HP / 10 Atk / 6 Def / 22 SpA / 8 SpD / 23 Spe
+EVs: 20 HP / 10 Atk / 10 Def / 50 SpA / 45 Spe
+Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Roost
 
-Goldeen
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Scolipede
+Level: 43
+IVs: 13 HP / 22 Atk / 11 Def / 4 SpA / 8 SpD / 14 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Poison Point
+Naughty Nature
+- Venoshock
+- Bug Bite
+- Rock Tomb
+- Screech
 
-=== TRAINER_BETH ===
-Name: BETH
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+Floatzel
+Level: 44
+IVs: 8 HP / 22 Atk / 8 Def / 6 SpA / 9 SpD / 22 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Water Veil
+Jolly Nature
+- Liquidation
+- Aqua Jet
+- Crunch
+- Ice Fang
+
+Heracross
+Level: 44
+IVs: 18 HP / 24 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 20 HP / 65 Atk / 10 Def / 10 SpD / 45 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Pin Missile
+- Aerial Ace
+- Rock Tomb
+
+Blaziken @ Sitrus Berry
+Level: 46
+IVs: 16 HP / 28 Atk / 8 Def / 24 SpA / 8 SpD / 28 Spe
+EVs: 20 HP / 85 Atk / 5 Def / 50 SpA / 5 SpD / 60 Spe
+Ability: Blaze
+Naive Nature
+- Blaze Kick
+- Brick Break
+- Bulk Up
+- Quick Attack
+
+=== TRAINER_BRENDAN_MAUVILLE_TORCHIC ===
+Name: BRENDAN
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Goldeen
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot
+Level: 44
+IVs: 10 HP / 10 Atk / 6 Def / 22 SpA / 8 SpD / 23 Spe
+EVs: 15 HP / 10 Atk / 10 Def / 50 SpA / 45 Spe
+Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Roost
 
-=== TRAINER_TARA ===
-Name: TARA
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+Scolipede
+Level: 43
+IVs: 13 HP / 22 Atk / 11 Def / 4 SpA / 8 SpD / 14 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Poison Point
+Naughty Nature
+- Venoshock
+- Bug Bite
+- Rock Tomb
+- Screech
+
+Houndoom
+Level: 44
+IVs: 8 HP / 7 Atk / 6 Def / 22 SpA / 8 SpD / 22 Spe
+EVs: 20 HP / 10 Def / 60 SpA / 5 SpD / 45 Spe
+Ability: Flash Fire
+Timid Nature
+- Flamethrower
+- Dark Pulse
+- Smog
+- Nasty Plot
+
+Heracross
+Level: 44
+IVs: 18 HP / 24 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 20 HP / 65 Atk / 10 Def / 10 SpD / 45 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Pin Missile
+- Aerial Ace
+- Rock Tomb
+
+Swampert @ Sitrus Berry
+Level: 46
+IVs: 29 HP / 20 Atk / 17 Def / 16 SpA / 8 SpD / 8 Spe
+EVs: 80 HP / 80 Atk / 15 Def / 20 SpA / 20 SpD / 10 Spe
+Ability: Torrent
+Adamant Nature
+- Waterfall
+- Mud Shot
+- Rock Slide
+- Protect
+
+=== TRAINER_BRENDAN_MAUVILLE_MUDKIP ===
+Name: BRENDAN
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Horsea
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pidgeot
+Level: 44
+IVs: 10 HP / 10 Atk / 6 Def / 22 SpA / 8 SpD / 23 Spe
+EVs: 20 HP / 10 Atk / 10 Def / 50 SpA / 45 Spe
+Ability: Keen Eye
+Naive Nature
+- Air Cutter
+- Twister
+- Quick Attack
+- Roost
 
-Marill
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Scolipede
+Level: 43
+IVs: 13 HP / 22 Atk / 11 Def / 4 SpA / 8 SpD / 14 Spe
+EVs: 20 HP / 60 Atk / 10 Def / 10 SpD / 50 Spe
+Ability: Poison Point
+Naughty Nature
+- Venoshock
+- Bug Bite
+- Rock Tomb
+- Screech
+
+Clawitzer
+Level: 44
+IVs: 20 HP / 6 Atk / 10 Def / 24 SpA / 8 SpD / 6 Spe
+EVs: 45 HP / 10 Atk / 20 Def / 70 SpA / 10 SpD
+Ability: Mega Launcher
+Modest Nature
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Aqua Jet
+
+Heracross
+Level: 44
+IVs: 18 HP / 24 Atk / 10 Def / 4 SpA / 9 SpD / 18 Spe
+EVs: 20 HP / 65 Atk / 10 Def / 10 SpD / 45 Spe
+Ability: Guts
+Adamant Nature
+- Brick Break
+- Pin Missile
+- Aerial Ace
+- Rock Tomb
+
+Sceptile @ Sitrus Berry
+Level: 46
+IVs: 15 HP / 16 Atk / 8 Def / 28 SpA / 8 SpD / 29 Spe
+EVs: 30 HP / 5 Atk / 5 Def / 90 SpA / 20 SpD / 75 Spe
+Ability: Overgrow
+Naive Nature
+- Giga Drain
+- Dragon Pulse
+- Quick Attack
+- Detect
 
 === TRAINER_MISSY ===
 Name: MISSY

@@ -69,7 +69,7 @@
 #define TRAINER_LOLA_4                       62
 #define TRAINER_LOLA_5                       63
 #define TRAINER_RICKY_1                      64
-#define TRAINER_SIMON                        65
+#define TRAINER_MAY_MAUVILLE_TREECKO        65 // Breezy Emerald: reuses the unused TRAINER_SIMON entry
 #define TRAINER_GRUNT_ABANDONED_SHIP_1 66 // Breezy Emerald: former TRAINER_CHARLIE
 #define TRAINER_RICKY_2                      67
 #define TRAINER_RICKY_3                      68
@@ -344,7 +344,7 @@
 #define TRAINER_IVAN                        337
 #define TRAINER_CLAUDE                      338
 #define TRAINER_ELLIOT_1                    339
-#define TRAINER_NED                         340
+#define TRAINER_MAY_MAUVILLE_TORCHIC        340 // Breezy Emerald: reuses the unused TRAINER_NED entry
 #define TRAINER_DALE                        341
 #define TRAINER_NOLAN                       342
 #define TRAINER_BARNY                       343
@@ -446,11 +446,11 @@
 #define TRAINER_MADELINE_4                  439
 #define TRAINER_MADELINE_5                  440
 #define TRAINER_DUNCAN                      441
-#define TRAINER_IMANI                       442
+#define TRAINER_MAY_MAUVILLE_MUDKIP         442 // Breezy Emerald: reuses the unused TRAINER_IMANI entry
 #define TRAINER_KYLA                        443
-#define TRAINER_DENISE                      444
-#define TRAINER_BETH                        445
-#define TRAINER_TARA                        446
+#define TRAINER_BRENDAN_MAUVILLE_TREECKO    444 // Breezy Emerald: reuses the unused TRAINER_DENISE entry
+#define TRAINER_BRENDAN_MAUVILLE_TORCHIC    445 // Breezy Emerald: reuses the unused TRAINER_BETH entry
+#define TRAINER_BRENDAN_MAUVILLE_MUDKIP     446 // Breezy Emerald: reuses the unused TRAINER_TARA entry
 #define TRAINER_MISSY                       447
 #define TRAINER_ALICE                       448
 #define TRAINER_JENNY_1                     449

@@ -107,7 +107,7 @@
 #define FLAG_HIDE_ROUTE_111_DESERT_ROCK_1    0x4B // Breezy Emerald: Rock Smash rock 1 at the Desert's south opening, broken for good (was FLAG_UNUSED_0x04B)
 #define FLAG_HIDE_ROUTE_111_DESERT_ROCK_2    0x4C // Breezy Emerald: Rock Smash rock 2 at the Desert's south opening, broken for good (was FLAG_UNUSED_0x04C)
 #define FLAG_HIDE_ROUTE_111_DESERT_ROCK_3    0x4D // Breezy Emerald: Rock Smash rock 3 at the Desert's south opening, broken for good (was FLAG_UNUSED_0x04D)
-#define FLAG_UNUSED_0x04E    0x4E // Unused Flag
+#define FLAG_HIDE_MAUVILLE_CITY_RIVAL    0x4E // Breezy Emerald: the rival after the Mauville Gym (was FLAG_UNUSED_0x04E)
 #define FLAG_HIDE_ABANDONED_SHIP_TEAM_AQUA    0x4F // Breezy Emerald: Team Aqua in the Abandoned Ship until Matt is beaten and escapes with the Blue Orb (was FLAG_UNUSED_0x04F)
 
 // Scripts
