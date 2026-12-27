@@ -1567,6 +1567,7 @@ static u8 InitObjectEventStateFromTemplate(const struct ObjectEventTemplate *tem
     s16 y2 = 0;
     s16 x3 = 0;
     s16 y3 = 0;
+    u8 movementType = template->movementType; // Breezy Emerald: a clone keeps the movement type a script gave it
 
     if (template->kind == OBJ_KIND_CLONE)
     {
@@ -1613,7 +1614,7 @@ static u8 InitObjectEventStateFromTemplate(const struct ObjectEventTemplate *tem
         else if (template->trainerRange_berryTreeId)
             objectEvent->shiny = VarGet(template->trainerRange_berryTreeId) >> 5;
     }
-    objectEvent->movementType = template->movementType;
+    objectEvent->movementType = movementType;
     objectEvent->localId = template->localId;
     objectEvent->mapNum = mapNum;
     objectEvent->mapGroup = mapGroup;
@@ -1630,7 +1631,7 @@ static u8 InitObjectEventStateFromTemplate(const struct ObjectEventTemplate *tem
     objectEvent->trainerType = template->trainerType;
     objectEvent->mapNum = mapNum;
     objectEvent->trainerRange_berryTreeId = template->trainerRange_berryTreeId;
-    objectEvent->previousMovementDirection = gInitialMovementTypeFacingDirections[template->movementType];
+    objectEvent->previousMovementDirection = gInitialMovementTypeFacingDirections[movementType];
     SetObjectEventDirection(objectEvent, objectEvent->previousMovementDirection);
     if (sMovementTypeHasRange[objectEvent->movementType])
     {

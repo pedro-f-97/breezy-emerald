@@ -4,6 +4,8 @@ Route115_MapScripts::
 
 @ Breezy Emerald: the Pokémon in the Rustboro City Day Care yard are visible from here
 Route115_OnTransition:
+	setvar VAR_0x8008, LOCALID_ROUTE115_DAYCARE_MON_0
+	setvar VAR_0x8009, LOCALID_ROUTE115_DAYCARE_MON_1
 	call RustboroCity_EventScript_SetUpDaycareMons
 	end
 

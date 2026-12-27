@@ -8,10 +8,13 @@ RustboroCity_OnTransition:
 	setflag FLAG_VISITED_RUSTBORO_CITY
 	call Common_EventScript_SetupRivalGfxId
 	call RustboroCity_EventScript_TryMoveDayCareMan
+	setvar VAR_0x8008, LOCALID_DAYCARE_MON_0
+	setvar VAR_0x8009, LOCALID_DAYCARE_MON_1
 	call RustboroCity_EventScript_SetUpDaycareMons
 	end
 
-@ Breezy Emerald: also called by Route 115, which shows clones of these Pokémon
+@ Breezy Emerald: also called by Route 115, which shows clones of these Pokémon.
+@ VAR_0x8008 and VAR_0x8009 hold their local IDs in the current map.
 RustboroCity_EventScript_SetUpDaycareMons::
 	@ set flags for OW daycare mons (VAR_OBJ_GFX_ID_0 is the rival's)
 	setflag FLAG_TEMP_1
@@ -35,18 +38,18 @@ RustboroCity_EventScript_ShowDaycareMon0:
 	return
 
 RustboroCity_EventScript_DaycareMonIncompatible: @ mons never face each other
-	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_FACE_DOWN_UP_AND_LEFT
-	setobjectmovementtype LOCALID_DAYCARE_MON_1, MOVEMENT_TYPE_FACE_DOWN_UP_AND_RIGHT
+	setobjectmovementtype VAR_0x8008, MOVEMENT_TYPE_FACE_DOWN_UP_AND_LEFT
+	setobjectmovementtype VAR_0x8009, MOVEMENT_TYPE_FACE_DOWN_UP_AND_RIGHT
 	return
 
 RustboroCity_EventScript_DaycareMonMedCompatibility: @ down and towards each other
-	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT
-	setobjectmovementtype LOCALID_DAYCARE_MON_1, MOVEMENT_TYPE_FACE_DOWN_AND_LEFT
+	setobjectmovementtype VAR_0x8008, MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT
+	setobjectmovementtype VAR_0x8009, MOVEMENT_TYPE_FACE_DOWN_AND_LEFT
 	return
 
 RustboroCity_EventScript_DaycareMonMaxCompatibility: @ facing; walk in place
-	setobjectmovementtype LOCALID_DAYCARE_MON_0, MOVEMENT_TYPE_WALK_IN_PLACE_RIGHT
-	setobjectmovementtype LOCALID_DAYCARE_MON_1, MOVEMENT_TYPE_WALK_IN_PLACE_LEFT
+	setobjectmovementtype VAR_0x8008, MOVEMENT_TYPE_WALK_IN_PLACE_RIGHT
+	setobjectmovementtype VAR_0x8009, MOVEMENT_TYPE_WALK_IN_PLACE_LEFT
 	return
 
 @ Breezy Emerald: the Day Care moved here from Route 117. The Day Care Man
