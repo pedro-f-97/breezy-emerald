@@ -430,7 +430,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City.
   Brawly's badge line names Rock Climb. The town has a Poké Mart with the
   common stock and no special items. To the south, Route 135 leads west into
-  the centre of the island (still being built); its soil grows two Passho
+  the centre of the island (still being built), with its own name and region
+  map cell west of the town (no Fly point); its soil grows two Passho
   Berry trees and an Occa Berry tree, planted from the start of a new game.
   Outside the house beside them, a Hiker gives HM05 Rock Climb; inside, an old
   woman gives two random Berries once a day, only those that halve a
