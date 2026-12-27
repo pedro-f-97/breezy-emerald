@@ -463,6 +463,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
   the rod first if the player has none. The Super Rod fisherman moved from
   Mossdeep City to Dewford Town.
+- **Routes 132, 133 and 134**: the sea currents were removed, so the way
+  between Slateport City and Pacifidlog Town can be surfed in both directions.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:
