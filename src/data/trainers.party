@@ -1931,6 +1931,16 @@ Bold Nature
 - Play Nice
 - Baby-Doll Eyes
 
+Chansey @ Sitrus Berry
+Level: 19
+IVs: 12 HP / 2 Atk / 8 Def / 9 SpA / 15 SpD / 5 Spe
+Ability: Natural Cure
+Bold Nature
+- Life Dew
+- Sing
+- Disarming Voice
+- Echoed Voice
+
 === TRAINER_BERKE ===
 Name: BERKE
 Class: Cooltrainer
@@ -1959,6 +1969,26 @@ Adamant Nature
 - Stomp
 - Hypnosis
 - Astonish
+
+Farfetch'd @ Leek
+Level: 20
+IVs: 8 HP / 15 Atk / 6 Def / 2 SpA / 5 SpD / 13 Spe
+Ability: Defiant
+Adamant Nature
+- Aerial Ace
+- Cut
+- Fury Cutter
+- Leer
+
+Raticate
+Level: 20
+IVs: 9 HP / 16 Atk / 5 Def / 3 SpA / 6 SpD / 14 Spe
+Ability: Guts
+Adamant Nature
+- Swords Dance
+- Focus Energy
+- Take Down
+- Assurance
 
 === TRAINER_BRAXTON ===
 Name: BRAXTON
@@ -2360,6 +2390,16 @@ Calm Nature
 - Rollout
 - Defense Curl
 
+Bibarel
+Level: 19
+IVs: 14 HP / 9 Atk / 15 Def / 3 SpA / 8 SpD / 4 Spe
+Ability: Simple
+Impish Nature
+- Defense Curl
+- Rollout
+- Headbutt
+- Aqua Jet
+
 === TRAINER_JODY ===
 Name: JODY
 Class: Cooltrainer
@@ -2388,6 +2428,16 @@ Adamant Nature
 - Double Kick
 - Quick Attack
 - Flail
+
+Kangaskhan
+Level: 19
+IVs: 10 HP / 15 Atk / 7 Def / 3 SpA / 8 SpD / 12 Spe
+Ability: Scrappy
+Adamant Nature
+- Fake Out
+- Stomp
+- Bite
+- Growl
 
 === TRAINER_WENDY ===
 Name: WENDY
