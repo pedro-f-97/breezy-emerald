@@ -149,7 +149,6 @@ DewfordTown_Gym_EventScript_BrawlyDefeated::
 	msgbox DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_DEWFORD_GYM
 	setflag FLAG_BADGE02_GET
-	clearflag FLAG_HIDE_DEWFORD_TOWN_SCOTT
 	@ Breezy Emerald: the Petalburg Gym no longer counts badges (it opens when Norman returns)
 	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers

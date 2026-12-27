@@ -57,49 +57,6 @@ DewfordTown_EventScript_Woman::
 	msgbox DewfordTown_Text_TinyIslandCommunity, MSGBOX_NPC
 	end
 
-@ Breezy Emerald: Scott appears outside the Gym after Brawly is defeated and gives HM05 Rock Climb.
-@ This encounter does not add to VAR_SCOTT_STATE, so the Battle Point reward at Scott's House is unchanged.
-DewfordTown_EventScript_Scott::
-	lock
-	faceplayer
-	msgbox DewfordTown_Text_ScottKeepWinning, MSGBOX_DEFAULT
-	giveitem ITEM_HM_ROCK_CLIMB
-	goto_if_eq VAR_RESULT, FALSE, DewfordTown_EventScript_ScottBagFull
-	msgbox DewfordTown_Text_ScottExplainRockClimb, MSGBOX_DEFAULT
-	closemessage
-	call_if_eq VAR_FACING, DIR_WEST, DewfordTown_EventScript_ScottExitWest
-	call_if_ne VAR_FACING, DIR_WEST, DewfordTown_EventScript_ScottExitEast
-	removeobject LOCALID_DEWFORD_SCOTT
-	setflag FLAG_HIDE_DEWFORD_TOWN_SCOTT
-	release
-	end
-
-DewfordTown_EventScript_ScottBagFull::
-	msgbox DewfordTown_Text_ScottBagFull, MSGBOX_DEFAULT
-	release
-	end
-
-DewfordTown_EventScript_ScottExitWest::
-	applymovement LOCALID_DEWFORD_SCOTT, DewfordTown_Movement_ScottExitWest
-	waitmovement 0
-	return
-
-DewfordTown_EventScript_ScottExitEast::
-	applymovement LOCALID_DEWFORD_SCOTT, DewfordTown_Movement_ScottExitEast
-	waitmovement 0
-	return
-
-DewfordTown_Movement_ScottExitWest:
-	walk_left
-	walk_left
-	walk_left
-	step_end
-
-DewfordTown_Movement_ScottExitEast:
-	walk_right
-	walk_right
-	step_end
-
 DewfordTown_EventScript_TownSign::
 	msgbox DewfordTown_Text_TownSign, MSGBOX_SIGN
 	end
@@ -746,26 +703,3 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "Yeah, absolutely right!\p"
 	.string "“{STR_VAR_1}” is the\n"
 	.string "definition of “in” right now.$"
-
-DewfordTown_Text_ScottKeepWinning:
-	.string "SCOTT: Hey there, {PLAYER}{KUN}!\p"
-	.string "I caught the end of your match\n"
-	.string "with BRAWLY. That was something!\p"
-	.string "First TUCKER, then SPENSER and\n"
-	.string "GRETA, and still you keep winning.\p"
-	.string "Here, I've been saving this for you!$"
-
-DewfordTown_Text_ScottExplainRockClimb:
-	.string "That HM lets a POKéMON scale\n"
-	.string "rugged, rocky walls.\p"
-	.string "Now that you've beaten BRAWLY, you\n"
-	.string "can use it outside of battle, too.\p"
-	.string "There are cliffs all over HOENN that\n"
-	.string "most TRAINERS never get to climb.\p"
-	.string "I'll be watching to see how far you\n"
-	.string "go. Take care!$"
-
-DewfordTown_Text_ScottBagFull:
-	.string "SCOTT: Oh, your BAG is full…\n"
-	.string "I'll wait here, so come back when\l"
-	.string "you've made some room.$"

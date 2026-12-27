@@ -120,7 +120,7 @@ a new one. Details live in the other documents; history lives in git.
 - Generation IV TM list plus every later TM move (TM01–TM300); TMs are
   reusable. Tutors in the Rustboro, Mauville, Dewford and Sootopolis Pokémon
   Centers teach most of them, in four groups of rising price.
-- Rock Climb is HM05, given by Scott in Dewford Town; Flash is TM70.
+- Rock Climb is HM05, given by a Hiker on Route 135; Flash is TM70.
 - Wanda's boyfriend gives a Muscle Band instead of HM04 Strength.
 - One Fishing Rod, upgraded with the Good Bait and Super Bait.
 - One Bike with Mach and Acro modes, switched with L.
