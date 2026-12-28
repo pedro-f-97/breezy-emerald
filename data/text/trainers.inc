@@ -4239,8 +4239,10 @@ MirageIsland_Text_SierraDefeat:
 	.string "You're strong, and you fight fair.$"
 
 MirageIsland_Text_SierraPostBattle:
-	.string "The WYNAUT here aren't used to\n"
+	.string "The POKéMON here aren't used to\n"
 	.string "people.\p"
+	.string "The WYNAUT, the little HAPPINY…\n"
+	.string "and, if you're lucky, a GOOMY.\p"
 	.string "Climb up, but tread gently.\p"
 	.string "And the berry tree at the top?\n"
 	.string "It's very rare. Don't waste it!$"
