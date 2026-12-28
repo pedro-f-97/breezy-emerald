@@ -9444,6 +9444,17 @@
       "border_filepath": "data/layouts/DesertOasis/border.bin",
       "blockdata_filepath": "data/layouts/DesertOasis/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE108",
+      "name": "Underwater_Route108_Layout",
+      "width": 60,
+      "height": 25,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/Underwater_Route108/border.bin",
+      "blockdata_filepath": "data/layouts/Underwater_Route108/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

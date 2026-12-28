@@ -497,6 +497,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   calls: it was reported on Route 134.
 - **Route 105**: a permanent Dive spot leads to a seaweed cavern under the
   route, with the Helix Fossil. It no longer leads to the Marine Cave.
+- **Route 108**: a long rift in the west of the route can be dived into; its
+  seaweed holds Jellicent besides the underwater species, with a Water Stone
+  at one end and a Star Piece at the other.
 - **After the Hall of Fame**: there is no abnormal weather, so the Marine
   and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six

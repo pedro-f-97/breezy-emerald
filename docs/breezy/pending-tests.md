@@ -190,3 +190,4 @@ The tables are checked against the world viewer, not in-game route by route. In-
 - [ ] **Steven's call** — about 100 outdoor steps after the submarine leaves (not inside the hideout or other buildings), Steven calls once, the text fits the boxes and control returns; his Match Call entry then mentions Route 134.
 - [ ] **Route 105 underwater cavern** — Dive works on every tile of the dark patch and surfacing only from the light spot; the seaweed gives the underwater species; the Helix Fossil is picked up once and Devon 2F revives it into Omanyte Lv. 20.
 - [ ] **No abnormal weather** — after the Hall of Fame the Weather Institute scientist only has the usual line and no route gets the event.
+- [ ] **Route 108 underwater rift** — Dive works on every tile of the dark water and surfacing only from the light spot; both items are picked up once; the seaweed gives Jellicent and the other underwater species; the region map and Pokédex area name Route 108.
