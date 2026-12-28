@@ -8,7 +8,51 @@ SlateportCity_OnTransition:
 	call SlateportCity_EventScript_EnterSlateport
 	setflag FLAG_HIDE_SLATEPORT_CITY_SUBMARINE
 	call_if_eq VAR_ROUTE110_RIVAL_STATE, 2, SlateportCity_EventScript_ReadySubmarineScene
+	call SlateportCity_EventScript_TryHideWally
 	end
+
+@ Breezy Emerald: Wally waits where the submarine was, to hand over HM08 Dive,
+@ from Steven's call after the Aqua Hideout until the player has it.
+@ FLAG_TEMP_5 hides him otherwise.
+SlateportCity_EventScript_TryHideWally:
+	goto_if_unset FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, SlateportCity_EventScript_HideWally
+	goto_if_ne VAR_STEVEN_AQUA_CALL_STEP_COUNTER, 0, SlateportCity_EventScript_HideWally
+	checkitem ITEM_HM_DIVE
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_EventScript_HideWally
+	return
+
+SlateportCity_EventScript_HideWally:
+	setflag FLAG_TEMP_5
+	return
+
+SlateportCity_EventScript_Wally::
+	lock
+	faceplayer
+	msgbox SlateportCity_Text_WallyGiveDive, MSGBOX_DEFAULT
+	giveitem ITEM_HM_DIVE
+	msgbox SlateportCity_Text_WallyAfterDive, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_SLATEPORT_WALLY
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+SlateportCity_Text_WallyGiveDive:
+	.string "WALLY: {PLAYER}! Over here!\p"
+	.string "This is where that submarine was,\n"
+	.string "isn't it?\p"
+	.string "STEVEN asked me to give you this.\n"
+	.string "He said you'd need it.$"
+
+SlateportCity_Text_WallyAfterDive:
+	.string "WALLY: With DIVE, you can search\n"
+	.string "the bottom of the sea.\p"
+	.string "You'll need the KNUCKLE BADGE to\n"
+	.string "use it outside of battle.\p"
+	.string "I want to help, too. My POKéMON\n"
+	.string "and I will look around on our own.\p"
+	.string "See you soon, {PLAYER}!$"
 
 @ Breezy Emerald: on leaving the Museum after Steven's talk (state 2), a late
 @ Team Aqua Grunt runs up from the beach to the Harbor. Steven and the rival come back, the three

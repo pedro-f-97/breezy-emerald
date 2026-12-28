@@ -26,7 +26,8 @@ hand.
 | HM | Base Emerald | Breezy Emerald | Source | Badge for field use |
 |---|---|---|---|---|
 | HM04 | Strength | Strength | Wally, Lavaridge Town, after Flannery | Heat Badge |
-| HM05 | Flash | Rock Climb | Hiker outside the house on Route 135 | Knuckle Badge |
+| HM05 | Flash | Rock Climb | Steven, at his house in Mossdeep City | Mind Badge |
+| HM08 | Dive | Dive | Wally, Slateport City, after the Aqua Hideout | Knuckle Badge |
 
 Flash is now TM70 and works in the field without a badge. The other HMs are
 unchanged.

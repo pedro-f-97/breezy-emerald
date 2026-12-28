@@ -457,7 +457,8 @@ bool32 ShouldDoStevenAquaCall(void)
 {
     u16 *steps = GetVarPointer(VAR_STEVEN_AQUA_CALL_STEP_COUNTER);
 
-    if (*steps == 0)
+    // Not while in Slateport City: Wally appears there when the map is loaded
+    if (*steps == 0 || gMapHeader.regionMapSectionId == MAPSEC_SLATEPORT_CITY)
         return FALSE;
 
     switch (gMapHeader.mapType)

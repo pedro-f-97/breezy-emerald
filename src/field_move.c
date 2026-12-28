@@ -108,7 +108,7 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .unlockType = BADGE_UNLOCK,
         .moveID = MOVE_DIVE,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
-        .arg = FLAG_TO_BADGE(FLAG_BADGE07_GET),
+        .arg = FLAG_TO_BADGE(FLAG_BADGE02_GET), // Breezy Emerald: HM08, unlocked by the Dewford Gym badge.
     },
 
     [FIELD_MOVE_WATERFALL] =
@@ -176,8 +176,8 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_RockClimb,
 #if OW_ROCK_CLIMB_FIELD_MOVE
-        .unlockType = BADGE_UNLOCK, // Breezy Emerald: HM05, unlocked by the Dewford Gym badge.
-        .arg = FLAG_TO_BADGE(FLAG_BADGE02_GET),
+        .unlockType = BADGE_UNLOCK, // Breezy Emerald: HM05, unlocked by the Mossdeep Gym badge.
+        .arg = FLAG_TO_BADGE(FLAG_BADGE07_GET),
 #else
         .unlockType = CANT_UNLOCK,
         .hideIfLocked = TRUE,

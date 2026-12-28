@@ -436,14 +436,16 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 ## Other Changes
 
 - **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City.
-  Brawly's badge line names Rock Climb. The town has a Poké Mart with the
+  The Knuckle Badge unlocks Dive outside battle. The town has a Poké Mart with the
   common stock and no special items. To the south, Route 135 leads west into
   the centre of the island (still being built), with its own name and region
   map cell west of the town (no Fly point); its soil grows two Passho
   Berry trees and an Occa Berry tree, planted from the start of a new game.
-  Outside the house beside them, a Hiker gives HM05 Rock Climb; inside, an old
+  Outside the house beside them, a Hiker talks about the Berries; inside, an old
   woman gives two random Berries once a day, only those that halve a
   super-effective hit (Occa to Babiri, and Roseli).
+- **Mossdeep City**: Steven gives HM05 Rock Climb instead of Dive, usable with
+  the Mind Badge.
 - **Verdanturf Town**: has no Battle Tent.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: There is no Game Corner and no Coin Case; the gray house
@@ -494,7 +496,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   are gone, with their rematches and Match Call entries.
 - **Aqua Hideout**: Shelly, not Matt, guards the submarine and wants revenge for
   the Deep Petalburg Woods. A while after the submarine leaves, Steven
-  calls: it was reported on Route 134.
+  calls: it was reported on Route 134, and Wally waits
+  by the Slateport City harbor to give the player HM08 Dive.
 - **Route 105**: a permanent Dive spot leads to a seaweed cavern under the
   route, with the Helix Fossil. It no longer leads to the Marine Cave.
 - **Route 108**: a long rift in the west of the route can be dived into; its

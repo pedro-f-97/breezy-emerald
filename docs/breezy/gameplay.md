@@ -35,7 +35,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `I_FISHING_MINIGAME` (fishing.h) | `GEN_2` | No fishing reaction minigame |
 | `I_FISHING_CUSTOM_BITE_ODDS` (fishing.h) | `TRUE` | Bite chances 50 / 75 / 100% by rod level (new) |
 | `OW_SHOW_ITEM_DESCRIPTIONS` (overworld.h) | `OW_ITEM_DESCRIPTIONS_FIRST_TIME` | Item icon, and description the first time |
-| `OW_ROCK_CLIMB_FIELD_MOVE` (overworld.h) | `TRUE` | Rock Climb field move, Knuckle Badge (`src/field_move.c`) |
+| `OW_ROCK_CLIMB_FIELD_MOVE` (overworld.h) | `TRUE` | Rock Climb field move, Mind Badge (`src/field_move.c`) |
 | `OW_SECRET_POWER_FIELD_MOVE` (overworld.h) | `FALSE` | No Secret Bases |
 | `OW_FOLLOWERS_ENABLED` (overworld.h) | `TRUE` | Following Pokémon |
 | `OW_MON_WANDER_WALK` (overworld.h) | `FALSE` | Wandering Pokémon objects stand still between steps |

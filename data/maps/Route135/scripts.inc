@@ -21,18 +21,8 @@ Route135_EventScript_Duncan::
 	msgbox Route135_Text_DuncanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-@ Gives HM05 Rock Climb once; checks the Bag, as an HM cannot be lost
 Route135_EventScript_Hiker::
-	lock
-	faceplayer
-	checkitem ITEM_HM_ROCK_CLIMB
-	goto_if_eq VAR_RESULT, TRUE, Route135_EventScript_HikerExplainRockClimb
-	msgbox Route135_Text_HikerTakeThis, MSGBOX_DEFAULT
-	giveitem ITEM_HM_ROCK_CLIMB
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-Route135_EventScript_HikerExplainRockClimb::
-	msgbox Route135_Text_HikerExplainRockClimb, MSGBOX_DEFAULT
-	release
+	msgbox Route135_Text_Hiker, MSGBOX_NPC
 	end
 
 Route135_Text_SolanaIntro:
@@ -80,17 +70,9 @@ Route135_Text_DuncanPostBattle:
 	.string "Keep training. A true dragon tamer\n"
 	.string "never stops growing.$"
 
-Route135_Text_HikerTakeThis:
-	.string "See the rocks behind this house?\n"
-	.string "I climb them every morning before\l"
-	.string "breakfast!\p"
-	.string "You look like you've got sturdy legs.\n"
-	.string "Here, this will take you higher than\l"
-	.string "any trail!$"
-
-Route135_Text_HikerExplainRockClimb:
-	.string "That HM is ROCK CLIMB. It lets\n"
-	.string "a POKéMON scale rugged, rocky walls.\p"
-	.string "You'll need the KNUCKLE BADGE from\n"
-	.string "DEWFORD's GYM to use it outside of\l"
-	.string "battle.$"
+Route135_Text_Hiker:
+	.string "The old lady in this house grows\n"
+	.string "some unusual BERRIES.\p"
+	.string "A POKéMON holding one takes less\n"
+	.string "damage from a super-effective hit.\p"
+	.string "Go say hello. She's generous!$"

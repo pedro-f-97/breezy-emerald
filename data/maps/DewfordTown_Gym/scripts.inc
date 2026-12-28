@@ -403,7 +403,7 @@ DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
 	.string "POKéMON, even those you get in trades,\l"
 	.string "obey without question.\p"
 	.string "And, you'll be able to use the HM move\n"
-	.string "ROCK CLIMB outside of battle.\p"
+	.string "DIVE outside of battle.\p"
 	.string "If you'd like, use this TECHNICAL\n"
 	.string "MACHINE, too.$"
 
