@@ -1053,14 +1053,12 @@ PetalburgCity_Gym_Text_GymGuideAdvice:
 	.string "bound {PLAYER}?\p"
 	.string "The doors in this GYM open when you\n"
 	.string "beat the awaiting TRAINERS.\p"
-	.string "Whoops! The doors in this room are\n"
+	.string "Whoops! The door in this room is\n"
 	.string "already open, so don't attack me!\p"
 	.string "To reach the GYM LEADER, you'll\n"
 	.string "have to beat every TRAINER here.\p"
-	.string "And watch out! Not every door\n"
-	.string "leads where you want to go.\p"
-	.string "If you end up back where you\n"
-	.string "started, just try the other one!$"
+	.string "And each one has a style of their\n"
+	.string "own, so stay on your toes!$"
 
 PetalburgCity_Gym_Text_GymGuidePostVictory:
 	.string "{PLAYER}! Whoa! You've overcome even\n"
