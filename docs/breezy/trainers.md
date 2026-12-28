@@ -216,6 +216,7 @@ In story order:
 | Routes 107 and 108 | Six battles with two to four Pokémon each, half as many as in base Emerald; the rematches of Tony and Cory keep their old levels | 53–55 |
 | Abandoned Ship | Five Team Aqua Grunts with one to three Pokémon each, two of them side by side, then Matt with five and Drizzle on his Pelipper | 53–54, 55–57 |
 | Aqua Hideout | Eight Team Aqua Grunts with one to three Pokémon each, two pairs of them side by side, then Shelly with five | 54–55, 56–58 |
+| Routes 132 to 134 | Thirteen route trainers with three to six Pokémon each, about half as many as in base Emerald; Cooltrainer Darcy, on Route 132, is the hardest, with six | 55–59 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
 | Mauville City | The rival, required, after Wattson, five Pokémon | 43–46 |

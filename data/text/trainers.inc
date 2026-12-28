@@ -4369,17 +4369,6 @@ Route132_Text_GilbertPostBattle:
 	.string "TRAINERS travel the fields and\n"
 	.string "mountains, so they must be fit, too.$"
 
-Route132_Text_DanaIntro:
-	.string "I try not to swim where the currents\n"
-	.string "are too strong.$"
-
-Route132_Text_DanaDefeat:
-	.string "Oh, please, no!$"
-
-Route132_Text_DanaPostBattle:
-	.string "If I get swept away, I'll lose all my\n"
-	.string "sense of place…$"
-
 Route132_Text_RonaldIntro:
 	.string "Win or lose, you'll never know until\n"
 	.string "you try!$"
@@ -4407,44 +4396,6 @@ Route132_Text_KiyoPostBattle:
 	.string "You must contemplate POKéMON 24 hours\n"
 	.string "a day, don't you?$"
 
-Route132_Text_MakaylaIntro:
-	.string "I'm always with my husband,\n"
-	.string "but I can win even without him.$"
-
-Route132_Text_MakaylaDefeat:
-	.string "Oh, I guess I wasn't good enough.$"
-
-Route132_Text_MakaylaPostBattle:
-	.string "That young man over there looks just\n"
-	.string "like my husband when he was young.\p"
-	.string "He's making me blush!$"
-
-Route132_Text_JonathanIntro:
-	.string "Someone's been watching me intently.\n"
-	.string "Was it you?$"
-
-Route132_Text_JonathanDefeat:
-	.string "Wow!\n"
-	.string "That's pretty strong, all right!$"
-
-Route132_Text_JonathanPostBattle:
-	.string "I can't shake this feeling that\n"
-	.string "someone's watching me.\p"
-	.string "I can't concentrate!$"
-
-Route132_Text_PaxtonIntro:
-	.string "Now where could my wife have gone?\n"
-	.string "I'm always with her.\l"
-	.string "I wonder if I can win on my own.$"
-
-Route132_Text_PaxtonDefeat:
-	.string "Ah, I see that I couldn't manage\n"
-	.string "to win on my own after all.$"
-
-Route132_Text_PaxtonPostBattle:
-	.string "My wife must be looking for me.\n"
-	.string "I'd best go find her right away.$"
-
 Route132_Text_DarcyIntro:
 	.string "I liked training here by myself.\n"
 	.string "It's awful that all these people came!$"
@@ -4456,32 +4407,6 @@ Route132_Text_DarcyDefeat:
 Route132_Text_DarcyPostBattle:
 	.string "I suppose I can partner up with that\n"
 	.string "old man and challenge that other team.$"
-
-Route133_Text_FranklinIntro:
-	.string "Did the currents carry you here, too?\n"
-	.string "This must have been fated.\l"
-	.string "Let's battle!$"
-
-Route133_Text_FranklinDefeat:
-	.string "Strong!\n"
-	.string "Too much so!$"
-
-Route133_Text_FranklinPostBattle:
-	.string "It's just my luck that a tough TRAINER\n"
-	.string "like you would drift here…\l"
-	.string "I must be cursed…$"
-
-Route133_Text_DebraIntro:
-	.string "I've led a life of woe and misery…\n"
-	.string "I've been cast away, and this is where\l"
-	.string "I've drifted…$"
-
-Route133_Text_DebraDefeat:
-	.string "Another loss…$"
-
-Route133_Text_DebraPostBattle:
-	.string "A life adrift…\n"
-	.string "I don't want it anymore!$"
 
 Route133_Text_LindaIntro:
 	.string "Welcome!\n"
@@ -4531,17 +4456,6 @@ Route133_Text_MolliePostBattle:
 	.string "Keep at this, youngster. So you can\n"
 	.string "become like my husband and me.$"
 
-Route133_Text_ConorIntro:
-	.string "Young people are too happy to go with\n"
-	.string "the flow. They're without direction.$"
-
-Route133_Text_ConorDefeat:
-	.string "You have a firm sense of purpose.$"
-
-Route133_Text_ConorPostBattle:
-	.string "Don't let others lead you astray.\n"
-	.string "Don't lose direction as you grow older.$"
-
 Route134_Text_JackIntro:
 	.string "Even those POKéMON that can swim are\n"
 	.string "carried along by the rapid currents.$"
@@ -4553,17 +4467,6 @@ Route134_Text_JackPostBattle:
 	.string "I think POKéMON enjoy the fast-running\n"
 	.string "currents around these parts.$"
 
-Route134_Text_LaurelIntro:
-	.string "My LUVDISC are looking for a fun\n"
-	.string "match. Will you join us?$"
-
-Route134_Text_LaurelDefeat:
-	.string "Oopsie!$"
-
-Route134_Text_LaurelPostBattle:
-	.string "There's a collector who's after\n"
-	.string "the SCALES of LUVDISC.$"
-
 Route134_Text_AlexIntro:
 	.string "Okeydokey! That's enough rest, gang!\n"
 	.string "It's time for a match!$"
@@ -4574,18 +4477,6 @@ Route134_Text_AlexDefeat:
 Route134_Text_AlexPostBattle:
 	.string "My BIRD POKéMON get tired quickly after\n"
 	.string "a long flight…$"
-
-Route134_Text_HitoshiIntro:
-	.string "You're a POKéMON TRAINER.\n"
-	.string "No need for words. We battle now.$"
-
-Route134_Text_HitoshiDefeat:
-	.string "… … … … … …\n"
-	.string "… … … … … …$"
-
-Route134_Text_HitoshiPostBattle:
-	.string "It was I who challenged you, and yet\n"
-	.string "I lost. I am deeply shamed…$"
 
 Route134_Text_AaronIntro:
 	.string "The savage tide in this area serves to\n"
@@ -4600,20 +4491,6 @@ Route134_Text_AaronPostBattle:
 	.string "If you'd like, you should go, too.\n"
 	.string "It will definitely toughen you up!$"
 
-Route134_Text_KelvinIntro:
-	.string "O-our boat!\n"
-	.string "The tide carried it away!$"
-
-Route134_Text_KelvinDefeat:
-	.string "Awawawawah!\n"
-	.string "Please, stop! Please!$"
-
-Route134_Text_KelvinPostBattle:
-	.string "If we can't SURF, how are we supposed\n"
-	.string "to get home?\p"
-	.string "Actually, I know a fainted POKéMON\n"
-	.string "can still SURF, but it feels wrong.$"
-
 Route134_Text_MarleyIntro:
 	.string "Can your POKéMON dodge our\n"
 	.string "lightning-quick attacks?$"
@@ -4625,20 +4502,6 @@ Route134_Text_MarleyDefeat:
 Route134_Text_MarleyPostBattle:
 	.string "I haven't lost my passion for speed.\n"
 	.string "I will try harder.$"
-
-Route134_Text_ReynaIntro:
-	.string "My POKéMON can't be taken down\n"
-	.string "easily!$"
-
-Route134_Text_ReynaDefeat:
-	.string "You're kidding!\n"
-	.string "Explain how I lost!$"
-
-Route134_Text_ReynaPostBattle:
-	.string "Haha!\n"
-	.string "You won, all right!\p"
-	.string "I'll work my way back up by taking on\n"
-	.string "TRAINERS I happen to meet!$"
 
 Route134_Text_HudsonIntro:
 	.string "Listen, have you seen another SAILOR\n"

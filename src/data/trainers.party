@@ -2324,13 +2324,45 @@ Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Graveler
-Level: 33
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Cloyster @ White Herb
+Level: 56
+Ability: Skill Link
+Jolly Nature
+IVs: 10 HP / 22 Atk / 6 Def / 4 SpA / 9 SpD / 22 Spe
+- Shell Smash
+- Icicle Spear
+- Rock Blast
+- Ice Shard
 
-Ludicolo
-Level: 33
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ludicolo @ Miracle Seed
+Level: 56
+Ability: Swift Swim
+Modest Nature
+IVs: 19 HP / 11 Atk / 10 Def / 20 SpA / 11 SpD / 9 Spe
+- Giga Drain
+- Surf
+- Ice Beam
+- Fake Out
+
+Golem @ Sitrus Berry
+Level: 57
+Ability: Sturdy
+Adamant Nature
+IVs: 22 HP / 19 Atk / 11 Def / 10 SpA / 10 SpD / 7 Spe
+- Stone Edge
+- Earthquake
+- Heavy Slam
+- Stealth Rock
+
+Weavile @ Focus Sash
+Level: 57
+Ability: Pressure
+Jolly Nature
+IVs: 5 HP / 22 Atk / 10 Def / 9 SpA / 4 SpD / 20 Spe
+- Triple Axel
+- Knock Off
+- Ice Shard
+- Swords Dance
 
 === TRAINER_MARY ===
 Name: MARY
@@ -3498,13 +3530,45 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Whiscash
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whiscash @ Rindo Berry
+Level: 56
+Ability: Anticipation
+Adamant Nature
+IVs: 21 HP / 22 Atk / 6 Def / 11 SpA / 5 SpD / 7 Spe
+- Earthquake
+- Liquidation
+- Zen Headbutt
+- Stone Edge
 
-Meditite
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Slowking @ Leftovers
+Level: 57
+Ability: Regenerator
+Modest Nature
+IVs: 20 HP / 10 Atk / 9 Def / 20 SpA / 9 SpD / 4 Spe
+- Psychic
+- Surf
+- Flamethrower
+- Slack Off
+
+Medicham @ Expert Belt
+Level: 57
+Ability: Pure Power
+Jolly Nature
+IVs: 11 HP / 20 Atk / 5 Def / 6 SpA / 6 SpD / 21 Spe
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Fire Punch
+
+Gardevoir @ Sitrus Berry
+Level: 57
+Ability: Trace
+Timid Nature
+IVs: 4 HP / 7 Atk / 11 Def / 21 SpA / 8 SpD / 20 Spe
+- Moonblast
+- Psychic
+- Thunderbolt
+- Calm Mind
 
 === TRAINER_GARRET ===
 Name: GARRET
@@ -4293,9 +4357,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sharpedo
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lumineon @ Oran Berry
+Level: 56
+Ability: Storm Drain
+Jolly Nature
+IVs: 16 HP / 5 Atk / 5 Def / 19 SpA / 9 SpD / 4 Spe
+- U-turn
+- Water Pulse
+- Bounce
+- Aqua Ring
+
+Mantine @ Wacan Berry
+Level: 56
+Ability: Water Absorb
+Sassy Nature
+IVs: 5 HP / 16 Atk / 5 Def / 6 SpA / 8 SpD / 14 Spe
+- Hydro Pump
+- Air Slash
+- Roost
+- Wide Guard
+
+Kingdra @ Dragon Fang
+Level: 57
+Ability: Sniper
+Docile Nature
+IVs: 16 HP / 7 Atk / 6 Def / 18 SpA / 6 SpD / 9 Spe
+- Dragon Pulse
+- Hydro Pump
+- Focus Energy
+- Agility
 
 === TRAINER_FRANKLIN ===
 Name: FRANKLIN
@@ -4332,9 +4422,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Gyarados
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sharpedo @ Black Glasses
+Level: 55
+Ability: Rough Skin
+Hardy Nature
+IVs: 19 HP / 16 Atk / 4 Def / 9 SpA / 4 SpD / 6 Spe
+- Crunch
+- Liquidation
+- Ice Fang
+- Aqua Jet
+
+Tentacruel @ Poison Barb
+Level: 55
+Ability: Liquid Ooze
+Docile Nature
+IVs: 7 HP / 5 Atk / 9 Def / 7 SpA / 15 SpD / 15 Spe
+- Surf
+- Sludge Wave
+- Hex
+- Screech
+
+Kingler @ Sitrus Berry
+Level: 56
+Ability: Shell Armor
+Impish Nature
+IVs: 8 HP / 9 Atk / 19 Def / 3 SpA / 5 SpD / 19 Spe
+- Crabhammer
+- Stomp
+- Metal Claw
+- Protect
 
 === TRAINER_ELDON ===
 Name: ELDON
@@ -4499,9 +4615,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Hariyama
-Level: 34
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Primeape @ Black Belt
+Level: 56
+Ability: Defiant
+Hasty Nature
+IVs: 16 HP / 6 Atk / 7 Def / 8 SpA / 7 SpD / 15 Spe
+- Close Combat
+- Rage Fist
+- Stomping Tantrum
+- Screech
+
+Hariyama @ Sitrus Berry
+Level: 56
+Ability: Thick Fat
+Brave Nature
+IVs: 15 HP / 6 Atk / 9 Def / 8 SpA / 9 SpD / 14 Spe
+- Fake Out
+- Close Combat
+- Heavy Slam
+- Knock Off
+
+Mienshao @ Chople Berry
+Level: 57
+Ability: Reckless
+Naive Nature
+IVs: 19 HP / 7 Atk / 6 Def / 5 SpA / 9 SpD / 18 Spe
+- Drain Punch
+- U-turn
+- Fake Out
+- Bounce
 
 === TRAINER_KOICHI ===
 Name: KOICHI
@@ -9422,29 +9564,55 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Magikarp
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Seaking @ Mystic Water
+Level: 55
+Ability: Lightning Rod
+Impish Nature
+IVs: 6 HP / 7 Atk / 16 Def / 8 SpA / 19 SpD / 5 Spe
+- Waterfall
+- Megahorn
+- Agility
+- Aqua Ring
 
-Gyarados
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Octillery @ Oran Berry
+Level: 55
+Ability: Sniper
+Quiet Nature
+IVs: 4 HP / 19 Atk / 5 Def / 17 SpA / 4 SpD / 5 Spe
+- Octazooka
+- Gunk Shot
+- Rock Blast
+- Ice Beam
 
-Gyarados
-Level: 23
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt @ Black Glasses
+Level: 56
+Ability: Adaptability
+Naughty Nature
+IVs: 7 HP / 7 Atk / 4 Def / 19 SpA / 8 SpD / 14 Spe
+- Crabhammer
+- Knock Off
+- Crunch
+- Swords Dance
 
-Gyarados
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn @ Magnet
+Level: 56
+Ability: Volt Absorb
+Quirky Nature
+IVs: 16 HP / 14 Atk / 4 Def / 8 SpA / 6 SpD / 7 Spe
+- Discharge
+- Hydro Pump
+- Thunder Wave
+- Confuse Ray
 
-Gyarados
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Gyarados
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados @ Sitrus Berry
+Level: 57
+Ability: Moxie
+Rash Nature
+IVs: 16 HP / 7 Atk / 9 Def / 19 SpA / 7 SpD / 8 Spe
+- Waterfall
+- Crunch
+- Ice Fang
+- Dragon Dance
 
 === TRAINER_JACOB ===
 Name: JACOB
@@ -10299,13 +10467,55 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Bagon
-Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Dragon Breath
-- Headbutt
-- Focus Energy
-- Ember
+Altaria @ Leftovers
+Level: 56
+Ability: Natural Cure
+Calm Nature
+IVs: 4 HP / 4 Atk / 4 Def / 21 SpA / 21 SpD / 4 Spe
+- Moonblast
+- Dragon Pulse
+- Roost
+- Cotton Guard
+
+Flygon @ Yache Berry
+Level: 56
+Ability: Levitate
+Jolly Nature
+IVs: 7 HP / 22 Atk / 9 Def / 6 SpA / 8 SpD / 21 Spe
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Dragon Dance
+
+Dragalge @ Black Sludge
+Level: 57
+Ability: Adaptability
+Modest Nature
+IVs: 22 HP / 11 Atk / 6 Def / 20 SpA / 5 SpD / 5 Spe
+- Sludge Bomb
+- Dragon Pulse
+- Focus Blast
+- Thunderbolt
+
+Haxorus @ Lum Berry
+Level: 57
+Ability: Mold Breaker
+Jolly Nature
+IVs: 7 HP / 22 Atk / 11 Def / 6 SpA / 9 SpD / 20 Spe
+- Outrage
+- Earthquake
+- Poison Jab
+- Dragon Dance
+
+Salamence @ Expert Belt
+Level: 58
+Ability: Moxie
+Adamant Nature
+IVs: 20 HP / 19 Atk / 6 Def / 11 SpA / 9 SpD / 8 Spe
+- Dragon Claw
+- Earthquake
+- Dual Wingbeat
+- Dragon Dance
 
 === TRAINER_PERRY ===
 Name: PERRY
@@ -10655,13 +10865,35 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Natu
-Level: 33
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Xatu @ Twisted Spoon
+Level: 55
+Ability: Synchronize
+Quirky Nature
+IVs: 8 HP / 4 Atk / 14 Def / 9 SpA / 14 SpD / 6 Spe
+- Psychic
+- Air Slash
+- Confuse Ray
+- Wish
 
-Swellow
-Level: 33
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Swellow @ Sharp Beak
+Level: 56
+Ability: Guts
+Naughty Nature
+IVs: 3 HP / 5 Atk / 3 Def / 18 SpA / 15 SpD / 4 Spe
+- Brave Bird
+- Aerial Ace
+- Quick Attack
+- Endeavor
+
+Skarmory @ Oran Berry
+Level: 56
+Ability: Sturdy
+Serious Nature
+IVs: 8 HP / 16 Atk / 4 Def / 7 SpA / 18 SpD / 4 Spe
+- Drill Peck
+- Steel Wing
+- Spikes
+- Metal Sound
 
 === TRAINER_BECK ===
 Name: BECK
@@ -10672,9 +10904,35 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tropius
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swanna @ Sharp Beak
+Level: 56
+Ability: Hydration
+Naive Nature
+IVs: 15 HP / 19 Atk / 8 Def / 5 SpA / 3 SpD / 3 Spe
+- Hurricane
+- Water Pulse
+- Roost
+- Rain Dance
+
+Tropius @ Sitrus Berry
+Level: 56
+Ability: Harvest
+Lax Nature
+IVs: 3 HP / 4 Atk / 8 Def / 17 SpA / 14 SpD / 7 Spe
+- Leaf Storm
+- Air Slash
+- Synthesis
+- Body Slam
+
+Honchkrow @ Black Glasses
+Level: 57
+Ability: Moxie
+Lonely Nature
+IVs: 15 HP / 15 Atk / 4 Def / 9 SpA / 5 SpD / 4 Spe
+- Sucker Punch
+- Night Slash
+- Foul Play
+- Wing Attack
 
 === TRAINER_YASU ===
 Name: YASU
@@ -11971,13 +12229,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Horsea
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dewgong @ Never Melt Ice
+Level: 55
+Ability: Thick Fat
+Gentle Nature
+IVs: 17 HP / 8 Atk / 16 Def / 6 SpA / 7 SpD / 5 Spe
+- Ice Beam
+- Brine
+- Aqua Jet
+- Encore
 
-Seadra
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golduck @ Mystic Water
+Level: 55
+Ability: Cloud Nine
+Hasty Nature
+IVs: 6 HP / 19 Atk / 9 Def / 3 SpA / 6 SpD / 17 Spe
+- Hydro Pump
+- Zen Headbutt
+- Water Pulse
+- Disable
+
+Alomomola @ Sitrus Berry
+Level: 56
+Ability: Regenerator
+Careful Nature
+IVs: 16 HP / 17 Atk / 4 Def / 5 SpA / 3 SpD / 4 Spe
+- Wish
+- Protect
+- Brine
+- Aqua Jet
 
 === TRAINER_TUCKER_RUSTBORO_1 ===
 Name: TUCKER
@@ -13128,13 +13408,45 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Manectric
-Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Roar
-- Thunder Wave
+Manectric @ Life Orb
+Level: 56
+Ability: Lightning Rod
+Timid Nature
+IVs: 8 HP / 7 Atk / 6 Def / 21 SpA / 7 SpD / 20 Spe
 - Thunderbolt
+- Flamethrower
+- Thunder Wave
+- Protect
+
+Starmie @ Wise Glasses
+Level: 56
+Ability: Natural Cure
+Timid Nature
+IVs: 9 HP / 5 Atk / 8 Def / 19 SpA / 5 SpD / 19 Spe
+- Surf
+- Psychic
+- Thunderbolt
+- Recover
+
+Absol @ Scope Lens
+Level: 57
+Ability: Super Luck
+Jolly Nature
+IVs: 4 HP / 19 Atk / 11 Def / 9 SpA / 7 SpD / 19 Spe
+- Night Slash
+- Psycho Cut
+- Sucker Punch
+- Swords Dance
+
+Arcanine @ Sitrus Berry
+Level: 57
+Ability: Intimidate
+Adamant Nature
+IVs: 19 HP / 21 Atk / 11 Def / 6 SpA / 6 SpD / 8 Spe
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Close Combat
 
 === TRAINER_REYNA ===
 Name: REYNA
@@ -13162,9 +13474,45 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wailmer
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp @ Black Belt
+Level: 55
+Ability: Guts
+Brave Nature
+IVs: 15 HP / 4 Atk / 7 Def / 19 SpA / 9 SpD / 8 Spe
+- Dynamic Punch
+- Knock Off
+- Strength
+- Bulk Up
+
+Pelipper @ Wacan Berry
+Level: 55
+Ability: Drizzle
+Relaxed Nature
+IVs: 4 HP / 18 Atk / 5 Def / 4 SpA / 7 SpD / 16 Spe
+- Hurricane
+- Water Pulse
+- Roost
+- Protect
+
+Clawitzer @ Mystic Water
+Level: 56
+Ability: Mega Launcher
+Mild Nature
+IVs: 15 HP / 7 Atk / 5 Def / 18 SpA / 5 SpD / 5 Spe
+- Water Pulse
+- Dark Pulse
+- Dragon Pulse
+- Aura Sphere
+
+Wailord @ Sitrus Berry
+Level: 57
+Ability: Water Veil
+Bashful Nature
+IVs: 18 HP / 4 Atk / 9 Def / 8 SpA / 3 SpD / 14 Spe
+- Water Spout
+- Heavy Slam
+- Body Slam
+- Amnesia
 
 === TRAINER_CONOR ===
 Name: CONOR
@@ -19613,13 +19961,65 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Pelipper
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Togekiss @ Leftovers
+Level: 57
+Ability: Serene Grace
+Timid Nature
+IVs: 4 HP / 7 Atk / 10 Def / 22 SpA / 5 SpD / 20 Spe
+- Air Slash
+- Dazzling Gleam
+- Aura Sphere
+- Roost
 
-Camerupt
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Breloom @ Focus Sash
+Level: 57
+Ability: Technician
+Jolly Nature
+IVs: 4 HP / 19 Atk / 5 Def / 8 SpA / 9 SpD / 21 Spe
+- Spore
+- Bullet Seed
+- Mach Punch
+- Rock Slide
+
+Gengar @ Life Orb
+Level: 58
+Ability: Cursed Body
+Timid Nature
+IVs: 8 HP / 7 Atk / 6 Def / 19 SpA / 6 SpD / 22 Spe
+- Shadow Ball
+- Sludge Bomb
+- Thunderbolt
+- Focus Blast
+
+Milotic @ Sitrus Berry
+Level: 58
+Ability: Competitive
+Bold Nature
+IVs: 7 HP / 5 Atk / 22 Def / 22 SpA / 4 SpD / 11 Spe
+- Surf
+- Ice Beam
+- Dragon Pulse
+- Recover
+
+Metagross @ Shuca Berry
+Level: 58
+Ability: Clear Body
+Adamant Nature
+IVs: 21 HP / 20 Atk / 11 Def / 10 SpA / 4 SpD / 6 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+Garchomp @ Lum Berry
+Level: 59
+Ability: Rough Skin
+Jolly Nature
+IVs: 4 HP / 22 Atk / 6 Def / 11 SpA / 5 SpD / 21 Spe
+- Outrage
+- Earthquake
+- Stone Edge
+- Swords Dance
 
 === TRAINER_MAXIE_MOSSDEEP ===
 Name: MAXIE
