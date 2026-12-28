@@ -175,7 +175,7 @@
 #define TRAINER_SANTIAGO                    168
 #define TRAINER_GILBERT                     169
 #define TRAINER_FRANKLIN                    170
-#define TRAINER_KEVIN                       171
+#define TRAINER_HOWARD                      171
 #define TRAINER_JACK                        172
 #define TRAINER_ELDON                       173
 #define TRAINER_CHAD                        174
@@ -389,7 +389,7 @@
 #define TRAINER_ISAIAH_5                    382
 #define TRAINER_ISOBEL                      383
 #define TRAINER_DONNY                       384
-#define TRAINER_TALIA                       385
+#define TRAINER_MORWEN                      385
 #define TRAINER_KATELYN_1                   386
 #define TRAINER_ALLISON                     387
 #define TRAINER_KATELYN_2                   388
@@ -460,7 +460,7 @@
 #define TRAINER_NIKKI                       453
 #define TRAINER_BRENDA                      454
 #define TRAINER_KATIE                       455
-#define TRAINER_SUSIE                       456
+#define TRAINER_AMBROSE                     456
 #define TRAINER_KARA                        457
 #define TRAINER_DANA                        458
 #define TRAINER_SIENNA                      459

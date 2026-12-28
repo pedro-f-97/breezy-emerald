@@ -4323,13 +4323,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel @ Poison Barb
+Level: 55
+Ability: Liquid Ooze
+Quirky Nature
+IVs: 9 HP / 5 Atk / 17 Def / 8 SpA / 16 SpD / 6 Spe
+- Surf
+- Sludge Wave
+- Screech
+- Acid Armor
 
-Tentacruel
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mantine
+Level: 55
+Ability: Water Absorb
+Bashful Nature
+IVs: 15 HP / 4 Atk / 7 Def / 10 SpA / 18 SpD / 2 Spe
+- Water Pulse
+- Air Slash
+- Bounce
+- Aqua Ring
+
+Sharpedo @ Sitrus Berry
+Level: 56
+Ability: Rough Skin
+Modest Nature
+IVs: 6 HP / 18 Atk / 3 Def / 9 SpA / 5 SpD / 15 Spe
+- Liquidation
+- Crunch
+- Ice Fang
+- Poison Fang
 
 === TRAINER_SANTIAGO ===
 Name: SANTIAGO
@@ -4400,18 +4422,54 @@ Sealeo
 Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_KEVIN ===
-Name: KEVIN
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_HOWARD ===
+Name: HOWARD
+Class: Ruin Maniac
+Pic: Ruin Maniac
 Gender: Male
-Music: Swimmer
+Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Spheal
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Relicanth @ Hard Stone
+Level: 55
+Ability: Rock Head
+Quirky Nature
+IVs: 18 HP / 14 Atk / 9 Def / 5 SpA / 7 SpD / 6 Spe
+- Head Smash
+- Aqua Tail
+- Ancient Power
+- Yawn
+
+Claydol @ Sitrus Berry
+Level: 56
+Ability: Levitate
+Adamant Nature
+IVs: 10 HP / 8 Atk / 19 Def / 15 SpA / 4 SpD / 11 Spe
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Cosmic Power
+
+Bronzong
+Level: 56
+Ability: Levitate
+Serious Nature
+IVs: 15 HP / 6 Atk / 17 Def / 9 SpA / 11 SpD / 1 Spe
+- Gyro Ball
+- Extrasensory
+- Hypnosis
+- Future Sight
+
+Golurk @ Soft Sand
+Level: 57
+Ability: Iron Fist
+Hasty Nature
+IVs: 11 HP / 19 Atk / 7 Def / 2 SpA / 14 SpD / 8 Spe
+- High Horsepower
+- Shadow Punch
+- Mega Punch
+- Heavy Slam
 
 === TRAINER_JACK ===
 Name: JACK
@@ -10270,18 +10328,54 @@ Staryu
 Level: 34
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 
-=== TRAINER_TALIA ===
-Name: TALIA
-Class: Triathlete
-Pic: Swimming Triathlete F
+=== TRAINER_MORWEN ===
+Name: MORWEN
+Class: Hex Maniac
+Pic: Hex Maniac
 Gender: Female
-Music: Swimmer
+Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Drifblim
+Level: 55
+Ability: Aftermath
+Hardy Nature
+IVs: 19 HP / 7 Atk / 5 Def / 14 SpA / 9 SpD / 4 Spe
+- Shadow Ball
+- Strength Sap
+- Tailwind
+- Destiny Bond
+
+Jellicent
+Level: 56
+Ability: Cursed Body
+Naughty Nature
+IVs: 6 HP / 10 Atk / 8 Def / 18 SpA / 16 SpD / 3 Spe
+- Hydro Pump
+- Shadow Ball
+- Recover
+- Brine
+
+Mismagius @ Spell Tag
+Level: 56
+Ability: Levitate
+Docile Nature
+IVs: 9 HP / 4 Atk / 11 Def / 16 SpA / 5 SpD / 18 Spe
+- Mystical Fire
+- Magical Leaf
+- Power Gem
+- Phantom Force
+
+Dusknoir @ Sitrus Berry
+Level: 57
+Ability: Pressure
+Modest Nature
+IVs: 14 HP / 17 Atk / 10 Def / 6 SpA / 8 SpD / 2 Spe
+- Shadow Punch
+- Ice Punch
+- Shadow Sneak
+- Will-O-Wisp
 
 === TRAINER_KATELYN_1 ===
 Name: KATELYN
@@ -12151,18 +12245,64 @@ Spheal
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_SUSIE ===
-Name: SUSIE
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+=== TRAINER_AMBROSE ===
+Name: AMBROSE
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Luvdisc
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Altaria @ Leftovers
+Level: 56
+Ability: Natural Cure
+Calm Nature
+IVs: 20 HP / 6 Atk / 11 Def / 19 SpA / 21 SpD / 8 Spe
+- Moonblast
+- Dragon Pulse
+- Flamethrower
+- Roost
+
+Kingdra @ Scope Lens
+Level: 57
+Ability: Sniper
+Modest Nature
+IVs: 9 HP / 5 Atk / 10 Def / 22 SpA / 11 SpD / 19 Spe
+- Hydro Pump
+- Dragon Pulse
+- Ice Beam
+- Flash Cannon
+
+Noivern @ Life Orb
+Level: 57
+Ability: Infiltrator
+Timid Nature
+IVs: 8 HP / 3 Atk / 7 Def / 20 SpA / 9 SpD / 22 Spe
+- Hurricane
+- Dragon Pulse
+- Flamethrower
+- U-turn
+
+Flygon @ Yache Berry
+Level: 57
+Ability: Levitate
+Jolly Nature
+IVs: 10 HP / 21 Atk / 8 Def / 4 SpA / 11 SpD / 20 Spe
+- Earthquake
+- Dragon Claw
+- Stone Edge
+- U-turn
+
+Salamence @ Lum Berry
+Level: 59
+Ability: Moxie
+Jolly Nature
+IVs: 11 HP / 22 Atk / 10 Def / 7 SpA / 9 SpD / 21 Spe
+- Dragon Dance
+- Outrage
+- Earthquake
+- Dual Wingbeat
 
 === TRAINER_KARA ===
 Name: KARA
@@ -12174,8 +12314,34 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Seaking
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 55
+Ability: Water Veil
+Rash Nature
+IVs: 16 HP / 15 Atk / 8 Def / 3 SpA / 10 SpD / 7 Spe
+- Waterfall
+- Megahorn
+- Soak
+- Aqua Ring
+
+Lumineon
+Level: 55
+Ability: Storm Drain
+Serious Nature
+IVs: 4 HP / 9 Atk / 15 Def / 11 SpA / 6 SpD / 17 Spe
+- U-turn
+- Water Pulse
+- Bounce
+- Safeguard
+
+Starmie @ Lum Berry
+Level: 56
+Ability: Natural Cure
+Gentle Nature
+IVs: 8 HP / 2 Atk / 10 Def / 17 SpA / 7 SpD / 14 Spe
+- Surf
+- Psychic
+- Power Gem
+- Recover
 
 === TRAINER_DANA ===
 Name: DANA
@@ -18505,13 +18671,45 @@ Music: Swimmer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Azumarill
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azumarill @ Sitrus Berry
+Level: 55
+Ability: Thick Fat
+Docile Nature
+IVs: 17 HP / 6 Atk / 9 Def / 4 SpA / 15 SpD / 3 Spe
+- Play Rough
+- Aqua Tail
+- Superpower
+- Aqua Ring
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper
+Level: 55
+Ability: Keen Eye
+Hardy Nature
+IVs: 5 HP / 8 Atk / 16 Def / 10 SpA / 7 SpD / 14 Spe
+- Water Pulse
+- Air Slash
+- Tailwind
+- Protect
+
+Lanturn
+Level: 55
+Ability: Volt Absorb
+Adamant Nature
+IVs: 18 HP / 3 Atk / 6 Def / 15 SpA / 9 SpD / 5 Spe
+- Hydro Pump
+- Spark
+- Confuse Ray
+- Thunder Wave
+
+Floatzel @ Mystic Water
+Level: 56
+Ability: Water Veil
+Lax Nature
+IVs: 7 HP / 16 Atk / 4 Def / 11 SpA / 8 SpD / 17 Spe
+- Aqua Tail
+- Crunch
+- Ice Fang
+- Aqua Jet
 
 === TRAINER_LILA_AND_ROY_1 ===
 Name: LILA & ROY

@@ -10,19 +10,9 @@ Route131_EventScript_CheckSetAbnormalWeather::
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	return
 
-Route131_EventScript_Richard::
-	trainerbattle_single TRAINER_RICHARD, Route131_Text_RichardIntro, Route131_Text_RichardDefeat
-	msgbox Route131_Text_RichardPostBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route131_EventScript_Herman::
 	trainerbattle_single TRAINER_HERMAN, Route131_Text_HermanIntro, Route131_Text_HermanDefeat
 	msgbox Route131_Text_HermanPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route131_EventScript_Susie::
-	trainerbattle_single TRAINER_SUSIE, Route131_Text_SusieIntro, Route131_Text_SusieDefeat
-	msgbox Route131_Text_SusiePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route131_EventScript_Kara::
@@ -40,13 +30,17 @@ Route131_EventScript_Ian::
 	msgbox Route131_Text_IanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route131_EventScript_Talia::
-	trainerbattle_single TRAINER_TALIA, Route131_Text_TaliaIntro, Route131_Text_TaliaDefeat
-	msgbox Route131_Text_TaliaPostBattle, MSGBOX_AUTOCLOSE
+Route131_EventScript_Morwen::
+	trainerbattle_single TRAINER_MORWEN, Route131_Text_MorwenIntro, Route131_Text_MorwenDefeat
+	msgbox Route131_Text_MorwenPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route131_EventScript_Kevin::
-	trainerbattle_single TRAINER_KEVIN, Route131_Text_KevinIntro, Route131_Text_KevinDefeat
-	msgbox Route131_Text_KevinPostBattle, MSGBOX_AUTOCLOSE
+Route131_EventScript_Howard::
+	trainerbattle_single TRAINER_HOWARD, Route131_Text_HowardIntro, Route131_Text_HowardDefeat
+	msgbox Route131_Text_HowardPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route131_EventScript_Ambrose::
+	trainerbattle_single TRAINER_AMBROSE, Route131_Text_AmbroseIntro, Route131_Text_AmbroseDefeat
+	msgbox Route131_Text_AmbrosePostBattle, MSGBOX_AUTOCLOSE
+	end

@@ -4240,21 +4240,59 @@ Route130_Text_SantiagoPostBattle:
 	.string "Swimming and battling like this…\n"
 	.string "I'm one happy guy…$"
 
-Route131_Text_RichardIntro:
-	.string "The sea is teeming with POKéMON.\n"
-	.string "It's not easy swimming, I tell you.$"
+Route131_Text_MorwenIntro:
+	.string "Shh… Can you hear them?\p"
+	.string "The ones who sank near that tower\n"
+	.string "are still whispering.$"
 
-Route131_Text_RichardDefeat:
-	.string "POKéMON raised by TRAINERS are\n"
-	.string "seriously tough…$"
+Route131_Text_MorwenDefeat:
+	.string "Now they're laughing at me…$"
 
-Route131_Text_RichardPostBattle:
-	.string "Gasp… Gasp…\n"
-	.string "I'm wiped out…\p"
-	.string "The going's easy. It's the leaving\n"
-	.string "that's the hard part.\p"
-	.string "Will I have any energy left to make\n"
-	.string "the return trip?$"
+Route131_Text_MorwenPostBattle:
+	.string "Ghosts love old places.\n"
+	.string "They remember what people forget.$"
+
+Route131_Text_HowardIntro:
+	.string "These sandbanks hide stones cut by\n"
+	.string "human hands!\p"
+	.string "Don't step on my research!$"
+
+Route131_Text_HowardDefeat:
+	.string "My findings!\n"
+	.string "All scattered!$"
+
+Route131_Text_HowardPostBattle:
+	.string "The carvings show a long green\n"
+	.string "shape in the sky.\p"
+	.string "A snake? A dragon?\n"
+	.string "I must know!$"
+
+Route131_Text_AmbroseIntro:
+	.string "Do you see that tower, child?\n"
+	.string "The SKY PILLAR.\p"
+	.string "My grandmother told me its legend.\p"
+	.string "Long ago, land and sea fought until\n"
+	.string "the world nearly broke.\p"
+	.string "Then a dragon came down from the\n"
+	.string "sky, and they fell silent.\p"
+	.string "The people built that tower to be\n"
+	.string "closer to it, so it would hear them\l"
+	.string "if they ever needed it again.\p"
+	.string "I have trained dragons all my life\n"
+	.string "in its shadow.\p"
+	.string "Show me you are worthy of the story!$"
+
+Route131_Text_AmbroseDefeat:
+	.string "Ah…\n"
+	.string "The sky favors you.$"
+
+Route131_Text_AmbrosePostBattle:
+	.string "They say the dragon still sleeps at\n"
+	.string "the very top.\p"
+	.string "It only wakes when the world truly\n"
+	.string "needs it.\p"
+	.string "Pray that you never have to climb\n"
+	.string "up there.$"
 
 Route131_Text_HermanIntro:
 	.string "The sea… The sea… The sea…\n"
@@ -4268,20 +4306,6 @@ Route131_Text_HermanPostBattle:
 	.string "Bored I am by the sea, but swim I must.\p"
 	.string "I'm a born swimmer!\n"
 	.string "That's what I am.$"
-
-Route131_Text_SusieIntro:
-	.string "Hi, sweetie, wait!\n"
-	.string "We should battle, you and I!$"
-
-Route131_Text_SusieDefeat:
-	.string "You're tough in spite of the way\n"
-	.string "you look!$"
-
-Route131_Text_SusiePostBattle:
-	.string "Did you see a guy over there who whines\n"
-	.string "that he's bored of the sea?\p"
-	.string "That's all talk.\n"
-	.string "He's hopelessly in love with the sea!$"
 
 Route131_Text_KaraIntro:
 	.string "Why do men love bathing suits so much?\p"
@@ -4328,34 +4352,6 @@ Route131_Text_IanPostBattle:
 Route131_Text_IanNotEnoughMons:
 	.string "IAN: If you have two POKéMON,\n"
 	.string "we'll take you on!$"
-
-Route131_Text_TaliaIntro:
-	.string "If you can beat me, I'll give you some\n"
-	.string "great information!$"
-
-Route131_Text_TaliaDefeat:
-	.string "Oh?\n"
-	.string "Did I lose?$"
-
-Route131_Text_TaliaPostBattle:
-	.string "There is an odd place nearby.\n"
-	.string "There's a huge tower there.\l"
-	.string "Why don't you go take a look?$"
-
-Route131_Text_KevinIntro:
-	.string "The people of PACIFIDLOG are\n"
-	.string "a peaceful bunch.\p"
-	.string "They never get angry.\n"
-	.string "That goes for me, too.$"
-
-Route131_Text_KevinDefeat:
-	.string "Oops!$"
-
-Route131_Text_KevinPostBattle:
-	.string "Tch! …Oh, wait.\n"
-	.string "I'm not angry. Honestly!\p"
-	.string "But, boy, you're strong!\n"
-	.string "Hahaha!$"
 
 Route132_Text_GilbertIntro:
 	.string "I used to catch colds all the time as\n"
