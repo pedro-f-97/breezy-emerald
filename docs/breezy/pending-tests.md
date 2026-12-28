@@ -188,3 +188,5 @@ The tables are checked against the world viewer, not in-game route by route. In-
 - [ ] **Route 134 Wailmer** — before the submarine leaves the Aqua Hideout the pod cannot be passed from Slateport City on any tile and shows its text; afterwards it is gone.
 - [ ] **Routes 132 to 134** — surfing crosses them both ways between Slateport City and Pacifidlog Town with no tile pushing the player; the Dive spot and the trainers on Route 134 and its neighbours still work.
 - [ ] **Steven's call** — about 100 outdoor steps after the submarine leaves (not inside the hideout or other buildings), Steven calls once, the text fits the boxes and control returns; his Match Call entry then mentions Route 134.
+- [ ] **Route 105 underwater cavern** — Dive works on every tile of the dark patch and surfacing only from the light spot; the seaweed gives the underwater species; the Helix Fossil is picked up once and Devon 2F revives it into Omanyte Lv. 20.
+- [ ] **No abnormal weather** — after the Hall of Fame the Weather Institute scientist only has the usual line and no route gets the event.

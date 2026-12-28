@@ -44,7 +44,10 @@ a new one. Details live in the other documents; history lives in git.
 - Fossils without a choice: Dome Fossil (Kabuto) in Deep Petalburg Woods,
   Skull Fossil (Cranidos) from Steven, the Jaw Fossil (Tyrunt) in a hidden
   corner of the Desert Passage, the Plume Fossil (Archen) in the mountains of
-  Route 111, and the Root and Claw Fossils each in its own place.
+  Route 111, the Helix Fossil (Omanyte) under Route 105, and the Root and
+  Claw Fossils each in its own place.
+- A new underwater cavern on Route 105. Kyogre and Groudon can no longer be
+  caught after the Hall of Fame.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.

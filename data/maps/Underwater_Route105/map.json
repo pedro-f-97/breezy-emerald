@@ -3,7 +3,6 @@
   "name": "Underwater_Route105",
   "layout": "LAYOUT_UNDERWATER_ROUTE105",
   "music": "MUS_UNDERWATER",
-  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_UNDERWATER_105",
   "requires_flash": false,
   "weather": "WEATHER_UNDERWATER_BUBBLES",
@@ -20,23 +19,23 @@
       "direction": "emerge"
     }
   ],
-  "object_events": [],
-  "warp_events": [
+  "object_events": [
     {
-      "x": 13,
-      "y": 4,
-      "elevation": 0,
-      "dest_map": "MAP_UNDERWATER_MARINE_CAVE",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 17,
-      "y": 66,
-      "elevation": 0,
-      "dest_map": "MAP_UNDERWATER_MARINE_CAVE",
-      "dest_warp_id": "0"
+      "graphics_id": "OBJ_EVENT_GFX_FOSSIL",
+      "x": 3,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_HELIX_FOSSIL",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_ITEM_UNDERWATER_105_HELIX_FOSSIL"
     }
   ],
+  "warp_events": [],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [],
+  "region": "REGION_HOENN"
 }

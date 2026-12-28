@@ -253,8 +253,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   Going north from Rustboro to the trainers and Meteor Falls needs Surf
   (the player has it from Norman's Gym on).
 - The Meteor Falls entrance moved north.
-- No Terra Cave: both entrances were removed, and the abnormal weather
-  event never picks the route.
+- No Terra Cave: both entrances were removed.
 
 ## Meteor Falls
 
@@ -280,9 +279,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   are the only way out of the exit area, so the battle is required. After a
   loss he stays and the battle starts again; beaten, he leaves up the stairs.
 - Former Secret Base entrances replaced.
-- No Terra Cave: both entrances were removed. The abnormal weather event
-  never picks Routes 114, 115 or 118, so Groudon's Terra Cave appears only
-  on Route 116.
+- No Terra Cave: both entrances were removed.
 - A west path from the Meteor Falls exit area opens with Rock Smash; without
   it the path stays closed, so Wally's battle cannot be skipped.
 
@@ -498,6 +495,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Aqua Hideout**: Shelly, not Matt, guards the submarine and wants revenge for
   the Deep Petalburg Woods. A while after the submarine leaves, Steven
   calls: it was reported on Route 134.
+- **Route 105**: a permanent Dive spot leads to a seaweed cavern under the
+  route, with the Helix Fossil. It no longer leads to the Marine Cave.
+- **After the Hall of Fame**: there is no abnormal weather, so the Marine
+  and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six
   Soda Pops at the first visit and then sells them. Some of the beach's
   trainers no longer battle.

@@ -82,6 +82,8 @@ Abandoned Ship.
 - **Jaw Fossil**: lies on Desert Passage B1F, in a sealed area reached only
   by diving in the lower pond and surfacing under the upper one. Revived on
   Devon Corporation 2F into **Tyrunt, Lv. 20** (Implemented – Untested).
+- **Helix Fossil**: in the underwater cavern of Route 105 (needs Dive),
+  revived into **Omanyte, Lv. 20**.
 - **Plume Fossil**: on Route 111, in the upper level of the mountain area
   (needs Rock Climb and Rock Smash). Revived on Devon Corporation 2F into **Archen, Lv. 20**.
 - **Root Fossil and Claw Fossil**: no longer a choice. The Root Fossil is the

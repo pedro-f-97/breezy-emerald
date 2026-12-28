@@ -191,6 +191,8 @@ Design principles are in the repository's `AGENTS.md`.
 | Routes 132 to 134 without Sea Currents | Implemented – Untested | `world.md` |
 | Wailmer Blockade on Route 134 | Implemented – Untested | `world.md` |
 | Steven's Call after the Aqua Hideout | Implemented – Untested | `world.md` |
+| Route 105 Underwater Cavern and Helix Fossil | Implemented – Untested | `world.md`, `pokemon.md` |
+| Abnormal Weather after the Hall of Fame Removed | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |

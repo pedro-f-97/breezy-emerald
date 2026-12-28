@@ -1266,7 +1266,7 @@
 #define FLAG_ITEM_ROUTE_135_RAZOR_FANG                              0x4B2 // Breezy Emerald (was FLAG_UNUSED_0x4B2)
 #define FLAG_ITEM_GRANITE_CAVE_STEVENS_ROOM_METAL_COAT              0x4B3 // Breezy Emerald (was FLAG_UNUSED_0x4B3)
 #define FLAG_ITEM_DESERT_OASIS_RARE_CANDY                           0x4B4 // Breezy Emerald (was FLAG_UNUSED_0x4B4)
-#define FLAG_UNUSED_0x4B5                                           0x4B5 // Unused Flag
+#define FLAG_ITEM_UNDERWATER_105_HELIX_FOSSIL                       0x4B5 // Breezy Emerald (was FLAG_UNUSED_0x4B5)
 #define FLAG_UNUSED_0x4B6                                           0x4B6 // Unused Flag
 #define FLAG_UNUSED_0x4B7                                           0x4B7 // Unused Flag
 #define FLAG_UNUSED_0x4B8                                           0x4B8 // Unused Flag
