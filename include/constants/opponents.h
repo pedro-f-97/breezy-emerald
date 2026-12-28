@@ -170,11 +170,11 @@
 #define TRAINER_BARRY                       163
 #define TRAINER_DEAN                        164
 #define TRAINER_RODNEY                      165
-#define TRAINER_RICHARD                     166
+#define TRAINER_CORDELL                     166
 #define TRAINER_HERMAN                      167
 #define TRAINER_SANTIAGO                    168
 #define TRAINER_GILBERT                     169
-#define TRAINER_FRANKLIN                    170
+#define TRAINER_TOBIAS                      170
 #define TRAINER_HOWARD                      171
 #define TRAINER_JACK                        172
 #define TRAINER_ELDON                       173
@@ -184,7 +184,7 @@
 #define TRAINER_TONY_4                      177
 #define TRAINER_TONY_5                      178
 #define TRAINER_TAKAO                       179
-#define TRAINER_HITOSHI                     180
+#define TRAINER_SIERRA                      180
 #define TRAINER_KIYO                        181
 #define TRAINER_KOICHI                      182
 #define TRAINER_NOB_1                       183

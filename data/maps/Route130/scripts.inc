@@ -25,3 +25,12 @@ Route130_EventScript_Santiago::
 	msgbox Route130_Text_SantiagoPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route130_EventScript_Cordell::
+	trainerbattle_single TRAINER_CORDELL, Route130_Text_CordellIntro, Route130_Text_CordellDefeat
+	msgbox Route130_Text_CordellPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route130_EventScript_Tobias::
+	trainerbattle_single TRAINER_TOBIAS, Route130_Text_TobiasIntro, Route130_Text_TobiasDefeat
+	msgbox Route130_Text_TobiasPostBattle, MSGBOX_AUTOCLOSE
+	end

@@ -4297,22 +4297,84 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Gyarados
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados @ Sitrus Berry
+Level: 55
+Ability: Intimidate
+Hardy Nature
+IVs: 8 HP / 17 Atk / 6 Def / 3 SpA / 11 SpD / 15 Spe
+- Waterfall
+- Crunch
+- Ice Fang
+- Thrash
 
-=== TRAINER_RICHARD ===
-Name: RICHARD
-Class: Swimmer M
-Pic: Swimmer M
+Whiscash
+Level: 55
+Ability: Oblivious
+Quirky Nature
+IVs: 18 HP / 5 Atk / 14 Def / 9 SpA / 7 SpD / 4 Spe
+- Muddy Water
+- Earthquake
+- Zen Headbutt
+- Amnesia
+
+Octillery @ Mystic Water
+Level: 56
+Ability: Suction Cups
+Docile Nature
+IVs: 6 HP / 10 Atk / 4 Def / 19 SpA / 16 SpD / 8 Spe
+- Octazooka
+- Psybeam
+- Ice Beam
+- Bullet Seed
+
+=== TRAINER_CORDELL ===
+Name: CORDELL
+Class: Bird Keeper
+Pic: Bird Keeper
 Gender: Male
-Music: Swimmer
+Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Pelipper
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swellow
+Level: 55
+Ability: Guts
+Bashful Nature
+IVs: 9 HP / 18 Atk / 6 Def / 4 SpA / 8 SpD / 16 Spe
+- Brave Bird
+- Aerial Ace
+- Endeavor
+- Quick Attack
+
+Xatu
+Level: 55
+Ability: Synchronize
+Hardy Nature
+IVs: 5 HP / 10 Atk / 7 Def / 17 SpA / 15 SpD / 11 Spe
+- Psychic
+- Air Slash
+- Tailwind
+- Confuse Ray
+
+Staraptor
+Level: 56
+Ability: Intimidate
+Serious Nature
+IVs: 14 HP / 19 Atk / 3 Def / 8 SpA / 10 SpD / 7 Spe
+- Close Combat
+- Brave Bird
+- Quick Attack
+- Whirlwind
+
+Skarmory @ Sitrus Berry
+Level: 56
+Ability: Sturdy
+Docile Nature
+IVs: 16 HP / 9 Atk / 18 Def / 2 SpA / 11 SpD / 5 Spe
+- Drill Peck
+- Steel Wing
+- Metal Sound
+- Spikes
 
 === TRAINER_HERMAN ===
 Name: HERMAN
@@ -4363,12 +4425,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacruel
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 55
+Ability: Clear Body
+Hardy Nature
+IVs: 4 HP / 11 Atk / 7 Def / 16 SpA / 18 SpD / 9 Spe
+- Surf
+- Poison Jab
+- Hex
+- Supersonic
 
-Wailmer
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wailord @ Sitrus Berry
+Level: 56
+Ability: Water Veil
+Docile Nature
+IVs: 19 HP / 8 Atk / 5 Def / 15 SpA / 6 SpD / 2 Spe
+- Water Spout
+- Body Slam
+- Heavy Slam
+- Rest
 
 === TRAINER_GILBERT ===
 Name: GILBERT
@@ -4409,18 +4483,54 @@ IVs: 16 HP / 7 Atk / 6 Def / 18 SpA / 6 SpD / 9 Spe
 - Focus Energy
 - Agility
 
-=== TRAINER_FRANKLIN ===
-Name: FRANKLIN
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_TOBIAS ===
+Name: TOBIAS
+Class: Bug Catcher
+Pic: Bug Catcher
 Gender: Male
-Music: Swimmer
+Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sealeo
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Yanmega
+Level: 55
+Ability: Tinted Lens
+Bashful Nature
+IVs: 10 HP / 4 Atk / 8 Def / 19 SpA / 6 SpD / 15 Spe
+- Bug Buzz
+- Air Slash
+- Ancient Power
+- U-turn
+
+Scolipede @ Poison Barb
+Level: 55
+Ability: Poison Point
+Hardy Nature
+IVs: 6 HP / 17 Atk / 11 Def / 5 SpA / 9 SpD / 18 Spe
+- Bug Bite
+- Venoshock
+- Toxic
+- Protect
+
+Galvantula @ Magnet
+Level: 56
+Ability: Compound Eyes
+Quirky Nature
+IVs: 3 HP / 7 Atk / 10 Def / 18 SpA / 14 SpD / 8 Spe
+- Bug Buzz
+- Discharge
+- Electroweb
+- Sucker Punch
+
+Scizor @ Silver Powder
+Level: 57
+Ability: Technician
+Docile Nature
+IVs: 18 HP / 15 Atk / 9 Def / 6 SpA / 7 SpD / 4 Spe
+- Bullet Punch
+- X-Scissor
+- Iron Head
+- Swords Dance
 
 === TRAINER_HOWARD ===
 Name: HOWARD
@@ -4647,22 +4757,64 @@ Adamant Nature
 - Bulk Up
 
 
-=== TRAINER_HITOSHI ===
-Name: HITOSHI
-Class: Black Belt
-Pic: Black Belt
-Gender: Male
-Music: Intense
+=== TRAINER_SIERRA ===
+Name: SIERRA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 32
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Wobbuffet @ Sitrus Berry
+Level: 56
+Ability: Telepathy
+Bold Nature
+IVs: 22 HP / 7 Atk / 19 Def / 9 SpA / 11 SpD / 5 Spe
+- Counter
+- Mirror Coat
+- Encore
+- Destiny Bond
 
-Machoke
-Level: 32
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Tropius @ Lum Berry
+Level: 56
+Ability: Harvest
+Modest Nature
+IVs: 20 HP / 6 Atk / 8 Def / 21 SpA / 10 SpD / 11 Spe
+- Leaf Storm
+- Air Slash
+- Dragon Pulse
+- Synthesis
+
+Ambipom @ Silk Scarf
+Level: 57
+Ability: Technician
+Jolly Nature
+IVs: 11 HP / 22 Atk / 9 Def / 4 SpA / 8 SpD / 19 Spe
+- Double Hit
+- U-turn
+- Knock Off
+- Low Kick
+
+Exeggutor @ Sitrus Berry
+Level: 57
+Ability: Harvest
+Quiet Nature
+IVs: 19 HP / 5 Atk / 10 Def / 22 SpA / 7 SpD / 3 Spe
+- Psyshock
+- Giga Drain
+- Sludge Bomb
+- Leech Seed
+
+Arcanine @ Life Orb
+Level: 59
+Ability: Intimidate
+Adamant Nature
+IVs: 9 HP / 22 Atk / 11 Def / 2 SpA / 8 SpD / 21 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
 
 === TRAINER_KIYO ===
 Name: KIYO
@@ -12237,13 +12389,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Goldeen
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Politoed
+Level: 55
+Ability: Water Absorb
+Bashful Nature
+IVs: 15 HP / 2 Atk / 9 Def / 14 SpA / 11 SpD / 6 Spe
+- Hydro Pump
+- Hyper Voice
+- Mud Shot
+- Hypnosis
 
-Spheal
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golduck @ Sitrus Berry
+Level: 55
+Ability: Cloud Nine
+Serious Nature
+IVs: 7 HP / 16 Atk / 8 Def / 10 SpA / 3 SpD / 19 Spe
+- Hydro Pump
+- Zen Headbutt
+- Disable
+- Aqua Jet
+
+Dewgong @ Never-Melt Ice
+Level: 56
+Ability: Thick Fat
+Quirky Nature
+IVs: 17 HP / 9 Atk / 15 Def / 5 SpA / 8 SpD / 10 Spe
+- Ice Beam
+- Aqua Tail
+- Aqua Jet
+- Rest
 
 === TRAINER_AMBROSE ===
 Name: AMBROSE

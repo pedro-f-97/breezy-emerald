@@ -4201,6 +4201,50 @@ Route129_Text_ClarencePostBattle:
 	.string "You have your sights on the POKéMON\n"
 	.string "LEAGUE? Keep at it!$"
 
+Route130_Text_CordellIntro:
+	.string "My birds need a place to rest their\n"
+	.string "wings.\p"
+	.string "This little sandbank is perfect!$"
+
+Route130_Text_CordellDefeat:
+	.string "Grounded!$"
+
+Route130_Text_CordellPostBattle:
+	.string "From up high, my XATU spotted an\n"
+	.string "island to the north.\p"
+	.string "It didn't vanish!$"
+
+Route130_Text_TobiasIntro:
+	.string "Bugs at sea? You bet!\p"
+	.string "The strongest ones can fly or cross\n"
+	.string "anything!$"
+
+Route130_Text_TobiasDefeat:
+	.string "Aww, my swarm got swatted!$"
+
+Route130_Text_TobiasPostBattle:
+	.string "I heard there's thick grass on that\n"
+	.string "island.\p"
+	.string "There must be rare bugs in it!$"
+
+MirageIsland_Text_SierraIntro:
+	.string "Halt!\p"
+	.string "For years this island was only a\n"
+	.string "rumor.\p"
+	.string "Now that it stays, someone has to\n"
+	.string "protect it.\p"
+	.string "Show me you mean it no harm!$"
+
+MirageIsland_Text_SierraDefeat:
+	.string "You're strong, and you fight fair.$"
+
+MirageIsland_Text_SierraPostBattle:
+	.string "The WYNAUT here aren't used to\n"
+	.string "people.\p"
+	.string "Climb up, but tread gently.\p"
+	.string "And the berry tree at the top?\n"
+	.string "It's very rare. Don't waste it!$"
+
 Route130_Text_RodneyIntro:
 	.string "What a surprise! I didn't expect to\n"
 	.string "see a TRAINER out in the sea.\p"
