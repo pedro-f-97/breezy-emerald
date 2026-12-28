@@ -468,6 +468,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   between Slateport City and Pacifidlog Town can be surfed in both directions.
   A pod of Wailmer blocks Route 134 from Slateport City until the submarine
   leaves the Aqua Hideout.
+- **Mirage Island**: always there, as its own map north of Route 130 with its
+  own region map cell, instead of appearing on random days. The old man in
+  Pacifidlog Town who watched for it is puzzled that it no longer fades.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:

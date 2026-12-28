@@ -190,6 +190,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Route 104 Blockade Removed after the Submarine Theft | Implemented – Untested | `world.md` |
 | Routes 132 to 134 without Sea Currents | Implemented – Untested | `world.md` |
 | Wailmer Blockade on Route 134 | Implemented – Untested | `world.md` |
+| Mirage Island as a Permanent Map north of Route 130 | Implemented – Untested | `world.md` |
 | Steven's Call after the Aqua Hideout | Implemented – Untested | `world.md` |
 | Route 105 Underwater Cavern and Helix Fossil | Implemented – Untested | `world.md`, `pokemon.md` |
 | Route 108 Underwater Rift | Implemented – Untested | `world.md` |
@@ -358,9 +359,7 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
 ### Access to Event-Only Areas
 
 Approved, each when the story reaches the matching area. Areas normally
-reached only through events or rare conditions (e.g. Mirage
-Island, shown only on some days by `IsMirageIslandPresent()` in
-`src/overworld.c`; Southern Island, Birth Island, Faraway Island and Navel
+reached only through events or rare conditions (e.g. Southern Island, Birth Island, Faraway Island and Navel
 Rock, reached with event tickets) become reachable in normal play, each
 through a normal route with a path built to it (no tickets, events or random
 conditions). Final list and where each path starts not yet defined.

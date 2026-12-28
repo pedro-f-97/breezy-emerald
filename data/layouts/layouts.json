@@ -9455,6 +9455,17 @@
       "border_filepath": "data/layouts/Underwater_Route108/border.bin",
       "blockdata_filepath": "data/layouts/Underwater_Route108/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MIRAGE_ISLAND",
+      "name": "MirageIsland_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MirageIsland/border.bin",
+      "blockdata_filepath": "data/layouts/MirageIsland/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
