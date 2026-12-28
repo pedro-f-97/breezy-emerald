@@ -511,6 +511,11 @@ def main():
                    for w in mp['json'].get('warp_events', [])):
             maps = {mid: mp for mid, mp in maps.items() if not mid.startswith(tent)}
 
+    # Marine and Terra Caves: the abnormal weather that opens them no longer
+    # happens, so nothing in them can be obtained.
+    closed = ('MAP_MARINE_CAVE', 'MAP_TERRA_CAVE', 'MAP_UNDERWATER_MARINE_CAVE')
+    maps = {mid: mp for mid, mp in maps.items() if not mid.startswith(closed)}
+
     # Split maps: the north part becomes a map of its own, in its own section.
     for mid, sp in SPLIT_MAPS.items():
         sec = maps[mid]['json']['region_map_section']
