@@ -52,3 +52,45 @@ PacifidlogTown_Text_TownSign:
 	.string "“Where the morning sun smiles upon\n"
 	.string "the waters.”$"
 
+@ Breezy Emerald: a mad scientist on the north-west platform gives TM64
+@ Explosion once
+PacifidlogTown_EventScript_MadScientist::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_TM_EXPLOSION, PacifidlogTown_EventScript_MadScientistAfter
+	msgbox PacifidlogTown_Text_MadScientistIntro, MSGBOX_DEFAULT
+	giveitem ITEM_TM_EXPLOSION
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_TM_EXPLOSION
+	msgbox PacifidlogTown_Text_MadScientistExplain, MSGBOX_DEFAULT
+	release
+	end
+
+PacifidlogTown_EventScript_MadScientistAfter::
+	msgbox PacifidlogTown_Text_MadScientistAfter, MSGBOX_DEFAULT
+	release
+	end
+
+PacifidlogTown_Text_MadScientistIntro:
+	.string "Stand back! No, closer! No, back!\p"
+	.string "I've been studying explosions for\n"
+	.string "twenty years.\p"
+	.string "I've lost nine laboratories and\n"
+	.string "both of my eyebrows!\p"
+	.string "That's why I moved to a town made\n"
+	.string "of rafts. What could go wrong?\p"
+	.string "Here, take my life's work before\n"
+	.string "the neighbors take it from me!$"
+
+PacifidlogTown_Text_MadScientistExplain:
+	.string "That's EXPLOSION! The POKéMON\n"
+	.string "gives it absolutely everything.\p"
+	.string "And then it faints. Science has\n"
+	.string "not solved that part yet.\p"
+	.string "Please don't test it on my floor.\n"
+	.string "It's the only floor I have left!$"
+
+PacifidlogTown_Text_MadScientistAfter:
+	.string "Did you hear a BOOM just now?\p"
+	.string "No? Good.\n"
+	.string "Neither did I. Officially.$"

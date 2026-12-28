@@ -193,3 +193,4 @@ The tables are checked against the world viewer, not in-game route by route. In-
 - [ ] **No abnormal weather** — after the Hall of Fame the Weather Institute scientist only has the usual line and no route gets the event.
 - [ ] **Route 108 underwater rift** — Dive works on every tile of the dark water and surfacing only from the light spot; both items are picked up once; the seaweed gives Jellicent and the other underwater species; the region map and Pokédex area name Route 108.
 - [ ] **Routes 132 to 134 trainers** — the thirteen trainers spot the player or can be talked to, none of the removed ones is left, texts and teams match the viewer (Trainers mode), and Darcy is the hardest.
+- [ ] **TM64 Explosion** — the scientist on the north-west platform of Pacifidlog Town gives it once, does not block the door or the bridge, and the texts fit the boxes.

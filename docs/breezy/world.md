@@ -446,6 +446,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   super-effective hit (Occa to Babiri, and Roseli).
 - **Mossdeep City**: Steven gives HM05 Rock Climb instead of Dive, usable with
   the Mind Badge.
+- **Pacifidlog Town**: a mad scientist on the north-west platform gives TM64
+  Explosion.
 - **Verdanturf Town**: has no Battle Tent.
 - **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
 - **Mauville City**: There is no Game Corner and no Coin Case; the gray house
