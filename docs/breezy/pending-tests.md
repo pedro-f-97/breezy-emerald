@@ -92,7 +92,7 @@ Apply these to each area below; the area lists only what is specific to it.
 - [ ] **Tall grass on sand** (Dewford tileset) — looks like tall grass with sand around it, by day and by night; walking through it shows the grass over the player's feet with no green square, the DexNav shaking grass shows only the blades, it starts wild encounters where the map has them, and Cut leaves plain sand.
 - [ ] **Route 135 Berry trees** (new game) — the three trees on the soil have Berries from the start: Passho at both ends and Occa in the middle; they can be picked, grow back after replanting and show the right names.
 - [ ] **Route 135 house** — the door leads in and back out to it; the old woman gives two Berries that halve a super-effective hit (never another kind) and only once a day, with a full Berries pocket handled; the Aroma Lady's text fits the box.
-- [ ] **Route 135 wild encounters** — the tall grass (on sand and on grass) starts encounters with Simisage, Simisear, Simipour, Darmanitan, Audino and, rarely, Lucario at Lv. 39–42; at night Zoroark takes Audino's place; the DexNav lists the same species.
+- [ ] **Route 135 wild encounters** — the tall grass (on sand and on grass) starts encounters with Simisage, Simisear, Simipour, Darmanitan, Primeape and, rarely, Lucario at Lv. 39–42; at night Zoroark takes Primeape's place; the DexNav lists the same species.
 - [ ] **Dowsing Machine removal** — the Dowsing Machine is gone and Birch's rating at 30–39 species shows the new text.
 - [ ] **Secret Bases removed** — SECRET POWER never shows in the party menu and former entrances do nothing, but the move works in battle; a new game saves and loads; the PC decoration menu and the TV work; the Secret Base dialogues read well.
 
