@@ -179,7 +179,7 @@ In story order:
 | Rustboro rival | Three Pokémon, starter evolved | 16–18 |
 | Scott's Battle Dome | Tucker, three battles | 15–17 |
 | Petalburg Woods (Cut area) | Picnicker Hazel, Aroma Lady Flora, Cooltrainer Nico, the Deep Woods opening Grunt | 16–17 |
-| Deep Petalburg Woods | Five Grunts, then Shelly | 16–18, 20 |
+| Deep Petalburg Woods | Five Grunts, then Shelly | 17–19, 20 |
 | Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 17–19 |
 | Petalburg Gym | Seven trainers, then Norman | 19–20, 20–23 |
 | Scott's Battle Palace | Spenser | 22–24 |

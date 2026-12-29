@@ -476,15 +476,15 @@ Modest Nature
 - Water Gun
 - Supersonic
 
-Wingull
+Slowpoke
 Level: 13
-IVs: 8 HP / 2 Atk / 1 Def / 9 SpA / 2 SpD / 3 Spe
-Ability: Keen Eye
-Modest Nature
+IVs: 9 HP / 3 Atk / 5 Def / 8 SpA / 2 SpD / 0 Spe
+Ability: Oblivious
+Relaxed Nature
+- Confusion
 - Water Gun
-- Quick Attack
-- Supersonic
-- Growl
+- Yawn
+- Tackle
 
 Carvanha
 Level: 14
@@ -24438,7 +24438,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Qwilfish
-Level: 16
+Level: 17
 IVs: 3 HP / 1 Atk / 10 Def / 2 SpA / 12 SpD / 2 Spe
 Ability: Poison Point
 Adamant Nature
@@ -24448,7 +24448,7 @@ Adamant Nature
 - Harden
 
 Staryu
-Level: 16
+Level: 17
 IVs: 12 HP / 4 Atk / 2 Def / 3 SpA / 6 SpD / 6 Spe
 Ability: Natural Cure
 Modest Nature
@@ -24466,18 +24466,20 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 16
-IVs: 3 HP / 0 Atk / 2 Def / 2 SpA / 0 SpD / 12 Spe
-Quirky Nature
-- Wing Attack
-- Water Gun
-- Quick Attack
-- Supersonic
+Wailmer
+Level: 18
+IVs: 13 HP / 6 Atk / 3 Def / 10 SpA / 5 SpD / 1 Spe
+Ability: Oblivious
+Quiet Nature
+- Water Pulse
+- Astonish
+- Mist
+- Growl
 
 Carvanha
 Level: 17
 IVs: 0 HP / 0 Atk / 4 Def / 0 SpA / 12 SpD / 4 Spe
+Ability: Rough Skin
 Lax Nature
 - Bite
 - Poison Fang
@@ -24494,7 +24496,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Tentacool
-Level: 17
+Level: 18
 IVs: 5 HP / 2 Atk / 4 Def / 11 SpA / 5 SpD / 14 Spe
 Ability: Clear Body
 Modest Nature
@@ -24504,7 +24506,7 @@ Modest Nature
 - Supersonic
 
 Chinchou
-Level: 17
+Level: 18
 IVs: 0 HP / 3 Atk / 2 Def / 14 SpA / 4 SpD / 12 Spe
 Ability: Volt Absorb
 Modest Nature
@@ -24514,7 +24516,7 @@ Modest Nature
 - Supersonic
 
 Remoraid
-Level: 17
+Level: 18
 IVs: 5 HP / 0 Atk / 5 Def / 11 SpA / 3 SpD / 13 Spe
 Ability: Hustle
 Modest Nature
@@ -24533,7 +24535,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Slowpoke
-Level: 18
+Level: 19
 IVs: 7 HP / 0 Atk / 14 Def / 0 SpA / 2 SpD / 11 Spe
 Ability: Oblivious
 Bold Nature
@@ -24543,7 +24545,7 @@ Bold Nature
 - Disable
 
 Corphish
-Level: 18
+Level: 19
 IVs: 0 HP / 12 Atk / 4 Def / 1 SpA / 5 SpD / 14 Spe
 Ability: Hyper Cutter
 Adamant Nature
@@ -24562,7 +24564,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Seel
-Level: 18
+Level: 19
 IVs: 4 HP / 9 Atk / 0 Def / 12 SpA / 3 SpD / 4 Spe
 Ability: Thick Fat
 Calm Nature
@@ -24572,7 +24574,7 @@ Calm Nature
 - Encore
 
 Mantyke
-Level: 18
+Level: 19
 IVs: 5 HP / 11 Atk / 0 Def / 5 SpA / 3 SpD / 6 Spe
 Ability: Water Absorb
 Modest Nature
@@ -24580,6 +24582,16 @@ Modest Nature
 - Wing Attack
 - Supersonic
 - Water Gun
+
+Staryu
+Level: 18
+IVs: 4 HP / 5 Atk / 2 Def / 9 SpA / 6 SpD / 12 Spe
+Ability: Illuminate
+Hasty Nature
+- Water Gun
+- Confuse Ray
+- Rapid Spin
+- Harden
 
 === TRAINER_SHELLY_DEEP_PETALBURG_WOODS ===
 Name: SHELLY
@@ -24684,15 +24696,15 @@ Modest Nature
 - Psybeam
 - Focus Energy
 
-Wingull
+Mantyke
 Level: 14
-IVs: 9 HP / 6 Atk / 2 Def / 3 SpA / 3 SpD / 1 Spe
-Ability: Keen Eye
-Modest Nature
-- Water Gun
-- Quick Attack
+IVs: 3 HP / 1 Atk / 4 Def / 9 SpA / 7 SpD / 2 Spe
+Ability: Water Absorb
+Docile Nature
+- Water Pulse
+- Wing Attack
 - Supersonic
-- Growl
+- Tackle
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL_2 ===
 Name: GRUNT
@@ -24876,15 +24888,15 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Nidorina
-Level: 23
-IVs: 13 HP / 4 Atk / 9 Def / 2 SpA / 5 SpD / 6 Spe
-Ability: Poison Point
-Docile Nature
-- Poison Sting
-- Fury Swipes
-- Toxic Spikes
-- Tail Whip
+Sandslash
+Level: 24
+IVs: 5 HP / 13 Atk / 8 Def / 4 SpA / 3 SpD / 7 Spe
+Ability: Sand Veil
+Lax Nature
+- Bulldoze
+- Crush Claw
+- Rollout
+- Sand Attack
 
 Donphan
 Level: 25
