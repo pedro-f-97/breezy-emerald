@@ -10608,22 +10608,64 @@ Staryu
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CHASE ===
-Name: CHASE
-Class: Triathlete
-Pic: Swimming Triathlete M
+=== TRAINER_VAUGHN ===
+Name: VAUGHN
+Class: Cooltrainer
+Pic: Cooltrainer M
 Gender: Male
-Music: Swimmer
+Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Klefki @ Light Clay
+Level: 56
+Ability: Prankster
+Bold Nature
+IVs: 21 HP / 3 Atk / 19 Def / 7 SpA / 11 SpD / 8 Spe
+- Reflect
+- Light Screen
+- Thunder Wave
+- Dazzling Gleam
 
-Staryu
-Level: 34
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ferrothorn @ Leftovers
+Level: 57
+Ability: Iron Barbs
+Relaxed Nature
+IVs: 22 HP / 19 Atk / 11 Def / 5 SpA / 10 SpD / 2 Spe
+- Stealth Rock
+- Power Whip
+- Gyro Ball
+- Knock Off
+
+Skuntank @ Black Sludge
+Level: 57
+Ability: Aftermath
+Adamant Nature
+IVs: 18 HP / 21 Atk / 8 Def / 9 SpA / 6 SpD / 11 Spe
+- Sucker Punch
+- Poison Jab
+- Crunch
+- Explosion
+
+Escavalier @ Assault Vest
+Level: 57
+Ability: Overcoat
+Brave Nature
+IVs: 20 HP / 22 Atk / 10 Def / 4 SpA / 11 SpD / 1 Spe
+- Megahorn
+- Iron Head
+- Knock Off
+- Drill Run
+
+Bisharp @ Life Orb
+Level: 59
+Ability: Defiant
+Adamant Nature
+IVs: 11 HP / 22 Atk / 9 Def / 2 SpA / 7 SpD / 21 Spe
+- Swords Dance
+- Knock Off
+- Iron Head
+- Low Kick
 
 === TRAINER_ISAIAH_2 ===
 Name: ISAIAH
@@ -10769,22 +10811,54 @@ Staryu
 Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ALLISON ===
-Name: ALLISON
-Class: Triathlete
-Pic: Swimming Triathlete F
+=== TRAINER_ODETTE ===
+Name: ODETTE
+Class: Psychic
+Pic: Psychic F
 Gender: Female
-Music: Swimmer
+Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Musharna @ Sitrus Berry
+Level: 55
+Ability: Synchronize
+Quirky Nature
+IVs: 17 HP / 4 Atk / 11 Def / 15 SpA / 9 SpD / 2 Spe
+- Yawn
+- Psychic
+- Moonblast
+- Moonlight
 
-Staryu
-Level: 33
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+Reuniclus
+Level: 56
+Ability: Overcoat
+Docile Nature
+IVs: 6 HP / 8 Atk / 10 Def / 20 SpA / 5 SpD / 3 Spe
+- Psychic
+- Hammer Arm
+- Light Screen
+- Recover
+
+Gothitelle
+Level: 56
+Ability: Frisk
+Hardy Nature
+IVs: 9 HP / 1 Atk / 7 Def / 14 SpA / 18 SpD / 6 Spe
+- Future Sight
+- Psyshock
+- Hypnosis
+- Fake Tears
+
+Chandelure @ Spell Tag
+Level: 57
+Ability: Flash Fire
+Bashful Nature
+IVs: 7 HP / 0 Atk / 8 Def / 21 SpA / 10 SpD / 16 Spe
+- Shadow Ball
+- Hex
+- Will-O-Wisp
+- Overheat
 
 === TRAINER_KATELYN_2 ===
 Name: KATELYN
@@ -16320,9 +16394,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Sharpedo
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Basculin
+Level: 55
+Ability: Adaptability
+Hardy Nature
+IVs: 8 HP / 19 Atk / 5 Def / 3 SpA / 10 SpD / 9 Spe
+- Wave Crash
+- Crunch
+- Aqua Jet
+- Flail
+
+Huntail @ Sitrus Berry
+Level: 56
+Ability: Water Veil
+Serious Nature
+IVs: 15 HP / 11 Atk / 9 Def / 6 SpA / 4 SpD / 7 Spe
+- Aqua Tail
+- Crunch
+- Ice Fang
+- Screech
 
 === TRAINER_TUCKER_RUSTBORO_2 ===
 Name: TUCKER
@@ -18935,9 +19025,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Chinchou
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lumineon
+Level: 55
+Ability: Storm Drain
+Docile Nature
+IVs: 4 HP / 7 Atk / 16 Def / 9 SpA / 3 SpD / 18 Spe
+- Water Pulse
+- U-turn
+- Aqua Ring
+- Attract
+
+Gorebyss @ Sitrus Berry
+Level: 56
+Ability: Swift Swim
+Bashful Nature
+IVs: 10 HP / 2 Atk / 8 Def / 17 SpA / 11 SpD / 5 Spe
+- Psychic
+- Water Pulse
+- Draining Kiss
+- Amnesia
 
 === TRAINER_TORI_AND_TIA ===
 Name: TORI & TIA

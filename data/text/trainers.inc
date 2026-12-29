@@ -4138,68 +4138,56 @@ Route128_Text_CarleePostBattle:
 	.string "I should go back soon.\n"
 	.string "I need to reapply my sunscreen.$"
 
-Route129_Text_ChaseIntro:
-	.string "This is my first triathlon.\n"
-	.string "I'm all tense and nervous!$"
-
-Route129_Text_ChaseDefeat:
-	.string "Wroooaaar!\n"
-	.string "I failed to win!$"
-
-Route129_Text_ChasePostBattle:
-	.string "If I'm all tensed up, I won't be able to\n"
-	.string "give it my all.$"
-
-Route129_Text_AllisonIntro:
-	.string "I'm in the middle of a triathlon,\n"
-	.string "but, sure, why don't we battle?$"
-
-Route129_Text_AllisonDefeat:
-	.string "I was sure I'd win!$"
-
-Route129_Text_AllisonPostBattle:
-	.string "Do you know what's the greatest thing\n"
-	.string "about triathlons?\p"
-	.string "Testing the limits of your own\n"
-	.string "strength and endurance against\l"
-	.string "Mother Nature!$"
-
-Route129_Text_ReedIntro:
-	.string "Say hey, hey!\n"
-	.string "Let's get on with it!$"
-
-Route129_Text_ReedDefeat:
-	.string "Beat, I'm beaten.\n"
-	.string "That's it, done!$"
-
-Route129_Text_ReedPostBattle:
-	.string "There's nothing for a loser.\n"
-	.string "Time for me to beat it home.$"
-
 Route129_Text_TishaIntro:
-	.string "What's the hurry?\n"
-	.string "Let's take it slow and easy.$"
+	.string "I evolved into a GOREBYSS person.\n"
+	.string "My boyfriend is more of a HUNTAIL.$"
 
 Route129_Text_TishaDefeat:
-	.string "Oh, my.\n"
-	.string "I wanted to relax a little more…$"
+	.string "Eek!\n"
+	.string "You splashed my romance!$"
 
 Route129_Text_TishaPostBattle:
-	.string "Don't you hate making mistakes when\n"
-	.string "you're in a rush?\p"
-	.string "That's why I try to take things\n"
-	.string "slowly.$"
+	.string "We came from the same CLAMPERL\n"
+	.string "of love. That's what he says.\p"
+	.string "I told him to stop.$"
 
 Route129_Text_ClarenceIntro:
-	.string "Surfing isn't as easy as it seems,\n"
-	.string "isn't that right?$"
+	.string "This is a date!\n"
+	.string "Two's company, three's a TENTACOOL!$"
 
 Route129_Text_ClarenceDefeat:
-	.string "Winning sure isn't easy.$"
+	.string "My heart sank.\n"
+	.string "So did my float ring.$"
 
 Route129_Text_ClarencePostBattle:
-	.string "You have your sights on the POKéMON\n"
-	.string "LEAGUE? Keep at it!$"
+	.string "I wrote her a poem.\n"
+	.string "Nothing rhymes with BASCULIN.$"
+
+Route129_Text_OdetteIntro:
+	.string "I can bend spoons with my mind!\p"
+	.string "Well… with my hands, while\n"
+	.string "thinking very hard.$"
+
+Route129_Text_OdetteDefeat:
+	.string "My third eye blinked!$"
+
+Route129_Text_OdettePostBattle:
+	.string "I tried to read your mind just now.\n"
+	.string "All I got was an echo.$"
+
+Route129_Text_VaughnIntro:
+	.string "I lock my heart, my house and my\n"
+	.string "secrets. KLEFKI has all the keys.\p"
+	.string "…KLEFKI, where did you put them?$"
+
+Route129_Text_VaughnDefeat:
+	.string "Critical hit…\n"
+	.string "to my cool image.$"
+
+Route129_Text_VaughnPostBattle:
+	.string "SKUNTANK is my bodyguard.\p"
+	.string "Nobody comes close.\n"
+	.string "Not even my friends.$"
 
 Route130_Text_CordellIntro:
 	.string "My birds need a place to rest their\n"

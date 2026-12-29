@@ -382,7 +382,7 @@
 #define TRAINER_GRUNT_ABANDONED_SHIP_2 375 // Breezy Emerald: former TRAINER_DEMETRIUS
 #define TRAINER_ISAIAH_1                    376
 #define TRAINER_PABLO_1                     377
-#define TRAINER_CHASE                       378
+#define TRAINER_VAUGHN                      378
 #define TRAINER_ISAIAH_2                    379
 #define TRAINER_ISAIAH_3                    380
 #define TRAINER_ISAIAH_4                    381
@@ -391,7 +391,7 @@
 #define TRAINER_DONNY                       384
 #define TRAINER_MORWEN                      385
 #define TRAINER_KATELYN_1                   386
-#define TRAINER_ALLISON                     387
+#define TRAINER_ODETTE                      387
 #define TRAINER_KATELYN_2                   388
 #define TRAINER_KATELYN_3                   389
 #define TRAINER_KATELYN_4                   390

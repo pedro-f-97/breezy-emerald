@@ -20,19 +20,14 @@ Route129_OnFrame:
 	map_script_2 VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_EndEventAndCleanup_1
 	.2byte 0
 
-Route129_EventScript_Chase::
-	trainerbattle_single TRAINER_CHASE, Route129_Text_ChaseIntro, Route129_Text_ChaseDefeat
-	msgbox Route129_Text_ChasePostBattle, MSGBOX_AUTOCLOSE
+Route129_EventScript_Odette::
+	trainerbattle_single TRAINER_ODETTE, Route129_Text_OdetteIntro, Route129_Text_OdetteDefeat
+	msgbox Route129_Text_OdettePostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route129_EventScript_Allison::
-	trainerbattle_single TRAINER_ALLISON, Route129_Text_AllisonIntro, Route129_Text_AllisonDefeat
-	msgbox Route129_Text_AllisonPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route129_EventScript_Reed::
-	trainerbattle_single TRAINER_REED, Route129_Text_ReedIntro, Route129_Text_ReedDefeat
-	msgbox Route129_Text_ReedPostBattle, MSGBOX_AUTOCLOSE
+Route129_EventScript_Vaughn::
+	trainerbattle_single TRAINER_VAUGHN, Route129_Text_VaughnIntro, Route129_Text_VaughnDefeat
+	msgbox Route129_Text_VaughnPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route129_EventScript_Tisha::

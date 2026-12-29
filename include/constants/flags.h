@@ -1270,7 +1270,7 @@
 #define FLAG_ITEM_UNDERWATER_108_WATER_STONE                        0x4B6 // Breezy Emerald (was FLAG_UNUSED_0x4B6)
 #define FLAG_ITEM_UNDERWATER_108_STAR_PIECE                         0x4B7 // Breezy Emerald (was FLAG_UNUSED_0x4B7)
 #define FLAG_RECEIVED_TM_EXPLOSION                                  0x4B8 // Breezy Emerald (was FLAG_UNUSED_0x4B8)
-#define FLAG_UNUSED_0x4B9                                           0x4B9 // Unused Flag
+#define FLAG_ITEM_ROUTE_129_FULL_RESTORE                            0x4B9 // Breezy Emerald (was FLAG_UNUSED_0x4B9)
 #define FLAG_UNUSED_0x4BA                                           0x4BA // Unused Flag
 #define FLAG_UNUSED_0x4BB                                           0x4BB // Unused Flag
 #define FLAG_UNUSED_0x4BC                                           0x4BC // Unused Flag
