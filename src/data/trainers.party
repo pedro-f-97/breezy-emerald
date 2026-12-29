@@ -10713,8 +10713,8 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Altaria @ Leftovers
-Level: 56
+Altaria @ Sitrus Berry
+Level: 55
 Ability: Natural Cure
 Calm Nature
 IVs: 4 HP / 4 Atk / 4 Def / 21 SpA / 21 SpD / 4 Spe
@@ -10723,18 +10723,18 @@ IVs: 4 HP / 4 Atk / 4 Def / 21 SpA / 21 SpD / 4 Spe
 - Roost
 - Cotton Guard
 
-Flygon @ Yache Berry
-Level: 56
+Flygon @ Soft Sand
+Level: 55
 Ability: Levitate
 Jolly Nature
 IVs: 7 HP / 22 Atk / 9 Def / 6 SpA / 8 SpD / 21 Spe
 - Earthquake
 - Dragon Claw
 - Rock Slide
-- Dragon Dance
+- Crunch
 
 Dragalge @ Black Sludge
-Level: 57
+Level: 56
 Ability: Adaptability
 Modest Nature
 IVs: 22 HP / 11 Atk / 6 Def / 20 SpA / 5 SpD / 5 Spe
@@ -10743,8 +10743,8 @@ IVs: 22 HP / 11 Atk / 6 Def / 20 SpA / 5 SpD / 5 Spe
 - Focus Blast
 - Thunderbolt
 
-Haxorus @ Lum Berry
-Level: 57
+Haxorus @ Persim Berry
+Level: 56
 Ability: Mold Breaker
 Jolly Nature
 IVs: 7 HP / 22 Atk / 11 Def / 6 SpA / 9 SpD / 20 Spe
@@ -10754,8 +10754,8 @@ IVs: 7 HP / 22 Atk / 11 Def / 6 SpA / 9 SpD / 20 Spe
 - Dragon Dance
 
 Salamence @ Expert Belt
-Level: 58
-Ability: Moxie
+Level: 57
+Ability: Intimidate
 Adamant Nature
 IVs: 20 HP / 19 Atk / 6 Def / 11 SpA / 9 SpD / 8 Spe
 - Dragon Claw
