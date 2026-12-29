@@ -183,7 +183,7 @@ In story order:
 | Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 17–19 |
 | Petalburg Gym | Seven trainers, then Norman | 19–20, 20–23 |
 | Scott's Battle Palace | Spenser | 22–24 |
-| Route 115 | South trainers, then the north forest | 21–24, 22–24 |
+| Route 115 | South trainers, then the north forest, with one to four Pokémon each | 22–25, 23–24 |
 | Meteor Falls | Three Team Magma Grunts, then Tabitha | 23–25, 26–28 |
 | Route 114 | Wally, required, four Pokémon | 27–28 |
 | Route 114 | South trainers, then the centre and north | 25–26, 25–28 |

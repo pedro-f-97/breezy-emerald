@@ -4864,18 +4864,18 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 22
-IVs: 2 HP / 13 Atk / 5 Def / 7 SpA / 1 SpD / 12 Spe
-Ability: Guts
-Adamant Nature
-- Low Sweep
-- Knock Off
-- Revenge
-- Scary Face
+Croagunk
+Level: 23
+IVs: 6 HP / 11 Atk / 3 Def / 7 SpA / 4 SpD / 13 Spe
+Ability: Dry Skin
+Jolly Nature
+- Low Kick
+- Venoshock
+- Poison Sting
+- Taunt
 
 Hitmonlee
-Level: 23
+Level: 24
 IVs: 0 HP / 12 Atk / 1 Def / 3 SpA / 7 SpD / 11 Spe
 Ability: Limber
 Adamant Nature
@@ -4893,25 +4893,15 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machop
-Level: 21
-IVs: 11 HP / 6 Atk / 6 Def / 6 SpA / 1 SpD / 3 Spe
+Gurdurr
+Level: 25
+IVs: 14 HP / 3 Atk / 6 Def / 2 SpA / 12 SpD / 4 Spe
 Ability: Guts
-Serious Nature
-- Low Sweep
-- Knock Off
-- Revenge
-- Focus Energy
-
-Hitmonchan
-Level: 22
-IVs: 1 HP / 10 Atk / 4 Def / 1 SpA / 6 SpD / 6 Spe
-Ability: Iron Fist
-Quirky Nature
-- Drain Punch
-- Mach Punch
-- Bullet Punch
-- Fake Out
+Hardy Nature
+- Low Kick
+- Rock Slide
+- Slam
+- Bulk Up
 
 === TRAINER_NOB_2 ===
 Name: NOB
@@ -11593,18 +11583,18 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 21
-IVs: 6 HP / 6 Atk / 5 Def / 3 SpA / 0 SpD / 10 Spe
-Ability: Telepathy
-Relaxed Nature
-- Force Palm
-- Psybeam
+Riolu
+Level: 22
+IVs: 10 HP / 4 Atk / 6 Def / 2 SpA / 12 SpD / 5 Spe
+Ability: Inner Focus
+Bashful Nature
+- Rock Smash
+- Metal Claw
+- Quick Attack
 - Feint
-- Detect
 
 Hariyama
-Level: 24
+Level: 25
 IVs: 6 HP / 11 Atk / 4 Def / 1 SpA / 11 SpD / 6 Spe
 Ability: Thick Fat
 Hasty Nature
@@ -13920,7 +13910,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Zangoose
-Level: 21
+Level: 22
 IVs: 9 HP / 11 Atk / 6 Def / 6 SpA / 6 SpD / 4 Spe
 Ability: Immunity
 Mild Nature
@@ -13930,7 +13920,7 @@ Mild Nature
 - Hone Claws
 
 Seviper
-Level: 22
+Level: 23
 IVs: 5 HP / 2 Atk / 12 Def / 0 SpA / 4 SpD / 10 Spe
 Ability: Shed Skin
 Gentle Nature
@@ -13938,6 +13928,26 @@ Gentle Nature
 - Bite
 - Glare
 - Poison Tail
+
+Helioptile
+Level: 22
+IVs: 4 HP / 11 Atk / 2 Def / 3 SpA / 5 SpD / 9 Spe
+Ability: Dry Skin
+Serious Nature
+- Thunder Shock
+- Bulldoze
+- Quick Attack
+- Charge
+
+Chatot
+Level: 22
+IVs: 6 HP / 2 Atk / 3 Def / 12 SpA / 4 SpD / 7 Spe
+Ability: Keen Eye
+Quirky Nature
+- Chatter
+- Fury Attack
+- Sing
+- Taunt
 
 === TRAINER_TABITHA_MOSSDEEP ===
 Name: TABITHA
@@ -20852,18 +20862,18 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Electrike
-Level: 22
-IVs: 2 HP / 4 Atk / 2 Def / 4 SpA / 10 SpD / 0 Spe
-Ability: Static
-Brave Nature
-- Shock Wave
-- Bite
+Blitzle
+Level: 23
+IVs: 3 HP / 5 Atk / 2 Def / 14 SpA / 4 SpD / 10 Spe
+Ability: Motor Drive
+Gentle Nature
+- Spark
+- Flame Charge
 - Quick Attack
 - Thunder Wave
 
 Tranquill
-Level: 23
+Level: 24
 IVs: 4 HP / 2 Atk / 0 Def / 9 SpA / 1 SpD / 0 Spe
 Ability: Super Luck
 Docile Nature
@@ -20871,6 +20881,16 @@ Docile Nature
 - Quick Attack
 - Taunt
 - Swagger
+
+Buizel
+Level: 23
+IVs: 8 HP / 2 Atk / 4 Def / 11 SpA / 5 SpD / 3 Spe
+Ability: Swift Swim
+Lonely Nature
+- Water Gun
+- Bite
+- Quick Attack
+- Swift
 
 === TRAINER_JAIDEN ===
 Name: JAIDEN
@@ -20882,24 +20902,24 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Ninjask
-Level: 22
+Level: 23
 IVs: 2 HP / 11 Atk / 6 Def / 7 SpA / 3 SpD / 12 Spe
 Ability: Infiltrator
-Jolly Nature
+Serious Nature
 - Fury Cutter
 - Aerial Ace
 - Double Team
 - Screech
 
-Misdreavus
-Level: 23
-IVs: 0 HP / 6 Atk / 1 Def / 14 SpA / 1 SpD / 12 Spe
-Ability: Levitate
-Timid Nature
-- Hex
-- Astonish
-- Confuse Ray
-- Mean Look
+Honedge
+Level: 24
+IVs: 7 HP / 4 Atk / 0 Def / 5 SpA / 13 SpD / 12 Spe
+Ability: No Guard
+Rash Nature
+- Night Slash
+- Slash
+- Shadow Sneak
+- Metal Sound
 
 === TRAINER_ALIX ===
 Name: ALIX
@@ -20911,7 +20931,7 @@ Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
 Elgyem
-Level: 22
+Level: 23
 IVs: 2 HP / 6 Atk / 2 Def / 11 SpA / 3 SpD / 10 Spe
 Ability: Analytic
 Lax Nature
@@ -20920,7 +20940,7 @@ Lax Nature
 - Growl
 
 Kadabra
-Level: 23
+Level: 24
 IVs: 1 HP / 0 Atk / 4 Def / 0 SpA / 11 SpD / 5 Spe
 Ability: Synchronize
 Sassy Nature
@@ -20928,6 +20948,16 @@ Sassy Nature
 - Disable
 - Reflect
 - Kinesis
+
+Espurr
+Level: 23
+IVs: 6 HP / 12 Atk / 3 Def / 4 SpA / 10 SpD / 7 Spe
+Ability: Own Tempo
+Relaxed Nature
+- Psybeam
+- Disarming Voice
+- Fake Out
+- Covet
 
 === TRAINER_HELENE ===
 Name: HELENE
@@ -20938,18 +20968,8 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 22
-IVs: 6 HP / 4 Atk / 11 Def / 4 SpA / 6 SpD / 4 Spe
-Ability: Telepathy
-Bashful Nature
-- Force Palm
-- Psybeam
-- Feint
-- Detect
-
 Buneary
-Level: 23
+Level: 24
 IVs: 3 HP / 4 Atk / 12 Def / 5 SpA / 5 SpD / 6 Spe
 Ability: Limber
 Lonely Nature
@@ -20957,6 +20977,26 @@ Lonely Nature
 - Quick Attack
 - Pound
 - Baby-Doll Eyes
+
+Scraggy
+Level: 23
+IVs: 9 HP / 12 Atk / 5 Def / 2 SpA / 6 SpD / 3 Spe
+Ability: Shed Skin
+Careful Nature
+- Low Kick
+- Payback
+- Headbutt
+- Sand Attack
+
+Mienfoo
+Level: 23
+IVs: 11 HP / 3 Atk / 12 Def / 7 SpA / 2 SpD / 4 Spe
+Ability: Regenerator
+Docile Nature
+- Reversal
+- Fake Out
+- Fury Swipes
+- Detect
 
 === TRAINER_MARLENE ===
 Name: MARLENE
@@ -20967,23 +21007,25 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Spoink
-Level: 21
-IVs: 6 HP / 1 Atk / 12 Def / 5 SpA / 11 SpD / 1 Spe
-Ability: Thick Fat
-Impish Nature
-- Psybeam
-- Confusion
-- Psych Up
-
-Elgyem
+Munna
 Level: 22
-IVs: 5 HP / 5 Atk / 5 Def / 3 SpA / 11 SpD / 10 Spe
-Ability: Analytic
-Naive Nature
+IVs: 14 HP / 3 Atk / 9 Def / 5 SpA / 7 SpD / 1 Spe
+Ability: Synchronize
+Relaxed Nature
 - Psybeam
-- Confusion
-- Growl
+- Hypnosis
+- Moonlight
+- Defense Curl
+
+Gothita
+Level: 23
+IVs: 5 HP / 2 Atk / 11 Def / 6 SpA / 12 SpD / 3 Spe
+Ability: Frisk
+Impish Nature
+- Psyshock
+- Psybeam
+- Charm
+- Tickle
 
 === TRAINER_DEVAN ===
 Name: DEVAN
