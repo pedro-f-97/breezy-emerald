@@ -46,7 +46,8 @@ a new one. Details live in the other documents; history lives in git.
   corner of the Desert Passage, the Plume Fossil (Archen) in the mountains of
   Route 111, the Helix Fossil (Omanyte) under Route 105, and the Root and
   Claw Fossils each in its own place.
-- New underwater areas on Routes 105 and 108. Kyogre and Groudon can no longer be
+- New underwater areas on Routes 105, 108 and 130; the last one is now the way
+  to the Seafloor Cavern. Kyogre and Groudon can no longer be
   caught after the Hall of Fame.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions

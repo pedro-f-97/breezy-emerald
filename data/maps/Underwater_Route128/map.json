@@ -53,15 +53,7 @@
       "flag": "FLAG_HIDDEN_ITEM_UNDERWATER_128_PEARL"
     }
   ],
-  "warp_events": [
-    {
-      "x": 38,
-      "y": 26,
-      "elevation": 3,
-      "dest_map": "MAP_UNDERWATER_SEAFLOOR_CAVERN",
-      "dest_warp_id": "0"
-    }
-  ],
+  "warp_events": [],
   "coord_events": [],
   "bg_events": []
 }

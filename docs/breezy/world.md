@@ -510,6 +510,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Route 108**: a long rift in the west of the route can be dived into; its
   seaweed holds Jellicent besides the underwater species, with a Water Stone
   at one end and a Star Piece at the other.
+- **Route 130**: a Dive spot near the east end leads to the Seafloor Cavern,
+  whose entrance under Route 128 is closed. The cavern is on Route 130 in the
+  region map, the scene after Kyogre awakens takes place on this route's
+  sandbank, and the storm also covers Routes 129 and 130 from then on.
 - **After the Hall of Fame**: there is no abnormal weather, so the Marine
   and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six

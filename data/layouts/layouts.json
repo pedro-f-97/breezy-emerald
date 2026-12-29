@@ -9466,6 +9466,17 @@
       "border_filepath": "data/layouts/MirageIsland/border.bin",
       "blockdata_filepath": "data/layouts/MirageIsland/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE130",
+      "name": "Underwater_Route130_Layout",
+      "width": 80,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/Underwater_Route130/border.bin",
+      "blockdata_filepath": "data/layouts/Underwater_Route130/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

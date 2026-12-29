@@ -194,6 +194,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Steven's Call after the Aqua Hideout | Implemented – Untested | `world.md` |
 | Route 105 Underwater Cavern and Helix Fossil | Implemented – Untested | `world.md`, `pokemon.md` |
 | Route 108 Underwater Rift | Implemented – Untested | `world.md` |
+| Seafloor Cavern Entrance on Route 130 | Implemented – Untested | `world.md` |
 | Abnormal Weather after the Hall of Fame Removed | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |

@@ -251,7 +251,7 @@ static const struct Landmark *const Landmarks_Route125_2[]  =
     NULL,
 };
 
-static const struct Landmark *const Landmarks_Route128_1[]  =
+static const struct Landmark *const Landmarks_Route130_2[]  =
 {
     &Landmark_SeafloorCavern,
     NULL,
@@ -317,7 +317,7 @@ static const struct LandmarkList sLandmarkLists[] =
 #endif
     {MAPSEC_ROUTE_124, 7, Landmarks_Route124_7},
     {MAPSEC_ROUTE_125, 2, Landmarks_Route125_2},
-    {MAPSEC_ROUTE_128, 1, Landmarks_Route128_1},
+    {MAPSEC_ROUTE_130, 2, Landmarks_Route130_2},
     {MAPSEC_ROUTE_132, 0, Landmarks_OceanCurrent},
     {MAPSEC_ROUTE_132, 1, Landmarks_OceanCurrent},
     {MAPSEC_ROUTE_133, 0, Landmarks_OceanCurrent},
