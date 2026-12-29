@@ -103,6 +103,7 @@ a new one. Details live in the other documents; history lives in git.
 - Team Aqua searches the Abandoned Ship and Matt escapes with the Blue Orb.
   Until then, Frillish and Jellicent attacking three Wailord block Route 108.
 - Shelly guards the stolen submarine in the Aqua Hideout.
+- Matt and more Team Aqua Grunts guard the way to Archie in the Seafloor Cavern.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there

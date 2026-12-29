@@ -287,9 +287,25 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Poochyena
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt
+Level: 56
+IVs: 12 HP / 18 Atk / 7 Def / 9 SpA / 5 SpD / 10 Spe
+Ability: Shell Armor
+Naughty Nature
+- Crabhammer
+- Knock Off
+- Double Hit
+- Leer
+
+Pelipper @ Oran Berry
+Level: 56
+IVs: 9 HP / 6 Atk / 15 Def / 17 SpA / 4 SpD / 8 Spe
+Ability: Keen Eye
+Docile Nature
+- Hurricane
+- Water Pulse
+- Quick Attack
+- Protect
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_2 ===
 Name: GRUNT
@@ -300,9 +316,15 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wailord @ Sitrus Berry
+Level: 57
+IVs: 21 HP / 8 Atk / 4 Def / 16 SpA / 7 SpD / 5 Spe
+Ability: Water Veil
+Mild Nature
+- Water Spout
+- Hydro Pump
+- Body Slam
+- Amnesia
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_3 ===
 Name: GRUNT
@@ -313,9 +335,25 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Zubat
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starmie
+Level: 56
+IVs: 7 HP / 3 Atk / 10 Def / 11 SpA / 8 SpD / 20 Spe
+Ability: Illuminate
+Timid Nature
+- Surf
+- Psybeam
+- Confuse Ray
+- Minimize
+
+Qwilfish @ Pecha Berry
+Level: 56
+IVs: 14 HP / 9 Atk / 17 Def / 6 SpA / 5 SpD / 7 Spe
+Ability: Intimidate
+Bold Nature
+- Poison Jab
+- Brine
+- Spikes
+- Destiny Bond
 
 === TRAINER_GABRIELLE_1 ===
 Name: GABRIELLE
@@ -440,9 +478,35 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dewgong
+Level: 56
+IVs: 18 HP / 15 Atk / 6 Def / 8 SpA / 10 SpD / 3 Spe
+Ability: Thick Fat
+Brave Nature
+- Aqua Tail
+- Ice Shard
+- Take Down
+- Encore
+
+Lanturn
+Level: 56
+IVs: 10 HP / 4 Atk / 9 Def / 16 SpA / 7 SpD / 11 Spe
+Ability: Volt Absorb
+Bashful Nature
+- Hydro Pump
+- Spark
+- Confuse Ray
+- Flail
+
+Slowking @ Persim Berry
+Level: 57
+IVs: 15 HP / 7 Atk / 5 Def / 9 SpA / 19 SpD / 2 Spe
+Ability: Oblivious
+Sassy Nature
+- Surf
+- Power Gem
+- Disable
+- Yawn
 
 === TRAINER_DECLAN ===
 Name: DECLAN
@@ -843,22 +907,69 @@ Mightyena
 Level: 28
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-=== TRAINER_SHELLY_SEAFLOOR_CAVERN ===
-Name: SHELLY
+=== TRAINER_MATT_SEAFLOOR_CAVERN ===
+Name: MATT
 Class: Aqua Admin
-Pic: Aqua Admin F
-Gender: Female
+Pic: Aqua Admin M
+Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Sharpedo
-Level: 37
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tentacruel @ Black Sludge
+Level: 58
+IVs: 25 HP / 5 Atk / 11 Def / 10 SpA / 26 SpD / 9 Spe
+EVs: 100 HP / 30 Def / 30 SpA / 90 SpD / 10 Spe
+Ability: Liquid Ooze
+Calm Nature
+- Scald
+- Sludge Bomb
+- Toxic Spikes
+- Knock Off
 
-Mightyena
-Level: 37
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Crawdaunt @ Sitrus Berry
+Level: 58
+IVs: 22 HP / 27 Atk / 10 Def / 6 SpA / 9 SpD / 8 Spe
+EVs: 90 HP / 120 Atk / 20 Def / 20 SpD / 10 Spe
+Ability: Adaptability
+Adamant Nature
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Swords Dance
+
+Cloyster @ White Herb
+Level: 59
+IVs: 10 HP / 26 Atk / 13 Def / 5 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 120 Atk / 20 Def / 10 SpD / 80 Spe
+Ability: Skill Link
+Adamant Nature
+- Icicle Spear
+- Razor Shell
+- Rock Blast
+- Shell Smash
+
+Gyarados @ Wacan Berry
+Level: 59
+IVs: 12 HP / 25 Atk / 9 Def / 7 SpA / 11 SpD / 24 Spe
+EVs: 40 HP / 110 Atk / 20 Def / 10 SpD / 80 Spe
+Ability: Intimidate
+Jolly Nature
+- Waterfall
+- Crunch
+- Earthquake
+- Dragon Dance
+
+Sharpedo @ Life Orb
+Level: 60
+IVs: 14 HP / 31 Atk / 10 Def / 6 SpA / 9 SpD / 31 Spe
+EVs: 50 HP / 160 Atk / 20 Def / 20 SpD / 100 Spe
+Ability: Speed Boost
+Adamant Nature
+- Liquidation
+- Crunch
+- Psychic Fangs
+- Protect
 
 === TRAINER_ARCHIE ===
 Name: ARCHIE
@@ -866,21 +977,74 @@ Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
 Music: Aqua
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Mightyena
-Level: 41
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Pelipper @ Damp Rock
+Level: 60
+IVs: 27 HP / 5 Atk / 24 Def / 13 SpA / 10 SpD / 9 Spe
+EVs: 110 HP / 90 Def / 30 SpA / 20 SpD / 10 Spe
+Ability: Drizzle
+Bold Nature
+- Hurricane
+- Scald
+- U-turn
+- Roost
 
-Crobat
-Level: 41
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Lanturn @ Leftovers
+Level: 60
+IVs: 26 HP / 6 Atk / 8 Def / 25 SpA / 13 SpD / 10 Spe
+EVs: 90 HP / 30 Def / 100 SpA / 30 SpD / 10 Spe
+Ability: Volt Absorb
+Modest Nature
+- Thunder
+- Hydro Pump
+- Ice Beam
+- Thunder Wave
 
-Sharpedo
-Level: 43
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Starmie @ Expert Belt
+Level: 60
+IVs: 11 HP / 4 Atk / 10 Def / 27 SpA / 9 SpD / 22 Spe
+EVs: 30 HP / 20 Def / 120 SpA / 10 SpD / 80 Spe
+Ability: Analytic
+Modest Nature
+- Surf
+- Psychic
+- Thunderbolt
+- Ice Beam
+
+Lapras @ Sitrus Berry
+Level: 61
+IVs: 24 HP / 7 Atk / 12 Def / 26 SpA / 11 SpD / 8 Spe
+EVs: 100 HP / 40 Def / 90 SpA / 20 SpD / 10 Spe
+Ability: Hydration
+Modest Nature
+- Surf
+- Freeze-Dry
+- Thunder
+- Rest
+
+Kingdra @ Mystic Water
+Level: 61
+IVs: 13 HP / 8 Atk / 10 Def / 27 SpA / 12 SpD / 25 Spe
+EVs: 50 HP / 20 Def / 120 SpA / 10 SpD / 60 Spe
+Ability: Swift Swim
+Modest Nature
+- Surf
+- Draco Meteor
+- Ice Beam
+- Flash Cannon
+
+Sharpedo @ Focus Sash
+Level: 62
+IVs: 18 HP / 31 Atk / 12 Def / 9 SpA / 13 SpD / 31 Spe
+EVs: 60 HP / 160 Atk / 20 Def / 10 SpD / 100 Spe
+Ability: Speed Boost
+Adamant Nature
+- Liquidation
+- Crunch
+- Earthquake
+- Ice Fang
 
 === TRAINER_LEAH ===
 Name: LEAH
@@ -12236,18 +12400,44 @@ Naive Nature
 - Quick Attack
 - Detect
 
-=== TRAINER_MISSY ===
-Name: MISSY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+=== TRAINER_GRUNT_SEAFLOOR_CAVERN_6 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Goldeen
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel
+Level: 56
+IVs: 6 HP / 14 Atk / 8 Def / 5 SpA / 18 SpD / 9 Spe
+Ability: Liquid Ooze
+Impish Nature
+- Sludge Wave
+- Bubble Beam
+- Screech
+- Wrap
+
+Octillery @ Rawst Berry
+Level: 56
+IVs: 11 HP / 10 Atk / 3 Def / 17 SpA / 6 SpD / 8 Spe
+Ability: Suction Cups
+Quirky Nature
+- Octazooka
+- Aurora Beam
+- Rock Blast
+- Focus Energy
+
+Mantine
+Level: 57
+IVs: 8 HP / 2 Atk / 11 Def / 7 SpA / 21 SpD / 15 Spe
+Ability: Water Veil
+Calm Nature
+- Hydro Pump
+- Wing Attack
+- Bounce
+- Supersonic
 
 === TRAINER_ALICE ===
 Name: ALICE
@@ -12507,18 +12697,34 @@ IVs: 8 HP / 2 Atk / 10 Def / 17 SpA / 7 SpD / 14 Spe
 - Power Gem
 - Recover
 
-=== TRAINER_DANA ===
-Name: DANA
-Class: Swimmer F
-Pic: Swimmer F
+=== TRAINER_GRUNT_SEAFLOOR_CAVERN_7 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt F
 Gender: Female
-Music: Swimmer
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Azumarill
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowbro @ Oran Berry
+Level: 57
+IVs: 16 HP / 10 Atk / 20 Def / 9 SpA / 4 SpD / 6 Spe
+Ability: Own Tempo
+Lax Nature
+- Surf
+- Zen Headbutt
+- Curse
+- Slack Off
+
+Sharpedo
+Level: 57
+IVs: 5 HP / 20 Atk / 7 Def / 8 SpA / 11 SpD / 16 Spe
+Ability: Rough Skin
+Hasty Nature
+- Liquidation
+- Night Slash
+- Poison Fang
+- Screech
 
 === TRAINER_SIENNA ===
 Name: SIENNA
@@ -12537,18 +12743,44 @@ Luvdisc
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_DEBRA ===
-Name: DEBRA
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+=== TRAINER_GRUNT_SEAFLOOR_CAVERN_8 ===
+Name: GRUNT
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Seaking
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sharpedo @ Black Glasses
+Level: 58
+IVs: 10 HP / 22 Atk / 5 Def / 7 SpA / 9 SpD / 18 Spe
+Ability: Rough Skin
+Adamant Nature
+- Liquidation
+- Crunch
+- Ice Fang
+- Aqua Jet
+
+Starmie @ Mystic Water
+Level: 58
+IVs: 9 HP / 4 Atk / 11 Def / 21 SpA / 7 SpD / 19 Spe
+Ability: Natural Cure
+Timid Nature
+- Surf
+- Psychic
+- Power Gem
+- Recover
+
+Tentacruel @ Sitrus Berry
+Level: 58
+IVs: 17 HP / 6 Atk / 10 Def / 8 SpA / 22 SpD / 5 Spe
+Ability: Clear Body
+Calm Nature
+- Surf
+- Sludge Wave
+- Hex
+- Acid Armor
 
 === TRAINER_LINDA ===
 Name: LINDA
@@ -15560,13 +15792,35 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Mightyena
-Level: 35
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Crawdaunt @ Lum Berry
+Level: 57
+IVs: 13 HP / 19 Atk / 9 Def / 3 SpA / 8 SpD / 6 Spe
+Ability: Hyper Cutter
+Careful Nature
+- Crabhammer
+- Crunch
+- Swords Dance
+- Protect
 
-Golbat
-Level: 35
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Qwilfish
+Level: 57
+IVs: 7 HP / 15 Atk / 11 Def / 10 SpA / 4 SpD / 17 Spe
+Ability: Swift Swim
+Rash Nature
+- Aqua Tail
+- Pin Missile
+- Toxic
+- Minimize
+
+Lanturn
+Level: 57
+IVs: 19 HP / 5 Atk / 14 Def / 8 SpA / 9 SpD / 4 Spe
+Ability: Water Absorb
+Relaxed Nature
+- Hydro Pump
+- Discharge
+- Thunder Wave
+- Aqua Ring
 
 === TRAINER_GRUNT_PETALBURG_WOODS_2 ===
 Name: GRUNT

@@ -515,6 +515,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   region map, the scene after Kyogre awakens takes place on this route's
   sandbank, and the storm also covers Routes 129 and 130 from then on.
   Some swimmers from Route 134 to Route 130 hint at the submarine passing east.
+- **Seafloor Cavern**: Matt waits near the entrance of the last cavern, before
+  Archie, and Shelly is not there; there are three more Grunts than in base
+  Emerald.
 - **After the Hall of Fame**: there is no abnormal weather, so the Marine
   and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six

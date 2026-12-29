@@ -1,6 +1,11 @@
 SeafloorCavern_Room9_MapScripts::
 	.byte 0
 
+SeafloorCavern_Room9_EventScript_Matt::
+	trainerbattle_single TRAINER_MATT_SEAFLOOR_CAVERN, SeafloorCavern_Room9_Text_MattIntro, SeafloorCavern_Room9_Text_MattDefeat
+	msgbox SeafloorCavern_Room9_Text_MattPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 SeafloorCavern_Room9_EventScript_ArchieAwakenKyogre::
 	lockall
 	setvar VAR_0x8004, LOCALID_SEAFLOOR_CAVERN_ARCHIE
@@ -214,6 +219,24 @@ SeafloorCavern_Room9_Movement_Delay32:
 	delay_16
 	delay_16
 	step_end
+
+SeafloorCavern_Room9_Text_MattIntro:
+	.string "MATT: Hoo-hah! You again!\p"
+	.string "You beat me on the ship, and you\n"
+	.string "beat SHELLY in our own HIDEOUT!\p"
+	.string "Our BOSS is just ahead with the\n"
+	.string "BLUE ORB.\p"
+	.string "You won't take one more step!$"
+
+SeafloorCavern_Room9_Text_MattDefeat:
+	.string "Hoo-hah…\n"
+	.string "Still not enough!$"
+
+SeafloorCavern_Room9_Text_MattPostBattle:
+	.string "MATT: Go on, then, kid.\n"
+	.string "But you're too late!\p"
+	.string "Our BOSS must be standing in front\n"
+	.string "of KYOGRE by now!$"
 
 SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
 	.string "ARCHIE: Hold it right there.$"
