@@ -26,7 +26,7 @@
 #define TRAINER_GRUNT_WEATHER_INST_3         19
 #define TRAINER_MEGAN                        20 // Breezy Emerald: Route 104
 #define TRAINER_HUGO                         21 // Breezy Emerald: Route 104
-#define TRAINER_GRUNT_SPACE_CENTER_1         22
+#define TRAINER_WALLY_LILYCOVE               22 // Breezy Emerald: reuses the unused TRAINER_GRUNT_SPACE_CENTER_1 entry
 #define TRAINER_GRUNT_MT_PYRE_1              23
 #define TRAINER_GRUNT_MT_PYRE_2              24
 #define TRAINER_GRUNT_MT_PYRE_3              25

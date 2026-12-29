@@ -9,6 +9,7 @@ LilycoveCity_OnTransition:
 	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_REPORTER
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	call Common_EventScript_SetupRivalGfxId
+	call LilycoveCity_EventScript_SetUpRivalAndWally
 	end
 
 LilycoveCity_OnLoad:
@@ -29,6 +30,159 @@ LilycoveCity_EventScript_SetWailmerMetatiles::
 	setmetatile 77, 17, METATILE_Lilycove_Wailmer2, TRUE
 	setmetatile 78, 17, METATILE_Lilycove_Wailmer3, TRUE
 	return
+
+@ Breezy Emerald: after Steven's house and the Mossdeep Gym, the rival and Wally wait
+@ by the way to Route 121 and Wally battles the player before they go to Mt. Pyre.
+@ VAR_LILYCOVE_CITY_STATE: 0 not met, 1 battled but not beaten, 2 the player asked for
+@ more time (they no longer stop the player), 3 beaten.
+LilycoveCity_EventScript_SetUpRivalAndWally::
+	setflag FLAG_HIDE_LILYCOVE_CITY_RIVAL
+	setflag FLAG_HIDE_LILYCOVE_CITY_WALLY
+	goto_if_unset FLAG_RECEIVED_HM_DIVE, Common_EventScript_NopReturn
+	goto_if_unset FLAG_BADGE07_GET, Common_EventScript_NopReturn
+	goto_if_ge VAR_LILYCOVE_CITY_STATE, 3, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_LILYCOVE_CITY_RIVAL
+	clearflag FLAG_HIDE_LILYCOVE_CITY_WALLY
+	goto_if_eq VAR_LILYCOVE_CITY_STATE, 2, Common_EventScript_NopReturn
+	setvar VAR_TEMP_1, 1
+	return
+
+LilycoveCity_EventScript_WallyTrigger::
+	lockall
+	setvar VAR_TEMP_1, 0
+	setvar VAR_TEMP_2, 1  @ all three are in place to walk away west
+	playse SE_PIN
+	applymovement LOCALID_LILYCOVE_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	getplayerxy VAR_TEMP_3, VAR_TEMP_4
+	call_if_eq VAR_TEMP_4, 15, LilycoveCity_EventScript_PlayerToRow15
+	call_if_eq VAR_TEMP_4, 16, LilycoveCity_EventScript_PlayerToRow16
+	call_if_eq VAR_TEMP_4, 18, LilycoveCity_EventScript_PlayerToRow18
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_LILYCOVE_RIVAL, LilycoveCity_Movement_ApproachPlayer
+	applymovement LOCALID_LILYCOVE_WALLY, LilycoveCity_Movement_ApproachPlayer
+	waitmovement 0
+	goto LilycoveCity_EventScript_WallyChallenge
+	end
+
+LilycoveCity_EventScript_PlayerToRow15::
+	applymovement LOCALID_PLAYER, LilycoveCity_Movement_PlayerDown2
+	waitmovement 0
+	return
+
+LilycoveCity_EventScript_PlayerToRow16::
+	applymovement LOCALID_PLAYER, LilycoveCity_Movement_PlayerDown1
+	waitmovement 0
+	return
+
+LilycoveCity_EventScript_PlayerToRow18::
+	applymovement LOCALID_PLAYER, LilycoveCity_Movement_PlayerUp1
+	waitmovement 0
+	return
+
+LilycoveCity_EventScript_Rival::
+LilycoveCity_EventScript_Wally::
+	lockall
+	faceplayer
+	setvar VAR_TEMP_1, 0
+	setvar VAR_TEMP_2, 0
+	goto LilycoveCity_EventScript_WallyChallenge
+	end
+
+LilycoveCity_EventScript_WallyChallenge::
+	playbgm MUS_FOLLOW_ME, FALSE
+	goto_if_eq VAR_LILYCOVE_CITY_STATE, 0, LilycoveCity_EventScript_WallyFirstBattle
+	call_if_eq VAR_LILYCOVE_CITY_STATE, 1, LilycoveCity_EventScript_WallyAskAfterLoss
+	call_if_eq VAR_LILYCOVE_CITY_STATE, 2, LilycoveCity_EventScript_WallyAskAgain
+	goto_if_eq VAR_RESULT, NO, LilycoveCity_EventScript_WallyWaits
+	goto LilycoveCity_EventScript_WallyHealAndBattle
+	end
+
+LilycoveCity_EventScript_WallyAskAfterLoss::
+	msgbox LilycoveCity_Text_WallyIWon, MSGBOX_YESNO
+	return
+
+LilycoveCity_EventScript_WallyAskAgain::
+	msgbox LilycoveCity_Text_WallyAreYouReady, MSGBOX_YESNO
+	return
+
+LilycoveCity_EventScript_WallyWaits::
+	setvar VAR_LILYCOVE_CITY_STATE, 2
+	msgbox LilycoveCity_Text_WallyTakeYourTime, MSGBOX_DEFAULT
+	closemessage
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+LilycoveCity_EventScript_WallyFirstBattle::
+	msgbox LilycoveCity_Text_RivalGotMindBadge, MSGBOX_DEFAULT
+	msgbox LilycoveCity_Text_WallyTateAndLiza, MSGBOX_DEFAULT
+	msgbox LilycoveCity_Text_WallyIntro, MSGBOX_DEFAULT
+	goto LilycoveCity_EventScript_WallyHealAndBattle
+	end
+
+LilycoveCity_EventScript_WallyHealAndBattle::
+	msgbox LilycoveCity_Text_WallyLetMeHeal, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	msgbox LilycoveCity_Text_WallyHereICome, MSGBOX_DEFAULT
+	@ A loss always brings the player back to this city
+	setrespawn HEAL_LOCATION_LILYCOVE_CITY
+	setvar VAR_LILYCOVE_CITY_STATE, 1
+	trainerbattle_no_intro TRAINER_WALLY_LILYCOVE, LilycoveCity_Text_WallyDefeat
+	msgbox LilycoveCity_Text_WallyWeCanDoThis, MSGBOX_DEFAULT
+	msgbox LilycoveCity_Text_RivalLastOneIsASlowpoke, MSGBOX_DEFAULT
+	msgbox LilycoveCity_Text_WallyWaitForMe, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_LILYCOVE_CITY_STATE, 3
+	call_if_eq VAR_TEMP_2, 0, LilycoveCity_EventScript_RivalAndWallyFade
+	call_if_eq VAR_TEMP_2, 1, LilycoveCity_EventScript_RivalAndWallyRunWest
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+LilycoveCity_EventScript_RivalAndWallyFade::
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_LILYCOVE_RIVAL
+	removeobject LOCALID_LILYCOVE_WALLY
+	fadescreen FADE_FROM_BLACK
+	return
+
+LilycoveCity_EventScript_RivalAndWallyRunWest::
+	applymovement LOCALID_LILYCOVE_RIVAL, LilycoveCity_Movement_RunWest
+	delay 24
+	applymovement LOCALID_LILYCOVE_WALLY, LilycoveCity_Movement_RunWest
+	waitmovement 0
+	removeobject LOCALID_LILYCOVE_RIVAL
+	removeobject LOCALID_LILYCOVE_WALLY
+	return
+
+LilycoveCity_Movement_PlayerDown2:
+	walk_down
+LilycoveCity_Movement_PlayerDown1:
+	walk_down
+	step_end
+
+LilycoveCity_Movement_PlayerUp1:
+	walk_up
+	step_end
+
+LilycoveCity_Movement_ApproachPlayer:
+	walk_right
+	walk_right
+	step_end
+
+LilycoveCity_Movement_RunWest:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
 
 LilycoveCity_EventScript_BerryGentleman::
 	lock
@@ -172,172 +326,6 @@ LilycoveCity_EventScript_MoveDeletersHouseSign::
 	msgbox LilycoveCity_Text_MoveDeletersHouseSign, MSGBOX_SIGN
 	end
 
-LilycoveCity_EventScript_Rival::
-	lock
-	faceplayer
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, LilycoveCity_EventScript_May
-	goto_if_eq VAR_RESULT, FEMALE, LilycoveCity_EventScript_Brendan
-	end
-
-LilycoveCity_EventScript_May::
-	playbgm MUS_ENCOUNTER_MAY, TRUE
-	call_if_set FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE, LilycoveCity_EventScript_MayAskToBattleAgain
-	call_if_unset FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE, LilycoveCity_EventScript_MayAskToBattle
-	goto_if_eq VAR_RESULT, NO, LilycoveCity_EventScript_DeclineMayBattle
-	msgbox LilycoveCity_Text_MayWontBeBeaten, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, LilycoveCity_EventScript_BattleMayTreecko
-	case 1, LilycoveCity_EventScript_BattleMayTorchic
-	case 2, LilycoveCity_EventScript_BattleMayMudkip
-	end
-
-LilycoveCity_EventScript_MayAskToBattleAgain::
-	msgbox LilycoveCity_Text_MayBattleMe, MSGBOX_YESNO
-	return
-
-LilycoveCity_EventScript_MayAskToBattle::
-	msgbox LilycoveCity_Text_MayShoppingLetsBattle, MSGBOX_YESNO
-	return
-
-LilycoveCity_EventScript_DeclineMayBattle::
-	setflag FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE
-	msgbox LilycoveCity_Text_MayNotRaisingPokemon, MSGBOX_DEFAULT
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	release
-	end
-
-LilycoveCity_EventScript_Brendan::
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
-	call_if_set FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE, LilycoveCity_EventScript_BrendanAskToBattleAgain
-	call_if_unset FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE, LilycoveCity_EventScript_BrendanAskToBattle
-	goto_if_eq VAR_RESULT, NO, LilycoveCity_EventScript_DeclineBrendanBattle
-	msgbox LilycoveCity_Text_BrendanWontBeBeaten, MSGBOX_DEFAULT
-	switch VAR_STARTER_MON
-	case 0, LilycoveCity_EventScript_BattleBrendanTreecko
-	case 1, LilycoveCity_EventScript_BattleBrendanTorchic
-	case 2, LilycoveCity_EventScript_BattleBrendanMudkip
-	end
-
-LilycoveCity_EventScript_BrendanAskToBattleAgain::
-	msgbox LilycoveCity_Text_BrendanBattleMe, MSGBOX_YESNO
-	return
-
-LilycoveCity_EventScript_BrendanAskToBattle::
-	msgbox LilycoveCity_Text_BrendanShoppingLetsBattle, MSGBOX_YESNO
-	return
-
-LilycoveCity_EventScript_DeclineBrendanBattle::
-	setflag FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE
-	msgbox LilycoveCity_Text_BrendanNoConfidence, MSGBOX_DEFAULT
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	release
-	end
-
-LilycoveCity_EventScript_BattleMayTreecko::
-	trainerbattle_no_intro TRAINER_MAY_LILYCOVE_TREECKO, LilycoveCity_Text_MayDefeat
-	goto LilycoveCity_EventScript_DefeatedMay
-	end
-
-LilycoveCity_EventScript_BattleMayTorchic::
-	trainerbattle_no_intro TRAINER_MAY_LILYCOVE_TORCHIC, LilycoveCity_Text_MayDefeat
-	goto LilycoveCity_EventScript_DefeatedMay
-	end
-
-LilycoveCity_EventScript_BattleMayMudkip::
-	trainerbattle_no_intro TRAINER_MAY_LILYCOVE_MUDKIP, LilycoveCity_Text_MayDefeat
-	goto LilycoveCity_EventScript_DefeatedMay
-	end
-
-LilycoveCity_EventScript_BattleBrendanTreecko::
-	trainerbattle_no_intro TRAINER_BRENDAN_LILYCOVE_TREECKO, LilycoveCity_Text_BrendanDefeat
-	goto LilycoveCity_EventScript_DefeatedBrendan
-	end
-
-LilycoveCity_EventScript_BattleBrendanTorchic::
-	trainerbattle_no_intro TRAINER_BRENDAN_LILYCOVE_TORCHIC, LilycoveCity_Text_BrendanDefeat
-	goto LilycoveCity_EventScript_DefeatedBrendan
-	end
-
-LilycoveCity_EventScript_BattleBrendanMudkip::
-	trainerbattle_no_intro TRAINER_BRENDAN_LILYCOVE_MUDKIP, LilycoveCity_Text_BrendanDefeat
-	goto LilycoveCity_EventScript_DefeatedBrendan
-	end
-
-LilycoveCity_EventScript_DefeatedMay::
-	msgbox LilycoveCity_Text_MayGoingBackToLittleroot, MSGBOX_DEFAULT
-	setvar VAR_RESULT, FALSE
-	call_if_set FLAG_BADGE06_GET, LilycoveCity_EventScript_CheckFinalBadge
-	call_if_eq VAR_RESULT, FALSE, LilycoveCity_EventScript_MayCollectBadges
-	call_if_eq VAR_RESULT, TRUE, LilycoveCity_EventScript_MayPokemonLeague
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_2F_PICHU_DOLL
-	goto LilycoveCity_EventScript_RivalFlyAway
-	end
-
-LilycoveCity_EventScript_CheckFinalBadge::
-	goto_if_set FLAG_BADGE08_GET, LilycoveCity_EventScript_HasFinalBadge
-	return
-
-LilycoveCity_EventScript_HasFinalBadge::
-	setvar VAR_RESULT, TRUE
-	return
-
-LilycoveCity_EventScript_MayCollectBadges::
-	msgbox LilycoveCity_Text_MayYouGoingToCollectBadges, MSGBOX_DEFAULT
-	return
-
-LilycoveCity_EventScript_MayPokemonLeague::
-	goto_if_set FLAG_SYS_GAME_CLEAR, LilycoveCity_EventScript_MayBattleFrontier
-	msgbox LilycoveCity_Text_MayYouGoingToPokemonLeague, MSGBOX_DEFAULT
-	return
-
-LilycoveCity_EventScript_MayBattleFrontier::
-	msgbox LilycoveCity_Text_MayYouGoingToBattleFrontier, MSGBOX_DEFAULT
-	return
-
-LilycoveCity_EventScript_DefeatedBrendan::
-	msgbox LilycoveCity_Text_BrendanGoingBackToLittleroot, MSGBOX_DEFAULT
-	setvar VAR_RESULT, FALSE
-	call_if_set FLAG_BADGE06_GET, LilycoveCity_EventScript_CheckFinalBadge
-	call_if_eq VAR_RESULT, FALSE, LilycoveCity_EventScript_BrendanCollectBadges
-	call_if_eq VAR_RESULT, TRUE, LilycoveCity_EventScript_BrendanPokemonLeague
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_BEDROOM
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F_SWABLU_DOLL
-	goto LilycoveCity_EventScript_RivalFlyAway
-	end
-
-LilycoveCity_EventScript_BrendanCollectBadges::
-	msgbox LilycoveCity_Text_BrendanYouGoingToCollectBadges, MSGBOX_DEFAULT
-	return
-
-LilycoveCity_EventScript_BrendanPokemonLeague::
-	goto_if_set FLAG_SYS_GAME_CLEAR, LilycoveCity_EventScript_BrendanBattleFrontier
-	msgbox LilycoveCity_Text_BrendanYouGoingToPokemonLeague, MSGBOX_DEFAULT
-	return
-
-LilycoveCity_EventScript_BrendanBattleFrontier::
-	msgbox LilycoveCity_Text_BrendanYouGoingToBattleFrontier, MSGBOX_DEFAULT
-	return
-
-LilycoveCity_EventScript_RivalFlyAway::
-	closemessage
-	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown
-	waitmovement 0
-	delay 50
-	setfieldeffectargument 0, 1
-	dofieldeffect FLDEFF_NPCFLY_OUT
-	delay 15
-	removeobject VAR_LAST_TALKED
-	waitfieldeffect FLDEFF_NPCFLY_OUT
-	savebgm MUS_DUMMY
-	fadedefaultbgm
-	setflag FLAG_MET_RIVAL_LILYCOVE
-	release
-	end
-
 LilycoveCity_EventScript_SchoolKidM::
 	lock
 	faceplayer
@@ -354,139 +342,6 @@ LilycoveCity_EventScript_KnowAboutBerryBlender::
 LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 	msgbox LilycoveCity_Text_ExplainBerryBlender, MSGBOX_DEFAULT
 	return
-
-LilycoveCity_Text_MayShoppingLetsBattle:
-	.string "MAY: Oh, hey?\n"
-	.string "{PLAYER}{KUN}, are you shopping, too?\p"
-	.string "I bought a whole bunch of DOLLS and\n"
-	.string "POSTERS.\p"
-	.string "Of course, I've also caught a lot of\n"
-	.string "POKéMON, and I'm raising them\l"
-	.string "properly, too.\p"
-	.string "Actually, I'm more worried if you're\n"
-	.string "raising POKéMON properly, {PLAYER}{KUN}.\p"
-	.string "I'll battle with you, so you can show\n"
-	.string "me your POKéMON, {PLAYER}{KUN}.$"
-
-LilycoveCity_Text_MayNotRaisingPokemon:
-	.string "MAY: Oh, why? {PLAYER}{KUN}, haven't you\n"
-	.string "been raising your POKéMON?\p"
-	.string "That's not a very good showing as a\n"
-	.string "TRAINER…$"
-
-LilycoveCity_Text_MayBattleMe:
-	.string "MAY: Come on, battle with me, so I can\n"
-	.string "check out your POKéMON!$"
-
-LilycoveCity_Text_MayWontBeBeaten:
-	.string "MAY: The POKéMON I raised won't be\n"
-	.string "beaten by your POKéMON, {PLAYER}{KUN}!$"
-
-LilycoveCity_Text_MayDefeat:
-	.string "… … … … … … … …\p"
-	.string "I remember the battle I had with you,\n"
-	.string "{PLAYER}{KUN}, on ROUTE 103.\p"
-	.string "That battle helped you become this\n"
-	.string "strong, {PLAYER}{KUN}, didn't it?$"
-
-LilycoveCity_Text_MayGoingBackToLittleroot:
-	.string "MAY: I'm thinking of going back to\n"
-	.string "LITTLEROOT soon.\p"
-	.string "I've caught a decent group of POKéMON,\n"
-	.string "and my POKéDEX is coming along, so\l"
-	.string "I'm going home to show my dad.$"
-
-LilycoveCity_Text_MayYouGoingToCollectBadges:
-	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Collect all the GYM BADGES and take\n"
-	.string "the POKéMON LEAGUE challenge?\p"
-	.string "Well, while you're collecting BADGES,\n"
-	.string "{PLAYER}{KUN}, I'm going to work on my\l"
-	.string "POKéDEX. I'll complete it before you!\p"
-	.string "See you!$"
-
-LilycoveCity_Text_MayYouGoingToPokemonLeague:
-	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Are you taking the POKéMON LEAGUE\n"
-	.string "challenge?\p"
-	.string "Or, are you going to complete your\n"
-	.string "POKéDEX?\p"
-	.string "I might've lost to you in battling,\n"
-	.string "but I'll finish my POKéDEX before you!\p"
-	.string "See you!$"
-
-LilycoveCity_Text_MayYouGoingToBattleFrontier:
-	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Are you taking the BATTLE FRONTIER\n"
-	.string "challenge?\p"
-	.string "Or, are you going to complete your\n"
-	.string "POKéDEX?\p"
-	.string "I might've lost to you in battling,\n"
-	.string "but I'll finish my POKéDEX before you!\p"
-	.string "See you!$"
-
-LilycoveCity_Text_BrendanShoppingLetsBattle:
-	.string "BRENDAN: Oh, hey, it's {PLAYER}.\p"
-	.string "I'm running an errand for my dad.\n"
-	.string "No, I'm not buying any DOLLS.\p"
-	.string "Anyways, it's been a while.\p"
-	.string "Want to have a battle to see who's been\n"
-	.string "raising POKéMON better?$"
-
-LilycoveCity_Text_BrendanNoConfidence:
-	.string "BRENDAN: Oh, what's the matter?\n"
-	.string "Don't have the confidence?$"
-
-LilycoveCity_Text_BrendanBattleMe:
-	.string "BRENDAN: Want to battle to see who's\n"
-	.string "been raising POKéMON better?$"
-
-LilycoveCity_Text_BrendanWontBeBeaten:
-	.string "BRENDAN: Aww, but you know I'm not\n"
-	.string "going to lose to no {PLAYER}.$"
-
-LilycoveCity_Text_BrendanDefeat:
-	.string "Humph…\n"
-	.string "You've done a lot of raising.\p"
-	.string "That stings a bit--I had a head start\n"
-	.string "on you as a TRAINER…$"
-
-LilycoveCity_Text_BrendanGoingBackToLittleroot:
-	.string "BRENDAN: I…\n"
-	.string "I plan on going home to LITTLEROOT.\p"
-	.string "You know I'm helping out my dad on his\n"
-	.string "POKéDEX. It's coming together pretty\l"
-	.string "decently, so I should go show him.$"
-
-LilycoveCity_Text_BrendanYouGoingToCollectBadges:
-	.string "{PLAYER}, what are you going to do?\p"
-	.string "Collect all the GYM BADGES and take\n"
-	.string "the POKéMON LEAGUE challenge?\p"
-	.string "Maybe I'll do that, too…\p"
-	.string "Well, anyway, hang in there!$"
-
-LilycoveCity_Text_BrendanYouGoingToPokemonLeague:
-	.string "{PLAYER}, what are you going to do?\p"
-	.string "Since you're that strong, are you\n"
-	.string "taking the POKéMON LEAGUE challenge?\p"
-	.string "Heh, even me--if I trained my POKéMON\n"
-	.string "a bit more, I should be stronger than\l"
-	.string "you, {PLAYER}.\p"
-	.string "Well, anyway, hang in there!$"
-
-LilycoveCity_Text_BrendanYouGoingToBattleFrontier:
-	.string "{PLAYER}, what are you going to do?\p"
-	.string "Are you taking the BATTLE FRONTIER\n"
-	.string "challenge?\p"
-	.string "Or, are you going to complete your\n"
-	.string "POKéDEX?\p"
-	.string "Since you're that strong, you should\n"
-	.string "consider the BATTLE FRONTIER.\p"
-	.string "Heh, if I train my POKéMON a bit more,\n"
-	.string "I'll get stronger than you, {PLAYER}.\p"
-	.string "Maybe I should go to the BATTLE\n"
-	.string "FRONTIER.\p"
-	.string "Well, anyway, hang in there!$"
 
 LilycoveCity_Text_ContestHallInTown:
 	.string "There's a POKéMON CONTEST HALL\n"
@@ -648,3 +503,60 @@ LilycoveCity_Text_HoneymoonVowToSeeRarePokemon:
 	.string "POKéMON as soon as we arrived.\p"
 	.string "I mean, we are totally happy!$"
 
+LilycoveCity_Text_RivalGotMindBadge:
+	.string "{RIVAL}: {PLAYER}!\n"
+	.string "You got the MIND BADGE, too!$"
+
+LilycoveCity_Text_WallyTateAndLiza:
+	.string "WALLY: TATE and LIZA were so in sync…\n"
+	.string "I almost lost!$"
+
+LilycoveCity_Text_WallyIntro:
+	.string "WALLY: {PLAYER}…\n"
+	.string "Before we climb MT. PYRE, I want us\l"
+	.string "to be ready.\p"
+	.string "ARCHIE and MAXIE won't go easy on us.\p"
+	.string "So please battle me, and don't\n"
+	.string "hold back!$"
+
+LilycoveCity_Text_WallyLetMeHeal:
+	.string "WALLY: First, let me take care of\n"
+	.string "your POKéMON.$"
+
+LilycoveCity_Text_WallyHereICome:
+	.string "WALLY: There! Now we're both at\n"
+	.string "our best.\p"
+	.string "Okay… Here I come!$"
+
+LilycoveCity_Text_WallyDefeat:
+	.string "That's it… That's the strength\n"
+	.string "we need!$"
+
+LilycoveCity_Text_WallyWeCanDoThis:
+	.string "WALLY: Thank you, {PLAYER}!\p"
+	.string "I was scared of going up there, but\n"
+	.string "now I know we can do this.$"
+
+LilycoveCity_Text_RivalLastOneIsASlowpoke:
+	.string "{RIVAL}: What a battle!\n"
+	.string "Now nothing can stop us.\p"
+	.string "MT. PYRE is on ROUTE 122, south of\n"
+	.string "ROUTE 121.\p"
+	.string "Last one to the summit is a SLOWPOKE!$"
+
+LilycoveCity_Text_WallyWaitForMe:
+	.string "WALLY: W-wait for me!$"
+
+LilycoveCity_Text_WallyIWon:
+	.string "WALLY: I won… But we need you at your\n"
+	.string "best, {PLAYER}.\p"
+	.string "Let's battle again!\n"
+	.string "Are you ready?$"
+
+LilycoveCity_Text_WallyAreYouReady:
+	.string "WALLY: {PLAYER}!\n"
+	.string "Are you ready for our battle now?$"
+
+LilycoveCity_Text_WallyTakeYourTime:
+	.string "WALLY: Okay. Take your time.\n"
+	.string "We'll be right here.$"

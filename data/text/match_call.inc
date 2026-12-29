@@ -2438,13 +2438,19 @@ MatchCall_Text_May12::
 	.string "come up to the surface. Easy!$"
 
 MatchCall_Text_May13::
-	.string "MAY: Hi, {PLAYER}{KUN}!\p"
-	.string "How's it going?\n"
-	.string "Are you filling your POKéDEX?\p"
-	.string "I heard a rumor that there are\n"
-	.string "super-ancient POKéMON out there.\l"
-	.string "And there are three of them!\p"
-	.string "I would love to see even one…$"
+	.string "MAY: I'm on my way to STEVEN's\n"
+	.string "house in MOSSDEEP CITY.\p"
+	.string "See you there, {PLAYER}{KUN}!$"
+
+MatchCall_Text_May_MtPyre::
+	.string "MAY: This weather is getting\n"
+	.string "worse!\p"
+	.string "We need to reach the summit of\n"
+	.string "MT. PYRE, and fast!$"
+
+MatchCall_Text_May_SkyPillar::
+	.string "MAY: We have the PILLAR KEY!\p"
+	.string "Let's get to the SKY PILLAR!$"
 
 MatchCall_Text_May14::
 	.string "MAY: {PLAYER}{KUN}!\n"
@@ -2568,13 +2574,19 @@ MatchCall_Text_Brendan12::
 	.string "come up to the surface. Simple!$"
 
 MatchCall_Text_Brendan13::
-	.string "BRENDAN: Hey there, {PLAYER}!\p"
-	.string "How's it going? Filling up your\n"
-	.string "POKéDEX successfully?\p"
-	.string "I heard a rumor that there are\n"
-	.string "super-ancient POKéMON out there.\l"
-	.string "And not just one--three!\p"
-	.string "I'd love to catch even one…$"
+	.string "BRENDAN: I'm on my way to STEVEN's\n"
+	.string "house in MOSSDEEP CITY.\p"
+	.string "See you there, {PLAYER}!$"
+
+MatchCall_Text_Brendan_MtPyre::
+	.string "BRENDAN: This weather is getting\n"
+	.string "worse!\p"
+	.string "We need to reach the summit of\n"
+	.string "MT. PYRE, and fast!$"
+
+MatchCall_Text_Brendan_SkyPillar::
+	.string "BRENDAN: We have the PILLAR KEY!\p"
+	.string "Let's get to the SKY PILLAR!$"
 
 MatchCall_Text_Brendan14::
 	.string "BRENDAN: {PLAYER}!\n"
@@ -2631,10 +2643,18 @@ MatchCall_Text_Wally5::
 	.string "should be praised!$"
 
 MatchCall_Text_Wally6::
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "WALLY appears to be out of\n"
-	.string "the POKéNAV's service area…$"
+	.string "WALLY: I'm going to STEVEN's house in\n"
+	.string "MOSSDEEP CITY. See you there!$"
+
+MatchCall_Text_Wally_MtPyre::
+	.string "WALLY: I'm scared…\p"
+	.string "But PROF. BIRCH says that being\n"
+	.string "brave means going anyway.\p"
+	.string "Let's do this together!$"
+
+MatchCall_Text_Wally_SkyPillar::
+	.string "WALLY: Everyone's counting on us…\n"
+	.string "Let's go to the SKY PILLAR!$"
 
 MatchCall_Text_Wally7::
 	.string "WALLY: Oh, {PLAYER}!\p"
@@ -2819,9 +2839,20 @@ MatchCall_Text_Steven5::
 	.string "and do what's right.$"
 
 MatchCall_Text_Steven6::
-	.string "… … … … … …\p"
-	.string "STEVEN appears not to be getting\n"
-	.string "the call…$"
+	.string "STEVEN: {PLAYER}{KUN}, come to my\n"
+	.string "house in MOSSDEEP CITY.\p"
+	.string "{RIVAL} and WALLY are on their\n"
+	.string "way, too.$"
+
+MatchCall_Text_Steven_MtPyre::
+	.string "STEVEN: Hurry to MT. PYRE.\p"
+	.string "The SKY PILLAR is quiet for now, but\n"
+	.string "I don't know for how long.$"
+
+MatchCall_Text_Steven_SkyPillar::
+	.string "STEVEN: You have the key?\n"
+	.string "Well done, {PLAYER}{KUN}.\p"
+	.string "I'll be waiting at the SKY PILLAR.$"
 
 MatchCall_Text_Steven7::
 	.string "STEVEN: {PLAYER}{KUN}… Congratulations\n"

@@ -49,6 +49,10 @@ JaggedPass_EventScript_RivalAfterEscape::
 	waitmovement 0
 	removeobject LOCALID_JAGGED_PASS_RIVAL
 	fadedefaultbgm
+	delay 60
+	pokenavcall JaggedPass_Text_BirchCall
+	waitmessage
+	delay 20
 	clearflag FLAG_HIDE_MAGMA_HIDEOUT_1F_LEAVING_GRUNT
 	setvar VAR_MAGMA_HIDEOUT_STATE, 2
 	releaseall
@@ -264,3 +268,21 @@ JaggedPass_Text_BrendanFindHelp:
 	.string "able to help us.\p"
 	.string "Give me a little time, {PLAYER}.\n"
 	.string "We'll talk soon!$"
+
+JaggedPass_Text_BirchCall:
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "PROF. BIRCH: {PLAYER}{KUN}!\n"
+	.string "{RIVAL} just told me about GROUDON.\p"
+	.string "Thank goodness you're both all right!\p"
+	.string "{RIVAL} is going to see someone I\n"
+	.string "often trade research with.\p"
+	.string "No one knows more about ancient\n"
+	.string "POKéMON.\p"
+	.string "And WALLY, who helps me with my\n"
+	.string "fieldwork, wants to join in, too.\p"
+	.string "I'll put them all in touch.\p"
+	.string "You don't have to face this alone.\n"
+	.string "Take care, {PLAYER}{KUN}!\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"

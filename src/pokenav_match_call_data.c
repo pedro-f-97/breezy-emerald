@@ -265,6 +265,8 @@ static const struct MatchCallStructNPC sStevenMatchCallHeader =
         { MatchCall_Text_Steven4, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, NO_FLAG_TO_SET },
         { MatchCall_Text_Steven5, FLAG_DEFEATED_MOSSDEEP_GYM,          NO_FLAG_TO_SET },
         { MatchCall_Text_Steven6, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, NO_FLAG_TO_SET },
+        { MatchCall_Text_Steven_MtPyre, FLAG_RECEIVED_HM_DIVE, NO_FLAG_TO_SET },
+        { MatchCall_Text_Steven_SkyPillar, FLAG_RECEIVED_PILLAR_KEY, NO_FLAG_TO_SET },
         { MatchCall_Text_Steven7, FLAG_SYS_GAME_CLEAR,                 NO_FLAG_TO_SET },
         MATCH_CALL_TEXT_END,
     }
@@ -293,6 +295,8 @@ static const struct MatchCallRival sMayMatchCallHeader =
         { MatchCall_Text_May11, FLAG_MET_TEAM_AQUA_HARBOR,           NO_FLAG_TO_SET },
         { MatchCall_Text_May12, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, NO_FLAG_TO_SET },
         { MatchCall_Text_May13, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, NO_FLAG_TO_SET },
+        { MatchCall_Text_May_MtPyre, FLAG_RECEIVED_HM_DIVE, NO_FLAG_TO_SET },
+        { MatchCall_Text_May_SkyPillar, FLAG_RECEIVED_PILLAR_KEY, NO_FLAG_TO_SET },
         { MatchCall_Text_May14, FLAG_DEFEATED_SOOTOPOLIS_GYM,        NO_FLAG_TO_SET },
         { MatchCall_Text_May15, FLAG_SYS_GAME_CLEAR,                 NO_FLAG_TO_SET },
         MATCH_CALL_TEXT_END
@@ -320,6 +324,8 @@ static const struct MatchCallRival sBrendanMatchCallHeader =
         { MatchCall_Text_Brendan11, FLAG_MET_TEAM_AQUA_HARBOR,           NO_FLAG_TO_SET },
         { MatchCall_Text_Brendan12, FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, NO_FLAG_TO_SET },
         { MatchCall_Text_Brendan13, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, NO_FLAG_TO_SET },
+        { MatchCall_Text_Brendan_MtPyre, FLAG_RECEIVED_HM_DIVE, NO_FLAG_TO_SET },
+        { MatchCall_Text_Brendan_SkyPillar, FLAG_RECEIVED_PILLAR_KEY, NO_FLAG_TO_SET },
         { MatchCall_Text_Brendan14, FLAG_DEFEATED_SOOTOPOLIS_GYM,        NO_FLAG_TO_SET },
         { MatchCall_Text_Brendan15, FLAG_SYS_GAME_CLEAR,                 NO_FLAG_TO_SET },
         MATCH_CALL_TEXT_END
@@ -340,6 +346,8 @@ static const struct MatchCallWally sWallyMatchCallHeader =
         { MatchCall_Text_Wally4, FLAG_RECEIVED_CASTFORM,              NO_FLAG_TO_SET },
         { MatchCall_Text_Wally5, FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, NO_FLAG_TO_SET },
         { MatchCall_Text_Wally6, FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, NO_FLAG_TO_SET },
+        { MatchCall_Text_Wally_MtPyre, FLAG_RECEIVED_HM_DIVE, NO_FLAG_TO_SET },
+        { MatchCall_Text_Wally_SkyPillar, FLAG_RECEIVED_PILLAR_KEY, NO_FLAG_TO_SET },
         { MatchCall_Text_Wally7, FLAG_DEFEATED_WALLY_VICTORY_ROAD,    NO_FLAG_TO_SET },
         MATCH_CALL_TEXT_END
     },

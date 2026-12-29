@@ -361,9 +361,21 @@ Debug_EventScript_Mining_Minigame::
 	end
 
 Debug_EventScript_Steven_Multi::
-	call MossdeepCity_SpaceCenter_2F_EventScript_ChoosePartyForMultiBattle
+	special SavePlayerParty
+	fadescreen FADE_TO_BLACK
+	choosepartyforbattle 3
+	goto_if_ne VAR_RESULT, 0, Debug_EventScript_Steven_Multi_Battle
+	special LoadPlayerParty
 	release
 	end
+
+Debug_EventScript_Steven_Multi_Battle::
+	multi_2_vs_2 TRAINER_MAXIE_MOSSDEEP, Debug_Steven_Multi_Defeat, TRAINER_TABITHA_MOSSDEEP, Debug_Steven_Multi_Defeat, PARTNER_STEVEN
+	release
+	end
+
+Debug_Steven_Multi_Defeat:
+	.string "This is a multi battle test.$"
 
 Debug_EventScript_WallyTutorial::
 	special SavePlayerParty

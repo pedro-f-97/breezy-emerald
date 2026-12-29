@@ -669,18 +669,80 @@ Naive Nature
 - Quick Attack
 - Growl
 
-=== TRAINER_GRUNT_SPACE_CENTER_1 ===
-Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+=== TRAINER_WALLY_LILYCOVE ===
+Name: WALLY
+Class: Rival
+Pic: Wally
 Gender: Male
-Music: Magma
+Music: Male
 Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
-Numel
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Altaria @ Sitrus Berry
+Level: 60
+IVs: 24 HP / 5 Atk / 19 Def / 26 SpA / 13 SpD / 12 Spe
+EVs: 80 HP / 50 Def / 110 SpA / 20 SpD
+Ability: Natural Cure
+Modest Nature
+- Moonblast
+- Dragon Pulse
+- Flamethrower
+- Roost
+
+Roserade @ Black Sludge
+Level: 60
+IVs: 10 HP / 3 Atk / 14 Def / 27 SpA / 12 SpD / 26 Spe
+EVs: 40 HP / 20 Def / 110 SpA / 80 Spe
+Ability: Natural Cure
+Timid Nature
+- Giga Drain
+- Sludge Bomb
+- Shadow Ball
+- Synthesis
+
+Magnezone @ Air Balloon
+Level: 60
+IVs: 22 HP / 6 Atk / 16 Def / 25 SpA / 9 SpD / 14 Spe
+EVs: 70 HP / 30 Def / 120 SpA / 20 SpD
+Ability: Magnet Pull
+Modest Nature
+- Thunderbolt
+- Flash Cannon
+- Tri Attack
+- Thunder Wave
+
+Lopunny @ Silk Scarf
+Level: 61
+IVs: 15 HP / 26 Atk / 9 Def / 4 SpA / 12 SpD / 25 Spe
+EVs: 40 HP / 110 Atk / 20 Def / 80 Spe
+Ability: Limber
+Jolly Nature
+- Fake Out
+- Return
+- Drain Punch
+- Ice Punch
+
+Mismagius @ Colbur Berry
+Level: 61
+IVs: 13 HP / 5 Atk / 11 Def / 27 SpA / 20 SpD / 24 Spe
+EVs: 50 HP / 20 Def / 110 SpA / 20 SpD / 50 Spe
+Ability: Levitate
+Timid Nature
+- Shadow Ball
+- Mystical Fire
+- Dazzling Gleam
+- Will-O-Wisp
+
+Gardevoir @ Twisted Spoon
+Level: 62
+IVs: 25 HP / 6 Atk / 14 Def / 31 SpA / 22 SpD / 31 Spe
+EVs: 70 HP / 40 Def / 130 SpA / 20 SpD / 90 Spe
+Ability: Trace
+Modest Nature
+- Psychic
+- Moonblast
+- Mystical Fire
+- Calm Mind
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
 Name: GRUNT

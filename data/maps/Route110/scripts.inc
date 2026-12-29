@@ -664,6 +664,7 @@ Route110_Text_RivalDefeated:
 
 Route110_Text_RivalStevenAtMuseum:
 	.string "{RIVAL}: It's STEVEN.\p"
+	.string "He trades research with my dad.\p"
 	.string "He knows more about these ancient\n"
 	.string "POKéMON than anyone.\p"
 	.string "He's at the MUSEUM in\n"

@@ -68,7 +68,8 @@ a new one. Details live in the other documents; history lives in git.
 - Required battles against the rival in Rustboro City and on Route 111
   (which gives the Go-Goggles), and against Wally in Petalburg City and on
   Routes 114 and 119, and against the rival again on Route 110. Wally also
-  battles in Lavaridge Town after Flannery, for HM04 Strength.
+  battles in Lavaridge Town after Flannery, for HM04 Strength, and in Lilycove
+  City before Mt. Pyre.
 - Scott's challenges: a Battle Dome series and a Battle Palace battle in
   Rustboro City, and a Battle Arena battle in Fortree City after Winona.
 
@@ -106,6 +107,9 @@ a new one. Details live in the other documents; history lives in git.
 - Matt and more Team Aqua Grunts guard the way to Archie in the Seafloor Cavern.
   Archie awakens Kyogre with the Blue Orb and takes control of it; Steven, the
   rival and Wally then set out to find Rayquaza.
+- The search leads from Steven's house to Mt. Pyre, whose guardians give the
+  Pillar Key that opens the Sky Pillar. Team Magma no longer attacks the
+  Mossdeep Space Center.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there

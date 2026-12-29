@@ -84,7 +84,12 @@ SkyPillar_Top_EventScript_RanFromRayquaza2::
 	releaseall
 	end
 
+SkyPillar_Top_EventScript_RayquazaSleeps::
+	end
+
 SkyPillar_Top_EventScript_AwakenRayquaza::
+	@ Breezy Emerald: Rayquaza sleeps on until the clash in Sootopolis City
+	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 0, SkyPillar_Top_EventScript_RayquazaSleeps
 	lockall
 	fadeoutbgm 1
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp

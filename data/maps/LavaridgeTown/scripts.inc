@@ -340,6 +340,11 @@ LavaridgeTown_Text_WallyExplainStrength:
 	.string "WALLY: With STRENGTH and the\n"
 	.string "HEAT BADGE, your POKéMON can push\l"
 	.string "even the biggest boulders!\p"
+	.string "Oh, and guess what?\n"
+	.string "I'm helping PROF. BIRCH with his\l"
+	.string "fieldwork now!\p"
+	.string "He says I notice things that\n"
+	.string "others miss.\p"
 	.string "I won't give up, {PLAYER}!\n"
 	.string "Next time, we'll win!$"
 

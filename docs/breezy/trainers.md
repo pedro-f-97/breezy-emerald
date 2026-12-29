@@ -225,3 +225,4 @@ In story order:
 | Mauville City | The rival, required, after Wattson, five Pokémon | 43–46 |
 | Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her Ninetales and her ace | 42–44, 46–50 |
 | Lavaridge Town | Wally, after Flannery, five Pokémon | 47–51 |
+| Lilycove City | Wally, after the Mind Badge, six Pokémon | 60–62 |

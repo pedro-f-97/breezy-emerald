@@ -197,7 +197,13 @@ Design principles are in the repository's `AGENTS.md`.
 | Seafloor Cavern Entrance on Route 130 | Implemented – Untested | `world.md` |
 | Team Aqua and Matt in the Seafloor Cavern | Implemented – Untested | `world.md`, `trainers.md` |
 | Kyogre Scene with Archie and Meeting on Route 130 | Implemented – Untested | `world.md` |
-| Meeting at Steven's House in Mossdeep City | Planned | See Plans |
+| Prof. Birch's Call after the Groudon Scene | Implemented – Untested | `world.md` |
+| Meeting at Steven's House in Mossdeep City | Implemented – Untested | `world.md` |
+| Mossdeep City without Team Magma | Implemented – Untested | `world.md` |
+| Wally in Lilycove City | Implemented – Untested | `world.md` |
+| Pillar Key at the Mt. Pyre Summit and Sky Pillar Door | Implemented – Untested | `world.md` |
+| Mt. Pyre Summit Reached Only with Rock Climb | Planned | Map change |
+| Sky Pillar with Steven and Rayquaza | Planned | See Plans |
 | Abnormal Weather after the Hall of Fame Removed | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |
@@ -344,10 +350,8 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
    Primal Reversion. Groudon's and Kyogre's awakenings are done (`world.md`).
-   Still to do: the scene at Steven's house with the player, the rival and
-   Wally, when the clash in Sootopolis City starts, the calls of the three
-   after Kyogre awakens, and the Mt. Pyre scene, since Maxie already has the
-   Red Orb and Team Aqua the Blue Orb.
+   Still to do: the Sky Pillar, where Steven waits, with Rayquaza, and when
+   the clash in Sootopolis City starts.
 3. **Two arcs**: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys
    arc caused by it, inspired by the Delta Episode (Zinnia has no sprite in
    the project). **Guest legendaries**: at some points a legendary joins the

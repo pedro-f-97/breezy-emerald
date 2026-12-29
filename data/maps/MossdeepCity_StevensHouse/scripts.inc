@@ -13,8 +13,15 @@ MossdeepCity_StevensHouse_EventScript_HideStevensNote::
 	return
 
 MossdeepCity_StevensHouse_OnTransition:
+	call_if_eq VAR_STEVENS_HOUSE_STATE, 1, MossdeepCity_StevensHouse_EventScript_SetTrioPos
 	call_if_eq VAR_STEVENS_HOUSE_STATE, 2, MossdeepCity_StevensHouse_EventScript_SetStevenPos
 	end
+
+MossdeepCity_StevensHouse_EventScript_SetTrioPos::
+	call Common_EventScript_SetupRivalGfxId
+	setobjectxyperm LOCALID_STEVENS_HOUSE_STEVEN, 3, 5
+	setobjectmovementtype LOCALID_STEVENS_HOUSE_STEVEN, MOVEMENT_TYPE_FACE_DOWN
+	return
 
 MossdeepCity_StevensHouse_EventScript_SetStevenPos::
 	setobjectxyperm LOCALID_STEVENS_HOUSE_STEVEN, 6, 5
@@ -22,53 +29,55 @@ MossdeepCity_StevensHouse_EventScript_SetStevenPos::
 	return
 
 MossdeepCity_StevensHouse_OnFrame:
-	map_script_2 VAR_STEVENS_HOUSE_STATE, 1, MossdeepCity_StevensHouse_EventScript_StevenGivesDive
+	map_script_2 VAR_STEVENS_HOUSE_STATE, 1, MossdeepCity_StevensHouse_EventScript_TrioMeeting
 	.2byte 0
 
-MossdeepCity_StevensHouse_EventScript_StevenGivesDive::
+@ Breezy Emerald: after the meeting on Route 130, Steven, the rival and Wally wait
+@ here. Steven gives HM05 Rock Climb and sends the three to the Gym, Lilycove City
+@ and Mt. Pyre. FLAG_RECEIVED_HM_DIVE marks this scene as done.
+MossdeepCity_StevensHouse_EventScript_TrioMeeting::
 	lockall
+	applymovement LOCALID_PLAYER, MossdeepCity_StevensHouse_Movement_PlayerEnter
+	waitmovement 0
+	msgbox MossdeepCity_StevensHouse_Text_StevenWereAllHere, MSGBOX_DEFAULT
+	msgbox MossdeepCity_StevensHouse_Text_StevenRayquazaRecords, MSGBOX_DEFAULT
 	applymovement LOCALID_STEVENS_HOUSE_STEVEN, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_STEVENS_HOUSE_RIVAL, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
-	playse SE_PIN
-	applymovement LOCALID_STEVENS_HOUSE_STEVEN, Common_Movement_ExclamationMark
+	msgbox MossdeepCity_StevensHouse_Text_RivalWhatAreWeWaitingFor, MSGBOX_DEFAULT
+	msgbox MossdeepCity_StevensHouse_Text_StevenTowerIsSealed, MSGBOX_DEFAULT
+	applymovement LOCALID_STEVENS_HOUSE_STEVEN, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_STEVENS_HOUSE_WALLY, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	applymovement LOCALID_STEVENS_HOUSE_STEVEN, Common_Movement_Delay48
+	msgbox MossdeepCity_StevensHouse_Text_WallyPathIsSteep, MSGBOX_DEFAULT
+	applymovement LOCALID_STEVENS_HOUSE_STEVEN, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
-	applymovement LOCALID_STEVENS_HOUSE_STEVEN, MossdeepCity_StevensHouse_Movement_StevenApproachPlayer
-	waitmovement 0
-	msgbox MossdeepCity_StevensHouse_Text_YouveEarnedHMDive, MSGBOX_DEFAULT
-	@ Breezy Emerald: Steven gives HM05 Rock Climb (Brawly gives Dive).
-	@ FLAG_RECEIVED_HM_DIVE still marks this scene as done.
+	msgbox MossdeepCity_StevensHouse_Text_StevenYoullNeedThis, MSGBOX_DEFAULT
 	giveitem ITEM_HM_ROCK_CLIMB
 	setflag FLAG_RECEIVED_HM_DIVE
 	setflag FLAG_OMIT_DIVE_FROM_STEVEN_LETTER
-	msgbox MossdeepCity_StevensHouse_Text_ExplainDive, MSGBOX_DEFAULT
-	closemessage
-	delay 20
-	applymovement LOCALID_STEVENS_HOUSE_STEVEN, MossdeepCity_StevensHouse_Movement_StevenReturn
+	msgbox MossdeepCity_StevensHouse_Text_StevenWhereToGo, MSGBOX_DEFAULT
+	msgbox MossdeepCity_StevensHouse_Text_StevenKeepWatch, MSGBOX_DEFAULT
+	applymovement LOCALID_STEVENS_HOUSE_RIVAL, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_STEVENS_HOUSE_WALLY, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
+	msgbox MossdeepCity_StevensHouse_Text_RivalMeetInLilycove, MSGBOX_DEFAULT
+	msgbox MossdeepCity_StevensHouse_Text_WallyDoMyBest, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_EXIT
+	removeobject LOCALID_STEVENS_HOUSE_STEVEN
+	removeobject LOCALID_STEVENS_HOUSE_RIVAL
+	removeobject LOCALID_STEVENS_HOUSE_WALLY
+	delay 30
+	fadescreen FADE_FROM_BLACK
 	setflag FLAG_HIDE_MOSSDEEP_CITY_SCOTT
-	setflag FLAG_HIDE_SEAFLOOR_CAVERN_ENTRANCE_AQUA_GRUNT
 	setvar VAR_STEVENS_HOUSE_STATE, 2
 	releaseall
 	end
 
-MossdeepCity_StevensHouse_Movement_StevenApproachPlayer:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_in_place_faster_down
-	step_end
-
-MossdeepCity_StevensHouse_Movement_StevenReturn:
+MossdeepCity_StevensHouse_Movement_PlayerEnter:
 	walk_up
-	walk_right
-	walk_right
-	walk_right
-	walk_in_place_faster_up
 	step_end
 
 MossdeepCity_StevensHouse_EventScript_BeldumPokeball::
@@ -143,22 +152,6 @@ MossdeepCity_StevensHouse_EventScript_Letter::
 	releaseall
 	end
 
-MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "STEVEN: {PLAYER}{KUN}…\p"
-	.string "As you can see, there's not much here,\n"
-	.string "but this is my home.\p"
-	.string "Thank you for all that you've done.\p"
-	.string "This is my token of appreciation.\n"
-	.string "It's the HIDDEN MACHINE ROCK CLIMB.\p"
-	.string "No need to be shy--you've earned\n"
-	.string "this HM.$"
-
-MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "STEVEN: ROCK CLIMB lets a POKéMON\n"
-	.string "scale rugged, rocky walls.\p"
-	.string "With the MIND BADGE, you can use it\n"
-	.string "outside of battle.$"
-
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
 	.string "STEVEN: Apparently, there's an\n"
 	.string "underwater cavern between\l"
@@ -204,3 +197,49 @@ MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
 	.string "It's a collection of rare rocks and\n"
 	.string "stones assembled by STEVEN.$"
 
+MossdeepCity_StevensHouse_Text_StevenWereAllHere:
+	.string "STEVEN: Good, we're all here.$"
+
+MossdeepCity_StevensHouse_Text_StevenRayquazaRecords:
+	.string "STEVEN: I found it in the old records.\p"
+	.string "RAYQUAZA is said to sleep at the top\n"
+	.string "of the SKY PILLAR.\p"
+	.string "It's a tower in the sea near\n"
+	.string "PACIFIDLOG TOWN.$"
+
+MossdeepCity_StevensHouse_Text_RivalWhatAreWeWaitingFor:
+	.string "{RIVAL}: Then what are we waiting for?$"
+
+MossdeepCity_StevensHouse_Text_StevenTowerIsSealed:
+	.string "STEVEN: The tower is sealed.\p"
+	.string "Only the guardians of MT. PYRE know\n"
+	.string "how to open it.\p"
+	.string "They live at the summit.$"
+
+MossdeepCity_StevensHouse_Text_WallyPathIsSteep:
+	.string "WALLY: MT. PYRE…\n"
+	.string "The path to the top is so steep…$"
+
+MossdeepCity_StevensHouse_Text_StevenYoullNeedThis:
+	.string "STEVEN: That's why you'll need this.$"
+
+MossdeepCity_StevensHouse_Text_StevenWhereToGo:
+	.string "STEVEN: To use ROCK CLIMB, you need\n"
+	.string "the MIND BADGE.\p"
+	.string "Challenge TATE and LIZA at the GYM\n"
+	.string "here first.\p"
+	.string "Then go to LILYCOVE CITY.\n"
+	.string "MT. PYRE is just beyond it.$"
+
+MossdeepCity_StevensHouse_Text_StevenKeepWatch:
+	.string "STEVEN: I'll go to the SKY PILLAR\n"
+	.string "and keep watch.\p"
+	.string "If ARCHIE or MAXIE get there first,\n"
+	.string "it's over.$"
+
+MossdeepCity_StevensHouse_Text_RivalMeetInLilycove:
+	.string "{RIVAL}: Let's meet in LILYCOVE,\n"
+	.string "{PLAYER}!$"
+
+MossdeepCity_StevensHouse_Text_WallyDoMyBest:
+	.string "WALLY: I'll do my best, too!$"

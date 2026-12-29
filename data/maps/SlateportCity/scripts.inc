@@ -40,9 +40,12 @@ SlateportCity_EventScript_Wally::
 
 SlateportCity_Text_WallyGiveDive:
 	.string "WALLY: {PLAYER}! Over here!\p"
-	.string "This is where that submarine was,\n"
-	.string "isn't it?\p"
-	.string "STEVEN asked me to give you this.\n"
+	.string "PROF. BIRCH introduced me to STEVEN\n"
+	.string "and {RIVAL}.\p"
+	.string "We've all been looking for that\n"
+	.string "submarine!\p"
+	.string "{RIVAL} is searching the coast, and\n"
+	.string "STEVEN asked me to give you this.\p"
 	.string "He said you'd need it.$"
 
 SlateportCity_Text_WallyAfterDive:

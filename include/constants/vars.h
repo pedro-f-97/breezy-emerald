@@ -115,7 +115,7 @@
 #define VAR_MAUVILLE_CITY_STATE                          0x4059 // Breezy Emerald: rival battle after the Mauville Gym (was unused)
 #define VAR_RUSTBORO_CITY_STATE                          0x405A
 #define VAR_FORTREE_CITY_STATE                           0x405B // Unused Var
-#define VAR_LILYCOVE_CITY_STATE                          0x405C // Unused Var
+#define VAR_LILYCOVE_CITY_STATE                          0x405C // Breezy Emerald: Wally's battle (see LilycoveCity)
 #define VAR_MOSSDEEP_CITY_STATE                          0x405D
 #define VAR_SOOTOPOLIS_CITY_STATE                        0x405E
 #define VAR_EVER_GRANDE_CITY_STATE                       0x405F // Unused Var

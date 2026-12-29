@@ -3,6 +3,7 @@ MtPyre_Summit_MapScripts::
 	.byte 0
 
 MtPyre_Summit_OnTransition:
+	call MtPyre_Summit_EventScript_SetUpRivalAndWally
 	call_if_eq VAR_MT_PYRE_STATE, 2, MtPyre_Summit_EventScript_SetArchieMaxiePositions
 	end
 
@@ -11,112 +12,106 @@ MtPyre_Summit_EventScript_SetArchieMaxiePositions::
 	setobjectxyperm LOCALID_MT_PYRE_SUMMIT_ARCHIE, 22, 6
 	end
 
-MtPyre_Summit_EventScript_TeamAquaTrigger0::
-	lockall
-	setvar VAR_0x8008, 0
-	goto MtPyre_Summit_EventScript_TeamAquaExits
-	end
-
-MtPyre_Summit_EventScript_TeamAquaTrigger1::
-	lockall
-	setvar VAR_0x8008, 1
-	goto MtPyre_Summit_EventScript_TeamAquaExits
-	end
-
-MtPyre_Summit_EventScript_TeamAquaTrigger2::
-	lockall
-	setvar VAR_0x8008, 2
-	goto MtPyre_Summit_EventScript_TeamAquaExits
-	end
-
-MtPyre_Summit_EventScript_TeamAquaExits::
-	playbgm MUS_ENCOUNTER_AQUA, FALSE
-	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
-	waitmovement 0
-	applymovement LOCALID_MT_PYRE_SUMMIT_ARCHIE, Common_Movement_WalkInPlaceFasterDown
-	waitmovement 0
-	delay 50
-	call_if_eq VAR_0x8008, 0, MtPyre_Summit_EventScript_ArchieFacePlayer0
-	call_if_eq VAR_0x8008, 1, MtPyre_Summit_EventScript_ArchieFacePlayer1
-	call_if_eq VAR_0x8008, 2, MtPyre_Summit_EventScript_ArchieFacePlayer2
-	msgbox MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo, MSGBOX_DEFAULT
-	closemessage
-	fadescreenswapbuffers FADE_TO_BLACK
-	removeobject LOCALID_MT_PYRE_SUMMIT_ARCHIE
-	removeobject LOCALID_MT_PYRE_SUMMIT_GRUNT_1
-	removeobject LOCALID_MT_PYRE_SUMMIT_GRUNT_2
-	removeobject LOCALID_MT_PYRE_SUMMIT_GRUNT_3
-	removeobject LOCALID_MT_PYRE_SUMMIT_GRUNT_4
+@ Breezy Emerald: once Wally is beaten in Lilycove City, the rival and Wally join the
+@ player here and the old couple give the PILLAR KEY, which opens the Sky Pillar.
+MtPyre_Summit_EventScript_SetUpRivalAndWally::
+	setflag FLAG_HIDE_MT_PYRE_SUMMIT_RIVAL_WALLY
+	goto_if_ne VAR_MT_PYRE_STATE, 0, Common_EventScript_NopReturn
 	setflag FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE
-	setflag FLAG_HIDE_MT_PYRE_SUMMIT_TEAM_AQUA
-	fadedefaultbgm
-	fadescreenswapbuffers FADE_FROM_BLACK
+	goto_if_ne VAR_LILYCOVE_CITY_STATE, 3, Common_EventScript_NopReturn
+	call Common_EventScript_SetupRivalGfxId
+	setvar VAR_TEMP_1, 1
+	return
+
+MtPyre_Summit_EventScript_PillarKeyTrigger0::
+	lockall
+	applymovement LOCALID_PLAYER, MtPyre_Summit_Movement_PlayerRight
+	waitmovement 0
+	goto MtPyre_Summit_EventScript_PillarKeyScene
+	end
+
+MtPyre_Summit_EventScript_PillarKeyTrigger2::
+	lockall
+	applymovement LOCALID_PLAYER, MtPyre_Summit_Movement_PlayerLeft
+	waitmovement 0
+	goto MtPyre_Summit_EventScript_PillarKeyScene
+	end
+
+MtPyre_Summit_EventScript_PillarKeyTrigger1::
+	lockall
+	goto MtPyre_Summit_EventScript_PillarKeyScene
+	end
+
+MtPyre_Summit_EventScript_PillarKeyScene::
+	setvar VAR_TEMP_1, 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	addobject LOCALID_MT_PYRE_SUMMIT_RIVAL
+	addobject LOCALID_MT_PYRE_SUMMIT_WALLY
+	applymovement LOCALID_MT_PYRE_SUMMIT_RIVAL, MtPyre_Summit_Movement_RunUpToPlayer
+	applymovement LOCALID_MT_PYRE_SUMMIT_WALLY, MtPyre_Summit_Movement_RunUpToPlayer
+	waitmovement 0
+	msgbox MtPyre_Summit_Text_OldLadyThreeTrainers, MSGBOX_DEFAULT
+	msgbox MtPyre_Summit_Text_RivalWeNeedRayquaza, MSGBOX_DEFAULT
+	msgbox MtPyre_Summit_Text_OldManTaleEnding, MSGBOX_DEFAULT
+	msgbox MtPyre_Summit_Text_OldLadyTrueOwner, MSGBOX_DEFAULT
+	msgbox MtPyre_Summit_Text_WallyPlease, MSGBOX_DEFAULT
+	closemessage
 	delay 20
+	applymovement LOCALID_MT_PYRE_SUMMIT_OLD_LADY, MtPyre_Summit_Movement_OldLadyApproachPlayer
+	waitmovement 0
+	msgbox MtPyre_Summit_Text_OldLadyTakeThis, MSGBOX_DEFAULT
+	giveitem ITEM_PILLAR_KEY
+	setflag FLAG_RECEIVED_PILLAR_KEY
 	setvar VAR_MT_PYRE_STATE, 1
-	call_if_eq VAR_0x8008, 0, MtPyre_Summit_EventScript_OldLadyApproachPlayer0
-	call_if_eq VAR_0x8008, 1, MtPyre_Summit_EventScript_OldLadyApproachPlayer1
-	call_if_eq VAR_0x8008, 2, MtPyre_Summit_EventScript_OldLadyApproachPlayer2
-	msgbox MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis, MSGBOX_DEFAULT
-	setflag FLAG_RECEIVED_RED_OR_BLUE_ORB
+	msgbox MtPyre_Summit_Text_OldManObeysNoOne, MSGBOX_DEFAULT
+	applymovement LOCALID_MT_PYRE_SUMMIT_RIVAL, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_MT_PYRE_SUMMIT_WALLY, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox MtPyre_Summit_Text_RivalStevenIsWaiting, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MT_PYRE_SUMMIT_RIVAL, MtPyre_Summit_Movement_RunDown
+	applymovement LOCALID_MT_PYRE_SUMMIT_WALLY, MtPyre_Summit_Movement_RunDown
+	waitmovement 0
+	removeobject LOCALID_MT_PYRE_SUMMIT_RIVAL
+	removeobject LOCALID_MT_PYRE_SUMMIT_WALLY
+	applymovement LOCALID_MT_PYRE_SUMMIT_OLD_LADY, MtPyre_Summit_Movement_OldLadyReturn
+	waitmovement 0
 	releaseall
 	end
 
-MtPyre_Summit_EventScript_ArchieFacePlayer0::
-	applymovement LOCALID_MT_PYRE_SUMMIT_ARCHIE, MtPyre_Summit_Movement_ArchieFacePlayer0
-	waitmovement 0
-	return
-
-@ Archie is already facing player
-MtPyre_Summit_EventScript_ArchieFacePlayer1::
-	return
-
-MtPyre_Summit_EventScript_ArchieFacePlayer2::
-	applymovement LOCALID_MT_PYRE_SUMMIT_ARCHIE, MtPyre_Summit_Movement_ArchieFacePlayer2
-	waitmovement 0
-	return
-
-MtPyre_Summit_EventScript_OldLadyApproachPlayer0::
-	applymovement LOCALID_MT_PYRE_SUMMIT_OLD_LADY, MtPyre_Summit_Movement_OldLadyApproachPlayer0
-	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
-	return
-
-MtPyre_Summit_EventScript_OldLadyApproachPlayer1::
-	applymovement LOCALID_MT_PYRE_SUMMIT_OLD_LADY, MtPyre_Summit_Movement_OldLadyApproachPlayer1
-	waitmovement 0
-	return
-
-MtPyre_Summit_EventScript_OldLadyApproachPlayer2::
-	applymovement LOCALID_MT_PYRE_SUMMIT_OLD_LADY, MtPyre_Summit_Movement_OldLadyApproachPlayer2
-	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	return
-
-MtPyre_Summit_Movement_OldLadyApproachPlayer0:
-	walk_down
-	walk_down
-	walk_in_place_faster_left
-	step_end
-
-MtPyre_Summit_Movement_OldLadyApproachPlayer1:
-	walk_down
-	step_end
-
-MtPyre_Summit_Movement_OldLadyApproachPlayer2:
-	walk_down
-	walk_down
-	walk_in_place_faster_right
-	step_end
-
-MtPyre_Summit_Movement_ArchieFacePlayer0:
-	walk_left
-	walk_in_place_faster_down
-	step_end
-
-MtPyre_Summit_Movement_ArchieFacePlayer2:
+MtPyre_Summit_Movement_PlayerRight:
 	walk_right
+	step_end
+
+MtPyre_Summit_Movement_PlayerLeft:
+	walk_left
+	step_end
+
+MtPyre_Summit_Movement_RunUpToPlayer:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+MtPyre_Summit_Movement_RunDown:
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+MtPyre_Summit_Movement_OldLadyApproachPlayer:
+	walk_down
+	step_end
+
+MtPyre_Summit_Movement_OldLadyReturn:
+	walk_up
 	walk_in_place_faster_down
 	step_end
 
@@ -154,6 +149,7 @@ MtPyre_Summit_EventScript_OldLady::
 	faceplayer
 	goto_if_set FLAG_RETURNED_RED_OR_BLUE_ORB, MtPyre_Summit_EventScript_OldLadyAfterOrbsReturned
 	call_if_ge VAR_MT_PYRE_STATE, 3, MtPyre_Summit_EventScript_OldLadyOrbsReturned
+	goto_if_set FLAG_RECEIVED_PILLAR_KEY, MtPyre_Summit_EventScript_OldLadyPillarKey
 	goto_if_set FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN, MtPyre_Summit_EventScript_OldLadyLegendariesAwake
 	msgbox MtPyre_Summit_Text_OrbsHaveBeenTaken, MSGBOX_DEFAULT
 	release
@@ -162,6 +158,11 @@ MtPyre_Summit_EventScript_OldLady::
 MtPyre_Summit_EventScript_OldLadyOrbsReturned::
 	msgbox MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs, MSGBOX_DEFAULT
 	setflag FLAG_RETURNED_RED_OR_BLUE_ORB
+	release
+	end
+
+MtPyre_Summit_EventScript_OldLadyPillarKey::
+	msgbox MtPyre_Summit_Text_OldLadyGoToSkyPillar, MSGBOX_DEFAULT
 	release
 	end
 
@@ -399,110 +400,6 @@ MtPyre_Summit_Movement_MaxieApproachArchie2:
 	walk_in_place_faster_left
 	step_end
 
-MtPyre_Summit_EventScript_Grunt1::
-	trainerbattle_single TRAINER_GRUNT_MT_PYRE_1, MtPyre_Summit_Text_Grunt1Intro, MtPyre_Summit_Text_Grunt1Defeat
-	msgbox MtPyre_Summit_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE
-	end
-
-MtPyre_Summit_EventScript_Grunt2::
-	trainerbattle_single TRAINER_GRUNT_MT_PYRE_2, MtPyre_Summit_Text_Grunt2Intro, MtPyre_Summit_Text_Grunt2Defeat
-	msgbox MtPyre_Summit_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE
-	end
-
-MtPyre_Summit_EventScript_Grunt3::
-	trainerbattle_single TRAINER_GRUNT_MT_PYRE_3, MtPyre_Summit_Text_Grunt3Intro, MtPyre_Summit_Text_Grunt3Defeat
-	msgbox MtPyre_Summit_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE
-	end
-
-MtPyre_Summit_EventScript_Grunt4::
-	trainerbattle_single TRAINER_GRUNT_MT_PYRE_4, MtPyre_Summit_Text_Grunt4Intro, MtPyre_Summit_Text_Grunt4Defeat
-	msgbox MtPyre_Summit_Text_Grunt4PostBattle, MSGBOX_AUTOCLOSE
-	end
-
-MtPyre_Summit_Text_Grunt1Intro:
-	.string "No! Those TEAM MAGMA goons got\n"
-	.string "here ahead of us!\p"
-	.string "We can't fall behind!$"
-
-MtPyre_Summit_Text_Grunt1Defeat:
-	.string "I thought you were one of the MAGMAS\n"
-	.string "who happened to come back…$"
-
-MtPyre_Summit_Text_Grunt1PostBattle:
-	.string "Yeah, so you are strong…\n"
-	.string "But there're a lot of us!$"
-
-MtPyre_Summit_Text_Grunt2Intro:
-	.string "Hah!\n"
-	.string "Too bad for you!\p"
-	.string "If you came earlier, you only would've\n"
-	.string "had to battle the wimpy TEAM MAGMA.\p"
-	.string "But since you arrived now, you have\n"
-	.string "to take on us toughies!$"
-
-MtPyre_Summit_Text_Grunt2Defeat:
-	.string "Urgh… I should've let you take on\n"
-	.string "TEAM MAGMA first…$"
-
-MtPyre_Summit_Text_Grunt2PostBattle:
-	.string "You don't know anything!\n"
-	.string "So why are you messing with us?$"
-
-MtPyre_Summit_Text_Grunt3Intro:
-	.string "You…\n"
-	.string "We saw you at MT. CHIMNEY.\p"
-	.string "You don't belong to either TEAM,\n"
-	.string "so why would you be here?$"
-
-MtPyre_Summit_Text_Grunt3Defeat:
-	.string "If you're going to mess with anyone,\n"
-	.string "let it be TEAM MAGMA…$"
-
-MtPyre_Summit_Text_Grunt3PostBattle:
-	.string "Heh, it doesn't matter!\n"
-	.string "We bought ourselves some time!\p"
-	.string "The BOSS should have snatched what\n"
-	.string "he was after!$"
-
-MtPyre_Summit_Text_Grunt4Intro:
-	.string "Oh, I know!\n"
-	.string "You tried to join TEAM MAGMA,\l"
-	.string "but they wouldn't have you!\p"
-	.string "Well, don't think that we'll let you\n"
-	.string "join our TEAM AQUA!$"
-
-MtPyre_Summit_Text_Grunt4Defeat:
-	.string "If you want to join TEAM AQUA that\n"
-	.string "badly, we can consider it…$"
-
-MtPyre_Summit_Text_Grunt4PostBattle:
-	.string "We have a great combination going\n"
-	.string "with us members and our leader.$"
-
-MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
-	.string "ARCHIE: TEAM MAGMA's MAXIE got ahead\n"
-	.string "of us, but we also got what we wanted.\p"
-	.string "The RED ORB preserved at MT. PYRE…\n"
-	.string "I, ARCHIE, now have it in my possession!\p"
-	.string "Fufufu… Now we can bring our ultimate\n"
-	.string "objective to fruition!\p"
-	.string "Okay, TEAM!\n"
-	.string "We're pulling out!$"
-
-MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
-	.string "Oh, no…\n"
-	.string "This cannot happen…\p"
-	.string "Not only the BLUE ORB, but even\n"
-	.string "the RED ORB has been taken…\p"
-	.string "The BLUE ORB and RED ORB must never\n"
-	.string "be separated. They belong together.\p"
-	.string "What are those men trying to do with\n"
-	.string "the two ORBS?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Oh, yes. Was it TEAM MAGMA who came\n"
-	.string "and took the BLUE ORB first?$"
-
 MtPyre_Summit_Text_OrbsHaveBeenTaken:
 	.string "The BLUE ORB and RED ORB taken by\n"
 	.string "those sinister men…\p"
@@ -607,3 +504,50 @@ MtPyre_Summit_Text_HoennTrioTale:
 	.string "Then, its duty done, the green POKéMON\n"
 	.string "flew off into the wild blue yonder…$"
 
+MtPyre_Summit_Text_OldLadyThreeTrainers:
+	.string "OLD LADY: Three young TRAINERS, all\n"
+	.string "the way up here…\p"
+	.string "Is it about the ORBS?$"
+
+MtPyre_Summit_Text_RivalWeNeedRayquaza:
+	.string "{RIVAL}: MAXIE has GROUDON, and\n"
+	.string "ARCHIE has KYOGRE.\p"
+	.string "We need RAYQUAZA!$"
+
+MtPyre_Summit_Text_OldManTaleEnding:
+	.string "OLD MAN: So it has come to that…\p"
+	.string "Our tale has an ending that we tell\n"
+	.string "no one.\p"
+	.string "The ORBS did not calm those two\n"
+	.string "alone.\p"
+	.string "A POKéMON came down from the sky,\n"
+	.string "and the ORBS answered to it.$"
+
+MtPyre_Summit_Text_OldLadyTrueOwner:
+	.string "OLD LADY: The true owner of the ORBS…\p"
+	.string "Our family has kept the way to it\n"
+	.string "closed ever since.$"
+
+MtPyre_Summit_Text_WallyPlease:
+	.string "WALLY: Please!\n"
+	.string "HOENN needs its help!$"
+
+MtPyre_Summit_Text_OldLadyTakeThis:
+	.string "OLD LADY: You climbed here for the\n"
+	.string "sake of others, not for power.\p"
+	.string "Take this.$"
+
+MtPyre_Summit_Text_OldManObeysNoOne:
+	.string "OLD MAN: It opens the SKY PILLAR.\p"
+	.string "But RAYQUAZA obeys no one.\n"
+	.string "Remember that.$"
+
+MtPyre_Summit_Text_RivalStevenIsWaiting:
+	.string "{RIVAL}: STEVEN is waiting for us\n"
+	.string "there. Let's go, {PLAYER}!$"
+
+MtPyre_Summit_Text_OldLadyGoToSkyPillar:
+	.string "The SKY PILLAR stands in the sea,\n"
+	.string "near PACIFIDLOG TOWN.\p"
+	.string "Go, before the land and the sea\n"
+	.string "clash again…$"

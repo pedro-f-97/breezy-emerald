@@ -362,7 +362,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   the RED ORB and keeps it under his control; Maxie is not fought. The rival
   (May for a male player, Brendan for a female) arrives, the two escape to
   Jagged Pass, and the rival says they must find a way to stop Team Magma and
-  leaves. Afterwards the Hideout is empty, Prof. Cozmo is home in Fallarbor
+  leaves. Prof. Birch then calls: he puts the player, the rival, Wally, who
+  helps with his fieldwork, and a friend he trades research with (Steven) in
+  touch. Afterwards the Hideout is empty, Prof. Cozmo is home in Fallarbor
   Town and the Fiery Path is freed. The next time the player enters, a Grunt
   by the entrance says Team Magma no longer needs the Hideout and leaves.
 - Groudon's drought: from the Groudon scene on, towns, routes and the sea have
@@ -444,8 +446,14 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   Outside the house beside them, a Hiker talks about the Berries; inside, an old
   woman gives two random Berries once a day, only those that halve a
   super-effective hit (Occa to Babiri, and Roseli).
-- **Mossdeep City**: Steven gives HM05 Rock Climb instead of Dive, usable with
-  the Mind Badge.
+- **Mossdeep City**: after the meeting on Route 130, Steven, the rival and
+  Wally wait at Steven's house: Rayquaza is said to sleep in the sealed Sky
+  Pillar, and only the guardians of Mt. Pyre can open it. Steven gives HM05
+  Rock Climb instead of Dive (Mind Badge) and sends the player to the Gym,
+  Lilycove City and Mt. Pyre. Team Magma does not attack the Space Center.
+- **Mt. Pyre**: Team Aqua is not at the summit and no Orb is taken there. Once
+  Wally is beaten in Lilycove City, the rival and Wally join the player at the
+  summit and the old couple give the PILLAR KEY.
 - **Pacifidlog Town**: a mad scientist on the north-west platform gives TM64
   Explosion.
 - **Verdanturf Town**: has no Battle Tent.
@@ -472,7 +480,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   own region map cell, instead of appearing on random days. The old man in
   Pacifidlog Town who watched for it is puzzled that it no longer fades.
 - **Sky Pillar**: has its own region map cell, on an island north of Route 131,
-  named only once the player has entered it.
+  named only once the player has entered it. The door is sealed until the
+  player uses the PILLAR KEY on it; Rayquaza does not wake up yet.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:
@@ -532,6 +541,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism
   Scale. There are no Team Aqua Grunts in the city; the Wailmer still block
-  the cove until the submarine leaves the Aqua Hideout.
+  the cove until the submarine leaves the Aqua Hideout. With the Mind Badge and
+  after the scene at Steven's house, the rival and Wally wait by the way to
+  Route 121: Wally heals the party and battles (his fifth battle, required for
+  the Mt. Pyre scene; it can be put off, and retried after a loss). The rival's
+  battle by the Department Store is gone.
 - **Battle Frontier**: Scott gives a Pearl String (50 wins) and a Big Nugget
   (100 wins) instead of the shields.

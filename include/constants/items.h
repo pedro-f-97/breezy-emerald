@@ -692,7 +692,7 @@ enum __attribute__((packed)) Item
     ITEM_DEVON_GOODS = ITEM_DEVON_PARTS, // Pre-Gen VI name
     ITEM_GO_GOGGLES = 574,
     ITEM_DEVON_SCOPE = 575,
-    ITEM_BASEMENT_KEY = 576,
+    ITEM_PILLAR_KEY = 576,
     ITEM_SCANNER = 577,
     ITEM_STORAGE_KEY = 578,
     ITEM_KEY_TO_ROOM_1 = 579,

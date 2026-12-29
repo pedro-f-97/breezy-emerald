@@ -19,6 +19,7 @@ SkyPillar_Outside_EventScript_CheckSetAbnormalWeather::
 
 SkyPillar_Outside_OnLoad:
 	call_if_set FLAG_WALLACE_GOES_TO_SKY_PILLAR, SkyPillar_Outside_EventScript_OpenDoor
+	call_if_set FLAG_UNLOCKED_SKY_PILLAR, SkyPillar_Outside_EventScript_OpenDoor
 	end
 
 SkyPillar_Outside_EventScript_OpenDoor::
@@ -29,6 +30,26 @@ SkyPillar_Outside_EventScript_OpenDoor::
 SkyPillar_Outside_OnFrame:
 	map_script_2 VAR_SOOTOPOLIS_CITY_STATE, 3, SkyPillar_Outside_EventScript_WallaceScene
 	.2byte 0
+
+@ Breezy Emerald: the PILLAR KEY from Mt. Pyre opens the door
+SkyPillar_Outside_EventScript_Door::
+	lockall
+	goto_if_set FLAG_UNLOCKED_SKY_PILLAR, SkyPillar_Outside_EventScript_DoorEnd
+	goto_if_unset FLAG_RECEIVED_PILLAR_KEY, SkyPillar_Outside_EventScript_DoorSealed
+	msgbox SkyPillar_Outside_Text_UsedPillarKey, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_UNLOCKED_SKY_PILLAR
+	playse SE_UNLOCK
+	call SkyPillar_Outside_EventScript_OpenDoor
+	special DrawWholeMapView
+SkyPillar_Outside_EventScript_DoorEnd::
+	releaseall
+	end
+
+SkyPillar_Outside_EventScript_DoorSealed::
+	msgbox SkyPillar_Outside_Text_DoorIsSealed, MSGBOX_DEFAULT
+	releaseall
+	end
 
 SkyPillar_Outside_EventScript_WallaceScene::
 	lockall
@@ -167,3 +188,11 @@ SkyPillar_Outside_Text_GotToGoBackForSootopolis:
 	.string "I've got to go back.\p"
 	.string "Everything is in your hands now.\n"
 	.string "Don't fail us!$"
+
+SkyPillar_Outside_Text_UsedPillarKey:
+	.string "{PLAYER} used the PILLAR KEY.\p"
+	.string "The door opened!$"
+
+SkyPillar_Outside_Text_DoorIsSealed:
+	.string "The door is sealed.\p"
+	.string "There is an old keyhole in it.$"
