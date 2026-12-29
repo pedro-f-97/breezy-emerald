@@ -20,11 +20,6 @@ Route127_OnFrame:
 	map_script_2 VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_EndEventAndCleanup_1
 	.2byte 0
 
-Route127_EventScript_Camden::
-	trainerbattle_single TRAINER_CAMDEN, Route127_Text_CamdenIntro, Route127_Text_CamdenDefeat
-	msgbox Route127_Text_CamdenPostBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route127_EventScript_Donny::
 	trainerbattle_single TRAINER_DONNY, Route127_Text_DonnyIntro, Route127_Text_DonnyDefeat
 	msgbox Route127_Text_DonnyPostBattle, MSGBOX_AUTOCLOSE
@@ -35,14 +30,14 @@ Route127_EventScript_Jonah::
 	msgbox Route127_Text_JonahPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route127_EventScript_Henry::
-	trainerbattle_single TRAINER_HENRY, Route127_Text_HenryIntro, Route127_Text_HenryDefeat
-	msgbox Route127_Text_HenryPostBattle, MSGBOX_AUTOCLOSE
+Route127_EventScript_Renzo::
+	trainerbattle_single TRAINER_RENZO, Route127_Text_RenzoIntro, Route127_Text_RenzoDefeat
+	msgbox Route127_Text_RenzoPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route127_EventScript_Roger::
-	trainerbattle_single TRAINER_ROGER, Route127_Text_RogerIntro, Route127_Text_RogerDefeat
-	msgbox Route127_Text_RogerPostBattle, MSGBOX_AUTOCLOSE
+Route127_EventScript_Gideon::
+	trainerbattle_single TRAINER_GIDEON, Route127_Text_GideonIntro, Route127_Text_GideonDefeat
+	msgbox Route127_Text_GideonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route127_EventScript_Aidan::

@@ -3905,17 +3905,6 @@ Route126_Text_SiennaPostBattle:
 	.string "I need to cool down now…\n"
 	.string "I think I'll go for a dive.$"
 
-Route127_Text_CamdenIntro:
-	.string "I can see it in your face.\n"
-	.string "You want to challenge me.$"
-
-Route127_Text_CamdenDefeat:
-	.string "Awawawawawa…$"
-
-Route127_Text_CamdenPostBattle:
-	.string "A well-played match leaves me feeling\n"
-	.string "refreshed and serene.$"
-
 Route127_Text_DonnyIntro:
 	.string "Do you have a rival whom you just\n"
 	.string "hate to lose against?$"
@@ -3942,28 +3931,34 @@ Route127_Text_JonahPostBattle:
 	.string "It matters not that I catch nothing.\n"
 	.string "The line remains in the water…$"
 
-Route127_Text_HenryIntro:
-	.string "Whoops! Don't tell me I snagged\n"
-	.string "a SURFING POKéMON?$"
+Route127_Text_RenzoIntro:
+	.string "Nin! You saw me?\n"
+	.string "But I was a perfect tree!$"
 
-Route127_Text_HenryDefeat:
-	.string "I can't keep up!$"
+Route127_Text_RenzoDefeat:
+	.string "Poof!\n"
+	.string "…The smoke bomb didn't work.$"
 
-Route127_Text_HenryPostBattle:
-	.string "It'd be a handful if I hooked\n"
-	.string "your tough POKéMON!$"
+Route127_Text_RenzoPostBattle:
+	.string "A true ninja leaves no trace.\p"
+	.string "I've been brushing away my\n"
+	.string "footprints since breakfast.$"
 
-Route127_Text_RogerIntro:
-	.string "Well, hey! This is a match between\n"
-	.string "a POKéMON fan and a fishing buff!$"
+Route127_Text_GideonIntro:
+	.string "I tapped every rock on this island\n"
+	.string "with my hammer.\p"
+	.string "None of them fought back.\n"
+	.string "You will, right?$"
 
-Route127_Text_RogerDefeat:
-	.string "No! My line's all tangled!\n"
-	.string "The party's over!$"
+Route127_Text_GideonDefeat:
+	.string "My rocks!\n"
+	.string "They're all cracked up!$"
 
-Route127_Text_RogerPostBattle:
-	.string "My fishing line's doing a dance!\n"
-	.string "The tangle tango! Hahaha, snarl!$"
+Route127_Text_GideonPostBattle:
+	.string "My STEELIX dug a tunnel to surprise\n"
+	.string "me.\p"
+	.string "It came up under my tent.\n"
+	.string "I was in it.$"
 
 Route127_Text_AidanIntro:
 	.string "BIRD POKéMON have excellent vision.\n"

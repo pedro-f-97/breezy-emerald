@@ -672,8 +672,8 @@
 #define TRAINER_MAY_LILYCOVE_TREECKO        665
 #define TRAINER_MAY_LILYCOVE_TORCHIC        666
 #define TRAINER_JONAH                       667
-#define TRAINER_HENRY                       668
-#define TRAINER_ROGER                       669
+#define TRAINER_RENZO                       668
+#define TRAINER_GIDEON                      669
 #define TRAINER_ALEXA                       670
 #define TRAINER_RUBEN                       671
 #define TRAINER_KOJI_1                      672

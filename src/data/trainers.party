@@ -10757,13 +10757,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingdra
+Level: 55
+Ability: Sniper
+Quirky Nature
+IVs: 7 HP / 2 Atk / 9 Def / 17 SpA / 5 SpD / 16 Spe
+- Water Pulse
+- Dragon Pulse
+- Yawn
+- Agility
 
-Staryu
-Level: 34
-IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
+Seismitoad @ Sitrus Berry
+Level: 56
+Ability: Water Absorb
+Lonely Nature
+IVs: 19 HP / 10 Atk / 3 Def / 14 SpA / 6 SpD / 1 Spe
+- Muddy Water
+- Drain Punch
+- Hyper Voice
+- Aqua Ring
 
 === TRAINER_MORWEN ===
 Name: MORWEN
@@ -16363,18 +16375,55 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Manectric
-Level: 32
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Thunder
-- Thunder Wave
-- Quick Attack
+Tangrowth @ Rocky Helmet
+Level: 56
+Ability: Regenerator
+Relaxed Nature
+IVs: 22 HP / 9 Atk / 21 Def / 7 SpA / 11 SpD / 2 Spe
+- Giga Drain
+- Knock Off
+- Earthquake
+- Sleep Powder
 
-Linoone
-Level: 32
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Surf
-- Thief
+Magmortar @ Choice Scarf
+Level: 57
+Ability: Flame Body
+Modest Nature
+IVs: 8 HP / 0 Atk / 6 Def / 21 SpA / 10 SpD / 20 Spe
+- Flamethrower
+- Thunderbolt
+- Psychic
+- Focus Blast
+
+Electivire @ Expert Belt
+Level: 57
+Ability: Motor Drive
+Adamant Nature
+IVs: 11 HP / 22 Atk / 7 Def / 4 SpA / 9 SpD / 19 Spe
+- Wild Charge
+- Ice Punch
+- Earthquake
+- Cross Chop
+
+Weavile @ Focus Sash
+Level: 58
+Ability: Pressure
+Jolly Nature
+IVs: 5 HP / 20 Atk / 3 Def / 1 SpA / 10 SpD / 22 Spe
+- Swords Dance
+- Knock Off
+- Icicle Crash
+- Ice Shard
+
+Ampharos @ Leftovers
+Level: 59
+Ability: Static
+Modest Nature
+IVs: 18 HP / 2 Atk / 11 Def / 22 SpA / 9 SpD / 6 Spe
+- Thunderbolt
+- Dazzling Gleam
+- Focus Blast
+- Volt Switch
 
 === TRAINER_NORBERT ===
 Name: NORBERT
@@ -18966,55 +19015,133 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wailmer
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whiscash
+Level: 55
+Ability: Anticipation
+Bashful Nature
+IVs: 18 HP / 8 Atk / 2 Def / 5 SpA / 11 SpD / 15 Spe
+- Muddy Water
+- Earthquake
+- Zen Headbutt
+- Amnesia
 
-Tentacool
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Huntail
+Level: 55
+Ability: Water Veil
+Mild Nature
+IVs: 4 HP / 20 Atk / 7 Def / 9 SpA / 2 SpD / 16 Spe
+- Crunch
+- Ice Fang
+- Brine
+- Screech
 
-Sharpedo
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gorebyss @ Mystic Water
+Level: 56
+Ability: Hydration
+Docile Nature
+IVs: 11 HP / 3 Atk / 8 Def / 21 SpA / 15 SpD / 0 Spe
+- Water Pulse
+- Psychic
+- Draining Kiss
+- Aqua Ring
 
-=== TRAINER_HENRY ===
-Name: HENRY
-Class: Fisherman
-Pic: Fisherman
+=== TRAINER_RENZO ===
+Name: RENZO
+Class: Ninja Boy
+Pic: Ninja Boy
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer / Assumptions / HP Aware
+
+Arbok
+Level: 55
+Ability: Shed Skin
+Naughty Nature
+IVs: 6 HP / 17 Atk / 10 Def / 8 SpA / 3 SpD / 18 Spe
+- Glare
+- Sludge Bomb
+- Crunch
+- Screech
+
+Cacturne @ Miracle Seed
+Level: 55
+Ability: Water Absorb
+Hasty Nature
+IVs: 1 HP / 16 Atk / 5 Def / 20 SpA / 9 SpD / 11 Spe
+- Spikes
+- Sucker Punch
+- Energy Ball
+- Destiny Bond
+
+Drapion @ Lum Berry
+Level: 56
+Ability: Battle Armor
+Docile Nature
+IVs: 18 HP / 14 Atk / 8 Def / 4 SpA / 7 SpD / 0 Spe
+- Toxic Spikes
+- Cross Poison
+- Night Slash
+- Bug Bite
+
+Crobat @ Poison Barb
+Level: 57
+Ability: Inner Focus
+Bashful Nature
+IVs: 10 HP / 15 Atk / 2 Def / 9 SpA / 6 SpD / 21 Spe
+- Cross Poison
+- Bite
+- Air Cutter
+- Confuse Ray
+
+=== TRAINER_GIDEON ===
+Name: GIDEON
+Class: Hiker
+Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crustle
+Level: 55
+Ability: Sturdy
+Serious Nature
+IVs: 2 HP / 17 Atk / 20 Def / 0 SpA / 7 SpD / 9 Spe
+- X-Scissor
+- Rock Slide
+- Slash
+- Stealth Rock
 
-Tentacruel
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Steelix
+Level: 56
+Ability: Sturdy
+Hardy Nature
+IVs: 22 HP / 6 Atk / 16 Def / 5 SpA / 10 SpD / 3 Spe
+- Iron Tail
+- Dig
+- Rock Slide
+- Screech
 
-=== TRAINER_ROGER ===
-Name: ROGER
-Class: Fisherman
-Pic: Fisherman
-Gender: Male
-Music: Hiker
-Double Battle: No
-AI: Basic Trainer / Assumptions / HP Aware
+Gigalith @ Hard Stone
+Level: 56
+Ability: Sand Stream
+Brave Nature
+IVs: 15 HP / 18 Atk / 4 Def / 1 SpA / 11 SpD / 8 Spe
+- Stone Edge
+- Headbutt
+- Iron Defense
+- Explosion
 
-Magikarp
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Magikarp
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Gyarados
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhyperior @ Sitrus Berry
+Level: 57
+Ability: Solid Rock
+Gentle Nature
+IVs: 14 HP / 22 Atk / 9 Def / 3 SpA / 6 SpD / 2 Spe
+- Earthquake
+- Rock Blast
+- Hammer Arm
+- Scary Face
 
 === TRAINER_ALEXA ===
 Name: ALEXA
@@ -19143,9 +19270,35 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Machoke
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sawk @ Black Belt
+Level: 55
+Ability: Sturdy
+Naive Nature
+IVs: 8 HP / 19 Atk / 3 Def / 6 SpA / 2 SpD / 17 Spe
+- Brick Break
+- Counter
+- Retaliate
+- Bulk Up
+
+Mienshao
+Level: 55
+Ability: Reckless
+Lax Nature
+IVs: 5 HP / 15 Atk / 1 Def / 10 SpA / 4 SpD / 22 Spe
+- Fake Out
+- Drain Punch
+- Bounce
+- U-turn
+
+Conkeldurr @ Sitrus Berry
+Level: 57
+Ability: Iron Fist
+Calm Nature
+IVs: 21 HP / 16 Atk / 11 Def / 0 SpA / 7 SpD / 5 Spe
+- Hammer Arm
+- Rock Slide
+- Bulk Up
+- Scary Face
 
 === TRAINER_WAYNE ===
 Name: WAYNE
@@ -19195,13 +19348,35 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Swellow
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Honchkrow
+Level: 55
+Ability: Super Luck
+Rash Nature
+IVs: 9 HP / 18 Atk / 4 Def / 15 SpA / 1 SpD / 7 Spe
+- Night Slash
+- Wing Attack
+- Dark Pulse
+- Haze
 
-Skarmory
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mandibuzz @ Sitrus Berry
+Level: 56
+Ability: Big Pecks
+Quirky Nature
+IVs: 17 HP / 2 Atk / 14 Def / 10 SpA / 8 SpD / 6 Spe
+- Air Slash
+- Bone Rush
+- Flatter
+- Tailwind
+
+Braviary @ Sharp Beak
+Level: 57
+Ability: Keen Eye
+Lonely Nature
+IVs: 3 HP / 22 Atk / 7 Def / 5 SpA / 11 SpD / 19 Spe
+- Aerial Ace
+- Crush Claw
+- Scary Face
+- Tailwind
 
 === TRAINER_REED ===
 Name: REED
