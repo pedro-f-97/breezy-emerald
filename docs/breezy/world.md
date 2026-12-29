@@ -46,7 +46,6 @@ Porymap with the surrounding wall, tree or shrub. Remaining:
 | Route 121 | (40, 11), (18, 13), (43, 7), (42, 7) |
 | Route 123 | (47, 3), (49, 3), (57, 5) |
 | Route 125 | (53, 10), (55, 11), (7, 25), (24, 32) |
-| Route 127 | (59, 67), (59, 72), (67, 63), (61, 21), (45, 24) |
 
 ## Main Path
 
