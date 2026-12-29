@@ -1438,7 +1438,7 @@ static const struct OamData sOamData_MoveSelector =
     .matrixNum = 0,
     .size = SPRITE_SIZE(8x32),
     .tileNum = 0,
-    .priority = 2, // Breezy: a highlight behind the text and the type icons
+    .priority = 1, // Breezy: a highlight behind the text and the type icons, above the new move box (BG1)
     .paletteNum = 0,
     .affineParam = 0,
 };
@@ -5493,9 +5493,10 @@ static void CreateMoveSelectorSprites(u8 idArrayStart)
 
     if (sMonSummaryScreen->currPageIndex >= PSS_PAGE_BATTLE_MOVES)
     {
-        u8 subpriority = 0;
+        // Higher than the type icons' subpriority, to stay behind them
+        u8 subpriority = 3;
         if (idArrayStart == BW_SPRITE_ARR_ID_MOVE_SELECTOR1)
-            subpriority = 1;
+            subpriority = 4;
 
         for (i = 0; i < BW_MOVE_SELECTOR_SPRITES_COUNT; i++)
         {
