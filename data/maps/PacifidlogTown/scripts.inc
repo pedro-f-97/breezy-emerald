@@ -16,7 +16,7 @@ PacifidlogTown_EventScript_NinjaBoy::
 	end
 
 PacifidlogTown_EventScript_Girl::
-	msgbox PacifidlogTown_Text_FastRunningCurrent, MSGBOX_NPC
+	msgbox PacifidlogTown_Text_LongWayToSlateport, MSGBOX_NPC
 	end
 
 PacifidlogTown_EventScript_Fisherman::
@@ -27,11 +27,11 @@ PacifidlogTown_EventScript_TownSign::
 	msgbox PacifidlogTown_Text_TownSign, MSGBOX_SIGN
 	end
 
-PacifidlogTown_Text_FastRunningCurrent:
-	.string "The sea between PACIFIDLOG and\n"
-	.string "SLATEPORT has a fast-running tide.\p"
-	.string "If you decide to SURF, you could end\n"
-	.string "up swept away somewhere else.$"
+PacifidlogTown_Text_LongWayToSlateport:
+	.string "SLATEPORT is a long way west of here,\n"
+	.string "with nothing but sea in between.\p"
+	.string "If you're going to SURF there, let\n"
+	.string "your POKéMON rest here first.$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
 	.string "See, isn't it neat?\n"
