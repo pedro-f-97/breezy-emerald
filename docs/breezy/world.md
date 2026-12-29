@@ -526,6 +526,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   region map, and the storm also covers Routes 129 and 130 after Kyogre
   awakens.
   Some swimmers from Route 134 to Route 130 hint at the submarine passing east.
+- **Route 128**: the large Dive area that led to the cavern is gone. Only its
+  north end by Route 127, the small spot inside the sandbank ring and the area
+  to the east can be dived into.
 - **Seafloor Cavern**: there are three more Grunts than in base Emerald, and
   Matt, not Shelly, waits near the entrance of the last cavern. Archie is not
   fought: he awakens Kyogre with the Blue Orb and leaves with it under his
