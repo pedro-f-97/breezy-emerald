@@ -90,6 +90,7 @@ EventScript_BattleKecleon::
 	end
 
 EventScript_RemoveKecleon::
+	call_if_eq VAR_0x8009, 0, Route120_EventScript_RemoveBridgeKecleonShadow
 	goto Common_EventScript_RemoveStaticPokemon
 	end
 

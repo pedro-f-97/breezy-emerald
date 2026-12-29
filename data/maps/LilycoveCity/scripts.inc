@@ -13,7 +13,8 @@ LilycoveCity_OnTransition:
 	end
 
 LilycoveCity_OnLoad:
-	call_if_unset FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_SetWailmerMetatiles
+	@ Breezy Emerald: the Wailmer stay until Tate and Liza are beaten
+	call_if_unset FLAG_BADGE07_GET, LilycoveCity_EventScript_SetWailmerMetatiles
 	end
 
 LilycoveCity_EventScript_SetWailmerMetatiles::
@@ -217,7 +218,7 @@ LilycoveCity_EventScript_RichBoy::
 LilycoveCity_EventScript_Sailor2::
 	lock
 	faceplayer
-	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_Sailor2WailmerGone
+	goto_if_set FLAG_BADGE07_GET, LilycoveCity_EventScript_Sailor2WailmerGone
 	msgbox LilycoveCity_Text_WailmerSettledInCove, MSGBOX_DEFAULT
 	release
 	end

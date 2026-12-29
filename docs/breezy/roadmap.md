@@ -189,6 +189,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Route 104 Blockade Removed after the Submarine Theft | Implemented – Untested | `world.md` |
 | Routes 132 to 134 without Sea Currents | Implemented – Untested | `world.md` |
 | Wailmer Blockade on Route 134 | Implemented – Untested | `world.md` |
+| Route 120 Bridge and Lilycove Wailmer Open after Tate and Liza | Implemented – Untested | `world.md` |
 | Mirage Island as a Permanent Map north of Route 130 | Implemented – Untested | `world.md` |
 | Sky Pillar Region Map Cell | Implemented – Untested | `world.md` |
 | Steven's Call after the Aqua Hideout | Implemented – Untested | `world.md` |

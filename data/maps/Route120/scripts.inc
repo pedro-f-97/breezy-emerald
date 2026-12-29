@@ -246,9 +246,17 @@ Route120_Movement_ApproachKecleonWest:
 	walk_left
 	step_end
 
+@ Breezy Emerald: battled with the Devon Scope, like the other Kecleon
 Route120_EventScript_BridgeKecleon::
-	msgbox Kecleon_Text_SomethingUnseeable, MSGBOX_NPC
+	lock
+	faceplayer
+	setvar VAR_0x8009, 0
+	goto EventScript_Kecleon
 	end
+
+Route120_EventScript_RemoveBridgeKecleonShadow::
+	removeobject LOCALID_BRIDGE_KECLEON_SHADOW
+	return
 
 Route120_EventScript_RouteSignFortree::
 	msgbox Route120_Text_RouteSignFortree, MSGBOX_SIGN
@@ -426,7 +434,7 @@ Route120_Text_RouteSign121:
 
 @ Breezy Emerald: a couple at (13, 15) and (13, 16) is stuck behind the
 @ invisible bridge Kecleon at (12, 16) and blocks the bridge
-@ (FLAG_HIDE_ROUTE_120_BRIDGE_COUPLE, not set by any script yet)
+@ until Tate and Liza are beaten (FLAG_HIDE_ROUTE_120_BRIDGE_COUPLE)
 Route120_EventScript_BridgeCoupleMan::
 	msgbox Route120_Text_BridgeCoupleMan, MSGBOX_NPC
 	end

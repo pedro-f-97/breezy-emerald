@@ -414,9 +414,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   inside. The scientist gives Castform (Lv. 30, holding Mystic Water) the
   first time the player talks to him, because the player is helping Professor
   Birch with the Pokédex.
-- Route 120: Steven no longer waits on the bridge. The bridge Kecleon stays,
-  and a couple stuck behind it blocks the bridge, the only way south. Nothing
-  removes them yet.
+- Route 120: Steven no longer waits on the bridge. A couple stuck
+  behind the bridge Kecleon blocks the bridge, the only way south, until Tate
+  and Liza are beaten; the Kecleon is then battled with the Devon Scope like
+  the others.
 
 ## Mauville City and New Mauville
 
@@ -541,7 +542,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   5F's poster and mat counters sell nothing (dolls and cushions kept); the
   Rooftop clear-out sale has sold out. The Museum 2F curator gives a Prism
   Scale. There are no Team Aqua Grunts in the city; the Wailmer still block
-  the cove until the submarine leaves the Aqua Hideout. With the Mind Badge and
+  the cove until Tate and Liza are beaten. With the Mind Badge and
   after the scene at Steven's house, the rival and Wally wait by the way to
   Route 121: Wally heals the party and battles (his fifth battle, required for
   the Mt. Pyre scene; it can be put off, and retried after a loss). The rival's
