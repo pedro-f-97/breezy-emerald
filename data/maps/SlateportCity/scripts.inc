@@ -13,7 +13,7 @@ SlateportCity_OnTransition:
 
 @ Breezy Emerald: Wally waits where the submarine was, to hand over HM08 Dive,
 @ from Steven's call after the Aqua Hideout until the player has it.
-@ FLAG_TEMP_5 hides him otherwise.
+@ FLAG_TEMP_5 hides him otherwise; a call that comes in the city clears it.
 SlateportCity_EventScript_TryHideWally:
 	goto_if_unset FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, SlateportCity_EventScript_HideWally
 	goto_if_ne VAR_STEVEN_AQUA_CALL_STEP_COUNTER, 0, SlateportCity_EventScript_HideWally
