@@ -451,7 +451,7 @@ extern const u8 GiddyText_WhenYouWriteOnASandyBeach[];
 extern const u8 GiddyText_WhatsTheBottomOfTheSeaLike[];
 extern const u8 GiddyText_WhenYouSeeTheSettingSunDoesIt[];
 extern const u8 GiddyText_LyingBackInTheGreenGrass[];
-extern const u8 GiddyText_SecretBasesAreSoWonderful[];
+extern const u8 GiddyText_SurprisesAreSoWonderful[];
 
 // Mauville Old Man (storyteller)
 extern const u8 MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle[];
