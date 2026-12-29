@@ -328,7 +328,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 
 - **Desert Passage** (new, In Progress): a two-floor cave entered from the
   Desert's north cliff, with its own name and region map section, its own
-  wild Pokémon, four trainers and six items. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
+  wild Pokémon, four trainers and six items. Both floors are dark, and a
+  Hiker by the entrance gives TM70 Flash. B1F has a second exit to the Rocky Canyon. Open: the Soft Sand here
   is also given by the girl on Route 109, whose gift is to be changed (not
   decided).
 - B1F has two ponds, each with a diving spot (Surf and Dive) into Underwater
@@ -458,7 +459,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Pacifidlog Town**: a mad scientist on the north-west platform gives TM64
   Explosion.
 - **Verdanturf Town**: has no Battle Tent.
-- **Granite Cave 1F**: the Hiker gives TM70 Flash. Steven is no longer there.
+- **Granite Cave**: no Hiker gives Flash on 1F, and Steven is no longer there.
 - **Mauville City**: There is no Game Corner and no Coin Case; the gray house
   in the west of the city is the New Mauville entrance, and Route 110 has no
   entrance. Wally, his uncle and Scott no longer appear in the city.

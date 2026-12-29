@@ -136,7 +136,8 @@ a new one. Details live in the other documents; history lives in git.
 - Generation IV TM list plus every later TM move (TM01–TM300); TMs are
   reusable. Tutors in the Rustboro, Mauville, Dewford and Sootopolis Pokémon
   Centers teach most of them, in four groups of rising price.
-- Rock Climb is HM05, given by Steven in Mossdeep City; Flash is TM70.
+- Rock Climb is HM05, given by Steven in Mossdeep City; Flash is TM70, given at the
+  entrance of the Desert Passage, a dark cave.
 - Wally gives Dive in Slateport City after the Aqua Hideout; the Knuckle Badge
   unlocks it.
 - Wanda's boyfriend gives a Muscle Band instead of HM04 Strength.

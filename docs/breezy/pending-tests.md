@@ -83,7 +83,7 @@ Apply these to each area below; the area lists only what is specific to it.
 - [ ] **Slateport market stones** — the former decoration clerk opens a shop with eight evolution stones, which can be bought; the doll clerk still works.
 - [ ] **Decoration shops** (Fortree, Lilycove 5F and rooftop) — clerks show their new texts and open no shop menu; the other clerks and the vending machine still work; the rooftop needs the clear-out sale.
 - [ ] **Glass Workshop** — Route 113's menu has only the five flutes and EXIT, charging the right ash.
-- [ ] **TM70 Flash** — the Granite Cave Hiker gives it; Flash works there without the Knuckle Badge and can be forgotten.
+- [ ] **TM70 Flash** — the Hiker by the Desert Passage entrance can be seen in the dark and gives it once, and is no longer in Granite Cave; both Desert Passage floors are dark and stay lit between them after Flash, which works without the Knuckle Badge and can be forgotten.
 - [ ] **HM05 Rock Climb** — it works outside battle only with the Mind Badge; the Route 135 Hiker only talks about the Berries; Scott does not appear in Dewford Town.
 - [ ] **Wally gives Dive** — after Steven's call (also when it comes in Slateport City, where it waits until the harbor is off screen) Wally waits by the harbor, gives HM08 once, leaves and does not return; before the call he is not there; Dive needs the Knuckle Badge in the field.
 - [ ] **Rewards** — Trick House's eighth puzzle gives TM92 (Mechadoll 5 if the bag is full); the Lilycove curator gives a Prism Scale once (needs all five paintings) and it evolves Feebas; Scott's House gives the Pearl String at 50 wins and the Big Nugget at 100.

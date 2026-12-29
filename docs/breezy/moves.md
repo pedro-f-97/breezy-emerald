@@ -40,7 +40,7 @@ TM tutors (below), except the TMs of the Move Tutors (next section).
 | TM | Move | Source |
 |---|---|---|
 | TM54 | False Swipe | Mr. Stone, Devon Corporation 3F, when he asks the player to deliver the letter to Steven (replaces the PokéNav) |
-| TM70 | Flash | Granite Cave 1F Hiker (replaces HM05 Flash) |
+| TM70 | Flash | Hiker by the Desert Passage entrance (replaces HM05 Flash) |
 | TM92 | Trick Room | Route 110 Trick House, final puzzle reward |
 
 ### TM Tutors
