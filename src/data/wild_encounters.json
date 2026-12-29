@@ -8784,79 +8784,469 @@
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM1",
-          "base_label": "gSeafloorCavern_Room1"
+          "base_label": "gSeafloorCavern_Room1",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM2",
-          "base_label": "gSeafloorCavern_Room2"
+          "base_label": "gSeafloorCavern_Room2",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM3",
-          "base_label": "gSeafloorCavern_Room3"
+          "base_label": "gSeafloorCavern_Room3",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM4",
-          "base_label": "gSeafloorCavern_Room4"
+          "base_label": "gSeafloorCavern_Room4",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM5",
-          "base_label": "gSeafloorCavern_Room5"
+          "base_label": "gSeafloorCavern_Room5",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM6",
           "base_label": "gSeafloorCavern_Room6",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          },
           "water_mons": {
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_MANTINE"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_CLAWITZER"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_ALOMOMOLA"
               }
             ]
           },
           "fishing_mons": {
-            "encounter_rate": 10,
+            "encounter_rate": 30,
             "mons": [
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_TENTACOOL"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_REMORAID"
               },
               {
                 "min_level": 25,
@@ -8866,27 +9256,27 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_SHARPEDO"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_OCTILLERY"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_GYARADOS"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_LANTURN"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_LANTURN"
               }
             ]
           }
@@ -8894,58 +9284,123 @@
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM7",
           "base_label": "gSeafloorCavern_Room7",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          },
           "water_mons": {
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_MANTINE"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_CLAWITZER"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 42,
+                "max_level": 44,
+                "species": "SPECIES_ALOMOMOLA"
               }
             ]
           },
           "fishing_mons": {
-            "encounter_rate": 10,
+            "encounter_rate": 30,
             "mons": [
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_TENTACOOL"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_REMORAID"
               },
               {
                 "min_level": 25,
@@ -8955,34 +9410,99 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_SHARPEDO"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_OCTILLERY"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_GYARADOS"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_LANTURN"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_LANTURN"
               }
             ]
           }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ROOM8",
-          "base_label": "gSeafloorCavern_Room8"
+          "base_label": "gSeafloorCavern_Room8",
+          "land_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 43,
+                "max_level": 44,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 44,
+                "max_level": 45,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 44,
+                "max_level": 45,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 44,
+                "max_level": 45,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 44,
+                "max_level": 45,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 44,
+                "max_level": 45,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 44,
+                "max_level": 45,
+                "species": "SPECIES_SWOOBAT"
+              }
+            ]
+          }
         },
         {
           "map": "MAP_SEAFLOOR_CAVERN_ENTRANCE",
@@ -8991,54 +9511,54 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_MANTINE"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_CLAWITZER"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 41,
+                "max_level": 43,
+                "species": "SPECIES_ALOMOMOLA"
               }
             ]
           },
           "fishing_mons": {
-            "encounter_rate": 10,
+            "encounter_rate": 30,
             "mons": [
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_TENTACOOL"
               },
               {
                 "min_level": 4,
                 "max_level": 8,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_FINNEON"
               },
               {
                 "min_level": 25,
                 "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_REMORAID"
               },
               {
                 "min_level": 25,
@@ -9048,27 +9568,27 @@
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_SHARPEDO"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_OCTILLERY"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_GYARADOS"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_LANTURN"
               },
               {
                 "min_level": 30,
                 "max_level": 50,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_LANTURN"
               }
             ]
           }
