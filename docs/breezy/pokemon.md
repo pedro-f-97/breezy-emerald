@@ -61,7 +61,7 @@ Smash), Route 135 (39–42, with a night table), Abandoned Ship (38–40; 40–4
 Mirage Island (12–14, below the curve on purpose).
 Surfing: Lv. 15–21 on the early coasts; Lv. 37–41 from Route 105 and
 Dewford Town to Route 109 and Slateport City; Lv. 38–42 inside the
-Abandoned Ship; Lv. 40–43 on Routes 129 to 134, at Mirage Island and in Pacifidlog
+Abandoned Ship; Lv. 40–43 on Routes 128 to 134, at Mirage Island and in Pacifidlog
 Town.
 
 ### Species notes
