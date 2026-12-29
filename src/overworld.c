@@ -1160,14 +1160,14 @@ static bool16 ShouldLegendaryMusicPlayAtLocation(struct WarpData *warp)
         case MAP_NUM(MAP_ROUTE126):
         case MAP_NUM(MAP_ROUTE127):
         case MAP_NUM(MAP_ROUTE128):
+        case MAP_NUM(MAP_ROUTE129):
+        case MAP_NUM(MAP_ROUTE130):
             return TRUE;
         default:
             if (VarGet(VAR_SOOTOPOLIS_CITY_STATE) < 4)
                 return FALSE;
             switch (warp->mapNum)
             {
-            case MAP_NUM(MAP_ROUTE129):
-            case MAP_NUM(MAP_ROUTE130):
             case MAP_NUM(MAP_ROUTE131):
                 return TRUE;
             }

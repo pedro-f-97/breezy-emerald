@@ -2132,7 +2132,7 @@
 #define FLAG_HIDE_SEAFLOOR_CAVERN_ROOM_9_MAGMA_GRUNTS               0
 #define FLAG_HIDE_LILYCOVE_CONTEST_HALL_BLEND_MASTER                0
 #define FLAG_HIDE_GRANITE_CAVE_STEVEN                               0
-#define FLAG_HIDE_ROUTE_128_STEVEN                                  0
+#define FLAG_HIDE_ROUTE_130_STEVEN                                  0
 #define FLAG_HIDE_SLATEPORT_CITY_GABBY_AND_TY                       0
 #define FLAG_HIDE_BATTLE_FRONTIER_RECEPTION_GATE_SCOTT              0
 #define FLAG_HIDE_ROUTE_110_BIRCH                                   0
@@ -2242,8 +2242,8 @@
 #define FLAG_HIDE_SEAFLOOR_CAVERN_ENTRANCE_AQUA_GRUNT               0
 #define FLAG_HIDE_METEOR_FALLS_1F_1R_COZMO                          0
 #define FLAG_HIDE_AQUA_HIDEOUT_B2F_SUBMARINE_SHADOW                 0
-#define FLAG_HIDE_ROUTE_128_ARCHIE                                  0
-#define FLAG_HIDE_ROUTE_128_MAXIE                                   0
+#define FLAG_HIDE_ROUTE_130_ARCHIE                                  0
+#define FLAG_HIDE_ROUTE_130_MAXIE                                   0
 #define FLAG_HIDE_SEAFLOOR_CAVERN_AQUA_GRUNTS                       0
 #define FLAG_HIDE_ROUTE_116_DEVON_EMPLOYEE                          0
 #define FLAG_HIDE_SLATEPORT_CITY_TM_SALESMAN                        0

@@ -2774,8 +2774,8 @@
 		goto_if_eq VAR_RESULT, NO, \declinedJmp
 	.endif
 	.if \price
-		buffernumberstring STR_VAR_1, \price
 		showmoneybox 0, 0
+		buffernumberstring STR_VAR_1, \price @ After showmoneybox, which overwrites STR_VAR_1 with the player's money
 		msgbox MoveTutor_Text_ItCostsMoney, MSGBOX_YESNO
 		hidemoneybox
 		goto_if_eq VAR_RESULT, NO, \declinedJmp

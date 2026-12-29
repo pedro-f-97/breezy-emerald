@@ -457,8 +457,7 @@ bool32 ShouldDoStevenAquaCall(void)
 {
     u16 *steps = GetVarPointer(VAR_STEVEN_AQUA_CALL_STEP_COUNTER);
 
-    // Not while in Slateport City: Wally appears there when the map is loaded
-    if (*steps == 0 || gMapHeader.regionMapSectionId == MAPSEC_SLATEPORT_CITY)
+    if (*steps == 0)
         return FALSE;
 
     switch (gMapHeader.mapType)
@@ -467,10 +466,27 @@ bool32 ShouldDoStevenAquaCall(void)
     case MAP_TYPE_CITY:
     case MAP_TYPE_ROUTE:
     case MAP_TYPE_OCEAN_ROUTE:
-        return ++(*steps) > 100;
+        if (*steps < 100)
+        {
+            (*steps)++;
+            return FALSE;
+        }
+        break;
     default:
         return FALSE;
     }
+
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_SLATEPORT_CITY)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_SLATEPORT_CITY))
+    {
+        const struct ObjectEventTemplate *wally = GetObjectEventTemplateByLocalIdAndMap(LOCALID_SLATEPORT_WALLY, MAP_NUM(MAP_SLATEPORT_CITY), MAP_GROUP(MAP_SLATEPORT_CITY));
+
+        // The call waits until the harbor is off screen, so Wally does not pop in
+        if (abs(wally->x - gSaveBlock1Ptr->pos.x) <= 10 && abs(wally->y - gSaveBlock1Ptr->pos.y) <= 9)
+            return FALSE;
+        FlagClear(wally->flagId);
+    }
+    return TRUE;
 }
 
 bool32 ShouldDoScottBattleFrontierCall(void)

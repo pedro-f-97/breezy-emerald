@@ -52,7 +52,6 @@ static const struct Landmark Landmark_AncientTomb = {COMPOUND_STRING("ANCIENT TO
 static const struct Landmark Landmark_SealedChamber = {COMPOUND_STRING("SEALED CHAMBER"), FLAG_LANDMARK_SEALED_CHAMBER};
 static const struct Landmark Landmark_FossilManiacsHouse = {COMPOUND_STRING("FOSSIL MANIAC'S HOUSE"), FLAG_LANDMARK_FOSSIL_MANIACS_HOUSE};
 static const struct Landmark Landmark_HuntersHouse = {COMPOUND_STRING("HUNTER'S HOUSE"), FLAG_LANDMARK_HUNTERS_HOUSE};
-static const struct Landmark Landmark_SkyPillar = {COMPOUND_STRING("SKY PILLAR"), FLAG_LANDMARK_SKY_PILLAR};
 static const struct Landmark Landmark_MirageTower = {COMPOUND_STRING("MIRAGE TOWER"), FLAG_LANDMARK_MIRAGE_TOWER};
 static const struct Landmark Landmark_AlteringCave = {COMPOUND_STRING("ALTERING CAVE"), FLAG_LANDMARK_ALTERING_CAVE};
 static const struct Landmark Landmark_DesertUnderpass = {COMPOUND_STRING("DESERT UNDERPASS"), FLAG_LANDMARK_DESERT_UNDERPASS};
@@ -252,15 +251,9 @@ static const struct Landmark *const Landmarks_Route125_2[]  =
     NULL,
 };
 
-static const struct Landmark *const Landmarks_Route128_1[]  =
+static const struct Landmark *const Landmarks_Route130_2[]  =
 {
     &Landmark_SeafloorCavern,
-    NULL,
-};
-
-static const struct Landmark *const Landmarks_Route131_1[]  =
-{
-    &Landmark_SkyPillar,
     NULL,
 };
 
@@ -324,8 +317,7 @@ static const struct LandmarkList sLandmarkLists[] =
 #endif
     {MAPSEC_ROUTE_124, 7, Landmarks_Route124_7},
     {MAPSEC_ROUTE_125, 2, Landmarks_Route125_2},
-    {MAPSEC_ROUTE_128, 1, Landmarks_Route128_1},
-    {MAPSEC_ROUTE_131, 1, Landmarks_Route131_1},
+    {MAPSEC_ROUTE_130, 2, Landmarks_Route130_2},
     {MAPSEC_ROUTE_132, 0, Landmarks_OceanCurrent},
     {MAPSEC_ROUTE_132, 1, Landmarks_OceanCurrent},
     {MAPSEC_ROUTE_133, 0, Landmarks_OceanCurrent},

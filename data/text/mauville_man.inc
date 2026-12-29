@@ -58,6 +58,6 @@ GiddyText_LyingBackInTheGreenGrass::
 	.string "Lying back in the green grass…\n"
 	.string "Oh, it's so, so nice!$"
 
-GiddyText_SecretBasesAreSoWonderful::
-	.string "SECRET BASES are so wonderful!\n"
+GiddyText_SurprisesAreSoWonderful::
+	.string "SURPRISES are so wonderful!\n"
 	.string "Can't you feel the excitement?$"

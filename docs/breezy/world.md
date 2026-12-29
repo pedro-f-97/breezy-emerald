@@ -471,6 +471,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Mirage Island**: always there, as its own map north of Route 130 with its
   own region map cell, instead of appearing on random days. The old man in
   Pacifidlog Town who watched for it is puzzled that it no longer fades.
+- **Sky Pillar**: has its own region map cell, on an island north of Route 131,
+  named only once the player has entered it.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:
@@ -508,6 +510,14 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Route 108**: a long rift in the west of the route can be dived into; its
   seaweed holds Jellicent besides the underwater species, with a Water Stone
   at one end and a Star Piece at the other.
+- **Route 130**: a Dive spot near the east end leads to the Seafloor Cavern,
+  whose entrance under Route 128 is closed. The cavern is on Route 130 in the
+  region map, the scene after Kyogre awakens takes place on this route's
+  sandbank, and the storm also covers Routes 129 and 130 from then on.
+  Some swimmers from Route 134 to Route 130 hint at the submarine passing east.
+- **Seafloor Cavern**: Matt waits near the entrance of the last cavern, before
+  Archie, and Shelly is not there; there are three more Grunts than in base
+  Emerald.
 - **After the Hall of Fame**: there is no abnormal weather, so the Marine
   and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six

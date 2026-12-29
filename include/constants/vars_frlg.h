@@ -283,7 +283,7 @@
 #define VAR_ROUTE118_STATE                               0
 #define VAR_ROUTE119_STATE                               0
 #define VAR_ROUTE121_STATE                               0
-#define VAR_ROUTE128_STATE                               0
+#define VAR_ROUTE130_STATE                               0
 #define VAR_LITTLEROOT_HOUSES_STATE_MAY                  0
 #define VAR_BIRCH_LAB_STATE                              0
 #define VAR_PETALBURG_GYM_STATE                          0 // 0-1: Wally tutorial, 2-6: 0-4 badges, 7: Defeated Norman, 8: Rematch Norman

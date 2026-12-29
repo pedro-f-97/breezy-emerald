@@ -93,7 +93,6 @@ Design principles are in the repository's `AGENTS.md`.
 | Emerald Style: Link Battle Vs. Screen | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Birch's Introduction | Implemented – Untested | `gameplay.md` |
 | Emerald Style: Frontier Pass | Implemented – Untested | `gameplay.md` |
-| Registered Item List | Implemented – Untested | `gameplay.md` |
 | Item Icon When Obtaining Items | Implemented – Validated | `gameplay.md` |
 | "Use Another Repel?" Prompt | Implemented – Validated | `gameplay.md` |
 | Vanilla PC, Fly and Teleport | Implemented – Validated | `gameplay.md` |
@@ -145,13 +144,13 @@ Design principles are in the repository's `AGENTS.md`.
 
 | Feature | Status | Summary |
 |---|---|---|
-| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym, Route 110, the east of Route 103, Routes 105 to 109, Routes 130 to 134, Mirage Island, Route 135, the Dewford Gym, the Abandoned Ship and the Aqua Hideout (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
+| Trainer Teams (all trainers) | In Progress | Reworked in story order up to the Fortree Gym, Route 119, Route 118, Route 117, New Mauville, the Mauville Gym, the Lavaridge Gym, Route 110, the east of Route 103, Routes 105 to 109, Routes 130 to 134, Mirage Island, Route 135, the Dewford Gym, the Abandoned Ship, the Aqua Hideout and the Seafloor Cavern (`trainers.md`); several rematches are still vanilla. Open: more trainer battles before the Deep Petalburg Woods event, so that its levels need no grinding (number and places not decided) |
 | Route 103 Required Youngster | Implemented – Untested | `trainers.md` |
 | Route 104 Grass Trainers | Implemented – Untested | `trainers.md` |
 | Petalburg Woods Cut Path Trainers | Implemented – Untested | `trainers.md` |
 | Seashore House without Battles | Implemented – Untested | `world.md` |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
-| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers, Shelly in the Seafloor Cavern, Archie and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
+| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
@@ -191,9 +190,12 @@ Design principles are in the repository's `AGENTS.md`.
 | Routes 132 to 134 without Sea Currents | Implemented – Untested | `world.md` |
 | Wailmer Blockade on Route 134 | Implemented – Untested | `world.md` |
 | Mirage Island as a Permanent Map north of Route 130 | Implemented – Untested | `world.md` |
+| Sky Pillar Region Map Cell | Implemented – Untested | `world.md` |
 | Steven's Call after the Aqua Hideout | Implemented – Untested | `world.md` |
 | Route 105 Underwater Cavern and Helix Fossil | Implemented – Untested | `world.md`, `pokemon.md` |
 | Route 108 Underwater Rift | Implemented – Untested | `world.md` |
+| Seafloor Cavern Entrance on Route 130 | Implemented – Untested | `world.md` |
+| Team Aqua, Matt and Archie in the Seafloor Cavern | Implemented – Untested | `world.md`, `trainers.md` |
 | Abnormal Weather after the Hall of Fame Removed | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |

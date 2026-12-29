@@ -179,11 +179,11 @@ In story order:
 | Rustboro rival | Three Pokémon, starter evolved | 16–18 |
 | Scott's Battle Dome | Tucker, three battles | 15–17 |
 | Petalburg Woods (Cut area) | Picnicker Hazel, Aroma Lady Flora, Cooltrainer Nico, the Deep Woods opening Grunt | 16–17 |
-| Deep Petalburg Woods | Five Grunts, then Shelly | 16–18, 20 |
+| Deep Petalburg Woods | Five Grunts, then Shelly | 17–19, 20 |
 | Deep Petalburg Woods (after the event) | Bug Catchers Liam and Rory, Fisherman Miles, Hex Maniac Selene | 17–19 |
 | Petalburg Gym | Seven trainers, then Norman | 19–20, 20–23 |
 | Scott's Battle Palace | Spenser | 22–24 |
-| Route 115 | South trainers, then the north forest | 21–24, 22–24 |
+| Route 115 | South trainers, then the north forest, with one to four Pokémon each | 22–25, 23–24 |
 | Meteor Falls | Three Team Magma Grunts, then Tabitha | 23–25, 26–28 |
 | Route 114 | Wally, required, four Pokémon | 27–28 |
 | Route 114 | South trainers, then the centre and north | 25–26, 25–28 |
@@ -219,6 +219,7 @@ In story order:
 | Routes 132 to 134 | Thirteen route trainers with three to six Pokémon each, about half as many as in base Emerald; Cooltrainer Darcy, on Route 132, is the hardest, with six | 55–59 |
 | Route 131 | Six battles with three to five Pokémon each; on the sandbanks, a Hex Maniac, a Ruin Maniac and the Expert Ambrose, the hardest, with five Dragons | 55–59 |
 | Route 130 and Mirage Island | Five battles on Route 130 with two to four Pokémon each, two of them on a sandbank; on Mirage Island the Pkmn Ranger Sierra, the hardest, with five | 55–59 |
+| Seafloor Cavern | Eight Team Aqua Grunts with one to three Pokémon each, the last one the hardest, then Matt with five and Archie with six and Drizzle on his Pelipper | 56–58, 58–60, 60–62 |
 | Interviewers Gabby & Ty (Routes 111, 118, 120) | Double battle, six parties, one level more each time | 44–49 |
 | Mauville Gym | Five trainers with three or four Pokémon, all Electric types, then Wattson with five | 39–40, 42–46 |
 | Mauville City | The rival, required, after Wattson, five Pokémon | 43–46 |

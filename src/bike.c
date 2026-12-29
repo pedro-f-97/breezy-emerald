@@ -168,8 +168,7 @@ static bool32 TrySwitchBikeMode(u16 newKeys, u16 heldKeys)
     s16 x, y;
     u8 behavior;
 
-    // SELECT + L is a registered item shortcut (src/registered_items.c)
-    if (IS_FRLG || !(newKeys & L_BUTTON) || (heldKeys & SELECT_BUTTON))
+    if (IS_FRLG || !(newKeys & L_BUTTON))
         return FALSE;
     if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
         return FALSE;

@@ -547,16 +547,16 @@
     {
       "id": "MAPSEC_SEAFLOOR_CAVERN",
       "name": "SEAFLOOR CAVERN",
-      "x": 24,
-      "y": 9,
+      "x": 23,
+      "y": 10,
       "width": 1,
       "height": 1
     },
     {
       "id": "MAPSEC_UNDERWATER_SEAFLOOR_CAVERN",
       "name": "UNDERWATER",
-      "x": 24,
-      "y": 9,
+      "x": 23,
+      "y": 10,
       "width": 1,
       "height": 1
     },
@@ -680,7 +680,7 @@
       "id": "MAPSEC_SKY_PILLAR",
       "name": "SKY PILLAR",
       "x": 19,
-      "y": 10,
+      "y": 9,
       "width": 1,
       "height": 1
     },

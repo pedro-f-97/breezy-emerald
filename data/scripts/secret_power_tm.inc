@@ -1,19 +1,16 @@
 Route111_Text_MakingRoomUseTMToMakeYourOwn:
-	.string "What's that?\n"
-	.string "What am I doing?\p"
-	.string "I'm training my POKéMON's\n"
-	.string "SECRET POWER.\p"
-	.string "I know! I'll give you this TM.\n"
-	.string "Will you try it out, too?$"
+	.string "My POKéMON used SECRET POWER in\n"
+	.string "tall grass, and the foe fell asleep!\p"
+	.string "Then I tried it in the desert, and\n"
+	.string "the foe started missing instead.\p"
+	.string "I have a spare TM.\n"
+	.string "Do you want to try it, too?$"
 
 Route111_Text_ExplainSecretPower:
-	.string "SECRET POWER is a funny move.\p"
-	.string "Its added effect changes depending\n"
+	.string "SECRET POWER's added effect depends\n"
 	.string "on where you battle.\p"
-	.string "In tall grass, it can put the foe\n"
-	.string "to sleep. In caves, it can make\l"
-	.string "the foe flinch.\p"
-	.string "I'm going to try it in other places.\n"
+	.string "In caves, it can make the foe flinch.\p"
+	.string "I'm going to try it by the sea next.\n"
 	.string "Okay, bye!$"
 
 Route111_Text_DontWantThis:

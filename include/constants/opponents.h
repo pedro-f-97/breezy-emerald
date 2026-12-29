@@ -37,7 +37,7 @@
 #define TRAINER_SHELLY_AQUA_HIDEOUT          30 // Breezy Emerald: former TRAINER_MATT
 #define TRAINER_ZANDER                       31
 #define TRAINER_SHELLY_WEATHER_INSTITUTE     32
-#define TRAINER_SHELLY_SEAFLOOR_CAVERN       33
+#define TRAINER_MATT_SEAFLOOR_CAVERN        33 // Breezy Emerald: former TRAINER_SHELLY_SEAFLOOR_CAVERN
 #define TRAINER_ARCHIE                       34
 #define TRAINER_LEAH                         35
 #define TRAINER_DAISY                        36
@@ -451,7 +451,7 @@
 #define TRAINER_BRENDAN_MAUVILLE_TREECKO    444 // Breezy Emerald: reuses the unused TRAINER_DENISE entry
 #define TRAINER_BRENDAN_MAUVILLE_TORCHIC    445 // Breezy Emerald: reuses the unused TRAINER_BETH entry
 #define TRAINER_BRENDAN_MAUVILLE_MUDKIP     446 // Breezy Emerald: reuses the unused TRAINER_TARA entry
-#define TRAINER_MISSY                       447
+#define TRAINER_GRUNT_SEAFLOOR_CAVERN_6     447 // Breezy Emerald: former TRAINER_MISSY
 #define TRAINER_ALICE                       448
 #define TRAINER_JENNY_1                     449
 #define TRAINER_GRACE                       450
@@ -462,9 +462,9 @@
 #define TRAINER_KATIE                       455
 #define TRAINER_AMBROSE                     456
 #define TRAINER_KARA                        457
-#define TRAINER_DANA                        458
+#define TRAINER_GRUNT_SEAFLOOR_CAVERN_7     458 // Breezy Emerald: former TRAINER_DANA
 #define TRAINER_SIENNA                      459
-#define TRAINER_DEBRA                       460
+#define TRAINER_GRUNT_SEAFLOOR_CAVERN_8     460 // Breezy Emerald: former TRAINER_DEBRA
 #define TRAINER_LINDA                       461
 #define TRAINER_TUCKER_RUSTBORO_1           462 // Breezy Emerald: reuses the unused TRAINER_KAYLEE entry
 #define TRAINER_LAUREL                      463

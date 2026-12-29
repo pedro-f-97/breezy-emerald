@@ -46,7 +46,8 @@ a new one. Details live in the other documents; history lives in git.
   corner of the Desert Passage, the Plume Fossil (Archen) in the mountains of
   Route 111, the Helix Fossil (Omanyte) under Route 105, and the Root and
   Claw Fossils each in its own place.
-- New underwater areas on Routes 105 and 108. Kyogre and Groudon can no longer be
+- New underwater areas on Routes 105, 108 and 130; the last one is now the way
+  to the Seafloor Cavern. Kyogre and Groudon can no longer be
   caught after the Hall of Fame.
 - A man in Petalburg City trades a Miltank for a Tauros.
 - Trade evolutions also happen at level 36; held-item trade evolutions
@@ -102,6 +103,7 @@ a new one. Details live in the other documents; history lives in git.
 - Team Aqua searches the Abandoned Ship and Matt escapes with the Blue Orb.
   Until then, Frillish and Jellicent attacking three Wailord block Route 108.
 - Shelly guards the stolen submarine in the Aqua Hideout.
+- Matt and more Team Aqua Grunts guard the way to Archie in the Seafloor Cavern.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
   Afterwards a drought covers Hoenn's towns, routes and sea, and battles there
@@ -145,7 +147,6 @@ a new one. Details live in the other documents; history lives in git.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500
   and is the only way to relearn moves.
 - New Medicine Bag pocket; larger, auto-sorted pockets, each with a tab at the top of the Bag.
-- Up to 10 registered key items, with SELECT + L/R shortcuts.
 - Items with no use in Hoenn removed: Mail, Gems, Mints, Z, Tera and
   Dynamax items, non-Emerald Poké Balls and others.
 - X items, Dire Hit and Guard Spec. have no source.

@@ -35,6 +35,9 @@ MAP_SCALE = 4          # region map cells are 8 px; the image is scaled x4
 MAP_ORIGIN = (1, 2)    # MAPCURSOR_X_MIN / MAPCURSOR_Y_MIN in src/region_map.c
 ICON_COLS = 32
 
+# Sections with their own cell that also get a round marker on it.
+MARKED_CELLS = ('MAPSEC_MIRAGE_ISLAND', 'MAPSEC_SKY_PILLAR')
+
 warnings = []
 
 
@@ -837,6 +840,7 @@ def main():
                                          for y in range(sections[sec]['y'], sections[sec]['y'] + sections[sec].get('height', 0))]
                                         if sections.get(sec, {}).get('width') else []),
             'grid': bool(cells.get(sec)),
+            'marker': not cells.get(sec) or sec in MARKED_CELLS,
             'maps': [],
         })
         trs = sorted(trainer_maps.get(mid, []), key=lambda t: (t['at'][0]['y'] if t['at'] else 999, t['at'][0]['x'] if t['at'] else 999, t['id']))
