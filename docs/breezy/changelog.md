@@ -145,7 +145,6 @@ a new one. Details live in the other documents; history lives in git.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500
   and is the only way to relearn moves.
 - New Medicine Bag pocket; larger, auto-sorted pockets, each with a tab at the top of the Bag.
-- Up to 10 registered key items, with SELECT + L/R shortcuts.
 - Items with no use in Hoenn removed: Mail, Gems, Mints, Z, Tera and
   Dynamax items, non-Emerald Poké Balls and others.
 - X items, Dire Hit and Guard Spec. have no source.

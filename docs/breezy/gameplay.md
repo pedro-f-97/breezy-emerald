@@ -119,8 +119,6 @@ Systems written or changed for the project, with their main code.
   `src/item_menu.c`). Each pocket has a tab in the top bar
   (`DrawPocketTabs()`); only the current one shows when the pocket cannot be
   changed. The Battle Pyramid's Bag shares its tiles and highlight bar.
-- **Registered item list**: up to 10 key items with SELECT + L/R shortcuts
-  (`src/registered_items.c`; saved in SaveBlock3).
 - **Single Bike**: `ITEM_BICYCLE`; L switches modes (`TrySwitchBikeMode()`,
   `src/bike.c`); the mode is `FLAG_BIKE_ACRO_MODE` (0x3A).
 - **Single Fishing Rod**: rod level from `GetFishingRodLevel()`
@@ -327,8 +325,7 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
   later. Mega Evolution needs `ITEM_MEGA_RING`, which nothing gives yet
   (design in `roadmap.md`).
 - **Save layout**: the Bag sizes, the Medicine pocket, the TM list, the
-  registered item list, the seen-item flags and the item renumbering
-  changed the save layout; saves from earlier builds are not supported.
+  seen-item flags and the item renumbering changed the save layout; saves from earlier builds are not supported.
   The DexNav without search levels, the new options and
   `FLAG_FOLLOWERS_DISABLED` (0x39) use spare space.
 - **Reused flags and vars**: `FLAG_FOLLOWERS_DISABLED` 0x39 (story scenes
