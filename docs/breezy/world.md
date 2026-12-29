@@ -514,6 +514,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   whose entrance under Route 128 is closed. The cavern is on Route 130 in the
   region map, the scene after Kyogre awakens takes place on this route's
   sandbank, and the storm also covers Routes 129 and 130 from then on.
+  Some swimmers from Route 134 to Route 130 hint at the submarine passing east.
 - **After the Hall of Fame**: there is no abnormal weather, so the Marine
   and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six

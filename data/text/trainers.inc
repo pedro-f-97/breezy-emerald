@@ -4256,9 +4256,10 @@ Route130_Text_RodneyDefeat:
 	.string "This kid's awfully tough…$"
 
 Route130_Text_RodneyPostBattle:
-	.string "Your eyes have that look of someone\n"
-	.string "who's experienced harsh challenges\l"
-	.string "and won. It suits you well!$"
+	.string "Before you came, something rose out\n"
+	.string "of the water and sank again.\p"
+	.string "It went down where the sea is dark,\n"
+	.string "and it never came back up.$"
 
 Route130_Text_KatieIntro:
 	.string "In the deep blue sea,\n"
@@ -4350,8 +4351,9 @@ Route131_Text_HermanDefeat:
 
 Route131_Text_HermanPostBattle:
 	.string "Bored I am by the sea, but swim I must.\p"
-	.string "I'm a born swimmer!\n"
-	.string "That's what I am.$"
+	.string "Though once, a strange metal fin\n"
+	.string "went by, heading east.\p"
+	.string "It didn't even say hello.$"
 
 Route131_Text_KaraIntro:
 	.string "Why do men love bathing suits so much?\p"
@@ -4459,7 +4461,9 @@ Route133_Text_LindaDefeat:
 
 Route133_Text_LindaPostBattle:
 	.string "A strong child TRAINER…\n"
-	.string "That's so annoying!$"
+	.string "That's so annoying!\p"
+	.string "First a big shadow in the deep ruins\n"
+	.string "my swim, and now this!$"
 
 Route133_Text_WarrenIntro:
 	.string "I want to win like everyone else, but I\n"
@@ -4499,15 +4503,17 @@ Route133_Text_MolliePostBattle:
 	.string "become like my husband and me.$"
 
 Route134_Text_JackIntro:
-	.string "Even those POKéMON that can swim are\n"
-	.string "carried along by the rapid currents.$"
+	.string "Something huge passed right under\n"
+	.string "me, and it was heading east!\p"
+	.string "I won't let you scare me, too!$"
 
 Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think POKéMON enjoy the fast-running\n"
-	.string "currents around these parts.$"
+	.string "It was too quiet for a WAILORD.\p"
+	.string "And since when does a WAILORD\n"
+	.string "have lights?$"
 
 Route134_Text_AlexIntro:
 	.string "Okeydokey! That's enough rest, gang!\n"
