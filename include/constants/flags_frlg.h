@@ -2242,8 +2242,8 @@
 #define FLAG_HIDE_SEAFLOOR_CAVERN_ENTRANCE_AQUA_GRUNT               0
 #define FLAG_HIDE_METEOR_FALLS_1F_1R_COZMO                          0
 #define FLAG_HIDE_AQUA_HIDEOUT_B2F_SUBMARINE_SHADOW                 0
-#define FLAG_HIDE_ROUTE_130_ARCHIE                                  0
-#define FLAG_HIDE_ROUTE_130_MAXIE                                   0
+#define FLAG_HIDE_ROUTE_130_RIVAL                                   0
+#define FLAG_HIDE_ROUTE_130_WALLY                                   0
 #define FLAG_HIDE_SEAFLOOR_CAVERN_AQUA_GRUNTS                       0
 #define FLAG_HIDE_ROUTE_116_DEVON_EMPLOYEE                          0
 #define FLAG_HIDE_SLATEPORT_CITY_TM_SALESMAN                        0

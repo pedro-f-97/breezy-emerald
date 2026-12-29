@@ -916,6 +916,17 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
+Pelipper @ Damp Rock
+Level: 58
+IVs: 13 HP / 6 Atk / 11 Def / 26 SpA / 10 SpD / 22 Spe
+EVs: 60 HP / 30 Def / 120 SpA / 20 SpD / 30 Spe
+Ability: Drizzle
+Modest Nature
+- Hurricane
+- Surf
+- Ice Beam
+- Roost
+
 Tentacruel @ Black Sludge
 Level: 58
 IVs: 25 HP / 5 Atk / 11 Def / 10 SpA / 26 SpD / 9 Spe

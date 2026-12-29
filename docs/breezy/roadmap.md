@@ -150,7 +150,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Petalburg Woods Cut Path Trainers | Implemented – Untested | `trainers.md` |
 | Seashore House without Battles | Implemented – Untested | `world.md` |
 | Roxanne's Level Check | Implemented – Validated | `trainers.md` |
-| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers and Maxie's later battles are still to be revised in story order (`trainers.md`). Open: where Maxie is fought next; his Magma Hideout team is kept unused |
+| Team Aqua and Team Magma Rosters | In Progress | Species lines decided (see Plans); the reworked Aqua trainers and the Meteor Falls and Magma Hideout Magma trainers already follow them; the later vanilla Aqua trainers and the battles with Archie and Maxie are still to be revised in story order (`trainers.md`). Open: where Archie and Maxie are fought; their Seafloor Cavern and Magma Hideout teams are kept unused |
 | Gym Leader Rematches per Badge | Planned | See Plans |
 
 ## World, Progression and Story
@@ -195,7 +195,9 @@ Design principles are in the repository's `AGENTS.md`.
 | Route 105 Underwater Cavern and Helix Fossil | Implemented – Untested | `world.md`, `pokemon.md` |
 | Route 108 Underwater Rift | Implemented – Untested | `world.md` |
 | Seafloor Cavern Entrance on Route 130 | Implemented – Untested | `world.md` |
-| Team Aqua, Matt and Archie in the Seafloor Cavern | Implemented – Untested | `world.md`, `trainers.md` |
+| Team Aqua and Matt in the Seafloor Cavern | Implemented – Untested | `world.md`, `trainers.md` |
+| Kyogre Scene with Archie and Meeting on Route 130 | Implemented – Untested | `world.md` |
+| Meeting at Steven's House in Mossdeep City | Planned | See Plans |
 | Abnormal Weather after the Hall of Fame Removed | Implemented – Untested | `world.md` |
 | Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |
@@ -341,9 +343,11 @@ Same era as Emerald, mixing up the original story rather than replacing it. The 
 2. **Teams Aqua and Magma** become more threatening: fewer repeated
    encounters, more escalation; Groudon and Kyogre awaken earlier, so more
    of the game is under heavy rain and droughts; Archie and Maxie may use
-   Primal Reversion. Groudon's awakening and its drought are done (`world.md`).
-   Still to adapt: the Mt. Pyre and Seafloor Cavern scenes, since Maxie
-   already has the Red Orb and Team Aqua the Blue Orb.
+   Primal Reversion. Groudon's and Kyogre's awakenings are done (`world.md`).
+   Still to do: the scene at Steven's house with the player, the rival and
+   Wally, when the clash in Sootopolis City starts, the calls of the three
+   after Kyogre awakens, and the Mt. Pyre scene, since Maxie already has the
+   Red Orb and Team Aqua the Blue Orb.
 3. **Two arcs**: the main crisis (Groudon, Kyogre, Rayquaza) and a Deoxys
    arc caused by it, inspired by the Delta Episode (Zinnia has no sprite in
    the project). **Guest legendaries**: at some points a legendary joins the

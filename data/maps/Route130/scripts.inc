@@ -4,6 +4,7 @@ Route130_MapScripts::
 	.byte 0
 
 Route130_OnTransition:
+	call_if_eq VAR_ROUTE130_STATE, 1, Route130_EventScript_SetRivalGfx
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	end
 
@@ -11,142 +12,80 @@ Route130_OnFrame:
 	map_script_2 VAR_ROUTE130_STATE, 1, Route130_EventScript_KyogreAwakenedScene
 	.2byte 0
 
+Route130_EventScript_SetRivalGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, Route130_EventScript_SetRivalGfxMay
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL
+	return
+
+Route130_EventScript_SetRivalGfxMay::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	return
+
+@ Breezy Emerald: Archie has left with Kyogre; Steven, the rival and Wally wait
+@ on the sandbank and Steven asks them to meet at his house in Mossdeep City.
 Route130_EventScript_KyogreAwakenedScene::
 	lockall
 	delay 20
-	applymovement LOCALID_ROUTE130_ARCHIE, Route130_Movement_ArchieLookAround
-	waitmovement 0
-	msgbox Route130_Text_ArchieWhatHappened, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE130_ARCHIE, Route130_Movement_ArchieBackUp
-	waitmovement 0
-	msgbox Route130_Text_ArchieIOnlyWanted, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE130_MAXIE, Route130_Movement_MaxieApproachArchie
-	waitmovement 0
-	applymovement LOCALID_ROUTE130_ARCHIE, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
-	msgbox Route130_Text_MaxieDoYouUnderstandNow, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE130_MAXIE, Route130_Movement_MaxieApproachPlayer
-	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
-	msgbox Route130_Text_MaxieResposibilityFallsToArchieAndMe, MSGBOX_DEFAULT
+	playse SE_PIN
+	applymovement LOCALID_ROUTE130_RIVAL, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROUTE130_RIVAL, Route130_Movement_RunDown
+	waitmovement 0
+	msgbox Route130_Text_RivalYoureSafe, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ROUTE130_ARCHIE, Route130_Movement_ArchieRunLeft
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-	applymovement LOCALID_ROUTE130_MAXIE, Route130_Movement_MaxieWalkLeft
+	applymovement LOCALID_ROUTE130_WALLY, Route130_Movement_RunDown
 	waitmovement 0
-	msgbox Route130_Text_MaxieThisDefiesBelief, MSGBOX_DEFAULT
+	msgbox Route130_Text_WallySawKyogre, MSGBOX_DEFAULT
 	closemessage
-	delay 40
-	applymovement LOCALID_ROUTE130_ARCHIE, Route130_Movement_ArchieExit
-	applymovement LOCALID_ROUTE130_MAXIE, Route130_Movement_MaxieExit
+	applymovement LOCALID_ROUTE130_STEVEN, Route130_Movement_StevenWalkDown
 	waitmovement 0
-	removeobject LOCALID_ROUTE130_MAXIE
-	removeobject LOCALID_ROUTE130_ARCHIE
-	delay 100
-	setfieldeffectargument 0, 1
-	dofieldeffect FLDEFF_NPCFLY_OUT
-	waitfieldeffect FLDEFF_NPCFLY_OUT
-	addobject LOCALID_ROUTE130_STEVEN
-	applymovement LOCALID_ROUTE130_STEVEN, Route130_Movement_StevenApproachPlayer
+	msgbox Route130_Text_StevenIfThoseTwoMeet, MSGBOX_DEFAULT
+	applymovement LOCALID_ROUTE130_RIVAL, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_ROUTE130_STEVEN, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
-	msgbox Route130_Text_StevenWhatIsHappening, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE130_STEVEN, Route130_Movement_StevenWalkUp
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
-	waitmovement 0
-	msgbox Route130_Text_StevenWholeWorldWillDrown, MSGBOX_DEFAULT
+	msgbox Route130_Text_RivalLetsStopThem, MSGBOX_DEFAULT
+	msgbox Route130_Text_StevenNotByForce, MSGBOX_DEFAULT
 	applymovement LOCALID_ROUTE130_STEVEN, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
-	msgbox Route130_Text_StevenImGoingToSootopolis, MSGBOX_DEFAULT
-	closemessage
+	msgbox Route130_Text_StevenRayquaza, MSGBOX_DEFAULT
+	applymovement LOCALID_ROUTE130_WALLY, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_ROUTE130_STEVEN, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	msgbox Route130_Text_WallyWhereIsIt, MSGBOX_DEFAULT
 	applymovement LOCALID_ROUTE130_STEVEN, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
-	delay 50
+	msgbox Route130_Text_StevenComeToMyHouse, MSGBOX_DEFAULT
+	closemessage
 	setfieldeffectargument 0, 1
 	dofieldeffect FLDEFF_NPCFLY_OUT
 	delay 15
 	removeobject LOCALID_ROUTE130_STEVEN
 	waitfieldeffect FLDEFF_NPCFLY_OUT
+	delay 30
+	applymovement LOCALID_ROUTE130_RIVAL, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_ROUTE130_WALLY, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	msgbox Route130_Text_RivalSeeYouThere, MSGBOX_DEFAULT
+	msgbox Route130_Text_WallyBeCareful, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ROUTE130_RIVAL
+	removeobject LOCALID_ROUTE130_WALLY
+	fadescreen FADE_FROM_BLACK
 	clearflag FLAG_HIDE_MAP_NAME_POPUP
 	setvar VAR_ROUTE130_STATE, 2
 	releaseall
 	end
 
-Route130_Movement_StevenWalkUp:
-	walk_up
-	step_end
-
-Route130_Movement_StevenApproachPlayer:
-	walk_fast_left
-	step_end
-
-Route130_Movement_ArchieLookAround:
+Route130_Movement_RunDown:
 	walk_fast_down
-	walk_in_place_faster_left
-	delay_16
-	walk_in_place_faster_right
-	delay_16
-	delay_16
-	walk_in_place_faster_down
 	step_end
 
-Route130_Movement_ArchieBackUp:
-	lock_facing_direction
-	walk_slow_up
-	delay_16
-	unlock_facing_direction
-	step_end
-
-Route130_Movement_ArchieRunLeft:
-	walk_fast_up
-	walk_fast_left
-	walk_fast_up
-	walk_in_place_faster_right
-	step_end
-
-Route130_Movement_ArchieExit:
-	walk_fast_up
-	walk_fast_up
-	walk_fast_left
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	step_end
-
-Route130_Movement_MaxieWalkLeft:
-	delay_16
-	walk_left
-	delay_8
-	delay_4
-	step_end
-
-Route130_Movement_MaxieApproachArchie:
-	walk_left
-	walk_in_place_faster_down
-	step_end
-
-Route130_Movement_MaxieExit:
-	delay_16
-	delay_16
-	walk_fast_left
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_left
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	step_end
-
-Route130_Movement_MaxieApproachPlayer:
-	walk_right
-	walk_in_place_faster_down
+Route130_Movement_StevenWalkDown:
+	walk_down
 	step_end
 
 Route130_EventScript_Rodney::
@@ -174,61 +113,54 @@ Route130_EventScript_Tobias::
 	msgbox Route130_Text_TobiasPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route130_Text_ArchieWhatHappened:
-	.string "ARCHIE: What happened…\n"
-	.string "What is this wretched scene…\p"
-	.string "Did I…make a horrible mistake?$"
+Route130_Text_RivalYoureSafe:
+	.string "{RIVAL}: {PLAYER}!\n"
+	.string "You're safe!$"
 
-Route130_Text_ArchieIOnlyWanted:
-	.string "I…\n"
-	.string "I only wanted…$"
+Route130_Text_WallySawKyogre:
+	.string "WALLY: We saw KYOGRE come out of\n"
+	.string "the sea…\p"
+	.string "There was someone with it!$"
 
-Route130_Text_MaxieDoYouUnderstandNow:
-	.string "MAXIE: Do you understand now,\n"
-	.string "ARCHIE?\p"
-	.string "Do you finally see how disastrous\n"
-	.string "your dream turned out to be?\p"
-	.string "We have to hurry! We have to do\n"
-	.string "something before the situation goes\l"
-	.string "completely out of control!$"
+Route130_Text_StevenIfThoseTwoMeet:
+	.string "STEVEN: So ARCHIE has KYOGRE, and\n"
+	.string "MAXIE has GROUDON.\p"
+	.string "Drought on one side, endless rain\n"
+	.string "on the other…\p"
+	.string "If those two meet, they will fight\n"
+	.string "as they did long ago.\p"
+	.string "And HOENN won't survive it.$"
 
-Route130_Text_MaxieResposibilityFallsToArchieAndMe:
-	.string "MAXIE: {PLAYER}, don't say anything.\p"
-	.string "I know that I have no right to be\n"
-	.string "critical of ARCHIE…\p"
-	.string "But the way things are now, I doubt\n"
-	.string "that we humans will be capable of\l"
-	.string "doing anything about it.\p"
-	.string "But neither can we stand by and\n"
-	.string "just watch helplessly.\p"
-	.string "The responsibility for putting an end\n"
-	.string "to this falls to ARCHIE and me…$"
+Route130_Text_RivalLetsStopThem:
+	.string "{RIVAL}: Then let's stop them!\n"
+	.string "There are four of us!$"
 
-Route130_Text_MaxieThisDefiesBelief:
-	.string "MAXIE: This defies belief…\p"
-	.string "Those super-ancient POKéMON…\p"
-	.string "Their power is unbelievable.\n"
-	.string "They've upset the balance of nature…$"
+Route130_Text_StevenNotByForce:
+	.string "STEVEN: No. While they hold the ORBS,\n"
+	.string "we can't defeat them by force.$"
 
-Route130_Text_StevenWhatIsHappening:
-	.string "STEVEN: {PLAYER}{KUN}!\n"
-	.string "What is happening?$"
+Route130_Text_StevenRayquaza:
+	.string "STEVEN: But the old records speak of\n"
+	.string "a third POKéMON.\p"
+	.string "When GROUDON and KYOGRE fought, it\n"
+	.string "came down from the sky, and both\l"
+	.string "obeyed it.\p"
+	.string "Its name is RAYQUAZA.\n"
+	.string "It's our only hope now.$"
 
-Route130_Text_StevenWholeWorldWillDrown:
-	.string "This is terrible…\p"
-	.string "After the scorching heat wave ended,\n"
-	.string "this deluge began.\p"
-	.string "If this doesn't stop, all of HOENN…\n"
-	.string "No, the whole world will drown.\p"
-	.string "This huge rain cloud is spreading\n"
-	.string "from above SOOTOPOLIS…\p"
-	.string "What in the world is taking place there?\p"
-	.string "There's no point arguing here…\n"
-	.string "SOOTOPOLIS might provide answers…$"
+Route130_Text_WallyWhereIsIt:
+	.string "WALLY: RAYQUAZA…\n"
+	.string "Do you know where it is?$"
 
-Route130_Text_StevenImGoingToSootopolis:
-	.string "{PLAYER}{KUN}…\n"
-	.string "I don't know what you intend to do,\l"
-	.string "but don't do anything reckless.\p"
-	.string "Okay.\n"
-	.string "I'm going to SOOTOPOLIS.$"
+Route130_Text_StevenComeToMyHouse:
+	.string "STEVEN: Not yet, but I have a lead.\p"
+	.string "Come to my house in MOSSDEEP CITY,\n"
+	.string "all three of you.\p"
+	.string "I'll explain everything there.$"
+
+Route130_Text_RivalSeeYouThere:
+	.string "{RIVAL}: Got it!\n"
+	.string "See you there, {PLAYER}!$"
+
+Route130_Text_WallyBeCareful:
+	.string "WALLY: Be careful, {PLAYER}!$"

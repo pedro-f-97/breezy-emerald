@@ -1325,6 +1325,12 @@ void DoOrbEffect(void)
         tBlueOrb = FALSE;
         tCenterX = 136;
     }
+    // Breezy Emerald: blue Orb left of centre (Archie in the Seafloor Cavern)
+    else if (gSpecialVar_Result == 5)
+    {
+        tBlueOrb = TRUE;
+        tCenterX = 104;
+    }
     else
     {
         tBlueOrb = TRUE;

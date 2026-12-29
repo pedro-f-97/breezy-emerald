@@ -512,12 +512,17 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   at one end and a Star Piece at the other.
 - **Route 130**: a Dive spot near the east end leads to the Seafloor Cavern,
   whose entrance under Route 128 is closed. The cavern is on Route 130 in the
-  region map, the scene after Kyogre awakens takes place on this route's
-  sandbank, and the storm also covers Routes 129 and 130 from then on.
+  region map, and the storm also covers Routes 129 and 130 after Kyogre
+  awakens.
   Some swimmers from Route 134 to Route 130 hint at the submarine passing east.
-- **Seafloor Cavern**: Matt waits near the entrance of the last cavern, before
-  Archie, and Shelly is not there; there are three more Grunts than in base
-  Emerald.
+- **Seafloor Cavern**: there are three more Grunts than in base Emerald, and
+  Matt, not Shelly, waits near the entrance of the last cavern. Archie is not
+  fought: he awakens Kyogre with the Blue Orb and leaves with it under his
+  control, and Maxie does not appear. The player comes out on the Route 130
+  sandbank, where Steven tells the player, the rival and Wally that only
+  Rayquaza can stop both, and asks them to come to his house in Mossdeep City.
+- **Sootopolis City**: Groudon and Kyogre do not clash there after the Seafloor
+  Cavern; the city stays as it was, without the storm.
 - **After the Hall of Fame**: there is no abnormal weather, so the Marine
   and Terra Caves do not open; Kyogre and Groudon cannot be caught for now.
 - **Route 109**: the Seashore House has no battles; its owner gives the six

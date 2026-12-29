@@ -1153,7 +1153,6 @@ static bool16 ShouldLegendaryMusicPlayAtLocation(struct WarpData *warp)
         {
         case MAP_NUM(MAP_LILYCOVE_CITY):
         case MAP_NUM(MAP_MOSSDEEP_CITY):
-        case MAP_NUM(MAP_SOOTOPOLIS_CITY):
         case MAP_NUM(MAP_EVER_GRANDE_CITY):
         case MAP_NUM(MAP_ROUTE124):
         case MAP_NUM(MAP_ROUTE125):
@@ -1163,6 +1162,9 @@ static bool16 ShouldLegendaryMusicPlayAtLocation(struct WarpData *warp)
         case MAP_NUM(MAP_ROUTE129):
         case MAP_NUM(MAP_ROUTE130):
             return TRUE;
+        // Breezy Emerald: Sootopolis City stays calm until the clash there starts
+        case MAP_NUM(MAP_SOOTOPOLIS_CITY):
+            return VarGet(VAR_SOOTOPOLIS_CITY_STATE) != 0;
         default:
             if (VarGet(VAR_SOOTOPOLIS_CITY_STATE) < 4)
                 return FALSE;
