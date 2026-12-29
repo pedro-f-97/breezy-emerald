@@ -471,6 +471,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Mirage Island**: always there, as its own map north of Route 130 with its
   own region map cell, instead of appearing on random days. The old man in
   Pacifidlog Town who watched for it is puzzled that it no longer fades.
+- **Sky Pillar**: has its own region map cell, on an island north of Route 131,
+  named only once the player has entered it.
 - **Slateport City**: has no Battle Tent; the Poké Mart stands in its place.
   There is no Team Aqua queue outside the Oceanic Museum or
   Team Aqua inside it. A player carrying the Devon parts pays no entrance fee:

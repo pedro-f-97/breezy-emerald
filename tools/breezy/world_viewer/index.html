@@ -210,9 +210,10 @@ function drawMap() {
   const areas = locs.filter(l => l.grid).map(l => `<g data-loc="${esc(l.id)}">${l.cells.map(([x, y]) =>
     `<rect class="c" x="${(x + ox) * c}" y="${(y + oy) * c}" width="${c}" height="${c}"/>`).join('')}<title>${esc(l.name)}</title></g>`);
   // Caves and other places sit inside a route's cell: draw a visible marker on
-  // their first cell, side by side when several places share a cell.
+  // their first cell, side by side when several places share a cell. Islands
+  // with a cell of their own are marked too.
   const byCell = {};
-  for (const l of locs.filter(l => !l.grid)) (byCell[l.cells[0].join()] ||= []).push(l);
+  for (const l of locs.filter(l => l.marker)) (byCell[l.cells[0].join()] ||= []).push(l);
   const spots = {1: [[.5, .5]], 2: [[.28, .5], [.72, .5]], 3: [[.28, .3], [.72, .3], [.5, .72]], 4: [[.28, .28], [.72, .28], [.28, .72], [.72, .72]]};
   const marks = Object.values(byCell).flatMap(ls => ls.map((l, i) => {
     const [x, y] = l.cells[0], [fx, fy] = (spots[ls.length] || spots[4])[i % 4], r = ls.length === 1 ? 2.3 : 1.75;

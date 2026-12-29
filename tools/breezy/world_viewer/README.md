@@ -3,7 +3,8 @@
 A clickable Hoenn region map that shows, for every town, route, cave and
 other place, the Pokémon and items found there (towns and routes are
 clickable cells; caves and other places are round markers inside the
-cell of the route they are on, dark blue for underwater areas), and three lists (Pokémon,
+cell of the route they are on or on their own island, dark blue for
+underwater areas), and three lists (Pokémon,
 TMs & HMs, items) where everything already placed in the game is greyed
 out and everything still missing stands out. It is a planning aid for
 distributing Pokémon, TMs and items across the world.

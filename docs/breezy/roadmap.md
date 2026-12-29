@@ -190,6 +190,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Routes 132 to 134 without Sea Currents | Implemented – Untested | `world.md` |
 | Wailmer Blockade on Route 134 | Implemented – Untested | `world.md` |
 | Mirage Island as a Permanent Map north of Route 130 | Implemented – Untested | `world.md` |
+| Sky Pillar Region Map Cell | Implemented – Untested | `world.md` |
 | Steven's Call after the Aqua Hideout | Implemented – Untested | `world.md` |
 | Route 105 Underwater Cavern and Helix Fossil | Implemented – Untested | `world.md`, `pokemon.md` |
 | Route 108 Underwater Rift | Implemented – Untested | `world.md` |
