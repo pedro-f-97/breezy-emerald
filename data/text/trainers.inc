@@ -4090,14 +4090,16 @@ Route128_Text_AlexaPostBattle:
 	.string "I won't give up after one setback.$"
 
 Route128_Text_RubenIntro:
-	.string "There is no stronger TRAINER than I!$"
+	.string "Feel that chill?\n"
+	.string "That's my whole personality!$"
 
 Route128_Text_RubenDefeat:
-	.string "This can't be!$"
+	.string "I'm melting!\n"
+	.string "My cool image, too!$"
 
 Route128_Text_RubenPostBattle:
-	.string "There probably is no stronger TRAINER\n"
-	.string "than you!$"
+	.string "I trained here to build resistance\n"
+	.string "to the heat. I have built none.$"
 
 Route128_Text_WayneIntro:
 	.string "I want to visit EVER GRANDE, so I\n"
@@ -4112,31 +4114,29 @@ Route128_Text_WaynePostBattle:
 	.string "My POKéMON knows WATERFALL, but\n"
 	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
 
-Route128_Text_HarrisonIntro:
-	.string "You're looking awfully tough.\n"
-	.string "I wonder if I can win?$"
+Route128_Text_NorbertIntro:
+	.string "People call my POKéMON weird.\n"
+	.string "I call them limited edition!$"
 
-Route128_Text_HarrisonDefeat:
-	.string "Ouch!\n"
-	.string "I guess it was impossible to win.$"
+Route128_Text_NorbertDefeat:
+	.string "My collection!\n"
+	.string "It's been humbled!$"
 
-Route128_Text_HarrisonPostBattle:
-	.string "There are tough TRAINERS galore\n"
-	.string "around EVER GRANDE.\p"
-	.string "Do you think I may be out\n"
-	.string "of my league?$"
+Route128_Text_NorbertPostBattle:
+	.string "LICKILICKY says you seem nice.\n"
+	.string "It says that by licking. Sorry.$"
 
-Route128_Text_CarleeIntro:
-	.string "The sunlight seems to be more harsh\n"
-	.string "in this area.$"
+Route128_Text_BlancheIntro:
+	.string "I came all this way for the fresh\n"
+	.string "sea air. It is terribly sandy.$"
 
-Route128_Text_CarleeDefeat:
-	.string "I couldn't see very well because of\n"
-	.string "the sun's glare.$"
+Route128_Text_BlancheDefeat:
+	.string "How uncouth!\n"
+	.string "You beat me with such manners!$"
 
-Route128_Text_CarleePostBattle:
-	.string "I should go back soon.\n"
-	.string "I need to reapply my sunscreen.$"
+Route128_Text_BlanchePostBattle:
+	.string "My butler was meant to row me home.\n"
+	.string "He rowed home instead.$"
 
 Route129_Text_TishaIntro:
 	.string "I evolved into a GOREBYSS person.\n"

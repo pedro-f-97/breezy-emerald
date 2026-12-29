@@ -468,7 +468,7 @@
 #define TRAINER_LINDA                       461
 #define TRAINER_TUCKER_RUSTBORO_1           462 // Breezy Emerald: reuses the unused TRAINER_KAYLEE entry
 #define TRAINER_LAUREL                      463
-#define TRAINER_CARLEE                      464
+#define TRAINER_BLANCHE                     464
 #define TRAINER_JENNY_2                     465
 #define TRAINER_JENNY_3                     466
 #define TRAINER_JENNY_4                     467
@@ -582,7 +582,7 @@
 #define TRAINER_SYLVIA                      575
 #define TRAINER_LEONARDO                    576
 #define TRAINER_ATHENA                      577
-#define TRAINER_HARRISON                    578
+#define TRAINER_NORBERT                    578
 #define TRAINER_MAY_ROUTE_110_MUDKIP        579 // Breezy Emerald: reuses the unused TRAINER_GRUNT_MT_CHIMNEY_2 entry
 #define TRAINER_CLARENCE                    580
 #define TRAINER_TUCKER_RUSTBORO_2           581 // Breezy Emerald: reuses the unused TRAINER_TERRY entry

@@ -10587,9 +10587,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starmie
+Level: 55
+Ability: Natural Cure
+Docile Nature
+IVs: 6 HP / 15 Atk / 3 Def / 9 SpA / 11 SpD / 2 Spe
+- Surf
+- Psybeam
+- Rapid Spin
+- Recover
+
+Dodrio @ Sitrus Berry
+Level: 56
+Ability: Early Bird
+Hardy Nature
+IVs: 4 HP / 8 Atk / 10 Def / 1 SpA / 6 SpD / 18 Spe
+- Drill Peck
+- Tri Attack
+- Agility
+- Quick Attack
 
 === TRAINER_PABLO_1 ===
 Name: PABLO
@@ -10807,9 +10823,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golduck
+Level: 55
+Ability: Cloud Nine
+Bashful Nature
+IVs: 16 HP / 5 Atk / 9 Def / 7 SpA / 2 SpD / 11 Spe
+- Aqua Tail
+- Zen Headbutt
+- Aqua Jet
+- Disable
+
+Starmie @ Mystic Water
+Level: 56
+Ability: Illuminate
+Quirky Nature
+IVs: 3 HP / 10 Atk / 6 Def / 19 SpA / 4 SpD / 14 Spe
+- Surf
+- Psychic
+- Power Gem
+- Recover
 
 === TRAINER_ODETTE ===
 Name: ODETTE
@@ -13016,18 +13048,54 @@ Luvdisc
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_CARLEE ===
-Name: CARLEE
-Class: Swimmer F
-Pic: Swimmer F
+=== TRAINER_BLANCHE ===
+Name: BLANCHE
+Class: Lady
+Pic: Lady
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Seaking
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Aromatisse
+Level: 55
+Ability: Aroma Veil
+Jolly Nature
+IVs: 8 HP / 3 Atk / 10 Def / 17 SpA / 11 SpD / 4 Spe
+- Moonblast
+- Psychic
+- Calm Mind
+- Draining Kiss
+
+Slurpuff
+Level: 55
+Ability: Sweet Veil
+Hasty Nature
+IVs: 14 HP / 7 Atk / 2 Def / 5 SpA / 21 SpD / 9 Spe
+- Play Rough
+- Energy Ball
+- Cotton Guard
+- Wish
+
+Cinccino @ Silk Scarf
+Level: 56
+Ability: Cute Charm
+Mild Nature
+IVs: 5 HP / 16 Atk / 8 Def / 6 SpA / 1 SpD / 22 Spe
+- Tail Slap
+- Rock Blast
+- Bullet Seed
+- Encore
+
+Togekiss @ Nugget
+Level: 57
+Ability: Serene Grace
+Lonely Nature
+IVs: 15 HP / 0 Atk / 9 Def / 20 SpA / 10 SpD / 7 Spe
+- Air Slash
+- Aura Sphere
+- Ancient Power
+- Yawn
 
 === TRAINER_JENNY_2 ===
 Name: JENNY
@@ -16308,18 +16376,54 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Surf
 - Thief
 
-=== TRAINER_HARRISON ===
-Name: HARRISON
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_NORBERT ===
+Name: NORBERT
+Class: Pokemaniac
+Pic: Pokemaniac
 Gender: Male
-Music: Swimmer
+Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacruel
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lickilicky
+Level: 55
+Ability: Own Tempo
+Timid Nature
+IVs: 21 HP / 9 Atk / 8 Def / 4 SpA / 11 SpD / 0 Spe
+- Power Whip
+- Slam
+- Knock Off
+- Screech
+
+Mr. Mime
+Level: 55
+Ability: Filter
+Relaxed Nature
+IVs: 2 HP / 11 Atk / 7 Def / 15 SpA / 8 SpD / 17 Spe
+- Psychic
+- Dazzling Gleam
+- Reflect
+- Encore
+
+Stunfisk
+Level: 56
+Ability: Static
+Jolly Nature
+IVs: 10 HP / 4 Atk / 14 Def / 8 SpA / 3 SpD / 19 Spe
+- Discharge
+- Muddy Water
+- Bounce
+- Sucker Punch
+
+Garbodor @ Sitrus Berry
+Level: 57
+Ability: Aftermath
+Modest Nature
+IVs: 9 HP / 18 Atk / 6 Def / 2 SpA / 5 SpD / 11 Spe
+- Gunk Shot
+- Body Slam
+- Toxic Spikes
+- Amnesia
 
 === TRAINER_MAY_ROUTE_110_MUDKIP ===
 Name: MAY
@@ -18918,17 +19022,58 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Gloom
-Level: 34
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Amoonguss @ Black Sludge
+Level: 56
+Ability: Regenerator
+Calm Nature
+IVs: 20 HP / 4 Atk / 11 Def / 9 SpA / 19 SpD / 2 Spe
+- Spore
+- Giga Drain
+- Sludge Bomb
+- Clear Smog
 
-Azumarill
-Level: 34
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Tangrowth @ Assault Vest
+Level: 56
+Ability: Regenerator
+Relaxed Nature
+IVs: 21 HP / 17 Atk / 10 Def / 6 SpA / 11 SpD / 3 Spe
+- Power Whip
+- Knock Off
+- Earthquake
+- Rock Slide
+
+Mandibuzz @ Leftovers
+Level: 57
+Ability: Overcoat
+Impish Nature
+IVs: 19 HP / 5 Atk / 22 Def / 0 SpA / 11 SpD / 9 Spe
+- Knock Off
+- Roost
+- Toxic
+- U-turn
+
+Ursaring @ Flame Orb
+Level: 57
+Ability: Guts
+Adamant Nature
+IVs: 11 HP / 22 Atk / 8 Def / 3 SpA / 7 SpD / 18 Spe
+- Facade
+- High Horsepower
+- Crunch
+- Swords Dance
+
+Braviary @ Sharp Beak
+Level: 58
+Ability: Defiant
+Jolly Nature
+IVs: 9 HP / 20 Atk / 6 Def / 2 SpA / 10 SpD / 21 Spe
+- Brave Bird
+- Close Combat
+- U-turn
+- Rock Slide
 
 === TRAINER_RUBEN ===
 Name: RUBEN
@@ -18936,17 +19081,58 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Shiftry
-Level: 34
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Vanilluxe @ Icy Rock
+Level: 56
+Ability: Snow Warning
+Modest Nature
+IVs: 11 HP / 1 Atk / 9 Def / 22 SpA / 6 SpD / 18 Spe
+- Aurora Veil
+- Freeze-Dry
+- Ice Beam
+- Taunt
 
-Nosepass
-Level: 34
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Abomasnow @ Sitrus Berry
+Level: 57
+Ability: Snow Warning
+Quiet Nature
+IVs: 19 HP / 6 Atk / 7 Def / 21 SpA / 10 SpD / 4 Spe
+- Wood Hammer
+- Blizzard
+- Ice Shard
+- Earthquake
+
+Beartic @ Life Orb
+Level: 57
+Ability: Slush Rush
+Adamant Nature
+IVs: 8 HP / 21 Atk / 11 Def / 2 SpA / 9 SpD / 17 Spe
+- Swords Dance
+- Icicle Crash
+- Liquidation
+- Superpower
+
+Avalugg @ Leftovers
+Level: 58
+Ability: Sturdy
+Impish Nature
+IVs: 22 HP / 10 Atk / 20 Def / 3 SpA / 7 SpD / 0 Spe
+- Body Press
+- Avalanche
+- Recover
+- Curse
+
+Mamoswine @ Focus Sash
+Level: 59
+Ability: Thick Fat
+Jolly Nature
+IVs: 10 HP / 19 Atk / 5 Def / 1 SpA / 11 SpD / 22 Spe
+- Stealth Rock
+- Earthquake
+- Ice Shard
+- Knock Off
 
 === TRAINER_KOJI_1 ===
 Name: KOJI
@@ -18970,17 +19156,35 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Corsola
+Level: 55
+Ability: Natural Cure
+Lonely Nature
+IVs: 18 HP / 2 Atk / 5 Def / 11 SpA / 8 SpD / 6 Spe
+- Ancient Power
+- Bubble Beam
+- Recover
+- Mirror Coat
 
-Tentacool
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Basculin
+Level: 55
+Ability: Reckless
+Modest Nature
+IVs: 7 HP / 19 Atk / 4 Def / 10 SpA / 3 SpD / 15 Spe
+- Wave Crash
+- Crunch
+- Aqua Jet
+- Double-Edge
 
-Wailmer
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Alomomola @ Sitrus Berry
+Level: 56
+Ability: Regenerator
+Brave Nature
+IVs: 20 HP / 6 Atk / 11 Def / 2 SpA / 9 SpD / 5 Spe
+- Wish
+- Protect
+- Whirlpool
+- Aqua Jet
 
 === TRAINER_AIDAN ===
 Name: AIDAN

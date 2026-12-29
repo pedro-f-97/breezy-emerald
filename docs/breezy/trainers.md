@@ -218,6 +218,7 @@ In story order:
 | Aqua Hideout | Eight Team Aqua Grunts with one to three Pokémon each, two pairs of them side by side, then Shelly with five | 54–55, 56–58 |
 | Routes 132 to 134 | Thirteen route trainers with three to six Pokémon each, about half as many as in base Emerald; Cooltrainer Darcy, on Route 132, is the hardest, with six | 55–59 |
 | Route 131 | Six battles with three to five Pokémon each; on the sandbanks, a Hex Maniac, a Ruin Maniac and the Expert Ambrose, the hardest, with five Dragons | 55–59 |
+| Route 128 | Seven battles with two to five Pokémon each: two swimmers at sea (their rematches keep their old levels) and five trainers on the sandbanks; the Cooltrainers Alexa and Ruben, Ruben with Ice types, are the hardest, with five | 55–59 |
 | Route 129 | A double battle of swimmers with two Pokémon each, and on the sandbank the Psychic Odette with four and Cooltrainer Vaughn, the hardest, with five Steel and Dark types | 55–59 |
 | Route 130 and Mirage Island | Five battles on Route 130 with two to four Pokémon each, two of them on a sandbank; on Mirage Island the Pkmn Ranger Sierra, the hardest, with five | 55–59 |
 | Seafloor Cavern | Eight Team Aqua Grunts with one to three Pokémon each, the last one the hardest, then Matt with six and Drizzle on his Pelipper (Archie is not fought) | 56–58, 58–60 |

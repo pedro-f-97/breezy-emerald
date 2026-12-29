@@ -63,12 +63,12 @@ Route128_EventScript_Wayne::
 	msgbox Route128_Text_WaynePostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route128_EventScript_Harrison::
-	trainerbattle_single TRAINER_HARRISON, Route128_Text_HarrisonIntro, Route128_Text_HarrisonDefeat
-	msgbox Route128_Text_HarrisonPostBattle, MSGBOX_AUTOCLOSE
+Route128_EventScript_Norbert::
+	trainerbattle_single TRAINER_NORBERT, Route128_Text_NorbertIntro, Route128_Text_NorbertDefeat
+	msgbox Route128_Text_NorbertPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route128_EventScript_Carlee::
-	trainerbattle_single TRAINER_CARLEE, Route128_Text_CarleeIntro, Route128_Text_CarleeDefeat
-	msgbox Route128_Text_CarleePostBattle, MSGBOX_AUTOCLOSE
+Route128_EventScript_Blanche::
+	trainerbattle_single TRAINER_BLANCHE, Route128_Text_BlancheIntro, Route128_Text_BlancheDefeat
+	msgbox Route128_Text_BlanchePostBattle, MSGBOX_AUTOCLOSE
 	end
