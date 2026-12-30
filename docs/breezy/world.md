@@ -393,6 +393,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - The decoration shop sells nothing.
 - Steven gives the Devon Scope at the west entrance and flies away, so the
   player can reach the Gym past the invisible Kecleon.
+- A man beside that Kecleon, who never manages to find one, trades an Audino
+  (Careful, Regenerator, good IVs, holding a Sitrus Berry) for a Kecleon.
 - Scott's Battle Arena challenge: after Winona, Scott and Greta, the Arena
   Tycoon, block the west exit to Route 119. One battle against Greta with
   three chosen Pokémon, Battle Arena style (one-on-one in the chosen order, no

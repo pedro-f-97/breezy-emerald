@@ -136,6 +136,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Urban Wild Encounters (Mauville City) | Implemented – Untested | `pokemon.md` |
 | Simpler Feebas | Implemented – Untested | `pokemon.md` |
 | Dome, Skull, Jaw and Plume Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
+| Audino Trade in Fortree City | Implemented – Untested | `world.md` |
 | More In-Game Trades and Fossils | Planned | See Plans |
 | National Pokédex from the start | Implemented – Untested | `pokemon.md` |
 | Honey Trees | In Progress | See Plans |

@@ -102,6 +102,7 @@ Apply these to each area below; the area lists only what is specific to it.
 - [ ] **Route 103 Youngster** (new game) — walking north from Oldale always starts his battle before the rival; after a loss the battle can be retried; after a win he stays and does not battle again.
 - [ ] **Petalburg Birch call** (new game) — on entering Petalburg City for the first time the PokéNav rings, Birch speaks and is registered once; the Wally battle that follows is unchanged; Route 110 has no Birch scene.
 - [ ] **Petalburg Miltank trade** — the man trades a Tauros for a Miltank (MOOMOO, Moomoo Milk) once, refusing wrong offers.
+- [ ] **Fortree Audino trade** — the man beside the invisible Kecleon trades a Kecleon for an Audino (BONBON, Careful, Regenerator, Sitrus Berry) once, refuses wrong offers and does not block the way to the Gym, also when the invisible Kecleon flees.
 - [ ] **TM Thief in Petalburg Woods** — after beating the Grunt, he flees and the player gets TM46 Thief and then the Great Ball, once.
 - [ ] **Route 104 grass trainers** — the Picnicker before the central grass and the Pkmn Breeder after it spot the player.
 - [ ] **Petalburg Woods Cut path** — coming from Rustboro through the Cut trees, the Aroma Lady and then the Cooltrainer each spot the player and cannot be walked around, both before the Deep Woods Grunt.

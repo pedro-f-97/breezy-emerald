@@ -49,7 +49,8 @@ a new one. Details live in the other documents; history lives in git.
 - New underwater areas on Routes 105, 108 and 130; the last one is now the way
   to the Seafloor Cavern. Kyogre and Groudon can no longer be
   caught after the Hall of Fame.
-- A man in Petalburg City trades a Miltank for a Tauros.
+- A man in Petalburg City trades a Miltank for a Tauros, and one in Fortree
+  City an Audino for a Kecleon.
 - Trade evolutions also happen at level 36; held-item trade evolutions
   by using the item.
 - Later-generation evolution methods simplified.

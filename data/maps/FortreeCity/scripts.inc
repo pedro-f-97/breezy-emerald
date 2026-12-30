@@ -52,6 +52,31 @@ FortreeCity_EventScript_GymSign::
 	msgbox FortreeCity_Text_GymSign, MSGBOX_SIGN
 	end
 
+@ Breezy Emerald: trades an Audino for a Kecleon, next to the invisible one
+FortreeCity_EventScript_KecleonSeeker::
+	lock
+	faceplayer
+	goto_if_set FLAG_FORTREE_AUDINO_TRADE_COMPLETED, FortreeCity_EventScript_KecleonSeekerTradeCompleted
+	ingame_trade INGAME_TRADE_AUDINO, FortreeCity_Text_SeekerWantsKecleon, FortreeCity_EventScript_KecleonSeekerDeclineTrade, FortreeCity_EventScript_KecleonSeekerNotRequestedMon, FortreeCity_Text_SeekerKecleonIsReal
+	setflag FLAG_FORTREE_AUDINO_TRADE_COMPLETED
+	release
+	end
+
+FortreeCity_EventScript_KecleonSeekerDeclineTrade::
+	msgbox FortreeCity_Text_SeekerDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+FortreeCity_EventScript_KecleonSeekerNotRequestedMon::
+	msgbox FortreeCity_Text_SeekerNotKecleon, MSGBOX_DEFAULT
+	release
+	end
+
+FortreeCity_EventScript_KecleonSeekerTradeCompleted::
+	msgbox FortreeCity_Text_SeekerLostKecleon, MSGBOX_DEFAULT
+	release
+	end
+
 FortreeCity_EventScript_Kecleon::
 	lock
 	faceplayer
@@ -510,3 +535,33 @@ FortreeCity_Text_ScottArenaFarewell:
 	.string "SCOTT: Well, the road west is\n"
 	.string "all yours.\p"
 	.string "See you around, {PLAYER}{KUN}!$"
+
+FortreeCity_Text_SeekerWantsKecleon:
+	.string "I've been looking for a KECLEON for\n"
+	.string "three years. Three years!\p"
+	.string "I've searched every tree, every bush…\n"
+	.string "Not a single one!\p"
+	.string "Everyone tells me they're all over the\n"
+	.string "place.\p"
+	.string "I'm starting to think KECLEON is\n"
+	.string "a prank.\p"
+	.string "If you ever find one, would you trade\n"
+	.string "it for my AUDINO?$"
+
+FortreeCity_Text_SeekerDeclined:
+	.string "It's fine. I'll just stand here and\n"
+	.string "keep looking.\p"
+	.string "My eyes are very sharp, you know.$"
+
+FortreeCity_Text_SeekerNotKecleon:
+	.string "That's not a KECLEON.\n"
+	.string "I can see that one just fine!$"
+
+FortreeCity_Text_SeekerKecleonIsReal:
+	.string "A real KECLEON!\n"
+	.string "So they do exist!\p"
+	.string "Take good care of my AUDINO!$"
+
+FortreeCity_Text_SeekerLostKecleon:
+	.string "I looked away for one second, and now\n"
+	.string "I can't find my KECLEON…$"

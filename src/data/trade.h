@@ -1043,6 +1043,22 @@ static const struct InGameTrade sIngameTrades[] =
         .sheen = 10,
         .requestedSpecies = SPECIES_TAUROS
     },
+    // Breezy Emerald: Fortree City trade, Audino (Careful, Regenerator) for a Kecleon
+    [INGAME_TRADE_AUDINO] =
+    {
+        .nickname = _("BONBON"),
+        .species = SPECIES_AUDINO,
+        .ivs = {26, 12, 22, 15, 18, 24}, // HP, Atk, Def, Speed, Sp. Atk, Sp. Def
+        .abilityNum = 1,
+        .otId = 61374,
+        .conditions = {5, 5, 30, 5, 5},
+        .personality = 0x7B,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .otName = _("OTIS"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_KECLEON
+    },
     [INGAME_TRADE_MR_MIME] = 
     {
         .nickname = _("MIMIEN"),
