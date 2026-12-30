@@ -765,10 +765,8 @@ static bool8 TryStartHiddenMonFieldEffect(enum EncounterType environment, u8 xSi
                     fldEffId = FLDEFF_SHAKING_LONG_GRASS;
                 else if (MetatileBehavior_IsSandOrDeepSand(metatileBehaviour)) //Desert Sand
                     fldEffId = FLDEFF_SAND_HOLE;
-                else if (MetatileBehavior_IsMountain(metatileBehaviour)) //Rough Terrain
-                    fldEffId = FLDEFF_CAVE_DUST;
                 else
-                    fldEffId = FLDEFF_BERRY_TREE_GROWTH_SPARKLE; //default
+                    fldEffId = FLDEFF_CAVE_DUST; // Breezy Emerald: loops, unlike FLDEFF_BERRY_TREE_GROWTH_SPARKLE
             }
             break;
         case ENCOUNTER_TYPE_WATER:

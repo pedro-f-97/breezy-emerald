@@ -205,7 +205,8 @@ Systems written or changed for the project, with their main code.
   species (only those the current rod level reaches; none without the rod)
   and honey tree species. No Match Call starts during a search
   (`IsDexNavSearchActive()` in `TryStartMatchCall()`), and Repel and Lure
-  steps pause (`UpdateRepelCounter()`).
+  steps pause (`UpdateRepelCounter()`). Outdoors, ground other than grass and
+  sand shows the cave dust, which lasts the whole search.
 - **Pokédex**: every screen is redrawn in the DexNav style
   (`BREEZY_POKEDEX_LIST` in `src/pokedex.c`). The entry page is the Info tab:
   left and right move between Info, Area, Cry and Size, and B goes back. It
