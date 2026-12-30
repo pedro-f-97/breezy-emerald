@@ -6558,9 +6558,38 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Kirlia
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hypno
+Level: 57
+IVs: 24 HP / 5 Atk / 9 Def / 22 SpA / 11 SpD / 7 Spe
+EVs: 70 HP / 30 Def / 80 SpA / 10 Spe
+Ability: Insomnia
+Modest Nature
+- Psychic
+- Nasty Plot
+- Hypnosis
+- Disable
+
+Medicham @ Black Belt
+Level: 57
+IVs: 11 HP / 25 Atk / 8 Def / 5 SpA / 9 SpD / 23 Spe
+EVs: 30 HP / 90 Atk / 10 Def / 20 SpD / 50 Spe
+Ability: Pure Power
+Adamant Nature
+- High Jump Kick
+- Zen Headbutt
+- Thunder Punch
+- Fire Punch
+
+Claydol @ Sitrus Berry
+Level: 58
+IVs: 25 HP / 6 Atk / 10 Def / 23 SpA / 11 SpD / 8 Spe
+EVs: 80 HP / 20 Def / 80 SpA / 10 SpD / 10 Spe
+Ability: Levitate
+Modest Nature
+- Earth Power
+- Extrasensory
+- Ancient Power
+- Cosmic Power
 
 === TRAINER_VIRGIL ===
 Name: VIRGIL
@@ -6584,9 +6613,49 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Girafarig
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Mr. Mime
+Level: 57
+IVs: 7 HP / 4 Atk / 11 Def / 23 SpA / 10 SpD / 22 Spe
+EVs: 40 HP / 30 Def / 80 SpA / 50 Spe
+Ability: Filter
+Timid Nature
+- Psychic
+- Dazzling Gleam
+- Reflect
+- Encore
+
+Swoobat @ Sitrus Berry
+Level: 57
+IVs: 10 HP / 7 Atk / 6 Def / 22 SpA / 8 SpD / 25 Spe
+EVs: 30 HP / 10 Def / 80 SpA / 20 SpD / 60 Spe
+Ability: Simple
+Timid Nature
+- Psychic
+- Air Slash
+- Calm Mind
+- Endeavor
+
+Beheeyem @ Twisted Spoon
+Level: 58
+IVs: 24 HP / 8 Atk / 11 Def / 25 SpA / 10 SpD / 3 Spe
+EVs: 70 HP / 30 Def / 90 SpA / 10 SpD
+Ability: Analytic
+Quiet Nature
+- Psychic Terrain
+- Psybeam
+- Calm Mind
+- Recover
+
+Sigilyph
+Level: 58
+IVs: 11 HP / 5 Atk / 9 Def / 24 SpA / 8 SpD / 22 Spe
+EVs: 50 HP / 20 Def / 80 SpA / 10 SpD / 40 Spe
+Ability: Magic Guard
+Modest Nature
+- Psychic
+- Air Slash
+- Calm Mind
+- Light Screen
 
 === TRAINER_WILLIAM ===
 Name: WILLIAM
@@ -6758,9 +6827,38 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Xatu
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Chimecho
+Level: 57
+IVs: 23 HP / 3 Atk / 10 Def / 22 SpA / 9 SpD / 8 Spe
+EVs: 70 HP / 40 Def / 70 SpA / 20 SpD
+Ability: Levitate
+Modest Nature
+- Extrasensory
+- Uproar
+- Calm Mind
+- Recover
+
+Xatu @ Sharp Beak
+Level: 58
+IVs: 8 HP / 6 Atk / 9 Def / 23 SpA / 7 SpD / 24 Spe
+EVs: 20 HP / 20 Def / 90 SpA / 10 SpD / 60 Spe
+Ability: Magic Bounce
+Timid Nature
+- Psychic
+- Air Slash
+- Future Sight
+- Confuse Ray
+
+Gothitelle @ Sitrus Berry
+Level: 58
+IVs: 22 HP / 5 Atk / 11 Def / 25 SpA / 9 SpD / 10 Spe
+EVs: 60 HP / 20 Def / 90 SpA / 20 SpD / 10 Spe
+Ability: Competitive
+Modest Nature
+- Psychic
+- Dark Pulse
+- Calm Mind
+- Fake Tears
 
 === TRAINER_MAURA ===
 Name: MAURA
@@ -6771,9 +6869,27 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Kadabra
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Espeon @ Twisted Spoon
+Level: 57
+IVs: 9 HP / 4 Atk / 7 Def / 24 SpA / 11 SpD / 23 Spe
+EVs: 30 HP / 20 Def / 90 SpA / 60 Spe
+Ability: Magic Bounce
+Timid Nature
+- Psychic
+- Swift
+- Calm Mind
+- Morning Sun
+
+Girafarig @ Sitrus Berry
+Level: 57
+IVs: 22 HP / 24 Atk / 8 Def / 5 SpA / 10 SpD / 11 Spe
+EVs: 50 HP / 90 Atk / 10 Def / 20 SpD / 20 Spe
+Ability: Sap Sipper
+Adamant Nature
+- Psychic Fangs
+- Double Hit
+- Crunch
+- Agility
 
 === TRAINER_KAYLA ===
 Name: KAYLA
@@ -7644,39 +7760,73 @@ Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
-AI: Basic Trainer / Smart Switching / Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
-
-Claydol
-Level: 41
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Earthquake
-- Ancient Power
-- Psychic
-- Light Screen
-
-Xatu
-Level: 41
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Psychic
-- Sunny Day
-- Confuse Ray
-- Calm Mind
-
-Lunatone @ Sitrus Berry
-Level: 42
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Light Screen
-- Psychic
-- Hypnosis
-- Calm Mind
+AI: Basic Trainer / Smart Switching / Double Ace Pokemon / Assumptions / HP Aware / PP Stall Prevention / Randomize Switchin
 
 Solrock @ Sitrus Berry
-Level: 42
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sunny Day
-- Solar Beam
+Level: 60
+IVs: 26 HP / 27 Atk / 12 Def / 5 SpA / 10 SpD / 9 Spe
+EVs: 100 HP / 120 Atk / 10 Def / 20 SpD / 10 Spe
+Ability: Levitate
+Adamant Nature
+- Rock Slide
+- Zen Headbutt
+- Flare Blitz
+- Will-O-Wisp
+
+Lunatone @ Light Clay
+Level: 60
+IVs: 27 HP / 4 Atk / 11 Def / 26 SpA / 13 SpD / 8 Spe
+EVs: 100 HP / 20 Def / 120 SpA / 10 SpD / 10 Spe
+Ability: Levitate
+Modest Nature
 - Psychic
-- Flamethrower
+- Moonblast
+- Ice Beam
+- Light Screen
+
+Reuniclus @ Life Orb
+Level: 61
+IVs: 26 HP / 8 Atk / 13 Def / 27 SpA / 11 SpD / 3 Spe
+EVs: 100 HP / 40 Def / 110 SpA / 10 SpD
+Ability: Magic Guard
+Quiet Nature
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Recover
+
+Gallade @ Scope Lens
+Level: 61
+IVs: 11 HP / 27 Atk / 9 Def / 6 SpA / 12 SpD / 26 Spe
+EVs: 40 HP / 110 Atk / 10 Def / 20 SpD / 80 Spe
+Ability: Sharpness
+Jolly Nature
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Protect
+
+Alakazam @ Focus Sash
+Level: 62
+IVs: 17 HP / 5 Atk / 12 Def / 31 SpA / 16 SpD / 31 Spe
+EVs: 50 HP / 30 Def / 150 SpA / 10 SpD / 110 Spe
+Ability: Magic Guard
+Timid Nature
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Protect
+
+Metagross @ Assault Vest
+Level: 62
+IVs: 31 HP / 31 Atk / 18 Def / 7 SpA / 14 SpD / 22 Spe
+EVs: 120 HP / 150 Atk / 20 Def / 40 SpD / 20 Spe
+Ability: Clear Body
+Adamant Nature
+- Meteor Mash
+- Zen Headbutt
+- Stomping Tantrum
+- Bullet Punch
 
 === TRAINER_JUAN_1 ===
 Name: JUAN
@@ -16348,9 +16498,49 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Meditite
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Meowstic-F
+Level: 58
+IVs: 8 HP / 9 Atk / 10 Def / 24 SpA / 7 SpD / 25 Spe
+EVs: 20 HP / 10 Def / 90 SpA / 20 SpD / 60 Spe
+Ability: Competitive
+Timid Nature
+- Psychic
+- Shadow Ball
+- Charge Beam
+- Fake Out
+
+Musharna @ Sitrus Berry
+Level: 58
+IVs: 25 HP / 7 Atk / 10 Def / 24 SpA / 8 SpD / 5 Spe
+EVs: 90 HP / 30 Def / 80 SpA / 10 SpD
+Ability: Synchronize
+Modest Nature
+- Psychic
+- Moonblast
+- Calm Mind
+- Moonlight
+
+Delphox @ Charcoal
+Level: 58
+IVs: 10 HP / 8 Atk / 7 Def / 23 SpA / 11 SpD / 25 Spe
+EVs: 40 HP / 10 Def / 90 SpA / 10 SpD / 50 Spe
+Ability: Blaze
+Timid Nature
+- Flamethrower
+- Psyshock
+- Shadow Ball
+- Will-O-Wisp
+
+Starmie @ Mystic Water
+Level: 59
+IVs: 7 HP / 6 Atk / 11 Def / 25 SpA / 8 SpD / 23 Spe
+EVs: 30 HP / 20 Def / 90 SpA / 10 SpD / 60 Spe
+Ability: Natural Cure
+Timid Nature
+- Surf
+- Psychic
+- Power Gem
+- Recover
 
 === TRAINER_LEONARDO ===
 Name: LEONARDO
@@ -16607,9 +16797,49 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Spoink
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Wobbuffet @ Sitrus Berry
+Level: 57
+IVs: 10 HP / 6 Atk / 24 Def / 4 SpA / 22 SpD / 9 Spe
+EVs: 20 HP / 90 Def / 80 SpD / 10 Spe
+Ability: Shadow Tag
+Bold Nature
+- Counter
+- Mirror Coat
+- Encore
+- Destiny Bond
+
+Grumpig
+Level: 58
+IVs: 22 HP / 7 Atk / 8 Def / 23 SpA / 11 SpD / 10 Spe
+EVs: 80 HP / 20 Def / 70 SpA / 30 SpD
+Ability: Thick Fat
+Calm Nature
+- Psychic
+- Power Gem
+- Confuse Ray
+- Calm Mind
+
+Slowking @ Mystic Water
+Level: 58
+IVs: 25 HP / 4 Atk / 9 Def / 22 SpA / 10 SpD / 6 Spe
+EVs: 80 HP / 40 Def / 70 SpA / 10 SpD
+Ability: Regenerator
+Modest Nature
+- Surf
+- Psychic
+- Nasty Plot
+- Slack Off
+
+Gardevoir @ Twisted Spoon
+Level: 59
+IVs: 11 HP / 3 Atk / 8 Def / 25 SpA / 9 SpD / 24 Spe
+EVs: 30 HP / 20 Def / 100 SpA / 10 SpD / 50 Spe
+Ability: Trace
+Timid Nature
+- Moonblast
+- Psychic
+- Calm Mind
+- Life Dew
 
 === TRAINER_KATHLEEN ===
 Name: KATHLEEN
@@ -16620,9 +16850,27 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Kadabra
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Jynx @ Never-Melt Ice
+Level: 58
+IVs: 9 HP / 5 Atk / 7 Def / 25 SpA / 10 SpD / 24 Spe
+EVs: 30 HP / 20 Def / 100 SpA / 60 Spe
+Ability: Dry Skin
+Timid Nature
+- Blizzard
+- Psychic
+- Lovely Kiss
+- Nasty Plot
+
+Malamar @ Tanga Berry
+Level: 58
+IVs: 23 HP / 25 Atk / 9 Def / 3 SpA / 8 SpD / 11 Spe
+EVs: 70 HP / 100 Atk / 10 Def / 20 SpD / 10 Spe
+Ability: Contrary
+Adamant Nature
+- Superpower
+- Night Slash
+- Psycho Cut
+- Pluck
 
 === TRAINER_CLIFFORD ===
 Name: CLIFFORD
@@ -16633,9 +16881,38 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Girafarig
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowbro @ Mystic Water
+Level: 57
+IVs: 23 HP / 9 Atk / 11 Def / 24 SpA / 7 SpD / 4 Spe
+EVs: 80 HP / 30 Def / 80 SpA / 10 SpD
+Ability: Regenerator
+Quiet Nature
+- Surf
+- Psychic
+- Yawn
+- Slack Off
+
+Exeggutor @ Sitrus Berry
+Level: 58
+IVs: 25 HP / 8 Atk / 10 Def / 23 SpA / 11 SpD / 5 Spe
+EVs: 70 HP / 20 Def / 90 SpA / 20 SpD
+Ability: Harvest
+Modest Nature
+- Giga Drain
+- Psyshock
+- Leech Seed
+- Reflect
+
+Bronzong @ Metal Coat
+Level: 58
+IVs: 24 HP / 22 Atk / 10 Def / 9 SpA / 11 SpD / 2 Spe
+EVs: 70 HP / 90 Atk / 10 Def / 10 SpA / 20 SpD
+Ability: Levitate
+Brave Nature
+- Gyro Ball
+- Extrasensory
+- Payback
+- Confuse Ray
 
 === TRAINER_NICHOLAS ===
 Name: NICHOLAS

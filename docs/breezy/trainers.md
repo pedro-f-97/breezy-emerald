@@ -128,6 +128,9 @@ it has seen, plus the guesses below.
 | 3 | Gym Leaders, rivals (May, Brendan, Wally, Steven), Aqua and Magma Admins and Leaders, Tucker and Greta in Scott's challenges | Level 2 + Smart Switching / Ace Pokemon / PP Stall Prevention / Randomize Switchin |
 | 4 | Elite Four, Champion and the Frontier Brain entries | Level 3 + Know Opponent Party |
 
+Tate and Liza use Double Ace Pokemon instead of Ace Pokemon: their last two
+Pokémon are kept for the end.
+
 Extra flags kept from vanilla: Risky (Winona) and Force Setup First Turn
 (Sidney, some rival battles and a few others).
 
@@ -228,4 +231,5 @@ In story order:
 | Mauville City | The rival, required, after Wattson, five Pokémon | 43–46 |
 | Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her Ninetales and her ace | 42–44, 46–50 |
 | Lavaridge Town | Wally, after Flannery, five Pokémon | 47–51 |
+| Mossdeep Gym | Eight trainers with two to four Pokémon each, all Psychic types with no species repeated in the Gym, then Tate and Liza with six in a double battle and two aces, Alakazam and Metagross | 57–59, 60–62 |
 | Lilycove City | Wally, after the Mind Badge, six Pokémon | 60–62 |
