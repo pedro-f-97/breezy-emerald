@@ -281,6 +281,12 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - No Terra Cave: both entrances were removed.
 - A west path from the Meteor Falls exit area opens with Rock Smash; without
   it the path stays closed, so Wally's battle cannot be skipped.
+- WREN, Lanette's assistant, stands by the PC in her house. He makes three
+  claims about how a type fares against the player's own Pokémon, some of them
+  wrong, and the player says whether each is true. Three right
+  answers in a row earn, once a day, a Berry that halves a super-effective hit
+  one of those Pokémon is weak to. It can be tried again at once after a
+  mistake, and played without a prize for the rest of the day.
 
 ## Route 113 and Fallarbor Town
 

@@ -149,6 +149,8 @@ a new one. Details live in the other documents; history lives in git.
 - Dewford Town has a Poké Mart.
 - An old woman on Route 135 gives two Berries that halve a super-effective
   hit once a day.
+- WREN, in Lanette's house on Route 114, makes claims about the party that
+  are not always true; spotting which ones are earns a Berry once a day.
 - Shops always show how many of an item are in the Bag.
 - The Slateport City market sells evolution stones.
 - The Seashore House has no battles and gives its Soda Pops for free.

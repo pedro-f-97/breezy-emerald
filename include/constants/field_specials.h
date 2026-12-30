@@ -125,4 +125,10 @@ enum RockSmashResult {
 };
 
 
+// Breezy Emerald: type matchups that WREN makes claims about
+#define WREN_NEUTRAL     0
+#define WREN_SUPER       1
+#define WREN_RESISTED    2
+#define WREN_NO_EFFECT   3
+
 #endif // GUARD_CONSTANTS_FIELD_SPECIALS_H

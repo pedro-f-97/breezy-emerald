@@ -5756,3 +5756,131 @@ bool8 CheckAddCoins(void)
     else
         return TRUE;
 }
+
+// Breezy Emerald: WREN, in Lanette's house, makes claims about how attacking
+// types fare against the player's party, and some of them are wrong.
+static u32 GetWrenMatchup(struct Pokemon *mon, enum Type atkType)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    enum Type type1 = GetSpeciesType(species, 0);
+    enum Type type2 = GetSpeciesType(species, 1);
+    uq4_12_t modifier = GetTypeModifier(atkType, type1);
+
+    if (type2 != type1)
+        modifier = uq4_12_multiply(modifier, GetTypeModifier(atkType, type2));
+
+    if (modifier == UQ_4_12(0.0))
+        return WREN_NO_EFFECT;
+    if (modifier < UQ_4_12(1.0))
+        return WREN_RESISTED;
+    if (modifier > UQ_4_12(1.0))
+        return WREN_SUPER;
+    return WREN_NEUTRAL;
+}
+
+// Abilities that change the matchup (Levitate, Volt Absorb, Wonder Guard...)
+// would make the answer ambiguous, so those types are left out.
+static bool32 IsWrenMatchupClear(struct Pokemon *mon, enum Type atkType)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    enum Type type1 = GetSpeciesType(species, 0);
+    enum Type type2 = GetSpeciesType(species, 1);
+    enum Ability ability = GetMonAbility(mon);
+    uq4_12_t modifier = GetTypeModifier(atkType, type1);
+
+    if (type2 != type1)
+        modifier = uq4_12_multiply(modifier, GetTypeModifier(atkType, type2));
+
+    if (atkType == TYPE_GROUND && (ability == ABILITY_LEVITATE || ability == ABILITY_EELEVATE))
+        return FALSE;
+    return modifier == GetOverworldTypeEffectiveness(mon, atkType);
+}
+
+static struct Pokemon *GetRandomWrenMon(void)
+{
+    struct Pokemon *mons[PARTY_SIZE];
+    u32 i, count = 0;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (GetMonData(mon, MON_DATA_SANITY_HAS_SPECIES) && !GetMonData(mon, MON_DATA_IS_EGG))
+            mons[count++] = mon;
+    }
+    return count == 0 ? &gParties[B_TRAINER_PLAYER][0] : mons[Random() % count];
+}
+
+// VAR_0x8004: number of the claim in this round (0 for the first)
+// Returns whether the claim is true. VAR_0x8005 is the matchup claimed,
+// VAR_0x8006 the real one, STR_VAR_1 the type and STR_VAR_2 the species.
+u16 WrenMakeClaim(void)
+{
+    static EWRAM_DATA u32 sUsedTypes = 0;
+    enum Type types[NUMBER_OF_MON_TYPES];
+    enum Type type;
+    u32 count = 0, claim, actual;
+    bool32 wantsTrue = Random() % 2;
+    struct Pokemon *mon = GetRandomWrenMon();
+
+    if (gSpecialVar_0x8004 == 0)
+        sUsedTypes = 0;
+
+    // True claims are only about matchups worth knowing, never neutral ones.
+    for (;;)
+    {
+        for (type = TYPE_NORMAL; type <= TYPE_FAIRY; type++)
+        {
+            if (type == TYPE_MYSTERY || (sUsedTypes & (1u << type)) || !IsWrenMatchupClear(mon, type))
+                continue;
+            if (!wantsTrue || GetWrenMatchup(mon, type) != WREN_NEUTRAL)
+                types[count++] = type;
+        }
+        if (count != 0 || !wantsTrue)
+            break;
+        wantsTrue = FALSE;
+    }
+
+    // Only possible if an Ability blurs every type left (Wonder Guard).
+    type = count != 0 ? types[Random() % count] : TYPE_NORMAL;
+    sUsedTypes |= 1u << type;
+    actual = GetWrenMatchup(mon, type);
+
+    if (wantsTrue)
+        claim = actual;
+    else if (actual != WREN_NO_EFFECT && Random() % 4 == 0)
+        claim = WREN_NO_EFFECT;
+    else if (actual == WREN_SUPER)
+        claim = WREN_RESISTED;
+    else if (actual == WREN_RESISTED)
+        claim = WREN_SUPER;
+    else
+        claim = Random() % 2 ? WREN_SUPER : WREN_RESISTED;
+
+    StringCopy(gStringVar1, gTypesInfo[type].name);
+    StringCopy(gStringVar2, GetSpeciesName(GetMonData(mon, MON_DATA_SPECIES)));
+    gSpecialVar_0x8005 = claim;
+    gSpecialVar_0x8006 = actual;
+    return claim == actual;
+}
+
+// Returns the Berry that weakens a super-effective hit on a party Pokémon.
+// STR_VAR_1 is the type of the hit and STR_VAR_2 the species.
+u16 WrenChooseBerry(void)
+{
+    enum Item berries[ITEM_ROSELI_BERRY - ITEM_CHILAN_BERRY + 1];
+    enum Item item;
+    u32 count = 0;
+    struct Pokemon *mon = GetRandomWrenMon();
+
+    for (item = ITEM_CHILAN_BERRY; item <= ITEM_ROSELI_BERRY; item++)
+    {
+        enum Type type = GetItemHoldEffectParam(item);
+        if (GetWrenMatchup(mon, type) == WREN_SUPER && IsWrenMatchupClear(mon, type))
+            berries[count++] = item;
+    }
+
+    item = count != 0 ? berries[Random() % count] : ITEM_CHILAN_BERRY;
+    StringCopy(gStringVar1, gTypesInfo[GetItemHoldEffectParam(item)].name);
+    StringCopy(gStringVar2, GetSpeciesName(GetMonData(mon, MON_DATA_SPECIES)));
+    return item;
+}

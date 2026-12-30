@@ -447,6 +447,8 @@ gSpecials::
 	def_special OffsetCameraForBattle
 	def_special GetDeptStoreDefaultFloorChoice
 	def_special BufferVarsForIVRater
+	def_special WrenMakeClaim
+	def_special WrenChooseBerry
 	def_special LinkContestWaitForConnection, waitstate=1
 	def_special GetWirelessCommType
 	def_special LinkContestTryShowWirelessIndicator
