@@ -363,9 +363,9 @@ Route119_Text_TrainerTipsDecoration:
 	.string "Use the PC in your room to decorate\n"
 	.string "it exactly the way you want.$"
 
-@ Breezy Emerald: a Snorlax and a Blissey, both stalling, block the way south
-@ from (29, 13) to (32, 13), with a spectator in the tall grass at (34, 13),
-@ until Winona is beaten (FLAG_HIDE_ROUTE_119_STALL_BATTLE)
+@ Breezy Emerald: a Snorlax and a Blissey, both stalling, block the second
+@ steps, before Wally's battle, with a spectator beside them, until Winona is
+@ beaten (FLAG_HIDE_ROUTE_119_STALL_BATTLE)
 Route119_EventScript_SnorlaxTrainer::
 	lock
 	msgbox Route119_Text_SnorlaxTrainer, MSGBOX_DEFAULT

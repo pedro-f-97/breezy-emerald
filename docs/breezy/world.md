@@ -410,9 +410,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 
 ## Route 119 and Route 120
 
-- Until Winona is beaten, a Snorlax and Blissey stall battle blocks the way
-  south, so Route 119 south of Fortree City is reached after the Feather
-  Badge.
+- Until Winona is beaten, a Snorlax and Blissey stall battle blocks the
+  second steps south of Fortree City, so the tall grass before them is open
+  but Wally's battle and the rest of Route 119 come after the Feather Badge.
 - A third invisible Kecleon, working like the vanilla ones (Devon Scope, wild
   Kecleon). The area north-west of the Weather Institute is a lake with a
   bridge to a cave door leading to the Rocky Canyon.
