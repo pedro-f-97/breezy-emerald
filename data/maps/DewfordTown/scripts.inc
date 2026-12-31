@@ -10,22 +10,16 @@ DewfordTown_OnTransition:
 DewfordTown_EventScript_SuperRodFisherman::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_SUPER_ROD, DewfordTown_EventScript_ReceivedSuperRod
+	@ Breezy Emerald: checks the rod, not the flag, so that older saves can still get it
+	checkitem ITEM_SUPER_ROD
+	goto_if_eq VAR_RESULT, TRUE, DewfordTown_EventScript_ReceivedSuperRod
+	checkpcitem ITEM_SUPER_ROD
+	goto_if_eq VAR_RESULT, TRUE, DewfordTown_EventScript_ReceivedSuperRod
 	msgbox DewfordTown_Text_YouWantSuperRod, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, DewfordTown_EventScript_DeclineSuperRod
 	msgbox DewfordTown_Text_SuperRodIsSuper, MSGBOX_DEFAULT
-	@ Breezy Emerald: gives the best bait for the single Fishing Rod (rod level 3)
-	@ instead of the Super Rod, and the Fishing Rod itself if the player has none
-	goto_if_set FLAG_RECEIVED_OLD_ROD, DewfordTown_EventScript_GiveSuperBait
-	msgbox DewfordTown_Text_NoRodTakeThisOne, MSGBOX_DEFAULT
-	giveitem ITEM_OLD_ROD
+	giveitem ITEM_SUPER_ROD
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_OLD_ROD
-DewfordTown_EventScript_GiveSuperBait::
-	playfanfare MUS_OBTAIN_ITEM
-	message DewfordTown_Text_RodGotSuperBait
-	waitmessage
-	waitfanfare
 	setflag FLAG_RECEIVED_SUPER_ROD
 	msgbox DewfordTown_Text_TryDroppingRodInWater, MSGBOX_DEFAULT
 	release
@@ -43,23 +37,15 @@ DewfordTown_EventScript_DeclineSuperRod::
 
 DewfordTown_Text_YouWantSuperRod:
 	.string "Hey there, TRAINER!\n"
-	.string "A SUPER BAIT really is super!\p"
+	.string "A SUPER ROD really is super!\p"
 	.string "Say all you want, but this baby can\n"
-	.string "lure POKéMON off the seafloor!\p"
+	.string "catch POKéMON off the seafloor!\p"
 	.string "What do you think?\n"
 	.string "You want it, don't you?$"
 
 DewfordTown_Text_SuperRodIsSuper:
 	.string "You bet, you bet!\n"
-	.string "A SUPER BAIT is really super!$"
-
-DewfordTown_Text_NoRodTakeThisOne:
-	.string "Hunh? You don't have a ROD?\n"
-	.string "Then take this one, too!$"
-
-DewfordTown_Text_RodGotSuperBait:
-	.string "{PLAYER}'s FISHING ROD got\n"
-	.string "a SUPER BAIT!$"
+	.string "After all, a SUPER ROD is really super!$"
 
 DewfordTown_Text_TryDroppingRodInWater:
 	.string "If there's any water, try dropping in\n"
@@ -71,7 +57,7 @@ DewfordTown_Text_DontYouLikeToFish:
 
 DewfordTown_Text_GoAfterSeafloorPokemon:
 	.string "Go after the seafloor POKéMON with\n"
-	.string "your SUPER BAIT.$"
+	.string "your SUPER ROD.$"
 
 DewfordTown_EventScript_Briney::
 	lock

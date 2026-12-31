@@ -142,7 +142,7 @@ a new one. Details live in the other documents; history lives in git.
 - Wally gives Dive in Slateport City after the Aqua Hideout; the Knuckle Badge
   unlocks it.
 - Wanda's boyfriend gives a Muscle Band instead of HM04 Strength.
-- One Fishing Rod, upgraded with the Good Bait and Super Bait.
+- The Old Rod is given in Petalburg City and the Super Rod in Dewford Town.
 - One Bike with Mach and Acro modes, switched with L.
 - Escape Rope is consumable.
 - Poké Marts sell by badge count, with special items per city.

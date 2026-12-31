@@ -129,7 +129,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   longer on Route 110).
 - The Gym boy blocks the Gym until Norman returns (end of the Deep
   Petalburg Woods event).
-- The fisherman who gives the Fishing Rod stands by the west pond from the
+- The fisherman who gives the Old Rod stands by the west pond from the
   start (no longer in Dewford Town).
 - The Poké Mart moved next to the Pokémon Center.
 - A man in front of the southern house trades a Miltank (holding Moomoo
@@ -446,7 +446,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 
 ## Other Changes
 
-- **Dewford Town**: the Fishing Rod fisherman moved to Petalburg City.
+- **Dewford Town**: the Old Rod fisherman moved to Petalburg City
+  and the Super Rod fisherman moved here from Mossdeep City.
   The Knuckle Badge unlocks Dive outside battle. The town has a Poké Mart with the
   common stock and no special items. To the south, Route 135 leads west into
   the centre of the island (still being built), with its own name and region
@@ -477,10 +478,6 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   City. The rival's required battle is at the south end, by the way into
   Slateport City; afterwards the rival sends the player to meet Steven at the
   Museum.
-- **Route 118 and Dewford Town**: the Good Rod and Super Rod fishermen fix a
-  GOOD BAIT and a SUPER BAIT on the Fishing Rod (rod levels 2 and 3), giving
-  the rod first if the player has none. The Super Rod fisherman moved from
-  Mossdeep City to Dewford Town.
 - **Routes 132, 133 and 134**: the sea currents were removed, so the way
   between Slateport City and Pacifidlog Town can be surfed in both directions.
   A pod of Wailmer blocks Route 134 from Slateport City until the submarine

@@ -57,7 +57,6 @@ Design principles are in the repository's `AGENTS.md`.
 | Automatic Field Moves | Implemented – Validated | `gameplay.md` |
 | Rock Climb in the Overworld | In Progress | HM05 with the Mind Badge; four wall metatiles, tested in-game (`gameplay.md`). Walls being placed in the maps. See Plans |
 | Single Bike with Two Modes | Implemented – Untested | `gameplay.md`, `world.md` |
-| Single Fishing Rod | Implemented – Untested | `gameplay.md`, `world.md` |
 | Easier Fishing | Implemented – Validated | `gameplay.md` |
 | Good Rod Slot Rates | Implemented – Untested | `pokemon.md` |
 | DexNav | Implemented – Validated | No search levels, fixed bonus chances, relaxed search rules, EV yield in the info panel (`gameplay.md`) |
@@ -208,7 +207,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Mt. Pyre Summit Reached Only with Rock Climb | Planned | Map change |
 | Sky Pillar with Steven and Rayquaza | Planned | See Plans |
 | Abnormal Weather after the Hall of Fame Removed | Implemented – Untested | `world.md` |
-| Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City (`world.md`); see Plans |
+| Fishing Rods Relocation | In Progress | Old Rod fisherman moved to Petalburg City and Super Rod fisherman to Dewford Town (`world.md`); see Plans |
 | Story Order After Route 119 | Planned | See Plans |
 | Story and Characters Rework | In Progress | See Plans |
 | Access to Event-Only Areas | Planned | See Plans |
@@ -328,8 +327,7 @@ progress.
 
 ### Fishing Rods Relocation
 
-Whether the Route 118 fisherman (rod level 2) moves
-is not yet decided.
+Whether the Route 118 fisherman (Good Rod) moves is not yet decided.
 
 ### Story Order After Route 119
 

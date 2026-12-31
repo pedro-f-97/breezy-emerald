@@ -1871,12 +1871,12 @@ static void DexNavFadeAndExit(void)
     SetMainCallback2(DexNav_MainCB);
 }
 
-// Appends the species of the first `count` slots, without repeating any
-static void DexNavAddSpecies(enum Species *list, const struct WildPokemonInfo *info, u32 count)
+// Appends the species of `count` slots from `first`, without repeating any
+static void DexNavAddSpecies(enum Species *list, const struct WildPokemonInfo *info, u32 first, u32 count)
 {
     u32 i, j;
 
-    for (i = 0; i < count; i++)
+    for (i = first; i < first + count; i++)
     {
         enum Species species = info->wildPokemon[i].species;
 
@@ -1894,21 +1894,19 @@ static void DexNavAddSpecies(enum Species *list, const struct WildPokemonInfo *i
     }
 }
 
-// Fishing table slots unlocked by the current rod; none without the rod
-static u32 DexNavGetFishingSlotCount(void)
+// Only the species of the rods in the Bag
+static void DexNavAddFishingSpecies(enum Species *list, const struct WildPokemonInfo *info)
 {
-    if (!CheckBagHasItem(ITEM_OLD_ROD, 1))
-        return 0;
+    u32 first = 0;
 
-    switch (GetFishingRodLevel(ITEM_OLD_ROD))
-    {
-    case SUPER_ROD:
-        return NUM_FISHING_MONS_ENCOUNTER_SLOTS;
-    case GOOD_ROD:
-        return NUM_FISHING_MONS_OLD_ROD_ENCOUNTER_SLOTS + NUM_FISHING_MONS_GOOD_ROD_ENCOUNTER_SLOTS;
-    default:
-        return NUM_FISHING_MONS_OLD_ROD_ENCOUNTER_SLOTS;
-    }
+    if (CheckBagHasItem(ITEM_OLD_ROD, 1))
+        DexNavAddSpecies(list, info, first, NUM_FISHING_MONS_OLD_ROD_ENCOUNTER_SLOTS);
+    first += NUM_FISHING_MONS_OLD_ROD_ENCOUNTER_SLOTS;
+    if (CheckBagHasItem(ITEM_GOOD_ROD, 1))
+        DexNavAddSpecies(list, info, first, NUM_FISHING_MONS_GOOD_ROD_ENCOUNTER_SLOTS);
+    first += NUM_FISHING_MONS_GOOD_ROD_ENCOUNTER_SLOTS;
+    if (CheckBagHasItem(ITEM_SUPER_ROD, 1))
+        DexNavAddSpecies(list, info, first, NUM_FISHING_MONS_SUPER_ROD_ENCOUNTER_SLOTS);
 }
 
 // get unique wild encounters on current map
@@ -1932,16 +1930,16 @@ static void DexNavLoadEncounterData(void)
     const struct WildPokemonInfo *honeyMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].honeyMonsInfo;
 
     if (waterMonsInfo != NULL && waterMonsInfo->encounterRate != 0)
-        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_MAIN][DEXNAV_SECTION_TOP], waterMonsInfo, NUM_WATER_MONS_ENCOUNTER_SLOTS);
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_MAIN][DEXNAV_SECTION_TOP], waterMonsInfo, 0, NUM_WATER_MONS_ENCOUNTER_SLOTS);
 
     if (landMonsInfo != NULL && landMonsInfo->encounterRate != 0)
-        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_MAIN][DEXNAV_SECTION_BOTTOM], landMonsInfo, NUM_LAND_MONS_ENCOUNTER_SLOTS);
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_MAIN][DEXNAV_SECTION_BOTTOM], landMonsInfo, 0, NUM_LAND_MONS_ENCOUNTER_SLOTS);
 
     if (fishingMonsInfo != NULL && fishingMonsInfo->encounterRate != 0)
-        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_EXTRA][DEXNAV_SECTION_TOP], fishingMonsInfo, DexNavGetFishingSlotCount());
+        DexNavAddFishingSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_EXTRA][DEXNAV_SECTION_TOP], fishingMonsInfo);
 
     if (honeyMonsInfo != NULL)
-        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_EXTRA][DEXNAV_SECTION_BOTTOM], honeyMonsInfo, NUM_HONEY_MONS_ENCOUNTER_SLOTS);
+        DexNavAddSpecies(sDexNavUiDataPtr->species[DEXNAV_PAGE_EXTRA][DEXNAV_SECTION_BOTTOM], honeyMonsInfo, 0, NUM_HONEY_MONS_ENCOUNTER_SLOTS);
 }
 
 // Water and Land are always drawn; Fishing and Honey only when they have species

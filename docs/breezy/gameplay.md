@@ -33,7 +33,7 @@ Values that differ from the pokeemerald-expansion defaults.
 | `I_USE_EVO_HELD_ITEMS_FROM_BAG` (item.h) | `TRUE` | Held-item evolutions by using the item |
 | `I_KEY_ESCAPE_ROPE` (item.h) | `GEN_7` | Consumable Escape Rope (¥550 set in `src/data/items.h`) |
 | `I_FISHING_MINIGAME` (fishing.h) | `GEN_2` | No fishing reaction minigame |
-| `I_FISHING_CUSTOM_BITE_ODDS` (fishing.h) | `TRUE` | Bite chances 50 / 75 / 100% by rod level (new) |
+| `I_FISHING_CUSTOM_BITE_ODDS` (fishing.h) | `TRUE` | Bite chances 50 / 75 / 100% by rod (new) |
 | `OW_SHOW_ITEM_DESCRIPTIONS` (overworld.h) | `OW_ITEM_DESCRIPTIONS_FIRST_TIME` | Item icon, and description the first time |
 | `OW_ROCK_CLIMB_FIELD_MOVE` (overworld.h) | `TRUE` | Rock Climb field move, Mind Badge (`src/field_move.c`) |
 | `OW_SECRET_POWER_FIELD_MOVE` (overworld.h) | `FALSE` | No Secret Bases |
@@ -121,9 +121,6 @@ Systems written or changed for the project, with their main code.
   changed. The Battle Pyramid's Bag shares its tiles and highlight bar.
 - **Single Bike**: `ITEM_BICYCLE`; L switches modes (`TrySwitchBikeMode()`,
   `src/bike.c`); the mode is `FLAG_BIKE_ACRO_MODE` (0x3A).
-- **Single Fishing Rod**: rod level from `GetFishingRodLevel()`
-  (`src/item_use.c`), slot group from `ChooseFishingRodGroup()`
-  (`src/wild_encounter.c`); see `pokemon.md`.
 - **Poké Mart items by badge count**: `ShopCriteria_BadgeCount()` and
   `sMartBadgeRequirements` (`src/shop_criteria.c`); common stock in the
   `breezy_mart_balls` and `breezy_mart_items` macros
@@ -202,7 +199,7 @@ Systems written or changed for the project, with their main code.
   search level). An egg move takes an empty move slot; with four moves it
   replaces the oldest, but never the only one that deals damage
   (`GetEggMoveSlot()`). SELECT opens a view-only page with the map's fishing
-  species (only those the current rod level reaches; none without the rod)
+  species (only those of the rods in the Bag)
   and honey tree species. No Match Call starts during a search
   (`IsDexNavSearchActive()` in `TryStartMatchCall()`), and Repel and Lure
   steps pause (`UpdateRepelCounter()`). Outdoors, ground other than grass and
