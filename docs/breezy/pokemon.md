@@ -30,7 +30,7 @@ The rules for choosing species, levels and zones are in
 ### Method rules
 
 - **Fishing levels** depend on the rod, not on the map: Old Rod 4–8,
-  Good Rod 25–35, Super Rod 30–50.
+  Good Rod 25–35, Super Rod 30–50 (Seadra from 32, its evolution level).
 - **Good Rod slot rates** are 60/37/3 on every map (vanilla 60/20/20), to
   allow a rare slot (`fishing_mons` in `wild_encounters.json`).
 - **Feebas** is fished with the Good Rod (3%) in Meteor Falls and on the
@@ -58,7 +58,7 @@ Seafloor Cavern (41–43), Sky Pillar (42–46, rising by floor),
 Mirage Island (12–14, below the curve on purpose).
 Surfing: Lv. 15–21 on the early coasts; Lv. 37–41 from Route 105 and
 Dewford Town to Route 109 and Slateport City; Lv. 38–42 inside the
-Abandoned Ship; Lv. 40–43 on Routes 127 to 134, at Mirage Island and in Pacifidlog
+Abandoned Ship; Lv. 40–43 on Route 124, on Routes 127 to 134, at Mirage Island and in Pacifidlog
 Town.
 
 ### Species notes

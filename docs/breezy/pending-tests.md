@@ -189,6 +189,7 @@ The tables are checked against the world viewer, not in-game route by route. In-
 - [ ] **Rustboro City south exit** — the rival and Scott stop the player on every column of the widened exit, including both edges, and the rival walks up to the player; the Pokémon Center and Mart signs glow at night.
 - [ ] **Rustboro City rival** — after the win and the last words, the screen fades and the rival is gone, the city music returns and Scott and Tucker wait at the south exit; the rival does not come back on re-entering the city.
 - [ ] **Route 134 Wailmer** — before the submarine leaves the Aqua Hideout the pod cannot be passed from Slateport City on any tile and shows its text; afterwards it is gone.
+- [ ] **Route 124 wild Pokémon** — surfing, the three rods and Dive start battles from the new tables, the same as the viewer.
 - [ ] **Routes 127 to 129 wild Pokémon** — surfing and the three rods start battles from the new tables, the same as the viewer.
 - [ ] **Routes 132 to 134** — surfing crosses them both ways between Slateport City and Pacifidlog Town with no tile pushing the player; the Dive spot and the trainers on Route 134 and its neighbours still work.
 - [ ] **Mirage Island** — surfing north from Route 130 reaches it and back with no broken tile at the border; the island can be walked on and climbed, its grass gives Wynaut, the Liechi Berry is there on a new game, the name popup and Town Map show "MIRAGE ISLAND"; Route 130 stays open sea on every day; the two people in the Pacifidlog house show their new lines.
