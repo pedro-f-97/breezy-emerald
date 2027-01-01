@@ -189,7 +189,7 @@ The tables are checked against the world viewer, not in-game route by route. In-
 - [ ] **Rustboro City south exit** — the rival and Scott stop the player on every column of the widened exit, including both edges, and the rival walks up to the player; the Pokémon Center and Mart signs glow at night.
 - [ ] **Rustboro City rival** — after the win and the last words, the screen fades and the rival is gone, the city music returns and Scott and Tucker wait at the south exit; the rival does not come back on re-entering the city.
 - [ ] **Route 134 Wailmer** — before the submarine leaves the Aqua Hideout the pod cannot be passed from Slateport City on any tile and shows its text; afterwards it is gone.
-- [ ] **Routes 124 and 126 wild Pokémon** — surfing, the three rods and Dive start battles from the new tables, the same as the viewer.
+- [ ] **Routes 124 to 126 wild Pokémon** — surfing, the three rods and Dive (Routes 124 and 126 only) start battles from the new tables, the same as the viewer.
 - [ ] **Route 124 trainers** — the four trainers on the sandbanks and shallows spot the player there without blocking the way, the door of the house or the items; their texts fit the boxes and the teams match the viewer (Trainers mode); the double battle still works; Jenny, Lila and Roy still register in the PokéNav and can be rematched.
 - [ ] **Route 126 trainers** — the three swimmers battle with the teams of the viewer (Trainers mode); Pablo still registers in the PokéNav and can be rematched.
 - [ ] **Routes 127 to 129 wild Pokémon** — surfing and the three rods start battles from the new tables, the same as the viewer.
