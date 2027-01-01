@@ -170,6 +170,8 @@ a new one. Details live in the other documents; history lives in git.
   (Info, Area, Cry, Size).
 - Pokédex map (R on the list): the region map with the wild Pokémon of each
   route, city and cave, and how many are caught.
+- The Area tab of the Pokédex also marks honey tree Pokémon and every form of a
+  species, such as the blue-striped Basculin.
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
 - Egg moves from the DexNav no longer replace the Pokémon's only attack.

@@ -461,6 +461,8 @@ static void GetAreaEncounterTypes(u32 headerId, struct WildEncounterTypes *out)
         out->fishingMonsInfo = fallback->fishingMonsInfo;
     if (out->hiddenMonsInfo == NULL)
         out->hiddenMonsInfo = fallback->hiddenMonsInfo;
+    if (out->honeyMonsInfo == NULL)
+        out->honeyMonsInfo = fallback->honeyMonsInfo;
 }
 
 static bool8 MapHasSpecies(const struct WildEncounterTypes *info, u32 headerSectionId, enum Species species)
@@ -487,6 +489,8 @@ static bool8 MapHasSpecies(const struct WildEncounterTypes *info, u32 headerSect
         return TRUE;
     if (MonListHasSpecies(info->rockSmashMonsInfo, species, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
         return TRUE;
+    if (MonListHasSpecies(info->honeyMonsInfo, species, NUM_HONEY_MONS_ENCOUNTER_SLOTS))
+        return TRUE;
     return FALSE;
 }
 
@@ -497,7 +501,8 @@ static bool8 MonListHasSpecies(const struct WildPokemonInfo *info, enum Species 
     {
         for (i = 0; i < size; i++)
         {
-            if (info->wildPokemon[i].species == species)
+            // By Pokédex number, so that every form of the species counts
+            if (SpeciesToNationalPokedexNum(info->wildPokemon[i].species) == SpeciesToNationalPokedexNum(species))
                 return TRUE;
         }
     }
