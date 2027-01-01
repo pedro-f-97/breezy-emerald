@@ -59,7 +59,7 @@ Mirage Island (12–14, below the curve on purpose).
 Surfing: Lv. 15–21 on the early coasts; Lv. 37–41 from Route 105 and
 Dewford Town to Route 109 and Slateport City; Lv. 38–42 inside the
 Abandoned Ship; Lv. 40–43 on Routes 124 to 134, at Mirage Island, in Lilycove
-City, Mossdeep City and Pacifidlog Town.
+City, Mossdeep City, Sootopolis City and Pacifidlog Town.
 
 ### Species notes
 
