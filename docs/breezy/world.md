@@ -461,6 +461,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   Pillar, and only the guardians of Mt. Pyre can open it. Steven gives HM05
   Rock Climb instead of Dive (Mind Badge) and sends the player to the Gym,
   Lilycove City and Mt. Pyre. Team Magma does not attack the Space Center.
+  New soil in the west grows three Chople Berry trees, planted from the start
+  of a new game.
 - **Mt. Pyre**: Team Aqua is not at the summit and no Orb is taken there. Once
   Wally is beaten in Lilycove City, the rival and Wally join the player at the
   summit and the old couple give the PILLAR KEY.
