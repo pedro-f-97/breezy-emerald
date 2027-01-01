@@ -163,8 +163,8 @@
 #define TRAINER_ROCCO                       156
 #define TRAINER_MATTHEW                     157
 #define TRAINER_DAVID                       158
-#define TRAINER_SPENCER                     159
-#define TRAINER_ROLAND                      160
+#define TRAINER_EDMUND                      159
+#define TRAINER_JASPER                      160
 #define TRAINER_NOLEN                       161
 #define TRAINER_STAN                        162
 #define TRAINER_BARRY                       163
@@ -454,7 +454,7 @@
 #define TRAINER_GRUNT_SEAFLOOR_CAVERN_6     447 // Breezy Emerald: former TRAINER_MISSY
 #define TRAINER_ALICE                       448
 #define TRAINER_JENNY_1                     449
-#define TRAINER_GRACE                       450
+#define TRAINER_ROSALIND                    450
 #define TRAINER_TANYA                       451
 #define TRAINER_SHARON                      452
 #define TRAINER_NIKKI                       453
@@ -599,7 +599,7 @@
 #define TRAINER_BRENDAN_RUSTBORO_TREECKO    592
 #define TRAINER_BRENDAN_RUSTBORO_MUDKIP     593
 #define TRAINER_PAXTON                      594
-#define TRAINER_ISABELLA                    595
+#define TRAINER_IMOGEN                      595
 #define TRAINER_GRUNT_WEATHER_INST_5        596
 #define TRAINER_BRENDAN_ROUTE_110_TREECKO   597 // Breezy Emerald: reuses the unused TRAINER_TABITHA_MT_CHIMNEY entry
 #define TRAINER_JONATHAN                    598

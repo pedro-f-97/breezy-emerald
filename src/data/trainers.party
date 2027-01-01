@@ -4435,35 +4435,83 @@ Brave Nature
 - Bubble Beam
 - Belly Drum
 
-=== TRAINER_SPENCER ===
-Name: SPENCER
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_EDMUND ===
+Name: EDMUND
+Class: Collector
+Pic: Collector
 Gender: Male
-Music: Swimmer
+Music: Suspicious
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacool
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Persian
+Level: 57
+Ability: Technician
+Naughty Nature
+IVs: 8 HP / 19 Atk / 5 Def / 11 SpA / 4 SpD / 20 Spe
+- Fake Out
+- Slash
+- Assurance
+- Play Rough
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Banette @ Spell Tag
+Level: 58
+Ability: Insomnia
+Rash Nature
+IVs: 11 HP / 20 Atk / 7 Def / 18 SpA / 3 SpD / 9 Spe
+- Phantom Force
+- Sucker Punch
+- Knock Off
+- Will-O-Wisp
 
-=== TRAINER_ROLAND ===
-Name: ROLAND
-Class: Swimmer M
-Pic: Swimmer M
+Aegislash @ Sitrus Berry
+Level: 59
+Ability: Stance Change
+Impish Nature
+IVs: 21 HP / 20 Atk / 10 Def / 6 SpA / 9 SpD / 4 Spe
+- King's Shield
+- Iron Head
+- Shadow Sneak
+- Sacred Sword
+
+=== TRAINER_JASPER ===
+Name: JASPER
+Class: Guitarist
+Pic: Guitarist
 Gender: Male
-Music: Swimmer
+Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Carvanha
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Heliolisk
+Level: 57
+Ability: Dry Skin
+Mild Nature
+IVs: 10 HP / 4 Atk / 6 Def / 19 SpA / 8 SpD / 20 Spe
+- Thunderbolt
+- Parabolic Charge
+- Volt Switch
+- Thunder Wave
+
+Luxray @ Magnet
+Level: 58
+Ability: Intimidate
+Naughty Nature
+IVs: 9 HP / 21 Atk / 11 Def / 7 SpA / 5 SpD / 18 Spe
+- Spark
+- Crunch
+- Volt Switch
+- Scary Face
+
+Eelektross @ Sitrus Berry
+Level: 59
+Ability: Levitate
+Adamant Nature
+IVs: 19 HP / 21 Atk / 8 Def / 10 SpA / 11 SpD / 3 Spe
+- Wild Charge
+- Crunch
+- Crush Claw
+- Coil
 
 === TRAINER_NOLEN ===
 Name: NOLEN
@@ -12828,22 +12876,74 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wailmer
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Masquerain
+Level: 57
+Ability: Intimidate
+Lax Nature
+IVs: 7 HP / 4 Atk / 18 Def / 12 SpA / 9 SpD / 19 Spe
+- Air Slash
+- Bug Buzz
+- Giga Drain
+- Stun Spore
 
-=== TRAINER_GRACE ===
-Name: GRACE
-Class: Swimmer F
-Pic: Swimmer F
+Vaporeon @ Mystic Water
+Level: 58
+Ability: Water Absorb
+Relaxed Nature
+IVs: 20 HP / 5 Atk / 8 Def / 19 SpA / 11 SpD / 6 Spe
+- Hydro Pump
+- Aurora Beam
+- Quick Attack
+- Acid Armor
+
+=== TRAINER_ROSALIND ===
+Name: ROSALIND
+Class: Aroma Lady
+Pic: Aroma Lady
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jumpluff
+Level: 57
+Ability: Chlorophyll
+Bashful Nature
+IVs: 6 HP / 18 Atk / 9 Def / 11 SpA / 5 SpD / 19 Spe
+- Acrobatics
+- Giga Drain
+- Stun Spore
+- Leech Seed
+
+Victreebel
+Level: 57
+Ability: Chlorophyll
+Hasty Nature
+IVs: 10 HP / 19 Atk / 4 Def / 20 SpA / 7 SpD / 8 Spe
+- Leaf Blade
+- Leaf Storm
+- Sleep Powder
+- Gastro Acid
+
+Lilligant @ Miracle Seed
+Level: 58
+Ability: Own Tempo
+Calm Nature
+IVs: 11 HP / 3 Atk / 8 Def / 20 SpA / 18 SpD / 10 Spe
+- Petal Dance
+- Quiver Dance
+- Giga Drain
+- Synthesis
+
+Florges @ Sitrus Berry
+Level: 58
+Ability: Flower Veil
+Sassy Nature
+IVs: 19 HP / 2 Atk / 10 Def / 9 SpA / 21 SpD / 6 Spe
+- Moonblast
+- Magical Leaf
+- Wish
+- Safeguard
 
 === TRAINER_TANYA ===
 Name: TANYA
@@ -17110,18 +17210,64 @@ Breloom
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ISABELLA ===
-Name: ISABELLA
-Class: Triathlete
-Pic: Swimming Triathlete F
+=== TRAINER_IMOGEN ===
+Name: IMOGEN
+Class: Cooltrainer
+Pic: Cooltrainer F
 Gender: Female
-Music: Swimmer
+Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Forretress @ Leftovers
+Level: 58
+Ability: Sturdy
+Relaxed Nature
+IVs: 22 HP / 11 Atk / 21 Def / 3 SpA / 10 SpD / 1 Spe
+- Stealth Rock
+- Gyro Ball
+- Body Press
+- Volt Switch
+
+Trevenant @ Sitrus Berry
+Level: 58
+Ability: Harvest
+Impish Nature
+IVs: 21 HP / 11 Atk / 22 Def / 2 SpA / 9 SpD / 10 Spe
+- Horn Leech
+- Shadow Claw
+- Will-O-Wisp
+- Leech Seed
+
+Goodra @ Assault Vest
+Level: 59
+Ability: Sap Sipper
+Modest Nature
+IVs: 20 HP / 4 Atk / 8 Def / 23 SpA / 11 SpD / 10 Spe
+- Draco Meteor
+- Flamethrower
+- Thunderbolt
+- Sludge Bomb
+
+Volcarona @ Charti Berry
+Level: 59
+Ability: Flame Body
+Timid Nature
+IVs: 9 HP / 0 Atk / 7 Def / 22 SpA / 11 SpD / 23 Spe
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+
+Tyranitar @ Life Orb
+Level: 60
+Ability: Unnerve
+Adamant Nature
+IVs: 12 HP / 24 Atk / 10 Def / 5 SpA / 11 SpD / 21 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Ice Punch
 
 === TRAINER_GRUNT_WEATHER_INST_5 ===
 Name: GRUNT
@@ -19993,13 +20139,45 @@ Music: Swimmer
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Chinchou
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Corsola
+Level: 57
+Ability: Natural Cure
+Hardy Nature
+IVs: 18 HP / 6 Atk / 11 Def / 3 SpA / 8 SpD / 5 Spe
+- Power Gem
+- Bubble Beam
+- Earth Power
+- Recover
 
-Carvanha
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn
+Level: 57
+Ability: Illuminate
+Lax Nature
+IVs: 4 HP / 9 Atk / 7 Def / 18 SpA / 2 SpD / 10 Spe
+- Electro Ball
+- Bubble Beam
+- Confuse Ray
+- Take Down
+
+Octillery
+Level: 57
+Ability: Suction Cups
+Serious Nature
+IVs: 9 HP / 17 Atk / 3 Def / 8 SpA / 11 SpD / 18 Spe
+- Octazooka
+- Ice Beam
+- Bullet Seed
+- Psybeam
+
+Seadra @ Oran Berry
+Level: 58
+Ability: Poison Point
+Quirky Nature
+IVs: 6 HP / 10 Atk / 18 Def / 5 SpA / 3 SpD / 12 Spe
+- Hydro Pump
+- Dragon Pulse
+- Twister
+- Agility
 
 === TRAINER_LILA_AND_ROY_2 ===
 Name: LILA & ROY

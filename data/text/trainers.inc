@@ -3462,32 +3462,28 @@ Route123_Text_KayleyPostBattle:
 	.string "Using accessories effectively is\n"
 	.string "the secret behind fashion appeal.$"
 
-Route124_Text_SpencerIntro:
-	.string "Hey, are you lost at sea?\p"
-	.string "If you can beat my POKéMON,\n"
-	.string "I can serve as your pilot.$"
+Route124_Text_EdmundIntro:
+	.string "My friend on this island collects\n"
+	.string "SHARDS. I collect rare POKéMON!$"
 
-Route124_Text_SpencerDefeat:
-	.string "I lost my bearings in battle!$"
+Route124_Text_EdmundDefeat:
+	.string "Oh no! My prized collection!$"
 
-Route124_Text_SpencerPostBattle:
-	.string "Many people lose their bearings at sea.\p"
-	.string "If you're that sort, you should refer\n"
-	.string "to the POKéNAV's MAP.$"
+Route124_Text_EdmundPostBattle:
+	.string "A coin, a doll and a sword…\p"
+	.string "Everything I own has a story.\n"
+	.string "Now it has one about you, too!$"
 
-Route124_Text_RolandIntro:
-	.string "Hm! You're riding a POKéMON instead\n"
-	.string "of swimming yourself…\p"
-	.string "I am envious!$"
+Route124_Text_JasperIntro:
+	.string "No walls, no neighbors!\n"
+	.string "This sandbar is the perfect stage!$"
 
-Route124_Text_RolandDefeat:
-	.string "Oh!\n"
-	.string "I can't…$"
+Route124_Text_JasperDefeat:
+	.string "You pulled the plug on my solo!$"
 
-Route124_Text_RolandPostBattle:
-	.string "I'm getting chilled…\n"
-	.string "I've been in the water too long…\p"
-	.string "I wish I could ride a POKéMON like you…$"
+Route124_Text_JasperPostBattle:
+	.string "The sound carries so far out here.\p"
+	.string "Even the WAILMER come to listen!$"
 
 Route124_Text_JennyIntro:
 	.string "If you just float in the sea like\n"
@@ -3519,32 +3515,17 @@ Route124_Text_JennyPostRematch:
 	.string "This has nothing to do with anything,\n"
 	.string "but maybe I'll visit the TRICK HOUSE.$"
 
-Route124_Text_GraceIntro:
-	.string "I'm growing bored of swimming…\n"
-	.string "How about a battle?$"
+Route124_Text_RosalindIntro:
+	.string "The sea breeze carries the scent\n"
+	.string "of my flowers. Can you smell it?$"
 
-Route124_Text_GraceDefeat:
-	.string "I had no idea that you were\n"
-	.string "this strong!$"
+Route124_Text_RosalindDefeat:
+	.string "Oh, my petals are scattered!$"
 
-Route124_Text_GracePostBattle:
-	.string "All the effort you put in must have\n"
-	.string "made you this strong.$"
-
-Route124_Text_ChadIntro:
-	.string "Fufufufu… I dive deep underwater\n"
-	.string "to go deep under cover.\l"
-	.string "Plumbing the depths is where I excel!$"
-
-Route124_Text_ChadDefeat:
-	.string "Glub, glub, glub…\n"
-	.string "I'm sinking…$"
-
-Route124_Text_ChadPostBattle:
-	.string "I have it on good authority that\n"
-	.string "there's a DIVE spot around here.\p"
-	.string "It gives me the urge to go deep\n"
-	.string "again…$"
+Route124_Text_RosalindPostBattle:
+	.string "Salt and flowers…\n"
+	.string "It's the scent of this sea.\p"
+	.string "I can't find it anywhere else.$"
 
 Route124_Text_LilaIntro:
 	.string "LILA: Sigh…\p"
@@ -3627,31 +3608,18 @@ Route124_Text_RoyRematchNotEnoughMons:
 	.string "ROY: Did you want to battle us?\n"
 	.string "Bring two POKéMON, then.$"
 
-Route124_Text_DeclanIntro:
-	.string "Here I am swimming by my lonesome\n"
-	.string "on this wide, beautiful sea.\p"
-	.string "There's no other word for it.\n"
-	.string "This is pathetic!$"
+Route124_Text_ImogenIntro:
+	.string "I traveled far and wide to raise\n"
+	.string "POKéMON nobody here has seen.\p"
+	.string "Let me introduce you to them!$"
 
-Route124_Text_DeclanDefeat:
-	.string "I'm feeling blue.\n"
-	.string "Blue as the sky…$"
+Route124_Text_ImogenDefeat:
+	.string "You handled them all so calmly…$"
 
-Route124_Text_DeclanPostBattle:
-	.string "I should chat up lady SWIMMERS\n"
-	.string "and invite them on a long swim.$"
-
-Route124_Text_IsabellaIntro:
-	.string "I'm not going to lose to some\n"
-	.string "surfer TRAINER.$"
-
-Route124_Text_IsabellaDefeat:
-	.string "I've only got sweat in my eyes!\n"
-	.string "I am not crying!$"
-
-Route124_Text_IsabellaPostBattle:
-	.string "You can find pretty colored shards\n"
-	.string "of things around here.$"
+Route124_Text_ImogenPostBattle:
+	.string "You had no idea what was coming,\n"
+	.string "but you still found a way.\p"
+	.string "That's what makes a great TRAINER.$"
 
 Route125_Text_NolenIntro:
 	.string "I heard you approaching, so I hung\n"

@@ -232,4 +232,5 @@ In story order:
 | Lavaridge Gym | Eight trainers with two to four Pokémon each, all Fire types (Lampent is Ghost/Fire), then Flannery with five and Drought on her Ninetales and her ace | 42–44, 46–50 |
 | Lavaridge Town | Wally, after Flannery, five Pokémon | 47–51 |
 | Mossdeep Gym | Eight trainers with two to four Pokémon each, all Psychic types with no species repeated in the Gym, then Tate and Liza with six in a double battle and two aces, Alakazam and Metagross | 57–59, 60–62 |
+| Route 124 | Six battles with two to five Pokémon each: two of swimmers at sea (their rematches keep their old levels) and four trainers on the sandbanks and shallows; Cooltrainer Imogen is the hardest, with five | 57–60 |
 | Lilycove City | Wally, after the Mind Badge, six Pokémon | 60–62 |

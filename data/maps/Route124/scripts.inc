@@ -10,14 +10,14 @@ Route124_EventScript_HuntersHouseSign::
 	msgbox Route124_Text_HuntersHouse, MSGBOX_SIGN
 	end
 
-Route124_EventScript_Spencer::
-	trainerbattle_single TRAINER_SPENCER, Route124_Text_SpencerIntro, Route124_Text_SpencerDefeat
-	msgbox Route124_Text_SpencerPostBattle, MSGBOX_AUTOCLOSE
+Route124_EventScript_Edmund::
+	trainerbattle_single TRAINER_EDMUND, Route124_Text_EdmundIntro, Route124_Text_EdmundDefeat
+	msgbox Route124_Text_EdmundPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route124_EventScript_Roland::
-	trainerbattle_single TRAINER_ROLAND, Route124_Text_RolandIntro, Route124_Text_RolandDefeat
-	msgbox Route124_Text_RolandPostBattle, MSGBOX_AUTOCLOSE
+Route124_EventScript_Jasper::
+	trainerbattle_single TRAINER_JASPER, Route124_Text_JasperIntro, Route124_Text_JasperDefeat
+	msgbox Route124_Text_JasperPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route124_EventScript_Jenny::
@@ -41,14 +41,9 @@ Route124_EventScript_RematchJenny::
 	msgbox Route124_Text_JennyPostRematch, MSGBOX_AUTOCLOSE
 	end
 
-Route124_EventScript_Grace::
-	trainerbattle_single TRAINER_GRACE, Route124_Text_GraceIntro, Route124_Text_GraceDefeat
-	msgbox Route124_Text_GracePostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route124_EventScript_Chad::
-	trainerbattle_single TRAINER_CHAD, Route124_Text_ChadIntro, Route124_Text_ChadDefeat
-	msgbox Route124_Text_ChadPostBattle, MSGBOX_AUTOCLOSE
+Route124_EventScript_Rosalind::
+	trainerbattle_single TRAINER_ROSALIND, Route124_Text_RosalindIntro, Route124_Text_RosalindDefeat
+	msgbox Route124_Text_RosalindPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route124_EventScript_Lila::
@@ -89,14 +84,9 @@ Route124_EventScript_RematchRoy::
 	msgbox Route124_Text_RoyPostRematch, MSGBOX_AUTOCLOSE
 	end
 
-Route124_EventScript_Declan::
-	trainerbattle_single TRAINER_DECLAN, Route124_Text_DeclanIntro, Route124_Text_DeclanDefeat
-	msgbox Route124_Text_DeclanPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route124_EventScript_Isabella::
-	trainerbattle_single TRAINER_ISABELLA, Route124_Text_IsabellaIntro, Route124_Text_IsabellaDefeat
-	msgbox Route124_Text_IsabellaPostBattle, MSGBOX_AUTOCLOSE
+Route124_EventScript_Imogen::
+	trainerbattle_single TRAINER_IMOGEN, Route124_Text_ImogenIntro, Route124_Text_ImogenDefeat
+	msgbox Route124_Text_ImogenPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route124_Text_HuntersHouse:
