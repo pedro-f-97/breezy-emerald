@@ -471,7 +471,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - **Granite Cave**: no Hiker gives Flash on 1F, and Steven is no longer there.
 - **Mauville City**: There is no Game Corner and no Coin Case; the gray house
   in the west of the city is the New Mauville entrance, and Route 110 has no
-  entrance. Wally, his uncle and Scott no longer appear in the city.
+  entrance. Wally, his uncle and Scott no longer appear in the city. New soil
+  in the west grows two Cheri Berry trees in the north and two Shuca Berry
+  trees in the south, planted from the start of a new game.
 - **Route 110**: the Trick Master's final reward is TM92 Trick Room (instead
   of a tent). The road south of Mauville City is closed for a bicycle race
   until Groudon awakens in the Magma Hideout; the guard, the cyclists and the

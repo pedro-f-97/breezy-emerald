@@ -118,9 +118,10 @@ Design principles are in the repository's `AGENTS.md`.
 | Evolution Item Availability | Planned | See Plans |
 | Route 135 Berry Trees (Passho, Occa) | Implemented – Untested | `world.md` |
 | Lilycove City Berry Trees (Yache) | Implemented – Untested | `world.md` |
+| Mauville City Berry Trees (Cheri, Shuca) | Implemented – Untested | `world.md` |
 | Route 135 House: Daily Damage-Reducing Berries | Implemented – Untested | `world.md` |
 | WREN in Lanette's House: Daily Damage-Reducing Berry | Implemented – Untested | `world.md` |
-| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit; Route 135 and Lilycove City have the first. Open: the other maps and which Berries grow in each |
+| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit; Route 135, Lilycove City and Mauville City have the first. Open: the other maps and which Berries grow in each |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
 | Beginner Pack, False Swipe and Macho Brace | Implemented – Validated | Mom's pack, Mr. Stone's False Swipe, Mr. Briney's Macho Brace (`world.md`) |
 | Great Balls from Mr. Stone | Implemented – Untested | `world.md` |
