@@ -117,9 +117,10 @@ Design principles are in the repository's `AGENTS.md`.
 | Evolution Stones at the Slateport Market | Implemented – Untested | `world.md` |
 | Evolution Item Availability | Planned | See Plans |
 | Route 135 Berry Trees (Passho, Occa) | Implemented – Untested | `world.md` |
+| Lilycove City Berry Trees (Yache) | Implemented – Untested | `world.md` |
 | Route 135 House: Daily Damage-Reducing Berries | Implemented – Untested | `world.md` |
 | WREN in Lanette's House: Daily Damage-Reducing Berry | Implemented – Untested | `world.md` |
-| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit (e.g. Yache); Route 135 has the first (Passho and Occa). Open: the other maps and which Berries grow in each |
+| More Berry Soil with Damage-Reducing Berries | Planned | More plantable soil around the world, growing the Berries that halve a super-effective hit; Route 135 and Lilycove City have the first. Open: the other maps and which Berries grow in each |
 | Hidden Items Made Visible | Implemented – Validated | `world.md` |
 | Beginner Pack, False Swipe and Macho Brace | Implemented – Validated | Mom's pack, Mr. Stone's False Swipe, Mr. Briney's Macho Brace (`world.md`) |
 | Great Balls from Mr. Stone | Implemented – Untested | `world.md` |
@@ -173,6 +174,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Team Aqua in the Abandoned Ship | Implemented – Untested | `world.md` |
 | Team Aqua and Shelly in the Aqua Hideout | Implemented – Untested | `world.md`, `trainers.md` |
 | Lilycove City without Team Aqua Grunts | Implemented – Untested | `world.md` |
+| Lilycove City East Side with Stairs | Implemented – Untested | `world.md` |
 | TM46 Thief from the Petalburg Woods Grunt | Implemented – Untested | `world.md` |
 | Scott's Match Call Registration after the Battle Dome | Implemented – Untested | `world.md` |
 | Groudon Awakening in the Magma Hideout | Implemented – Untested | `world.md` |

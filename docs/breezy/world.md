@@ -555,6 +555,9 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   after the scene at Steven's house, the rival and Wally wait by the way to
   Route 121: Wally heals the party and battles (his fifth battle, required for
   the Mt. Pyre scene; it can be put off, and retried after a loss). The rival's
-  battle by the Department Store is gone.
+  battle by the Department Store is gone. Stairs replace the ledges in the
+  east, so the way to the beach can be walked in both directions, and the
+  house there now stands in the northern row. New soil there grows three
+  Yache Berry trees, planted from the start of a new game.
 - **Battle Frontier**: Scott gives a Pearl String (50 wins) and a Big Nugget
   (100 wins) instead of the shields.
