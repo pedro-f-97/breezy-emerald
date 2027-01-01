@@ -20,24 +20,14 @@ Route125_OnFrame:
 	map_script_2 VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_EndEventAndCleanup_1
 	.2byte 0
 
-Route125_EventScript_Nolen::
-	trainerbattle_single TRAINER_NOLEN, Route125_Text_NolenIntro, Route125_Text_NolenDefeat
-	msgbox Route125_Text_NolenPostBattle, MSGBOX_AUTOCLOSE
-	end
-
-Route125_EventScript_Stan::
-	trainerbattle_single TRAINER_STAN, Route125_Text_StanIntro, Route125_Text_StanDefeat
-	msgbox Route125_Text_StanPostBattle, MSGBOX_AUTOCLOSE
-	end
-
 Route125_EventScript_Tanya::
 	trainerbattle_single TRAINER_TANYA, Route125_Text_TanyaIntro, Route125_Text_TanyaDefeat
 	msgbox Route125_Text_TanyaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route125_EventScript_Sharon::
-	trainerbattle_single TRAINER_SHARON, Route125_Text_SharonIntro, Route125_Text_SharonDefeat
-	msgbox Route125_Text_SharonPostBattle, MSGBOX_AUTOCLOSE
+Route125_EventScript_Celeste::
+	trainerbattle_single TRAINER_CELESTE, Route125_Text_CelesteIntro, Route125_Text_CelesteDefeat
+	msgbox Route125_Text_CelestePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route125_EventScript_Ernest::

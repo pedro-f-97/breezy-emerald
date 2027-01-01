@@ -233,5 +233,6 @@ In story order:
 | Lavaridge Town | Wally, after Flannery, five Pokémon | 47–51 |
 | Mossdeep Gym | Eight trainers with two to four Pokémon each, all Psychic types with no species repeated in the Gym, then Tate and Liza with six in a double battle and two aces, Alakazam and Metagross | 57–59, 60–62 |
 | Route 124 | Six battles with two to five Pokémon each: two of swimmers at sea (their rematches keep their old levels) and four trainers on the sandbanks and shallows; Cooltrainer Imogen is the hardest, with five | 57–60 |
+| Route 125 | Six battles with two to five Pokémon each: one swimmer and five on the sandbanks and shallows, one of them a double battle; Expert Auron is the hardest, with five (Ernest's rematches keep their old levels) | 57–60 |
 | Route 126 | Three battles at sea with two to four Pokémon each; Pablo is the hardest, with four (his rematches keep their old levels) | 57–59 |
 | Lilycove City | Wally, after the Mind Badge, six Pokémon | 60–62 |

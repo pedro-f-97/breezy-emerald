@@ -3621,28 +3621,6 @@ Route124_Text_ImogenPostBattle:
 	.string "but you still found a way.\p"
 	.string "That's what makes a great TRAINER.$"
 
-Route125_Text_NolenIntro:
-	.string "I heard you approaching, so I hung\n"
-	.string "around for you!$"
-
-Route125_Text_NolenDefeat:
-	.string "I surrender!$"
-
-Route125_Text_NolenPostBattle:
-	.string "Sound travels faster in water than\n"
-	.string "it does through air.$"
-
-Route125_Text_StanIntro:
-	.string "Hey, there!\n"
-	.string "Check out my sweet POKéMON!$"
-
-Route125_Text_StanDefeat:
-	.string "I floundered…$"
-
-Route125_Text_StanPostBattle:
-	.string "I was blown away by HORSEA's charm,\n"
-	.string "so I started swimming, too.$"
-
 Route125_Text_TanyaIntro:
 	.string "I'm tired of swimming.\n"
 	.string "Are you up for a battle with me?$"
@@ -3654,16 +3632,17 @@ Route125_Text_TanyaPostBattle:
 	.string "Whew…\n"
 	.string "Which way is it to MOSSDEEP CITY?$"
 
-Route125_Text_SharonIntro:
-	.string "How would you like to take on the\n"
-	.string "WATER-type POKéMON I raised?$"
+Route125_Text_CelesteIntro:
+	.string "This chilly breeze is perfect!\n"
+	.string "It keeps my POKéMON beautiful.$"
 
-Route125_Text_SharonDefeat:
-	.string "Lost it…$"
+Route125_Text_CelesteDefeat:
+	.string "My heart just froze over!$"
 
-Route125_Text_SharonPostBattle:
-	.string "Your power… You're the real deal.\n"
-	.string "I'm amazed!$"
+Route125_Text_CelestePostBattle:
+	.string "Cold air drifts all the way here\n"
+	.string "from the SHOAL CAVE.\p"
+	.string "That's why I chose this island.$"
 
 Route125_Text_ErnestIntro:
 	.string "Ahoy! I'm a buff, tough SAILOR!\n"

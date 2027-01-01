@@ -456,7 +456,7 @@
 #define TRAINER_JENNY_1                     449
 #define TRAINER_ROSALIND                    450
 #define TRAINER_TANYA                       451
-#define TRAINER_SHARON                      452
+#define TRAINER_CELESTE                     452
 #define TRAINER_NIKKI                       453
 #define TRAINER_BRENDA                      454
 #define TRAINER_KATIE                       455

@@ -11508,13 +11508,35 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tropius
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Unfezant
+Ability: Big Pecks
+Level: 57
+Bold Nature
+IVs: 10 HP / 19 Atk / 8 Def / 6 SpA / 11 SpD / 18 Spe
+- Air Slash
+- Quick Attack
+- Swagger
+- Roost
 
-Xatu
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Fearow
+Ability: Keen Eye
+Level: 57
+Naive Nature
+IVs: 7 HP / 20 Atk / 5 Def / 3 SpA / 8 SpD / 19 Spe
+- Drill Peck
+- Drill Run
+- Assurance
+- Agility
+
+Talonflame @ Sharp Beak
+Ability: Flame Body
+Level: 58
+Hasty Nature
+IVs: 12 HP / 19 Atk / 4 Def / 10 SpA / 7 SpD / 21 Spe
+- Flare Blitz
+- Aerial Ace
+- Steel Wing
+- Flame Charge
 
 === TRAINER_EDWARDO ===
 Name: EDWARDO
@@ -13002,22 +13024,74 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Luvdisc
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Seismitoad
+Ability: Swift Swim
+Level: 57
+Mild Nature
+IVs: 18 HP / 10 Atk / 7 Def / 12 SpA / 5 SpD / 19 Spe
+- Muddy Water
+- Hyper Voice
+- Drain Punch
+- Supersonic
 
-=== TRAINER_SHARON ===
-Name: SHARON
-Class: Swimmer F
-Pic: Swimmer F
+Lapras @ Mystic Water
+Ability: Shell Armor
+Level: 58
+Gentle Nature
+IVs: 21 HP / 4 Atk / 9 Def / 18 SpA / 10 SpD / 6 Spe
+- Ice Beam
+- Hydro Pump
+- Body Slam
+- Sing
+
+=== TRAINER_CELESTE ===
+Name: CELESTE
+Class: Beauty
+Pic: Beauty
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Seaking
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Glaceon
+Ability: Snow Cloak
+Level: 57
+Mild Nature
+IVs: 6 HP / 8 Atk / 18 Def / 20 SpA / 11 SpD / 9 Spe
+- Freeze-Dry
+- Ice Shard
+- Bite
+- Charm
+
+Cryogonal @ Never-Melt Ice
+Ability: Levitate
+Level: 58
+Calm Nature
+IVs: 10 HP / 2 Atk / 5 Def / 19 SpA / 21 SpD / 12 Spe
+- Ice Beam
+- Ancient Power
+- Confuse Ray
+- Recover
+
+Froslass
+Ability: Cursed Body
+Level: 58
+Timid Nature
+IVs: 9 HP / 3 Atk / 6 Def / 20 SpA / 8 SpD / 22 Spe
+- Hex
+- Will-O-Wisp
+- Frost Breath
+- Draining Kiss
+
+Glalie @ Sitrus Berry
+Ability: Inner Focus
+Level: 59
+Naughty Nature
+IVs: 18 HP / 21 Atk / 9 Def / 11 SpA / 4 SpD / 10 Spe
+- Freeze-Dry
+- Bite
+- Headbutt
+- Ice Shard
 
 === TRAINER_NIKKI ===
 Name: NIKKI
@@ -14178,13 +14252,35 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Barbaracle
+Ability: Sniper
+Level: 57
+Lax Nature
+IVs: 9 HP / 18 Atk / 20 Def / 5 SpA / 7 SpD / 4 Spe
+- Razor Shell
+- Stone Edge
+- Cross Chop
+- Slash
 
-Machoke
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pangoro
+Ability: Iron Fist
+Level: 57
+Brave Nature
+IVs: 20 HP / 19 Atk / 6 Def / 9 SpA / 8 SpD / 2 Spe
+- Crunch
+- Circle Throw
+- Bullet Punch
+- Body Slam
+
+Machamp @ Sitrus Berry
+Ability: No Guard
+Level: 58
+Adamant Nature
+IVs: 19 HP / 22 Atk / 10 Def / 1 SpA / 12 SpD / 8 Spe
+- Dynamic Punch
+- Knock Off
+- Strength
+- Bulk Up
 
 === TRAINER_DWAYNE ===
 Name: DWAYNE
@@ -14482,13 +14578,55 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Manectric
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Muk @ Black Sludge
+Ability: Poison Touch
+Level: 58
+Adamant Nature
+IVs: 21 HP / 23 Atk / 9 Def / 4 SpA / 12 SpD / 3 Spe
+- Gunk Shot
+- Knock Off
+- Drain Punch
+- Shadow Sneak
 
-Machamp
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gourgeist @ Sitrus Berry
+Ability: Frisk
+Level: 58
+Impish Nature
+IVs: 22 HP / 12 Atk / 21 Def / 5 SpA / 10 SpD / 6 Spe
+- Seed Bomb
+- Shadow Sneak
+- Will-O-Wisp
+- Pain Split
+
+Leafeon @ Life Orb
+Ability: Chlorophyll
+Level: 59
+Jolly Nature
+IVs: 8 HP / 22 Atk / 11 Def / 2 SpA / 6 SpD / 23 Spe
+- Swords Dance
+- Leaf Blade
+- Knock Off
+- Double-Edge
+
+Klinklang @ Air Balloon
+Ability: Clear Body
+Level: 59
+Adamant Nature
+IVs: 12 HP / 24 Atk / 10 Def / 3 SpA / 7 SpD / 20 Spe
+- Shift Gear
+- Gear Grind
+- Wild Charge
+- Substitute
+
+Snorlax @ Leftovers
+Ability: Thick Fat
+Level: 60
+Careful Nature
+IVs: 11 HP / 22 Atk / 9 Def / 2 SpA / 24 SpD / 5 Spe
+- Body Slam
+- Crunch
+- High Horsepower
+- Curse
 
 === TRAINER_KELVIN ===
 Name: KELVIN
@@ -19952,21 +20090,45 @@ Music: Twins
 Double Battle: Yes
 AI: Basic Trainer / Assumptions / HP Aware
 
-Swablu
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Clefable
+Ability: Cute Charm
+Level: 57
+Quiet Nature
+IVs: 20 HP / 3 Atk / 12 Def / 18 SpA / 9 SpD / 4 Spe
+- Moonblast
+- Metronome
 - Sing
-- Fury Attack
-- Safeguard
-- Aerial Ace
+- Life Dew
 
-Numel
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Flamethrower
-- Take Down
-- Rest
-- Earthquake
+Granbull
+Ability: Intimidate
+Level: 57
+Naughty Nature
+IVs: 8 HP / 21 Atk / 5 Def / 7 SpA / 3 SpD / 10 Spe
+- Play Rough
+- Ice Fang
+- Thunder Fang
+- Payback
+
+Furret @ Oran Berry
+Ability: Run Away
+Level: 57
+Hasty Nature
+IVs: 11 HP / 18 Atk / 4 Def / 6 SpA / 9 SpD / 20 Spe
+- Double-Edge
+- Sucker Punch
+- Slam
+- Helping Hand
+
+Delcatty @ Silk Scarf
+Ability: Cute Charm
+Level: 58
+Docile Nature
+IVs: 19 HP / 18 Atk / 7 Def / 5 SpA / 10 SpD / 11 Spe
+- Fake Out
+- Play Rough
+- Facade
+- Charm
 
 === TRAINER_TYRA_AND_IVY ===
 Name: TYRA & IVY
