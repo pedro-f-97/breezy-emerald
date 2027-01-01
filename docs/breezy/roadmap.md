@@ -64,6 +64,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Birch Explains the DexNav | Implemented – Untested | `world.md` |
 | DexNav fishing and honey page | Implemented – Untested | `gameplay.md` |
 | Pokédex in the DexNav style | Implemented – Untested | `gameplay.md` |
+| Pokédex Map | Implemented – Untested | `gameplay.md` |
 | Quick Pokémon Center Healing | Implemented – Validated | `gameplay.md` |
 | No Extra Save Confirmation | Implemented – Validated | `gameplay.md` |
 | Continue Screen | Implemented – Validated | `gameplay.md` |

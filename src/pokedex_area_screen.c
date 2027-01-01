@@ -388,6 +388,16 @@ static void SetAreaHasMon(u16 mapGroup, u16 mapNum)
     }
 }
 
+bool32 IsUndiscoveredLandmark(mapsec_u16_t mapSecId)
+{
+    for (u32 i = 0; sLandmarkData[i][0] != MAPSEC_NONE; i++)
+    {
+        if (mapSecId == sLandmarkData[i][0] && !FlagGet(sLandmarkData[i][1]))
+            return TRUE;
+    }
+    return FALSE;
+}
+
 static void SetSpecialMapHasMon(u16 mapGroup, u16 mapNum)
 {
     int i;
@@ -405,11 +415,8 @@ static void SetSpecialMapHasMon(u16 mapGroup, u16 mapNum)
             }
 
             // Don't highlight the area if it's an undiscovered landmark (e.g. Sky Pillar)
-            for (i = 0; sLandmarkData[i][0] != MAPSEC_NONE; i++)
-            {
-                if (regionMapSectionId == sLandmarkData[i][0] && !FlagGet(sLandmarkData[i][1]))
-                    return;
-            }
+            if (IsUndiscoveredLandmark(regionMapSectionId))
+                return;
 
             // Check if this special area is already being tracked
             for (i = 0; i < sPokedexAreaScreen->numSpecialAreas; i++)

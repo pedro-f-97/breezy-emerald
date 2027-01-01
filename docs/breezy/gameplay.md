@@ -208,6 +208,13 @@ Systems written or changed for the project, with their main code.
   (`BREEZY_POKEDEX_LIST` in `src/pokedex.c`). The entry page is the Info tab:
   left and right move between Info, Area, Cry and Size, and B goes back. It
   no longer shows the footprint.
+- **Pokédex map** (`src/pokedex_map.c`): R on the Pokédex list opens the
+  region map. The zoomed view lists the wild species of the place under the
+  cursor, and SELECT changes the method and then goes on to the caves and
+  woods of that place; unseen species are question marks. It shows the current
+  time's tables and, for fishing, only the rods in the Bag. The full view
+  shows the caught and total species. Places with a landmark flag in the Area
+  tab stay hidden until they are discovered.
 - **Ledge landing check**: the player does not jump a ledge when an
   object stands on the landing tile (`CheckForObjectEventCollision()`,
   `src/field_player_avatar.c`); the player bumps instead. While surfing,

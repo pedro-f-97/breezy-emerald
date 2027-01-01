@@ -6,6 +6,13 @@
 // Exported type declarations
 #define MAP_NAME_LENGTH 16
 
+#define REGION_MAP_WIDTH 28
+#define REGION_MAP_HEIGHT 15
+#define MAPCURSOR_X_MIN 1
+#define MAPCURSOR_Y_MIN 2
+#define MAPCURSOR_X_MAX (MAPCURSOR_X_MIN + REGION_MAP_WIDTH - 1)
+#define MAPCURSOR_Y_MAX (MAPCURSOR_Y_MIN + REGION_MAP_HEIGHT - 1)
+
 enum RegionMapType
 {
     REGION_MAP_HOENN,

@@ -168,6 +168,8 @@ a new one. Details live in the other documents; history lives in git.
 - Pokédex redrawn in the DexNav style: the list has icons, type badges and a
   Poké Ball on caught species, and the entry page is the first of four tabs
   (Info, Area, Cry, Size).
+- Pokédex map (R on the list): the region map with the wild Pokémon of each
+  route, city and cave, and how many are caught.
 - DexNav without search levels, with relaxed search rules; PokéNav calls
   and the end of a Repel no longer interrupt a search.
 - Egg moves from the DexNav no longer replace the Pokémon's only attack.

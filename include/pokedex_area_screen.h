@@ -12,5 +12,6 @@ enum PokedexAreaScreenState
 };
 
 void DisplayPokedexAreaScreen(enum Species species, u8 *screenSwitchState, enum TimeOfDay timeOfDay, enum PokedexAreaScreenState areaState);
+bool32 IsUndiscoveredLandmark(mapsec_u16_t mapSecId);
 
 #endif // GUARD_POKEDEX_AREA_SCREEN_H

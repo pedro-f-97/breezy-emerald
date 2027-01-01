@@ -18,6 +18,7 @@
 #include "pokedex.h"
 #include "pokemon_icon.h"
 #include "pokedex_area_screen.h"
+#include "pokedex_map.h"
 #include "pokedex_common.h"
 #include "pokedex_cry_screen.h"
 #include "pokedex_plus_hgss.h"
@@ -88,6 +89,7 @@ static void Task_OpenInfoScreenAfterMonMovement(u8);
 static void Task_WaitForExitInfoScreen(u8);
 static void Task_WaitForExitSearch(u8);
 static void Task_ClosePokedex(u8);
+static void Task_OpenPokedexMap(u8);
 static void Task_OpenSearchResults(u8);
 static void Task_HandleSearchResultsInput(u8);
 static void Task_WaitForSearchResultsScroll(u8);
@@ -1577,6 +1579,12 @@ void Task_HandlePokedexInput(u8 taskId)
             PlaySE(SE_PC_LOGIN);
             FreeWindowAndBgBuffers();
         }
+        else if (JOY_NEW(R_BUTTON) && BREEZY_POKEDEX_LIST)
+        {
+            PlaySE(SE_SELECT);
+            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
+            gTasks[taskId].func = Task_OpenPokedexMap;
+        }
         else if (JOY_NEW(B_BUTTON))
         {
             HandleDestroyStatBars_HGSS();
@@ -1720,20 +1728,36 @@ static void Task_WaitForExitSearch(u8 taskId)
     }
 }
 
+static void ClosePokedexList(u8 taskId, MainCallback callback)
+{
+    gSaveBlock2Ptr->pokedex.mode = sPokedexView->dexMode;
+    if (!IsNationalPokedexEnabled())
+        gSaveBlock2Ptr->pokedex.mode = DEX_MODE_HOENN;
+    gSaveBlock2Ptr->pokedex.order = sPokedexView->dexOrder;
+    ClearMonSprites();
+    FreeWindowAndBgBuffers();
+    DestroyTask(taskId);
+    SetMainCallback2(callback);
+    FREE_AND_SET_NULL(sPokedexView);
+}
+
 static void Task_ClosePokedex(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        gSaveBlock2Ptr->pokedex.mode = sPokedexView->dexMode;
-        if (!IsNationalPokedexEnabled())
-            gSaveBlock2Ptr->pokedex.mode = DEX_MODE_HOENN;
-        gSaveBlock2Ptr->pokedex.order = sPokedexView->dexOrder;
-        ClearMonSprites();
-        FreeWindowAndBgBuffers();
-        DestroyTask(taskId);
-        SetMainCallback2(CB2_ReturnToFieldWithOpenMenu);
+        ClosePokedexList(taskId, CB2_ReturnToFieldWithOpenMenu);
         m4aMPlayVolumeControl(&gMPlayInfo_BGM, TRACKS_ALL, 0x100);
-        FREE_AND_SET_NULL(sPokedexView);
+    }
+}
+
+// The map returns to the list, on the same entry
+static void Task_OpenPokedexMap(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        sLastSelectedPokemon = sPokedexView->selectedPokemon;
+        sPokeBallRotation = sPokedexView->pokeBallRotation;
+        ClosePokedexList(taskId, CB2_OpenPokedexMap);
     }
 }
 
@@ -2030,6 +2054,7 @@ EWRAM_DATA static u16 sBreezyDexTop = 0;
 EWRAM_DATA static u8 sBreezyDexIconIds[BDEX_ROWS] = {0};
 
 static const u8 sText_BreezyDexTitle[] = _("POKéDEX");
+static const u8 sText_BreezyDexMap[] = _("{R_BUTTON} MAP");
 static const u8 sText_BreezyDexStart[] = _("START MENU");
 static const u8 sText_BreezyDexSearch[] = _("SEARCH");
 static const u8 sText_BreezyDexList[] = _("POKéMON");
@@ -2236,6 +2261,8 @@ static void BreezyDexDrawFrame(void)
 
     FillWindowPixelBuffer(BDEX_WIN_TOP, PIXEL_FILL(0));
     BreezyDexPrint(BDEX_WIN_TOP, 8, 0, sBreezyDexWhite, sText_BreezyDexTitle);
+    if (sPokedexView->currentPage == PAGE_MAIN)
+        BreezyDexPrint(BDEX_WIN_TOP, 64, 0, sBreezyDexWhite, sText_BreezyDexMap);
     BreezyDexPrint(BDEX_WIN_TOP, 116, 0, sBreezyDexWhite, sText_BreezyDexStart);
     BreezyDexPrint(BDEX_WIN_TOP, 204, 0, sBreezyDexWhite, sText_BreezyDexSearch);
     PutWindowTilemap(BDEX_WIN_TOP);
