@@ -10814,13 +10814,45 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Poliwrath @ Black Belt
+Level: 57
+Ability: Water Absorb
+Lax Nature
+IVs: 20 HP / 19 Atk / 10 Def / 8 SpA / 6 SpD / 5 Spe
+- Circle Throw
+- Dynamic Punch
+- Body Slam
+- Hypnosis
 
-Staryu
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Floatzel @ Mystic Water
+Level: 58
+Ability: Water Veil
+Jolly Nature
+IVs: 7 HP / 21 Atk / 4 Def / 9 SpA / 5 SpD / 20 Spe
+- Liquidation
+- Crunch
+- Ice Fang
+- Aqua Jet
+
+Stoutland
+Level: 58
+Ability: Scrappy
+Impish Nature
+IVs: 12 HP / 21 Atk / 18 Def / 2 SpA / 11 SpD / 9 Spe
+- Retaliate
+- Crunch
+- Play Rough
+- Fire Fang
+
+Dragonite @ Sitrus Berry
+Level: 59
+Ability: Inner Focus
+Adamant Nature
+IVs: 11 HP / 22 Atk / 9 Def / 6 SpA / 10 SpD / 18 Spe
+- Dragon Rush
+- Extreme Speed
+- Aqua Tail
+- Roost
 
 === TRAINER_VAUGHN ===
 Name: VAUGHN
@@ -10942,9 +10974,25 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Staryu
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swanna
+Level: 57
+Ability: Big Pecks
+Jolly Nature
+IVs: 9 HP / 18 Atk / 6 Def / 11 SpA / 10 SpD / 20 Spe
+- Brave Bird
+- Air Slash
+- Bubble Beam
+- Tailwind
+
+Ludicolo @ Sitrus Berry
+Level: 58
+Ability: Own Tempo
+Hasty Nature
+IVs: 19 HP / 10 Atk / 7 Def / 21 SpA / 5 SpD / 8 Spe
+- Energy Ball
+- Hydro Pump
+- Fake Out
+- Teeter Dance
 
 === TRAINER_DONNY ===
 Name: DONNY
@@ -12980,13 +13028,35 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Marill
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowbro
+Level: 57
+Ability: Oblivious
+Naive Nature
+IVs: 19 HP / 5 Atk / 11 Def / 18 SpA / 8 SpD / 3 Spe
+- Surf
+- Psychic
+- Yawn
+- Slack Off
 
-Spheal
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingler
+Level: 57
+Ability: Shell Armor
+Hardy Nature
+IVs: 8 HP / 20 Atk / 9 Def / 4 SpA / 6 SpD / 12 Spe
+- Crabhammer
+- Hammer Arm
+- Slam
+- Protect
+
+Sylveon @ Sitrus Berry
+Level: 58
+Ability: Cute Charm
+Docile Nature
+IVs: 11 HP / 3 Atk / 8 Def / 19 SpA / 20 SpD / 7 Spe
+- Moonblast
+- Draining Kiss
+- Swift
+- Light Screen
 
 === TRAINER_BRENDA ===
 Name: BRENDA
