@@ -344,7 +344,7 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   its sand strip (revived into Tyrunt on Devon Corporation 2F).
 - **Rocky Canyon** (new, In Progress): a route-type map between the Desert
   Passage and Route 119, with its own name and region map cells (no Fly
-  point). Wild encounters happen anywhere on its floor. Three required
+  point). Wild encounters happen anywhere on its floor. Five required
   trainers and a few consumable items. Two Rock Climb walls and a Mach Bike
   slope are optional; one of the items is reachable only with Rock Climb. A
   house in the south is the Hiker's Rest, an inn with a PC where the Hiker at

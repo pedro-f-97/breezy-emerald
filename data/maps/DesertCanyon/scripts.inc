@@ -1,6 +1,16 @@
 DesertCanyon_MapScripts::
 	.byte 0
 
+DesertCanyon_EventScript_Deacon::
+	trainerbattle_single TRAINER_DEACON, DesertCanyon_Text_DeaconIntro, DesertCanyon_Text_DeaconDefeat
+	msgbox DesertCanyon_Text_DeaconPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+DesertCanyon_EventScript_Fleur::
+	trainerbattle_single TRAINER_FLEUR, DesertCanyon_Text_FleurIntro, DesertCanyon_Text_FleurDefeat
+	msgbox DesertCanyon_Text_FleurPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 DesertCanyon_EventScript_Royce::
 	trainerbattle_single TRAINER_ROYCE, DesertCanyon_Text_RoyceIntro, DesertCanyon_Text_RoyceDefeat
 	msgbox DesertCanyon_Text_RoycePostBattle, MSGBOX_AUTOCLOSE
@@ -19,6 +29,24 @@ DesertCanyon_EventScript_Corvin::
 DesertCanyon_EventScript_RestSign::
 	msgbox DesertCanyon_Text_RestSign, MSGBOX_SIGN
 	end
+
+DesertCanyon_Text_DeaconIntro:
+	.string "I dug these beauties out of the\ndesert sand. Care for a closer look?$"
+
+DesertCanyon_Text_DeaconDefeat:
+	.string "Back to the dust we go…$"
+
+DesertCanyon_Text_DeaconPostBattle:
+	.string "Ruins, fossils, old bones…\nThe desert hides more than it shows.$"
+
+DesertCanyon_Text_FleurIntro:
+	.string "My POKéMON slept so well at the inn!\nThey're full of energy!$"
+
+DesertCanyon_Text_FleurDefeat:
+	.string "Aw, now they need another nap.$"
+
+DesertCanyon_Text_FleurPostBattle:
+	.string "A warm bed and a good meal.\nThat's how you raise happy POKéMON.$"
 
 DesertCanyon_Text_RoyceIntro:
 	.string "These canyon walls were carved over\nages. My POKéMON are just as hard!$"

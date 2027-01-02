@@ -165,8 +165,8 @@
 #define TRAINER_DAVID                       158
 #define TRAINER_EDMUND                      159
 #define TRAINER_JASPER                      160
-#define TRAINER_NOLEN                       161
-#define TRAINER_STAN                        162
+#define TRAINER_DEACON                      161
+#define TRAINER_FLEUR                       162
 #define TRAINER_BARRY                       163
 #define TRAINER_DEAN                        164
 #define TRAINER_RODNEY                      165

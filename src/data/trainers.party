@@ -4513,31 +4513,93 @@ IVs: 19 HP / 21 Atk / 8 Def / 10 SpA / 11 SpD / 3 Spe
 - Crush Claw
 - Coil
 
-=== TRAINER_NOLEN ===
-Name: NOLEN
-Class: Swimmer M
-Pic: Swimmer M
+=== TRAINER_DEACON ===
+Name: DEACON
+Class: Ruin Maniac
+Pic: Ruin Maniac
 Gender: Male
-Music: Swimmer
+Music: Hiker
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Tentacruel
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Yamask
+Level: 30
+IVs: 8 HP / 2 Atk / 7 Def / 13 SpA / 5 SpD / 9 Spe
+Ability: Mummy
+Quiet Nature
+- Hex
+- Will-O-Wisp
+- Night Shade
+- Mean Look
 
-=== TRAINER_STAN ===
-Name: STAN
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
-Music: Swimmer
+Bronzor
+Level: 30
+IVs: 12 HP / 4 Atk / 15 Def / 8 SpA / 6 SpD / 1 Spe
+Ability: Levitate
+Relaxed Nature
+- Gyro Ball
+- Extrasensory
+- Hypnosis
+- Payback
+
+Rampardos @ Sitrus Berry
+Level: 31
+IVs: 9 HP / 16 Atk / 3 Def / 2 SpA / 7 SpD / 11 Spe
+Ability: Mold Breaker
+Naughty Nature
+- Take Down
+- Crunch
+- Rock Smash
+- Scary Face
+
+=== TRAINER_FLEUR ===
+Name: FLEUR
+Class: Pkmn Breeder
+Pic: Pokemon Breeder F
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Basic Trainer / Assumptions / HP Aware
 
-Horsea
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Watchog
+Level: 30
+IVs: 6 HP / 13 Atk / 8 Def / 4 SpA / 3 SpD / 14 Spe
+Ability: Keen Eye
+Hasty Nature
+- Crunch
+- Super Fang
+- Hypnosis
+- Low Kick
+
+Furfrou
+Level: 30
+IVs: 11 HP / 7 Atk / 14 Def / 1 SpA / 8 SpD / 5 Spe
+Ability: Fur Coat
+Docile Nature
+- Headbutt
+- Bite
+- Baby-Doll Eyes
+- Sand Attack
+
+Leavanny
+Level: 31
+IVs: 4 HP / 14 Atk / 6 Def / 9 SpA / 2 SpD / 10 Spe
+Ability: Swarm
+Naive Nature
+- Slash
+- Razor Leaf
+- Bug Bite
+- Fell Stinger
+
+Togetic @ Sitrus Berry
+Level: 31
+IVs: 13 HP / 3 Atk / 9 Def / 12 SpA / 7 SpD / 4 Spe
+Ability: Serene Grace
+Calm Nature
+- Fairy Wind
+- Ancient Power
+- Yawn
+- Metronome
 
 === TRAINER_BARRY ===
 Name: BARRY

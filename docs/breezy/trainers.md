@@ -195,7 +195,7 @@ In story order:
 | Route 112 (north) | Kindler Bryant, Aroma Lady Shayla | 29–30 |
 | Desert | Eight route trainers, north to south | 29–31 |
 | Desert Passage | Four trainers: Hiker and Ruin Maniac on 1F, Pokémaniac and Expert on B1F | 30–32 |
-| Rocky Canyon | Three trainers, south to north: Hiker, Black Belt, Bird Keeper | 31–33 |
+| Rocky Canyon | Five trainers, south to north: Ruin Maniac, Pkmn Breeder, Hiker, Black Belt, Bird Keeper | 30–33 |
 | Fortree Gym | Six optional trainers, then Winona | 31–33, 34–37 |
 | Scott's Battle Arena | Greta, three Pokémon | 38–39 |
 | Route 119 | Wally, required, five Pokémon | 37–39 |
