@@ -391,7 +391,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
 - One floor instead of two: a lava cave with lava pools, with the eight
   trainers in sight of the path to Flannery. They are no longer buried in the
   sand, and the basement and its sand holes are gone (the B1F map stays in
-  the ROM, unreachable).
+  the ROM, unreachable). Two ledges on the east side, jumped southwards only,
+  are a shortcut from Flannery back to the entrance.
 - Wally's fourth battle: when the player leaves the Gym after beating
   Flannery, Wally runs up, heals the party and battles; once beaten, he gives
   HM04 Strength and flies away. After a loss the player always wakes up in

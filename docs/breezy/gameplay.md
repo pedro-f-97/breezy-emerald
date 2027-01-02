@@ -290,6 +290,8 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
   (gym palettes 10–12). The lava bubble tiles are animated with the
   Lavaridge lava frames (`InitTilesetAnim_LavaridgeGym`,
   `src/tileset_anims.c`); they must stay the first four new tiles.
+  `0x260`/`0x261` are a ledge jumped southwards, placed side by side in
+  alternation with collision 1.
 - **In-place fades**: a script that fades out and back in on the same map
   uses `fadescreenswapbuffers`; `fadescreen` applies the time-of-day tint
   twice.
