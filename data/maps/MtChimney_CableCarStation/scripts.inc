@@ -30,9 +30,17 @@ MtChimney_CableCarStation_EventScript_ExitCableCar::
 MtChimney_CableCarStation_EventScript_Attendant::
 	lock
 	faceplayer
+	goto_if_unset FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, MtChimney_CableCarStation_EventScript_CableCarClosed
 	msgbox MtChimney_CableCarStation_Text_CableCarReadyGetOn, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, MtChimney_CableCarStation_EventScript_RideCableCar
 	goto_if_eq VAR_RESULT, NO, MtChimney_CableCarStation_EventScript_DeclineRide
+	end
+
+@ Breezy Emerald: closed at the top too, where the player can arrive on foot, so
+@ that nobody rides down behind the policemen on Route 112
+MtChimney_CableCarStation_EventScript_CableCarClosed::
+	msgbox MtChimney_CableCarStation_Text_CableCarClosed, MSGBOX_DEFAULT
+	release
 	end
 
 MtChimney_CableCarStation_EventScript_RideCableCar::
@@ -91,4 +99,10 @@ MtChimney_CableCarStation_Text_StepThisWay:
 
 MtChimney_CableCarStation_Text_RideAnotherTime:
 	.string "Please ride with us another time.$"
+
+MtChimney_CableCarStation_Text_CableCarClosed:
+	.string "I'm sorry, the CABLE CAR isn't\n"
+	.string "running right now.\p"
+	.string "The police stopped it while they look\n"
+	.string "into TEAM MAGMA.$"
 

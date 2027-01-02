@@ -129,6 +129,7 @@ a new one. Details live in the other documents; history lives in git.
   Slateport City until Team Aqua leaves its hideout.
 - Route 110 is closed south of Mauville City for a bicycle race until Groudon
   awakens in the Magma Hideout.
+- The Cable Car is closed by the police until Groudon awakens.
 - Night lighting, Match Call from the start, visible hidden items; Secret
   Bases removed.
 

@@ -98,7 +98,6 @@ MeteorFalls_1F_1R_EventScript_BattleTabitha::
 	waitmovement 0
 	removeobject LOCALID_METEOR_FALLS_TABITHA
 	fadedefaultbgm
-	setflag FLAG_HIDE_ROUTE_112_TEAM_MAGMA
 	setflag FLAG_MET_ARCHIE_METEOR_FALLS
 	setflag FLAG_HIDE_FALLARBOR_TOWN_BATTLE_TENT_SCOTT
 	clearflag FLAG_HIDE_ROUTE_114_WALLY

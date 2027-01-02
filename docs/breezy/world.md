@@ -361,6 +361,10 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   second floor, whose zigzag corridors are blocked by two Strength boulders.
 - The Magma Hideout entrance in Jagged Pass is always open and unguarded. The
   Magma Emblem is no longer given.
+- Until the Groudon scene two policemen, investigating Team Magma on Mt.
+  Chimney, block the Cable Car on Route 112, and it does not run from the top
+  either. Jagged Pass and Lavaridge Town are reached through the Fiery Path and
+  the Magma Hideout.
 - Mt. Chimney has no Team Aqua and Team Magma event: its trainers and the Lava
   Cookie lady are there from the start. The Meteorite machine stands on the
   Hideout's top floor and does not respond.

@@ -7,41 +7,14 @@ Route112_OnTransition:
 	setvar VAR_JAGGED_PASS_ASH_WEATHER, 0
 	end
 
-Route112_EventScript_MagmaGrunts::
-	lockall
-	delay 40
-	applymovement LOCALID_ROUTE112_GRUNT_1, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
-	delay 20
-	msgbox Route112_Text_LeaderGoingToAwakenThing, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE112_GRUNT_1, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	delay 40
-	applymovement LOCALID_ROUTE112_GRUNT_2, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	delay 20
-	msgbox Route112_Text_YeahWeNeedMeteorite, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE112_GRUNT_2, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	delay 40
-	applymovement LOCALID_ROUTE112_GRUNT_1, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
-	delay 20
-	msgbox Route112_Text_OhThatsWhyCrewWentToFallarbor, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE112_GRUNT_1, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	delay 40
-	applymovement LOCALID_ROUTE112_GRUNT_2, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	delay 20
-	msgbox Route112_Text_CantLetAnyonePassUntilTheyreBack, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_ROUTE112_GRUNT_2, Common_Movement_FaceOriginalDirection
-	waitmovement 0
-	releaseall
+@ Breezy Emerald: two policemen block the way to the Cable Car until Groudon
+@ awakens in the Magma Hideout
+Route112_EventScript_Policeman1::
+	msgbox Route112_Text_CableCarClosed, MSGBOX_NPC
+	end
+
+Route112_EventScript_Policeman2::
+	msgbox Route112_Text_NothingGoodUpThere, MSGBOX_NPC
 	end
 
 Route112_EventScript_MtChimneyCableCarSign::
@@ -106,21 +79,17 @@ Route112_EventScript_Shayla::
 	msgbox Route112_Text_ShaylaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route112_Text_LeaderGoingToAwakenThing:
-	.string "Hey, man, is our leader really going\n"
-	.string "to awaken that thing?$"
+Route112_Text_CableCarClosed:
+	.string "Sorry, the CABLE CAR is closed.\p"
+	.string "TEAM MAGMA has been spotted on top of\n"
+	.string "MT. CHIMNEY. Until we know what\l"
+	.string "they're doing, no one goes up.$"
 
-Route112_Text_YeahWeNeedMeteorite:
-	.string "Sounds like it, yeah. But I heard\n"
-	.string "we need a METEORITE to do it.$"
-
-Route112_Text_OhThatsWhyCrewWentToFallarbor:
-	.string "Oh, I get it now. That's why the rest\n"
-	.string "of the crew went out to FALLARBOR.$"
-
-Route112_Text_CantLetAnyonePassUntilTheyreBack:
-	.string "You got it. And until they come back,\n"
-	.string "we're not to let anyone pass, right.$"
+Route112_Text_NothingGoodUpThere:
+	.string "People in red hoods, hanging around\n"
+	.string "a volcano…\p"
+	.string "Whatever they're after, it can't be\n"
+	.string "anything good.$"
 
 Route112_Text_NotEasyToGetBackToLavaridge:
 	.string "Eh, I'd like to get to MAUVILLE, but if\n"
