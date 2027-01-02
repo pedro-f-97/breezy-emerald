@@ -384,7 +384,8 @@ submarine is stolen in Slateport City, the Route 104 blockade.
   including the Route 119 and 123 cycles), so battles there start in sunshine.
   The Desert's sandstorm, volcanic ash, Mt. Pyre's fog and the other special
   weathers stay; caves, buildings and underwater areas are unaffected. It has
-  no end yet.
+  no end yet. Every drought outside battle has warm, dry colors that pulse
+  slowly and follow the time of day.
 
 ## Lavaridge Gym
 

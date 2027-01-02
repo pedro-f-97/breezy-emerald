@@ -113,8 +113,8 @@ a new one. Details live in the other documents; history lives in git.
   Mossdeep Space Center.
 - Magma Hideout: Tabitha blocks the way to Maxie, who awakens Groudon with
   the Red Orb and takes control of it; the rival helps the player escape.
-  Afterwards a drought covers Hoenn's towns, routes and sea, and battles there
-  start in sunshine.
+  Afterwards a drought covers Hoenn's towns, routes and sea in warm, dry
+  colors, and battles there start in sunshine.
 - The Fiery Path is blocked by Team Magma until Groudon awakens in the Magma Hideout; a cave
   in Fallarbor Town replaces the Battle Tent. Verdanturf Town and Slateport
   City have no Battle Tent either.

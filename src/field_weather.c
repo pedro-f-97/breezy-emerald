@@ -125,6 +125,7 @@ static const u8 sContrastColorMaps[NUM_WEATHER_COLOR_MAPS][32] =
     {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31, 31}
 };
 
+// Breezy Emerald: the tables are written by tools/breezy/drought_colors.py.
 // The drought weather effect uses a precalculated color lookup table. Presumably this
 // is because the underlying color shift calculation is slow.
 static const u16 sDroughtWeatherColors[][0x1000] = {
@@ -537,6 +538,16 @@ static void ApplyColorMap(u8 startPalIndex, u8 numPalettes, s8 colorMapIndex)
     else if (colorMapIndex < 0)
     {
         // A negative gammIndex value means that the blending will come from the special Drought weather's palette tables.
+        // Breezy Emerald: the time of day is applied first, so a drought can be seen at night. This runs again and
+        // again during a drought, so the half-finished palettes must not reach the screen.
+        bool32 transferDisabled = gPaletteFade.bufferTransferDisabled;
+        u32 palettes = (PALETTES_ALL >> (32 - numPalettes)) << startPalIndex;
+
+        gPaletteFade.bufferTransferDisabled = TRUE;
+        UpdateAltBgPalettes(palettes & PALETTES_BG);
+        CpuFastCopy(&gPlttBufferUnfaded[PLTT_ID(startPalIndex)], &gPlttBufferFaded[PLTT_ID(startPalIndex)], numPalettes * PLTT_SIZE_4BPP);
+        UpdatePalettesWithTime(palettes);
+
         colorMapIndex = -colorMapIndex - 1;
         palOffset = PLTT_ID(startPalIndex);
         numPalettes += startPalIndex;
@@ -547,20 +558,20 @@ static void ApplyColorMap(u8 startPalIndex, u8 numPalettes, s8 colorMapIndex)
             if (sPaletteColorMapTypes[curPalIndex] == COLOR_MAP_NONE || IsSpritePalTagBlendImmune(curPalIndex))
             {
                 // No palette change.
-                CpuFastCopy(&gPlttBufferUnfaded[palOffset], &gPlttBufferFaded[palOffset], PLTT_SIZE_4BPP);
                 palOffset += 16;
             }
             else
             {
                 for (i = 0; i < 16; i++)
                 {
-                    gPlttBufferFaded[palOffset] = sDroughtWeatherColors[colorMapIndex][DROUGHT_COLOR_INDEX(gPlttBufferUnfaded[palOffset])];
+                    gPlttBufferFaded[palOffset] = sDroughtWeatherColors[colorMapIndex][DROUGHT_COLOR_INDEX(gPlttBufferFaded[palOffset])];
                     palOffset++;
                 }
             }
 
             curPalIndex++;
         }
+        gPaletteFade.bufferTransferDisabled = transferDisabled;
     }
     else
     {
@@ -641,57 +652,12 @@ static void ApplyColorMapWithBlend(u8 startPalIndex, u8 numPalettes, s8 colorMap
 
 static void ApplyDroughtColorMapWithBlend(s8 colorMapIndex, u8 blendCoeff, u32 blendColor)
 {
-    struct RGBColor color;
-    u8 rBlend;
-    u8 gBlend;
-    u8 bBlend;
-    u16 curPalIndex;
-    u16 palOffset;
-    u16 i;
+    bool32 transferDisabled = gPaletteFade.bufferTransferDisabled;
 
-    colorMapIndex = -colorMapIndex - 1;
-    color = *(struct RGBColor *)&blendColor;
-    rBlend = color.r;
-    gBlend = color.g;
-    bBlend = color.b;
-    palOffset = 0;
-    for (curPalIndex = 0; curPalIndex < 32; curPalIndex++)
-    {
-        if (sPaletteColorMapTypes[curPalIndex] == COLOR_MAP_NONE|| IsSpritePalTagBlendImmune(curPalIndex))
-        {
-            // No color map. Simply blend the colors.
-            BlendPalette(palOffset, 16, blendCoeff, blendColor);
-            palOffset += 16;
-        }
-        else
-        {
-            for (i = 0; i < 16; i++)
-            {
-                u32 offset;
-                struct RGBColor color1;
-                struct RGBColor color2;
-                u8 r1, g1, b1;
-                u8 r2, g2, b2;
-
-                color1 = *(struct RGBColor *)&gPlttBufferUnfaded[palOffset];
-                r1 = color1.r;
-                g1 = color1.g;
-                b1 = color1.b;
-
-                offset = ((b1 & 0x1E) << 7) | ((g1 & 0x1E) << 3) | ((r1 & 0x1E) >> 1);
-                color2 = *(struct RGBColor *)&sDroughtWeatherColors[colorMapIndex][offset];
-                r2 = color2.r;
-                g2 = color2.g;
-                b2 = color2.b;
-
-                r2 += ((rBlend - r2) * blendCoeff) >> 4;
-                g2 += ((gBlend - g2) * blendCoeff) >> 4;
-                b2 += ((bBlend - b2) * blendCoeff) >> 4;
-
-                gPlttBufferFaded[palOffset++] = RGB2(r2, g2, b2);
-            }
-        }
-    }
+    gPaletteFade.bufferTransferDisabled = TRUE;
+    ApplyColorMap(0, 32, colorMapIndex);
+    BlendPalettesFine(PALETTES_ALL, gPlttBufferFaded, gPlttBufferFaded, blendCoeff, blendColor);
+    gPaletteFade.bufferTransferDisabled = transferDisabled;
 }
 
 // This is only called during fade-in/fade-out in fog
@@ -1010,13 +976,14 @@ void DroughtStateRun(void)
             {
                 gWeatherPtr->droughtLastBrightnessStage = gWeatherPtr->droughtBrightnessStage;
                 gWeatherPtr->droughtState = 1;
-                gWeatherPtr->droughtTimer = 60;
+                gWeatherPtr->droughtTimer = 64; // strongest point of the wave
             }
         }
         break;
     case 1:
-        gWeatherPtr->droughtTimer = (gWeatherPtr->droughtTimer + 3) & 0x7F;
-        gWeatherPtr->droughtBrightnessStage = ((gSineTable[gWeatherPtr->droughtTimer] - 1) >> 6) + 2;
+        // Breezy Emerald: a slow wave between stages 2 and 5, about four seconds long
+        gWeatherPtr->droughtTimer = (gWeatherPtr->droughtTimer + 1) & 0xFF;
+        gWeatherPtr->droughtBrightnessStage = (gSineTable[gWeatherPtr->droughtTimer] * 3 + 8 * 256) >> 9;
         if (gWeatherPtr->droughtBrightnessStage != gWeatherPtr->droughtLastBrightnessStage)
             SetDroughtColorMap(gWeatherPtr->droughtBrightnessStage);
         gWeatherPtr->droughtLastBrightnessStage = gWeatherPtr->droughtBrightnessStage;
