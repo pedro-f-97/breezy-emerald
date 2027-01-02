@@ -226,6 +226,10 @@ Systems written or changed for the project, with their main code.
   as on the Route 102 pond, dropped the player on land still surfing).
 - **National Pokédex**: `HasAllMons()` skips numbers with no enabled
   species, so it can be completed.
+- **Lures by type**: a Lure, Super Lure or Max Lure swaps the rarest slots
+  with the most common ones 25 / 35 / 50% of the time (not on honey trees)
+  and guarantees 0 / 1 / 2 perfect IVs, except in DexNav searches
+  (`sLureEffects`, `src/wild_encounter.c`).
 - **Honey trees**: pressing A facing an `MB_HONEY_TREE` metatile runs
   `EventScript_HoneyTree` (`data/scripts/honey_tree.inc`). With Honey in the
   Bag, a yes/no prompt spends one and a wild battle starts at once from the

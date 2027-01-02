@@ -179,6 +179,38 @@ static void FeebasSeedRng(u16 seed)
     sFeebasRngValue = seed;
 }
 
+// Breezy Emerald: chance (%) that a Lure swaps the rarest slots with the most
+// common ones, and the perfect IVs it guarantees, by type of Lure. At 50% both
+// slots are as common as each other; above that the common one becomes the rare.
+static const struct
+{
+    u8 swapChance;
+    u8 perfectIVs;
+} sLureEffects[] =
+{
+    [ITEM_LURE - ITEM_LURE]       = { 25, 0 },
+    [ITEM_SUPER_LURE - ITEM_LURE] = { 35, 1 },
+    [ITEM_MAX_LURE - ITEM_LURE]   = { 50, 2 },
+};
+
+static bool32 ShouldLureSwapSlot(void)
+{
+    return LURE_STEP_COUNT != 0
+        && Random() % 100 < sLureEffects[LURE_TIER(VarGet(VAR_REPEL_STEP_COUNT))].swapChance;
+}
+
+// Not called for the DexNav, which has its own IV bonus and pauses the Lure's steps.
+static void ApplyLurePerfectIVs(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][0];
+
+    if (LURE_STEP_COUNT == 0)
+        return;
+
+    SetBoxMonPerfectIVs(&mon->box, sLureEffects[LURE_TIER(VarGet(VAR_REPEL_STEP_COUNT))].perfectIVs);
+    CalculateMonStats(mon);
+}
+
 // NUM_LAND_MONS_ENCOUNTER_SLOTS
 u32 ChooseWildMonIndex_Land(void)
 {
@@ -211,7 +243,7 @@ u32 ChooseWildMonIndex_Land(void)
     else
         wildMonIndex = 11;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
+    if (ShouldLureSwapSlot())
         swap = TRUE;
 
     if (swap)
@@ -299,7 +331,7 @@ u32 ChooseWildMonIndex_Water(void)
     else
         wildMonIndex = 4;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
+    if (ShouldLureSwapSlot())
         swap = TRUE;
 
     if (swap)
@@ -345,7 +377,7 @@ u32 ChooseWildMonIndex_Rocks(void)
     else
         wildMonIndex = 4;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
+    if (ShouldLureSwapSlot())
         swap = TRUE;
 
     if (swap)
@@ -362,7 +394,7 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
     u8 rand = Random() % max(max(ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_TOTAL, ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_TOTAL),
                              ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_TOTAL);
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
+    if (ShouldLureSwapSlot())
         swap = TRUE;
 
     switch (rod)
@@ -620,6 +652,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         return FALSE;
 
     CreateWildMon(wildMonInfo->wildPokemon[wildMonIndex].species, level);
+    ApplyLurePerfectIVs();
     return TRUE;
 }
 
@@ -631,6 +664,7 @@ static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 
 
     UpdateChainFishingStreak();
     CreateWildMon(wildMonSpecies, level);
+    ApplyLurePerfectIVs();
     return wildMonSpecies;
 }
 
@@ -1154,7 +1188,7 @@ bool8 UpdateRepelCounter(void)
         }
         else
         {
-            VarSet(VAR_REPEL_STEP_COUNT, steps | REPEL_LURE_MASK);
+            VarSet(VAR_REPEL_STEP_COUNT, repelLureVar - 1); // keeps the type of Lure
             if (steps == 0)
             {
                 ScriptContext_SetupScript(EventScript_SprayWoreOff);

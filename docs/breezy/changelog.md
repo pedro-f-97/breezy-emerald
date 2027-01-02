@@ -152,6 +152,8 @@ a new one. Details live in the other documents; history lives in git.
   hit once a day.
 - WREN, in Lanette's house on Route 114, makes claims about the party that
   are not always true; spotting which ones are earns a Berry once a day.
+- Better Lures draw rarer wild Pokémon; Super and Max Lures also guarantee
+  one or two perfect IVs.
 - Shops always show how many of an item are in the Bag.
 - The Lava Cookie lady on Mt. Chimney sells as many as you choose.
 - The Slateport City market sells evolution stones.

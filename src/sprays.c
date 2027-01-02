@@ -105,11 +105,11 @@ void DrawSprayMenu(void)
 
 void HandleSprayMenuChoice(void)
 {
-    u32 lureMask = (GetLastUsedSprayType() == ITEM_LURE) ? REPEL_LURE_MASK : 0;
+    bool32 isLure = (GetLastUsedSprayType() == ITEM_LURE);
 
     LOCAL_VAR_SPRAY = VarGet(LOCAL_VAR_SPRAY_CONST + gSpecialVar_Result);
 
-    VarSet(VAR_REPEL_STEP_COUNT, GetItemHoldEffectParam(LOCAL_VAR_SPRAY) | lureMask);
+    VarSet(VAR_REPEL_STEP_COUNT, isLure ? LURE_VAR_VALUE(LOCAL_VAR_SPRAY) : GetItemHoldEffectParam(LOCAL_VAR_SPRAY));
 
     if (I_VAR_LAST_REPEL_LURE_USED != 0)
         VarSet(I_VAR_LAST_REPEL_LURE_USED, LOCAL_VAR_SPRAY);

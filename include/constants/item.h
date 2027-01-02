@@ -15,7 +15,11 @@ enum Pocket
 
 #define REPEL_LURE_MASK         (1 << 15)
 #define IS_LAST_USED_LURE(var)  (var & REPEL_LURE_MASK)
-#define REPEL_LURE_STEPS(var)   (var & (REPEL_LURE_MASK - 1))
+// Breezy Emerald: bits 13-14 hold the type of Lure (0 Lure, 1 Super Lure, 2 Max Lure)
+#define LURE_TIER_SHIFT         13
+#define LURE_TIER(var)          (((var) >> LURE_TIER_SHIFT) & 3)
+#define LURE_VAR_VALUE(item)    (GetItemHoldEffectParam(item) | (((item) - ITEM_LURE) << LURE_TIER_SHIFT) | REPEL_LURE_MASK)
+#define REPEL_LURE_STEPS(var)   (var & ((1 << LURE_TIER_SHIFT) - 1))
 #define LURE_STEP_COUNT         (IS_LAST_USED_LURE(VarGet(VAR_REPEL_STEP_COUNT)) ? REPEL_LURE_STEPS(VarGet(VAR_REPEL_STEP_COUNT)) : 0)
 #define REPEL_STEP_COUNT        (!IS_LAST_USED_LURE(VarGet(VAR_REPEL_STEP_COUNT)) ? REPEL_LURE_STEPS(VarGet(VAR_REPEL_STEP_COUNT)) : 0)
 
