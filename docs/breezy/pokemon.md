@@ -54,7 +54,7 @@ New Mauville (33–37), Fiery Path (26–28, entered from the south after
 Mauville City), Magma Hideout (37–40, one table for every floor), Jagged Pass (38–41),
 Granite Cave (38–40, rising by floor to 40–42; the same levels with Rock
 Smash), Route 135 (39–42, with a night table), Abandoned Ship (38–40; 40–42 on its hidden floor),
-Seafloor Cavern (41–43), Sky Pillar (42–46, rising by floor),
+Seafloor Cavern (41–43), Mossdeep City (40–43), Sky Pillar (42–46, rising by floor),
 Mirage Island (12–14, below the curve on purpose).
 Surfing: Lv. 15–21 on the early coasts; Lv. 37–41 from Route 105 and
 Dewford Town to Route 109 and Slateport City; Lv. 38–42 inside the
@@ -66,10 +66,11 @@ Lilycove, Mossdeep, Sootopolis, Ever Grande and Pacifidlog.
 - **Forms**: Shellos is the West Sea form; Rattata and Meowth are the
   Kanto forms; wild Pumpkaboo is always the Average size.
 
-- **Urban zones** (Rustboro City, Mauville City): tall grass with
+- **Urban zones** (Rustboro City, Mauville City, Mossdeep City): tall grass with
   common city species. Mauville City uses Patrat, Purrloin, Glameow and
   Grimer plus the Pidove and Trubbish lines of Rustboro, each in the form
-  its level allows; it has a night table.
+  its level allows; it has a night table. Mossdeep City uses the evolved
+  species of Rustboro, with Staraptor in place of the Pidove line.
 
 ## Fossils
 

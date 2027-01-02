@@ -138,6 +138,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Time-of-Day Wild Encounters | Implemented – Validated | `gameplay.md`, `pokemon.md` |
 | Urban Wild Encounters (Rustboro City) | Implemented – Validated | `pokemon.md` |
 | Urban Wild Encounters (Mauville City) | Implemented – Untested | `pokemon.md` |
+| Urban Wild Encounters (Mossdeep City) | Implemented – Untested | `pokemon.md` |
 | Simpler Feebas | Implemented – Untested | `pokemon.md` |
 | Dome, Skull, Jaw and Plume Fossils, Miltank Trade | Implemented – Untested | `pokemon.md`, `world.md` |
 | Audino Trade in Fortree City | Implemented – Untested | `world.md` |

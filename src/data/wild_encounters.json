@@ -12077,6 +12077,71 @@
         {
           "map": "MAP_MOSSDEEP_CITY",
           "base_label": "gMossdeepCity",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_STARAPTOR"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_RATICATE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_STARAPTOR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_GARBODOR"
+              },
+              {
+                "min_level": 40,
+                "max_level": 41,
+                "species": "SPECIES_GARBODOR"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_DELCATTY"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_DELCATTY"
+              },
+              {
+                "min_level": 41,
+                "max_level": 42,
+                "species": "SPECIES_PERSIAN"
+              },
+              {
+                "min_level": 42,
+                "max_level": 43,
+                "species": "SPECIES_DELCATTY"
+              }
+            ]
+          },
           "water_mons": {
             "encounter_rate": 4,
             "mons": [
