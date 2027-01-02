@@ -16,6 +16,10 @@ DesertCanyon_EventScript_Corvin::
 	msgbox DesertCanyon_Text_CorvinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+DesertCanyon_EventScript_RestSign::
+	msgbox DesertCanyon_Text_RestSign, MSGBOX_SIGN
+	end
+
 DesertCanyon_Text_RoyceIntro:
 	.string "These canyon walls were carved over\nages. My POKéMON are just as hard!$"
 
@@ -42,3 +46,6 @@ DesertCanyon_Text_CorvinDefeat:
 
 DesertCanyon_Text_CorvinPostBattle:
 	.string "From up there my birds can see\nFORTREE's treetops.$"
+
+DesertCanyon_Text_RestSign:
+	.string "HIKER'S REST\n“Warm beds for weary travelers!”$"

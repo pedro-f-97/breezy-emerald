@@ -9405,7 +9405,7 @@
       "id": "LAYOUT_DESERT_CANYON",
       "name": "DesertCanyon_Layout",
       "width": 36,
-      "height": 72,
+      "height": 80,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/DesertCanyon/border.bin",
@@ -9476,6 +9476,17 @@
       "secondary_tileset": "gTileset_Underwater",
       "border_filepath": "data/layouts/Underwater_Route130/border.bin",
       "blockdata_filepath": "data/layouts/Underwater_Route130/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DESERT_CANYON_REST",
+      "name": "DesertCanyonRest_Layout",
+      "width": 17,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_MossdeepGameCorner",
+      "border_filepath": "data/layouts/DesertCanyonRest/border.bin",
+      "blockdata_filepath": "data/layouts/DesertCanyonRest/map.bin",
       "layout_version": "emerald"
     }
   ]

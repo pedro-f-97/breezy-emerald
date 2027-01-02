@@ -291,15 +291,24 @@ Bugs inherited from the pokeemerald-expansion project, fixed here:
 - **Side forest entrances** (Rustboro tileset): `0x35E`/`0x35F` side
   entrance (east/west arrow warp), `0x360` dark floor beyond it,
   `0x361`/`0x362` light exit (west/east arrow warp).
-- **Rocky Canyon metatiles** (Fortree tileset, `0x318`–`0x325`): built
+- **Rocky Canyon metatiles** (Fortree tileset, `0x318`–`0x33E`): built
   from General graphics. `0x31D` is the mountain ground `0x071` with
   `MB_CAVE`, and `0x322`/`0x31E` are the pebble grounds `0x076`/`0x077`
   with `MB_CAVE`; on these tiles land encounters happen without grass.
   `0x320` (NW), `0x323` (N), `0x325` (NE), `0x321` (W), `0x31C` (E),
   `0x324` (SW) and `0x31F` (SE) are the mountain edges `0x068`–`0x07A`
   over the rock ground instead of grass, and `0x318`–`0x31B` are the
-  boulder `0x093`/`0x094`/`0x09B`/`0x09C` over sand (`0x121`). Existing
+  boulder `0x093`/`0x094`/`0x09B`/`0x09C` over sand (`0x121`).
+  `0x326`–`0x32B` are the house edges `0x008`, `0x00A`, `0x018`, `0x01A`,
+  `0x020` and `0x022` over the rock ground instead of grass.
+  `0x32C`–`0x32E`, `0x334`–`0x336` and `0x33C`–`0x33E` are the Desert
+  Underpass sand patch (Cave tileset, `0x298`–`0x2AA`) over the rock ground,
+  also with `MB_CAVE`; the slots between them are empty. Existing
   Fortree metatiles are unchanged.
+- **Inn furniture** (Mossdeep Game Corner tileset, `0x235`–`0x24A`): bed,
+  cabinet, drawers and plant copied from the Generic Building tileset, and
+  the tables and counter with food and drinks. It uses palettes 10–12 and
+  the free colours of palette 7. Existing metatiles are unchanged.
 - **Gray house** (Mauville tileset): the Rustboro City gray house, copied
   into 17 unused metatile slots (door `METATILE_Mauville_Door_GrayHouse`).
   It uses palette 12, the only free Mauville palette, and 35 of the 38

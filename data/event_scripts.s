@@ -200,6 +200,7 @@ gStdScripts_End::
 	.include "data/maps/DesertPassage_B1F/scripts.inc"
 	.include "data/maps/Underwater_DesertPassage_B1F/scripts.inc"
 	.include "data/maps/DesertCanyon/scripts.inc"
+	.include "data/maps/DesertCanyonRest/scripts.inc"
 	.include "data/maps/Route135/scripts.inc"
 	.include "data/maps/MirageIsland/scripts.inc"
 	.include "data/maps/DesertOasis/scripts.inc"

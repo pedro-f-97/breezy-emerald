@@ -1449,7 +1449,7 @@ const u16 gTilesetPalettes_MirageTower[][16] =
     INCGFX_U16("data/tilesets/secondary/mirage_tower/palettes/15.pal", ".gbapal"),
 };
 
-const u32 gTilesetTiles_MossdeepGameCorner[] = INCGFX_U32("data/tilesets/secondary/mossdeep_game_corner/tiles.png", ".4bpp.fastSmol", "-num_tiles 95 -Wnum_tiles");
+const u32 gTilesetTiles_MossdeepGameCorner[] = INCGFX_U32("data/tilesets/secondary/mossdeep_game_corner/tiles.png", ".4bpp.fastSmol", "-num_tiles 161 -Wnum_tiles");
 
 const u16 gTilesetPalettes_MossdeepGameCorner[][16] =
 {

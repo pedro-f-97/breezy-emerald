@@ -485,7 +485,8 @@
     "DesertPassage_B1F",
     "Underwater_DesertPassage_B1F",
     "Underwater_Route108",
-    "Underwater_Route130"
+    "Underwater_Route130",
+    "DesertCanyonRest"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",
