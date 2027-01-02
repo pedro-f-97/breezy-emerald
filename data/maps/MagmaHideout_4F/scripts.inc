@@ -17,9 +17,10 @@ MagmaHideout_4F_EventScript_SetRivalGfxMay::
 	return
 
 @ Breezy Emerald: the Groudon scene. Walking down the corridor towards Maxie
-@ (x 4-6, y 17) makes Tabitha come out (from 9, 19) and battle; a loss repeats
-@ it (VAR_MAGMA_HIDEOUT_STATE stays 0). Beaten, he gives the METEORITE and
-@ goes to Maxie; Maxie wakes Groudon with the RED ORB and keeps it at his side;
+@ (x 4-6, y 17) makes Tabitha run in from Maxie's side (14, 21, off screen from
+@ all three) and battle; a loss repeats it (VAR_MAGMA_HIDEOUT_STATE stays 0).
+@ Beaten, he gives the METEORITE and goes to Maxie; Maxie wakes Groudon with
+@ the RED ORB and keeps it at his side;
 @ the rival comes in from the 3F_3R exit (9, 24) and the player escapes with
 @ them to Jagged Pass, where the rival scene ends (VAR_MAGMA_HIDEOUT_STATE 1).
 MagmaHideout_4F_EventScript_TabithaTrigger::
@@ -30,6 +31,8 @@ MagmaHideout_4F_EventScript_TabithaTrigger::
 	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
 	waitmovement 0
 	addobject LOCALID_MAGMA_HIDEOUT_4F_TABITHA
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_TABITHA, MagmaHideout_4F_Movement_TabithaRunIn
+	waitmovement 0
 	call_if_eq VAR_0x8008, 4, MagmaHideout_4F_EventScript_TabithaApproachX4
 	call_if_eq VAR_0x8008, 5, MagmaHideout_4F_EventScript_TabithaApproachX5
 	call_if_eq VAR_0x8008, 6, MagmaHideout_4F_EventScript_TabithaApproachX6
@@ -169,13 +172,24 @@ MagmaHideout_4F_EventScript_WalkToMaxieX6::
 	applymovement LOCALID_PLAYER, MagmaHideout_4F_Movement_PlayerLeaveX6
 	return
 
-@ From (9, 19) to below the player at (x, 18)
+@ From (14, 21) to (8, 19)
+MagmaHideout_4F_Movement_TabithaRunIn:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+@ From (8, 19) to below the player at (x, 18)
 MagmaHideout_4F_Movement_TabithaApproachX4:
 	walk_fast_left
 MagmaHideout_4F_Movement_TabithaApproachX5:
 	walk_fast_left
 MagmaHideout_4F_Movement_TabithaApproachX6:
-	walk_fast_left
 	walk_fast_left
 	walk_fast_left
 	walk_fast_up
