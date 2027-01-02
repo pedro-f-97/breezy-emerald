@@ -261,11 +261,36 @@ NewMauville_Inside_EventScript_Grunt4::
 	msgbox NewMauville_Inside_Text_Grunt4PostBattle, MSGBOX_AUTOCLOSE
 	end
 
-NewMauville_Inside_EventScript_AdminCandidate::
-	trainerbattle_single TRAINER_ADMIN_CANDIDATE_NEW_MAUVILLE, NewMauville_Inside_Text_AdminCandidateIntro, NewMauville_Inside_Text_AdminCandidateDefeat, NewMauville_Inside_EventScript_AdminCandidateDefeated
-	end
-
-NewMauville_Inside_EventScript_AdminCandidateDefeated::
+@ Breezy Emerald: the generator scene. Entering the room (x 24, y 4-5) makes the
+@ player walk in and find the Admin candidate arguing with Wattson; she then
+@ comes over and battles. A loss repeats the scene (VAR_NEW_MAUVILLE_STATE stays
+@ 0); a win sets it to 1, and switching the generator off sets it to 2.
+NewMauville_Inside_EventScript_AdminCandidateTrigger::
+	lockall
+	getplayerxy VAR_0x8008, VAR_0x8009
+	applymovement LOCALID_PLAYER, NewMauville_Inside_Movement_PlayerEnterRoom
+	waitmovement 0
+	call_if_eq VAR_0x8009, 4, NewMauville_Inside_EventScript_PlayerStepDown
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	delay 20
+	msgbox NewMauville_Inside_Text_AdminCandidateGiveItUp, MSGBOX_DEFAULT
+	msgbox NewMauville_Inside_Text_WattsonShutItDown, MSGBOX_DEFAULT
+	msgbox NewMauville_Inside_Text_AdminCandidateNotUntil, MSGBOX_DEFAULT
+	closemessage
+	delay 20
+	msgbox NewMauville_Inside_Text_WattsonCareful, MSGBOX_DEFAULT
+	closemessage
+	playbgm MUS_ENCOUNTER_MAGMA, FALSE
+	applymovement LOCALID_NEW_MAUVILLE_ADMIN_CANDIDATE, Common_Movement_FaceLeft
+	waitmovement 0
+	delay 30
+	applymovement LOCALID_NEW_MAUVILLE_ADMIN_CANDIDATE, NewMauville_Inside_Movement_AdminCandidateApproach
+	waitmovement 0
+	msgbox NewMauville_Inside_Text_AdminCandidateIntro, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_ADMIN_CANDIDATE_NEW_MAUVILLE, NewMauville_Inside_Text_AdminCandidateDefeat
+	setvar VAR_NEW_MAUVILLE_STATE, 1
 	msgbox NewMauville_Inside_Text_AdminCandidateAfterDefeat, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -275,39 +300,91 @@ NewMauville_Inside_EventScript_AdminCandidateDefeated::
 	removeobject LOCALID_NEW_MAUVILLE_GRUNT_3
 	removeobject LOCALID_NEW_MAUVILLE_GRUNT_4
 	fadescreen FADE_FROM_BLACK
-	applymovement LOCALID_NEW_MAUVILLE_WATTSON, Common_Movement_FacePlayer
+	applymovement LOCALID_NEW_MAUVILLE_WATTSON, NewMauville_Inside_Movement_WattsonApproach
 	waitmovement 0
 	msgbox NewMauville_Inside_Text_WattsonThanksTakeTM, MSGBOX_DEFAULT
-	goto NewMauville_Inside_EventScript_WattsonGiveTM
-	end
-
-NewMauville_Inside_EventScript_Wattson::
-	lock
-	faceplayer
-	goto NewMauville_Inside_EventScript_WattsonGiveTM
-	end
-
-NewMauville_Inside_EventScript_WattsonGiveTM::
-	goto_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, NewMauville_Inside_EventScript_WattsonLeaves
 	giveitem ITEM_TM_THUNDERBOLT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
-	goto NewMauville_Inside_EventScript_WattsonLeaves
-	end
-
-NewMauville_Inside_EventScript_WattsonLeaves::
 	msgbox NewMauville_Inside_Text_WattsonShutsDownGenerator, MSGBOX_DEFAULT
 	closemessage
-	call NewMauville_Inside_EventScript_SetGeneratorOffMetatiles
+	applymovement LOCALID_NEW_MAUVILLE_WATTSON, NewMauville_Inside_Movement_WattsonToButton
+	waitmovement 0
 	playse SE_PIN
+	call NewMauville_Inside_EventScript_SetGeneratorOffMetatiles
+	delay 40
+	applymovement LOCALID_NEW_MAUVILLE_WATTSON, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox NewMauville_Inside_Text_WattsonGymOpenAgain, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	call NewMauville_Inside_EventScript_WattsonReturnsToGym
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+NewMauville_Inside_EventScript_PlayerStepDown::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkDown
+	waitmovement 0
+	return
+
+NewMauville_Inside_EventScript_WattsonReturnsToGym::
 	setvar VAR_NEW_MAUVILLE_STATE, 2
 	setflag FLAG_HIDE_MAUVILLE_CITY_GYM_GUARD
 	setflag FLAG_HIDE_NEW_MAUVILLE_WATTSON
-	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_NEW_MAUVILLE_WATTSON
+	return
+
+@ Only reached when the Bag was full during the scene. The player may stand in
+@ Wattson's way here, so the generator goes off during the fade.
+NewMauville_Inside_EventScript_Wattson::
+	lock
+	faceplayer
+	msgbox NewMauville_Inside_Text_WattsonTakeTM, MSGBOX_DEFAULT
+	giveitem ITEM_TM_THUNDERBOLT
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
+	msgbox NewMauville_Inside_Text_WattsonShutsDownGenerator, MSGBOX_DEFAULT
+	msgbox NewMauville_Inside_Text_WattsonGymOpenAgain, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playse SE_PIN
+	call NewMauville_Inside_EventScript_SetGeneratorOffMetatiles
+	call NewMauville_Inside_EventScript_WattsonReturnsToGym
 	fadescreen FADE_FROM_BLACK
 	release
 	end
+
+NewMauville_Inside_Movement_PlayerEnterRoom:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+NewMauville_Inside_Movement_AdminCandidateApproach:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+NewMauville_Inside_Movement_WattsonApproach:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+NewMauville_Inside_Movement_WattsonToButton:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_in_place_faster_up
+	step_end
 
 NewMauville_Inside_Text_Grunt2Intro:
 	.string "Hey! This place is off limits!\p"
@@ -351,15 +428,30 @@ NewMauville_Inside_Text_Grunt4PostBattle:
 	.string "She wants to be an ADMIN, so she's\l"
 	.string "in a really bad mood.$"
 
+NewMauville_Inside_Text_AdminCandidateGiveItUp:
+	.string "SIENNA: Give it up, old man.\p"
+	.string "What did the RED ORB do to this\n"
+	.string "generator?$"
+
+NewMauville_Inside_Text_WattsonShutItDown:
+	.string "WATTSON: Wahahaha! You beat my\n"
+	.string "POKéMON, not my mouth!\p"
+	.string "Shut it down before it blows!$"
+
+NewMauville_Inside_Text_AdminCandidateNotUntil:
+	.string "SIENNA: Not until I find something\n"
+	.string "worth an ADMIN's rank.$"
+
+NewMauville_Inside_Text_WattsonCareful:
+	.string "WATTSON: {PLAYER}{KUN}! Careful!\n"
+	.string "Her GROUND types flattened my team!$"
+
 NewMauville_Inside_Text_AdminCandidateIntro:
-	.string "So you're the kid who keeps getting\n"
-	.string "in TEAM MAGMA's way.\p"
-	.string "I'm SIENNA. Our leader picked me as a\n"
-	.string "candidate for ADMIN, and I have to\l"
-	.string "prove I deserve it.\p"
-	.string "WATTSON? I beat him easily. GROUND\n"
-	.string "always wins against ELECTRIC.\p"
-	.string "You're my next proof!$"
+	.string "SIENNA: So you're the kid who keeps\n"
+	.string "getting in our way.\p"
+	.string "I'm SIENNA, next in line for ADMIN.\p"
+	.string "Beating a GYM LEADER was a good\n"
+	.string "start. Beating you will settle it!$"
 
 NewMauville_Inside_Text_AdminCandidateDefeat:
 	.string "No… I lost?!$"
@@ -381,10 +473,17 @@ NewMauville_Inside_Text_WattsonThanksTakeTM:
 	.string "I won't forget this. Take this TM\n"
 	.string "with THUNDERBOLT as my thanks!$"
 
+NewMauville_Inside_Text_WattsonTakeTM:
+	.string "WATTSON: Wahahahaha!\p"
+	.string "Got room in your BAG now? Here's\n"
+	.string "that TM with THUNDERBOLT!$"
+
 NewMauville_Inside_Text_WattsonShutsDownGenerator:
 	.string "WATTSON: I'll switch off the\n"
 	.string "generator myself. It's been running\l"
-	.string "far too hot.\p"
-	.string "The GYM is open again. Come and\n"
-	.string "challenge me, {PLAYER}{KUN}!\p"
+	.string "far too hot.$"
+
+NewMauville_Inside_Text_WattsonGymOpenAgain:
+	.string "WATTSON: The GYM is open again.\n"
+	.string "Come and challenge me, {PLAYER}{KUN}!\p"
 	.string "Wahahahaha!$"

@@ -167,12 +167,12 @@
       "x": 33,
       "y": 5,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "4",
-      "script": "NewMauville_Inside_EventScript_AdminCandidate",
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
       "flag": "FLAG_HIDE_NEW_MAUVILLE_MAGMA"
     },
     {
@@ -280,6 +280,24 @@
       "var": "VAR_TEMP_2",
       "var_value": "0",
       "script": "NewMauville_Inside_EventScript_GreenButton"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 4,
+      "elevation": 3,
+      "var": "VAR_NEW_MAUVILLE_STATE",
+      "var_value": "0",
+      "script": "NewMauville_Inside_EventScript_AdminCandidateTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 5,
+      "elevation": 3,
+      "var": "VAR_NEW_MAUVILLE_STATE",
+      "var_value": "0",
+      "script": "NewMauville_Inside_EventScript_AdminCandidateTrigger"
     }
   ],
   "bg_events": [
