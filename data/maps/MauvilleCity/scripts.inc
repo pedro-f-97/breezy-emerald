@@ -219,10 +219,10 @@ MauvilleCity_Movement_RivalLeave:
 	step_end
 
 MauvilleCity_Text_RivalIntro:
-	.string "{RIVAL}: {PLAYER}! You beat\n"
-	.string "WATTSON, too?\p"
-	.string "I got my DYNAMO BADGE just\n"
-	.string "before you did.\p"
+	.string "{RIVAL}: {PLAYER}! So you finally\n"
+	.string "beat WATTSON!\p"
+	.string "I've had my DYNAMO BADGE for ages.\n"
+	.string "What took you so long?\p"
 	.string "Let's see which of us has grown\n"
 	.string "more since the desert!\p"
 	.string "Here, I'll heal your team first.$"
