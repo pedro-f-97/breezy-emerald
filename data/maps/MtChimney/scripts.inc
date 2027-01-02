@@ -19,39 +19,27 @@ MtChimney_EventScript_LavaCookieLady::
 	goto_if_eq VAR_RESULT, NO, MtChimney_EventScript_DeclineLavaCookie
 	checkmoney 200
 	goto_if_eq VAR_RESULT, FALSE, MtChimney_EventScript_NotEnoughMoney
-	msgbox MtChimney_Text_ThankYouDear, MSGBOX_DEFAULT
 	checkitemspace ITEM_LAVA_COOKIE
-	call_if_eq VAR_RESULT, TRUE, MtChimney_EventScript_RemoveMoney
-.if OW_SHOW_ITEM_DESCRIPTIONS == OW_ITEM_DESCRIPTIONS_OFF
-	giveitem ITEM_LAVA_COOKIE
 	goto_if_eq VAR_RESULT, FALSE, MtChimney_EventScript_BagIsFull
-	hidemoneybox
-	release
-	end
-
-MtChimney_EventScript_BagIsFull::
-	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
-	hidemoneybox
-	release
-	end
-.else
-	hidemoneybox
-	giveitem ITEM_LAVA_COOKIE
-	goto_if_eq VAR_RESULT, FALSE, MtChimney_EventScript_BagIsFull
-	release
-	end
-
-MtChimney_EventScript_BagIsFull::
-	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
-	release
-	end
-.endif @ OW_SHOW_ITEM_DESCRIPTIONS
-
-
-MtChimney_EventScript_RemoveMoney::
-	removemoney 200
+	message MtChimney_Text_HowManyWouldYouLike
+	waitmessage
+	setvar VAR_0x8004, ITEM_LAVA_COOKIE
+	setvar VAR_0x8005, 200
+	special ChooseQuantityToBuy
+	goto_if_eq VAR_0x8006, 0, MtChimney_EventScript_DeclineLavaCookie
+	special PayForChosenQuantity
 	updatemoneybox
-	return
+	msgbox MtChimney_Text_ThankYouDear, MSGBOX_DEFAULT
+	hidemoneybox
+	giveitem ITEM_LAVA_COOKIE, VAR_0x8006
+	release
+	end
+
+MtChimney_EventScript_BagIsFull::
+	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
 
 MtChimney_EventScript_DeclineLavaCookie::
 	msgbox MtChimney_Text_OhFineThen, MSGBOX_DEFAULT
@@ -333,6 +321,9 @@ MtChimney_Text_LavaCookiesJust200:
 	.string "LAVA COOKIES are MT. CHIMNEY's local\n"
 	.string "specialty.\p"
 	.string "Try one. It's just ¥200.$"
+
+MtChimney_Text_HowManyWouldYouLike:
+	.string "How many would you like, dear?$"
 
 MtChimney_Text_ThankYouDear:
 	.string "Thank you, dear!$"

@@ -153,6 +153,7 @@ a new one. Details live in the other documents; history lives in git.
 - WREN, in Lanette's house on Route 114, makes claims about the party that
   are not always true; spotting which ones are earns a Berry once a day.
 - Shops always show how many of an item are in the Bag.
+- The Lava Cookie lady on Mt. Chimney sells as many as you choose.
 - The Slateport City market sells evolution stones.
 - The Seashore House has no battles and gives its Soda Pops for free.
 - Move Tutors cost ¥250 and are reusable; the Move Reminder costs ¥500

@@ -181,6 +181,10 @@ Systems written or changed for the project, with their main code.
   with no pointer. The map also shows the Symbol of the selected facility.
 - **Shop screen**: the quantity in the Bag always shows, except for
   decorations (`src/shop.c`).
+- **Quantity box for scripts**: `ChooseQuantityToBuy()` and
+  `PayForChosenQuantity()` (`src/field_specials.c`) let an NPC outside the
+  shops sell several of an item at its own price; used by the Lava Cookie
+  lady on Mt. Chimney.
 - **PC boxes**: every box looks the same and WALLPAPER was removed from the
   box menu (`src/pokemon_storage_system.c`); the save still has its fields.
 - **Smaller menu font**: `MENU_FONT` and `MENU_FONT_NARROW`

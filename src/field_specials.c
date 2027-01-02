@@ -30,7 +30,9 @@
 #include "main.h"
 #include "match_call.h"
 #include "menu.h"
+#include "menu_helpers.h"
 #include "metatile_behavior.h"
+#include "money.h"
 #include "mystery_gift.h"
 #include "overworld.h"
 #include "party_menu.h"
@@ -5883,4 +5885,81 @@ u16 WrenChooseBerry(void)
     StringCopy(gStringVar1, gTypesInfo[GetItemHoldEffectParam(item)].name);
     StringCopy(gStringVar2, GetSpeciesName(GetMonData(mon, MON_DATA_SPECIES)));
     return item;
+}
+
+#define tQuantity    data[0]
+#define tMaxQuantity data[1]
+#define tWindowId    data[2]
+
+static void PrintQuantityToBuy(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    u32 cost = gSpecialVar_0x8005 * tQuantity;
+
+    FillWindowPixelBuffer(tWindowId, PIXEL_FILL(1));
+    PrintMoneyAmount(tWindowId, CalculateMoneyTextHorizontalPosition(cost), 1, cost, TEXT_SKIP_DRAW);
+    ConvertIntToDecimalStringN(gStringVar1, tQuantity, STR_CONV_MODE_LEADING_ZEROS, MAX_ITEM_DIGITS);
+    StringExpandPlaceholders(gStringVar4, gText_xVar1);
+    AddTextPrinterParameterized(tWindowId, FONT_NORMAL, gStringVar4, 0, 1, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(tWindowId, COPYWIN_GFX);
+}
+
+static void Task_ChooseQuantityToBuy(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+
+    if (AdjustQuantityAccordingToDPadInput(&tQuantity, tMaxQuantity))
+    {
+        PrintQuantityToBuy(taskId);
+        return;
+    }
+
+    if (JOY_NEW(A_BUTTON))
+        gSpecialVar_0x8006 = tQuantity;
+    else if (JOY_NEW(B_BUTTON))
+        gSpecialVar_0x8006 = 0;
+    else
+        return;
+
+    PlaySE(SE_SELECT);
+    ClearStdWindowAndFrame(tWindowId, TRUE);
+    RemoveWindow(tWindowId);
+    DestroyTask(taskId);
+    ScriptContext_Enable();
+}
+
+// Lets the player choose how many of the item in VAR_0x8004 to buy at the price
+// in VAR_0x8005, limited by their money and Bag space; the script checks that at
+// least one fits both. VAR_0x8006 is set to the quantity, or 0 if canceled.
+void ChooseQuantityToBuy(void)
+{
+    static const struct WindowTemplate sWindowTemplate =
+    {
+        .bg = 0,
+        .tilemapLeft = 18,
+        .tilemapTop = 11,
+        .width = 10,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 0x125,
+    };
+    u8 taskId = CreateTask(Task_ChooseQuantityToBuy, 8);
+    s16 *data = gTasks[taskId].data;
+    u32 affordable = GetMoney(&gSaveBlock1Ptr->money) / gSpecialVar_0x8005;
+
+    tQuantity = 1;
+    tMaxQuantity = min(affordable, min(GetFreeSpaceForItemInBag(gSpecialVar_0x8004), MAX_BAG_ITEM_CAPACITY));
+    tWindowId = AddWindow(&sWindowTemplate);
+    DrawStdWindowFrame(tWindowId, FALSE);
+    PrintQuantityToBuy(taskId);
+    CopyWindowToVram(tWindowId, COPYWIN_FULL);
+}
+
+#undef tQuantity
+#undef tMaxQuantity
+#undef tWindowId
+
+void PayForChosenQuantity(void)
+{
+    RemoveMoney(&gSaveBlock1Ptr->money, gSpecialVar_0x8005 * gSpecialVar_0x8006);
 }

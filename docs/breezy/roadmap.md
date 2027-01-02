@@ -112,6 +112,7 @@ Design principles are in the repository's `AGENTS.md`.
 | Consumable Escape Rope | Implemented – Validated | `gameplay.md` |
 | Cheaper Move Reminder and Tutors | Implemented – Untested | `gameplay.md`, `world.md` |
 | Poké Mart Stock by Badge Count | Implemented – Validated | `gameplay.md`, `world.md` |
+| Lava Cookies in Chosen Quantities | Implemented – Untested | `gameplay.md` |
 | No X Items in the World | Implemented – Validated | `world.md` |
 | Empty Shops and Counters | Planned | New use not yet defined for: Lilycove Department Store 3F right counter (X items), 5F poster and mat counters and Rooftop clear-out sale, Fortree decoration shop (`world.md`) |
 | Evolution Stones at the Slateport Market | Implemented – Untested | `world.md` |

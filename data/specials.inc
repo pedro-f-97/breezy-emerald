@@ -636,3 +636,5 @@ gSpecials::
 	def_special InitTimeBasedEvents
 	def_special CheckHoneyTreeMons
 	def_special StartHoneyTreeBattle
+	def_special ChooseQuantityToBuy, waitstate=1
+	def_special PayForChosenQuantity
