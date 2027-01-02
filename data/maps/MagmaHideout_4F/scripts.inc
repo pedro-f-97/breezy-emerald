@@ -21,7 +21,7 @@ MagmaHideout_4F_EventScript_SetRivalGfxMay::
 @ all three) and battle; a loss repeats it (VAR_MAGMA_HIDEOUT_STATE stays 0).
 @ Beaten, he gives the METEORITE and goes to Maxie; Maxie wakes Groudon with
 @ the RED ORB and keeps it at his side;
-@ the rival comes in from the 3F_3R exit (9, 24) and the player escapes with
+@ the rival runs in from the left (7, 21, off screen) and the player escapes with
 @ them to Jagged Pass, where the rival scene ends (VAR_MAGMA_HIDEOUT_STATE 1).
 MagmaHideout_4F_EventScript_TabithaTrigger::
 	lockall
@@ -94,10 +94,14 @@ MagmaHideout_4F_EventScript_TabithaTrigger::
 	call_if_eq VAR_RESULT, MALE, MagmaHideout_4F_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, MagmaHideout_4F_EventScript_PlayBrendanMusic
 	addobject LOCALID_MAGMA_HIDEOUT_4F_RIVAL
-	applymovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL, MagmaHideout_4F_Movement_RivalApproach
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL, MagmaHideout_4F_Movement_RivalRunIn
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL, MagmaHideout_4F_Movement_RivalSeesGroudon
 	waitmovement 0
 	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
-	waitmovement 0
+	applymovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL, MagmaHideout_4F_Movement_RivalRunToPlayer
+	waitmovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, MagmaHideout_4F_EventScript_MayGetOut
 	call_if_eq VAR_RESULT, FEMALE, MagmaHideout_4F_EventScript_BrendanGetOut
@@ -283,16 +287,26 @@ MagmaHideout_4F_Movement_GroudonApproach:
 	delay_16
 	step_end
 
-@ From the 3F_3R exit (9, 24) to (14, 21), beside the player
-MagmaHideout_4F_Movement_RivalApproach:
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
+@ From (7, 21), off screen, to (10, 21), where the rival sees Groudon
+MagmaHideout_4F_Movement_RivalRunIn:
+	player_run_right
+	player_run_right
+	player_run_right
+	step_end
+
+@ The emote ends at once: the delay is what makes the rival stop
+MagmaHideout_4F_Movement_RivalSeesGroudon:
+	emote_exclamation_mark
+	delay_16
+	delay_16
+	step_end
+
+@ From (10, 21) to (14, 21), beside the player
+MagmaHideout_4F_Movement_RivalRunToPlayer:
+	player_run_right
+	player_run_right
+	player_run_right
+	player_run_right
 	step_end
 
 MagmaHideout_4F_EventScript_Grunt11::
